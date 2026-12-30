@@ -1,0 +1,78 @@
+services:
+  game:
+    build: .
+    image: worldbound-rpg-engine:${WB_ENGINE_VERSION:-1.3.0}
+    ports:
+      - "${UD_BIND:-127.0.0.1}:${UD_PORT:-61984}:8000"
+    environment:
+      UD_MOCK_URL: http://mock:8188
+      UD_DEFAULT_COMFY_MODE: "${UD_DEFAULT_COMFY_MODE:-}"
+      UD_DEFAULT_COMFY_URL: "${UD_DEFAULT_COMFY_URL:-}"
+      UD_DEFAULT_PORTRAIT_PROFILE: "${UD_DEFAULT_PORTRAIT_PROFILE:-}"
+      UD_DEFAULT_MODEL: "${UD_DEFAULT_MODEL:-}"
+      UD_DEFAULT_LLM_MODEL: "${UD_DEFAULT_LLM_MODEL:-}"
+      UD_DEFAULT_BIO_PROFILE: "${UD_DEFAULT_BIO_PROFILE:-}"
+      UD_DATA: /data
+      UD_WORKFLOWS: /app/workflows
+      WB_MODULES: /app/modules
+      # Files generated here are shared within the selected module.
+      UD_SETUP_KEY: "${UD_SETUP_KEY:-}"
+      UD_ALLOW_REGISTRATION: "${UD_ALLOW_REGISTRATION:-true}"
+      UD_SECURE_COOKIE: "${UD_SECURE_COOKIE:-false}"
+      UD_ALLOW_CUSTOM_COMFY_HOSTS: "${UD_ALLOW_CUSTOM_COMFY_HOSTS:-true}"
+    volumes:
+      - underworld-data:/data
+      - ./workflows:/app/workflows:ro
+      - ./modules:/app/modules:rw
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health',timeout=4)"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+    security_opt:
+      - no-new-privileges:true
+  mock:
+    build: .
+    command: ["uvicorn", "ud.mock:app", "--host", "0.0.0.0", "--port", "8188"]
+    environment:
+      UD_DATA: /tmp/underworld-mock
+      UD_WORKFLOWS: /app/workflows
+    volumes:
+      - ./workflows:/app/workflows:ro
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+  comfy:
+    profiles: ["comfy"]
+    build:
+      context: .
+      dockerfile: deployment/ComfyUI.Dockerfile
+    image: worldbound-comfyui:${WB_COMFY_IMAGE_VERSION:-1.3.0-cu128}
+    command: ["${WB_COMFY_VRAM_MODE:---normalvram}"]
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    volumes:
+      - "${WB_MODELS_DIR:-./deployment-data/models}:/opt/ComfyUI/models"
+      - comfy-output:/opt/ComfyUI/output
+      - comfy-user:/opt/ComfyUI/user
+    shm_size: "2gb"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8188/system_stats',timeout=4)"]
+      interval: 20s
+      timeout: 5s
+      retries: 20
+    security_opt:
+      - no-new-privileges:true
+volumes:
+  underworld-data:
+  comfy-output:
+  comfy-user:

@@ -1,0 +1,2596 @@
+{
+  "enabled": true,
+  "max_queue": 8,
+  "stations": {
+    "blacksmith": {
+      "id": "blacksmith",
+      "name": "Blacksmith",
+      "description": "A glowing forge and classical anvil for blades and plate.",
+      "icon_prompt": "Centered fantasy emblem of blacksmith station, readable silhouette",
+      "background_prompt": "Atmospheric fantasy guild blacksmith workshop, warm lantern lighting, no characters"
+    },
+    "weaver": {
+      "id": "weaver",
+      "name": "Weaver",
+      "description": "A loom and leatherwork table in a guild workshop.",
+      "icon_prompt": "Centered fantasy emblem of weaver station, readable silhouette",
+      "background_prompt": "Atmospheric fantasy guild weaver workshop, warm lantern lighting, no characters"
+    },
+    "woodshop": {
+      "id": "woodshop",
+      "name": "Woodworker",
+      "description": "Carved timber, bow forms and staff-making workspace.",
+      "icon_prompt": "Centered fantasy emblem of woodworker station, readable silhouette",
+      "background_prompt": "Atmospheric fantasy guild woodworker workshop, warm lantern lighting, no characters"
+    },
+    "alchemist": {
+      "id": "alchemist",
+      "name": "Alchemist",
+      "description": "Colorful vials and herb bundles in a quiet workshop.",
+      "icon_prompt": "Centered fantasy emblem of alchemist station, readable silhouette",
+      "background_prompt": "Atmospheric fantasy guild alchemist workshop, warm lantern lighting, no characters"
+    },
+    "enchanter": {
+      "id": "enchanter",
+      "name": "Enchanter",
+      "description": "Crystal-inlaid slate and rune-engraving workstation.",
+      "icon_prompt": "Centered fantasy emblem of enchanter station, readable silhouette",
+      "background_prompt": "Atmospheric fantasy guild enchanter workshop, warm lantern lighting, no characters"
+    },
+    "jeweler": {
+      "id": "jeweler",
+      "name": "Jeweler",
+      "description": "A fine artisan desk with gems and ornate jewelry.",
+      "icon_prompt": "Centered fantasy emblem of jeweler station, readable silhouette",
+      "background_prompt": "Atmospheric fantasy guild jeweler workshop, warm lantern lighting, no characters"
+    }
+  },
+  "categories": {
+    "blacksmithing": {
+      "id": "blacksmithing",
+      "name": "Blacksmithing",
+      "description": "Forging fantasy metal arms and armor.",
+      "icon_prompt": "Centered icon for blacksmithing, fantasy material emblem"
+    },
+    "tailoring": {
+      "id": "tailoring",
+      "name": "Tailoring",
+      "description": "Woven robes and reinforced textile armor.",
+      "icon_prompt": "Centered icon for tailoring, fantasy material emblem"
+    },
+    "leatherworking": {
+      "id": "leatherworking",
+      "name": "Leatherworking",
+      "description": "Protective leather and travel equipment.",
+      "icon_prompt": "Centered icon for leatherworking, fantasy material emblem"
+    },
+    "woodworking": {
+      "id": "woodworking",
+      "name": "Woodworking",
+      "description": "Crafting bows, staffs and natural foci.",
+      "icon_prompt": "Centered icon for woodworking, fantasy material emblem"
+    },
+    "alchemy": {
+      "id": "alchemy",
+      "name": "Alchemy",
+      "description": "Herbal and elemental crafting components.",
+      "icon_prompt": "Centered icon for alchemy, fantasy material emblem"
+    },
+    "jewelcrafting": {
+      "id": "jewelcrafting",
+      "name": "Jewelcrafting",
+      "description": "Gemstone jewelry and socket gems.",
+      "icon_prompt": "Centered icon for jewelcrafting, fantasy material emblem"
+    },
+    "enchanting": {
+      "id": "enchanting",
+      "name": "Enchanting",
+      "description": "Arcane inscription catalysts and crafted enhancements.",
+      "icon_prompt": "Centered icon for enchanting, fantasy material emblem"
+    },
+    "runecrafting": {
+      "id": "runecrafting",
+      "name": "Runecrafting",
+      "description": "Engraved runes and magical ward components.",
+      "icon_prompt": "Centered icon for runecrafting, fantasy material emblem"
+    }
+  },
+  "recipes": {
+    "craft_0_0": {
+      "id": "craft_0_0",
+      "name": "Apprentice Blacksmithing – Sword",
+      "description": "Apprentice Blacksmithing – Sword: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "blacksmith",
+      "category": "blacksmithing",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "components": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:steel_sword",
+          "main_hand:moon_sword",
+          "main_hand:iron_greatsword",
+          "main_hand:runed_greatsword",
+          "main_hand:iron_axe",
+          "main_hand:silver_axe",
+          "main_hand:double_axe",
+          "main_hand:war_mace",
+          "main_hand:stone_hammer",
+          "off_hand:steel_sword",
+          "off_hand:iron_axe",
+          "off_hand:war_mace"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered fantasy crafting emblem showing apprentice blacksmithing – sword, neutral gray background",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_0_1": {
+      "id": "craft_0_1",
+      "name": "Journeyman Blacksmithing – Sword",
+      "description": "Journeyman Blacksmithing – Sword: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "blacksmith",
+      "category": "blacksmithing",
+      "cost": {
+        "training": 13,
+        "promotion": 0,
+        "materials": {
+          "components": 6,
+          "silver_ore": 3
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:steel_sword",
+          "main_hand:moon_sword",
+          "main_hand:iron_greatsword",
+          "main_hand:runed_greatsword",
+          "main_hand:iron_axe",
+          "main_hand:silver_axe",
+          "main_hand:double_axe",
+          "main_hand:war_mace",
+          "main_hand:stone_hammer",
+          "off_hand:steel_sword",
+          "off_hand:iron_axe",
+          "off_hand:war_mace"
+        ],
+        "rarity_weights": {
+          "2": 5,
+          "3": 5
+        },
+        "level": 16,
+        "amount": 1
+      },
+      "duration": 12,
+      "icon_prompt": "Centered fantasy crafting emblem showing journeyman blacksmithing – sword, neutral gray background",
+      "unlocks": {
+        "min_level": 8
+      }
+    },
+    "craft_0_2": {
+      "id": "craft_0_2",
+      "name": "Adept Blacksmithing – Sword",
+      "description": "Adept Blacksmithing – Sword: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "blacksmith",
+      "category": "blacksmithing",
+      "cost": {
+        "training": 18,
+        "promotion": 0,
+        "materials": {
+          "components": 8,
+          "alloy": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:steel_sword",
+          "main_hand:moon_sword",
+          "main_hand:iron_greatsword",
+          "main_hand:runed_greatsword",
+          "main_hand:iron_axe",
+          "main_hand:silver_axe",
+          "main_hand:double_axe",
+          "main_hand:war_mace",
+          "main_hand:stone_hammer",
+          "off_hand:steel_sword",
+          "off_hand:iron_axe",
+          "off_hand:war_mace"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 5,
+          "5": 1
+        },
+        "level": 35,
+        "amount": 1
+      },
+      "duration": 24,
+      "icon_prompt": "Centered fantasy crafting emblem showing adept blacksmithing – sword, neutral gray background",
+      "unlocks": {
+        "min_level": 18
+      }
+    },
+    "craft_0_3": {
+      "id": "craft_0_3",
+      "name": "Master Blacksmithing – Sword",
+      "description": "Master Blacksmithing – Sword: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "blacksmith",
+      "category": "blacksmithing",
+      "cost": {
+        "training": 23,
+        "promotion": 0,
+        "materials": {
+          "components": 10,
+          "obsidian": 5
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:steel_sword",
+          "main_hand:moon_sword",
+          "main_hand:iron_greatsword",
+          "main_hand:runed_greatsword",
+          "main_hand:iron_axe",
+          "main_hand:silver_axe",
+          "main_hand:double_axe",
+          "main_hand:war_mace",
+          "main_hand:stone_hammer",
+          "off_hand:steel_sword",
+          "off_hand:iron_axe",
+          "off_hand:war_mace"
+        ],
+        "rarity_weights": {
+          "4": 4,
+          "5": 5,
+          "6": 1
+        },
+        "level": 65,
+        "amount": 1
+      },
+      "duration": 36,
+      "icon_prompt": "Centered fantasy crafting emblem showing master blacksmithing – sword, neutral gray background",
+      "unlocks": {
+        "min_level": 35
+      }
+    },
+    "craft_1_0": {
+      "id": "craft_1_0",
+      "name": "Apprentice Blacksmithing – Helmet",
+      "description": "Apprentice Blacksmithing – Helmet: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "blacksmith",
+      "category": "blacksmithing",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "components": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:wood_shield",
+          "off_hand:rune_shield",
+          "head:steel_helm",
+          "head:rune_helm",
+          "head:dragon_helm",
+          "body_armor:chain_tunic",
+          "body_armor:scale_jerkin",
+          "body_armor:plate_cuirass",
+          "body_armor:mithril_cuirass",
+          "arm_guards:bronze_bracer",
+          "arm_guards:rune_bracer",
+          "arm_guards:leather_bracer",
+          "leg_guards:iron_greaves",
+          "leg_guards:silk_leggings",
+          "leg_guards:mithril_greaves"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered fantasy crafting emblem showing apprentice blacksmithing – helmet, neutral gray background",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_1_1": {
+      "id": "craft_1_1",
+      "name": "Journeyman Blacksmithing – Helmet",
+      "description": "Journeyman Blacksmithing – Helmet: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "blacksmith",
+      "category": "blacksmithing",
+      "cost": {
+        "training": 13,
+        "promotion": 0,
+        "materials": {
+          "components": 6,
+          "leather": 3
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:wood_shield",
+          "off_hand:rune_shield",
+          "head:steel_helm",
+          "head:rune_helm",
+          "head:dragon_helm",
+          "body_armor:chain_tunic",
+          "body_armor:scale_jerkin",
+          "body_armor:plate_cuirass",
+          "body_armor:mithril_cuirass",
+          "arm_guards:bronze_bracer",
+          "arm_guards:rune_bracer",
+          "arm_guards:leather_bracer",
+          "leg_guards:iron_greaves",
+          "leg_guards:silk_leggings",
+          "leg_guards:mithril_greaves"
+        ],
+        "rarity_weights": {
+          "2": 5,
+          "3": 5
+        },
+        "level": 16,
+        "amount": 1
+      },
+      "duration": 12,
+      "icon_prompt": "Centered fantasy crafting emblem showing journeyman blacksmithing – helmet, neutral gray background",
+      "unlocks": {
+        "min_level": 8
+      }
+    },
+    "craft_1_2": {
+      "id": "craft_1_2",
+      "name": "Adept Blacksmithing – Helmet",
+      "description": "Adept Blacksmithing – Helmet: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "blacksmith",
+      "category": "blacksmithing",
+      "cost": {
+        "training": 18,
+        "promotion": 0,
+        "materials": {
+          "components": 8,
+          "alloy": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:wood_shield",
+          "off_hand:rune_shield",
+          "head:steel_helm",
+          "head:rune_helm",
+          "head:dragon_helm",
+          "body_armor:chain_tunic",
+          "body_armor:scale_jerkin",
+          "body_armor:plate_cuirass",
+          "body_armor:mithril_cuirass",
+          "arm_guards:bronze_bracer",
+          "arm_guards:rune_bracer",
+          "arm_guards:leather_bracer",
+          "leg_guards:iron_greaves",
+          "leg_guards:silk_leggings",
+          "leg_guards:mithril_greaves"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 5,
+          "5": 1
+        },
+        "level": 35,
+        "amount": 1
+      },
+      "duration": 24,
+      "icon_prompt": "Centered fantasy crafting emblem showing adept blacksmithing – helmet, neutral gray background",
+      "unlocks": {
+        "min_level": 18
+      }
+    },
+    "craft_1_3": {
+      "id": "craft_1_3",
+      "name": "Master Blacksmithing – Helmet",
+      "description": "Master Blacksmithing – Helmet: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "blacksmith",
+      "category": "blacksmithing",
+      "cost": {
+        "training": 23,
+        "promotion": 0,
+        "materials": {
+          "components": 10,
+          "dragon_scales": 5
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:wood_shield",
+          "off_hand:rune_shield",
+          "head:steel_helm",
+          "head:rune_helm",
+          "head:dragon_helm",
+          "body_armor:chain_tunic",
+          "body_armor:scale_jerkin",
+          "body_armor:plate_cuirass",
+          "body_armor:mithril_cuirass",
+          "arm_guards:bronze_bracer",
+          "arm_guards:rune_bracer",
+          "arm_guards:leather_bracer",
+          "leg_guards:iron_greaves",
+          "leg_guards:silk_leggings",
+          "leg_guards:mithril_greaves"
+        ],
+        "rarity_weights": {
+          "4": 4,
+          "5": 5,
+          "6": 1
+        },
+        "level": 65,
+        "amount": 1
+      },
+      "duration": 36,
+      "icon_prompt": "Centered fantasy crafting emblem showing master blacksmithing – helmet, neutral gray background",
+      "unlocks": {
+        "min_level": 35
+      }
+    },
+    "craft_2_0": {
+      "id": "craft_2_0",
+      "name": "Apprentice Tailoring – Robe",
+      "description": "Apprentice Tailoring – Robe: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "weaver",
+      "category": "tailoring",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "enchanted_cloth": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "head:shadow_hood",
+          "head:silk_hood",
+          "head:forest_hood",
+          "body_armor:arcane_robe",
+          "body_armor:grove_robe",
+          "body_armor:ember_robe",
+          "gloves:leather_gloves",
+          "gloves:woven_gloves",
+          "gloves:scale_gloves",
+          "cloak:wayfarer_cloak",
+          "cloak:shadow_cloak",
+          "cloak:woodland_cloak",
+          "cloak:star_cloak"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered fantasy crafting emblem showing apprentice tailoring – robe, neutral gray background",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_2_1": {
+      "id": "craft_2_1",
+      "name": "Journeyman Tailoring – Robe",
+      "description": "Journeyman Tailoring – Robe: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "weaver",
+      "category": "tailoring",
+      "cost": {
+        "training": 13,
+        "promotion": 0,
+        "materials": {
+          "enchanted_cloth": 6,
+          "rare_herbs": 3
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "head:shadow_hood",
+          "head:silk_hood",
+          "head:forest_hood",
+          "body_armor:arcane_robe",
+          "body_armor:grove_robe",
+          "body_armor:ember_robe",
+          "gloves:leather_gloves",
+          "gloves:woven_gloves",
+          "gloves:scale_gloves",
+          "cloak:wayfarer_cloak",
+          "cloak:shadow_cloak",
+          "cloak:woodland_cloak",
+          "cloak:star_cloak"
+        ],
+        "rarity_weights": {
+          "2": 5,
+          "3": 5
+        },
+        "level": 16,
+        "amount": 1
+      },
+      "duration": 12,
+      "icon_prompt": "Centered fantasy crafting emblem showing journeyman tailoring – robe, neutral gray background",
+      "unlocks": {
+        "min_level": 8
+      }
+    },
+    "craft_2_2": {
+      "id": "craft_2_2",
+      "name": "Adept Tailoring – Robe",
+      "description": "Adept Tailoring – Robe: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "weaver",
+      "category": "tailoring",
+      "cost": {
+        "training": 18,
+        "promotion": 0,
+        "materials": {
+          "enchanted_cloth": 8,
+          "cores": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "head:shadow_hood",
+          "head:silk_hood",
+          "head:forest_hood",
+          "body_armor:arcane_robe",
+          "body_armor:grove_robe",
+          "body_armor:ember_robe",
+          "gloves:leather_gloves",
+          "gloves:woven_gloves",
+          "gloves:scale_gloves",
+          "cloak:wayfarer_cloak",
+          "cloak:shadow_cloak",
+          "cloak:woodland_cloak",
+          "cloak:star_cloak"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 5,
+          "5": 1
+        },
+        "level": 35,
+        "amount": 1
+      },
+      "duration": 24,
+      "icon_prompt": "Centered fantasy crafting emblem showing adept tailoring – robe, neutral gray background",
+      "unlocks": {
+        "min_level": 18
+      }
+    },
+    "craft_2_3": {
+      "id": "craft_2_3",
+      "name": "Master Tailoring – Robe",
+      "description": "Master Tailoring – Robe: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "weaver",
+      "category": "tailoring",
+      "cost": {
+        "training": 23,
+        "promotion": 0,
+        "materials": {
+          "enchanted_cloth": 10,
+          "mana_crystals": 5
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "head:shadow_hood",
+          "head:silk_hood",
+          "head:forest_hood",
+          "body_armor:arcane_robe",
+          "body_armor:grove_robe",
+          "body_armor:ember_robe",
+          "gloves:leather_gloves",
+          "gloves:woven_gloves",
+          "gloves:scale_gloves",
+          "cloak:wayfarer_cloak",
+          "cloak:shadow_cloak",
+          "cloak:woodland_cloak",
+          "cloak:star_cloak"
+        ],
+        "rarity_weights": {
+          "4": 4,
+          "5": 5,
+          "6": 1
+        },
+        "level": 65,
+        "amount": 1
+      },
+      "duration": 36,
+      "icon_prompt": "Centered fantasy crafting emblem showing master tailoring – robe, neutral gray background",
+      "unlocks": {
+        "min_level": 35
+      }
+    },
+    "craft_3_0": {
+      "id": "craft_3_0",
+      "name": "Apprentice Leatherworking – Light Armor",
+      "description": "Apprentice Leatherworking – Light Armor: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "weaver",
+      "category": "leatherworking",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "leather": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "body_armor:leather_jerkin",
+          "body_armor:silk_vest",
+          "arm_guards:bronze_bracer",
+          "arm_guards:rune_bracer",
+          "arm_guards:leather_bracer",
+          "gloves:leather_gloves",
+          "gloves:woven_gloves",
+          "gloves:scale_gloves",
+          "footwear:travel_boots",
+          "footwear:rune_boots",
+          "footwear:forest_boots"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered fantasy crafting emblem showing apprentice leatherworking – light armor, neutral gray background",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_3_1": {
+      "id": "craft_3_1",
+      "name": "Journeyman Leatherworking – Light Armor",
+      "description": "Journeyman Leatherworking – Light Armor: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "weaver",
+      "category": "leatherworking",
+      "cost": {
+        "training": 13,
+        "promotion": 0,
+        "materials": {
+          "leather": 6,
+          "components": 3
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "body_armor:leather_jerkin",
+          "body_armor:silk_vest",
+          "arm_guards:bronze_bracer",
+          "arm_guards:rune_bracer",
+          "arm_guards:leather_bracer",
+          "gloves:leather_gloves",
+          "gloves:woven_gloves",
+          "gloves:scale_gloves",
+          "footwear:travel_boots",
+          "footwear:rune_boots",
+          "footwear:forest_boots"
+        ],
+        "rarity_weights": {
+          "2": 5,
+          "3": 5
+        },
+        "level": 16,
+        "amount": 1
+      },
+      "duration": 12,
+      "icon_prompt": "Centered fantasy crafting emblem showing journeyman leatherworking – light armor, neutral gray background",
+      "unlocks": {
+        "min_level": 8
+      }
+    },
+    "craft_3_2": {
+      "id": "craft_3_2",
+      "name": "Adept Leatherworking – Light Armor",
+      "description": "Adept Leatherworking – Light Armor: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "weaver",
+      "category": "leatherworking",
+      "cost": {
+        "training": 18,
+        "promotion": 0,
+        "materials": {
+          "leather": 8,
+          "silver_ore": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "body_armor:leather_jerkin",
+          "body_armor:silk_vest",
+          "arm_guards:bronze_bracer",
+          "arm_guards:rune_bracer",
+          "arm_guards:leather_bracer",
+          "gloves:leather_gloves",
+          "gloves:woven_gloves",
+          "gloves:scale_gloves",
+          "footwear:travel_boots",
+          "footwear:rune_boots",
+          "footwear:forest_boots"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 5,
+          "5": 1
+        },
+        "level": 35,
+        "amount": 1
+      },
+      "duration": 24,
+      "icon_prompt": "Centered fantasy crafting emblem showing adept leatherworking – light armor, neutral gray background",
+      "unlocks": {
+        "min_level": 18
+      }
+    },
+    "craft_3_3": {
+      "id": "craft_3_3",
+      "name": "Master Leatherworking – Light Armor",
+      "description": "Master Leatherworking – Light Armor: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "weaver",
+      "category": "leatherworking",
+      "cost": {
+        "training": 23,
+        "promotion": 0,
+        "materials": {
+          "leather": 10,
+          "dragon_scales": 5
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "body_armor:leather_jerkin",
+          "body_armor:silk_vest",
+          "arm_guards:bronze_bracer",
+          "arm_guards:rune_bracer",
+          "arm_guards:leather_bracer",
+          "gloves:leather_gloves",
+          "gloves:woven_gloves",
+          "gloves:scale_gloves",
+          "footwear:travel_boots",
+          "footwear:rune_boots",
+          "footwear:forest_boots"
+        ],
+        "rarity_weights": {
+          "4": 4,
+          "5": 5,
+          "6": 1
+        },
+        "level": 65,
+        "amount": 1
+      },
+      "duration": 36,
+      "icon_prompt": "Centered fantasy crafting emblem showing master leatherworking – light armor, neutral gray background",
+      "unlocks": {
+        "min_level": 35
+      }
+    },
+    "craft_4_0": {
+      "id": "craft_4_0",
+      "name": "Apprentice Woodworking – Bow",
+      "description": "Apprentice Woodworking – Bow: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "woodshop",
+      "category": "woodworking",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "ancient_timber": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:guard_spear",
+          "main_hand:thorn_halberd",
+          "main_hand:woodland_bow",
+          "main_hand:moon_bow",
+          "main_hand:oak_crossbow",
+          "main_hand:crystal_staff",
+          "main_hand:root_staff",
+          "main_hand:silver_wand",
+          "main_hand:ember_wand",
+          "off_hand:silver_wand"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered fantasy crafting emblem showing apprentice woodworking – bow, neutral gray background",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_4_1": {
+      "id": "craft_4_1",
+      "name": "Journeyman Woodworking – Bow",
+      "description": "Journeyman Woodworking – Bow: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "woodshop",
+      "category": "woodworking",
+      "cost": {
+        "training": 13,
+        "promotion": 0,
+        "materials": {
+          "ancient_timber": 6,
+          "leather": 3
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:guard_spear",
+          "main_hand:thorn_halberd",
+          "main_hand:woodland_bow",
+          "main_hand:moon_bow",
+          "main_hand:oak_crossbow",
+          "main_hand:crystal_staff",
+          "main_hand:root_staff",
+          "main_hand:silver_wand",
+          "main_hand:ember_wand",
+          "off_hand:silver_wand"
+        ],
+        "rarity_weights": {
+          "2": 5,
+          "3": 5
+        },
+        "level": 16,
+        "amount": 1
+      },
+      "duration": 12,
+      "icon_prompt": "Centered fantasy crafting emblem showing journeyman woodworking – bow, neutral gray background",
+      "unlocks": {
+        "min_level": 8
+      }
+    },
+    "craft_4_2": {
+      "id": "craft_4_2",
+      "name": "Adept Woodworking – Bow",
+      "description": "Adept Woodworking – Bow: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "woodshop",
+      "category": "woodworking",
+      "cost": {
+        "training": 18,
+        "promotion": 0,
+        "materials": {
+          "ancient_timber": 8,
+          "silver_ore": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:guard_spear",
+          "main_hand:thorn_halberd",
+          "main_hand:woodland_bow",
+          "main_hand:moon_bow",
+          "main_hand:oak_crossbow",
+          "main_hand:crystal_staff",
+          "main_hand:root_staff",
+          "main_hand:silver_wand",
+          "main_hand:ember_wand",
+          "off_hand:silver_wand"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 5,
+          "5": 1
+        },
+        "level": 35,
+        "amount": 1
+      },
+      "duration": 24,
+      "icon_prompt": "Centered fantasy crafting emblem showing adept woodworking – bow, neutral gray background",
+      "unlocks": {
+        "min_level": 18
+      }
+    },
+    "craft_4_3": {
+      "id": "craft_4_3",
+      "name": "Master Woodworking – Bow",
+      "description": "Master Woodworking – Bow: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "woodshop",
+      "category": "woodworking",
+      "cost": {
+        "training": 23,
+        "promotion": 0,
+        "materials": {
+          "ancient_timber": 10,
+          "alloy": 5
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:guard_spear",
+          "main_hand:thorn_halberd",
+          "main_hand:woodland_bow",
+          "main_hand:moon_bow",
+          "main_hand:oak_crossbow",
+          "main_hand:crystal_staff",
+          "main_hand:root_staff",
+          "main_hand:silver_wand",
+          "main_hand:ember_wand",
+          "off_hand:silver_wand"
+        ],
+        "rarity_weights": {
+          "4": 4,
+          "5": 5,
+          "6": 1
+        },
+        "level": 65,
+        "amount": 1
+      },
+      "duration": 36,
+      "icon_prompt": "Centered fantasy crafting emblem showing master woodworking – bow, neutral gray background",
+      "unlocks": {
+        "min_level": 35
+      }
+    },
+    "craft_5_0": {
+      "id": "craft_5_0",
+      "name": "Apprentice Jewelcrafting – Ring",
+      "description": "Apprentice Jewelcrafting – Ring: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "jeweler",
+      "category": "jewelcrafting",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "precious_gems": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:crystal_focus",
+          "off_hand:amber_focus",
+          "off_hand:ancient_relic",
+          "ring_left:silver_ring",
+          "ring_left:ruby_ring",
+          "ring_left:moonstone_ring",
+          "ring_right:silver_ring",
+          "ring_right:emerald_ring",
+          "ring_right:obsidian_ring",
+          "amulet:laurel_pendant",
+          "amulet:moon_talisman",
+          "amulet:sun_medallion",
+          "amulet:crystal_relic"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered fantasy crafting emblem showing apprentice jewelcrafting – ring, neutral gray background",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_5_1": {
+      "id": "craft_5_1",
+      "name": "Journeyman Jewelcrafting – Ring",
+      "description": "Journeyman Jewelcrafting – Ring: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "jeweler",
+      "category": "jewelcrafting",
+      "cost": {
+        "training": 13,
+        "promotion": 0,
+        "materials": {
+          "precious_gems": 6,
+          "silver_ore": 3
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:crystal_focus",
+          "off_hand:amber_focus",
+          "off_hand:ancient_relic",
+          "ring_left:silver_ring",
+          "ring_left:ruby_ring",
+          "ring_left:moonstone_ring",
+          "ring_right:silver_ring",
+          "ring_right:emerald_ring",
+          "ring_right:obsidian_ring",
+          "amulet:laurel_pendant",
+          "amulet:moon_talisman",
+          "amulet:sun_medallion",
+          "amulet:crystal_relic"
+        ],
+        "rarity_weights": {
+          "2": 5,
+          "3": 5
+        },
+        "level": 16,
+        "amount": 1
+      },
+      "duration": 12,
+      "icon_prompt": "Centered fantasy crafting emblem showing journeyman jewelcrafting – ring, neutral gray background",
+      "unlocks": {
+        "min_level": 8
+      }
+    },
+    "craft_5_2": {
+      "id": "craft_5_2",
+      "name": "Adept Jewelcrafting – Ring",
+      "description": "Adept Jewelcrafting – Ring: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "jeweler",
+      "category": "jewelcrafting",
+      "cost": {
+        "training": 18,
+        "promotion": 0,
+        "materials": {
+          "precious_gems": 8,
+          "cores": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:crystal_focus",
+          "off_hand:amber_focus",
+          "off_hand:ancient_relic",
+          "ring_left:silver_ring",
+          "ring_left:ruby_ring",
+          "ring_left:moonstone_ring",
+          "ring_right:silver_ring",
+          "ring_right:emerald_ring",
+          "ring_right:obsidian_ring",
+          "amulet:laurel_pendant",
+          "amulet:moon_talisman",
+          "amulet:sun_medallion",
+          "amulet:crystal_relic"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 5,
+          "5": 1
+        },
+        "level": 35,
+        "amount": 1
+      },
+      "duration": 24,
+      "icon_prompt": "Centered fantasy crafting emblem showing adept jewelcrafting – ring, neutral gray background",
+      "unlocks": {
+        "min_level": 18
+      }
+    },
+    "craft_5_3": {
+      "id": "craft_5_3",
+      "name": "Master Jewelcrafting – Ring",
+      "description": "Master Jewelcrafting – Ring: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "jeweler",
+      "category": "jewelcrafting",
+      "cost": {
+        "training": 23,
+        "promotion": 0,
+        "materials": {
+          "precious_gems": 10,
+          "mana_crystals": 5
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:crystal_focus",
+          "off_hand:amber_focus",
+          "off_hand:ancient_relic",
+          "ring_left:silver_ring",
+          "ring_left:ruby_ring",
+          "ring_left:moonstone_ring",
+          "ring_right:silver_ring",
+          "ring_right:emerald_ring",
+          "ring_right:obsidian_ring",
+          "amulet:laurel_pendant",
+          "amulet:moon_talisman",
+          "amulet:sun_medallion",
+          "amulet:crystal_relic"
+        ],
+        "rarity_weights": {
+          "4": 4,
+          "5": 5,
+          "6": 1
+        },
+        "level": 65,
+        "amount": 1
+      },
+      "duration": 36,
+      "icon_prompt": "Centered fantasy crafting emblem showing master jewelcrafting – ring, neutral gray background",
+      "unlocks": {
+        "min_level": 35
+      }
+    },
+    "craft_6_0": {
+      "id": "craft_6_0",
+      "name": "Apprentice Runecrafting – Grimoire",
+      "description": "Apprentice Runecrafting – Grimoire: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "enchanter",
+      "category": "runecrafting",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "ancient_timber": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:crystal_focus",
+          "off_hand:amber_focus",
+          "off_hand:wild_totem",
+          "off_hand:arcane_grimoire",
+          "off_hand:ancient_relic",
+          "amulet:grove_totem",
+          "amulet:crystal_relic"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered fantasy crafting emblem showing apprentice runecrafting – grimoire, neutral gray background",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_6_1": {
+      "id": "craft_6_1",
+      "name": "Journeyman Runecrafting – Grimoire",
+      "description": "Journeyman Runecrafting – Grimoire: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "enchanter",
+      "category": "runecrafting",
+      "cost": {
+        "training": 13,
+        "promotion": 0,
+        "materials": {
+          "ancient_timber": 6,
+          "cores": 3
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:crystal_focus",
+          "off_hand:amber_focus",
+          "off_hand:wild_totem",
+          "off_hand:arcane_grimoire",
+          "off_hand:ancient_relic",
+          "amulet:grove_totem",
+          "amulet:crystal_relic"
+        ],
+        "rarity_weights": {
+          "2": 5,
+          "3": 5
+        },
+        "level": 16,
+        "amount": 1
+      },
+      "duration": 12,
+      "icon_prompt": "Centered fantasy crafting emblem showing journeyman runecrafting – grimoire, neutral gray background",
+      "unlocks": {
+        "min_level": 8
+      }
+    },
+    "craft_6_2": {
+      "id": "craft_6_2",
+      "name": "Adept Runecrafting – Grimoire",
+      "description": "Adept Runecrafting – Grimoire: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "enchanter",
+      "category": "runecrafting",
+      "cost": {
+        "training": 18,
+        "promotion": 0,
+        "materials": {
+          "ancient_timber": 8,
+          "mana_crystals": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:crystal_focus",
+          "off_hand:amber_focus",
+          "off_hand:wild_totem",
+          "off_hand:arcane_grimoire",
+          "off_hand:ancient_relic",
+          "amulet:grove_totem",
+          "amulet:crystal_relic"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 5,
+          "5": 1
+        },
+        "level": 35,
+        "amount": 1
+      },
+      "duration": 24,
+      "icon_prompt": "Centered fantasy crafting emblem showing adept runecrafting – grimoire, neutral gray background",
+      "unlocks": {
+        "min_level": 18
+      }
+    },
+    "craft_6_3": {
+      "id": "craft_6_3",
+      "name": "Master Runecrafting – Grimoire",
+      "description": "Master Runecrafting – Grimoire: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "enchanter",
+      "category": "runecrafting",
+      "cost": {
+        "training": 23,
+        "promotion": 0,
+        "materials": {
+          "ancient_timber": 10,
+          "elemental_essence": 5
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:crystal_focus",
+          "off_hand:amber_focus",
+          "off_hand:wild_totem",
+          "off_hand:arcane_grimoire",
+          "off_hand:ancient_relic",
+          "amulet:grove_totem",
+          "amulet:crystal_relic"
+        ],
+        "rarity_weights": {
+          "4": 4,
+          "5": 5,
+          "6": 1
+        },
+        "level": 65,
+        "amount": 1
+      },
+      "duration": 36,
+      "icon_prompt": "Centered fantasy crafting emblem showing master runecrafting – grimoire, neutral gray background",
+      "unlocks": {
+        "min_level": 35
+      }
+    },
+    "forge_steel_sword": {
+      "id": "forge_steel_sword",
+      "name": "Forge Steel Sword",
+      "description": "Forge Steel Sword: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "blacksmith",
+      "category": "blacksmithing",
+      "cost": {
+        "training": 10,
+        "promotion": 0,
+        "materials": {
+          "components": 7,
+          "leather": 2
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:steel_sword"
+        ],
+        "rarity_weights": {
+          "1": 1
+        },
+        "level": 5,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered fantasy crafting emblem showing forge steel sword, neutral gray background"
+    },
+    "weave_apprentice_cloak": {
+      "id": "weave_apprentice_cloak",
+      "name": "Weave Apprentice Cloak",
+      "description": "Weave Apprentice Cloak: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "weaver",
+      "category": "tailoring",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "enchanted_cloth": 5
+        }
+      },
+      "result": {
+        "kind": "catalog",
+        "item_id": "catalog_cloak_wayfarer_cloak",
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered fantasy crafting emblem showing weave apprentice cloak, neutral gray background"
+    },
+    "craft_ruby_shard": {
+      "id": "craft_ruby_shard",
+      "name": "Craft Ruby Shard",
+      "description": "Craft Ruby Shard: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "jeweler",
+      "category": "jewelcrafting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "precious_gems": 2,
+          "silver_ore": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "ruby_shard",
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered fantasy crafting emblem showing craft ruby shard, neutral gray background"
+    },
+    "craft_sapphire_shard": {
+      "id": "craft_sapphire_shard",
+      "name": "Craft Sapphire Shard",
+      "description": "Craft Sapphire Shard: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "jeweler",
+      "category": "jewelcrafting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "precious_gems": 2,
+          "silver_ore": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "sapphire_shard",
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered fantasy crafting emblem showing craft sapphire shard, neutral gray background"
+    },
+    "craft_emerald_shard": {
+      "id": "craft_emerald_shard",
+      "name": "Craft Emerald Shard",
+      "description": "Craft Emerald Shard: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "jeweler",
+      "category": "jewelcrafting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "precious_gems": 2,
+          "silver_ore": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "emerald_shard",
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered fantasy crafting emblem showing craft emerald shard, neutral gray background"
+    },
+    "craft_garnet_shard": {
+      "id": "craft_garnet_shard",
+      "name": "Craft Garnet Shard",
+      "description": "Craft Garnet Shard: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "jeweler",
+      "category": "jewelcrafting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "precious_gems": 2,
+          "silver_ore": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "garnet_shard",
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered fantasy crafting emblem showing craft garnet shard, neutral gray background"
+    },
+    "craft_moonstone_gem": {
+      "id": "craft_moonstone_gem",
+      "name": "Craft Moonstone Gem",
+      "description": "Craft Moonstone Gem: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "jeweler",
+      "category": "jewelcrafting",
+      "cost": {
+        "training": 9,
+        "promotion": 0,
+        "materials": {
+          "precious_gems": 2,
+          "silver_ore": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "moonstone_gem",
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered fantasy crafting emblem showing craft moonstone gem, neutral gray background"
+    },
+    "craft_ward_rune": {
+      "id": "craft_ward_rune",
+      "name": "Craft Ward Rune",
+      "description": "Craft Ward Rune: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "enchanter",
+      "category": "runecrafting",
+      "cost": {
+        "training": 9,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "alloy": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "ward_rune",
+        "amount": 1
+      },
+      "duration": 8,
+      "icon_prompt": "Centered fantasy crafting emblem showing craft ward rune, neutral gray background"
+    },
+    "craft_focus_rune": {
+      "id": "craft_focus_rune",
+      "name": "Craft Focus Rune",
+      "description": "Craft Focus Rune: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "enchanter",
+      "category": "runecrafting",
+      "cost": {
+        "training": 9,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "alloy": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "focus_rune",
+        "amount": 1
+      },
+      "duration": 8,
+      "icon_prompt": "Centered fantasy crafting emblem showing craft focus rune, neutral gray background"
+    },
+    "craft_swift_rune": {
+      "id": "craft_swift_rune",
+      "name": "Craft Swift Rune",
+      "description": "Craft Swift Rune: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "enchanter",
+      "category": "runecrafting",
+      "cost": {
+        "training": 9,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "alloy": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "swift_rune",
+        "amount": 1
+      },
+      "duration": 8,
+      "icon_prompt": "Centered fantasy crafting emblem showing craft swift rune, neutral gray background"
+    },
+    "craft_resolute_rune": {
+      "id": "craft_resolute_rune",
+      "name": "Craft Resolute Rune",
+      "description": "Craft Resolute Rune: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "enchanter",
+      "category": "runecrafting",
+      "cost": {
+        "training": 12,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "alloy": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "resolute_rune",
+        "amount": 1
+      },
+      "duration": 8,
+      "icon_prompt": "Centered fantasy crafting emblem showing craft resolute rune, neutral gray background"
+    },
+    "craft_mana_rune": {
+      "id": "craft_mana_rune",
+      "name": "Craft Mana Rune",
+      "description": "Craft Mana Rune: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "enchanter",
+      "category": "runecrafting",
+      "cost": {
+        "training": 12,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "alloy": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "mana_rune",
+        "amount": 1
+      },
+      "duration": 8,
+      "icon_prompt": "Centered fantasy crafting emblem showing craft mana rune, neutral gray background"
+    },
+    "craft_vital_essence": {
+      "id": "craft_vital_essence",
+      "name": "Craft Vital Essence",
+      "description": "Craft Vital Essence: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "alchemist",
+      "category": "alchemy",
+      "cost": {
+        "training": 12,
+        "promotion": 0,
+        "materials": {
+          "elemental_essence": 2,
+          "rare_herbs": 2
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "vital_essence",
+        "amount": 1
+      },
+      "duration": 16,
+      "icon_prompt": "Centered fantasy crafting emblem showing craft vital essence, neutral gray background"
+    },
+    "craft_ember_essence": {
+      "id": "craft_ember_essence",
+      "name": "Craft Ember Essence",
+      "description": "Craft Ember Essence: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "alchemist",
+      "category": "alchemy",
+      "cost": {
+        "training": 12,
+        "promotion": 0,
+        "materials": {
+          "elemental_essence": 2,
+          "rare_herbs": 2
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "ember_essence",
+        "amount": 1
+      },
+      "duration": 16,
+      "icon_prompt": "Centered fantasy crafting emblem showing craft ember essence, neutral gray background"
+    },
+    "craft_frost_essence": {
+      "id": "craft_frost_essence",
+      "name": "Craft Frost Essence",
+      "description": "Craft Frost Essence: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "alchemist",
+      "category": "alchemy",
+      "cost": {
+        "training": 15,
+        "promotion": 0,
+        "materials": {
+          "elemental_essence": 2,
+          "rare_herbs": 2
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "frost_essence",
+        "amount": 1
+      },
+      "duration": 16,
+      "icon_prompt": "Centered fantasy crafting emblem showing craft frost essence, neutral gray background"
+    },
+    "craft_arcane_essence": {
+      "id": "craft_arcane_essence",
+      "name": "Craft Arcane Essence",
+      "description": "Craft Arcane Essence: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "alchemist",
+      "category": "alchemy",
+      "cost": {
+        "training": 15,
+        "promotion": 0,
+        "materials": {
+          "elemental_essence": 2,
+          "rare_herbs": 2
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "arcane_essence",
+        "amount": 1
+      },
+      "duration": 16,
+      "icon_prompt": "Centered fantasy crafting emblem showing craft arcane essence, neutral gray background"
+    },
+    "inscribe_flame_inscription": {
+      "id": "inscribe_flame_inscription",
+      "name": "Flame Inscription",
+      "description": "Flame Inscription: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "mana_crystals": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "flame_inscription",
+        "amount": 1
+      },
+      "duration": 4,
+      "icon_prompt": "Centered fantasy crafting emblem showing flame inscription, neutral gray background"
+    },
+    "inscribe_frost_inscription": {
+      "id": "inscribe_frost_inscription",
+      "name": "Frost Inscription",
+      "description": "Frost Inscription: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "mana_crystals": 1,
+          "elemental_essence": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "frost_inscription",
+        "amount": 1
+      },
+      "duration": 5,
+      "icon_prompt": "Centered fantasy crafting emblem showing frost inscription, neutral gray background"
+    },
+    "inscribe_precision_inscription": {
+      "id": "inscribe_precision_inscription",
+      "name": "Precision Inscription",
+      "description": "Precision Inscription: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "mana_crystals": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "precision_inscription",
+        "amount": 1
+      },
+      "duration": 6,
+      "icon_prompt": "Centered fantasy crafting emblem showing precision inscription, neutral gray background"
+    },
+    "inscribe_blood_inscription": {
+      "id": "inscribe_blood_inscription",
+      "name": "Blood Inscription",
+      "description": "Blood Inscription: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "mana_crystals": 1,
+          "elemental_essence": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "blood_inscription",
+        "amount": 1
+      },
+      "duration": 7,
+      "icon_prompt": "Centered fantasy crafting emblem showing blood inscription, neutral gray background"
+    },
+    "inscribe_divine_inscription": {
+      "id": "inscribe_divine_inscription",
+      "name": "Divine Inscription",
+      "description": "Divine Inscription: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "mana_crystals": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "divine_inscription",
+        "amount": 1
+      },
+      "duration": 8,
+      "icon_prompt": "Centered fantasy crafting emblem showing divine inscription, neutral gray background"
+    },
+    "inscribe_ward_inscription": {
+      "id": "inscribe_ward_inscription",
+      "name": "Ward Inscription",
+      "description": "Ward Inscription: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "mana_crystals": 1,
+          "elemental_essence": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "ward_inscription",
+        "amount": 1
+      },
+      "duration": 9,
+      "icon_prompt": "Centered fantasy crafting emblem showing ward inscription, neutral gray background"
+    },
+    "inscribe_shadow_inscription": {
+      "id": "inscribe_shadow_inscription",
+      "name": "Shadow Inscription",
+      "description": "Shadow Inscription: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "mana_crystals": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "shadow_inscription",
+        "amount": 1
+      },
+      "duration": 10,
+      "icon_prompt": "Centered fantasy crafting emblem showing shadow inscription, neutral gray background"
+    },
+    "inscribe_elemental_inscription": {
+      "id": "inscribe_elemental_inscription",
+      "name": "Elemental Inscription",
+      "description": "Elemental Inscription: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "mana_crystals": 1,
+          "elemental_essence": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "elemental_inscription",
+        "amount": 1
+      },
+      "duration": 11,
+      "icon_prompt": "Centered fantasy crafting emblem showing elemental inscription, neutral gray background"
+    },
+    "inscribe_mana_inscription": {
+      "id": "inscribe_mana_inscription",
+      "name": "Mana Inscription",
+      "description": "Mana Inscription: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "mana_crystals": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "mana_inscription",
+        "amount": 1
+      },
+      "duration": 12,
+      "icon_prompt": "Centered fantasy crafting emblem showing mana inscription, neutral gray background"
+    },
+    "inscribe_vital_inscription": {
+      "id": "inscribe_vital_inscription",
+      "name": "Vital Inscription",
+      "description": "Vital Inscription: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "mana_crystals": 1,
+          "elemental_essence": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "vital_inscription",
+        "amount": 1
+      },
+      "duration": 13,
+      "icon_prompt": "Centered fantasy crafting emblem showing vital inscription, neutral gray background"
+    }
+  },
+  "socket_types": {
+    "gem": {
+      "id": "gem",
+      "name": "Gem Socket",
+      "description": "A modular slot for compatible gem socket components.",
+      "icon_prompt": "Centered emblem representing gem socket",
+      "removable": true,
+      "return_component": true,
+      "install_cost": {
+        "training": 1,
+        "promotion": 0,
+        "materials": {}
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      }
+    },
+    "rune": {
+      "id": "rune",
+      "name": "Rune Socket",
+      "description": "A modular slot for compatible rune socket components.",
+      "icon_prompt": "Centered emblem representing rune socket",
+      "removable": true,
+      "return_component": true,
+      "install_cost": {
+        "training": 1,
+        "promotion": 0,
+        "materials": {}
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      }
+    },
+    "essence": {
+      "id": "essence",
+      "name": "Essence Socket",
+      "description": "A modular slot for compatible essence socket components.",
+      "icon_prompt": "Centered emblem representing essence socket",
+      "removable": true,
+      "return_component": true,
+      "install_cost": {
+        "training": 1,
+        "promotion": 0,
+        "materials": {}
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      }
+    }
+  },
+  "components": {
+    "ruby_shard": {
+      "id": "ruby_shard",
+      "name": "Ruby Shard",
+      "description": "Ruby Shard grants a bounded item bonus while installed in a compatible socket.",
+      "type": "gem",
+      "material_id": "ruby_shard",
+      "rarity": 2,
+      "bonuses": {
+        "attack": 1.5
+      },
+      "icon_prompt": "Centered individual ruby shard fantasy gem, rune or component, neutral gray background"
+    },
+    "sapphire_shard": {
+      "id": "sapphire_shard",
+      "name": "Sapphire Shard",
+      "description": "Sapphire Shard grants a bounded item bonus while installed in a compatible socket.",
+      "type": "gem",
+      "material_id": "sapphire_shard",
+      "rarity": 2,
+      "bonuses": {
+        "accuracy": 0.008
+      },
+      "icon_prompt": "Centered individual sapphire shard fantasy gem, rune or component, neutral gray background"
+    },
+    "emerald_shard": {
+      "id": "emerald_shard",
+      "name": "Emerald Shard",
+      "description": "Emerald Shard grants a bounded item bonus while installed in a compatible socket.",
+      "type": "gem",
+      "material_id": "emerald_shard",
+      "rarity": 2,
+      "bonuses": {
+        "hp": 10
+      },
+      "icon_prompt": "Centered individual emerald shard fantasy gem, rune or component, neutral gray background"
+    },
+    "garnet_shard": {
+      "id": "garnet_shard",
+      "name": "Garnet Shard",
+      "description": "Garnet Shard grants a bounded item bonus while installed in a compatible socket.",
+      "type": "gem",
+      "material_id": "garnet_shard",
+      "rarity": 3,
+      "bonuses": {
+        "crit": 0.009
+      },
+      "icon_prompt": "Centered individual garnet shard fantasy gem, rune or component, neutral gray background"
+    },
+    "moonstone_gem": {
+      "id": "moonstone_gem",
+      "name": "Moonstone Gem",
+      "description": "Moonstone Gem grants a bounded item bonus while installed in a compatible socket.",
+      "type": "gem",
+      "material_id": "moonstone_gem",
+      "rarity": 3,
+      "bonuses": {
+        "evasion": 0.009
+      },
+      "icon_prompt": "Centered individual moonstone gem fantasy gem, rune or component, neutral gray background"
+    },
+    "ward_rune": {
+      "id": "ward_rune",
+      "name": "Ward Rune",
+      "description": "Ward Rune grants a bounded item bonus while installed in a compatible socket.",
+      "type": "rune",
+      "material_id": "ward_rune",
+      "rarity": 3,
+      "bonuses": {
+        "defense": 1.5
+      },
+      "icon_prompt": "Centered individual ward rune fantasy gem, rune or component, neutral gray background"
+    },
+    "focus_rune": {
+      "id": "focus_rune",
+      "name": "Focus Rune",
+      "description": "Focus Rune grants a bounded item bonus while installed in a compatible socket.",
+      "type": "rune",
+      "material_id": "focus_rune",
+      "rarity": 3,
+      "bonuses": {
+        "status_accuracy": 0.01
+      },
+      "icon_prompt": "Centered individual focus rune fantasy gem, rune or component, neutral gray background"
+    },
+    "swift_rune": {
+      "id": "swift_rune",
+      "name": "Swift Rune",
+      "description": "Swift Rune grants a bounded item bonus while installed in a compatible socket.",
+      "type": "rune",
+      "material_id": "swift_rune",
+      "rarity": 4,
+      "bonuses": {
+        "initiative": 1.5
+      },
+      "icon_prompt": "Centered individual swift rune fantasy gem, rune or component, neutral gray background"
+    },
+    "resolute_rune": {
+      "id": "resolute_rune",
+      "name": "Resolute Rune",
+      "description": "Resolute Rune grants a bounded item bonus while installed in a compatible socket.",
+      "type": "rune",
+      "material_id": "resolute_rune",
+      "rarity": 4,
+      "bonuses": {
+        "status_resistance": 0.012
+      },
+      "icon_prompt": "Centered individual resolute rune fantasy gem, rune or component, neutral gray background"
+    },
+    "mana_rune": {
+      "id": "mana_rune",
+      "name": "Mana Rune",
+      "description": "Mana Rune grants a bounded item bonus while installed in a compatible socket.",
+      "type": "rune",
+      "material_id": "mana_rune",
+      "rarity": 4,
+      "bonuses": {
+        "resource_max:mana": 1
+      },
+      "icon_prompt": "Centered individual mana rune fantasy gem, rune or component, neutral gray background",
+      "requirements": {
+        "classes": [
+          "necromancer",
+          "warlock",
+          "mage",
+          "sorcerer",
+          "druid",
+          "priest",
+          "summoner"
+        ]
+      }
+    },
+    "vital_essence": {
+      "id": "vital_essence",
+      "name": "Vital Essence",
+      "description": "Vital Essence grants a bounded item bonus while installed in a compatible socket.",
+      "type": "essence",
+      "material_id": "vital_essence",
+      "rarity": 5,
+      "bonuses": {
+        "hp": 14
+      },
+      "icon_prompt": "Centered individual vital essence fantasy gem, rune or component, neutral gray background",
+      "passive_effects": [
+        {
+          "op": "round_heal",
+          "power": 0.004
+        }
+      ]
+    },
+    "ember_essence": {
+      "id": "ember_essence",
+      "name": "Ember Essence",
+      "description": "Ember Essence grants a bounded item bonus while installed in a compatible socket.",
+      "type": "essence",
+      "material_id": "ember_essence",
+      "rarity": 5,
+      "bonuses": {},
+      "icon_prompt": "Centered individual ember essence fantasy gem, rune or component, neutral gray background",
+      "resistances": {
+        "fire": 0.03
+      }
+    },
+    "frost_essence": {
+      "id": "frost_essence",
+      "name": "Frost Essence",
+      "description": "Frost Essence grants a bounded item bonus while installed in a compatible socket.",
+      "type": "essence",
+      "material_id": "frost_essence",
+      "rarity": 5,
+      "bonuses": {},
+      "icon_prompt": "Centered individual frost essence fantasy gem, rune or component, neutral gray background",
+      "resistances": {
+        "frost": 0.03
+      }
+    },
+    "arcane_essence": {
+      "id": "arcane_essence",
+      "name": "Arcane Essence",
+      "description": "Arcane Essence grants a bounded item bonus while installed in a compatible socket.",
+      "type": "essence",
+      "material_id": "arcane_essence",
+      "rarity": 6,
+      "bonuses": {},
+      "icon_prompt": "Centered individual arcane essence fantasy gem, rune or component, neutral gray background",
+      "resistances": {
+        "arcane": 0.025
+      },
+      "passive_effects": [
+        {
+          "op": "passive_type",
+          "type": "arcane",
+          "power": 0.012
+        }
+      ]
+    }
+  },
+  "enchantments": {
+    "flaming_weapon": {
+      "id": "flaming_weapon",
+      "name": "Flaming Weapon",
+      "description": "Flaming Weapon enhances compatible equipment with a bounded additional effect.",
+      "rarity": 3,
+      "bonuses": {
+        "attack": 1
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "Centered individual emblem for flaming weapon, neutral gray backdrop",
+      "categories": [
+        "sword",
+        "greatsword",
+        "axe",
+        "greataxe",
+        "staff",
+        "wand"
+      ],
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "flame_inscription": 1,
+          "cores": 1
+        }
+      },
+      "passive_effects": [
+        {
+          "op": "passive_type",
+          "type": "fire",
+          "power": 0.015
+        }
+      ]
+    },
+    "frostbound": {
+      "id": "frostbound",
+      "name": "Frostbound",
+      "description": "Frostbound enhances compatible equipment with a bounded additional effect.",
+      "rarity": 3,
+      "bonuses": {},
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "Centered individual emblem for frostbound, neutral gray backdrop",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "frost_inscription": 1,
+          "cores": 1
+        }
+      },
+      "resistances": {
+        "frost": 0.025
+      }
+    },
+    "arcane_precision": {
+      "id": "arcane_precision",
+      "name": "Arcane Precision",
+      "description": "Arcane Precision enhances compatible equipment with a bounded additional effect.",
+      "rarity": 2,
+      "bonuses": {
+        "accuracy": 0.006
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "Centered individual emblem for arcane precision, neutral gray backdrop",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "precision_inscription": 1,
+          "silver_ore": 1
+        }
+      }
+    },
+    "vampiric_edge": {
+      "id": "vampiric_edge",
+      "name": "Vampiric Edge",
+      "description": "Vampiric Edge enhances compatible equipment with a bounded additional effect.",
+      "rarity": 4,
+      "bonuses": {},
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "Centered individual emblem for vampiric edge, neutral gray backdrop",
+      "categories": [
+        "sword",
+        "greatsword",
+        "dagger",
+        "axe",
+        "greataxe"
+      ],
+      "cost": {
+        "training": 12,
+        "promotion": 0,
+        "materials": {
+          "blood_inscription": 1,
+          "soul_fragments": 1
+        }
+      },
+      "passive_effects": [
+        {
+          "op": "round_heal",
+          "power": 0.004
+        }
+      ]
+    },
+    "divine_protection": {
+      "id": "divine_protection",
+      "name": "Divine Protection",
+      "description": "Divine Protection enhances compatible equipment with a bounded additional effect.",
+      "rarity": 4,
+      "bonuses": {
+        "defense": 1
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "Centered individual emblem for divine protection, neutral gray backdrop",
+      "cost": {
+        "training": 10,
+        "promotion": 0,
+        "materials": {
+          "divine_inscription": 1,
+          "elemental_essence": 1
+        }
+      },
+      "passive_effects": [
+        {
+          "op": "opening_shield",
+          "power": 0.015
+        }
+      ]
+    },
+    "runic_fortification": {
+      "id": "runic_fortification",
+      "name": "Runic Fortification",
+      "description": "Runic Fortification enhances compatible equipment with a bounded additional effect.",
+      "rarity": 3,
+      "bonuses": {
+        "hp": 8,
+        "defense": 1
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "Centered individual emblem for runic fortification, neutral gray backdrop",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "ward_inscription": 1,
+          "alloy": 1
+        }
+      }
+    },
+    "shadow_infusion": {
+      "id": "shadow_infusion",
+      "name": "Shadow Infusion",
+      "description": "Shadow Infusion enhances compatible equipment with a bounded additional effect.",
+      "rarity": 3,
+      "bonuses": {
+        "evasion": 0.006
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "Centered individual emblem for shadow infusion, neutral gray backdrop",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "shadow_inscription": 1,
+          "obsidian": 1
+        }
+      },
+      "passive_effects": [
+        {
+          "op": "passive_type",
+          "type": "shadow",
+          "power": 0.012
+        }
+      ]
+    },
+    "elemental_resistance": {
+      "id": "elemental_resistance",
+      "name": "Elemental Resistance",
+      "description": "Elemental Resistance enhances compatible equipment with a bounded additional effect.",
+      "rarity": 4,
+      "bonuses": {},
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "Centered individual emblem for elemental resistance, neutral gray backdrop",
+      "cost": {
+        "training": 12,
+        "promotion": 0,
+        "materials": {
+          "elemental_inscription": 1,
+          "elemental_essence": 1
+        }
+      },
+      "resistances": {
+        "fire": 0.015,
+        "frost": 0.015,
+        "lightning": 0.015
+      }
+    },
+    "mana_conduit": {
+      "id": "mana_conduit",
+      "name": "Mana Conduit",
+      "description": "Mana Conduit enhances compatible equipment with a bounded additional effect.",
+      "rarity": 5,
+      "bonuses": {
+        "resource_max:mana": 1
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "Centered individual emblem for mana conduit, neutral gray backdrop",
+      "categories": [
+        "staff",
+        "wand",
+        "focus",
+        "grimoire",
+        "robe"
+      ],
+      "cost": {
+        "training": 15,
+        "promotion": 0,
+        "materials": {
+          "mana_inscription": 1,
+          "mana_crystals": 1
+        }
+      },
+      "requirements": {
+        "classes": [
+          "mage",
+          "sorcerer",
+          "warlock",
+          "necromancer",
+          "druid",
+          "priest",
+          "summoner"
+        ]
+      }
+    },
+    "blessing_vitality": {
+      "id": "blessing_vitality",
+      "name": "Blessing of Vitality",
+      "description": "Blessing of Vitality enhances compatible equipment with a bounded additional effect.",
+      "rarity": 2,
+      "bonuses": {
+        "hp": 10
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "Centered individual emblem for blessing of vitality, neutral gray backdrop",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "vital_inscription": 1,
+          "rare_herbs": 1
+        }
+      }
+    }
+  },
+  "socket_rules": [
+    {
+      "min_rarity": 2,
+      "types": [
+        "gem"
+      ]
+    },
+    {
+      "min_rarity": 4,
+      "types": [
+        "gem",
+        "rune"
+      ]
+    },
+    {
+      "min_rarity": 6,
+      "types": [
+        "gem",
+        "rune",
+        "essence"
+      ]
+    },
+    {
+      "min_rarity": 3,
+      "categories": [
+        "ring",
+        "amulet"
+      ],
+      "types": [
+        "gem"
+      ]
+    },
+    {
+      "min_rarity": 5,
+      "categories": [
+        "ring",
+        "amulet"
+      ],
+      "types": [
+        "gem",
+        "gem"
+      ]
+    }
+  ],
+  "enchant_limit": 1,
+  "bonus_caps": {
+    "hp": 50,
+    "attack": 6,
+    "defense": 7,
+    "initiative": 4,
+    "crit": 0.04,
+    "accuracy": 0.04,
+    "status_accuracy": 0.04,
+    "status_resistance": 0.04,
+    "resource_max:mana": 2
+  },
+  "salvage": {
+    "sockets": "return",
+    "enchantments": "destroy",
+    "training_multiplier": 1,
+    "material_multiplier": 1,
+    "upgrade_bonus": 0.025,
+    "category_materials": {
+      "robe": {
+        "enchanted_cloth": 1
+      },
+      "light_armor": {
+        "leather": 1
+      },
+      "staff": {
+        "ancient_timber": 1
+      },
+      "ring": {
+        "precious_gems": 1
+      },
+      "focus": {
+        "mana_crystals": 1
+      },
+      "heavy_armor": {
+        "silver_ore": 1
+      }
+    }
+  },
+  "combat_materials": [
+    {
+      "min_rank": 1,
+      "rolls": 2,
+      "chance": 0.92,
+      "amount": [
+        1,
+        2
+      ],
+      "weights": {
+        "components": 5,
+        "leather": 4,
+        "rare_herbs": 4,
+        "ancient_timber": 3,
+        "silver_ore": 2,
+        "enchanted_cloth": 2,
+        "precious_gems": 1
+      }
+    },
+    {
+      "min_rank": 3,
+      "rolls": 3,
+      "chance": 0.94,
+      "amount": [
+        1,
+        3
+      ],
+      "weights": {
+        "components": 3,
+        "silver_ore": 4,
+        "alloy": 1,
+        "obsidian": 2,
+        "leather": 2,
+        "enchanted_cloth": 3,
+        "ancient_timber": 2,
+        "cores": 2,
+        "elemental_essence": 2,
+        "mana_crystals": 2,
+        "rare_herbs": 3,
+        "precious_gems": 2
+      }
+    },
+    {
+      "min_rank": 5,
+      "rolls": 4,
+      "chance": 1,
+      "amount": [
+        1,
+        4
+      ],
+      "weights": {
+        "alloy": 4,
+        "cores": 4,
+        "obsidian": 3,
+        "elemental_essence": 4,
+        "soul_fragments": 3,
+        "dragon_scales": 2,
+        "mana_crystals": 4,
+        "precious_gems": 3,
+        "enchanted_cloth": 2,
+        "silver_ore": 2,
+        "rare_herbs": 2
+      }
+    }
+  ]
+}

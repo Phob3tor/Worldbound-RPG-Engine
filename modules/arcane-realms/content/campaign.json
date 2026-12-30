@@ -1,0 +1,2553 @@
+[
+  {
+    "id": "broken_vanguard",
+    "name": "The Broken Vanguard",
+    "story": "The Eldervale guild has inherited the broken banner of the Aetherglass Vanguard, a company sworn to maintain the old Accord. One of its seven moonlike lenses has cracked. Contests between friendly sentinels will earn the guild passage from the borderland of Brackenreach.",
+    "color": "#7b96a1",
+    "background": "vanguard_ruins",
+    "missions": [
+      {
+        "id": "banner_reclaimed",
+        "name": "A Banner Reclaimed",
+        "story": "The ruined frontier keep shelters a pair of rival wayfarers. Prove the guild's readiness and earn permission to enter the old road.",
+        "rank": 1,
+        "level": 1,
+        "size": 2,
+        "reward": 8,
+        "background": "vanguard_ruins",
+        "difficulty": "normal",
+        "round_limit": 45,
+        "encounter": [
+          {
+            "name": "Mira Halewind",
+            "faction_id": "humans",
+            "archetype": "warrior",
+            "appearance": "adult human woman, sea-green cloak, simple bronze leaf clasp",
+            "level": 1,
+            "gender": "female"
+          },
+          {
+            "name": "Grembel Knotfoot",
+            "faction_id": "goblins",
+            "archetype": "rogue",
+            "appearance": "adult goblin with olive-green skin, pointed ears and a weathered travel satchel",
+            "level": 1,
+            "gender": "male"
+          }
+        ]
+      },
+      {
+        "id": "crossroads_oath",
+        "name": "Crossroads Oath",
+        "story": "At a guildhall festival, traveling sentries exchange the first fragments of an ancient treaty.",
+        "rank": 1,
+        "level": 3,
+        "size": 3,
+        "reward": 12,
+        "background": "guild_hall",
+        "difficulty": "normal",
+        "round_limit": 48,
+        "encounter": [
+          {
+            "name": "Elyra Solfen",
+            "faction_id": "high_elves",
+            "archetype": "mage",
+            "appearance": "silver-haired elf with pale-blue embroidered robes and angular ears",
+            "level": 3,
+            "gender": "female"
+          },
+          {
+            "name": "Dorin Flintbloom",
+            "faction_id": "dwarves",
+            "archetype": "warrior",
+            "appearance": "stocky dwarf, dark braided beard and hammered bronze shoulder armor",
+            "level": 3,
+            "gender": "male"
+          },
+          {
+            "name": "Nara Hushleaf",
+            "faction_id": "wood_elves",
+            "archetype": "ranger",
+            "appearance": "bronze-toned elf, leaf-green cloak and woven bark detail",
+            "level": 2,
+            "gender": "female"
+          }
+        ]
+      },
+      {
+        "id": "vanguard_oath",
+        "name": "The Vanguard's Oath",
+        "story": "The keeper of the Vanguard tests whether its new members can face danger without abandoning one another.",
+        "rank": 2,
+        "level": 5,
+        "size": 3,
+        "reward": 19,
+        "background": "vanguard_ruins",
+        "difficulty": "normal",
+        "round_limit": 55,
+        "encounter": [
+          {
+            "name": "Seren Ashbridge",
+            "faction_id": "humans",
+            "archetype": "paladin",
+            "appearance": "human woman with auburn curls, blue-silver armor and a luminous moon-shaped seal",
+            "level": 5,
+            "resistances": {
+              "physical": 0.18,
+              "shadow": -0.1
+            },
+            "gender": "female"
+          },
+          {
+            "name": "Vorgath Redmoss",
+            "faction_id": "orcs",
+            "archetype": "warrior",
+            "appearance": "olive-green orc, small tusks and plain dark leather",
+            "level": 5,
+            "gender": "male"
+          },
+          {
+            "name": "Iria Starmel",
+            "faction_id": "high_elves",
+            "archetype": "priest",
+            "appearance": "adult golden-haired elf, ivory and indigo ceremonial robes",
+            "level": 4,
+            "gender": "female"
+          }
+        ],
+        "boss": {
+          "hp_factor": 1.2,
+          "attack_factor": 0.94,
+          "phases": [
+            {
+              "name": "The First Oath",
+              "threshold": 1.0,
+              "mechanic": "shield",
+              "power": 0.07,
+              "description": "Each third turn, the guardian renews a barrier worth 7% of maximum health.",
+              "telegraph": "Each third turn, the guardian renews a barrier worth 7% of maximum health.",
+              "defense": 1.04,
+              "attack": 1.0,
+              "initiative": 1.0,
+              "theme": "ward"
+            },
+            {
+              "name": "Measured Presence",
+              "threshold": 0.66,
+              "mechanic": "debuff",
+              "power": 2,
+              "description": "Each third turn, all living challengers receive weakened for two turns.",
+              "telegraph": "Each third turn, all living challengers receive weakened for two turns.",
+              "defense": 1.08,
+              "attack": 1.06,
+              "initiative": 1.04,
+              "theme": "holy",
+              "status": "weakened",
+              "entry_shield": 0.07
+            },
+            {
+              "name": "Vanguard Resolve",
+              "threshold": 0.33,
+              "mechanic": "strike",
+              "power": 0.076,
+              "description": "Each third turn, a physical pulse strikes the challenger with the highest remaining health (8% maximum health before mitigation).",
+              "telegraph": "Each third turn, a physical pulse strikes the challenger with the highest remaining health (8% maximum health before mitigation).",
+              "defense": 0.88,
+              "attack": 1.17,
+              "initiative": 1.08,
+              "theme": "physical",
+              "damage_type": "physical"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "ancient_forest",
+    "name": "Whispers of the Ancient Forest",
+    "story": "Caermyre's ancient woodland has sheltered wood elves, lizardfolk and wandering fae for millennia. The roots have begun singing the same melody. A knot in the magical current threatens the spring where the Accord was first spoken.",
+    "color": "#5ba187",
+    "background": "ancient_forest",
+    "missions": [
+      {
+        "id": "lantern_boughs",
+        "name": "Lantern Boughs",
+        "story": "The forest sentries welcome foreign adventurers into a clearing lit by pale floating pollen.",
+        "rank": 2,
+        "level": 7,
+        "size": 3,
+        "reward": 21,
+        "background": "ancient_forest",
+        "difficulty": "normal",
+        "round_limit": 52,
+        "encounter": [
+          {
+            "name": "Lethiel Mossveil",
+            "faction_id": "wood_elves",
+            "archetype": "druid",
+            "appearance": "adult elf with moss-green eyes and living-leaf mantle",
+            "level": 7,
+            "gender": "female"
+          },
+          {
+            "name": "Vessi Riverstone",
+            "faction_id": "lizardfolk",
+            "archetype": "ranger",
+            "appearance": "slender jade-scaled reptilian traveler, woven reed mantle",
+            "level": 7,
+            "gender": "female"
+          },
+          {
+            "name": "Auri Petalwake",
+            "faction_id": "fae",
+            "archetype": "bard",
+            "appearance": "adult humanoid fae, translucent amber winglets and floral silk",
+            "level": 6,
+            "gender": "female"
+          }
+        ]
+      },
+      {
+        "id": "root_and_river",
+        "name": "Root and River",
+        "story": "A crystal-tinted stream divides two ancient trails; local guardians test the guild's discernment before opening a passage.",
+        "rank": 2,
+        "level": 12,
+        "size": 4,
+        "reward": 26,
+        "background": "enchanted_grove",
+        "difficulty": "normal",
+        "round_limit": 58,
+        "encounter": [
+          {
+            "name": "Hessa Willowshade",
+            "faction_id": "wood_elves",
+            "archetype": "shaman",
+            "appearance": "dark-haired elf in a green woven cloak and amber leaf ornaments",
+            "level": 12,
+            "gender": "female"
+          },
+          {
+            "name": "Rundr Pondbark",
+            "faction_id": "trolls",
+            "archetype": "druid",
+            "appearance": "robust gray-green troll with mossy shoulder mantle and gentle eyes",
+            "level": 12,
+            "gender": "male"
+          },
+          {
+            "name": "Seli Reedwhisper",
+            "faction_id": "lizardfolk",
+            "archetype": "monk",
+            "appearance": "adult river-scaled lizardfolk in simple blue sashes",
+            "level": 11,
+            "gender": "female"
+          },
+          {
+            "name": "Maro Gladeglow",
+            "faction_id": "fae",
+            "archetype": "mage",
+            "appearance": "adult pale-green fae with silver translucent wings and petal embroidery",
+            "level": 11,
+            "gender": "male"
+          }
+        ]
+      },
+      {
+        "id": "elderwood_heart",
+        "name": "Heart of the Elderwood",
+        "story": "The forest's living keeper channels tangled roots to safeguard the first lens. A ceremonial trial can restore its balance.",
+        "rank": 3,
+        "level": 18,
+        "size": 4,
+        "reward": 35,
+        "background": "enchanted_grove",
+        "difficulty": "normal",
+        "round_limit": 62,
+        "encounter": [
+          {
+            "name": "Sylwen Deepbloom",
+            "faction_id": "wood_elves",
+            "archetype": "druid",
+            "appearance": "ancient adult elf, green-and-gold robes, vines woven through copper braids",
+            "level": 18,
+            "resistances": {
+              "nature": 0.32,
+              "fire": -0.19
+            },
+            "gender": "female"
+          },
+          {
+            "name": "Gorla Softstone",
+            "faction_id": "trolls",
+            "archetype": "warrior",
+            "appearance": "broad-shouldered blue-gray troll, bark-plated armor",
+            "level": 18,
+            "gender": "female"
+          },
+          {
+            "name": "Nixie Thistlequill",
+            "faction_id": "fae",
+            "archetype": "bard",
+            "appearance": "adult fae in pale violet silk with insectlike translucent wings",
+            "level": 17,
+            "gender": "female"
+          },
+          {
+            "name": "Sarek Lilypad",
+            "faction_id": "lizardfolk",
+            "archetype": "shaman",
+            "appearance": "mottled emerald-scaled reptilian mystic, woven reeds and turquoise beadwork",
+            "level": 17,
+            "gender": "male"
+          }
+        ],
+        "boss": {
+          "hp_factor": 1.23,
+          "attack_factor": 0.95,
+          "phases": [
+            {
+              "name": "Rooted Guardian",
+              "threshold": 1.0,
+              "mechanic": "shield",
+              "power": 0.06,
+              "description": "Each third turn, the guardian renews a barrier worth 6% of maximum health.",
+              "telegraph": "Each third turn, the guardian renews a barrier worth 6% of maximum health.",
+              "defense": 1.04,
+              "attack": 1.0,
+              "initiative": 1.0,
+              "theme": "nature"
+            },
+            {
+              "name": "Grove's Renewal",
+              "threshold": 0.66,
+              "mechanic": "repair",
+              "power": 0.045,
+              "description": "Each third turn, the guardian restores up to 4.5% of maximum health without resetting phases.",
+              "telegraph": "Each third turn, the guardian restores up to 4.5% of maximum health without resetting phases.",
+              "defense": 1.08,
+              "attack": 1.06,
+              "initiative": 1.04,
+              "theme": "nature",
+              "entry_shield": 0.07
+            },
+            {
+              "name": "Heartwood Bloom",
+              "threshold": 0.33,
+              "mechanic": "pulse",
+              "power": 0.047,
+              "description": "Each third turn, a nature wave strikes all living challengers.",
+              "telegraph": "Each third turn, a nature wave strikes all living challengers.",
+              "defense": 0.88,
+              "attack": 1.17,
+              "initiative": 1.08,
+              "theme": "nature",
+              "damage_type": "nature"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "iron_mountains",
+    "name": "Beneath the Iron Mountains",
+    "story": "The dwarven city of Kaldaryn maintains the conduits under Eldervale. Goblin craftsmen and crystal constructs help repair the forgotten machinery. A second lens calls from the abandoned lower terraces.",
+    "color": "#b18b67",
+    "background": "iron_mountains",
+    "missions": [
+      {
+        "id": "forges_above",
+        "name": "Forges Above the Clouds",
+        "story": "The guild meets craftspeople on an alpine terrace that glows with the heat of distant furnaces.",
+        "rank": 3,
+        "level": 21,
+        "size": 3,
+        "reward": 39,
+        "background": "iron_mountains",
+        "difficulty": "normal",
+        "round_limit": 58,
+        "encounter": [
+          {
+            "name": "Brunna Copperglass",
+            "faction_id": "dwarves",
+            "archetype": "runemaster",
+            "appearance": "adult dwarf with silver-red braids and engraved copper gauntlets",
+            "level": 21,
+            "gender": "female"
+          },
+          {
+            "name": "Pibble Shardwick",
+            "faction_id": "goblins",
+            "archetype": "alchemist",
+            "appearance": "small green-skinned adult goblin wearing a leather apron and crystal spectacles",
+            "level": 21,
+            "gender": "male"
+          },
+          {
+            "name": "Basal One",
+            "faction_id": "constructs",
+            "archetype": "warrior",
+            "appearance": "adult humanoid articulated basalt body with amber runic seams",
+            "level": 20,
+            "subtype": "stone_guardian",
+            "gender": "nonbinary"
+          }
+        ]
+      },
+      {
+        "id": "under_the_crystal",
+        "name": "Under the Crystal",
+        "story": "Old halls contain glittering deposits and sentinels who have not slept for centuries.",
+        "rank": 3,
+        "level": 27,
+        "size": 4,
+        "reward": 46,
+        "background": "crystal_caverns",
+        "difficulty": "hard",
+        "round_limit": 63,
+        "encounter": [
+          {
+            "name": "Dolra Ironchant",
+            "faction_id": "dwarves",
+            "archetype": "paladin",
+            "appearance": "broad dwarf with gray braids and engraved dark iron armor",
+            "level": 27,
+            "gender": "female"
+          },
+          {
+            "name": "Ixer Prismthread",
+            "faction_id": "constructs",
+            "archetype": "runemaster",
+            "appearance": "angular crystalline humanoid with luminous cobalt joints",
+            "level": 27,
+            "subtype": "crystal_construct",
+            "gender": "nonbinary"
+          },
+          {
+            "name": "Krindle Orefleck",
+            "faction_id": "goblins",
+            "archetype": "rogue",
+            "appearance": "olive goblin with copper earrings and a hooded travel cloak",
+            "level": 26,
+            "gender": "male"
+          },
+          {
+            "name": "Harlon Breach",
+            "faction_id": "humans",
+            "archetype": "alchemist",
+            "appearance": "middle-aged human with tawny beard and deep-blue wool coat",
+            "level": 26,
+            "gender": "male"
+          }
+        ]
+      },
+      {
+        "id": "ironheart_seal",
+        "name": "The Ironheart Seal",
+        "story": "The forge master offers the second lens only after a challenge beneath the old world's earliest mechanical arch.",
+        "rank": 4,
+        "level": 38,
+        "size": 4,
+        "reward": 58,
+        "background": "dwarven_hall",
+        "difficulty": "hard",
+        "round_limit": 67,
+        "encounter": [
+          {
+            "name": "Orsna Ironwhorl",
+            "faction_id": "dwarves",
+            "archetype": "runemaster",
+            "appearance": "grandmaster dwarf, silver braided hair, dark bronze armor with blue rune etchings",
+            "level": 38,
+            "resistances": {
+              "earth": 0.25,
+              "lightning": -0.16
+            },
+            "gender": "female"
+          },
+          {
+            "name": "Tarn Vellum",
+            "faction_id": "constructs",
+            "archetype": "spellblade",
+            "appearance": "pale metallic humanoid with silver runic plates and indigo light",
+            "level": 38,
+            "subtype": "metal_golem",
+            "gender": "nonbinary"
+          },
+          {
+            "name": "Brimka Copperwell",
+            "faction_id": "dwarves",
+            "archetype": "warrior",
+            "appearance": "dark-haired dwarf woman in brushed copper armor",
+            "level": 37,
+            "gender": "female"
+          },
+          {
+            "name": "Pex Brasswhistle",
+            "faction_id": "goblins",
+            "archetype": "alchemist",
+            "appearance": "small green goblin in brown leather and golden goggles",
+            "level": 37,
+            "gender": "male"
+          }
+        ],
+        "boss": {
+          "hp_factor": 1.26,
+          "attack_factor": 0.96,
+          "phases": [
+            {
+              "name": "Ironheart Carving",
+              "threshold": 1.0,
+              "mechanic": "shield",
+              "power": 0.08,
+              "description": "Each third turn, the guardian renews a barrier worth 8% of maximum health.",
+              "telegraph": "Each third turn, the guardian renews a barrier worth 8% of maximum health.",
+              "defense": 1.04,
+              "attack": 1.0,
+              "initiative": 1.0,
+              "theme": "earth"
+            },
+            {
+              "name": "Forge's Inspection",
+              "threshold": 0.66,
+              "mechanic": "purge",
+              "power": 1,
+              "description": "Each third turn, each living challenger loses one positive effect as the guardian changes the weave.",
+              "telegraph": "Each third turn, each living challenger loses one positive effect as the guardian changes the weave.",
+              "defense": 1.08,
+              "attack": 1.06,
+              "initiative": 1.04,
+              "theme": "arcane",
+              "entry_shield": 0.07
+            },
+            {
+              "name": "Runic Collapse",
+              "threshold": 0.33,
+              "mechanic": "pulse_debuff",
+              "power": 0.047,
+              "description": "Each third turn, earth energy strikes living challengers and applies weakened.",
+              "telegraph": "Each third turn, earth energy strikes living challengers and applies weakened.",
+              "defense": 0.88,
+              "attack": 1.17,
+              "initiative": 1.08,
+              "theme": "earth",
+              "status": "weakened",
+              "damage_type": "earth"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "shadow_courts",
+    "name": "The Shadow Courts",
+    "story": "Beneath the Sable Reach, the dark elf city of Narethil shelters traders, oathbound houses and independent scholars. Rumors blame its Shadow Courts for the fractures, but a rival treaty reveals a more complicated truth.",
+    "color": "#9877b3",
+    "background": "shadow_court",
+    "missions": [
+      {
+        "id": "veiled_market",
+        "name": "The Veiled Market",
+        "story": "The twilight market is crowded with emissaries, quiet musicians and wayfarers from the surface.",
+        "rank": 4,
+        "level": 43,
+        "size": 4,
+        "reward": 61,
+        "background": "market",
+        "difficulty": "normal",
+        "round_limit": 62,
+        "encounter": [
+          {
+            "name": "Nysera Moonwrit",
+            "faction_id": "dark_elves",
+            "archetype": "rogue",
+            "appearance": "adult lavender-gray elf with silver hair and amethyst cloth",
+            "level": 43,
+            "gender": "female"
+          },
+          {
+            "name": "Theris Duskmere",
+            "faction_id": "dark_elves",
+            "archetype": "assassin",
+            "appearance": "dark-skinned elf, gray angular ears and navy leather mantle",
+            "level": 43,
+            "gender": "male"
+          },
+          {
+            "name": "Korun Blackreed",
+            "faction_id": "orcs",
+            "archetype": "warlock",
+            "appearance": "olive orc with small tusks, ink-dark robes and bronze beads",
+            "level": 42,
+            "gender": "male"
+          },
+          {
+            "name": "Evara Gloamglass",
+            "faction_id": "humans",
+            "archetype": "bard",
+            "appearance": "adult woman, dark violet cloak and gold-thread brooch",
+            "level": 42,
+            "gender": "female"
+          }
+        ]
+      },
+      {
+        "id": "court_of_silver",
+        "name": "Court of Silver Leaves",
+        "story": "The houses hold a contest of witnesses under a palace canopy of luminous silver leaves.",
+        "rank": 4,
+        "level": 51,
+        "size": 4,
+        "reward": 72,
+        "background": "shadow_court",
+        "difficulty": "hard",
+        "round_limit": 66,
+        "encounter": [
+          {
+            "name": "Vaelith Nightfen",
+            "faction_id": "dark_elves",
+            "archetype": "spellblade",
+            "appearance": "slate-purple elf with long white hair and silver plate ornaments",
+            "level": 51,
+            "gender": "male"
+          },
+          {
+            "name": "Meryn Thornsilk",
+            "faction_id": "dark_elves",
+            "archetype": "warlock",
+            "appearance": "dark violet elf with pale eyes and layered silk ribbons",
+            "level": 51,
+            "gender": "female"
+          },
+          {
+            "name": "Ravoss Embermark",
+            "faction_id": "infernals",
+            "archetype": "bard",
+            "appearance": "adult charcoal-horned humanoid, muted red cloak and amber eyes",
+            "level": 50,
+            "gender": "male"
+          },
+          {
+            "name": "Lena Greymist",
+            "faction_id": "humans",
+            "archetype": "rogue",
+            "appearance": "adult olive-skinned human, dark braided hair and slate cloak",
+            "level": 50,
+            "gender": "female"
+          }
+        ]
+      },
+      {
+        "id": "dusk_covenant",
+        "name": "The Covenant at Dusk",
+        "story": "A court marshal demonstrates that shadows can preserve a promise as well as hide it. The guild must stand through the marshal's changing illusions.",
+        "rank": 5,
+        "level": 70,
+        "size": 4,
+        "reward": 83,
+        "background": "shadow_court",
+        "difficulty": "hard",
+        "round_limit": 70,
+        "encounter": [
+          {
+            "name": "Marshal Ilveth Sableheart",
+            "faction_id": "dark_elves",
+            "archetype": "spellblade",
+            "appearance": "adult dark elf with silver eyes, midnight armor and violet-trimmed cape",
+            "level": 70,
+            "resistances": {
+              "shadow": 0.26,
+              "holy": -0.17
+            },
+            "gender": "male"
+          },
+          {
+            "name": "Sythra Moonlace",
+            "faction_id": "dark_elves",
+            "archetype": "assassin",
+            "appearance": "adult violet-skinned elf, sleek silver hair and black embroidered leather",
+            "level": 70,
+            "gender": "female"
+          },
+          {
+            "name": "Thamra Wispbell",
+            "faction_id": "fae",
+            "archetype": "bard",
+            "appearance": "adult ivory-winged fae, plum silk mantle",
+            "level": 69,
+            "gender": "female"
+          },
+          {
+            "name": "Korrin Bloodroot",
+            "faction_id": "orcs",
+            "archetype": "shaman",
+            "appearance": "moss-green orc, amber beadwork and natural-fiber cloak",
+            "level": 69,
+            "gender": "male"
+          }
+        ],
+        "boss": {
+          "hp_factor": 1.3,
+          "attack_factor": 0.97,
+          "phases": [
+            {
+              "name": "Covenant's Shadow",
+              "threshold": 1.0,
+              "mechanic": "drain",
+              "power": 1,
+              "description": "Each third turn, all living challengers lose 1 action point through the guardian's changing pace.",
+              "telegraph": "Each third turn, all living challengers lose 1 action point through the guardian's changing pace.",
+              "defense": 1.04,
+              "attack": 1.0,
+              "initiative": 1.0,
+              "theme": "shadow"
+            },
+            {
+              "name": "Veiled Reflection",
+              "threshold": 0.66,
+              "mechanic": "debuff",
+              "power": 2,
+              "description": "Each third turn, all living challengers receive blinded for two turns.",
+              "telegraph": "Each third turn, all living challengers receive blinded for two turns.",
+              "defense": 1.08,
+              "attack": 1.06,
+              "initiative": 1.04,
+              "theme": "psychic",
+              "status": "blinded",
+              "entry_shield": 0.07
+            },
+            {
+              "name": "Dusk Eclipse",
+              "threshold": 0.33,
+              "mechanic": "feedback",
+              "power": 0.043,
+              "description": "Each third turn, a shadow backlash damages living challengers and drains 1 action point.",
+              "telegraph": "Each third turn, a shadow backlash damages living challengers and drains 1 action point.",
+              "defense": 0.88,
+              "attack": 1.17,
+              "initiative": 1.08,
+              "theme": "shadow",
+              "damage_type": "shadow"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "wastes_ember",
+    "name": "The Wastes of Ember",
+    "story": "Across the Red Scar plateau, dragonkin settlements, orc caravans and fire elementals maintain shelter along volcanic rivers. Their old citadel has released unexpected heat toward the western villages.",
+    "color": "#c06f54",
+    "background": "ember_wastes",
+    "missions": [
+      {
+        "id": "scarlet_caravan",
+        "name": "Scarlet Caravan",
+        "story": "Travelers convene at a waystation where black basalt towers frame an ember-lit sky.",
+        "rank": 5,
+        "level": 78,
+        "size": 5,
+        "reward": 95,
+        "background": "ember_wastes",
+        "difficulty": "hard",
+        "round_limit": 65,
+        "encounter": [
+          {
+            "name": "Rajek Flintscale",
+            "faction_id": "dragonkin",
+            "archetype": "sorcerer",
+            "appearance": "burnished red-scaled dragonfolk with short golden horns and heavy cloth mantle",
+            "level": 78,
+            "subtype": "embercrest",
+            "gender": "male"
+          },
+          {
+            "name": "Urga Sandcall",
+            "faction_id": "orcs",
+            "archetype": "berserker",
+            "appearance": "green-brown orc with bronze tusk rings and ochre leather",
+            "level": 78,
+            "gender": "female"
+          },
+          {
+            "name": "Nimble Spark",
+            "faction_id": "goblins",
+            "archetype": "alchemist",
+            "appearance": "amber-eyed olive goblin wearing a dark brown apron",
+            "level": 77,
+            "gender": "female"
+          },
+          {
+            "name": "Asha Warmstone",
+            "faction_id": "elementals",
+            "archetype": "shaman",
+            "appearance": "adult humanoid elemental with glowing ember seams and coal-black surface",
+            "level": 77,
+            "subtype": "fire",
+            "gender": "nonbinary"
+          },
+          {
+            "name": "Sela Dunevein",
+            "faction_id": "lizardfolk",
+            "archetype": "ranger",
+            "appearance": "tan-scaled reptilian traveler in sun-faded woven fabric",
+            "level": 76,
+            "gender": "female"
+          }
+        ]
+      },
+      {
+        "id": "citadel_sparks",
+        "name": "A Citadel of Sparks",
+        "story": "The basalt citadel shifts its gates as the lens resonates with a distant flame current.",
+        "rank": 5,
+        "level": 90,
+        "size": 5,
+        "reward": 115,
+        "background": "ashen_citadel",
+        "difficulty": "hard",
+        "round_limit": 68,
+        "encounter": [
+          {
+            "name": "Tharox Coilingflame",
+            "faction_id": "dragonkin",
+            "archetype": "warrior",
+            "appearance": "red copper scales, angular dark horns and bronze scale armor",
+            "level": 90,
+            "subtype": "embercrest",
+            "gender": "male"
+          },
+          {
+            "name": "Khetra Brightjaw",
+            "faction_id": "dragonkin",
+            "archetype": "priest",
+            "appearance": "golden-scaled dragonfolk, white-gold embroidered robe and warm amber eyes",
+            "level": 90,
+            "subtype": "embercrest",
+            "gender": "female"
+          },
+          {
+            "name": "Brolka Warmshade",
+            "faction_id": "orcs",
+            "archetype": "shaman",
+            "appearance": "dark-green orc with ochre beadwork and red leather shawl",
+            "level": 89,
+            "gender": "female"
+          },
+          {
+            "name": "Sinter Fanewisp",
+            "faction_id": "elementals",
+            "archetype": "sorcerer",
+            "appearance": "adult humanoid of ember-red light, black molten-glass textures",
+            "level": 89,
+            "subtype": "fire",
+            "gender": "nonbinary"
+          },
+          {
+            "name": "Velora Cindermere",
+            "faction_id": "infernals",
+            "archetype": "warlock",
+            "appearance": "maroon horned humanoid, flowing bronze-red robe",
+            "level": 88,
+            "gender": "female"
+          }
+        ]
+      },
+      {
+        "id": "ember_wanderer",
+        "name": "The Ember Wanderer",
+        "story": "The ancient dragonkin guardian holds an ember lens, which will cool only after a carefully balanced contest.",
+        "rank": 6,
+        "level": 108,
+        "size": 5,
+        "reward": 145,
+        "background": "ashen_citadel",
+        "difficulty": "hard",
+        "round_limit": 72,
+        "encounter": [
+          {
+            "name": "Azhurel Embercrest",
+            "faction_id": "dragonkin",
+            "archetype": "sorcerer",
+            "appearance": "ancient dragon sovereign in towering adult crimson dragonkin form, sweeping amber horns, luminous scales, black-gold ceremonial armor",
+            "level": 108,
+            "resistances": {
+              "fire": 0.38,
+              "water": -0.18,
+              "frost": -0.16
+            },
+            "subtype": "embercrest",
+            "gender": "male"
+          },
+          {
+            "name": "Raxen Warmwing",
+            "faction_id": "dragonkin",
+            "archetype": "spellblade",
+            "appearance": "bronze scaled dragonfolk, scarlet runic cloak",
+            "level": 108,
+            "subtype": "embercrest",
+            "gender": "male"
+          },
+          {
+            "name": "Ghera Sunweld",
+            "faction_id": "orcs",
+            "archetype": "warrior",
+            "appearance": "adult olive orc with dark braided hair, red and tan armor",
+            "level": 107,
+            "gender": "female"
+          },
+          {
+            "name": "Cinder Lark",
+            "faction_id": "elementals",
+            "archetype": "summoner",
+            "appearance": "humanoid ember silhouette with moving red-gold seams",
+            "level": 107,
+            "subtype": "fire",
+            "gender": "nonbinary"
+          },
+          {
+            "name": "Tarin Greyglass",
+            "faction_id": "humans",
+            "archetype": "priest",
+            "appearance": "adult human in sandstone robes with pale gold medallion",
+            "level": 106,
+            "gender": "male"
+          }
+        ],
+        "boss": {
+          "hp_factor": 1.33,
+          "attack_factor": 0.98,
+          "phases": [
+            {
+              "name": "Dragon's Vigil",
+              "threshold": 1.0,
+              "mechanic": "shield",
+              "power": 0.08,
+              "description": "Each third turn, the guardian renews a barrier worth 8% of maximum health.",
+              "telegraph": "Each third turn, the guardian renews a barrier worth 8% of maximum health.",
+              "defense": 1.04,
+              "attack": 1.0,
+              "initiative": 1.0,
+              "theme": "fire"
+            },
+            {
+              "name": "Ember Apparition",
+              "threshold": 0.66,
+              "mechanic": "summon",
+              "power": 1,
+              "description": "Each third turn, the guardian attempts to call a drake whelp within the battle's summon limit.",
+              "telegraph": "Each third turn, the guardian attempts to call a drake whelp within the battle's summon limit.",
+              "defense": 1.08,
+              "attack": 1.06,
+              "initiative": 1.04,
+              "theme": "fire",
+              "summon": "drake_whelp",
+              "entry_shield": 0.07
+            },
+            {
+              "name": "Flamecrest Unbound",
+              "threshold": 0.33,
+              "mechanic": "pulse_debuff",
+              "power": 0.055,
+              "description": "Each third turn, fire energy strikes living challengers and applies burning.",
+              "telegraph": "Each third turn, fire energy strikes living challengers and applies burning.",
+              "defense": 0.88,
+              "attack": 1.17,
+              "initiative": 1.08,
+              "theme": "fire",
+              "status": "burning",
+              "damage_type": "fire"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "kingdom_restless",
+    "name": "Kingdom of the Restless",
+    "story": "Hallowmere's untote boroughs protect memory stones for those who choose to live beyond physical death. A lost covenant keeper has become trapped in a repeating recollection. The guild follows the old marsh road to break the cycle.",
+    "color": "#8c9277",
+    "background": "forgotten_crypt",
+    "missions": [
+      {
+        "id": "fallow_steps",
+        "name": "The Fallow Steps",
+        "story": "A silent bridge crosses misty water toward the memorial crypt, where living and undead caretakers work together.",
+        "rank": 6,
+        "level": 112,
+        "size": 5,
+        "reward": 165,
+        "background": "forgotten_crypt",
+        "difficulty": "hard",
+        "round_limit": 70,
+        "encounter": [
+          {
+            "name": "Mavra Bellwight",
+            "faction_id": "undead",
+            "archetype": "death_knight",
+            "appearance": "adult revenant in slate plate with blue ethereal eye glow",
+            "level": 112,
+            "subtype": "revenant",
+            "gender": "female"
+          },
+          {
+            "name": "Orren Palequill",
+            "faction_id": "undead",
+            "archetype": "necromancer",
+            "appearance": "humanoid skeleton with ivory and teal ceremonial cloth",
+            "level": 112,
+            "subtype": "skeleton",
+            "gender": "male"
+          },
+          {
+            "name": "Velia Ashwell",
+            "faction_id": "humans",
+            "archetype": "priest",
+            "appearance": "adult warm-eyed person in gray-green robe with bronze amulet",
+            "level": 111,
+            "gender": "female"
+          },
+          {
+            "name": "Golla Lampmoss",
+            "faction_id": "trolls",
+            "archetype": "warrior",
+            "appearance": "adult gray-green troll with simple protective bark-and-stone armor",
+            "level": 111,
+            "gender": "female"
+          },
+          {
+            "name": "Sylvi Nightwhisper",
+            "faction_id": "dark_elves",
+            "archetype": "warlock",
+            "appearance": "violet-skinned elf with silver braided hair and dark green silk",
+            "level": 110,
+            "gender": "female"
+          }
+        ]
+      },
+      {
+        "id": "archive_of_names",
+        "name": "Archive of Names",
+        "story": "The old archive holds thousands of inscriptions, each representing a freely retained memory. A sentinel of the crypt tests the visitors' intentions.",
+        "rank": 6,
+        "level": 118,
+        "size": 5,
+        "reward": 185,
+        "background": "necromancer_sanctum",
+        "difficulty": "hard",
+        "round_limit": 72,
+        "encounter": [
+          {
+            "name": "Nethra Bonequill",
+            "faction_id": "undead",
+            "archetype": "necromancer",
+            "appearance": "elegant skeletal scholar in indigo and ivory embroidered robe",
+            "level": 118,
+            "subtype": "skeleton",
+            "gender": "female"
+          },
+          {
+            "name": "Halvek Grayshade",
+            "faction_id": "undead",
+            "archetype": "warrior",
+            "appearance": "gray revenant with white hair, etched stone-like armor",
+            "level": 118,
+            "subtype": "revenant",
+            "gender": "male"
+          },
+          {
+            "name": "Tova Duskbell",
+            "faction_id": "undead",
+            "archetype": "bard",
+            "appearance": "pale spectral revenant with antique silver chimes and gray cloak",
+            "level": 117,
+            "subtype": "cursed_dead",
+            "gender": "female"
+          },
+          {
+            "name": "Erisha Starfall",
+            "faction_id": "high_elves",
+            "archetype": "mage",
+            "appearance": "silver-haired elf in royal-blue archivist robes",
+            "level": 117,
+            "gender": "female"
+          },
+          {
+            "name": "Vurn Coalwreath",
+            "faction_id": "infernals",
+            "archetype": "necromancer",
+            "appearance": "charcoal-red horned humanoid with gray woven cloak",
+            "level": 116,
+            "gender": "female"
+          }
+        ]
+      },
+      {
+        "id": "gravebound_veil",
+        "name": "The Gravebound Veil",
+        "story": "An old memory keeper calls skeletal guardians from the inscriptions. The guild must allow the echo to resolve without erasing any of the names.",
+        "rank": 6,
+        "level": 124,
+        "size": 5,
+        "reward": 210,
+        "background": "necromancer_sanctum",
+        "difficulty": "hard",
+        "round_limit": 72,
+        "encounter": [
+          {
+            "name": "Lich Arvak Mournglass",
+            "faction_id": "undead",
+            "archetype": "necromancer",
+            "appearance": "ancient ivory skeletal adult scholar with silver crown and dim blue light in the eyes",
+            "level": 124,
+            "resistances": {
+              "unholy": 0.33,
+              "holy": -0.22,
+              "physical": 0.12
+            },
+            "subtype": "lich",
+            "gender": "male"
+          },
+          {
+            "name": "Sera Wraithwell",
+            "faction_id": "undead",
+            "archetype": "death_knight",
+            "appearance": "adult revenant in obsidian plate with violet ornament",
+            "level": 124,
+            "subtype": "revenant",
+            "gender": "female"
+          },
+          {
+            "name": "Mardin Shroudbell",
+            "faction_id": "undead",
+            "archetype": "warlock",
+            "appearance": "pale undead mystic with a slate-and-amethyst cloak",
+            "level": 123,
+            "subtype": "cursed_dead",
+            "gender": "male"
+          },
+          {
+            "name": "Evelyn Lamplight",
+            "faction_id": "humans",
+            "archetype": "priest",
+            "appearance": "adult human with dark curls and ivory gold-trimmed robe",
+            "level": 123,
+            "gender": "female"
+          },
+          {
+            "name": "Dryn Moonhush",
+            "faction_id": "dark_elves",
+            "archetype": "mage",
+            "appearance": "slender gray-purple elf with white braid and star-patterned coat",
+            "level": 122,
+            "gender": "male"
+          }
+        ],
+        "boss": {
+          "hp_factor": 1.36,
+          "attack_factor": 0.99,
+          "phases": [
+            {
+              "name": "Memory Stone",
+              "threshold": 1.0,
+              "mechanic": "shield",
+              "power": 0.07,
+              "description": "Each third turn, the guardian renews a barrier worth 7% of maximum health.",
+              "telegraph": "Each third turn, the guardian renews a barrier worth 7% of maximum health.",
+              "defense": 1.04,
+              "attack": 1.0,
+              "initiative": 1.0,
+              "theme": "unholy"
+            },
+            {
+              "name": "Archive Guardians",
+              "threshold": 0.66,
+              "mechanic": "summon",
+              "power": 1,
+              "description": "Each third turn, the guardian attempts to call a skeletal guard within the battle's summon limit.",
+              "telegraph": "Each third turn, the guardian attempts to call a skeletal guard within the battle's summon limit.",
+              "defense": 1.08,
+              "attack": 1.06,
+              "initiative": 1.04,
+              "theme": "unholy",
+              "summon": "skeletal_guard",
+              "entry_shield": 0.07
+            },
+            {
+              "name": "Lich's Resolution",
+              "threshold": 0.33,
+              "mechanic": "pulse_debuff",
+              "power": 0.051,
+              "description": "Each third turn, unholy energy strikes living challengers and applies cursed.",
+              "telegraph": "Each third turn, unholy energy strikes living challengers and applies cursed.",
+              "defense": 0.88,
+              "attack": 1.17,
+              "initiative": 1.08,
+              "theme": "unholy",
+              "status": "cursed",
+              "damage_type": "unholy"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "beyond_veil",
+    "name": "Beyond the Veil",
+    "story": "The Caereth Glade is a folded space in which fae fashion living landscapes from their memories. The broken lenses have made the borders unstable. An illusion tower now repeats the choices of every traveler who approaches it.",
+    "color": "#a889be",
+    "background": "fae_glade",
+    "missions": [
+      {
+        "id": "garden_unwritten",
+        "name": "The Unwritten Garden",
+        "story": "A flowering landscape unfolds in the shape of an unfinished song. Its adult inhabitants welcome help from mortal travelers.",
+        "rank": 6,
+        "level": 127,
+        "size": 5,
+        "reward": 230,
+        "background": "fae_glade",
+        "difficulty": "hard",
+        "round_limit": 74,
+        "encounter": [
+          {
+            "name": "Fira Gossamer",
+            "faction_id": "fae",
+            "archetype": "mage",
+            "appearance": "adult fae with translucent lavender wings and silvery patterned robe",
+            "level": 127,
+            "gender": "female"
+          },
+          {
+            "name": "Elwyn Amberwing",
+            "faction_id": "fae",
+            "archetype": "druid",
+            "appearance": "adult graceful fae in golden-leaf garments and amber wings",
+            "level": 127,
+            "gender": "male"
+          },
+          {
+            "name": "Riala Thornwillow",
+            "faction_id": "wood_elves",
+            "archetype": "ranger",
+            "appearance": "adult elf with dark copper hair and forest-green cloak",
+            "level": 126,
+            "gender": "female"
+          },
+          {
+            "name": "Ireth Dawnveil",
+            "faction_id": "celestials",
+            "archetype": "priest",
+            "appearance": "adult luminous humanoid with folded white wings and cream robe",
+            "level": 126,
+            "gender": "female"
+          },
+          {
+            "name": "Sira Mistbriar",
+            "faction_id": "fae",
+            "archetype": "bard",
+            "appearance": "adult fae with silver-pink translucent wings and flowing blue cloth",
+            "level": 125,
+            "gender": "female"
+          }
+        ]
+      },
+      {
+        "id": "mirror_stair",
+        "name": "The Mirror Stair",
+        "story": "The tower's glass steps display different futures. Visitors must choose together rather than follow separate reflections.",
+        "rank": 6,
+        "level": 132,
+        "size": 5,
+        "reward": 255,
+        "background": "illusion_tower",
+        "difficulty": "hard",
+        "round_limit": 74,
+        "encounter": [
+          {
+            "name": "Nysa Mirrorbloom",
+            "faction_id": "fae",
+            "archetype": "summoner",
+            "appearance": "adult iridescent fae with silver winglets, violet light and silk",
+            "level": 132,
+            "gender": "female"
+          },
+          {
+            "name": "Eorin Nightpetal",
+            "faction_id": "fae",
+            "archetype": "sorcerer",
+            "appearance": "adult blue-green fae with thin amber wings and gold embroidery",
+            "level": 132,
+            "gender": "male"
+          },
+          {
+            "name": "Altan Greybrook",
+            "faction_id": "humans",
+            "archetype": "monk",
+            "appearance": "adult human in blue-gray woven robe with bronze clasp",
+            "level": 131,
+            "gender": "male"
+          },
+          {
+            "name": "Velith Moonreed",
+            "faction_id": "dark_elves",
+            "archetype": "rogue",
+            "appearance": "adult dark elf with gray amethyst skin and pale-green cloak",
+            "level": 131,
+            "gender": "male"
+          },
+          {
+            "name": "Lessa Thornwake",
+            "faction_id": "wood_elves",
+            "archetype": "shaman",
+            "appearance": "adult elf with moss-colored curls and green-gold jewelry",
+            "level": 130,
+            "gender": "female"
+          }
+        ]
+      },
+      {
+        "id": "fae_mirror",
+        "name": "The Fae Mirror",
+        "story": "The tower's Keeper of Choices tests whether an adventure can be shared without demanding identical paths from everyone.",
+        "rank": 6,
+        "level": 137,
+        "size": 5,
+        "reward": 285,
+        "background": "illusion_tower",
+        "difficulty": "expert",
+        "round_limit": 78,
+        "encounter": [
+          {
+            "name": "Keeper Aelia Mirrorweave",
+            "faction_id": "fae",
+            "archetype": "summoner",
+            "appearance": "adult humanoid fae with opalescent wings, violet-gold flowing robe and floating reflective fragments",
+            "level": 137,
+            "resistances": {
+              "psychic": 0.26,
+              "physical": -0.12
+            },
+            "gender": "female"
+          },
+          {
+            "name": "Pyria Bellmist",
+            "faction_id": "fae",
+            "archetype": "bard",
+            "appearance": "adult fae with pink-silver wings and pale embroidered silk",
+            "level": 137,
+            "gender": "female"
+          },
+          {
+            "name": "Sylva Duskroot",
+            "faction_id": "wood_elves",
+            "archetype": "druid",
+            "appearance": "adult elf with amber hair and deep emerald leaf mantle",
+            "level": 136,
+            "gender": "female"
+          },
+          {
+            "name": "Corvin Starlace",
+            "faction_id": "high_elves",
+            "archetype": "mage",
+            "appearance": "adult silver-haired elf with indigo brocade coat",
+            "level": 136,
+            "gender": "male"
+          },
+          {
+            "name": "Rillan Nightdew",
+            "faction_id": "fae",
+            "archetype": "rogue",
+            "appearance": "adult silver-blue fae with translucent winglets and dark violet cloak",
+            "level": 135,
+            "gender": "male"
+          }
+        ],
+        "boss": {
+          "hp_factor": 1.39,
+          "attack_factor": 1.0,
+          "phases": [
+            {
+              "name": "Mirror Ward",
+              "threshold": 1.0,
+              "mechanic": "purge",
+              "power": 1,
+              "description": "Each third turn, each living challenger loses one positive effect as the guardian changes the weave.",
+              "telegraph": "Each third turn, each living challenger loses one positive effect as the guardian changes the weave.",
+              "defense": 1.04,
+              "attack": 1.0,
+              "initiative": 1.0,
+              "theme": "psychic"
+            },
+            {
+              "name": "Reflected Familiar",
+              "threshold": 0.66,
+              "mechanic": "summon",
+              "power": 1,
+              "description": "Each third turn, the guardian attempts to call a faerie ally within the battle's summon limit.",
+              "telegraph": "Each third turn, the guardian attempts to call a faerie ally within the battle's summon limit.",
+              "defense": 1.08,
+              "attack": 1.06,
+              "initiative": 1.04,
+              "theme": "arcane",
+              "summon": "faerie_ally",
+              "entry_shield": 0.07
+            },
+            {
+              "name": "Illusion Surge",
+              "threshold": 0.33,
+              "mechanic": "feedback",
+              "power": 0.047,
+              "description": "Each third turn, a psychic backlash damages living challengers and drains 1 action point.",
+              "telegraph": "Each third turn, a psychic backlash damages living challengers and drains 1 action point.",
+              "defense": 0.88,
+              "attack": 1.17,
+              "initiative": 1.08,
+              "theme": "psychic",
+              "damage_type": "psychic"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "elemental_thrones",
+    "name": "Thrones of the Elemental Lords",
+    "story": "The Sunderglass Sea mirrors six neighboring elemental planes where elemental peoples live in shifting settlements. The lens at the crossing is drawing unbalanced currents together. Local lords agree a trial across water, frost and storm.",
+    "color": "#91b7c8",
+    "background": "elemental_throne",
+    "missions": [
+      {
+        "id": "sunken_currents",
+        "name": "Sunken Currents",
+        "story": "Teal rays of light illuminate a submerged ruin where the water court hosts a formal test.",
+        "rank": 6,
+        "level": 140,
+        "size": 5,
+        "reward": 310,
+        "background": "sunken_temple",
+        "difficulty": "expert",
+        "round_limit": 78,
+        "encounter": [
+          {
+            "name": "Neris Stillwater",
+            "faction_id": "elementals",
+            "archetype": "sorcerer",
+            "appearance": "humanoid flowing aqua elemental, pearlescent seams and waterlike contours",
+            "level": 140,
+            "subtype": "water",
+            "gender": "nonbinary"
+          },
+          {
+            "name": "Talvek Rivercrest",
+            "faction_id": "lizardfolk",
+            "archetype": "shaman",
+            "appearance": "turquoise-scaled reptilian mystic with silver shells",
+            "level": 140,
+            "gender": "male"
+          },
+          {
+            "name": "Veyla Tideglass",
+            "faction_id": "dragonkin",
+            "archetype": "ranger",
+            "appearance": "azure dragonfolk with pale short horns and sea-green cloak",
+            "level": 139,
+            "subtype": "stormcrest",
+            "gender": "female"
+          },
+          {
+            "name": "Orla Wavewisp",
+            "faction_id": "elementals",
+            "archetype": "druid",
+            "appearance": "adult humanoid of translucent blue waterlike crystalline material",
+            "level": 139,
+            "subtype": "water",
+            "gender": "nonbinary"
+          },
+          {
+            "name": "Ixa Tranquilshard",
+            "faction_id": "constructs",
+            "archetype": "runemaster",
+            "appearance": "teal crystal construct, reflective lines and carved rune pattern",
+            "level": 138,
+            "subtype": "crystal_construct",
+            "gender": "nonbinary"
+          }
+        ]
+      },
+      {
+        "id": "frozen_chorus",
+        "name": "Frozen Chorus",
+        "story": "An ice cathedral's luminous pillars sing against the approaching clouds. The guild meets elemental representatives and provides a stable anchor for the current.",
+        "rank": 6,
+        "level": 144,
+        "size": 5,
+        "reward": 340,
+        "background": "frozen_cathedral",
+        "difficulty": "expert",
+        "round_limit": 80,
+        "encounter": [
+          {
+            "name": "Hail Chanter",
+            "faction_id": "elementals",
+            "archetype": "sorcerer",
+            "appearance": "frost-blue translucent humanoid with snowy crystalline facets",
+            "level": 144,
+            "subtype": "frost",
+            "gender": "nonbinary"
+          },
+          {
+            "name": "Vexa Frostscale",
+            "faction_id": "dragonkin",
+            "archetype": "spellblade",
+            "appearance": "white-scaled dragonfolk with pale-blue horns and silver-edged armor",
+            "level": 144,
+            "subtype": "frostcrest",
+            "gender": "female"
+          },
+          {
+            "name": "Brunna Snowforge",
+            "faction_id": "dwarves",
+            "archetype": "paladin",
+            "appearance": "dwarf woman with gray braids and blue steel ceremonial armor",
+            "level": 143,
+            "gender": "female"
+          },
+          {
+            "name": "Quartz Frostlight",
+            "faction_id": "constructs",
+            "archetype": "mage",
+            "appearance": "crystalline construct with cold blue runic joints",
+            "level": 143,
+            "subtype": "crystal_construct",
+            "gender": "nonbinary"
+          },
+          {
+            "name": "Seir Windbell",
+            "faction_id": "elementals",
+            "archetype": "summoner",
+            "appearance": "adult air-like humanoid with translucent curling pale clouds",
+            "level": 142,
+            "subtype": "air",
+            "gender": "nonbinary"
+          }
+        ]
+      },
+      {
+        "id": "primal_crown",
+        "name": "The Primal Crown",
+        "story": "At the converging elemental thrones, an ancient sovereign summons rotating elemental attendants to reestablish the flow of currents.",
+        "rank": 6,
+        "level": 147,
+        "size": 5,
+        "reward": 375,
+        "background": "elemental_throne",
+        "difficulty": "expert",
+        "round_limit": 80,
+        "encounter": [
+          {
+            "name": "Sovereign Aevir Tempestheart",
+            "faction_id": "elementals",
+            "archetype": "summoner",
+            "appearance": "adult humanoid of pale thundercloud and crystalline lightning veins, crowned by floating elemental facets",
+            "level": 147,
+            "resistances": {
+              "lightning": 0.37,
+              "earth": -0.18
+            },
+            "subtype": "lightning",
+            "gender": "nonbinary"
+          },
+          {
+            "name": "Terra Deepfold",
+            "faction_id": "elementals",
+            "archetype": "warrior",
+            "appearance": "adult humanoid of green-brown carved stone with amber seams",
+            "level": 147,
+            "subtype": "earth",
+            "gender": "nonbinary"
+          },
+          {
+            "name": "Asha Tidelark",
+            "faction_id": "elementals",
+            "archetype": "shaman",
+            "appearance": "adult aqua humanoid, translucent blue seams",
+            "level": 146,
+            "subtype": "water",
+            "gender": "nonbinary"
+          },
+          {
+            "name": "Mira Stormcrest",
+            "faction_id": "dragonkin",
+            "archetype": "sorcerer",
+            "appearance": "gold-flecked cobalt scales and pale curved horns",
+            "level": 146,
+            "subtype": "stormcrest",
+            "gender": "female"
+          },
+          {
+            "name": "Gelin Skyward",
+            "faction_id": "high_elves",
+            "archetype": "priest",
+            "appearance": "adult elf in silver and sky-blue cloak",
+            "level": 145,
+            "gender": "male"
+          }
+        ],
+        "boss": {
+          "hp_factor": 1.42,
+          "attack_factor": 1.01,
+          "phases": [
+            {
+              "name": "Primal Convergence",
+              "threshold": 1.0,
+              "mechanic": "resource_drain",
+              "power": 2,
+              "description": "Each third turn, the guardian drains up to 2 mana from living challengers who use that resource.",
+              "telegraph": "Each third turn, the guardian drains up to 2 mana from living challengers who use that resource.",
+              "defense": 1.04,
+              "attack": 1.0,
+              "initiative": 1.0,
+              "theme": "arcane",
+              "resource": "mana"
+            },
+            {
+              "name": "Tempest Attendant",
+              "threshold": 0.66,
+              "mechanic": "summon",
+              "power": 1,
+              "description": "Each third turn, the guardian attempts to call a storm elemental within the battle's summon limit.",
+              "telegraph": "Each third turn, the guardian attempts to call a storm elemental within the battle's summon limit.",
+              "defense": 1.08,
+              "attack": 1.06,
+              "initiative": 1.04,
+              "theme": "lightning",
+              "summon": "storm_elemental",
+              "entry_shield": 0.07
+            },
+            {
+              "name": "Elemental Crown",
+              "threshold": 0.33,
+              "mechanic": "pulse",
+              "power": 0.06,
+              "description": "Each third turn, a lightning wave strikes all living challengers.",
+              "telegraph": "Each third turn, a lightning wave strikes all living challengers.",
+              "defense": 0.88,
+              "attack": 1.17,
+              "initiative": 1.08,
+              "theme": "lightning",
+              "damage_type": "lightning"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "infernal_gate",
+    "name": "The Infernal Gate",
+    "story": "The Obsidian Meridian connects Eldervale to a realm of warmth, stone and ember. Its inhabitants are divided over whether to seal the passage. The guild seeks a freely negotiated pact, not the punishment of an entire people.",
+    "color": "#c05b62",
+    "background": "obsidian_fortress",
+    "missions": [
+      {
+        "id": "ember_treaty",
+        "name": "The Ember Treaty",
+        "story": "The basalt stronghold hosts a formal gathering of infernal artisans, emissaries and their allies.",
+        "rank": 6,
+        "level": 148,
+        "size": 5,
+        "reward": 395,
+        "background": "obsidian_fortress",
+        "difficulty": "expert",
+        "round_limit": 80,
+        "encounter": [
+          {
+            "name": "Velkas Cinderseal",
+            "faction_id": "infernals",
+            "archetype": "warlock",
+            "appearance": "adult crimson-gray horned humanoid in elegant black-and-burgundy robe",
+            "level": 148,
+            "gender": "male"
+          },
+          {
+            "name": "Saela Ashbrow",
+            "faction_id": "infernals",
+            "archetype": "spellblade",
+            "appearance": "adult copper-red horned humanoid with layered dark armor",
+            "level": 148,
+            "gender": "female"
+          },
+          {
+            "name": "Jorra Coalbranch",
+            "faction_id": "orcs",
+            "archetype": "shaman",
+            "appearance": "adult moss-green orc, bronze earrings and red woven mantle",
+            "level": 147,
+            "gender": "female"
+          },
+          {
+            "name": "Neryx Glowclaw",
+            "faction_id": "dragonkin",
+            "archetype": "summoner",
+            "appearance": "adult black-scaled dragonfolk with amber eyes and dark red cowl",
+            "level": 147,
+            "subtype": "embercrest",
+            "gender": "male"
+          },
+          {
+            "name": "Rina Palevale",
+            "faction_id": "humans",
+            "archetype": "priest",
+            "appearance": "adult human in silver-cream traveling cloak",
+            "level": 146,
+            "gender": "female"
+          }
+        ]
+      },
+      {
+        "id": "labyrinth_of_coals",
+        "name": "The Labyrinth of Coals",
+        "story": "A winding basalt passage tests control and resource discipline as glowing runes flicker from old doors.",
+        "rank": 6,
+        "level": 149,
+        "size": 5,
+        "reward": 430,
+        "background": "infernal_labyrinth",
+        "difficulty": "expert",
+        "round_limit": 82,
+        "encounter": [
+          {
+            "name": "Vharra Coalstep",
+            "faction_id": "infernals",
+            "archetype": "assassin",
+            "appearance": "adult obsidian-horned humanoid with crimson eyes and charcoal cloak",
+            "level": 149,
+            "gender": "female"
+          },
+          {
+            "name": "Zakrin Kindlebrow",
+            "faction_id": "infernals",
+            "archetype": "necromancer",
+            "appearance": "adult infernal with dark reddish skin and bronze-embossed robe",
+            "level": 149,
+            "gender": "male"
+          },
+          {
+            "name": "Gorn Saltskin",
+            "faction_id": "lizardfolk",
+            "archetype": "warrior",
+            "appearance": "adult gray-scaled reptilian traveler with dark leather armor",
+            "level": 148,
+            "gender": "male"
+          },
+          {
+            "name": "Flint Hearthwisp",
+            "faction_id": "elementals",
+            "archetype": "sorcerer",
+            "appearance": "adult ember-humanoid with brilliant orange luminous veins",
+            "level": 148,
+            "subtype": "fire",
+            "gender": "nonbinary"
+          },
+          {
+            "name": "Tara Duskbridge",
+            "faction_id": "dark_elves",
+            "archetype": "warlock",
+            "appearance": "adult lavender-gray elf with silver hair and rich violet silk",
+            "level": 147,
+            "gender": "female"
+          }
+        ]
+      },
+      {
+        "id": "infernal_accord",
+        "name": "The Infernal Accord",
+        "story": "A sovereign of the Meridian raises an ember court for a final clash. Balance every faction's concerns and rebind the fiery lens.",
+        "rank": 6,
+        "level": 150,
+        "size": 5,
+        "reward": 460,
+        "background": "infernal_labyrinth",
+        "difficulty": "expert",
+        "round_limit": 85,
+        "encounter": [
+          {
+            "name": "Prince Saevor Obsidianheart",
+            "faction_id": "infernals",
+            "archetype": "warlock",
+            "appearance": "adult dark red horned humanoid, black-gold layered robe and red luminous sigils",
+            "level": 150,
+            "resistances": {
+              "fire": 0.35,
+              "holy": -0.2
+            },
+            "gender": "male"
+          },
+          {
+            "name": "Alera Emberveil",
+            "faction_id": "infernals",
+            "archetype": "summoner",
+            "appearance": "adult crimson-horned humanoid with amber light and dark red mantle",
+            "level": 150,
+            "gender": "female"
+          },
+          {
+            "name": "Orrek Ashshield",
+            "faction_id": "orcs",
+            "archetype": "warrior",
+            "appearance": "adult green orc with bronze shoulder armor and black woven cloak",
+            "level": 149,
+            "gender": "male"
+          },
+          {
+            "name": "Drexel Flamefin",
+            "faction_id": "dragonkin",
+            "archetype": "sorcerer",
+            "appearance": "adult ember-red dragonfolk with gold streaks and dark curved horns",
+            "level": 149,
+            "subtype": "embercrest",
+            "gender": "male"
+          },
+          {
+            "name": "Umbra Palequill",
+            "faction_id": "undead",
+            "archetype": "necromancer",
+            "appearance": "skeletal archivist with violet cloth and ivory rune carvings",
+            "level": 148,
+            "subtype": "skeleton",
+            "gender": "male"
+          }
+        ],
+        "boss": {
+          "hp_factor": 1.46,
+          "attack_factor": 1.02,
+          "phases": [
+            {
+              "name": "Obsidian Covenant",
+              "threshold": 1.0,
+              "mechanic": "debuff",
+              "power": 2,
+              "description": "Each third turn, all living challengers receive corrupted for two turns.",
+              "telegraph": "Each third turn, all living challengers receive corrupted for two turns.",
+              "defense": 1.04,
+              "attack": 1.0,
+              "initiative": 1.0,
+              "theme": "unholy",
+              "status": "corrupted"
+            },
+            {
+              "name": "Ember Envoy",
+              "threshold": 0.66,
+              "mechanic": "summon",
+              "power": 1,
+              "description": "Each third turn, the guardian attempts to call a imp within the battle's summon limit.",
+              "telegraph": "Each third turn, the guardian attempts to call a imp within the battle's summon limit.",
+              "defense": 1.08,
+              "attack": 1.06,
+              "initiative": 1.04,
+              "theme": "fire",
+              "summon": "imp",
+              "entry_shield": 0.07
+            },
+            {
+              "name": "Meridian Surge",
+              "threshold": 0.33,
+              "mechanic": "strike",
+              "power": 0.145,
+              "description": "Each third turn, a fire pulse strikes the challenger with the highest remaining health (14% maximum health before mitigation).",
+              "telegraph": "Each third turn, a fire pulse strikes the challenger with the highest remaining health (14% maximum health before mitigation).",
+              "defense": 0.88,
+              "attack": 1.17,
+              "initiative": 1.08,
+              "theme": "fire",
+              "damage_type": "fire"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "fractured_celestium",
+    "name": "The Fractured Celestium",
+    "story": "Above the Lumehaven heights, radiant terraces drift apart in the pale sky. Celestial guardians disagree over who should bear the burden of the Aetherglass fracture. The guild crosses broken marble bridges to reconcile their competing oaths.",
+    "color": "#b9bddb",
+    "background": "fractured_celestium",
+    "missions": [
+      {
+        "id": "terraces_of_dawn",
+        "name": "Terraces of Dawn",
+        "story": "A silver marble staircase leads from the cliffs to the Celestium's lowest terrace.",
+        "rank": 6,
+        "level": 150,
+        "size": 5,
+        "reward": 480,
+        "background": "celestial_court",
+        "difficulty": "expert",
+        "round_limit": 82,
+        "encounter": [
+          {
+            "name": "Aureth Lightwell",
+            "faction_id": "celestials",
+            "archetype": "paladin",
+            "appearance": "adult celestial with folded silver-white wings, ivory armor and luminous halo",
+            "level": 150,
+            "gender": "female"
+          },
+          {
+            "name": "Uriel Dawnmere",
+            "faction_id": "celestials",
+            "archetype": "priest",
+            "appearance": "adult celestial with golden wings and pale lavender robe",
+            "level": 150,
+            "gender": "male"
+          },
+          {
+            "name": "Sylven Starveil",
+            "faction_id": "high_elves",
+            "archetype": "spellblade",
+            "appearance": "adult golden-haired elf, navy and silver ceremonial armor",
+            "level": 149,
+            "gender": "male"
+          },
+          {
+            "name": "Rillia Petalstar",
+            "faction_id": "fae",
+            "archetype": "bard",
+            "appearance": "adult fae with opalescent wings and light silver mantle",
+            "level": 149,
+            "gender": "male"
+          },
+          {
+            "name": "Haran Skybridge",
+            "faction_id": "humans",
+            "archetype": "warrior",
+            "appearance": "adult human with dark hair and navy mail",
+            "level": 148,
+            "gender": "male"
+          }
+        ]
+      },
+      {
+        "id": "astral_divide",
+        "name": "The Astral Divide",
+        "story": "Between drifting terraces, the rival orders compete in a contest to prove which deserves responsibility for the repaired passage.",
+        "rank": 6,
+        "level": 150,
+        "size": 5,
+        "reward": 510,
+        "background": "fractured_celestium",
+        "difficulty": "expert",
+        "round_limit": 85,
+        "encounter": [
+          {
+            "name": "Celira Sunweave",
+            "faction_id": "celestials",
+            "archetype": "spellblade",
+            "appearance": "adult luminous humanoid with gold-tipped wings and ivory-blue armor",
+            "level": 150,
+            "gender": "female"
+          },
+          {
+            "name": "Orin Skywell",
+            "faction_id": "celestials",
+            "archetype": "monk",
+            "appearance": "adult humanoid with pale violet wings and plain silver robe",
+            "level": 150,
+            "gender": "male"
+          },
+          {
+            "name": "Aravel Dawnbrook",
+            "faction_id": "celestials",
+            "archetype": "summoner",
+            "appearance": "adult silver-eyed celestial with pale gold halo and dark-blue mantle",
+            "level": 149,
+            "gender": "female"
+          },
+          {
+            "name": "Velra Embermark",
+            "faction_id": "infernals",
+            "archetype": "spellblade",
+            "appearance": "adult copper-red horned envoy in silver-trimmed burgundy armor",
+            "level": 149,
+            "gender": "male"
+          },
+          {
+            "name": "Athis Mirrorleaf",
+            "faction_id": "wood_elves",
+            "archetype": "druid",
+            "appearance": "adult elf with amber-white braided hair and leaf cloak",
+            "level": 148,
+            "gender": "male"
+          }
+        ]
+      },
+      {
+        "id": "celestial_resolve",
+        "name": "Celestial Resolve",
+        "story": "A fallen guardian protects the upper lens from those who would claim it. The final celestial trial demonstrates that light can protect freedom without demanding obedience.",
+        "rank": 6,
+        "level": 150,
+        "size": 5,
+        "reward": 540,
+        "background": "fractured_celestium",
+        "difficulty": "expert",
+        "round_limit": 85,
+        "encounter": [
+          {
+            "name": "Guardian Isethel Sunfracture",
+            "faction_id": "celestials",
+            "archetype": "paladin",
+            "appearance": "adult celestial with broken luminous halo, silver-violet feathered wings and carved pearl armor",
+            "level": 150,
+            "resistances": {
+              "holy": 0.36,
+              "unholy": -0.2
+            },
+            "gender": "female"
+          },
+          {
+            "name": "Seva Lightchime",
+            "faction_id": "celestials",
+            "archetype": "priest",
+            "appearance": "adult white-winged celestial, golden eyes and cream ceremonial robe",
+            "level": 150,
+            "gender": "female"
+          },
+          {
+            "name": "Rethura Starveil",
+            "faction_id": "celestials",
+            "archetype": "summoner",
+            "appearance": "adult indigo-winged celestial with pale light circles",
+            "level": 149,
+            "gender": "female"
+          },
+          {
+            "name": "Vesper Emberlace",
+            "faction_id": "infernals",
+            "archetype": "bard",
+            "appearance": "adult copper-red horns, black gold-embroidered cloak",
+            "level": 149,
+            "gender": "male"
+          },
+          {
+            "name": "Nyla Frostpetal",
+            "faction_id": "high_elves",
+            "archetype": "mage",
+            "appearance": "adult white-haired elf with pale blue rune-patterned robe",
+            "level": 148,
+            "gender": "female"
+          }
+        ],
+        "boss": {
+          "hp_factor": 1.49,
+          "attack_factor": 1.03,
+          "phases": [
+            {
+              "name": "Broken Halo",
+              "threshold": 1.0,
+              "mechanic": "shield",
+              "power": 0.08,
+              "description": "Each third turn, the guardian renews a barrier worth 8% of maximum health.",
+              "telegraph": "Each third turn, the guardian renews a barrier worth 8% of maximum health.",
+              "defense": 1.04,
+              "attack": 1.0,
+              "initiative": 1.0,
+              "theme": "holy"
+            },
+            {
+              "name": "Radiant Attendant",
+              "threshold": 0.66,
+              "mechanic": "summon",
+              "power": 1,
+              "description": "Each third turn, the guardian attempts to call a light wisp within the battle's summon limit.",
+              "telegraph": "Each third turn, the guardian attempts to call a light wisp within the battle's summon limit.",
+              "defense": 1.08,
+              "attack": 1.06,
+              "initiative": 1.04,
+              "theme": "holy",
+              "summon": "light_wisp",
+              "entry_shield": 0.07
+            },
+            {
+              "name": "Celestial Accord",
+              "threshold": 0.33,
+              "mechanic": "pulse_debuff",
+              "power": 0.055,
+              "description": "Each third turn, holy energy strikes living challengers and applies exposed.",
+              "telegraph": "Each third turn, holy energy strikes living challengers and applies exposed.",
+              "defense": 0.88,
+              "attack": 1.17,
+              "initiative": 1.08,
+              "theme": "holy",
+              "status": "exposed",
+              "damage_type": "holy"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "ancient_constructs",
+    "name": "Awakening of the Ancient Constructs",
+    "story": "Deep under the old Celestium road, the library of Aetherglass architects wakes its self-directed sentinels. They remember the first agreement imperfectly, but the lens mechanism can be restored by their collective knowledge.",
+    "color": "#85a6aa",
+    "background": "construct_vault",
+    "missions": [
+      {
+        "id": "library_awakens",
+        "name": "The Library Awakens",
+        "story": "An enormous carved library illuminates itself as the guild approaches with fragments of the repaired treaty.",
+        "rank": 6,
+        "level": 150,
+        "size": 5,
+        "reward": 570,
+        "background": "arcane_library",
+        "difficulty": "expert",
+        "round_limit": 85,
+        "encounter": [
+          {
+            "name": "Glyph Asterfold",
+            "faction_id": "constructs",
+            "archetype": "mage",
+            "appearance": "silver metallic humanoid with engraved blue-violet runes",
+            "level": 150,
+            "subtype": "arcane_automaton",
+            "gender": "nonbinary"
+          },
+          {
+            "name": "Kora Brightshard",
+            "faction_id": "constructs",
+            "archetype": "runemaster",
+            "appearance": "translucent teal crystal humanoid with golden lines",
+            "level": 150,
+            "subtype": "crystal_construct",
+            "gender": "nonbinary"
+          },
+          {
+            "name": "Della Ironbloom",
+            "faction_id": "dwarves",
+            "archetype": "runemaster",
+            "appearance": "dwarf with thick dark braids and polished engraved armor",
+            "level": 149,
+            "gender": "female"
+          },
+          {
+            "name": "Zil Parchwick",
+            "faction_id": "goblins",
+            "archetype": "alchemist",
+            "appearance": "olive goblin with leather apron and elaborate copper spectacles",
+            "level": 149,
+            "gender": "male"
+          },
+          {
+            "name": "Vessa Arclight",
+            "faction_id": "high_elves",
+            "archetype": "summoner",
+            "appearance": "adult silvery-haired elf in purple-blue silk robes",
+            "level": 148,
+            "gender": "female"
+          }
+        ]
+      },
+      {
+        "id": "vault_of_firstworks",
+        "name": "Vault of the Firstworks",
+        "story": "A chamber of dormant stone and metallic lifeforms unfolds the lost plans of the Eldervale lens network.",
+        "rank": 6,
+        "level": 150,
+        "size": 5,
+        "reward": 600,
+        "background": "construct_vault",
+        "difficulty": "expert",
+        "round_limit": 88,
+        "encounter": [
+          {
+            "name": "Onyx Thread",
+            "faction_id": "constructs",
+            "archetype": "warrior",
+            "appearance": "heavy slate stone humanoid with bright teal joints",
+            "level": 150,
+            "subtype": "stone_guardian",
+            "gender": "nonbinary"
+          },
+          {
+            "name": "Argent Bell",
+            "faction_id": "constructs",
+            "archetype": "spellblade",
+            "appearance": "polished silver construct with engraved ceremonial plate and indigo seams",
+            "level": 150,
+            "subtype": "enchanted_armor",
+            "gender": "nonbinary"
+          },
+          {
+            "name": "Prism Veil",
+            "faction_id": "constructs",
+            "archetype": "summoner",
+            "appearance": "humanoid crystal body with violet light and amber rune circles",
+            "level": 149,
+            "subtype": "crystal_construct",
+            "gender": "nonbinary"
+          },
+          {
+            "name": "Brell Hearthforge",
+            "faction_id": "dwarves",
+            "archetype": "warrior",
+            "appearance": "dwarf with gray beard and warm-bronze plate",
+            "level": 149,
+            "gender": "male"
+          },
+          {
+            "name": "Vara Sunsong",
+            "faction_id": "humans",
+            "archetype": "bard",
+            "appearance": "adult human with brown curls and violet traveler cloak",
+            "level": 148,
+            "gender": "female"
+          }
+        ]
+      },
+      {
+        "id": "crystal_architect",
+        "name": "The Crystal Architect",
+        "story": "The oldest surviving designer of the moon lenses activates its guardian constructs, then agrees to open the path to the shattered realms.",
+        "rank": 6,
+        "level": 150,
+        "size": 5,
+        "reward": 640,
+        "background": "construct_vault",
+        "difficulty": "expert",
+        "round_limit": 90,
+        "encounter": [
+          {
+            "name": "Architect Axiom-Glass",
+            "faction_id": "constructs",
+            "archetype": "runemaster",
+            "appearance": "tall humanoid faceted obsidian and sapphire construct with luminous geometric face and gold runic crown",
+            "level": 150,
+            "resistances": {
+              "physical": 0.33,
+              "lightning": -0.24
+            },
+            "subtype": "crystal_construct",
+            "gender": "nonbinary"
+          },
+          {
+            "name": "Chord Sableshard",
+            "faction_id": "constructs",
+            "archetype": "spellblade",
+            "appearance": "metal-crystal humanoid with angular armor and violet illumination",
+            "level": 150,
+            "subtype": "metal_golem",
+            "gender": "nonbinary"
+          },
+          {
+            "name": "Vela Marbleline",
+            "faction_id": "constructs",
+            "archetype": "paladin",
+            "appearance": "pale carved stone construct with silver-blue light",
+            "level": 149,
+            "subtype": "stone_guardian",
+            "gender": "nonbinary"
+          },
+          {
+            "name": "Solva Nightlace",
+            "faction_id": "high_elves",
+            "archetype": "mage",
+            "appearance": "adult silver-haired elf with blue embroidered shawl",
+            "level": 149,
+            "gender": "male"
+          },
+          {
+            "name": "Trevix Brasspetal",
+            "faction_id": "goblins",
+            "archetype": "summoner",
+            "appearance": "small green goblin with violet cloak and crystal spectacles",
+            "level": 148,
+            "gender": "male"
+          }
+        ],
+        "boss": {
+          "hp_factor": 1.52,
+          "attack_factor": 1.04,
+          "phases": [
+            {
+              "name": "Ancient Glyph",
+              "threshold": 1.0,
+              "mechanic": "shield",
+              "power": 0.08,
+              "description": "Each third turn, the guardian renews a barrier worth 8% of maximum health.",
+              "telegraph": "Each third turn, the guardian renews a barrier worth 8% of maximum health.",
+              "defense": 1.04,
+              "attack": 1.0,
+              "initiative": 1.0,
+              "theme": "earth"
+            },
+            {
+              "name": "Architect's Attendant",
+              "threshold": 0.66,
+              "mechanic": "summon",
+              "power": 1,
+              "description": "Each third turn, the guardian attempts to call a arcane construct within the battle's summon limit.",
+              "telegraph": "Each third turn, the guardian attempts to call a arcane construct within the battle's summon limit.",
+              "defense": 1.08,
+              "attack": 1.06,
+              "initiative": 1.04,
+              "theme": "arcane",
+              "summon": "arcane_construct",
+              "entry_shield": 0.07
+            },
+            {
+              "name": "Aether Conduit",
+              "threshold": 0.33,
+              "mechanic": "feedback",
+              "power": 0.055,
+              "description": "Each third turn, a arcane backlash damages living challengers and drains 1 action point.",
+              "telegraph": "Each third turn, a arcane backlash damages living challengers and drains 1 action point.",
+              "defense": 0.88,
+              "attack": 1.17,
+              "initiative": 1.08,
+              "theme": "arcane",
+              "damage_type": "arcane"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "shattered_realms",
+    "name": "The Shattered Realms",
+    "story": "All seven lenses now resonate within a single fractured place, a lost convergence suspended outside the ordinary map of Eldervale. The original architects designed the Accord to be rewritten by future generations. An unlikely gathering from all sixteen peoples meets to choose a new promise.",
+    "color": "#c1a8e1",
+    "background": "shattered_realms",
+    "missions": [
+      {
+        "id": "shards_of_the_promise",
+        "name": "Shards of the Promise",
+        "story": "The Eighth Bridge connects a series of floating islands. Its guardians embody the many peoples who first made the agreement.",
+        "rank": 6,
+        "level": 150,
+        "size": 5,
+        "reward": 670,
+        "background": "shattered_realms",
+        "difficulty": "expert",
+        "round_limit": 88,
+        "encounter": [
+          {
+            "name": "Thaela Sunroot",
+            "faction_id": "wood_elves",
+            "archetype": "druid",
+            "appearance": "adult elf in emerald-gold leaf robes with long amber braid",
+            "level": 150,
+            "gender": "female"
+          },
+          {
+            "name": "Vorrak Thunderarm",
+            "faction_id": "orcs",
+            "archetype": "berserker",
+            "appearance": "adult green orc with iron-gray armor and bronze clasp",
+            "level": 150,
+            "gender": "male"
+          },
+          {
+            "name": "Ixa Coralbrow",
+            "faction_id": "lizardfolk",
+            "archetype": "shaman",
+            "appearance": "adult green-blue reptilian traveler with carved bead shoulder mantle",
+            "level": 149,
+            "gender": "male"
+          },
+          {
+            "name": "Nethra Quietname",
+            "faction_id": "undead",
+            "archetype": "necromancer",
+            "appearance": "skeletal scholar in violet ivory-trimmed ceremonial cloth",
+            "level": 149,
+            "subtype": "skeleton",
+            "gender": "female"
+          },
+          {
+            "name": "Rava Whitewing",
+            "faction_id": "celestials",
+            "archetype": "priest",
+            "appearance": "adult celestial in cream robes with white-gold wings",
+            "level": 148,
+            "gender": "female"
+          }
+        ]
+      },
+      {
+        "id": "spiral_of_worlds",
+        "name": "Spiral of Worlds",
+        "story": "The Spire of Eternity reveals a stairway formed by the intertwined histories of every realm. A mixed team holds the final gate.",
+        "rank": 6,
+        "level": 150,
+        "size": 5,
+        "reward": 700,
+        "background": "eternity_spire",
+        "difficulty": "expert",
+        "round_limit": 90,
+        "encounter": [
+          {
+            "name": "Fela Mirrorlight",
+            "faction_id": "fae",
+            "archetype": "summoner",
+            "appearance": "adult violet-blue fae with opalescent silver wings",
+            "level": 150,
+            "gender": "female"
+          },
+          {
+            "name": "Azhon Scaleheart",
+            "faction_id": "dragonkin",
+            "archetype": "warrior",
+            "appearance": "adult red-copper dragonfolk, amber eyes and ornate bronze armor",
+            "level": 150,
+            "subtype": "embercrest",
+            "gender": "male"
+          },
+          {
+            "name": "Velira Duskbloom",
+            "faction_id": "dark_elves",
+            "archetype": "warlock",
+            "appearance": "adult dark elf with gray lavender skin and white hair",
+            "level": 149,
+            "gender": "female"
+          },
+          {
+            "name": "Pella Brightseam",
+            "faction_id": "goblins",
+            "archetype": "alchemist",
+            "appearance": "adult olive goblin in green-gold workshop robe",
+            "level": 149,
+            "gender": "female"
+          },
+          {
+            "name": "Tarn Greyfold",
+            "faction_id": "trolls",
+            "archetype": "warrior",
+            "appearance": "adult blue-gray troll, slate ceremonial armor and blue woven cloak",
+            "level": 148,
+            "gender": "male"
+          }
+        ]
+      },
+      {
+        "id": "accord_rewritten",
+        "name": "The Accord Rewritten",
+        "story": "The Keeper of the original Aetherglass calls the old lens guardians in one final test. Complete the new freely chosen pact and begin Eldervale's next age.",
+        "rank": 6,
+        "level": 150,
+        "size": 5,
+        "reward": 760,
+        "background": "eternity_spire",
+        "difficulty": "expert",
+        "round_limit": 95,
+        "encounter": [
+          {
+            "name": "Keeper Eryndel Aetherglass",
+            "faction_id": "high_elves",
+            "archetype": "summoner",
+            "appearance": "adult ancient elf with silver-blue hair, gold-violet archive robes and orbiting crystal lens fragments",
+            "level": 150,
+            "resistances": {
+              "arcane": 0.35,
+              "physical": -0.14,
+              "shadow": -0.1
+            },
+            "gender": "male"
+          },
+          {
+            "name": "Aster Quartzline",
+            "faction_id": "constructs",
+            "archetype": "runemaster",
+            "appearance": "tall pale-blue crystalline humanoid with precious gold runes",
+            "level": 150,
+            "subtype": "crystal_construct",
+            "gender": "nonbinary"
+          },
+          {
+            "name": "Vexa Starcoal",
+            "faction_id": "infernals",
+            "archetype": "spellblade",
+            "appearance": "adult dark-red horned humanoid with obsidian and gold armor",
+            "level": 149,
+            "gender": "female"
+          },
+          {
+            "name": "Zephyr Lumecrest",
+            "faction_id": "elementals",
+            "archetype": "mage",
+            "appearance": "adult airy humanoid with silver swirling mist contours",
+            "level": 149,
+            "subtype": "air",
+            "gender": "nonbinary"
+          },
+          {
+            "name": "Durra Stoneveil",
+            "faction_id": "dwarves",
+            "archetype": "paladin",
+            "appearance": "adult dwarf woman with ash-gray braids, engraved pearl bronze armor",
+            "level": 148,
+            "gender": "female"
+          }
+        ],
+        "boss": {
+          "hp_factor": 1.55,
+          "attack_factor": 1.05,
+          "phases": [
+            {
+              "name": "Shattered Lenses",
+              "threshold": 1.0,
+              "mechanic": "purge",
+              "power": 1,
+              "description": "Each third turn, each living challenger loses one positive effect as the guardian changes the weave.",
+              "telegraph": "Each third turn, each living challenger loses one positive effect as the guardian changes the weave.",
+              "defense": 1.04,
+              "attack": 1.0,
+              "initiative": 1.0,
+              "theme": "arcane"
+            },
+            {
+              "name": "The Lens Guardians",
+              "threshold": 0.66,
+              "mechanic": "summon",
+              "power": 1,
+              "description": "Each third turn, the guardian attempts to call a stone elemental within the battle's summon limit.",
+              "telegraph": "Each third turn, the guardian attempts to call a stone elemental within the battle's summon limit.",
+              "defense": 1.08,
+              "attack": 1.06,
+              "initiative": 1.04,
+              "theme": "earth",
+              "summon": "stone_elemental",
+              "entry_shield": 0.07
+            },
+            {
+              "name": "Unwritten Covenant",
+              "threshold": 0.33,
+              "mechanic": "pulse_debuff",
+              "power": 0.064,
+              "description": "Each third turn, arcane energy strikes living challengers and applies spell vulnerability.",
+              "telegraph": "Each third turn, arcane energy strikes living challengers and applies spell vulnerability.",
+              "defense": 0.88,
+              "attack": 1.17,
+              "initiative": 1.08,
+              "theme": "arcane",
+              "status": "spell_vulnerability",
+              "damage_type": "arcane"
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

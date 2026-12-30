@@ -1,0 +1,512 @@
+{
+  "factions": {
+    "romans": {
+      "id": "romans",
+      "name": "Romans",
+      "description": "Schools attached to Italian and imperial municipalities. Their arena banners celebrate rehearsed formations; all contestants may learn every role.",
+      "theme": "crimson rectangular banner, bronze laurel and eagle motif",
+      "icon_prompt": "crimson rectangular banner, bronze laurel and eagle motif, single centered antique bronze relief school emblem",
+      "color": "#d37a64",
+      "bonus_stat": "defense",
+      "bonus_two": 0.024,
+      "bonus_three": 0.036,
+      "bonus_four": 0.048,
+      "bonus_five": 0.06,
+      "set_id": "faction_romans",
+      "set_name": "Legionary Standard"
+    },
+    "greeks": {
+      "id": "greeks",
+      "name": "Greeks",
+      "description": "Contestants from Aegean and eastern Mediterranean cities. Their schools draw on athletic festivals, public contests and varied city traditions.",
+      "theme": "indigo and ivory geometric meander, olive wreath",
+      "icon_prompt": "indigo and ivory geometric meander, olive wreath, single centered antique bronze relief school emblem",
+      "color": "#85aed2",
+      "bonus_stat": "status_accuracy",
+      "bonus_two": 0.022,
+      "bonus_three": 0.032,
+      "bonus_four": 0.042,
+      "bonus_five": 0.052,
+      "set_id": "faction_greeks",
+      "set_name": "Hellenic Laurels"
+    },
+    "germanic_tribes": {
+      "id": "germanic_tribes",
+      "name": "Germanic Tribes",
+      "description": "A fictional association of competitors from northern river valleys and frontier markets. Their banners celebrate oak craftsmanship and organized school drills.",
+      "theme": "oak-leaf relief, warm iron and blue-grey woven banner",
+      "icon_prompt": "oak-leaf relief, warm iron and blue-grey woven banner, single centered antique bronze relief school emblem",
+      "color": "#b0bfc4",
+      "bonus_stat": "attack",
+      "bonus_two": 0.012,
+      "bonus_three": 0.018,
+      "bonus_four": 0.024,
+      "bonus_five": 0.03,
+      "set_id": "faction_germanic_tribes",
+      "set_name": "Northern Oak"
+    },
+    "gauls": {
+      "id": "gauls",
+      "name": "Gauls",
+      "description": "Competitors drawn from western towns and river trade routes, bringing diverse local and adopted arena traditions.",
+      "theme": "spiral bronze torc, green enamel and ochre cloth",
+      "icon_prompt": "spiral bronze torc, green enamel and ochre cloth, single centered antique bronze relief school emblem",
+      "color": "#a5ba74",
+      "bonus_stat": "crit",
+      "bonus_two": 0.028,
+      "bonus_three": 0.042,
+      "bonus_four": 0.055,
+      "bonus_five": 0.064,
+      "set_id": "faction_gauls",
+      "set_name": "Gaulish Torc"
+    },
+    "thracians": {
+      "id": "thracians",
+      "name": "Thracians",
+      "description": "Gladiators representing Balkan and coastal schools, whose distinctive metalwork and horse motifs inspire their exhibition banners.",
+      "theme": "silver horse-head ornament, deep red woven borders",
+      "icon_prompt": "silver horse-head ornament, deep red woven borders, single centered antique bronze relief school emblem",
+      "color": "#c58cb4",
+      "bonus_stat": "evasion",
+      "bonus_two": 0.012,
+      "bonus_three": 0.02,
+      "bonus_four": 0.027,
+      "bonus_five": 0.034,
+      "set_id": "faction_thracians",
+      "set_name": "Thracian Fury"
+    },
+    "numidians": {
+      "id": "numidians",
+      "name": "Numidians",
+      "description": "Contestants affiliated with North African inland and coastal communities. Their school tradition emphasizes coordinated movement in the arena.",
+      "theme": "rounded bronze rosette, ochre and indigo textile",
+      "icon_prompt": "rounded bronze rosette, ochre and indigo textile, single centered antique bronze relief school emblem",
+      "color": "#c8a265",
+      "bonus_stat": "initiative",
+      "bonus_two": 0.024,
+      "bonus_three": 0.035,
+      "bonus_four": 0.046,
+      "bonus_five": 0.057,
+      "set_id": "faction_numidians",
+      "set_name": "Numidian Vanguard"
+    },
+    "egyptians": {
+      "id": "egyptians",
+      "name": "Egyptians",
+      "description": "Gladiators of the Nile valley and Mediterranean ports, with multiple cultural traditions shared across the arenas.",
+      "theme": "lotus-shaped bronze emblem, turquoise glazed decoration",
+      "icon_prompt": "lotus-shaped bronze emblem, turquoise glazed decoration, single centered antique bronze relief school emblem",
+      "color": "#7cbec7",
+      "bonus_stat": "resistance",
+      "bonus_two": 0.012,
+      "bonus_three": 0.02,
+      "bonus_four": 0.027,
+      "bonus_five": 0.034,
+      "set_id": "faction_egyptians",
+      "set_name": "Nile Guard"
+    },
+    "nubians": {
+      "id": "nubians",
+      "name": "Nubians",
+      "description": "A fictional school network inspired by the diverse Kushite and Nile trade regions, known for fine textiles and ornament in its arena identity.",
+      "theme": "copper-gold ram motif, colorful geometric glass inlay",
+      "icon_prompt": "copper-gold ram motif, colorful geometric glass inlay, single centered antique bronze relief school emblem",
+      "color": "#d4a84e",
+      "bonus_stat": "accuracy",
+      "bonus_two": 0.024,
+      "bonus_three": 0.036,
+      "bonus_four": 0.048,
+      "bonus_five": 0.06,
+      "set_id": "faction_nubians",
+      "set_name": "Kushite Archer"
+    },
+    "parthians": {
+      "id": "parthians",
+      "name": "Parthians",
+      "description": "Contestants from eastern routes and cosmopolitan cities, with belted tunics, decorative jewelry and a long history of cross-cultural contact.",
+      "theme": "gold rosette with garnet and turquoise inlay, plum cloth",
+      "icon_prompt": "gold rosette with garnet and turquoise inlay, plum cloth, single centered antique bronze relief school emblem",
+      "color": "#b699cd",
+      "bonus_stat": "initiative",
+      "bonus_two": 0.024,
+      "bonus_three": 0.035,
+      "bonus_four": 0.046,
+      "bonus_five": 0.057,
+      "set_id": "faction_parthians",
+      "set_name": "Parthian Marksman"
+    },
+    "iberians": {
+      "id": "iberians",
+      "name": "Iberians",
+      "description": "Schools inspired by the varied peoples and cities of the Iberian peninsula, with woven textiles and distinct local metal artistry.",
+      "theme": "bronze sun disk with flowing geometric curves, terracotta-red field",
+      "icon_prompt": "bronze sun disk with flowing geometric curves, terracotta-red field, single centered antique bronze relief school emblem",
+      "color": "#d58c59",
+      "bonus_stat": "attack",
+      "bonus_two": 0.013,
+      "bonus_three": 0.02,
+      "bonus_four": 0.027,
+      "bonus_five": 0.034,
+      "set_id": "faction_iberians",
+      "set_name": "Iberian Duelist"
+    },
+    "britons": {
+      "id": "britons",
+      "name": "Britons",
+      "description": "A fictional federation of contestants from British Iron Age and Roman-era trade communities whose ornaments celebrate intricate curves and local workmanship.",
+      "theme": "gold torc and curved enamel pattern, muted sea-green motif",
+      "icon_prompt": "gold torc and curved enamel pattern, muted sea-green motif, single centered antique bronze relief school emblem",
+      "color": "#94b7a4",
+      "bonus_stat": "resistance",
+      "bonus_two": 0.012,
+      "bonus_three": 0.02,
+      "bonus_four": 0.027,
+      "bonus_five": 0.034,
+      "set_id": "faction_britons",
+      "set_name": "Island Veteran"
+    },
+    "sarmatians": {
+      "id": "sarmatians",
+      "name": "Sarmatians",
+      "description": "Arena schools inspired by Eurasian steppe communities and their exchange of craftsmanship across caravan and river routes.",
+      "theme": "gold animal-form clasp with turquoise stone inlay, warm white field",
+      "icon_prompt": "gold animal-form clasp with turquoise stone inlay, warm white field, single centered antique bronze relief school emblem",
+      "color": "#c9b594",
+      "bonus_stat": "defense",
+      "bonus_two": 0.03,
+      "bonus_three": 0.045,
+      "bonus_four": 0.058,
+      "bonus_five": 0.07,
+      "set_id": "faction_sarmatians",
+      "set_name": "Sarmatian Iron"
+    }
+  },
+  "sets": {
+    "faction_romans": {
+      "name": "Legionary Standard",
+      "theme": "red linen, polished bronze and laurel standards",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "evasion": 0.015,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.015,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "romans"
+    },
+    "faction_greeks": {
+      "name": "Hellenic Laurels",
+      "theme": "olive branches, bronze and Greek meander ornament",
+      "bonuses": {
+        "2": {
+          "status_accuracy": 0.015
+        },
+        "4": {
+          "status_resistance": 0.02,
+          "hp": 18
+        },
+        "6": {
+          "hp": 18,
+          "status_accuracy": 0.015
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "greeks"
+    },
+    "faction_germanic_tribes": {
+      "name": "Northern Oak",
+      "theme": "dark amber, wood-grain detail and bronze geometric ornament",
+      "bonuses": {
+        "2": {
+          "hp": 20
+        },
+        "4": {
+          "attack": 2,
+          "defense": 2
+        },
+        "6": {
+          "hp": 25,
+          "resistance": 0.012
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "germanic_tribes"
+    },
+    "faction_gauls": {
+      "name": "Gaulish Torc",
+      "theme": "golden bronze torc-like ornament and green textile",
+      "bonuses": {
+        "2": {
+          "accuracy": 0.012
+        },
+        "4": {
+          "crit": 0.018,
+          "initiative": 1
+        },
+        "6": {
+          "attack": 2,
+          "accuracy": 0.02
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "gauls"
+    },
+    "faction_thracians": {
+      "name": "Thracian Fury",
+      "theme": "dark red fabric, bronze geometric borders and curved stylized motifs",
+      "bonuses": {
+        "2": {
+          "attack": 2
+        },
+        "4": {
+          "crit": 0.015,
+          "attack": 2
+        },
+        "6": {
+          "accuracy": 0.02,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "thracians"
+    },
+    "faction_numidians": {
+      "name": "Numidian Vanguard",
+      "theme": "ochre woven textile and light bronze decoration",
+      "bonuses": {
+        "2": {
+          "defense": 3
+        },
+        "4": {
+          "hp": 25,
+          "resistance": 0.01
+        },
+        "6": {
+          "defense": 3,
+          "status_resistance": 0.02
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "numidians"
+    },
+    "faction_egyptians": {
+      "name": "Nile Guard",
+      "theme": "blue faience details, linen and gold-toned bronze",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "evasion": 0.015,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.015,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "egyptians"
+    },
+    "faction_nubians": {
+      "name": "Kushite Archer",
+      "theme": "dark blue and bronze, carved ancient geometric forms",
+      "bonuses": {
+        "2": {
+          "status_accuracy": 0.015
+        },
+        "4": {
+          "status_resistance": 0.02,
+          "hp": 18
+        },
+        "6": {
+          "hp": 18,
+          "status_accuracy": 0.015
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "nubians"
+    },
+    "faction_parthians": {
+      "name": "Parthian Marksman",
+      "theme": "patterned woven cloth, bronze and dark red decorative strips",
+      "bonuses": {
+        "2": {
+          "hp": 20
+        },
+        "4": {
+          "attack": 2,
+          "defense": 2
+        },
+        "6": {
+          "hp": 25,
+          "resistance": 0.012
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "parthians"
+    },
+    "faction_iberians": {
+      "name": "Iberian Duelist",
+      "theme": "engraved iron and copper geometric motifs",
+      "bonuses": {
+        "2": {
+          "accuracy": 0.012
+        },
+        "4": {
+          "crit": 0.018,
+          "initiative": 1
+        },
+        "6": {
+          "attack": 2,
+          "accuracy": 0.02
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "iberians"
+    },
+    "faction_britons": {
+      "name": "Island Veteran",
+      "theme": "dark green enamel, hammered bronze and curved ancient ornament",
+      "bonuses": {
+        "2": {
+          "attack": 2
+        },
+        "4": {
+          "crit": 0.015,
+          "attack": 2
+        },
+        "6": {
+          "accuracy": 0.02,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "britons"
+    },
+    "faction_sarmatians": {
+      "name": "Sarmatian Iron",
+      "theme": "overlapping period scale motifs and dark bronze trim",
+      "bonuses": {
+        "2": {
+          "defense": 3
+        },
+        "4": {
+          "hp": 25,
+          "resistance": 0.01
+        },
+        "6": {
+          "defense": 3,
+          "status_resistance": 0.02
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "sarmatians"
+    }
+  },
+  "tiers": [
+    [
+      0,
+      "Visitor"
+    ],
+    [
+      15,
+      "School Contact"
+    ],
+    [
+      50,
+      "Recognized"
+    ],
+    [
+      120,
+      "Honored Athlete"
+    ],
+    [
+      250,
+      "Laurel Bearer"
+    ],
+    [
+      450,
+      "National Champion"
+    ]
+  ],
+  "gear_tiers": [
+    [
+      1,
+      7,
+      1,
+      5
+    ],
+    [
+      2,
+      16,
+      2,
+      20
+    ],
+    [
+      3,
+      28,
+      3,
+      40
+    ],
+    [
+      4,
+      45,
+      4,
+      70
+    ],
+    [
+      5,
+      65,
+      5,
+      100
+    ]
+  ],
+  "contracts": {
+    "daily": {
+      "target": 2,
+      "reputation": 10,
+      "credits": 5
+    },
+    "weekly": {
+      "target": 8,
+      "reputation": 30,
+      "credits": 15
+    }
+  },
+  "assignment": "explicit",
+  "shop_supplies": {
+    "id": "supplies",
+    "name": "Armory Supply Chest",
+    "tier": 1,
+    "cost": 4,
+    "kind": "materials",
+    "materials": {
+      "components": 5,
+      "alloy": 1,
+      "cores": 0
+    }
+  },
+  "label": "Nation",
+  "label_plural": "Nations",
+  "group_label": "Nation"
+}

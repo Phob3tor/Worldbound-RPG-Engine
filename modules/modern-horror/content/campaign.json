@@ -1,0 +1,1685 @@
+[
+  {
+    "id": "whispers",
+    "name": "Whispers in the Dark",
+    "story": "The city of Vesperbridge has slept over the Veil for centuries. When the population begins dreaming of a missing station, the Lantern Watch asks the Sanctuary to investigate. The first fracture threatens to expose the secret world.",
+    "color": "#8495a9",
+    "background": "subway",
+    "missions": [
+      {
+        "id": "last_train",
+        "name": "The Last Train",
+        "story": "A phantom train stops at a station omitted from official maps. Its passengers do not remember their destination.",
+        "rank": 1,
+        "level": 1,
+        "size": 2,
+        "reward": 8,
+        "background": "subway",
+        "difficulty": "normal",
+        "round_limit": 45,
+        "encounter": [
+          {
+            "name": "Mara Vale",
+            "faction_id": "hunters",
+            "archetype": "guardian",
+            "appearance": "charcoal raincoat, brass lantern badge and worn leather gloves",
+            "level": 1
+          },
+          {
+            "name": "The Silent Passenger",
+            "faction_id": "spirits",
+            "archetype": "hexbinder",
+            "appearance": "translucent 1930s commuter silhouette, trailing luminous tickets",
+            "level": 1
+          }
+        ]
+      },
+      {
+        "id": "empty_ward",
+        "name": "Empty Ward",
+        "story": "The patients of a closed hospital can still be heard in its corridors. The ward's antique radio repeats a warning.",
+        "rank": 1,
+        "level": 3,
+        "size": 3,
+        "reward": 12,
+        "background": "hospital",
+        "difficulty": "normal",
+        "round_limit": 48,
+        "encounter": [
+          {
+            "name": "Nurse Corvin",
+            "faction_id": "spirits",
+            "archetype": "channeler",
+            "appearance": "pale spectral uniform and a halo of drifting dust",
+            "level": 3
+          },
+          {
+            "name": "Rook of Ward Nine",
+            "faction_id": "killers",
+            "archetype": "nightstalker",
+            "appearance": "plain rain-streaked coat and porcelain half mask",
+            "level": 3
+          },
+          {
+            "name": "Anwen Reed",
+            "faction_id": "hunters",
+            "archetype": "exorcist",
+            "appearance": "navy field jacket and old lantern medallion",
+            "level": 2
+          }
+        ]
+      },
+      {
+        "id": "echo_keeper",
+        "name": "The Echo Keeper",
+        "story": "An apparition guards the ledger of forgotten passengers. Recover it before the station vanishes again.",
+        "rank": 2,
+        "level": 5,
+        "size": 3,
+        "reward": 19,
+        "background": "subway",
+        "difficulty": "normal",
+        "round_limit": 55,
+        "encounter": [
+          {
+            "name": "The Echo Keeper",
+            "faction_id": "spirits",
+            "archetype": "occultist",
+            "appearance": "elongated spectral stationmaster, silver chain and a blank face",
+            "level": 5
+          },
+          {
+            "name": "Hollis Wren",
+            "faction_id": "spirits",
+            "archetype": "hexbinder",
+            "appearance": "hollow eyes beneath a conductor hat, blue spectral aura",
+            "level": 5
+          },
+          {
+            "name": "Miriam Locke",
+            "faction_id": "hunters",
+            "archetype": "guardian",
+            "appearance": "antique ward pendant and heavy gray coat",
+            "level": 4
+          }
+        ],
+        "boss": {
+          "hp_factor": 1.2,
+          "attack_factor": 0.94,
+          "phases": [
+            {
+              "name": "Lost Tickets",
+              "threshold": 1.0,
+              "mechanic": "drain",
+              "power": 1,
+              "description": "Each third turn, all living challengers lose 1 AP.",
+              "telegraph": "Each third turn, all living challengers lose 1 AP.",
+              "defense": 1.04,
+              "attack": 1.0,
+              "initiative": 1.0,
+              "theme": "spectral"
+            },
+            {
+              "name": "Echo of Silence",
+              "threshold": 0.66,
+              "mechanic": "debuff",
+              "power": 2,
+              "description": "Each third turn, all living challengers receive slowed for two turns.",
+              "telegraph": "Each third turn, all living challengers receive slowed for two turns.",
+              "defense": 1.08,
+              "attack": 1.06,
+              "initiative": 1.04,
+              "theme": "spectral",
+              "status": "slowed",
+              "entry_shield": 0.07
+            },
+            {
+              "name": "Departing Train",
+              "threshold": 0.33,
+              "mechanic": "pulse",
+              "power": 0.047,
+              "description": "Each third turn, a wave of spectral energy strikes all living challengers.",
+              "telegraph": "Each third turn, a wave of spectral energy strikes all living challengers.",
+              "defense": 0.88,
+              "attack": 1.17,
+              "initiative": 1.08,
+              "theme": "spectral",
+              "damage_type": "spectral"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "blood_court",
+    "name": "The Blood Court",
+    "story": "The crimson aristocracy believes the stolen ledger records the names of its oldest sworn bloodlines. A duel of etiquette and forbidden rites unfolds in a manor that appears only in rain.",
+    "color": "#a6445f",
+    "background": "manor",
+    "missions": [
+      {
+        "id": "midnight_invitation",
+        "name": "Midnight Invitation",
+        "story": "Follow a wax-sealed invitation through a hotel's unlit ballroom and meet the Court's envoys.",
+        "rank": 2,
+        "level": 7,
+        "size": 3,
+        "reward": 21,
+        "background": "hotel",
+        "difficulty": "normal",
+        "round_limit": 52,
+        "encounter": [
+          {
+            "name": "Lady Iona Sable",
+            "faction_id": "vampires",
+            "archetype": "bloodmancer",
+            "appearance": "silk burgundy evening coat and delicate fangs",
+            "level": 7
+          },
+          {
+            "name": "Niko Morrow",
+            "faction_id": "vampires",
+            "archetype": "nightstalker",
+            "appearance": "modern designer suit, garnet cufflinks",
+            "level": 7
+          },
+          {
+            "name": "Galen Roe",
+            "faction_id": "killers",
+            "archetype": "reaper",
+            "appearance": "black formal coat and silver masquerade mask",
+            "level": 6
+          }
+        ]
+      },
+      {
+        "id": "silent_banquet",
+        "name": "The Silent Banquet",
+        "story": "The banquet guests are frozen in a timeless dance. A loyal guard keeps the Court's oldest records.",
+        "rank": 2,
+        "level": 12,
+        "size": 4,
+        "reward": 26,
+        "background": "manor",
+        "difficulty": "normal",
+        "round_limit": 58,
+        "encounter": [
+          {
+            "name": "Dorian Vey",
+            "faction_id": "vampires",
+            "archetype": "guardian",
+            "appearance": "obsidian scale coat and red glass ring",
+            "level": 12
+          },
+          {
+            "name": "Vera Hush",
+            "faction_id": "vampires",
+            "archetype": "hexbinder",
+            "appearance": "high lace collar, silver hair and crimson eyes",
+            "level": 12
+          },
+          {
+            "name": "Soren Ashby",
+            "faction_id": "vampires",
+            "archetype": "nightstalker",
+            "appearance": "faded brocade waistcoat and violet undercut",
+            "level": 11
+          },
+          {
+            "name": "Farah Dusk",
+            "faction_id": "vampires",
+            "archetype": "channeler",
+            "appearance": "matte black silk and looping threads of red light",
+            "level": 11
+          }
+        ]
+      },
+      {
+        "id": "crimson_regent",
+        "name": "Crimson Regent",
+        "story": "The Regent offers safe passage for a price: prove that mortal and monstrous allies can coexist.",
+        "rank": 3,
+        "level": 18,
+        "size": 4,
+        "reward": 35,
+        "background": "manor",
+        "difficulty": "normal",
+        "round_limit": 62,
+        "encounter": [
+          {
+            "name": "Regent Lysandra",
+            "faction_id": "vampires",
+            "archetype": "bloodmancer",
+            "appearance": "ruby ceremonial collar and antique silver filigree",
+            "level": 18
+          },
+          {
+            "name": "Orren Maris",
+            "faction_id": "vampires",
+            "archetype": "guardian",
+            "appearance": "velvet guard uniform, dark bronze clasp",
+            "level": 18
+          },
+          {
+            "name": "Tessa Caul",
+            "faction_id": "vampires",
+            "archetype": "hexbinder",
+            "appearance": "elegant gloves, blood-red occult sigils",
+            "level": 17
+          },
+          {
+            "name": "Basil Nyte",
+            "faction_id": "vampires",
+            "archetype": "reaper",
+            "appearance": "ebony evening wear, pale eyes",
+            "level": 17
+          }
+        ],
+        "boss": {
+          "hp_factor": 1.24,
+          "attack_factor": 0.95,
+          "phases": [
+            {
+              "name": "Cerulean Oath",
+              "threshold": 1.0,
+              "mechanic": "shield",
+              "power": 0.07,
+              "description": "Each third turn, the guardian renews a barrier worth 7% of maximum HP.",
+              "telegraph": "Each third turn, the guardian renews a barrier worth 7% of maximum HP.",
+              "defense": 1.04,
+              "attack": 1.0,
+              "initiative": 1.0,
+              "theme": "blood"
+            },
+            {
+              "name": "Crimson Restoration",
+              "threshold": 0.66,
+              "mechanic": "repair",
+              "power": 0.045,
+              "description": "Each third turn, the guardian restores up to 4.5% of maximum HP without resetting phases.",
+              "telegraph": "Each third turn, the guardian restores up to 4.5% of maximum HP without resetting phases.",
+              "defense": 1.08,
+              "attack": 1.06,
+              "initiative": 1.04,
+              "theme": "blood",
+              "entry_shield": 0.07
+            },
+            {
+              "name": "Regent's Thirst",
+              "threshold": 0.33,
+              "mechanic": "strike",
+              "power": 0.128,
+              "description": "Each third turn, the highest-HP challenger is struck by a blood surge (13% maximum HP before mitigation).",
+              "telegraph": "Each third turn, the highest-HP challenger is struck by a blood surge (13% maximum HP before mitigation).",
+              "defense": 0.88,
+              "attack": 1.17,
+              "initiative": 1.08,
+              "theme": "blood",
+              "damage_type": "blood"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "forgotten_cemetery",
+    "name": "The Forgotten Cemetery",
+    "story": "The Regent's bargain reveals graveyards built on the bones of the original Veil. Their seals are fading. Intelligent revenants ask for an accord while the Hollow Court stirs below.",
+    "color": "#8a9370",
+    "background": "cemetery",
+    "missions": [
+      {
+        "id": "unquiet_soil",
+        "name": "Unquiet Soil",
+        "story": "Cemetery gates open of their own accord. The city's oldest names have been chiselled into fresh markers.",
+        "rank": 3,
+        "level": 21,
+        "size": 3,
+        "reward": 39,
+        "background": "cemetery",
+        "difficulty": "normal",
+        "round_limit": 58,
+        "encounter": [
+          {
+            "name": "Otho Briar",
+            "faction_id": "undead",
+            "archetype": "revenant",
+            "appearance": "weathered gray skin, torn undertaker waistcoat, moss flecks",
+            "level": 21
+          },
+          {
+            "name": "Mara the Still",
+            "faction_id": "undead",
+            "archetype": "warden",
+            "appearance": "shrouded figure with slate-gray ceremonial armor",
+            "level": 21
+          },
+          {
+            "name": "Gravel Walker",
+            "faction_id": "undead",
+            "archetype": "executioner",
+            "appearance": "cracked stone-gray hide, burial cloth and rusted charms",
+            "level": 20
+          }
+        ]
+      },
+      {
+        "id": "ossuary_pact",
+        "name": "The Ossuary Pact",
+        "story": "In the catacombs, two factions dispute whether the old dead should rise to reinforce the failing gates.",
+        "rank": 3,
+        "level": 27,
+        "size": 4,
+        "reward": 46,
+        "background": "catacombs",
+        "difficulty": "hard",
+        "round_limit": 63,
+        "encounter": [
+          {
+            "name": "Sister Fen",
+            "faction_id": "undead",
+            "archetype": "occultist",
+            "appearance": "pale revenant in a faded ceremonial shawl",
+            "level": 27
+          },
+          {
+            "name": "Solace",
+            "faction_id": "spirits",
+            "archetype": "channeler",
+            "appearance": "soft ivory apparition with funerary ribbons",
+            "level": 27
+          },
+          {
+            "name": "Garrick Bone",
+            "faction_id": "undead",
+            "archetype": "guardian",
+            "appearance": "tar-black armor decorated with bone-like ornaments",
+            "level": 26
+          },
+          {
+            "name": "Nella Ash",
+            "faction_id": "undead",
+            "archetype": "revenant",
+            "appearance": "stitched leather coat, luminous green eyes",
+            "level": 26
+          }
+        ]
+      },
+      {
+        "id": "grave_herald",
+        "name": "Grave Herald",
+        "story": "The herald of the Hollow Court challenges the party to a trial beside the original wardstone.",
+        "rank": 4,
+        "level": 38,
+        "size": 4,
+        "reward": 58,
+        "background": "catacombs",
+        "difficulty": "hard",
+        "round_limit": 67,
+        "encounter": [
+          {
+            "name": "Archon of Ashes",
+            "faction_id": "undead",
+            "archetype": "revenant",
+            "appearance": "ancient mummified king with tarnished diadem and gray-blue aura",
+            "level": 38
+          },
+          {
+            "name": "Briar-Matron",
+            "faction_id": "undead",
+            "archetype": "warden",
+            "appearance": "ceremonial armor with dried ivy motifs",
+            "level": 38
+          },
+          {
+            "name": "Cairn Whistler",
+            "faction_id": "spirits",
+            "archetype": "hexbinder",
+            "appearance": "misty shroud, dark bell amulet",
+            "level": 37
+          },
+          {
+            "name": "Havel Boneward",
+            "faction_id": "undead",
+            "archetype": "executioner",
+            "appearance": "ash-stained black ceremonial coat",
+            "level": 37
+          }
+        ],
+        "boss": {
+          "hp_factor": 1.29,
+          "attack_factor": 0.96,
+          "phases": [
+            {
+              "name": "Ossuary Seal",
+              "threshold": 1.0,
+              "mechanic": "shield",
+              "power": 0.08,
+              "description": "Each third turn, the guardian renews a barrier worth 8% of maximum HP.",
+              "telegraph": "Each third turn, the guardian renews a barrier worth 8% of maximum HP.",
+              "defense": 1.04,
+              "attack": 1.0,
+              "initiative": 1.0,
+              "theme": "spectral"
+            },
+            {
+              "name": "Rising Miasma",
+              "threshold": 0.66,
+              "mechanic": "debuff",
+              "power": 2,
+              "description": "Each third turn, all living challengers receive poisoned for two turns.",
+              "telegraph": "Each third turn, all living challengers receive poisoned for two turns.",
+              "defense": 1.08,
+              "attack": 1.06,
+              "initiative": 1.04,
+              "theme": "toxic",
+              "status": "poisoned",
+              "entry_shield": 0.07
+            },
+            {
+              "name": "Grave Toll",
+              "threshold": 0.33,
+              "mechanic": "pulse_debuff",
+              "power": 0.047,
+              "description": "Each third turn, toxic energy strikes living challengers and applies weakened.",
+              "telegraph": "Each third turn, toxic energy strikes living challengers and applies weakened.",
+              "defense": 0.88,
+              "attack": 1.17,
+              "initiative": 1.08,
+              "theme": "toxic",
+              "status": "weakened",
+              "damage_type": "toxic"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "moonlit_hunt",
+    "name": "Moonlit Hunt",
+    "story": "Vesperbridge's outskirts are guarded by rival lunar bloodlines. The hunters' old silver seals have been tampered with, and the packs fear an engineered frenzy.",
+    "color": "#9daec2",
+    "background": "forest",
+    "missions": [
+      {
+        "id": "lunar_boundary",
+        "name": "The Lunar Boundary",
+        "story": "A trail of luminous claw marks leads to an ancient stone ring in the city's wooded outskirts.",
+        "rank": 4,
+        "level": 43,
+        "size": 4,
+        "reward": 61,
+        "background": "forest",
+        "difficulty": "normal",
+        "round_limit": 62,
+        "encounter": [
+          {
+            "name": "Aster Greymane",
+            "faction_id": "werewolves",
+            "archetype": "guardian",
+            "appearance": "hybrid wolf form, silver-gray mane, leather mantle",
+            "level": 43
+          },
+          {
+            "name": "Vito Ashfur",
+            "faction_id": "werewolves",
+            "archetype": "executioner",
+            "appearance": "broad-shouldered hybrid form, dark fur and blue scarf",
+            "level": 43
+          },
+          {
+            "name": "Dahlia Frost",
+            "faction_id": "hunters",
+            "archetype": "warden",
+            "appearance": "winter coat, brass lantern icon and silver charm",
+            "level": 42
+          },
+          {
+            "name": "Rowan Dee",
+            "faction_id": "werewolves",
+            "archetype": "nightstalker",
+            "appearance": "human guise, ash-brown hair and amber eyes",
+            "level": 42
+          }
+        ]
+      },
+      {
+        "id": "broken_pack",
+        "name": "The Broken Pack",
+        "story": "The moon is reflected in windows that face away from the sky. The rival pack seeks an answer in a forsaken hotel.",
+        "rank": 4,
+        "level": 51,
+        "size": 4,
+        "reward": 72,
+        "background": "hotel",
+        "difficulty": "hard",
+        "round_limit": 66,
+        "encounter": [
+          {
+            "name": "Kiran Moon",
+            "faction_id": "werewolves",
+            "archetype": "hexbinder",
+            "appearance": "human form, ash-streaked hair, amethyst tattoos",
+            "level": 51
+          },
+          {
+            "name": "Jana Fenrir",
+            "faction_id": "werewolves",
+            "archetype": "revenant",
+            "appearance": "wolf hybrid, russet fur and torn green expedition cape",
+            "level": 51
+          },
+          {
+            "name": "Iris Whitepaw",
+            "faction_id": "werewolves",
+            "archetype": "warden",
+            "appearance": "gray werewolf form, polished bronze collar",
+            "level": 50
+          },
+          {
+            "name": "Seth Halden",
+            "faction_id": "werewolves",
+            "archetype": "reaper",
+            "appearance": "sleek black wolf hybrid, amber eyes",
+            "level": 50
+          }
+        ]
+      },
+      {
+        "id": "lunar_alpha",
+        "name": "The Lunar Alpha",
+        "story": "The alpha stands beneath the ring's fractured moonstone, shielding the pack against a violent magical tide.",
+        "rank": 5,
+        "level": 70,
+        "size": 4,
+        "reward": 83,
+        "background": "forest",
+        "difficulty": "hard",
+        "round_limit": 70,
+        "encounter": [
+          {
+            "name": "Alpha Morcant",
+            "faction_id": "werewolves",
+            "archetype": "executioner",
+            "appearance": "massive transformed werewolf, silvery black mane and moonstone crest",
+            "level": 70
+          },
+          {
+            "name": "Gale Lune",
+            "faction_id": "werewolves",
+            "archetype": "guardian",
+            "appearance": "white wolf hybrid, gray coat and talisman",
+            "level": 70
+          },
+          {
+            "name": "Riven Tallow",
+            "faction_id": "werewolves",
+            "archetype": "nightstalker",
+            "appearance": "brown hybrid with spectral claw aura",
+            "level": 69
+          },
+          {
+            "name": "Mina Cinder",
+            "faction_id": "werewolves",
+            "archetype": "hexbinder",
+            "appearance": "human guise, copper hair and crescent pendant",
+            "level": 69
+          }
+        ],
+        "boss": {
+          "hp_factor": 1.33,
+          "attack_factor": 0.98,
+          "phases": [
+            {
+              "name": "Moonlit Guard",
+              "threshold": 1.0,
+              "mechanic": "shield",
+              "power": 0.07,
+              "description": "Each third turn, the guardian renews a barrier worth 7% of maximum HP.",
+              "telegraph": "Each third turn, the guardian renews a barrier worth 7% of maximum HP.",
+              "defense": 1.04,
+              "attack": 1.0,
+              "initiative": 1.0,
+              "theme": "silver"
+            },
+            {
+              "name": "Lunar Howl",
+              "threshold": 0.66,
+              "mechanic": "debuff",
+              "power": 2,
+              "description": "Each third turn, all living challengers receive fear for two turns.",
+              "telegraph": "Each third turn, all living challengers receive fear for two turns.",
+              "defense": 1.08,
+              "attack": 1.06,
+              "initiative": 1.04,
+              "theme": "psychic",
+              "status": "fear",
+              "entry_shield": 0.07
+            },
+            {
+              "name": "Fury of the Pack",
+              "threshold": 0.33,
+              "mechanic": "strike",
+              "power": 0.136,
+              "description": "Each third turn, the highest-HP challenger is struck by a physical surge (14% maximum HP before mitigation).",
+              "telegraph": "Each third turn, the highest-HP challenger is struck by a physical surge (14% maximum HP before mitigation).",
+              "defense": 0.88,
+              "attack": 1.17,
+              "initiative": 1.08,
+              "theme": "physical",
+              "damage_type": "physical"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "behind_veil",
+    "name": "Behind the Veil",
+    "story": "The moonstone's light reveals the existence of an archive behind the Veil. Restless souls have preserved proof that the fracture was deliberately set in motion long ago.",
+    "color": "#9374b5",
+    "background": "library",
+    "missions": [
+      {
+        "id": "forbidden_index",
+        "name": "The Forbidden Index",
+        "story": "A library manifests between two streets. Books move without hands; portraits seem to listen.",
+        "rank": 5,
+        "level": 78,
+        "size": 5,
+        "reward": 95,
+        "background": "library",
+        "difficulty": "hard",
+        "round_limit": 65,
+        "encounter": [
+          {
+            "name": "Archivist Noct",
+            "faction_id": "spirits",
+            "archetype": "occultist",
+            "appearance": "spectral scholar with layered translucent robes and parchment aura",
+            "level": 78
+          },
+          {
+            "name": "Oona Bell",
+            "faction_id": "spirits",
+            "archetype": "channeler",
+            "appearance": "candlelike golden spirit, floating lace scarf",
+            "level": 78
+          },
+          {
+            "name": "Ivo Shade",
+            "faction_id": "spirits",
+            "archetype": "nightstalker",
+            "appearance": "charcoal translucent visitor and smoky hair",
+            "level": 77
+          },
+          {
+            "name": "Ira the Listener",
+            "faction_id": "spirits",
+            "archetype": "hexbinder",
+            "appearance": "spectral antique spectacles, lavender mist",
+            "level": 77
+          },
+          {
+            "name": "Dr. Linn Voss",
+            "faction_id": "hunters",
+            "archetype": "exorcist",
+            "appearance": "sage-green coat, spectacles, moonstone charm",
+            "level": 76
+          }
+        ]
+      },
+      {
+        "id": "glass_reflection",
+        "name": "Glass Reflection",
+        "story": "Each mirror in the hotel's ballroom reflects a different district under threat. The party must cross willingly.",
+        "rank": 5,
+        "level": 90,
+        "size": 5,
+        "reward": 115,
+        "background": "hotel",
+        "difficulty": "hard",
+        "round_limit": 68,
+        "encounter": [
+          {
+            "name": "Vesper Mirror",
+            "faction_id": "spirits",
+            "archetype": "harbinger",
+            "appearance": "tall spectral silhouette with mirrored fragments orbiting",
+            "level": 90
+          },
+          {
+            "name": "Silas Doubt",
+            "faction_id": "spirits",
+            "archetype": "guardian",
+            "appearance": "misty knightlike coat and radiant silver shield",
+            "level": 90
+          },
+          {
+            "name": "Arda Flint",
+            "faction_id": "spirits",
+            "archetype": "reaper",
+            "appearance": "violet translucent figure in antique traveling garb",
+            "level": 89
+          },
+          {
+            "name": "Lyra Resonance",
+            "faction_id": "spirits",
+            "archetype": "channeler",
+            "appearance": "blue-white glimmer beneath spectral hood",
+            "level": 89
+          },
+          {
+            "name": "Kestrel Vein",
+            "faction_id": "vampires",
+            "archetype": "hexbinder",
+            "appearance": "dark violet court clothing and mirror-glass amulet",
+            "level": 88
+          }
+        ]
+      },
+      {
+        "id": "veil_oracle",
+        "name": "The Veil Oracle",
+        "story": "The Oracle offers a glimpse of the Sundering and a path to the silent cathedral, but tests the party's resolve first.",
+        "rank": 6,
+        "level": 108,
+        "size": 5,
+        "reward": 145,
+        "background": "observatory",
+        "difficulty": "hard",
+        "round_limit": 72,
+        "encounter": [
+          {
+            "name": "The Veil Oracle",
+            "faction_id": "spirits",
+            "archetype": "harbinger",
+            "appearance": "starry spectral robe, translucent face with orbiting silver lights",
+            "level": 108
+          },
+          {
+            "name": "Iris Echo",
+            "faction_id": "spirits",
+            "archetype": "occultist",
+            "appearance": "fragmented glass aura and flowing ceremonial cloth",
+            "level": 108
+          },
+          {
+            "name": "Nox Chime",
+            "faction_id": "spirits",
+            "archetype": "guardian",
+            "appearance": "hooded shade, dark purple barrier sigils",
+            "level": 107
+          },
+          {
+            "name": "Alix Dusk",
+            "faction_id": "spirits",
+            "archetype": "nightstalker",
+            "appearance": "nearly transparent coat, drifting indigo motes",
+            "level": 107
+          },
+          {
+            "name": "Salem Vale",
+            "faction_id": "hunters",
+            "archetype": "channeler",
+            "appearance": "black archival coat and amber ward pendant",
+            "level": 106
+          }
+        ],
+        "boss": {
+          "hp_factor": 1.38,
+          "attack_factor": 0.99,
+          "phases": [
+            {
+              "name": "Veil of Mirrors",
+              "threshold": 1.0,
+              "mechanic": "debuff",
+              "power": 2,
+              "description": "Each third turn, all living challengers receive exposed for two turns.",
+              "telegraph": "Each third turn, all living challengers receive exposed for two turns.",
+              "defense": 1.04,
+              "attack": 1.0,
+              "initiative": 1.0,
+              "theme": "spectral",
+              "status": "exposed"
+            },
+            {
+              "name": "Reflection Unbound",
+              "threshold": 0.66,
+              "mechanic": "purge",
+              "power": 1,
+              "description": "Each third turn, one positive effect is removed from each living challenger.",
+              "telegraph": "Each third turn, one positive effect is removed from each living challenger.",
+              "defense": 1.08,
+              "attack": 1.06,
+              "initiative": 1.04,
+              "theme": "psychic",
+              "entry_shield": 0.07
+            },
+            {
+              "name": "Oracle's Vision",
+              "threshold": 0.33,
+              "mechanic": "feedback",
+              "power": 0.043,
+              "description": "Each third turn, a psychic backlash damages living challengers and drains 1 AP.",
+              "telegraph": "Each third turn, a psychic backlash damages living challengers and drains 1 AP.",
+              "defense": 0.88,
+              "attack": 1.17,
+              "initiative": 1.08,
+              "theme": "psychic",
+              "damage_type": "psychic"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "hollow_cathedral",
+    "name": "The Hollow Cathedral",
+    "story": "A self-proclaimed heavenly order has taken up residence in the ruined basilica. Some call the Veil's collapse divine judgment; others seek to repair it.",
+    "color": "#c9c4af",
+    "background": "cathedral",
+    "missions": [
+      {
+        "id": "silver_choir",
+        "name": "Silver Choir",
+        "story": "A broken rose window casts silver light even at midnight. The choir's defenders demand the party prove their intent.",
+        "rank": 6,
+        "level": 112,
+        "size": 5,
+        "reward": 165,
+        "background": "cathedral",
+        "difficulty": "hard",
+        "round_limit": 70,
+        "encounter": [
+          {
+            "name": "Cantor Arion",
+            "faction_id": "angels",
+            "archetype": "channeler",
+            "appearance": "pale ceremonial suit and luminous folded wings",
+            "level": 112
+          },
+          {
+            "name": "Eden Pyre",
+            "faction_id": "angels",
+            "archetype": "guardian",
+            "appearance": "ivory mantle, golden eyes and light halo",
+            "level": 112
+          },
+          {
+            "name": "Lark Vael",
+            "faction_id": "angels",
+            "archetype": "warden",
+            "appearance": "silver-white ceremonial armor and blue sigils",
+            "level": 111
+          },
+          {
+            "name": "Nia Lantern",
+            "faction_id": "hunters",
+            "archetype": "exorcist",
+            "appearance": "black cassock-inspired coat and bronze amulet",
+            "level": 111
+          },
+          {
+            "name": "Mica Saint",
+            "faction_id": "angels",
+            "archetype": "harbinger",
+            "appearance": "shimmering wings, midnight-blue robes",
+            "level": 110
+          }
+        ]
+      },
+      {
+        "id": "hollow_reliquary",
+        "name": "The Hollow Reliquary",
+        "story": "An old reliquary contains a second oathstone, pierced by an energy that neither choir nor Court recognizes.",
+        "rank": 6,
+        "level": 118,
+        "size": 5,
+        "reward": 185,
+        "background": "catacombs",
+        "difficulty": "hard",
+        "round_limit": 72,
+        "encounter": [
+          {
+            "name": "Othriel",
+            "faction_id": "angels",
+            "archetype": "exorcist",
+            "appearance": "luminous silver hair, broken ring halo and white coat",
+            "level": 118
+          },
+          {
+            "name": "Caelia",
+            "faction_id": "angels",
+            "archetype": "nightstalker",
+            "appearance": "golden eyes, discreet wings and gray velvet cape",
+            "level": 118
+          },
+          {
+            "name": "Harun Wick",
+            "faction_id": "hunters",
+            "archetype": "occultist",
+            "appearance": "antique scarf and silver lantern embroidery",
+            "level": 117
+          },
+          {
+            "name": "Orla Wisp",
+            "faction_id": "spirits",
+            "archetype": "hexbinder",
+            "appearance": "silver spectral mask and torn veil",
+            "level": 117
+          },
+          {
+            "name": "Magnus Dain",
+            "faction_id": "killers",
+            "archetype": "guardian",
+            "appearance": "dull brass mask and gray ceremonial coat",
+            "level": 116
+          }
+        ]
+      },
+      {
+        "id": "archon_silence",
+        "name": "Archon of Silence",
+        "story": "The Archon invokes three ancient vows. The party must demonstrate that mercy and conviction can share one oath.",
+        "rank": 6,
+        "level": 124,
+        "size": 5,
+        "reward": 210,
+        "background": "cathedral",
+        "difficulty": "hard",
+        "round_limit": 72,
+        "encounter": [
+          {
+            "name": "Archon Serapha",
+            "faction_id": "angels",
+            "archetype": "exorcist",
+            "appearance": "silver radiant wings, alabaster armor, fragmented light halo",
+            "level": 124
+          },
+          {
+            "name": "Beldan",
+            "faction_id": "angels",
+            "archetype": "warden",
+            "appearance": "gray-white suit with luminous shields",
+            "level": 124
+          },
+          {
+            "name": "Elys",
+            "faction_id": "angels",
+            "archetype": "channeler",
+            "appearance": "silvery hair, blue prayer ribbons",
+            "level": 123
+          },
+          {
+            "name": "Aurel",
+            "faction_id": "angels",
+            "archetype": "guardian",
+            "appearance": "ivory armor and amber light arcs",
+            "level": 123
+          },
+          {
+            "name": "Tavi Lux",
+            "faction_id": "angels",
+            "archetype": "harbinger",
+            "appearance": "pale bronze halo and gray wings",
+            "level": 122
+          }
+        ],
+        "boss": {
+          "hp_factor": 1.42,
+          "attack_factor": 1.0,
+          "phases": [
+            {
+              "name": "Vow of Protection",
+              "threshold": 1.0,
+              "mechanic": "shield",
+              "power": 0.08,
+              "description": "Each third turn, the guardian renews a barrier worth 8% of maximum HP.",
+              "telegraph": "Each third turn, the guardian renews a barrier worth 8% of maximum HP.",
+              "defense": 1.04,
+              "attack": 1.0,
+              "initiative": 1.0,
+              "theme": "holy"
+            },
+            {
+              "name": "Vow of Absolution",
+              "threshold": 0.66,
+              "mechanic": "purge",
+              "power": 1,
+              "description": "Each third turn, one positive effect is removed from each living challenger.",
+              "telegraph": "Each third turn, one positive effect is removed from each living challenger.",
+              "defense": 1.08,
+              "attack": 1.06,
+              "initiative": 1.04,
+              "theme": "holy",
+              "entry_shield": 0.07
+            },
+            {
+              "name": "Vow of Light",
+              "threshold": 0.33,
+              "mechanic": "pulse",
+              "power": 0.051,
+              "description": "Each third turn, a wave of holy energy strikes all living challengers.",
+              "telegraph": "Each third turn, a wave of holy energy strikes all living challengers.",
+              "defense": 0.88,
+              "attack": 1.17,
+              "initiative": 1.08,
+              "theme": "holy",
+              "damage_type": "holy"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "infernal_descent",
+    "name": "Infernal Descent",
+    "story": "The shattered oathstone reveals a hidden crossing into the Ash Realm. Not all of its inhabitants want an invasion: some offer aid against the king who has claimed the crossing.",
+    "color": "#b86050",
+    "background": "hellgate",
+    "missions": [
+      {
+        "id": "ash_precinct",
+        "name": "Ash Precinct",
+        "story": "Red light pours out of doorways that once led nowhere. A demon embassy guards the way into the crossing.",
+        "rank": 6,
+        "level": 127,
+        "size": 5,
+        "reward": 230,
+        "background": "hellgate",
+        "difficulty": "hard",
+        "round_limit": 74,
+        "encounter": [
+          {
+            "name": "Khal Vatra",
+            "faction_id": "demons",
+            "archetype": "executioner",
+            "appearance": "obsidian horns, charcoal ceremonial coat and ember glow",
+            "level": 127
+          },
+          {
+            "name": "Rhea Emberlight",
+            "faction_id": "demons",
+            "archetype": "hexbinder",
+            "appearance": "human alias with luminous amber eyes and subtle horn shadows",
+            "level": 127
+          },
+          {
+            "name": "Orris",
+            "faction_id": "demons",
+            "archetype": "guardian",
+            "appearance": "red basalt skin, dark horned silhouette and iron talisman",
+            "level": 126
+          },
+          {
+            "name": "Fenn Searing",
+            "faction_id": "demons",
+            "archetype": "occultist",
+            "appearance": "burnished red skin and ember-patterned mantle",
+            "level": 126
+          },
+          {
+            "name": "Vika Night",
+            "faction_id": "demons",
+            "archetype": "nightstalker",
+            "appearance": "black horns, midnight coat and magenta aura",
+            "level": 125
+          }
+        ]
+      },
+      {
+        "id": "infernal_treaty",
+        "name": "The Infernal Treaty",
+        "story": "A ruined hotel hosts an impossible negotiation between beings bound by different laws of time.",
+        "rank": 6,
+        "level": 132,
+        "size": 5,
+        "reward": 255,
+        "background": "hotel",
+        "difficulty": "hard",
+        "round_limit": 74,
+        "encounter": [
+          {
+            "name": "Sable Marrow",
+            "faction_id": "demons",
+            "archetype": "bloodmancer",
+            "appearance": "black-and-ruby embroidered suit, horned silhouette",
+            "level": 132
+          },
+          {
+            "name": "Etrax",
+            "faction_id": "demons",
+            "archetype": "harbinger",
+            "appearance": "ember wings and dark ceremonial mantle",
+            "level": 132
+          },
+          {
+            "name": "Ari Redglass",
+            "faction_id": "demons",
+            "archetype": "warden",
+            "appearance": "garnet skin, obsidian shield relic",
+            "level": 131
+          },
+          {
+            "name": "Nolan Hush",
+            "faction_id": "killers",
+            "archetype": "reaper",
+            "appearance": "charcoal porcelain mask and dark leather coat",
+            "level": 131
+          },
+          {
+            "name": "Tess Cindervale",
+            "faction_id": "demons",
+            "archetype": "hexbinder",
+            "appearance": "purple horns, golden eyes, intricately patterned robe",
+            "level": 130
+          }
+        ]
+      },
+      {
+        "id": "ash_king",
+        "name": "The Ash King",
+        "story": "The sovereign of the crossing claims that only fear can bind the two realities together. A final trial contests his claim.",
+        "rank": 6,
+        "level": 137,
+        "size": 5,
+        "reward": 285,
+        "background": "hellgate",
+        "difficulty": "expert",
+        "round_limit": 78,
+        "encounter": [
+          {
+            "name": "King Vaelith",
+            "faction_id": "demons",
+            "archetype": "harbinger",
+            "appearance": "vast black horns, red translucent wings, furnace-colored crown",
+            "level": 137
+          },
+          {
+            "name": "Drevan",
+            "faction_id": "demons",
+            "archetype": "executioner",
+            "appearance": "ember-black skin, layered basalt armor",
+            "level": 137
+          },
+          {
+            "name": "Mavia",
+            "faction_id": "demons",
+            "archetype": "bloodmancer",
+            "appearance": "silver-red robe and orbiting crimson motes",
+            "level": 136
+          },
+          {
+            "name": "Ash Wyrd",
+            "faction_id": "demons",
+            "archetype": "warden",
+            "appearance": "dark volcanic mantle and copper ward glyphs",
+            "level": 136
+          },
+          {
+            "name": "Koren Dusk",
+            "faction_id": "demons",
+            "archetype": "nightstalker",
+            "appearance": "shadowy crimson horns and garnet eye glow",
+            "level": 135
+          }
+        ],
+        "boss": {
+          "hp_factor": 1.47,
+          "attack_factor": 1.01,
+          "phases": [
+            {
+              "name": "Infernal Seal",
+              "threshold": 1.0,
+              "mechanic": "debuff",
+              "power": 2,
+              "description": "Each third turn, all living challengers receive cursed for two turns.",
+              "telegraph": "Each third turn, all living challengers receive cursed for two turns.",
+              "defense": 1.04,
+              "attack": 1.0,
+              "initiative": 1.0,
+              "theme": "unholy",
+              "status": "cursed"
+            },
+            {
+              "name": "King's Flame",
+              "threshold": 0.66,
+              "mechanic": "pulse_debuff",
+              "power": 0.047,
+              "description": "Each third turn, fire energy strikes living challengers and applies burning.",
+              "telegraph": "Each third turn, fire energy strikes living challengers and applies burning.",
+              "defense": 1.08,
+              "attack": 1.06,
+              "initiative": 1.04,
+              "theme": "fire",
+              "status": "burning",
+              "damage_type": "fire",
+              "entry_shield": 0.07
+            },
+            {
+              "name": "Sovereign's Wrath",
+              "threshold": 0.33,
+              "mechanic": "strike",
+              "power": 0.153,
+              "description": "Each third turn, the highest-HP challenger is struck by a unholy surge (15% maximum HP before mitigation).",
+              "telegraph": "Each third turn, the highest-HP challenger is struck by a unholy surge (15% maximum HP before mitigation).",
+              "defense": 0.88,
+              "attack": 1.17,
+              "initiative": 1.08,
+              "theme": "unholy",
+              "damage_type": "unholy"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "fractured_heaven",
+    "name": "The Fractured Heaven",
+    "story": "The Ash King's defeat reveals the apparent architect of the Sundering: an exiled heavenly presence. Across the celestial ruins, opposed groups must decide whether they will serve a divided crown.",
+    "color": "#b6b9e2",
+    "background": "heavenrift",
+    "missions": [
+      {
+        "id": "stair_of_light",
+        "name": "Stair of Light",
+        "story": "Celestial steps rise through Vesperbridge's skyline. Broken fragments illuminate the streets far below.",
+        "rank": 6,
+        "level": 140,
+        "size": 5,
+        "reward": 310,
+        "background": "heavenrift",
+        "difficulty": "expert",
+        "round_limit": 78,
+        "encounter": [
+          {
+            "name": "Amriel Glass",
+            "faction_id": "angels",
+            "archetype": "warden",
+            "appearance": "silver fractal wings, gray-ivory attire",
+            "level": 140
+          },
+          {
+            "name": "Razel Frost",
+            "faction_id": "angels",
+            "archetype": "guardian",
+            "appearance": "gold-and-silver ceremonial armor, blue halo",
+            "level": 140
+          },
+          {
+            "name": "Malach Vane",
+            "faction_id": "demons",
+            "archetype": "hexbinder",
+            "appearance": "red horn shadows, violet coat with silver sigils",
+            "level": 139
+          },
+          {
+            "name": "Iriel Dawn",
+            "faction_id": "angels",
+            "archetype": "channeler",
+            "appearance": "luminescent white hair, muted bronze wings",
+            "level": 139
+          },
+          {
+            "name": "Jareth",
+            "faction_id": "angels",
+            "archetype": "harbinger",
+            "appearance": "silver cloak, fractured halo, dark blue eyes",
+            "level": 138
+          }
+        ]
+      },
+      {
+        "id": "fallen_court",
+        "name": "The Fallen Court",
+        "story": "Exiles argue over whether the original bargain can ever be restored. Their sworn defenders bar access to the throne.",
+        "rank": 6,
+        "level": 144,
+        "size": 5,
+        "reward": 340,
+        "background": "heavenrift",
+        "difficulty": "expert",
+        "round_limit": 80,
+        "encounter": [
+          {
+            "name": "Selaph",
+            "faction_id": "angels",
+            "archetype": "nightstalker",
+            "appearance": "dark folded wings, crimson-lined silver coat",
+            "level": 144
+          },
+          {
+            "name": "Aven Ash",
+            "faction_id": "angels",
+            "archetype": "occultist",
+            "appearance": "broken gold halo, gray violets in pale feathers",
+            "level": 144
+          },
+          {
+            "name": "Dusk Aster",
+            "faction_id": "angels",
+            "archetype": "revenant",
+            "appearance": "charred spectral wing edges and light-infused armor",
+            "level": 143
+          },
+          {
+            "name": "Ithra",
+            "faction_id": "angels",
+            "archetype": "exorcist",
+            "appearance": "luminous pale mask and layered silver-white cloth",
+            "level": 143
+          },
+          {
+            "name": "Boreal",
+            "faction_id": "demons",
+            "archetype": "guardian",
+            "appearance": "smoke-black horns and slate-blue shield glyphs",
+            "level": 142
+          }
+        ]
+      },
+      {
+        "id": "ashen_halo",
+        "name": "The Ashen Halo",
+        "story": "The fallen Seraph claims the original ward was a prison. Convince her that a new pact can preserve choice.",
+        "rank": 6,
+        "level": 147,
+        "size": 5,
+        "reward": 375,
+        "background": "heavenrift",
+        "difficulty": "expert",
+        "round_limit": 80,
+        "encounter": [
+          {
+            "name": "Seraph Nerezza",
+            "faction_id": "angels",
+            "archetype": "harbinger",
+            "appearance": "six broken luminous wings, obsidian silver halo, violet ceremonial veil",
+            "level": 147
+          },
+          {
+            "name": "Azra Veil",
+            "faction_id": "angels",
+            "archetype": "warden",
+            "appearance": "silver-gray ceremonial guard and amber ward ring",
+            "level": 147
+          },
+          {
+            "name": "Umbriel",
+            "faction_id": "angels",
+            "archetype": "occultist",
+            "appearance": "shadowed halo, ivory coat and dark wings",
+            "level": 146
+          },
+          {
+            "name": "Iona Dawn",
+            "faction_id": "angels",
+            "archetype": "channeler",
+            "appearance": "pale blue glowing eyes and light threads",
+            "level": 146
+          },
+          {
+            "name": "Sethra",
+            "faction_id": "angels",
+            "archetype": "guardian",
+            "appearance": "silver armor and halo fragments",
+            "level": 145
+          }
+        ],
+        "boss": {
+          "hp_factor": 1.51,
+          "attack_factor": 1.02,
+          "phases": [
+            {
+              "name": "Halo of Ruin",
+              "threshold": 1.0,
+              "mechanic": "drain",
+              "power": 1,
+              "description": "Each third turn, all living challengers lose 1 AP.",
+              "telegraph": "Each third turn, all living challengers lose 1 AP.",
+              "defense": 1.04,
+              "attack": 1.0,
+              "initiative": 1.0,
+              "theme": "holy"
+            },
+            {
+              "name": "Silver Reformation",
+              "threshold": 0.66,
+              "mechanic": "repair",
+              "power": 0.04,
+              "description": "Each third turn, the guardian restores up to 4% of maximum HP without resetting phases.",
+              "telegraph": "Each third turn, the guardian restores up to 4% of maximum HP without resetting phases.",
+              "defense": 1.08,
+              "attack": 1.06,
+              "initiative": 1.04,
+              "theme": "holy",
+              "entry_shield": 0.07
+            },
+            {
+              "name": "Heaven's Fracture",
+              "threshold": 0.33,
+              "mechanic": "feedback",
+              "power": 0.051,
+              "description": "Each third turn, a holy backlash damages living challengers and drains 1 AP.",
+              "telegraph": "Each third turn, a holy backlash damages living challengers and drains 1 AP.",
+              "defense": 0.88,
+              "attack": 1.17,
+              "initiative": 1.08,
+              "theme": "holy",
+              "damage_type": "holy"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "nightfall_protocol",
+    "name": "Nightfall Protocol",
+    "story": "The architect was only one piece of a much older repeating mechanism. The Nightfall Council draws allies from all eight factions into the impossible Tower beyond the Veil, to replace eternal conflict with a freely renewed compact.",
+    "color": "#c487a7",
+    "background": "tower",
+    "missions": [
+      {
+        "id": "eightfold_gate",
+        "name": "The Eightfold Gate",
+        "story": "Eight bridges converge inside a clockwork observatory. A mixed council tests the party before opening the gate.",
+        "rank": 6,
+        "level": 148,
+        "size": 5,
+        "reward": 395,
+        "background": "observatory",
+        "difficulty": "expert",
+        "round_limit": 80,
+        "encounter": [
+          {
+            "name": "Leona Flint",
+            "faction_id": "hunters",
+            "archetype": "exorcist",
+            "appearance": "twilight-blue coat and bright ward emblem",
+            "level": 148
+          },
+          {
+            "name": "Varra Crimson",
+            "faction_id": "vampires",
+            "archetype": "bloodmancer",
+            "appearance": "black velvet court dress and ruby sigil",
+            "level": 148
+          },
+          {
+            "name": "Gravebound Arlen",
+            "faction_id": "undead",
+            "archetype": "revenant",
+            "appearance": "weathered alabaster skin, antique olive cloak",
+            "level": 147
+          },
+          {
+            "name": "Ragna Silverfur",
+            "faction_id": "werewolves",
+            "archetype": "guardian",
+            "appearance": "wolf hybrid, moonlit white mane and silver collar",
+            "level": 147
+          },
+          {
+            "name": "Kira Lantern",
+            "faction_id": "spirits",
+            "archetype": "channeler",
+            "appearance": "amber-white apparition, lantern-like light",
+            "level": 146
+          }
+        ]
+      },
+      {
+        "id": "clockless_throne",
+        "name": "The Clockless Throne",
+        "story": "A tower without time contains an ancient promise written in ash, silver and starlight. Its guardians will not let it be broken carelessly.",
+        "rank": 6,
+        "level": 149,
+        "size": 5,
+        "reward": 430,
+        "background": "tower",
+        "difficulty": "expert",
+        "round_limit": 82,
+        "encounter": [
+          {
+            "name": "Neve Ashlight",
+            "faction_id": "demons",
+            "archetype": "warden",
+            "appearance": "ember horns and white ward shield",
+            "level": 149
+          },
+          {
+            "name": "Hariel Dawn",
+            "faction_id": "angels",
+            "archetype": "harbinger",
+            "appearance": "luminous amber wings and violet aura",
+            "level": 149
+          },
+          {
+            "name": "Orin Masque",
+            "faction_id": "killers",
+            "archetype": "nightstalker",
+            "appearance": "porcelain mask and charcoal formal coat",
+            "level": 148
+          },
+          {
+            "name": "Elara Wraith",
+            "faction_id": "spirits",
+            "archetype": "hexbinder",
+            "appearance": "purple wisps and fractured spectral glass",
+            "level": 148
+          },
+          {
+            "name": "Soren Grave",
+            "faction_id": "undead",
+            "archetype": "guardian",
+            "appearance": "antique burial armor with silver links",
+            "level": 147
+          }
+        ]
+      },
+      {
+        "id": "the_new_compact",
+        "name": "The New Compact",
+        "story": "The Keeper of Nightfall reveals that the Veil responds to agreements, not to bloodlines. End the old cycle and write the new covenant.",
+        "rank": 6,
+        "level": 150,
+        "size": 5,
+        "reward": 480,
+        "background": "tower",
+        "difficulty": "expert",
+        "round_limit": 85,
+        "encounter": [
+          {
+            "name": "Keeper of Nightfall",
+            "faction_id": "spirits",
+            "archetype": "harbinger",
+            "appearance": "impossible starless silhouette, silver runic crown, violet-gold spectral storm",
+            "level": 150
+          },
+          {
+            "name": "Daria Moon",
+            "faction_id": "werewolves",
+            "archetype": "executioner",
+            "appearance": "silver hybrid wolf form in pale-blue warded cloak",
+            "level": 150
+          },
+          {
+            "name": "Evangeline",
+            "faction_id": "vampires",
+            "archetype": "bloodmancer",
+            "appearance": "crimson jeweled collar and obsidian robe",
+            "level": 149
+          },
+          {
+            "name": "Altheriel",
+            "faction_id": "angels",
+            "archetype": "guardian",
+            "appearance": "silver wings and radiant ring shield",
+            "level": 149
+          },
+          {
+            "name": "Morra Ember",
+            "faction_id": "demons",
+            "archetype": "hexbinder",
+            "appearance": "obsidian horns, ruby mantle and dark glyphs",
+            "level": 148
+          }
+        ],
+        "boss": {
+          "hp_factor": 1.56,
+          "attack_factor": 1.04,
+          "phases": [
+            {
+              "name": "First Sundering",
+              "threshold": 1.0,
+              "mechanic": "purge",
+              "power": 1,
+              "description": "Each third turn, one positive effect is removed from each living challenger.",
+              "telegraph": "Each third turn, one positive effect is removed from each living challenger.",
+              "defense": 1.04,
+              "attack": 1.0,
+              "initiative": 1.0,
+              "theme": "spectral"
+            },
+            {
+              "name": "Unwritten Oath",
+              "threshold": 0.66,
+              "mechanic": "shield",
+              "power": 0.09,
+              "description": "Each third turn, the guardian renews a barrier worth 9% of maximum HP.",
+              "telegraph": "Each third turn, the guardian renews a barrier worth 9% of maximum HP.",
+              "defense": 1.08,
+              "attack": 1.06,
+              "initiative": 1.04,
+              "theme": "holy",
+              "entry_shield": 0.07
+            },
+            {
+              "name": "Nightfall Tide",
+              "threshold": 0.33,
+              "mechanic": "pulse_debuff",
+              "power": 0.06,
+              "description": "Each third turn, spectral energy strikes living challengers and applies cursed.",
+              "telegraph": "Each third turn, spectral energy strikes living challengers and applies cursed.",
+              "defense": 0.88,
+              "attack": 1.17,
+              "initiative": 1.08,
+              "theme": "spectral",
+              "status": "cursed",
+              "damage_type": "spectral"
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

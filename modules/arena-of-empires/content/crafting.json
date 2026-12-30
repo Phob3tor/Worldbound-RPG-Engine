@@ -1,0 +1,1145 @@
+{
+  "enabled": true,
+  "max_queue": 6,
+  "stations": {
+    "forge": {
+      "id": "forge",
+      "name": "Forge",
+      "description": "Forge prepares modular equipment.",
+      "icon_prompt": "Single centered forge emblem on neutral gray background",
+      "background_prompt": "An atmospheric forge from this world, no characters"
+    },
+    "armory": {
+      "id": "armory",
+      "name": "Armory",
+      "description": "Armory prepares modular equipment.",
+      "icon_prompt": "Single centered armory emblem on neutral gray background",
+      "background_prompt": "An atmospheric armory from this world, no characters"
+    },
+    "artisan": {
+      "id": "artisan",
+      "name": "Artisan",
+      "description": "Artisan prepares modular equipment.",
+      "icon_prompt": "Single centered artisan emblem on neutral gray background",
+      "background_prompt": "An atmospheric artisan from this world, no characters"
+    }
+  },
+  "categories": {
+    "smithing": {
+      "id": "smithing",
+      "name": "Smithing",
+      "description": "Smithing recipes for this setting.",
+      "icon_prompt": "Single centered smithing emblem on neutral gray background"
+    },
+    "leatherworking": {
+      "id": "leatherworking",
+      "name": "Leatherworking",
+      "description": "Leatherworking recipes for this setting.",
+      "icon_prompt": "Single centered leatherworking emblem on neutral gray background"
+    },
+    "ornaments": {
+      "id": "ornaments",
+      "name": "Ornaments",
+      "description": "Ornaments recipes for this setting.",
+      "icon_prompt": "Single centered ornaments emblem on neutral gray background"
+    }
+  },
+  "recipes": {
+    "craft_bronze_inlay": {
+      "id": "craft_bronze_inlay",
+      "name": "Craft Bronze Inlay",
+      "description": "Craft Bronze Inlay: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "forge",
+      "category": "smithing",
+      "cost": {
+        "training": 5,
+        "promotion": 0,
+        "materials": {
+          "components": 4,
+          "alloy": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "bronze_inlay",
+        "amount": 1
+      },
+      "duration": 5,
+      "icon_prompt": "Centered single crafting emblem for bronze inlay from this world, no magical elements"
+    },
+    "craft_laurel_clasp": {
+      "id": "craft_laurel_clasp",
+      "name": "Craft Laurel Clasp",
+      "description": "Craft Laurel Clasp: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "armory",
+      "category": "leatherworking",
+      "cost": {
+        "training": 5,
+        "promotion": 0,
+        "materials": {
+          "components": 4,
+          "alloy": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "laurel_clasp",
+        "amount": 1
+      },
+      "duration": 5,
+      "icon_prompt": "Centered single crafting emblem for laurel clasp from this world, no magical elements"
+    },
+    "craft_leather_binding": {
+      "id": "craft_leather_binding",
+      "name": "Craft Leather Binding",
+      "description": "Craft Leather Binding: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "artisan",
+      "category": "ornaments",
+      "cost": {
+        "training": 5,
+        "promotion": 0,
+        "materials": {
+          "components": 4,
+          "alloy": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "leather_binding",
+        "amount": 1
+      },
+      "duration": 5,
+      "icon_prompt": "Centered single crafting emblem for leather binding from this world, no magical elements"
+    },
+    "craft_iron_rivet": {
+      "id": "craft_iron_rivet",
+      "name": "Craft Iron Rivet",
+      "description": "Craft Iron Rivet: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "forge",
+      "category": "smithing",
+      "cost": {
+        "training": 5,
+        "promotion": 0,
+        "materials": {
+          "components": 4,
+          "alloy": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "iron_rivet",
+        "amount": 1
+      },
+      "duration": 5,
+      "icon_prompt": "Centered single crafting emblem for iron rivet from this world, no magical elements"
+    },
+    "craft_main_hand_0": {
+      "id": "craft_main_hand_0",
+      "name": "Basic Main Hand",
+      "description": "Basic Main Hand: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "forge",
+      "category": "smithing",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "components": 6,
+          "alloy": 0
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:gladius",
+          "main_hand:spatha",
+          "main_hand:sica",
+          "main_hand:falcata",
+          "main_hand:pugio",
+          "main_hand:long_spear",
+          "main_hand:short_spear",
+          "main_hand:trident",
+          "main_hand:tribal_axe",
+          "main_hand:bronze_mace",
+          "main_hand:recurve_bow",
+          "main_hand:long_bow",
+          "main_hand:javelin",
+          "main_hand:wrapped_fist"
+        ],
+        "rarity_weights": {
+          "1": 7,
+          "2": 3
+        },
+        "level": 5,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered in-world equipment emblem for Basic Main Hand, clear silhouette",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_main_hand_1": {
+      "id": "craft_main_hand_1",
+      "name": "Refined Main Hand",
+      "description": "Refined Main Hand: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "forge",
+      "category": "smithing",
+      "cost": {
+        "training": 14,
+        "promotion": 0,
+        "materials": {
+          "components": 9,
+          "alloy": 2
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:gladius",
+          "main_hand:spatha",
+          "main_hand:sica",
+          "main_hand:falcata",
+          "main_hand:pugio",
+          "main_hand:long_spear",
+          "main_hand:short_spear",
+          "main_hand:trident",
+          "main_hand:tribal_axe",
+          "main_hand:bronze_mace",
+          "main_hand:recurve_bow",
+          "main_hand:long_bow",
+          "main_hand:javelin",
+          "main_hand:wrapped_fist"
+        ],
+        "rarity_weights": {
+          "3": 5,
+          "4": 4,
+          "5": 1
+        },
+        "level": 25,
+        "amount": 1
+      },
+      "duration": 15,
+      "icon_prompt": "Centered in-world equipment emblem for Refined Main Hand, clear silhouette",
+      "unlocks": {
+        "min_level": 10
+      }
+    },
+    "craft_off_hand_0": {
+      "id": "craft_off_hand_0",
+      "name": "Basic Off Hand",
+      "description": "Basic Off Hand: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "armory",
+      "category": "leatherworking",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "components": 6,
+          "alloy": 0
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:gladius",
+          "off_hand:sica",
+          "off_hand:pugio",
+          "off_hand:tribal_axe",
+          "off_hand:bronze_mace",
+          "off_hand:weighted_net",
+          "off_hand:wrapped_fist",
+          "off_hand:scutum",
+          "off_hand:parma",
+          "off_hand:round_shield",
+          "off_hand:duel_shield",
+          "off_hand:arena_shield",
+          "off_hand:physician_case"
+        ],
+        "rarity_weights": {
+          "1": 7,
+          "2": 3
+        },
+        "level": 5,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered in-world equipment emblem for Basic Off Hand, clear silhouette",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_off_hand_1": {
+      "id": "craft_off_hand_1",
+      "name": "Refined Off Hand",
+      "description": "Refined Off Hand: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "armory",
+      "category": "leatherworking",
+      "cost": {
+        "training": 14,
+        "promotion": 0,
+        "materials": {
+          "components": 9,
+          "alloy": 2
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:gladius",
+          "off_hand:sica",
+          "off_hand:pugio",
+          "off_hand:tribal_axe",
+          "off_hand:bronze_mace",
+          "off_hand:weighted_net",
+          "off_hand:wrapped_fist",
+          "off_hand:scutum",
+          "off_hand:parma",
+          "off_hand:round_shield",
+          "off_hand:duel_shield",
+          "off_hand:arena_shield",
+          "off_hand:physician_case"
+        ],
+        "rarity_weights": {
+          "3": 5,
+          "4": 4,
+          "5": 1
+        },
+        "level": 25,
+        "amount": 1
+      },
+      "duration": 15,
+      "icon_prompt": "Centered in-world equipment emblem for Refined Off Hand, clear silhouette",
+      "unlocks": {
+        "min_level": 10
+      }
+    },
+    "craft_helmet_0": {
+      "id": "craft_helmet_0",
+      "name": "Basic Helmet",
+      "description": "Basic Helmet: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "artisan",
+      "category": "ornaments",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "components": 6,
+          "alloy": 0
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "helmet:murmillo_helm",
+          "helmet:thraex_helm",
+          "helmet:secutor_helm",
+          "helmet:attic_helm",
+          "helmet:leather_cap",
+          "helmet:northern_helm"
+        ],
+        "rarity_weights": {
+          "1": 7,
+          "2": 3
+        },
+        "level": 5,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered in-world equipment emblem for Basic Helmet, clear silhouette",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_helmet_1": {
+      "id": "craft_helmet_1",
+      "name": "Refined Helmet",
+      "description": "Refined Helmet: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "artisan",
+      "category": "ornaments",
+      "cost": {
+        "training": 14,
+        "promotion": 0,
+        "materials": {
+          "components": 9,
+          "alloy": 2
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "helmet:murmillo_helm",
+          "helmet:thraex_helm",
+          "helmet:secutor_helm",
+          "helmet:attic_helm",
+          "helmet:leather_cap",
+          "helmet:northern_helm"
+        ],
+        "rarity_weights": {
+          "3": 5,
+          "4": 4,
+          "5": 1
+        },
+        "level": 25,
+        "amount": 1
+      },
+      "duration": 15,
+      "icon_prompt": "Centered in-world equipment emblem for Refined Helmet, clear silhouette",
+      "unlocks": {
+        "min_level": 10
+      }
+    },
+    "craft_body_armor_0": {
+      "id": "craft_body_armor_0",
+      "name": "Basic Body Armor",
+      "description": "Basic Body Armor: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "forge",
+      "category": "smithing",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "components": 6,
+          "alloy": 0
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "body_armor:bronze_cuirass",
+          "body_armor:scale_armor",
+          "body_armor:iron_vest",
+          "body_armor:linen_corselet",
+          "body_armor:leather_guard",
+          "body_armor:arena_tunic"
+        ],
+        "rarity_weights": {
+          "1": 7,
+          "2": 3
+        },
+        "level": 5,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered in-world equipment emblem for Basic Body Armor, clear silhouette",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_body_armor_1": {
+      "id": "craft_body_armor_1",
+      "name": "Refined Body Armor",
+      "description": "Refined Body Armor: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "forge",
+      "category": "smithing",
+      "cost": {
+        "training": 14,
+        "promotion": 0,
+        "materials": {
+          "components": 9,
+          "alloy": 2
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "body_armor:bronze_cuirass",
+          "body_armor:scale_armor",
+          "body_armor:iron_vest",
+          "body_armor:linen_corselet",
+          "body_armor:leather_guard",
+          "body_armor:arena_tunic"
+        ],
+        "rarity_weights": {
+          "3": 5,
+          "4": 4,
+          "5": 1
+        },
+        "level": 25,
+        "amount": 1
+      },
+      "duration": 15,
+      "icon_prompt": "Centered in-world equipment emblem for Refined Body Armor, clear silhouette",
+      "unlocks": {
+        "min_level": 10
+      }
+    },
+    "craft_arm_guards_0": {
+      "id": "craft_arm_guards_0",
+      "name": "Basic Arm Guards",
+      "description": "Basic Arm Guards: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "armory",
+      "category": "leatherworking",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "components": 6,
+          "alloy": 0
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "arm_guards:bronze_manica",
+          "arm_guards:linen_wrap",
+          "arm_guards:leather_vambrace",
+          "arm_guards:scaled_bracer"
+        ],
+        "rarity_weights": {
+          "1": 7,
+          "2": 3
+        },
+        "level": 5,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered in-world equipment emblem for Basic Arm Guards, clear silhouette",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_arm_guards_1": {
+      "id": "craft_arm_guards_1",
+      "name": "Refined Arm Guards",
+      "description": "Refined Arm Guards: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "armory",
+      "category": "leatherworking",
+      "cost": {
+        "training": 14,
+        "promotion": 0,
+        "materials": {
+          "components": 9,
+          "alloy": 2
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "arm_guards:bronze_manica",
+          "arm_guards:linen_wrap",
+          "arm_guards:leather_vambrace",
+          "arm_guards:scaled_bracer"
+        ],
+        "rarity_weights": {
+          "3": 5,
+          "4": 4,
+          "5": 1
+        },
+        "level": 25,
+        "amount": 1
+      },
+      "duration": 15,
+      "icon_prompt": "Centered in-world equipment emblem for Refined Arm Guards, clear silhouette",
+      "unlocks": {
+        "min_level": 10
+      }
+    },
+    "craft_leg_guards_0": {
+      "id": "craft_leg_guards_0",
+      "name": "Basic Leg Guards",
+      "description": "Basic Leg Guards: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "artisan",
+      "category": "ornaments",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "components": 6,
+          "alloy": 0
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "leg_guards:bronze_greave",
+          "leg_guards:silver_greave",
+          "leg_guards:padded_greave",
+          "leg_guards:thracian_guard"
+        ],
+        "rarity_weights": {
+          "1": 7,
+          "2": 3
+        },
+        "level": 5,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered in-world equipment emblem for Basic Leg Guards, clear silhouette",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_leg_guards_1": {
+      "id": "craft_leg_guards_1",
+      "name": "Refined Leg Guards",
+      "description": "Refined Leg Guards: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "artisan",
+      "category": "ornaments",
+      "cost": {
+        "training": 14,
+        "promotion": 0,
+        "materials": {
+          "components": 9,
+          "alloy": 2
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "leg_guards:bronze_greave",
+          "leg_guards:silver_greave",
+          "leg_guards:padded_greave",
+          "leg_guards:thracian_guard"
+        ],
+        "rarity_weights": {
+          "3": 5,
+          "4": 4,
+          "5": 1
+        },
+        "level": 25,
+        "amount": 1
+      },
+      "duration": 15,
+      "icon_prompt": "Centered in-world equipment emblem for Refined Leg Guards, clear silhouette",
+      "unlocks": {
+        "min_level": 10
+      }
+    },
+    "craft_footwear_0": {
+      "id": "craft_footwear_0",
+      "name": "Basic Footwear",
+      "description": "Basic Footwear: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "forge",
+      "category": "smithing",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "components": 6,
+          "alloy": 0
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "footwear:arena_sandal",
+          "footwear:caligae",
+          "footwear:desert_sandal",
+          "footwear:wrapped_boot"
+        ],
+        "rarity_weights": {
+          "1": 7,
+          "2": 3
+        },
+        "level": 5,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered in-world equipment emblem for Basic Footwear, clear silhouette",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_footwear_1": {
+      "id": "craft_footwear_1",
+      "name": "Refined Footwear",
+      "description": "Refined Footwear: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "forge",
+      "category": "smithing",
+      "cost": {
+        "training": 14,
+        "promotion": 0,
+        "materials": {
+          "components": 9,
+          "alloy": 2
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "footwear:arena_sandal",
+          "footwear:caligae",
+          "footwear:desert_sandal",
+          "footwear:wrapped_boot"
+        ],
+        "rarity_weights": {
+          "3": 5,
+          "4": 4,
+          "5": 1
+        },
+        "level": 25,
+        "amount": 1
+      },
+      "duration": 15,
+      "icon_prompt": "Centered in-world equipment emblem for Refined Footwear, clear silhouette",
+      "unlocks": {
+        "min_level": 10
+      }
+    },
+    "craft_belt_0": {
+      "id": "craft_belt_0",
+      "name": "Basic Belt",
+      "description": "Basic Belt: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "armory",
+      "category": "leatherworking",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "components": 6,
+          "alloy": 0
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "belt:bronze_belt",
+          "belt:woven_girdle",
+          "belt:champion_belt",
+          "belt:scale_belt"
+        ],
+        "rarity_weights": {
+          "1": 7,
+          "2": 3
+        },
+        "level": 5,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered in-world equipment emblem for Basic Belt, clear silhouette",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_belt_1": {
+      "id": "craft_belt_1",
+      "name": "Refined Belt",
+      "description": "Refined Belt: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "armory",
+      "category": "leatherworking",
+      "cost": {
+        "training": 14,
+        "promotion": 0,
+        "materials": {
+          "components": 9,
+          "alloy": 2
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "belt:bronze_belt",
+          "belt:woven_girdle",
+          "belt:champion_belt",
+          "belt:scale_belt"
+        ],
+        "rarity_weights": {
+          "3": 5,
+          "4": 4,
+          "5": 1
+        },
+        "level": 25,
+        "amount": 1
+      },
+      "duration": 15,
+      "icon_prompt": "Centered in-world equipment emblem for Refined Belt, clear silhouette",
+      "unlocks": {
+        "min_level": 10
+      }
+    },
+    "craft_ring_0": {
+      "id": "craft_ring_0",
+      "name": "Basic Ring",
+      "description": "Basic Ring: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "artisan",
+      "category": "ornaments",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "components": 6,
+          "alloy": 0
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "ring:seal_ring",
+          "ring:gold_ring",
+          "ring:carnelian_ring",
+          "ring:silver_ring"
+        ],
+        "rarity_weights": {
+          "1": 7,
+          "2": 3
+        },
+        "level": 5,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered in-world equipment emblem for Basic Ring, clear silhouette",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_ring_1": {
+      "id": "craft_ring_1",
+      "name": "Refined Ring",
+      "description": "Refined Ring: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "artisan",
+      "category": "ornaments",
+      "cost": {
+        "training": 14,
+        "promotion": 0,
+        "materials": {
+          "components": 9,
+          "alloy": 2
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "ring:seal_ring",
+          "ring:gold_ring",
+          "ring:carnelian_ring",
+          "ring:silver_ring"
+        ],
+        "rarity_weights": {
+          "3": 5,
+          "4": 4,
+          "5": 1
+        },
+        "level": 25,
+        "amount": 1
+      },
+      "duration": 15,
+      "icon_prompt": "Centered in-world equipment emblem for Refined Ring, clear silhouette",
+      "unlocks": {
+        "min_level": 10
+      }
+    },
+    "craft_amulet_0": {
+      "id": "craft_amulet_0",
+      "name": "Basic Amulet",
+      "description": "Basic Amulet: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "forge",
+      "category": "smithing",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "components": 6,
+          "alloy": 0
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "amulet:laurel_medallion",
+          "amulet:torc",
+          "amulet:beaded_necklace",
+          "amulet:arena_badge",
+          "amulet:stone_pendant"
+        ],
+        "rarity_weights": {
+          "1": 7,
+          "2": 3
+        },
+        "level": 5,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered in-world equipment emblem for Basic Amulet, clear silhouette",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_amulet_1": {
+      "id": "craft_amulet_1",
+      "name": "Refined Amulet",
+      "description": "Refined Amulet: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "forge",
+      "category": "smithing",
+      "cost": {
+        "training": 14,
+        "promotion": 0,
+        "materials": {
+          "components": 9,
+          "alloy": 2
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "amulet:laurel_medallion",
+          "amulet:torc",
+          "amulet:beaded_necklace",
+          "amulet:arena_badge",
+          "amulet:stone_pendant"
+        ],
+        "rarity_weights": {
+          "3": 5,
+          "4": 4,
+          "5": 1
+        },
+        "level": 25,
+        "amount": 1
+      },
+      "duration": 15,
+      "icon_prompt": "Centered in-world equipment emblem for Refined Amulet, clear silhouette",
+      "unlocks": {
+        "min_level": 10
+      }
+    }
+  },
+  "socket_types": {
+    "inlay": {
+      "id": "inlay",
+      "name": "Bronze Inlay Slot",
+      "description": "Compatible bronze inlay slot. ",
+      "icon_prompt": "Single centered bronze inlay slot emblem on neutral gray background",
+      "removable": true,
+      "return_component": true,
+      "install_cost": {
+        "training": 1,
+        "promotion": 0,
+        "materials": {}
+      },
+      "remove_cost": {
+        "training": 1,
+        "promotion": 0,
+        "materials": {}
+      }
+    },
+    "binding": {
+      "id": "binding",
+      "name": "Binding Slot",
+      "description": "Compatible binding slot. ",
+      "icon_prompt": "Single centered binding slot emblem on neutral gray background",
+      "removable": true,
+      "return_component": true,
+      "install_cost": {
+        "training": 1,
+        "promotion": 0,
+        "materials": {}
+      },
+      "remove_cost": {
+        "training": 1,
+        "promotion": 0,
+        "materials": {}
+      }
+    }
+  },
+  "components": {
+    "bronze_inlay": {
+      "id": "bronze_inlay",
+      "name": "Bronze Inlay",
+      "description": "Bronze Inlay grants a bounded item bonus while installed in a compatible socket.",
+      "type": "inlay",
+      "material_id": "bronze_inlay",
+      "rarity": 3,
+      "bonuses": {
+        "accuracy": 0.005
+      },
+      "icon_prompt": "Centered individual bronze inlay fantasy gem, rune or component, neutral gray background"
+    },
+    "laurel_clasp": {
+      "id": "laurel_clasp",
+      "name": "Laurel Clasp",
+      "description": "Laurel Clasp grants a bounded item bonus while installed in a compatible socket.",
+      "type": "inlay",
+      "material_id": "laurel_clasp",
+      "rarity": 3,
+      "bonuses": {
+        "crit": 0.004
+      },
+      "icon_prompt": "Centered individual laurel clasp fantasy gem, rune or component, neutral gray background"
+    },
+    "leather_binding": {
+      "id": "leather_binding",
+      "name": "Leather Binding",
+      "description": "Leather Binding grants a bounded item bonus while installed in a compatible socket.",
+      "type": "binding",
+      "material_id": "leather_binding",
+      "rarity": 3,
+      "bonuses": {
+        "hp": 6
+      },
+      "icon_prompt": "Centered individual leather binding fantasy gem, rune or component, neutral gray background"
+    },
+    "iron_rivet": {
+      "id": "iron_rivet",
+      "name": "Iron Rivet",
+      "description": "Iron Rivet grants a bounded item bonus while installed in a compatible socket.",
+      "type": "binding",
+      "material_id": "iron_rivet",
+      "rarity": 3,
+      "bonuses": {
+        "defense": 1
+      },
+      "icon_prompt": "Centered individual iron rivet fantasy gem, rune or component, neutral gray background"
+    }
+  },
+  "enchantments": {
+    "bronze_temper": {
+      "id": "bronze_temper",
+      "name": "Bronze Temper",
+      "description": "Bronze Temper enhances compatible equipment with a bounded additional effect.",
+      "rarity": 3,
+      "bonuses": {
+        "attack": 1
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "Centered in-world equipment improvement emblem for bronze temper",
+      "cost": {
+        "training": 7,
+        "promotion": 0,
+        "materials": {
+          "components": 4,
+          "alloy": 1
+        }
+      }
+    },
+    "balanced_work": {
+      "id": "balanced_work",
+      "name": "Balanced Workmanship",
+      "description": "Balanced Workmanship enhances compatible equipment with a bounded additional effect.",
+      "rarity": 3,
+      "bonuses": {
+        "accuracy": 0.004
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "Centered in-world equipment improvement emblem for balanced workmanship",
+      "cost": {
+        "training": 7,
+        "promotion": 0,
+        "materials": {
+          "components": 4,
+          "alloy": 1
+        }
+      }
+    },
+    "fine_stitching": {
+      "id": "fine_stitching",
+      "name": "Fine Stitching",
+      "description": "Fine Stitching enhances compatible equipment with a bounded additional effect.",
+      "rarity": 3,
+      "bonuses": {
+        "hp": 6
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "Centered in-world equipment improvement emblem for fine stitching",
+      "cost": {
+        "training": 7,
+        "promotion": 0,
+        "materials": {
+          "components": 4,
+          "alloy": 1
+        }
+      }
+    },
+    "polished_finish": {
+      "id": "polished_finish",
+      "name": "Polished Finish",
+      "description": "Polished Finish enhances compatible equipment with a bounded additional effect.",
+      "rarity": 3,
+      "bonuses": {
+        "status_resistance": 0.004
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "Centered in-world equipment improvement emblem for polished finish",
+      "cost": {
+        "training": 7,
+        "promotion": 0,
+        "materials": {
+          "components": 4,
+          "alloy": 1
+        }
+      }
+    }
+  },
+  "enchant_limit": 1,
+  "socket_rules": [
+    {
+      "min_rarity": 3,
+      "types": [
+        "inlay"
+      ]
+    },
+    {
+      "min_rarity": 5,
+      "types": [
+        "inlay",
+        "binding"
+      ]
+    }
+  ],
+  "salvage": {
+    "sockets": "return",
+    "enchantments": "destroy"
+  },
+  "bonus_caps": {
+    "hp": 24,
+    "attack": 3,
+    "defense": 4,
+    "initiative": 3,
+    "accuracy": 0.024,
+    "evasion": 0.024,
+    "crit": 0.024,
+    "status_accuracy": 0.024,
+    "status_resistance": 0.024
+  },
+  "combat_materials": [
+    {
+      "min_rank": 1,
+      "rolls": 1,
+      "chance": 0.4,
+      "amount": [
+        1,
+        2
+      ],
+      "weights": {
+        "components": 9,
+        "alloy": 1
+      }
+    },
+    {
+      "min_rank": 4,
+      "rolls": 1,
+      "chance": 0.55,
+      "amount": [
+        1,
+        2
+      ],
+      "weights": {
+        "components": 6,
+        "alloy": 3,
+        "cores": 1
+      }
+    }
+  ]
+}

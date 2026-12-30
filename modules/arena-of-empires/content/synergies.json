@@ -1,0 +1,447 @@
+[
+  {
+    "id": "ae_steady_front",
+    "name": "Steady Front",
+    "description": "Murmillo/Secutor + Hoplomachus/Scissor: defenders gain 4% defense and attackers 4% attack.",
+    "groups": [
+      [
+        "murmillo",
+        "secutor"
+      ],
+      [
+        "hoplomachus",
+        "scissor"
+      ]
+    ],
+    "faction_groups": [],
+    "distinct_classes": 0,
+    "distinct_factions": 0,
+    "faction_min": 0,
+    "effects": [
+      {
+        "type": "stat",
+        "stat": "defense",
+        "power": 0.04,
+        "classes": [
+          "murmillo",
+          "secutor"
+        ]
+      },
+      {
+        "type": "stat",
+        "stat": "attack",
+        "power": 0.04,
+        "classes": [
+          "hoplomachus",
+          "scissor"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ae_ordered_guard",
+    "name": "Ordered Guard",
+    "description": "Provocator/Secutor + Medicus: the team gains 4% defense.",
+    "groups": [
+      [
+        "provocator",
+        "secutor"
+      ],
+      [
+        "medicus"
+      ]
+    ],
+    "faction_groups": [],
+    "distinct_classes": 0,
+    "distinct_factions": 0,
+    "faction_min": 0,
+    "effects": [
+      {
+        "type": "stat",
+        "stat": "defense",
+        "power": 0.04,
+        "classes": []
+      }
+    ]
+  },
+  {
+    "id": "ae_controlled_score",
+    "name": "Controlled Score",
+    "description": "Retiarius/Skirmisher + Sagittarius/Hoplomachus: 11% damage on targets marked or exposed by the partner.",
+    "groups": [
+      [
+        "retiarius",
+        "skirmisher"
+      ],
+      [
+        "sagittarius",
+        "hoplomachus"
+      ]
+    ],
+    "faction_groups": [],
+    "distinct_classes": 0,
+    "distinct_factions": 0,
+    "faction_min": 0,
+    "effects": [
+      {
+        "type": "damage_combo",
+        "roles": [
+          [
+            "retiarius",
+            "skirmisher"
+          ],
+          [
+            "sagittarius",
+            "hoplomachus"
+          ]
+        ],
+        "statuses": [
+          "marked",
+          "exposed"
+        ],
+        "power": 0.11
+      }
+    ]
+  },
+  {
+    "id": "ae_paired_duel",
+    "name": "Paired Duel",
+    "description": "Thraex + Dimachaerus: those classes gain 4% initiative and 2 percentage points critical chance.",
+    "groups": [
+      [
+        "thraex"
+      ],
+      [
+        "dimachaerus"
+      ]
+    ],
+    "faction_groups": [],
+    "distinct_classes": 0,
+    "distinct_factions": 0,
+    "faction_min": 0,
+    "effects": [
+      {
+        "type": "stat",
+        "stat": "initiative",
+        "power": 0.04,
+        "classes": [
+          "thraex",
+          "dimachaerus"
+        ]
+      },
+      {
+        "type": "stat",
+        "stat": "crit",
+        "power": 0.02,
+        "classes": [
+          "thraex",
+          "dimachaerus"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ae_athletic_endurance",
+    "name": "Athletic Endurance",
+    "description": "Pugilist/Bestiarius + Medicus: these roles gain 6% recovery.",
+    "groups": [
+      [
+        "pugilist",
+        "bestiarius"
+      ],
+      [
+        "medicus"
+      ]
+    ],
+    "faction_groups": [],
+    "distinct_classes": 0,
+    "distinct_factions": 0,
+    "faction_min": 0,
+    "effects": [
+      {
+        "type": "stat",
+        "stat": "healing",
+        "power": 0.06,
+        "classes": [
+          "pugilist",
+          "bestiarius",
+          "medicus"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ae_commanders",
+    "name": "School Signals",
+    "description": "Tactician + any Retiarius/Skirmisher/Medicus: all gain 3 percentage points status accuracy.",
+    "groups": [
+      [
+        "tactician"
+      ],
+      [
+        "retiarius",
+        "skirmisher",
+        "medicus"
+      ]
+    ],
+    "faction_groups": [],
+    "distinct_classes": 0,
+    "distinct_factions": 0,
+    "faction_min": 0,
+    "effects": [
+      {
+        "type": "stat",
+        "stat": "status_accuracy",
+        "power": 0.03,
+        "classes": []
+      }
+    ]
+  },
+  {
+    "id": "ae_veteran_coordination",
+    "name": "Veteran Coordination",
+    "description": "Bestiarius + Scissor/Provocator: the team gains 3% attack.",
+    "groups": [
+      [
+        "bestiarius"
+      ],
+      [
+        "scissor",
+        "provocator"
+      ]
+    ],
+    "faction_groups": [],
+    "distinct_classes": 0,
+    "distinct_factions": 0,
+    "faction_min": 0,
+    "effects": [
+      {
+        "type": "stat",
+        "stat": "attack",
+        "power": 0.03,
+        "classes": []
+      }
+    ]
+  },
+  {
+    "id": "ae_four_roles",
+    "name": "Many Disciplines",
+    "description": "At least four distinct classes: all gain 3% initiative.",
+    "groups": [],
+    "faction_groups": [],
+    "distinct_classes": 4,
+    "distinct_factions": 0,
+    "faction_min": 0,
+    "effects": [
+      {
+        "type": "stat",
+        "stat": "initiative",
+        "power": 0.03,
+        "classes": []
+      }
+    ]
+  },
+  {
+    "id": "ae_many_nations",
+    "name": "A Meeting of Schools",
+    "description": "At least four distinct nations: the team gains 4% defense and 2% initiative.",
+    "groups": [],
+    "faction_groups": [],
+    "distinct_classes": 0,
+    "distinct_factions": 4,
+    "faction_min": 0,
+    "effects": [
+      {
+        "type": "stat",
+        "stat": "defense",
+        "power": 0.04,
+        "classes": []
+      },
+      {
+        "type": "stat",
+        "stat": "initiative",
+        "power": 0.02,
+        "classes": []
+      }
+    ]
+  },
+  {
+    "id": "ae_mediterranean_exchange",
+    "name": "Mediterranean Exchange",
+    "description": "Roman and Greek teammates: shared formation practice grants all 3% defense.",
+    "groups": [],
+    "faction_groups": [
+      [
+        "romans"
+      ],
+      [
+        "greeks"
+      ]
+    ],
+    "distinct_classes": 0,
+    "distinct_factions": 0,
+    "faction_min": 0,
+    "effects": [
+      {
+        "type": "stat",
+        "stat": "defense",
+        "power": 0.03,
+        "classes": []
+      }
+    ]
+  },
+  {
+    "id": "ae_southern_circuit",
+    "name": "Southern Circuit",
+    "description": "Numidian and Nubian teammates: shared athletic routine grants 3 percentage points accuracy.",
+    "groups": [],
+    "faction_groups": [
+      [
+        "numidians"
+      ],
+      [
+        "nubians"
+      ]
+    ],
+    "distinct_classes": 0,
+    "distinct_factions": 0,
+    "faction_min": 0,
+    "effects": [
+      {
+        "type": "stat",
+        "stat": "accuracy",
+        "power": 0.03,
+        "classes": []
+      }
+    ]
+  },
+  {
+    "id": "ae_east_west_duel",
+    "name": "East-West Duel",
+    "description": "Thracian and Iberian teammates: team gains 3 percentage points critical chance.",
+    "groups": [],
+    "faction_groups": [
+      [
+        "thracians"
+      ],
+      [
+        "iberians"
+      ]
+    ],
+    "distinct_classes": 0,
+    "distinct_factions": 0,
+    "faction_min": 0,
+    "effects": [
+      {
+        "type": "stat",
+        "stat": "crit",
+        "power": 0.03,
+        "classes": []
+      }
+    ]
+  },
+  {
+    "id": "ae_caravan_exchange",
+    "name": "Caravan Exchange",
+    "description": "Parthian and Sarmatian teammates: all gain 3% initiative.",
+    "groups": [],
+    "faction_groups": [
+      [
+        "parthians"
+      ],
+      [
+        "sarmatians"
+      ]
+    ],
+    "distinct_classes": 0,
+    "distinct_factions": 0,
+    "faction_min": 0,
+    "effects": [
+      {
+        "type": "stat",
+        "stat": "initiative",
+        "power": 0.03,
+        "classes": []
+      }
+    ]
+  },
+  {
+    "id": "ae_northern_artisans",
+    "name": "Northern Artisans",
+    "description": "Any two different schools from Gauls/Germanic Tribes/Britons: shared guild practice gives 3% defense.",
+    "groups": [],
+    "faction_groups": [
+      [
+        "gauls"
+      ],
+      [
+        "germanic_tribes",
+        "britons"
+      ]
+    ],
+    "distinct_classes": 0,
+    "distinct_factions": 0,
+    "faction_min": 0,
+    "effects": [
+      {
+        "type": "stat",
+        "stat": "defense",
+        "power": 0.03,
+        "classes": []
+      }
+    ]
+  },
+  {
+    "id": "ae_river_schools",
+    "name": "River Schools",
+    "description": "Egyptian and Nubian teammates: all recover 5% more stamina from healing.",
+    "groups": [],
+    "faction_groups": [
+      [
+        "egyptians"
+      ],
+      [
+        "nubians"
+      ]
+    ],
+    "distinct_classes": 0,
+    "distinct_factions": 0,
+    "faction_min": 0,
+    "effects": [
+      {
+        "type": "stat",
+        "stat": "healing",
+        "power": 0.05,
+        "classes": []
+      }
+    ]
+  },
+  {
+    "id": "ae_torc_tempo",
+    "name": "Torc Tempo",
+    "description": "Two Gaulish schoolmates: coordinated quick drills grant them 3.5% initiative.",
+    "groups": [],
+    "faction_groups": [
+      [
+        "gauls"
+      ],
+      [
+        "gauls"
+      ]
+    ],
+    "distinct_classes": 0,
+    "distinct_factions": 0,
+    "faction_min": 0,
+    "effects": [
+      {
+        "type": "stat",
+        "stat": "initiative",
+        "power": 0.035,
+        "classes": [],
+        "factions": [
+          "gauls"
+        ]
+      }
+    ]
+  }
+]

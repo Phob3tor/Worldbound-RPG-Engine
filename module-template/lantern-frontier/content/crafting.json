@@ -1,0 +1,132 @@
+{
+  "enabled": true,
+  "stations": {
+    "lantern_forge": {
+      "id": "lantern_forge",
+      "name": "Lantern forge",
+      "description": "Lantern forge for lantern travelers.",
+      "icon_prompt": "A centered brass lantern emblem."
+    }
+  },
+  "categories": {
+    "lantern_smithing": {
+      "id": "lantern_smithing",
+      "name": "Smithing",
+      "description": "Smithing for lantern travelers.",
+      "icon_prompt": "A centered brass lantern emblem."
+    }
+  },
+  "recipes": {
+    "frontier_alloy": {
+      "id": "frontier_alloy",
+      "name": "Refine alloy",
+      "description": "Refine alloy for lantern travelers.",
+      "icon_prompt": "A centered brass lantern emblem.",
+      "station": "lantern_forge",
+      "category": "lantern_smithing",
+      "cost": {
+        "training": 2,
+        "materials": {
+          "components": 4
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "alloy",
+        "amount": 1
+      },
+      "duration": 5
+    },
+    "frontier_crystal": {
+      "id": "frontier_crystal",
+      "name": "Cut lantern crystal",
+      "description": "Cut lantern crystal for lantern travelers.",
+      "icon_prompt": "A centered brass lantern emblem.",
+      "station": "lantern_forge",
+      "category": "lantern_smithing",
+      "cost": {
+        "training": 2,
+        "materials": {
+          "alloy": 2
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "lantern_crystal",
+        "amount": 1
+      },
+      "duration": 5
+    }
+  },
+  "max_queue": 4,
+  "socket_types": {
+    "lantern_socket": {
+      "id": "lantern_socket",
+      "name": "Lantern socket",
+      "description": "Lantern socket for lantern travelers.",
+      "icon_prompt": "A centered brass lantern emblem.",
+      "removable": true,
+      "return_component": true,
+      "install_cost": {
+        "training": 1
+      },
+      "remove_cost": {
+        "training": 1
+      }
+    }
+  },
+  "socket_rules": [
+    {
+      "min_rarity": 2,
+      "types": [
+        "lantern_socket"
+      ]
+    }
+  ],
+  "components": {
+    "bright_crystal": {
+      "id": "bright_crystal",
+      "name": "Bright crystal",
+      "description": "Bright crystal for lantern travelers.",
+      "icon_prompt": "A centered brass lantern emblem.",
+      "type": "lantern_socket",
+      "material_id": "lantern_crystal",
+      "rarity": 2,
+      "bonuses": {
+        "accuracy": 0.006
+      }
+    }
+  },
+  "enchantments": {
+    "lantern_blessing": {
+      "id": "lantern_blessing",
+      "name": "Lantern blessing",
+      "description": "Lantern blessing for lantern travelers.",
+      "icon_prompt": "A centered brass lantern emblem.",
+      "rarity": 2,
+      "bonuses": {
+        "hp": 4
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 1
+      },
+      "cost": {
+        "training": 5,
+        "materials": {
+          "alloy": 1
+        }
+      }
+    }
+  },
+  "enchant_limit": 1,
+  "bonus_caps": {
+    "hp": 12,
+    "accuracy": 0.02
+  },
+  "salvage": {
+    "sockets": "return",
+    "enchantments": "destroy"
+  }
+}

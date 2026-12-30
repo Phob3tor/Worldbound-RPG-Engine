@@ -1,0 +1,1798 @@
+[
+  {
+    "id": "blood_and_sand",
+    "name": "Blood and Sand",
+    "story": "The young Ludus of the fictional city Aureliana opens its gates. Win the patron's seal through local exhibition bouts and earn the right to travel the provincial circuit.",
+    "color": "#c5976b",
+    "background": "province",
+    "missions": [
+      {
+        "id": "first_sand",
+        "name": "First Sand",
+        "story": "A small-town ring welcomes newcomers for a ceremonial opening contest.",
+        "rank": 1,
+        "level": 1,
+        "size": 2,
+        "reward": 8,
+        "background": "province",
+        "difficulty": "normal",
+        "round_limit": 45,
+        "encounter": [
+          {
+            "name": "Livia Marcia",
+            "faction_id": "romans",
+            "archetype": "secutor",
+            "gender": "female",
+            "appearance": "short dark curls, linen arena tunic and bronze-trimmed practice shield",
+            "level": 1
+          },
+          {
+            "name": "Dumnorix Taron",
+            "faction_id": "gauls",
+            "archetype": "pugilist",
+            "gender": "male",
+            "appearance": "reddish-brown hair, woven checked shoulder cloth and padded hand wraps",
+            "level": 1
+          }
+        ]
+      },
+      {
+        "id": "open_yard",
+        "name": "Open Yard",
+        "story": "An independent school hosts a friendly lesson and trial of team coordination.",
+        "rank": 1,
+        "level": 3,
+        "size": 3,
+        "reward": 12,
+        "background": "training_yard",
+        "difficulty": "normal",
+        "round_limit": 48,
+        "encounter": [
+          {
+            "name": "Aelia Rufina",
+            "faction_id": "romans",
+            "archetype": "tactician",
+            "gender": "female",
+            "appearance": "dark braided hair, red-brown tunic and bronze clasps",
+            "level": 3
+          },
+          {
+            "name": "Theron Melas",
+            "faction_id": "greeks",
+            "archetype": "hoplomachus",
+            "gender": "male",
+            "appearance": "dark curls, pale linen and a restrained Greek geometric border",
+            "level": 3
+          },
+          {
+            "name": "Sadal Varo",
+            "faction_id": "thracians",
+            "archetype": "thraex",
+            "gender": "male",
+            "appearance": "auburn hair, patterned cloak and compact duelist's shield",
+            "level": 2
+          }
+        ]
+      },
+      {
+        "id": "patrons_seal",
+        "name": "The Patron's Seal",
+        "story": "The local ring champion offers a final challenge before the school can enter regional events.",
+        "rank": 2,
+        "level": 5,
+        "size": 3,
+        "reward": 19,
+        "background": "amphitheater",
+        "difficulty": "normal",
+        "round_limit": 55,
+        "encounter": [
+          {
+            "name": "Gaius Aurelianus",
+            "faction_id": "romans",
+            "archetype": "murmillo",
+            "gender": "male",
+            "appearance": "bronze guardian helmet with open visor, ochre linen and worn arena insignia",
+            "level": 5
+          },
+          {
+            "name": "Eira Cadwen",
+            "faction_id": "britons",
+            "archetype": "skirmisher",
+            "gender": "female",
+            "appearance": "dark copper braid, woven blue tunic and bronze spiral brooch",
+            "level": 5
+          },
+          {
+            "name": "Myrrine Theon",
+            "faction_id": "greeks",
+            "archetype": "medicus",
+            "gender": "female",
+            "appearance": "dark wavy hair, cream linen, bronze physician's case",
+            "level": 4
+          }
+        ],
+        "boss": {
+          "hp_factor": 1.2,
+          "attack_factor": 0.94,
+          "phases": [
+            {
+              "name": "Opening Guard",
+              "threshold": 1.0,
+              "mechanic": "shield",
+              "power": 0.07,
+              "description": "Each third turn, the champion gains a defensive guard worth 7% of maximum health.",
+              "telegraph": "Each third turn, the champion gains a defensive guard worth 7% of maximum health.",
+              "defense": 1.04,
+              "attack": 1.0,
+              "initiative": 1.0,
+              "theme": "block"
+            },
+            {
+              "name": "Measured Tempo",
+              "threshold": 0.66,
+              "mechanic": "debuff",
+              "power": 2,
+              "description": "Each third turn, all living challengers receive off balance for two turns.",
+              "telegraph": "Each third turn, all living challengers receive off balance for two turns.",
+              "defense": 1.08,
+              "attack": 1.06,
+              "initiative": 1.04,
+              "theme": "dust",
+              "status": "off_balance",
+              "entry_shield": 0.07
+            },
+            {
+              "name": "Final Exhibition",
+              "threshold": 0.33,
+              "mechanic": "strike",
+              "power": 0.047,
+              "description": "Each third turn, the leading challenger receives a stylized blunt hit (5% maximum health before mitigation).",
+              "telegraph": "Each third turn, the leading challenger receives a stylized blunt hit (5% maximum health before mitigation).",
+              "defense": 0.88,
+              "attack": 1.17,
+              "initiative": 1.08,
+              "theme": "blunt",
+              "damage_type": "blunt"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "provincial_circuit",
+    "name": "The Provincial Circuit",
+    "story": "The school's first seal permits entry into the Western Circuit. Compete in open-air markets and regional festivals, learning the value of allies from neighboring schools.",
+    "color": "#a68c65",
+    "background": "marketplace",
+    "missions": [
+      {
+        "id": "market_cup",
+        "name": "Market Cup",
+        "story": "The market square closes for a regional exhibition with experienced visitors.",
+        "rank": 2,
+        "level": 7,
+        "size": 3,
+        "reward": 21,
+        "background": "marketplace",
+        "difficulty": "normal",
+        "round_limit": 52,
+        "encounter": [
+          {
+            "name": "Aunia Beles",
+            "faction_id": "iberians",
+            "archetype": "dimachaerus",
+            "gender": "female",
+            "appearance": "dark brown braid, woven red belt and decorative bronze clasps",
+            "level": 7
+          },
+          {
+            "name": "Cunorix Aeron",
+            "faction_id": "britons",
+            "archetype": "pugilist",
+            "gender": "male",
+            "appearance": "brown wavy hair and dark green tunic with spiral detail",
+            "level": 7
+          },
+          {
+            "name": "Marcia Flavina",
+            "faction_id": "romans",
+            "archetype": "medicus",
+            "gender": "female",
+            "appearance": "soft olive complexion, woven ochre scarf and wax tablet",
+            "level": 6
+          }
+        ]
+      },
+      {
+        "id": "western_gate",
+        "name": "Western Gate",
+        "story": "A mountain road leads to a stone arena where neighboring schools exchange their banners.",
+        "rank": 2,
+        "level": 12,
+        "size": 4,
+        "reward": 26,
+        "background": "fortress",
+        "difficulty": "normal",
+        "round_limit": 58,
+        "encounter": [
+          {
+            "name": "Vercara Nemeton",
+            "faction_id": "gauls",
+            "archetype": "provocator",
+            "gender": "female",
+            "appearance": "light-brown braids, muted red checked cloak and bronze buckle",
+            "level": 12
+          },
+          {
+            "name": "Arvo Hildan",
+            "faction_id": "germanic_tribes",
+            "archetype": "bestiarius",
+            "gender": "male",
+            "appearance": "light auburn hair, gray wool garment with braided belt",
+            "level": 12
+          },
+          {
+            "name": "Neria Abar",
+            "faction_id": "iberians",
+            "archetype": "skirmisher",
+            "gender": "female",
+            "appearance": "black curls, ochre-red textile and small silver earrings",
+            "level": 11
+          },
+          {
+            "name": "Diodoros Myron",
+            "faction_id": "greeks",
+            "archetype": "tactician",
+            "gender": "male",
+            "appearance": "olive skin, dark short beard and blue-bordered linen",
+            "level": 11
+          }
+        ]
+      },
+      {
+        "id": "circuit_standard",
+        "name": "The Circuit Standard",
+        "story": "The provincial winner must show consistent performance against the best visiting school.",
+        "rank": 3,
+        "level": 18,
+        "size": 4,
+        "reward": 35,
+        "background": "rain_arena",
+        "difficulty": "normal",
+        "round_limit": 62,
+        "encounter": [
+          {
+            "name": "Sena Caturix",
+            "faction_id": "gauls",
+            "archetype": "scissor",
+            "gender": "female",
+            "appearance": "dark blond braids, bronze-red armor with simple geometric accents",
+            "level": 18
+          },
+          {
+            "name": "Alaric Wido",
+            "faction_id": "germanic_tribes",
+            "archetype": "murmillo",
+            "gender": "male",
+            "appearance": "brown hair, beard and sturdy charcoal wool cloak",
+            "level": 18
+          },
+          {
+            "name": "Flavia Severina",
+            "faction_id": "romans",
+            "archetype": "secutor",
+            "gender": "female",
+            "appearance": "dark chestnut hair, ivory and wine-red linen",
+            "level": 17
+          },
+          {
+            "name": "Azenar Mahet",
+            "faction_id": "numidians",
+            "archetype": "sagittarius",
+            "gender": "male",
+            "appearance": "brown skin, short black curls, pale wool mantle with blue trim",
+            "level": 17
+          }
+        ],
+        "boss": {
+          "hp_factor": 1.24,
+          "attack_factor": 0.95,
+          "phases": [
+            {
+              "name": "Regional Defense",
+              "threshold": 1.0,
+              "mechanic": "shield",
+              "power": 0.06,
+              "description": "Each third turn, the champion gains a defensive guard worth 6% of maximum health.",
+              "telegraph": "Each third turn, the champion gains a defensive guard worth 6% of maximum health.",
+              "defense": 1.04,
+              "attack": 1.0,
+              "initiative": 1.0,
+              "theme": "block"
+            },
+            {
+              "name": "Circuit Respite",
+              "threshold": 0.66,
+              "mechanic": "repair",
+              "power": 0.045,
+              "description": "Each third turn, the champion recovers up to 4.5% of maximum health without resetting phases.",
+              "telegraph": "Each third turn, the champion recovers up to 4.5% of maximum health without resetting phases.",
+              "defense": 1.08,
+              "attack": 1.06,
+              "initiative": 1.04,
+              "theme": "guard",
+              "entry_shield": 0.07
+            },
+            {
+              "name": "Champion's Momentum",
+              "threshold": 0.33,
+              "mechanic": "pulse",
+              "power": 0.047,
+              "description": "Each third turn, the champion's arena rally deals small slashing damage to all living challengers.",
+              "telegraph": "Each third turn, the champion's arena rally deals small slashing damage to all living challengers.",
+              "defense": 0.88,
+              "attack": 1.17,
+              "initiative": 1.08,
+              "theme": "slashing",
+              "damage_type": "slashing"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "masters_ludus",
+    "name": "Masters of the Ludus",
+    "story": "Aureliana's older schools no longer dismiss the newcomers. A festival of craft and discipline will determine which Ludus earns the right to represent the city abroad.",
+    "color": "#a67658",
+    "background": "ludus",
+    "missions": [
+      {
+        "id": "friendly_dispute",
+        "name": "Friendly Dispute",
+        "story": "Two long-established schools organize a contest that values mutual respect as much as winning.",
+        "rank": 3,
+        "level": 21,
+        "size": 3,
+        "reward": 39,
+        "background": "ludus",
+        "difficulty": "normal",
+        "round_limit": 58,
+        "encounter": [
+          {
+            "name": "Titus Cassianus",
+            "faction_id": "romans",
+            "archetype": "provocator",
+            "gender": "male",
+            "appearance": "short brown hair, red arena sash, bronze rosette",
+            "level": 21
+          },
+          {
+            "name": "Eleni Aster",
+            "faction_id": "greeks",
+            "archetype": "retiarius",
+            "gender": "female",
+            "appearance": "dark curls, ivory linen with blue embroidery",
+            "level": 21
+          },
+          {
+            "name": "Medea Spara",
+            "faction_id": "thracians",
+            "archetype": "thraex",
+            "gender": "female",
+            "appearance": "chestnut braid, woven mantle with small geometric patterns",
+            "level": 20
+          }
+        ]
+      },
+      {
+        "id": "masterclass",
+        "name": "The Masterclass",
+        "story": "Skilled trainers invite the team to demonstrate versatility in an extended practice match.",
+        "rank": 3,
+        "level": 27,
+        "size": 4,
+        "reward": 46,
+        "background": "military_yard",
+        "difficulty": "hard",
+        "round_limit": 63,
+        "encounter": [
+          {
+            "name": "Lucia Valerna",
+            "faction_id": "romans",
+            "archetype": "medicus",
+            "gender": "female",
+            "appearance": "brown braided hair, ivory linen and bronze medical case",
+            "level": 27
+          },
+          {
+            "name": "Brennos Tallo",
+            "faction_id": "gauls",
+            "archetype": "murmillo",
+            "gender": "male",
+            "appearance": "sandy hair, patterned cape and bronze fittings",
+            "level": 27
+          },
+          {
+            "name": "Aristea Nysa",
+            "faction_id": "greeks",
+            "archetype": "tactician",
+            "gender": "female",
+            "appearance": "dark hair, pale olive undertunic and wax-plaque emblem",
+            "level": 26
+          },
+          {
+            "name": "Amara Mazi",
+            "faction_id": "numidians",
+            "archetype": "skirmisher",
+            "gender": "female",
+            "appearance": "deep brown eyes, black braided hair, indigo-edged cream garment",
+            "level": 26
+          }
+        ]
+      },
+      {
+        "id": "ludus_laurel",
+        "name": "Laurel of the Ludus",
+        "story": "A veteran instructor offers one last examination of teamwork before the city grants its traveling banner.",
+        "rank": 4,
+        "level": 38,
+        "size": 4,
+        "reward": 58,
+        "background": "ludus",
+        "difficulty": "hard",
+        "round_limit": 67,
+        "encounter": [
+          {
+            "name": "Cassia Maxima",
+            "faction_id": "romans",
+            "archetype": "murmillo",
+            "gender": "female",
+            "appearance": "dark hair, broad bronze-trimmed armor and understated gold laurel clasp",
+            "level": 38
+          },
+          {
+            "name": "Ariston Therax",
+            "faction_id": "greeks",
+            "archetype": "hoplomachus",
+            "gender": "male",
+            "appearance": "dark curly beard, pale linen and bronze shoulder clasp",
+            "level": 38
+          },
+          {
+            "name": "Nessa Taran",
+            "faction_id": "britons",
+            "archetype": "dimachaerus",
+            "gender": "female",
+            "appearance": "reddish-brown braid, dark green wool and bronze spiral jewelry",
+            "level": 37
+          },
+          {
+            "name": "Therisa Athis",
+            "faction_id": "thracians",
+            "archetype": "medicus",
+            "gender": "female",
+            "appearance": "dark auburn hair and violet patterned woven scarf",
+            "level": 37
+          }
+        ],
+        "boss": {
+          "hp_factor": 1.29,
+          "attack_factor": 0.96,
+          "phases": [
+            {
+              "name": "Discipline",
+              "threshold": 1.0,
+              "mechanic": "shield",
+              "power": 0.08,
+              "description": "Each third turn, the champion gains a defensive guard worth 8% of maximum health.",
+              "telegraph": "Each third turn, the champion gains a defensive guard worth 8% of maximum health.",
+              "defense": 1.04,
+              "attack": 1.0,
+              "initiative": 1.0,
+              "theme": "block"
+            },
+            {
+              "name": "Master's Inspection",
+              "threshold": 0.66,
+              "mechanic": "purge",
+              "power": 1,
+              "description": "Each third turn, each living challenger loses one positive effect as the champion changes the match tempo.",
+              "telegraph": "Each third turn, each living challenger loses one positive effect as the champion changes the match tempo.",
+              "defense": 1.08,
+              "attack": 1.06,
+              "initiative": 1.04,
+              "theme": "formation",
+              "entry_shield": 0.07
+            },
+            {
+              "name": "Laurel Resolve",
+              "threshold": 0.33,
+              "mechanic": "pulse_debuff",
+              "power": 0.047,
+              "description": "Each third turn, the champion deals small blunt damage to living challengers and applies weakened.",
+              "telegraph": "Each third turn, the champion deals small blunt damage to living challengers and applies weakened.",
+              "defense": 0.88,
+              "attack": 1.17,
+              "initiative": 1.08,
+              "theme": "blunt",
+              "status": "weakened",
+              "damage_type": "blunt"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "across_mediterranean",
+    "name": "Across the Mediterranean",
+    "story": "The Ludus embarks on a long-planned exchange. The schools of the southern coast welcome visitors at harbor festivals, in desert rings and in ceremonial temple courtyards.",
+    "color": "#ba975b",
+    "background": "harbor",
+    "missions": [
+      {
+        "id": "harbor_festival",
+        "name": "Harbor Festival",
+        "story": "Visiting schools meet near the Mediterranean docks under bright cloth banners.",
+        "rank": 4,
+        "level": 43,
+        "size": 4,
+        "reward": 61,
+        "background": "harbor",
+        "difficulty": "normal",
+        "round_limit": 62,
+        "encounter": [
+          {
+            "name": "Massin Talet",
+            "faction_id": "numidians",
+            "archetype": "skirmisher",
+            "gender": "male",
+            "appearance": "warm brown skin, dark tightly curled hair and ochre wool cloak",
+            "level": 43
+          },
+          {
+            "name": "Nefira Djet",
+            "faction_id": "egyptians",
+            "archetype": "retiarius",
+            "gender": "female",
+            "appearance": "medium-brown skin, dark braided hair, pale linen and turquoise beadwork",
+            "level": 43
+          },
+          {
+            "name": "Sani Kheri",
+            "faction_id": "nubians",
+            "archetype": "sagittarius",
+            "gender": "female",
+            "appearance": "deep brown skin, dark natural coils, white linen and bronze pendant",
+            "level": 42
+          },
+          {
+            "name": "Oretana Luso",
+            "faction_id": "iberians",
+            "archetype": "thraex",
+            "gender": "male",
+            "appearance": "olive skin, chestnut curls and woven crimson sash",
+            "level": 42
+          }
+        ]
+      },
+      {
+        "id": "desert_gathering",
+        "name": "Desert Gathering",
+        "story": "A stone arena beneath the open sky hosts a southern circuit of endurance contests.",
+        "rank": 4,
+        "level": 51,
+        "size": 4,
+        "reward": 72,
+        "background": "desert",
+        "difficulty": "hard",
+        "round_limit": 66,
+        "encounter": [
+          {
+            "name": "Tazra Amastan",
+            "faction_id": "numidians",
+            "archetype": "hoplomachus",
+            "gender": "female",
+            "appearance": "medium-brown skin, dark braided hair, indigo-bordered linen",
+            "level": 51
+          },
+          {
+            "name": "Amani Meret",
+            "faction_id": "nubians",
+            "archetype": "bestiarius",
+            "gender": "female",
+            "appearance": "deep brown skin, black coils, copper ornaments and woven leather",
+            "level": 51
+          },
+          {
+            "name": "Pa-Remu Sen",
+            "faction_id": "egyptians",
+            "archetype": "provocator",
+            "gender": "male",
+            "appearance": "brown skin, cropped dark hair, cream tunic with faience details",
+            "level": 50
+          },
+          {
+            "name": "Zora Talit",
+            "faction_id": "numidians",
+            "archetype": "medicus",
+            "gender": "female",
+            "appearance": "warm brown complexion, carefully wrapped hair and narrow bronze case",
+            "level": 50
+          }
+        ]
+      },
+      {
+        "id": "southern_laurel",
+        "name": "Southern Laurel",
+        "story": "The coastal circuit's champion presides over a ceremony framed by antique pillars.",
+        "rank": 5,
+        "level": 70,
+        "size": 4,
+        "reward": 83,
+        "background": "temple_court",
+        "difficulty": "hard",
+        "round_limit": 70,
+        "encounter": [
+          {
+            "name": "Nesret Khemu",
+            "faction_id": "egyptians",
+            "archetype": "murmillo",
+            "gender": "female",
+            "appearance": "dark braided hair, warm tan complexion, linen with subtle gold and turquoise borders",
+            "level": 70
+          },
+          {
+            "name": "Tafukt Ilyas",
+            "faction_id": "numidians",
+            "archetype": "sagittarius",
+            "gender": "female",
+            "appearance": "deep brown curls, warm brown skin and sand-colored wool mantle",
+            "level": 70
+          },
+          {
+            "name": "Nara Qore",
+            "faction_id": "nubians",
+            "archetype": "provocator",
+            "gender": "female",
+            "appearance": "deep brown complexion, braided black hair, bronze jewelry",
+            "level": 69
+          },
+          {
+            "name": "Celia Varo",
+            "faction_id": "iberians",
+            "archetype": "dimachaerus",
+            "gender": "female",
+            "appearance": "olive skin, chestnut braid and bronze-clasped rust-red fabric",
+            "level": 69
+          }
+        ],
+        "boss": {
+          "hp_factor": 1.33,
+          "attack_factor": 0.98,
+          "phases": [
+            {
+              "name": "Endurance Trial",
+              "threshold": 1.0,
+              "mechanic": "debuff",
+              "power": 2,
+              "description": "Each third turn, all living challengers receive winded for two turns.",
+              "telegraph": "Each third turn, all living challengers receive winded for two turns.",
+              "defense": 1.04,
+              "attack": 1.0,
+              "initiative": 1.0,
+              "theme": "dust",
+              "status": "winded"
+            },
+            {
+              "name": "Rally of the Port",
+              "threshold": 0.66,
+              "mechanic": "repair",
+              "power": 0.04,
+              "description": "Each third turn, the champion recovers up to 4% of maximum health without resetting phases.",
+              "telegraph": "Each third turn, the champion recovers up to 4% of maximum health without resetting phases.",
+              "defense": 1.08,
+              "attack": 1.06,
+              "initiative": 1.04,
+              "theme": "guard",
+              "entry_shield": 0.07
+            },
+            {
+              "name": "Southern Momentum",
+              "threshold": 0.33,
+              "mechanic": "strike",
+              "power": 0.128,
+              "description": "Each third turn, the leading challenger receives a stylized piercing hit (13% maximum health before mitigation).",
+              "telegraph": "Each third turn, the leading challenger receives a stylized piercing hit (13% maximum health before mitigation).",
+              "defense": 0.88,
+              "attack": 1.17,
+              "initiative": 1.08,
+              "theme": "piercing",
+              "damage_type": "piercing"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "eastern_champions",
+    "name": "The Eastern Champions",
+    "story": "A formal invitation arrives from the eastern schools. Long-established sporting traditions meet newer performance guilds in stadiums and frontier competitions.",
+    "color": "#ba956c",
+    "background": "stadium",
+    "missions": [
+      {
+        "id": "stadium_oath",
+        "name": "The Stadium Oath",
+        "story": "A Greek stadium welcomes visiting schools for formal trials of athletic prowess.",
+        "rank": 5,
+        "level": 78,
+        "size": 5,
+        "reward": 95,
+        "background": "stadium",
+        "difficulty": "hard",
+        "round_limit": 65,
+        "encounter": [
+          {
+            "name": "Myrto Alexia",
+            "faction_id": "greeks",
+            "archetype": "pugilist",
+            "gender": "female",
+            "appearance": "olive skin, dark tied hair, short ivory linen tunic with geometric border",
+            "level": 78
+          },
+          {
+            "name": "Ariya Vardan",
+            "faction_id": "parthians",
+            "archetype": "sagittarius",
+            "gender": "female",
+            "appearance": "warm olive skin, dark curls and patterned coat with restrained gold embroidery",
+            "level": 78
+          },
+          {
+            "name": "Sata Arda",
+            "faction_id": "sarmatians",
+            "archetype": "provocator",
+            "gender": "male",
+            "appearance": "light-brown hair, dark blue woven mantle and bronze fastenings",
+            "level": 77
+          },
+          {
+            "name": "Kothys Sevara",
+            "faction_id": "thracians",
+            "archetype": "thraex",
+            "gender": "male",
+            "appearance": "auburn braid and angular patterned wool",
+            "level": 77
+          },
+          {
+            "name": "Lysandros Philo",
+            "faction_id": "greeks",
+            "archetype": "medicus",
+            "gender": "male",
+            "appearance": "brown skin, short dark curls and pale linen pouch",
+            "level": 76
+          }
+        ]
+      },
+      {
+        "id": "frontier_showcase",
+        "name": "Frontier Showcase",
+        "story": "Champions gather at a mountain fort during a regional exchange of sporting styles.",
+        "rank": 5,
+        "level": 90,
+        "size": 5,
+        "reward": 115,
+        "background": "fortress",
+        "difficulty": "hard",
+        "round_limit": 68,
+        "encounter": [
+          {
+            "name": "Rakhshana Tirad",
+            "faction_id": "parthians",
+            "archetype": "skirmisher",
+            "gender": "female",
+            "appearance": "dark hair, patterned wool cap and indigo coat",
+            "level": 90
+          },
+          {
+            "name": "Zarina Sauro",
+            "faction_id": "sarmatians",
+            "archetype": "hoplomachus",
+            "gender": "female",
+            "appearance": "dark chestnut braids, muted purple cloak and bronze ornament",
+            "level": 90
+          },
+          {
+            "name": "Dromis Sital",
+            "faction_id": "thracians",
+            "archetype": "dimachaerus",
+            "gender": "male",
+            "appearance": "brown curls, patterned gray wool garment",
+            "level": 89
+          },
+          {
+            "name": "Nikas Melion",
+            "faction_id": "greeks",
+            "archetype": "tactician",
+            "gender": "male",
+            "appearance": "dark hair and geometric embroidered white linen",
+            "level": 89
+          },
+          {
+            "name": "Vardanes Orn",
+            "faction_id": "parthians",
+            "archetype": "murmillo",
+            "gender": "male",
+            "appearance": "olive complexion, dark trimmed beard, wine-colored coat",
+            "level": 88
+          }
+        ]
+      },
+      {
+        "id": "eastern_diadem",
+        "name": "Eastern Diadem",
+        "story": "An acclaimed eastern champion invites the Ludus into a final trial beneath the stadium's marble terraces.",
+        "rank": 6,
+        "level": 108,
+        "size": 5,
+        "reward": 145,
+        "background": "stadium",
+        "difficulty": "hard",
+        "round_limit": 72,
+        "encounter": [
+          {
+            "name": "Arshama Riva",
+            "faction_id": "parthians",
+            "archetype": "sagittarius",
+            "gender": "male",
+            "appearance": "deep brown eyes, dark hair, ornate but restrained gold and red woven coat",
+            "level": 108
+          },
+          {
+            "name": "Sarela Tana",
+            "faction_id": "sarmatians",
+            "archetype": "provocator",
+            "gender": "female",
+            "appearance": "brown braid and bronze-trimmed scale-pattern garment",
+            "level": 108
+          },
+          {
+            "name": "Bithys Rhesa",
+            "faction_id": "thracians",
+            "archetype": "scissor",
+            "gender": "male",
+            "appearance": "chestnut hair, patterned cloak and broad arena shoulder guard",
+            "level": 107
+          },
+          {
+            "name": "Ariane Petra",
+            "faction_id": "greeks",
+            "archetype": "medicus",
+            "gender": "female",
+            "appearance": "olive complexion, brown curls, pale embroidered linen",
+            "level": 107
+          },
+          {
+            "name": "Nikanor Zeno",
+            "faction_id": "greeks",
+            "archetype": "retiarius",
+            "gender": "male",
+            "appearance": "dark hair, white linen and blue sash",
+            "level": 106
+          }
+        ],
+        "boss": {
+          "hp_factor": 1.38,
+          "attack_factor": 0.99,
+          "phases": [
+            {
+              "name": "Eastern Tempo",
+              "threshold": 1.0,
+              "mechanic": "drain",
+              "power": 1,
+              "description": "Each third turn, all living challengers lose 1 action point through match pressure.",
+              "telegraph": "Each third turn, all living challengers lose 1 action point through match pressure.",
+              "defense": 1.04,
+              "attack": 1.0,
+              "initiative": 1.0,
+              "theme": "dust"
+            },
+            {
+              "name": "Tactical Adjustment",
+              "threshold": 0.66,
+              "mechanic": "purge",
+              "power": 1,
+              "description": "Each third turn, each living challenger loses one positive effect as the champion changes the match tempo.",
+              "telegraph": "Each third turn, each living challenger loses one positive effect as the champion changes the match tempo.",
+              "defense": 1.08,
+              "attack": 1.06,
+              "initiative": 1.04,
+              "theme": "formation",
+              "entry_shield": 0.07
+            },
+            {
+              "name": "Diadem Challenge",
+              "threshold": 0.33,
+              "mechanic": "feedback",
+              "power": 0.043,
+              "description": "Each third turn, the champion deals small projectile damage to living challengers and drains 1 action point.",
+              "telegraph": "Each third turn, the champion deals small projectile damage to living challengers and drains 1 action point.",
+              "defense": 0.88,
+              "attack": 1.17,
+              "initiative": 1.08,
+              "theme": "projectile",
+              "damage_type": "projectile"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "shadows_senate",
+    "name": "Shadows of the Senate",
+    "story": "Back in Aureliana, competing patrons expect the visiting school to take sides. The young Ludus focuses on honorable exhibition matches, winning support through fair contests rather than political favors.",
+    "color": "#b99975",
+    "background": "palace",
+    "missions": [
+      {
+        "id": "patronage",
+        "name": "Patronage",
+        "story": "A courtly exhibition welcomes varied schools under the eyes of rival patrons.",
+        "rank": 6,
+        "level": 112,
+        "size": 5,
+        "reward": 165,
+        "background": "palace",
+        "difficulty": "hard",
+        "round_limit": 70,
+        "encounter": [
+          {
+            "name": "Aulus Varianus",
+            "faction_id": "romans",
+            "archetype": "tactician",
+            "gender": "male",
+            "appearance": "dark auburn hair, wine-colored bordered tunic and laurel clasp",
+            "level": 112
+          },
+          {
+            "name": "Dervona Canto",
+            "faction_id": "gauls",
+            "archetype": "bestiarius",
+            "gender": "female",
+            "appearance": "chestnut braid, red checked mantle and bronze brooch",
+            "level": 112
+          },
+          {
+            "name": "Nubia Tare",
+            "faction_id": "nubians",
+            "archetype": "sagittarius",
+            "gender": "female",
+            "appearance": "deep brown skin, black coils, blue-and-white woven sash",
+            "level": 111
+          },
+          {
+            "name": "Melea Oron",
+            "faction_id": "greeks",
+            "archetype": "medicus",
+            "gender": "female",
+            "appearance": "olive skin, dark curls and pale linen mantle",
+            "level": 111
+          },
+          {
+            "name": "Hari Vespas",
+            "faction_id": "iberians",
+            "archetype": "provocator",
+            "gender": "male",
+            "appearance": "olive complexion, dark short hair and copper-studded belt",
+            "level": 110
+          }
+        ]
+      },
+      {
+        "id": "night_of_banners",
+        "name": "Night of Banners",
+        "story": "An after-hours torchlit event brings together schools previously excluded from the capital's festivals.",
+        "rank": 6,
+        "level": 118,
+        "size": 5,
+        "reward": 185,
+        "background": "night_arena",
+        "difficulty": "hard",
+        "round_limit": 72,
+        "encounter": [
+          {
+            "name": "Jovia Tertina",
+            "faction_id": "romans",
+            "archetype": "secutor",
+            "gender": "female",
+            "appearance": "brown hair, red-brown tunic with bronze rosette",
+            "level": 118
+          },
+          {
+            "name": "Herta Wulf",
+            "faction_id": "germanic_tribes",
+            "archetype": "pugilist",
+            "gender": "female",
+            "appearance": "light-brown braid, gray woven cloak with amber pendant",
+            "level": 118
+          },
+          {
+            "name": "Bela Tirin",
+            "faction_id": "thracians",
+            "archetype": "retiarius",
+            "gender": "male",
+            "appearance": "chestnut curls, geometric embroidered wool sash",
+            "level": 117
+          },
+          {
+            "name": "Rima Ney",
+            "faction_id": "egyptians",
+            "archetype": "tactician",
+            "gender": "female",
+            "appearance": "brown skin, black hair and turquoise bead collar",
+            "level": 117
+          },
+          {
+            "name": "Bran Aeron",
+            "faction_id": "britons",
+            "archetype": "skirmisher",
+            "gender": "male",
+            "appearance": "dark curls, blue checked mantle and bronze spiral clasp",
+            "level": 116
+          }
+        ]
+      },
+      {
+        "id": "senate_trial",
+        "name": "Senate Trial",
+        "story": "A champion backed by a prominent patron challenges the school's independence in a formal contest.",
+        "rank": 6,
+        "level": 124,
+        "size": 5,
+        "reward": 210,
+        "background": "imperial_box",
+        "difficulty": "hard",
+        "round_limit": 72,
+        "encounter": [
+          {
+            "name": "Decima Lauriana",
+            "faction_id": "romans",
+            "archetype": "provocator",
+            "gender": "female",
+            "appearance": "black braid, crimson ceremonial cloak, etched bronze armor and laurel badge",
+            "level": 124
+          },
+          {
+            "name": "Soren Melas",
+            "faction_id": "greeks",
+            "archetype": "hoplomachus",
+            "gender": "male",
+            "appearance": "dark curls, cream linen and blue woven sash",
+            "level": 124
+          },
+          {
+            "name": "Aster Neptar",
+            "faction_id": "egyptians",
+            "archetype": "medicus",
+            "gender": "male",
+            "appearance": "warm brown skin, cropped black hair, pale linen",
+            "level": 123
+          },
+          {
+            "name": "Varna Beles",
+            "faction_id": "iberians",
+            "archetype": "thraex",
+            "gender": "female",
+            "appearance": "olive skin, dark braided hair and red ornamental shoulder cloth",
+            "level": 123
+          },
+          {
+            "name": "Ullar Bran",
+            "faction_id": "britons",
+            "archetype": "murmillo",
+            "gender": "male",
+            "appearance": "brown beard, muted indigo wool and bronze brooch",
+            "level": 122
+          }
+        ],
+        "boss": {
+          "hp_factor": 1.42,
+          "attack_factor": 1.0,
+          "phases": [
+            {
+              "name": "Patron's Guard",
+              "threshold": 1.0,
+              "mechanic": "shield",
+              "power": 0.08,
+              "description": "Each third turn, the champion gains a defensive guard worth 8% of maximum health.",
+              "telegraph": "Each third turn, the champion gains a defensive guard worth 8% of maximum health.",
+              "defense": 1.04,
+              "attack": 1.0,
+              "initiative": 1.0,
+              "theme": "block"
+            },
+            {
+              "name": "Ceremonial Resolve",
+              "threshold": 0.66,
+              "mechanic": "repair",
+              "power": 0.04,
+              "description": "Each third turn, the champion recovers up to 4% of maximum health without resetting phases.",
+              "telegraph": "Each third turn, the champion recovers up to 4% of maximum health without resetting phases.",
+              "defense": 1.08,
+              "attack": 1.06,
+              "initiative": 1.04,
+              "theme": "guard",
+              "entry_shield": 0.07
+            },
+            {
+              "name": "The Senate's Trial",
+              "threshold": 0.33,
+              "mechanic": "pulse",
+              "power": 0.051,
+              "description": "Each third turn, the champion's arena rally deals small unarmed damage to all living challengers.",
+              "telegraph": "Each third turn, the champion's arena rally deals small unarmed damage to all living challengers.",
+              "defense": 0.88,
+              "attack": 1.17,
+              "initiative": 1.08,
+              "theme": "dust",
+              "damage_type": "unarmed"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "grand_tournament",
+    "name": "The Grand Tournament",
+    "story": "With local rivalries settled, Aureliana unveils an international tournament. Teams from all twelve nations arrive; banners fill the capital and the Ludus faces a rigorous sequence of acclaimed contenders.",
+    "color": "#cfab67",
+    "background": "colosseum",
+    "missions": [
+      {
+        "id": "opening_tournament",
+        "name": "Opening Tournament",
+        "story": "The opening bracket takes place in the largest arena, decorated with flags from every school.",
+        "rank": 6,
+        "level": 127,
+        "size": 5,
+        "reward": 230,
+        "background": "colosseum",
+        "difficulty": "hard",
+        "round_limit": 74,
+        "encounter": [
+          {
+            "name": "Neria Dubra",
+            "faction_id": "iberians",
+            "archetype": "dimachaerus",
+            "gender": "female",
+            "appearance": "dark brown hair, bronze-red woven sash",
+            "level": 127
+          },
+          {
+            "name": "Aven Hild",
+            "faction_id": "germanic_tribes",
+            "archetype": "murmillo",
+            "gender": "male",
+            "appearance": "dark blond hair, gray-blue tunic and simple bronze neck ring",
+            "level": 127
+          },
+          {
+            "name": "Sia Qore",
+            "faction_id": "nubians",
+            "archetype": "sagittarius",
+            "gender": "female",
+            "appearance": "deep brown skin, braided black hair and dark red linen",
+            "level": 126
+          },
+          {
+            "name": "Thalia Oron",
+            "faction_id": "greeks",
+            "archetype": "medicus",
+            "gender": "female",
+            "appearance": "olive complexion, dark curls and embroidered cream shawl",
+            "level": 126
+          },
+          {
+            "name": "Tolan Bran",
+            "faction_id": "britons",
+            "archetype": "tactician",
+            "gender": "male",
+            "appearance": "brown wavy hair, green patterned cloak and bronze clasp",
+            "level": 125
+          }
+        ]
+      },
+      {
+        "id": "sandstorm_semifinal",
+        "name": "Sandstorm Semifinal",
+        "story": "A sudden cloud of dust descends during a fiercely contested match in the tournament's open-air division.",
+        "rank": 6,
+        "level": 132,
+        "size": 5,
+        "reward": 255,
+        "background": "sandstorm",
+        "difficulty": "hard",
+        "round_limit": 74,
+        "encounter": [
+          {
+            "name": "Zamir Nassen",
+            "faction_id": "numidians",
+            "archetype": "skirmisher",
+            "gender": "male",
+            "appearance": "brown skin, dark curly hair and ochre mantle",
+            "level": 132
+          },
+          {
+            "name": "Sarae Tira",
+            "faction_id": "sarmatians",
+            "archetype": "provocator",
+            "gender": "male",
+            "appearance": "chestnut braid, silver-edged wool mantle",
+            "level": 132
+          },
+          {
+            "name": "Miro Varan",
+            "faction_id": "parthians",
+            "archetype": "sagittarius",
+            "gender": "male",
+            "appearance": "dark beard, patterned deep-red coat",
+            "level": 131
+          },
+          {
+            "name": "Brica Nemeton",
+            "faction_id": "gauls",
+            "archetype": "pugilist",
+            "gender": "female",
+            "appearance": "sandy hair, green checked tunic and bronze ornaments",
+            "level": 131
+          },
+          {
+            "name": "Rhesa Dromis",
+            "faction_id": "thracians",
+            "archetype": "thraex",
+            "gender": "female",
+            "appearance": "chestnut hair, blue-gray patterned cloak",
+            "level": 130
+          }
+        ]
+      },
+      {
+        "id": "tournament_final",
+        "name": "Tournament Final",
+        "story": "A veteran champion from the eastern circuit leads a renowned mixed team in the grand final.",
+        "rank": 6,
+        "level": 137,
+        "size": 5,
+        "reward": 285,
+        "background": "colosseum",
+        "difficulty": "expert",
+        "round_limit": 78,
+        "encounter": [
+          {
+            "name": "Alkandros Helion",
+            "faction_id": "greeks",
+            "archetype": "hoplomachus",
+            "gender": "male",
+            "appearance": "deep brown curls, cream linen, bronze-bordered armor and blue laurel sash",
+            "level": 137
+          },
+          {
+            "name": "Marcia Elara",
+            "faction_id": "romans",
+            "archetype": "medicus",
+            "gender": "female",
+            "appearance": "olive complexion, dark braid and pale embroidered scarf",
+            "level": 137
+          },
+          {
+            "name": "Asira Mahen",
+            "faction_id": "numidians",
+            "archetype": "retiarius",
+            "gender": "female",
+            "appearance": "warm brown skin, black coils and gray-white wool",
+            "level": 136
+          },
+          {
+            "name": "Orna Qore",
+            "faction_id": "nubians",
+            "archetype": "pugilist",
+            "gender": "female",
+            "appearance": "deep brown skin, braids and bronze rings",
+            "level": 136
+          },
+          {
+            "name": "Hadan Arva",
+            "faction_id": "parthians",
+            "archetype": "tactician",
+            "gender": "male",
+            "appearance": "dark hair, formal wine-red coat and geometric gold stitching",
+            "level": 135
+          }
+        ],
+        "boss": {
+          "hp_factor": 1.47,
+          "attack_factor": 1.01,
+          "phases": [
+            {
+              "name": "Tournament Rhythm",
+              "threshold": 1.0,
+              "mechanic": "debuff",
+              "power": 2,
+              "description": "Each third turn, all living challengers receive exposed for two turns.",
+              "telegraph": "Each third turn, all living challengers receive exposed for two turns.",
+              "defense": 1.04,
+              "attack": 1.0,
+              "initiative": 1.0,
+              "theme": "dust",
+              "status": "exposed"
+            },
+            {
+              "name": "Semifinal Rally",
+              "threshold": 0.66,
+              "mechanic": "shield",
+              "power": 0.07,
+              "description": "Each third turn, the champion gains a defensive guard worth 7% of maximum health.",
+              "telegraph": "Each third turn, the champion gains a defensive guard worth 7% of maximum health.",
+              "defense": 1.08,
+              "attack": 1.06,
+              "initiative": 1.04,
+              "theme": "block",
+              "entry_shield": 0.07
+            },
+            {
+              "name": "Final Momentum",
+              "threshold": 0.33,
+              "mechanic": "strike",
+              "power": 0.153,
+              "description": "Each third turn, the leading challenger receives a stylized slashing hit (15% maximum health before mitigation).",
+              "telegraph": "Each third turn, the leading challenger receives a stylized slashing hit (15% maximum health before mitigation).",
+              "defense": 0.88,
+              "attack": 1.17,
+              "initiative": 1.08,
+              "theme": "slashing",
+              "damage_type": "slashing"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "champions_empire",
+    "name": "Champions of the Empire",
+    "story": "The tournament victory earns a ceremonial imperial invitation. The oldest champion teams compete under traditional banners and challenge the new school to match their reputations.",
+    "color": "#b78661",
+    "background": "imperial_box",
+    "missions": [
+      {
+        "id": "imperial_procession",
+        "name": "Imperial Procession",
+        "story": "Invited champions enter the grand arena in a procession honoring each school.",
+        "rank": 6,
+        "level": 140,
+        "size": 5,
+        "reward": 310,
+        "background": "imperial_box",
+        "difficulty": "expert",
+        "round_limit": 78,
+        "encounter": [
+          {
+            "name": "Valeria Aurel",
+            "faction_id": "romans",
+            "archetype": "murmillo",
+            "gender": "female",
+            "appearance": "dark hair, red-and-gold ceremonial cloak and bronze armor",
+            "level": 140
+          },
+          {
+            "name": "Saida Mazi",
+            "faction_id": "numidians",
+            "archetype": "sagittarius",
+            "gender": "female",
+            "appearance": "medium brown skin, black braided hair and cream mantle",
+            "level": 140
+          },
+          {
+            "name": "Garen Aeron",
+            "faction_id": "britons",
+            "archetype": "pugilist",
+            "gender": "male",
+            "appearance": "reddish beard, blue woven garment and bronze spiral clasp",
+            "level": 139
+          },
+          {
+            "name": "Veshara Tir",
+            "faction_id": "parthians",
+            "archetype": "tactician",
+            "gender": "male",
+            "appearance": "olive complexion, black curls and embroidered burgundy coat",
+            "level": 139
+          },
+          {
+            "name": "Mera Athis",
+            "faction_id": "thracians",
+            "archetype": "medicus",
+            "gender": "female",
+            "appearance": "dark brown braid, ivory patterned mantle",
+            "level": 138
+          }
+        ]
+      },
+      {
+        "id": "arena_of_rain",
+        "name": "Arena of Rain",
+        "story": "A celebrated endurance event is staged in a rain-soaked amphitheater.",
+        "rank": 6,
+        "level": 144,
+        "size": 5,
+        "reward": 340,
+        "background": "rain_arena",
+        "difficulty": "expert",
+        "round_limit": 80,
+        "encounter": [
+          {
+            "name": "Nabila Kheti",
+            "faction_id": "egyptians",
+            "archetype": "provocator",
+            "gender": "female",
+            "appearance": "warm brown skin, black braids and white linen with azure edges",
+            "level": 144
+          },
+          {
+            "name": "Tarana Belen",
+            "faction_id": "gauls",
+            "archetype": "scissor",
+            "gender": "female",
+            "appearance": "brown braid, red checked shawl and bronze breastplate",
+            "level": 144
+          },
+          {
+            "name": "Saura Riva",
+            "faction_id": "sarmatians",
+            "archetype": "hoplomachus",
+            "gender": "female",
+            "appearance": "chestnut hair, dark woven mantle and copper fittings",
+            "level": 143
+          },
+          {
+            "name": "Harun Ibar",
+            "faction_id": "iberians",
+            "archetype": "dimachaerus",
+            "gender": "male",
+            "appearance": "olive complexion, dark curls, muted orange fabric",
+            "level": 143
+          },
+          {
+            "name": "Nika Qore",
+            "faction_id": "nubians",
+            "archetype": "medicus",
+            "gender": "female",
+            "appearance": "deep brown skin, neatly wrapped natural black hair and ivory linen",
+            "level": 142
+          }
+        ]
+      },
+      {
+        "id": "standard_of_empire",
+        "name": "Standard of the Empire",
+        "story": "The reigning ceremonial champion leads an acclaimed five-school coalition under the imperial standard.",
+        "rank": 6,
+        "level": 147,
+        "size": 5,
+        "reward": 375,
+        "background": "palace",
+        "difficulty": "expert",
+        "round_limit": 80,
+        "encounter": [
+          {
+            "name": "Julia Severiana",
+            "faction_id": "romans",
+            "archetype": "secutor",
+            "gender": "female",
+            "appearance": "auburn braid, burnished bronze helmet, scarlet linen and gold standard pin",
+            "level": 147
+          },
+          {
+            "name": "Ixara Vado",
+            "faction_id": "iberians",
+            "archetype": "scissor",
+            "gender": "female",
+            "appearance": "dark hair, rust-red wool, bronze ornament",
+            "level": 147
+          },
+          {
+            "name": "Andra Vela",
+            "faction_id": "germanic_tribes",
+            "archetype": "bestiarius",
+            "gender": "female",
+            "appearance": "light-brown braid, gray wool cape and amber pendant",
+            "level": 146
+          },
+          {
+            "name": "Aman Tare",
+            "faction_id": "nubians",
+            "archetype": "sagittarius",
+            "gender": "male",
+            "appearance": "deep brown skin, black cropped hair and copper clasps",
+            "level": 146
+          },
+          {
+            "name": "Myrion Aster",
+            "faction_id": "greeks",
+            "archetype": "medicus",
+            "gender": "male",
+            "appearance": "olive complexion, dark curls and white linen",
+            "level": 145
+          }
+        ],
+        "boss": {
+          "hp_factor": 1.51,
+          "attack_factor": 1.02,
+          "phases": [
+            {
+              "name": "Imperial Formation",
+              "threshold": 1.0,
+              "mechanic": "drain",
+              "power": 1,
+              "description": "Each third turn, all living challengers lose 1 action point through match pressure.",
+              "telegraph": "Each third turn, all living challengers lose 1 action point through match pressure.",
+              "defense": 1.04,
+              "attack": 1.0,
+              "initiative": 1.0,
+              "theme": "formation"
+            },
+            {
+              "name": "Champion's Respite",
+              "threshold": 0.66,
+              "mechanic": "repair",
+              "power": 0.04,
+              "description": "Each third turn, the champion recovers up to 4% of maximum health without resetting phases.",
+              "telegraph": "Each third turn, the champion recovers up to 4% of maximum health without resetting phases.",
+              "defense": 1.08,
+              "attack": 1.06,
+              "initiative": 1.04,
+              "theme": "guard",
+              "entry_shield": 0.07
+            },
+            {
+              "name": "Standard Challenge",
+              "threshold": 0.33,
+              "mechanic": "feedback",
+              "power": 0.051,
+              "description": "Each third turn, the champion deals small blunt damage to living challengers and drains 1 action point.",
+              "telegraph": "Each third turn, the champion deals small blunt damage to living challengers and drains 1 action point.",
+              "defense": 0.88,
+              "attack": 1.17,
+              "initiative": 1.08,
+              "theme": "blunt",
+              "damage_type": "blunt"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "immortal_glory",
+    "name": "Immortal Glory",
+    "story": "The Ludus returns to the oldest, nearly forgotten amphitheater for a final gathering of living legends. Its goal is no longer patronage or prestige, but a lasting tradition shared among twelve nations.",
+    "color": "#d0b779",
+    "background": "ruins",
+    "missions": [
+      {
+        "id": "legends_return",
+        "name": "Legends Return",
+        "story": "Past champions assemble in a renovated ruin for one last season of ceremonial exhibitions.",
+        "rank": 6,
+        "level": 148,
+        "size": 5,
+        "reward": 395,
+        "background": "ruins",
+        "difficulty": "expert",
+        "round_limit": 80,
+        "encounter": [
+          {
+            "name": "Tazira Azen",
+            "faction_id": "numidians",
+            "archetype": "skirmisher",
+            "gender": "female",
+            "appearance": "dark braided hair, warm brown skin and ivory woven cloak",
+            "level": 148
+          },
+          {
+            "name": "Nesara Meret",
+            "faction_id": "egyptians",
+            "archetype": "tactician",
+            "gender": "female",
+            "appearance": "brown skin, black curls and gold-edged pale garment",
+            "level": 148
+          },
+          {
+            "name": "Sada Riva",
+            "faction_id": "sarmatians",
+            "archetype": "provocator",
+            "gender": "male",
+            "appearance": "chestnut braid, bronze clasps and maroon woven cloth",
+            "level": 147
+          },
+          {
+            "name": "Arva Beles",
+            "faction_id": "iberians",
+            "archetype": "thraex",
+            "gender": "female",
+            "appearance": "olive skin, brown curls and red embroidery",
+            "level": 147
+          },
+          {
+            "name": "Aren Catur",
+            "faction_id": "gauls",
+            "archetype": "medicus",
+            "gender": "male",
+            "appearance": "light-brown hair, patterned wool scarf and small bronze pendant",
+            "level": 146
+          }
+        ]
+      },
+      {
+        "id": "champions_vigil",
+        "name": "Champions' Vigil",
+        "story": "The capital's champions gather in torchlit silence before the final exhibition of the season.",
+        "rank": 6,
+        "level": 149,
+        "size": 5,
+        "reward": 430,
+        "background": "night_arena",
+        "difficulty": "expert",
+        "round_limit": 82,
+        "encounter": [
+          {
+            "name": "Daria Sauro",
+            "faction_id": "sarmatians",
+            "archetype": "scissor",
+            "gender": "female",
+            "appearance": "brown hair, dark blue mantle and bronze shoulder pieces",
+            "level": 149
+          },
+          {
+            "name": "Marian Hild",
+            "faction_id": "germanic_tribes",
+            "archetype": "pugilist",
+            "gender": "male",
+            "appearance": "auburn hair, restrained gray wool and bronze arm cuff",
+            "level": 149
+          },
+          {
+            "name": "Arta Tirad",
+            "faction_id": "parthians",
+            "archetype": "sagittarius",
+            "gender": "male",
+            "appearance": "olive complexion, dark curls and geometric woven cap",
+            "level": 148
+          },
+          {
+            "name": "Nes Amara",
+            "faction_id": "nubians",
+            "archetype": "provocator",
+            "gender": "female",
+            "appearance": "deep brown skin, tightly curled hair and pale red linen",
+            "level": 148
+          },
+          {
+            "name": "Iona Cadwen",
+            "faction_id": "britons",
+            "archetype": "medicus",
+            "gender": "female",
+            "appearance": "dark braided hair, green wool and silver spiral clasp",
+            "level": 147
+          }
+        ]
+      },
+      {
+        "id": "immortal_laurel",
+        "name": "Immortal Laurel",
+        "story": "The final mixed team represents years of friendly rivalry across the circuit. The match awards a laurel to every school that leaves a lasting mark.",
+        "rank": 6,
+        "level": 150,
+        "size": 5,
+        "reward": 480,
+        "background": "colosseum",
+        "difficulty": "expert",
+        "round_limit": 85,
+        "encounter": [
+          {
+            "name": "Aurelia Vespera",
+            "faction_id": "romans",
+            "archetype": "murmillo",
+            "gender": "female",
+            "appearance": "dark auburn braid, ornate restrained bronze ceremonial armor and golden laurel crest",
+            "level": 150
+          },
+          {
+            "name": "Berenika Theron",
+            "faction_id": "greeks",
+            "archetype": "tactician",
+            "gender": "female",
+            "appearance": "olive skin, dark curls and white-blue woven mantle",
+            "level": 150
+          },
+          {
+            "name": "Nessa Briar",
+            "faction_id": "britons",
+            "archetype": "skirmisher",
+            "gender": "female",
+            "appearance": "copper-brown braid, blue checked cloak and bronze spiral jewelry",
+            "level": 149
+          },
+          {
+            "name": "Arsam Rakh",
+            "faction_id": "parthians",
+            "archetype": "sagittarius",
+            "gender": "male",
+            "appearance": "dark curls, patterned red coat and gold border",
+            "level": 149
+          },
+          {
+            "name": "Amani Ta-Seti",
+            "faction_id": "nubians",
+            "archetype": "medicus",
+            "gender": "female",
+            "appearance": "deep brown skin, black braid, white linen and polished copper pendant",
+            "level": 148
+          }
+        ],
+        "boss": {
+          "hp_factor": 1.56,
+          "attack_factor": 1.04,
+          "phases": [
+            {
+              "name": "Living Legend",
+              "threshold": 1.0,
+              "mechanic": "purge",
+              "power": 1,
+              "description": "Each third turn, each living challenger loses one positive effect as the champion changes the match tempo.",
+              "telegraph": "Each third turn, each living challenger loses one positive effect as the champion changes the match tempo.",
+              "defense": 1.04,
+              "attack": 1.0,
+              "initiative": 1.0,
+              "theme": "formation"
+            },
+            {
+              "name": "Unbroken Champion",
+              "threshold": 0.66,
+              "mechanic": "shield",
+              "power": 0.09,
+              "description": "Each third turn, the champion gains a defensive guard worth 9% of maximum health.",
+              "telegraph": "Each third turn, the champion gains a defensive guard worth 9% of maximum health.",
+              "defense": 1.08,
+              "attack": 1.06,
+              "initiative": 1.04,
+              "theme": "block",
+              "entry_shield": 0.07
+            },
+            {
+              "name": "Immortal Glory",
+              "threshold": 0.33,
+              "mechanic": "pulse_debuff",
+              "power": 0.06,
+              "description": "Each third turn, the champion deals small piercing damage to living challengers and applies exhausted.",
+              "telegraph": "Each third turn, the champion deals small piercing damage to living challengers and applies exhausted.",
+              "defense": 0.88,
+              "attack": 1.17,
+              "initiative": 1.08,
+              "theme": "piercing",
+              "status": "exhausted",
+              "damage_type": "piercing"
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

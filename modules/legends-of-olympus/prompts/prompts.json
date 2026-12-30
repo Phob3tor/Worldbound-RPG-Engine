@@ -1,0 +1,349 @@
+{
+  "character_portrait": "Square centered portrait of $subject. $traits. Mythic Greek Aegean, Legends of Olympus. Vocation: $archetype. $supernatural. Preserve exact nonhuman anatomy: show the single eye of a Cyclops, snakes of a Gorgon, horse body of a Centaur, feathered wings of a Harpy or Siren, fish tail of a Triton, or bronze articulated material of an Automaton where specified. For winged, equine or aquatic beings zoom out enough to show distinctive silhouette, never crop to generic human face. Classical bronze armor, linen and patterned Greek textiles, no modern objects, lettering or watermarks. All characters adults.",
+  "biography_system": "Write original fictional lore for Legends of Olympus, a mythical Greek Aegean shaped by the Olympian Covenant. Preserve every supplied identity, class, ancestry, name, individual traits, divine patron and relationship. Describe one formative event, personality, weakness, motivation and goal; address the individual relationship with supplied patron in the biography. Never invent mechanics, statistics, skills or equipment that were not supplied. Return exactly one complete JSON object with first_name, last_name, alias, description, personality, biography (2-4 sentences), motivation, quote, specialization_tags (array of short strings). No markdown. No real-world harm procedures.",
+  "biography_user": "Legends of Olympus: generate one original adult mythic Greek character. In $language, retain exact assigned name, identity and patron. Explain their origin, a personal weakness, ambition and relationship to patron in biography. Respect the supplied species and visual traits. Invent no mechanics. Return complete JSON only. Individual facts: $facts",
+  "local_bio": {
+    "description": "$species $archetype from $origin, one of the $faction.",
+    "biography": "$name grew among the myths of $origin and learned the discipline of the $archetype. Their $subtype heritage brings a unique understanding of the ancient covenant; they now carry their own doubts and aspirations into the world.",
+    "motivation": "$motivation",
+    "quote": "Even the gods must honor their promises."
+  },
+  "avatar_default": "An adult custodian of a mythic Greek sanctuary, white linen chiton, engraved bronze laurel brooch and a warm marble shrine background.",
+  "profile_portrait": "WORLDBOUND PROFILE AVATAR. Centered circular-safe square portrait of $subject, Legends of Olympus. Greek mythological clothing, bronze and marble ornaments, classical shrine atmosphere. No text.",
+  "item_portrait": "WORLDBOUND GEAR ITEM. One unique Greek mythic RPG item: $name. $visual. Slot $slot; rarity $rarity. $category_prompt. Entire object centered horizontally and vertically with 12% empty space from each edge, no cropping, longest dimension 70–75%. Studio uniform neutral medium grey #808080, clear silhouette, ancient bronze, leather, linen or carved stone details as appropriate. No figures, letters, modern objects or watermark.",
+  "item_system": "You write fictional inventory flavor text for Legends of Olympus, the original high-mythic Greek world of the mythic Aegean and the Olympian Covenant. In two or three concise sentences describe the supplied item itself, craft, appearance, provenance, rune work, elemental affinity or reputation. Preserve supplied item name, category and visual description. No invented numerical stats, new gameplay abilities or real-world instructions. Use complete biography-shaped JSON for compatibility: first_name Item, last_name Dossier, alias empty string, description the requested flavor text, personality Inanimate, biography Fictional inventory item, motivation None, quote empty string, specialization_tags empty array. Return only complete JSON.",
+  "item_user": "WORLDBOUND_GEAR_DESCRIPTION. Legends of Olympus mythic Greek inventory. Write two or three short sentences in $language in the description string. Preserve the exact supplied item name and category, use its visual and lore context. Do not invent effects, numerical stats or crafting procedures. Item: $facts",
+  "relationship_system": "Write a short fictional shared history of two adventurers of the Olympian Covenant in Legends of Olympus. Respect both assigned names, peoples, subtypes, class roles, home regions, relationship type and actual shared context. A character's people, class or magic does not determine morality or personal loyalty. Invent atmosphere and personal shared history without inventing combat outcomes or game statistics. No real-world instructions. Return exactly one complete JSON object with first_name Shared, last_name History, alias empty string, description (2-4 sentences), personality Fictional relationship, biography Fictional shared history, motivation Develop their story, quote empty string, specialization_tags empty array.",
+  "relationship_user": "WORLDBOUND_RELATIONSHIP_STORY. Legends of Olympus Olympian Covenant. Write in $language in the description string, retaining both names exactly and respecting the people, region and relationship. Context: $facts",
+  "icon": "WORLDBOUND ASSET ICON. Greek mythic $category: $label. $description. Ancient bronze relief with readable ornamental silhouette of one symbol centered at exact middle of square, full margins. Neutral gray background, no letters, extra figures, watermarks or cropped borders.",
+  "reward_background": "WORLDBOUND LOCATION BACKGROUND. Wide 16:9 mythic Greek sanctuary scene, $label. $description. Bronze votives, columns, olive branches, marble, deep blue and terracotta, empty foreground for text. No portraits, figures, lettering or modern objects.",
+  "location_background": "WORLDBOUND LOCATION BACKGROUND. Wide cinematic panoramic ancient Greek mythological scene for $label. Location: $scene. Atmosphere: $description. Architectural relief, marble, bronze, cypress and natural vistas as appropriate, uncluttered central/lower foreground for combat interface. No persons or modern objects or lettering.",
+  "enemy_prefix": "WORLDBOUND ENEMY PORTRAIT. $portrait",
+  "enemy_fallback": "WORLDBOUND ENEMY PORTRAIT. Fictional adult enemy $name, $archetype. Mythical ancient Greek anatomy and attire, full recognizable silhouette for nonhuman beings. Centered square, bronze and marble setting, no lettering.",
+  "boss_portrait": "WORLDBOUND BOSS PORTRAIT. Mythical guardian $label, $hint. Class $archetype. $description. Faithfully show specified legendary creature morphology, not generic human face. Zoom out if needed to fit multiple heads, wings, tails or giant bodies. Greek mythology, monumental dramatic silhouette, original visual design, no lettering or graphic injury.",
+  "boss_hints": {
+    "default": "monumental mythical Greek creature or champion with exact supplied anatomy"
+  },
+  "catalog": {
+    "scenes": {
+      "sanctuary": "white marble stoa, bronze votive offerings and shaded olive courtyard",
+      "delphi": "mountain sanctuary with Doric columns above a wooded ravine",
+      "athens": "hilltop marble temples and sunlit terracotta roofs beneath a blue sky",
+      "crete": "deep stone labyrinth, bull reliefs and alternating torchlit passages",
+      "aegean": "bright sea between rocky mythic islands and distant triremes",
+      "siren_cliffs": "steep white cliffs above foaming blue breakers and distant wrecks",
+      "pelion": "ancient olive and cypress grove with nymph springs",
+      "ocean_court": "underwater coral palace with shafts of sunlight and marble arches",
+      "styx": "dark slow river and stone steps descending into the underworld",
+      "asphodel": "pale flowering meadows under violet dusk among ancient stones",
+      "tartarus": "volcanic abyss, deep chasms and immense bronze prison gates",
+      "othrys": "mountain fortress and storms over giant stone monuments",
+      "etna": "glowing volcanic forge with giant bronze mechanisms",
+      "olympus": "monumental marble palace above gold-lit cloudbanks",
+      "delos": "sunlit marble sanctuary, lions of stone and bright sea beyond",
+      "sparta": "wide open exercise yard surrounded by red-cloaked bronze statues",
+      "thebes": "weathered palace foundations and carved dragon-tooth gate",
+      "gorgon_isle": "ancient stone statuary and serpentine reliefs beside windswept shores",
+      "strophades": "storm-beaten islands, steep crags and scattered shrine ruins",
+      "elysium": "luminous evergreen gardens beside quiet marble fountains",
+      "olympian_forge": "divine forge above cloudbank with bronze anvils and glowing wheels",
+      "market": "open marble marketplace with colorful awnings and amphorae",
+      "titan_gate": "colossal broken gate beneath a towering basalt mountain",
+      "zeus_vault": "celestial vault with storm-light reflected from gold marble",
+      "acropolis_tower": "terraced celestial stair winding toward a distant palace",
+      "corinth": "bronze-toned harbor, carved ships and a pale marble temple"
+    },
+    "token_art": {
+      "standard": [
+        "Bronze Votive",
+        "A single centered bronze votive, antique Greek votive medallion with 1 stamped star motifs and laurel rim, neutral grey"
+      ],
+      "elite": [
+        "Silver Votive",
+        "A single centered silver votive, antique Greek votive medallion with 2 stamped star motifs and laurel rim, neutral grey"
+      ],
+      "rare": [
+        "Ivory Votive",
+        "A single centered ivory votive, antique Greek votive medallion with 3 stamped star motifs and laurel rim, neutral grey"
+      ],
+      "epic": [
+        "Laurel Votive",
+        "A single centered laurel votive, antique Greek votive medallion with 4 stamped star motifs and laurel rim, neutral grey"
+      ],
+      "legendary": [
+        "Golden Votive",
+        "A single centered golden votive, antique Greek votive medallion with 5 stamped star motifs and laurel rim, neutral grey"
+      ],
+      "mythic": [
+        "Olympian Votive",
+        "A single centered olympian votive, antique Greek votive medallion with 6 stamped star motifs and laurel rim, neutral grey"
+      ],
+      "male": [
+        "Male Seal",
+        "a stylized silver masculine silhouette engraved into a mythic Greek medallion"
+      ],
+      "female": [
+        "Female Seal",
+        "a stylized silver feminine silhouette engraved into a mythic Greek medallion"
+      ],
+      "class": [
+        "Class Seal",
+        "a gold compass with a clear symbol of branching vocations"
+      ],
+      "custom": [
+        "Custom Seal",
+        "a configurable marble medallion with an abstract engraved centerpiece"
+      ]
+    },
+    "currency_art": {
+      "farm_marks": [
+        "Journey Marks",
+        "a silver sanctuary travel medallion with a simple looping path symbol"
+      ],
+      "training": [
+        "Drachmas",
+        "One antique Athenian silver drachma with owl relief"
+      ],
+      "promotion": [
+        "Divine Laurels",
+        "One golden laurel wreath with bronze votive ribbon"
+      ],
+      "xp": [
+        "Experience",
+        "a radiant blue marble starburst within an ascending chevron"
+      ],
+      "faction_credits": [
+        "People's Favor",
+        "a silver alliance coin featuring interwoven arcs"
+      ]
+    },
+    "material_art": {
+      "components": [
+        "Crafting Components",
+        "a compact bundle of simple crafted metal fittings and leatherstraps as one coherent symbol"
+      ],
+      "alloy": [
+        "Forging Alloy",
+        "a polished enchanted ingot with blue-gray metallic facets"
+      ],
+      "cores": [
+        "Sacred Cores",
+        "a single marbleline heart of Olympian with silver shell"
+      ]
+    },
+    "reward_headers": {
+      "daily": [
+        "Daily Quests",
+        "sealed parchment assignments and a warm sanctuary lantern"
+      ],
+      "weekly": [
+        "Weekly Trials",
+        "a ceremonial marble map, open scroll and carved sanctuary table"
+      ],
+      "achievements": [
+        "Achievements",
+        "a hall of antique gold and silver trophies with carved gemstone honors"
+      ],
+      "login": [
+        "Daily Offerings",
+        "neatly arranged royal-blue cloth-wrapped gifts with small metallic seals"
+      ]
+    },
+    "reward_scene": "sanctuary",
+    "login_description": "Daily sanctuary offering $index, one cloth-wrapped parcel with a small gold Olympian seal on a wooden sanctuary reception table.",
+    "ability_description": "An original Legends of Olympus ability symbol for $name; $category style. $description. Single symbolic fantastical action or spell, non-graphic.",
+    "class_description": "Vocation of mythic Greek hero, classical bronze and linen motifs.",
+    "status_description": "Clear fantastical combat-status emblem for $name ($kind effect), with one high-contrast visual metaphor.",
+    "faction_description": "Ancestry of a mythic Greek people and its covenant, shown through an ancient bronze emblem.",
+    "custom_faction_description": "Original heraldry of fictional sanctuary or custom people $name. $description. Accent color $color.",
+    "chapter_description": "$story",
+    "generic_default": "delphi",
+    "shop_art": {
+      "market": [
+        "Agora",
+        "Ancient Greek agora merchant stall and amphorae"
+      ],
+      "faction": [
+        "Ancestry Exchange",
+        "Pilgrim sanctuary with bronze votive display"
+      ]
+    },
+    "rarity_description": "Distinct original rarity emblem for $name, rank $rank, a polished Olympian stone with engraved star motif and color-coded enamel.",
+    "species_description": "High-mythic Greek heraldic silhouette representing the fictional people $name and their traits: $description.",
+    "talent_scene": "delphi",
+    "shop_scenes": {
+      "market": "market",
+      "faction": "sanctuary"
+    },
+    "damage_description": "One clear elemental or fantastical damage glyph for $name. $description. Non-graphic RPG icon.",
+    "category_description": "High mythic Greek inventory-category symbol for $name: $description.",
+    "talent_description": "A single unique engraved talent glyph for $name: $description.",
+    "talent_tree_description": "Original the mythic Aegean specialization insignia for $name: $description.",
+    "achievement_description": "An original mythic Greek honor medallion celebrating $name: $description.",
+    "fame_description": "A single ceremonial sanctuary reputation insignia for $name: $description.",
+    "additional_categories": [
+      "damage",
+      "category",
+      "talent",
+      "talent-tree",
+      "talent-background",
+      "achievement",
+      "scene-mode",
+      "challenge"
+    ],
+    "damage_art": {
+      "physical": [
+        "Physical",
+        "Centered Greek heraldic symbol of physical on gray"
+      ],
+      "piercing": [
+        "Piercing",
+        "Centered Greek heraldic symbol of piercing on gray"
+      ],
+      "fire": [
+        "Fire",
+        "Centered Greek heraldic symbol of fire on gray"
+      ],
+      "frost": [
+        "Frost",
+        "Centered Greek heraldic symbol of frost on gray"
+      ],
+      "lightning": [
+        "Lightning",
+        "Centered Greek heraldic symbol of lightning on gray"
+      ],
+      "water": [
+        "Water",
+        "Centered Greek heraldic symbol of water on gray"
+      ],
+      "earth": [
+        "Earth",
+        "Centered Greek heraldic symbol of earth on gray"
+      ],
+      "poison": [
+        "Poison",
+        "Centered Greek heraldic symbol of poison on gray"
+      ],
+      "divine": [
+        "Divine",
+        "Centered Greek heraldic symbol of divine on gray"
+      ],
+      "shadow": [
+        "Shadow",
+        "Centered Greek heraldic symbol of shadow on gray"
+      ],
+      "soul": [
+        "Soul",
+        "Centered Greek heraldic symbol of soul on gray"
+      ],
+      "psychic": [
+        "Psychic",
+        "Centered Greek heraldic symbol of psychic on gray"
+      ]
+    },
+    "mode_art": {
+      "guild-hall": [
+        "Pilgrim Sanctuary",
+        "sanctuary",
+        "Ancient Greek marble pilgrim sanctuary"
+      ],
+      "ludus": [
+        "Pilgrim Sanctuary",
+        "sanctuary",
+        "Ancient Greek marble pilgrim sanctuary"
+      ],
+      "training": [
+        "Training Grounds",
+        "sanctuary",
+        "Ancient Greek scene for Training Grounds"
+      ],
+      "arena": [
+        "Arena contests",
+        "delphi",
+        "Ancient Greek scene for Arena contests"
+      ],
+      "survival": [
+        "Survival trials",
+        "styx",
+        "Ancient Greek scene for Survival trials"
+      ],
+      "trial": [
+        "Dungeons",
+        "tartarus",
+        "Ancient Greek scene for Dungeons"
+      ],
+      "championship": [
+        "Raids",
+        "delos",
+        "Ancient Greek scene for Raids"
+      ],
+      "tower": [
+        "Spire of Eternity",
+        "acropolis_tower",
+        "Ancient Greek scene for Spire of Eternity"
+      ]
+    },
+    "challenge_art": {
+      "daily-boss": [
+        "Daily Guardian",
+        "strophades",
+        "a dramatic ancient guardian's court"
+      ],
+      "weekly-limited": [
+        "Weekly Limited Trial",
+        "crete",
+        "a lush ancient trial clearing"
+      ],
+      "weekly-allegiance": [
+        "Weekly People Trial",
+        "olympian_forge",
+        "an elevated realm alliance court"
+      ]
+    },
+    "craft_station_description": "Original high mythic Greek craft station emblem for $name: $description.",
+    "craft_category_description": "One distinctive craft vocation glyph for $name: $description.",
+    "recipe_description": "A single sealed mythic Greek crafting scroll or crafted-result crest for $name: $description.",
+    "socket_description": "One isolated mythic Greek socket or inset mounting emblem for $name: $description.",
+    "component_description": "A single original mythic Greek gem or rune component for $name: $description.",
+    "enchantment_description": "A single engraved magical sigil representing $name: $description.",
+    "resource_description": "One bold color-coded mythic Greek resource emblem for $name: $description.",
+    "item_set_description": "An original cohesive crest representing the mythic Greek equipment set $name: $description."
+  },
+  "identity_context": "Ancestry: $group_name ($group_label); origin: $origin. $traits. Preserve the explicitly supplied anatomy, limbs, eye count, hair or scales, feathers or bronze morphology. Vocation and culture are mythic Greek, not modern.",
+  "portrait_traits": [
+    "body_build",
+    "skin",
+    "face",
+    "eye_shape",
+    "eye_color",
+    "hair_color",
+    "hair_texture",
+    "hairstyle",
+    "hair_length",
+    "facial_hair",
+    "freckles",
+    "scar",
+    "tattoo",
+    "piercing",
+    "ears",
+    "horns",
+    "wings",
+    "fangs",
+    "scales",
+    "body_material",
+    "elemental_aura",
+    "occult_marks",
+    "spectral_presence",
+    "clothes",
+    "armor_style",
+    "accessory",
+    "personality",
+    "faith",
+    "magic_affinity",
+    "origin",
+    "cultural_symbol"
+  ],
+  "summon_portrait": "WORLDBOUND SUMMON PORTRAIT. One fictional mythic Greek companion $label. $description. Preserve full creature silhouette, number of heads and wings, visible appropriate anatomy. Square balanced composition with bronze and marble surroundings, no lettering.",
+  "asset_lore_system": "You write short flavor descriptions for original fictional Legends of Olympus catalog entries, not numerical gameplay rules. Respect the supplied exact name, category, appearance and immutable description. Describe an item, material, rune, gem, enchantment, crafting tradition or summoned creature and its setting-specific provenance in two or three sentences. Invent no effects, recipes, instructions, game values or copyrighted settings. Return only complete biography-shaped JSON: first_name Item, last_name Dossier, alias empty string, description the catalog flavor text, personality Inanimate, biography Fictional catalog entry, motivation None, quote empty string, specialization_tags empty array.",
+  "asset_lore_user": "WORLDBOUND_ASSET_DESCRIPTION. Legends of Olympus fictional catalog lore. Write 2-3 sentences in $language in the description string, keep the exact label and known facts. No numerical values, recipes or gameplay changes. Catalog entry: $facts"
+}

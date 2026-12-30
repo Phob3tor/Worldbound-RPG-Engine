@@ -1,0 +1,26 @@
+.team-picker {margin:1rem 0;}
+.team-picker-filters {display:grid;grid-template-columns:repeat(auto-fit,minmax(158px,1fr));gap:.65rem;align-items:end;margin:.6rem 0;}
+.team-picker-filters label {min-width:0;}
+.team-picker-filters input[type=search],.team-picker-filters select {width:100%;min-width:0;}
+.team-picker-favorite {display:flex;flex-direction:row;align-items:center;gap:.45rem;min-height:2.4rem;}
+.team-picker-favorite input {width:auto;margin:0;}
+.team-picker-reset {align-self:end;min-height:2.4rem;}
+.team-picker-meta {display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.4rem;font-size:.75rem;color:var(--wb-color-cc2b5c5,#c2b5c5);}
+.team-picker-meta .row {gap:.4rem;}
+.team-picker-meta button {padding:.3rem .5rem;line-height:1;}
+.team-picker-meta button svg,.team-picker-remove svg {margin:0;display:block;}
+.team-picker-selection {background:var(--wb-color-c17131e,#17131e);padding:.55rem .65rem;border:1px solid var(--line);border-radius:5px;margin:.6rem 0;}
+.team-picker-selected-label {display:block;color:var(--wb-color-cc6a575,#c6a575);margin-bottom:.45rem;}
+.team-picker-chips {display:flex;flex-wrap:wrap;gap:.35rem;}
+.team-picker-chip {display:flex;align-items:center;min-width:0;max-width:100%;gap:.35rem;border:1px solid var(--rarity);background:var(--wb-color-c201a27,#201a27);border-radius:4px;padding:.2rem .25rem .2rem .2rem;font-size:.76rem;}
+.team-picker-chip .portrait {width:32px;height:32px;flex-shrink:0;border-radius:2px;overflow:hidden;}
+.team-picker-chip .portrait.placeholder svg {width:20px;height:20px;}
+.team-picker-chip span {overflow:hidden;white-space:nowrap;text-overflow:ellipsis;}
+.team-picker-remove {padding:.25rem;flex-shrink:0;}
+.team-picker-card {position:relative;min-width:0;}
+.team-picker-check {position:absolute;pointer-events:none;right:.3rem;bottom:.3rem;background:var(--wb-color-cd5b274,#d5b274);color:var(--wb-color-c1a141c,#1a141c);border-radius:50%;display:grid;place-items:center;width:22px;height:22px;}
+.team-picker-card .character-card.chosen {outline:2px solid var(--wb-color-cd5b274,#d5b274);outline-offset:-2px;}
+.team-picker-card .character-card:disabled {opacity:.5;cursor:not-allowed;}
+.team-picker-empty {grid-column:1/-1;color:var(--wb-color-cc1b6c4,#c1b6c4);font-size:.85rem;padding:.4rem;}
+.team-picker .member-picker[aria-busy=true] {min-height:4rem;}
+@media(max-width:500px){.team-picker-filters {grid-template-columns:repeat(2,minmax(0,1fr));}.team-picker-filters label:first-child {grid-column:1/-1;}}

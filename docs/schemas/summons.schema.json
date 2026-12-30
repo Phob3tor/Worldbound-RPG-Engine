@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Worldbound summons",
+  "type": "object",
+  "required": [
+    "max_per_team",
+    "max_per_owner",
+    "max_total_per_team",
+    "templates"
+  ],
+  "properties": {
+    "max_per_team": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "max_per_owner": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "max_total_per_team": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 40
+    },
+    "templates": {
+      "type": "array",
+      "maxItems": 100,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "archetype",
+          "duration",
+          "owner_death",
+          "stats",
+          "damage_type"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "archetype": {
+            "type": "string"
+          },
+          "duration": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 8
+          },
+          "owner_death": {
+            "enum": [
+              "remove",
+              "persist"
+            ]
+          },
+          "stats": {
+            "type": "object"
+          },
+          "damage_type": {
+            "type": "string"
+          },
+          "basic_action": {
+            "enum": [
+              "damage",
+              "heal",
+              "shield"
+            ]
+          },
+          "abilities": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "uniqueItems": true
+          },
+          "skills": {
+            "type": "array"
+          }
+        }
+      }
+    }
+  }
+}

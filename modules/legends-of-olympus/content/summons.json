@@ -1,0 +1,590 @@
+{
+  "max_per_team": 3,
+  "max_per_owner": 1,
+  "max_total_per_team": 14,
+  "templates": [
+    {
+      "id": "bronze_guard",
+      "name": "Bronze Guard",
+      "description": "bronze articulated shield automaton",
+      "portrait_hint": "bronze articulated shield automaton",
+      "animation": "physical",
+      "archetype": "divine_smith",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.39,
+        "attack": 0.44,
+        "defense": 0.75,
+        "initiative": 0.9
+      },
+      "damage_type": "physical",
+      "basic_action": "shield",
+      "basic_power": 0.08,
+      "abilities": [],
+      "ai_priority": "support",
+      "skills": [
+        {
+          "id": "summon_skill_ol_bronze_guard",
+          "name": "Bronze Guard Gift",
+          "description": "Signature temporary mythic companion ability.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.92,
+          "critical": false,
+          "animation": "physical",
+          "effects": [
+            {
+              "op": "shield",
+              "power": 0.16
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gryphon",
+      "name": "Gryphon",
+      "description": "eagle head and wings, lion body, gold-brown fur",
+      "portrait_hint": "eagle head and wings, lion body, gold-brown fur",
+      "animation": "piercing",
+      "archetype": "beastmaster",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.39,
+        "attack": 0.44,
+        "defense": 0.75,
+        "initiative": 0.9
+      },
+      "damage_type": "piercing",
+      "basic_action": "damage",
+      "basic_power": 0.65,
+      "abilities": [],
+      "ai_priority": "damage",
+      "skills": [
+        {
+          "id": "summon_skill_ol_gryphon",
+          "name": "Gryphon Gift",
+          "description": "Signature temporary mythic companion ability.",
+          "target": "enemy",
+          "category": "direct",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.92,
+          "critical": true,
+          "animation": "piercing",
+          "effects": [
+            {
+              "op": "damage",
+              "type": "piercing",
+              "power": 0.72
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pegasus",
+      "name": "Pegasus Foal",
+      "description": "winged adult white horse spirit with feathered wings",
+      "portrait_hint": "winged adult white horse spirit with feathered wings",
+      "animation": "divine",
+      "archetype": "beastmaster",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.39,
+        "attack": 0.44,
+        "defense": 0.75,
+        "initiative": 0.9
+      },
+      "damage_type": "divine",
+      "basic_action": "heal",
+      "basic_power": 0.08,
+      "abilities": [],
+      "ai_priority": "support",
+      "skills": [
+        {
+          "id": "summon_skill_ol_pegasus",
+          "name": "Pegasus Foal Gift",
+          "description": "Signature temporary mythic companion ability.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.92,
+          "critical": false,
+          "animation": "divine",
+          "effects": [
+            {
+              "op": "heal",
+              "power": 0.12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hellhound",
+      "name": "Stygian Hound",
+      "description": "dark three-headed hound with ghostly eyes",
+      "portrait_hint": "dark three-headed hound with ghostly eyes",
+      "animation": "soul",
+      "archetype": "soulbinder",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.39,
+        "attack": 0.44,
+        "defense": 0.75,
+        "initiative": 0.9
+      },
+      "damage_type": "soul",
+      "basic_action": "damage",
+      "basic_power": 0.65,
+      "abilities": [],
+      "ai_priority": "damage",
+      "skills": [
+        {
+          "id": "summon_skill_ol_hellhound",
+          "name": "Stygian Hound Gift",
+          "description": "Signature temporary mythic companion ability.",
+          "target": "enemy",
+          "category": "direct",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.92,
+          "critical": true,
+          "animation": "soul",
+          "effects": [
+            {
+              "op": "damage",
+              "type": "soul",
+              "power": 0.72
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shade",
+      "name": "Asphodel Shade",
+      "description": "translucent pale spectral humanoid",
+      "portrait_hint": "translucent pale spectral humanoid",
+      "animation": "shadow",
+      "archetype": "soulbinder",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.39,
+        "attack": 0.44,
+        "defense": 0.75,
+        "initiative": 0.9
+      },
+      "damage_type": "shadow",
+      "basic_action": "damage",
+      "basic_power": 0.65,
+      "abilities": [],
+      "ai_priority": "damage",
+      "skills": [
+        {
+          "id": "summon_skill_ol_shade",
+          "name": "Asphodel Shade Gift",
+          "description": "Signature temporary mythic companion ability.",
+          "target": "enemy",
+          "category": "direct",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.92,
+          "critical": true,
+          "animation": "shadow",
+          "effects": [
+            {
+              "op": "damage",
+              "type": "shadow",
+              "power": 0.72
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flame_horse",
+      "name": "Flame Horse",
+      "description": "bronze horse formed from controlled flames",
+      "portrait_hint": "bronze horse formed from controlled flames",
+      "animation": "fire",
+      "archetype": "pyromancer",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.39,
+        "attack": 0.44,
+        "defense": 0.75,
+        "initiative": 0.9
+      },
+      "damage_type": "fire",
+      "basic_action": "damage",
+      "basic_power": 0.65,
+      "abilities": [],
+      "ai_priority": "damage",
+      "skills": [
+        {
+          "id": "summon_skill_ol_flame_horse",
+          "name": "Flame Horse Gift",
+          "description": "Signature temporary mythic companion ability.",
+          "target": "enemy",
+          "category": "direct",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.92,
+          "critical": true,
+          "animation": "fire",
+          "effects": [
+            {
+              "op": "damage",
+              "type": "fire",
+              "power": 0.72
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "storm_eagle",
+      "name": "Storm Eagle",
+      "description": "great eagle with electric feathers",
+      "portrait_hint": "great eagle with electric feathers",
+      "animation": "lightning",
+      "archetype": "stormcaller",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.39,
+        "attack": 0.44,
+        "defense": 0.75,
+        "initiative": 0.9
+      },
+      "damage_type": "lightning",
+      "basic_action": "damage",
+      "basic_power": 0.65,
+      "abilities": [],
+      "ai_priority": "damage",
+      "skills": [
+        {
+          "id": "summon_skill_ol_storm_eagle",
+          "name": "Storm Eagle Gift",
+          "description": "Signature temporary mythic companion ability.",
+          "target": "enemy",
+          "category": "direct",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.92,
+          "critical": true,
+          "animation": "lightning",
+          "effects": [
+            {
+              "op": "damage",
+              "type": "lightning",
+              "power": 0.72
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coral_sprite",
+      "name": "Coral Sprite",
+      "description": "aquatic finned spirit made of turquoise water",
+      "portrait_hint": "aquatic finned spirit made of turquoise water",
+      "animation": "water",
+      "archetype": "tidecaller",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.39,
+        "attack": 0.44,
+        "defense": 0.75,
+        "initiative": 0.9
+      },
+      "damage_type": "water",
+      "basic_action": "heal",
+      "basic_power": 0.08,
+      "abilities": [],
+      "ai_priority": "support",
+      "skills": [
+        {
+          "id": "summon_skill_ol_coral_sprite",
+          "name": "Coral Sprite Gift",
+          "description": "Signature temporary mythic companion ability.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.92,
+          "critical": false,
+          "animation": "water",
+          "effects": [
+            {
+              "op": "heal",
+              "power": 0.12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "siren_echo",
+      "name": "Siren Echo",
+      "description": "ethereal feather-winged siren shade",
+      "portrait_hint": "ethereal feather-winged siren shade",
+      "animation": "psychic",
+      "archetype": "enchantress",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.39,
+        "attack": 0.44,
+        "defense": 0.75,
+        "initiative": 0.9
+      },
+      "damage_type": "psychic",
+      "basic_action": "damage",
+      "basic_power": 0.65,
+      "abilities": [],
+      "ai_priority": "damage",
+      "skills": [
+        {
+          "id": "summon_skill_ol_siren_echo",
+          "name": "Siren Echo Gift",
+          "description": "Signature temporary mythic companion ability.",
+          "target": "enemy",
+          "category": "direct",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.92,
+          "critical": true,
+          "animation": "psychic",
+          "effects": [
+            {
+              "op": "damage",
+              "type": "psychic",
+              "power": 0.72
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "messenger_bird",
+      "name": "Messenger Bird",
+      "description": "swift silver-feathered bird wearing a tiny bronze charm",
+      "portrait_hint": "swift silver-feathered bird wearing a tiny bronze charm",
+      "animation": "piercing",
+      "archetype": "trickster",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.39,
+        "attack": 0.44,
+        "defense": 0.75,
+        "initiative": 0.9
+      },
+      "damage_type": "piercing",
+      "basic_action": "damage",
+      "basic_power": 0.65,
+      "abilities": [],
+      "ai_priority": "damage",
+      "skills": [
+        {
+          "id": "summon_skill_ol_messenger_bird",
+          "name": "Messenger Bird Gift",
+          "description": "Signature temporary mythic companion ability.",
+          "target": "enemy",
+          "category": "direct",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.92,
+          "critical": true,
+          "animation": "piercing",
+          "effects": [
+            {
+              "op": "damage",
+              "type": "piercing",
+              "power": 0.72
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stone_sentinel",
+      "name": "Stone Sentinel",
+      "description": "towering articulated marble guardian",
+      "portrait_hint": "towering articulated marble guardian",
+      "animation": "earth",
+      "archetype": "titan_warrior",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.39,
+        "attack": 0.44,
+        "defense": 0.75,
+        "initiative": 0.9
+      },
+      "damage_type": "earth",
+      "basic_action": "shield",
+      "basic_power": 0.08,
+      "abilities": [],
+      "ai_priority": "support",
+      "skills": [
+        {
+          "id": "summon_skill_ol_stone_sentinel",
+          "name": "Stone Sentinel Gift",
+          "description": "Signature temporary mythic companion ability.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.92,
+          "critical": false,
+          "animation": "earth",
+          "effects": [
+            {
+              "op": "shield",
+              "power": 0.16
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "laurel_spirit",
+      "name": "Laurel Spirit",
+      "description": "radiant olive-leaf nature spirit",
+      "portrait_hint": "radiant olive-leaf nature spirit",
+      "animation": "divine",
+      "archetype": "oracle",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.39,
+        "attack": 0.44,
+        "defense": 0.75,
+        "initiative": 0.9
+      },
+      "damage_type": "divine",
+      "basic_action": "heal",
+      "basic_power": 0.08,
+      "abilities": [],
+      "ai_priority": "support",
+      "skills": [
+        {
+          "id": "summon_skill_ol_laurel_spirit",
+          "name": "Laurel Spirit Gift",
+          "description": "Signature temporary mythic companion ability.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.92,
+          "critical": false,
+          "animation": "divine",
+          "effects": [
+            {
+              "op": "heal",
+              "power": 0.12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hydra_head",
+      "name": "Hydra Head",
+      "description": "single green-scaled serpentine hydra head with copper horns",
+      "portrait_hint": "single green-scaled serpentine hydra head with copper horns",
+      "animation": "poison",
+      "archetype": "beastmaster",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.39,
+        "attack": 0.44,
+        "defense": 0.75,
+        "initiative": 0.9
+      },
+      "damage_type": "poison",
+      "basic_action": "damage",
+      "basic_power": 0.65,
+      "abilities": [],
+      "ai_priority": "damage",
+      "skills": [
+        {
+          "id": "summon_skill_ol_hydra_head",
+          "name": "Hydra Head Gift",
+          "description": "Signature temporary mythic companion ability.",
+          "target": "enemy",
+          "category": "direct",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.92,
+          "critical": true,
+          "animation": "poison",
+          "effects": [
+            {
+              "op": "damage",
+              "type": "poison",
+              "power": 0.72
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "minotaur_guard",
+      "name": "Labyrinth Minotaur",
+      "description": "bull-headed muscular humanoid in bronze harness",
+      "portrait_hint": "bull-headed muscular humanoid in bronze harness",
+      "animation": "physical",
+      "archetype": "hoplite",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.39,
+        "attack": 0.44,
+        "defense": 0.75,
+        "initiative": 0.9
+      },
+      "damage_type": "physical",
+      "basic_action": "damage",
+      "basic_power": 0.65,
+      "abilities": [],
+      "ai_priority": "damage",
+      "skills": [
+        {
+          "id": "summon_skill_ol_minotaur_guard",
+          "name": "Labyrinth Minotaur Gift",
+          "description": "Signature temporary mythic companion ability.",
+          "target": "enemy",
+          "category": "direct",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.92,
+          "critical": true,
+          "animation": "physical",
+          "effects": [
+            {
+              "op": "damage",
+              "type": "physical",
+              "power": 0.72
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

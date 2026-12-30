@@ -1,0 +1,313 @@
+{
+  "factions": {
+    "hunters": {
+      "id": "hunters",
+      "name": "Hunters",
+      "description": "A loose compact of investigators and wardens keeping the hidden horrors of Vesper from the public eye; the Lantern Compact keeps forgotten vigil rites alive.",
+      "theme": "etched steel lantern, tarnished silver and storm-blue enamel",
+      "color": "#90b7cb",
+      "bonus_stat": "accuracy",
+      "set_id": "faction_hunters",
+      "set_name": "Lantern Compact",
+      "bonus_two": 0.03,
+      "bonus_three": 0.05
+    },
+    "vampires": {
+      "id": "vampires",
+      "name": "Vampires",
+      "description": "Blood-bound immortals whose salons conceal an old covenant with the city’s living communities. Some observe their ancient bargains; others seek to break them.",
+      "theme": "wine-red velvet, antique silver filigree and garnet",
+      "color": "#c47186",
+      "bonus_stat": "initiative",
+      "set_id": "faction_vampires",
+      "set_name": "Sanguine Covenant",
+      "bonus_two": 0.03,
+      "bonus_three": 0.05
+    },
+    "undead": {
+      "id": "undead",
+      "name": "Undead",
+      "description": "Those returned by the Long Night, from lucid revenants to wandering ghouls. The Lantern Graves offer sanctuary to all who still remember a fragment of themselves.",
+      "theme": "grave-green enamel, weathered bronze and bone-like ceramic",
+      "color": "#a0b58a",
+      "bonus_stat": "defense",
+      "set_id": "faction_undead",
+      "set_name": "Grave Lantern",
+      "bonus_two": 0.03,
+      "bonus_three": 0.05
+    },
+    "werewolves": {
+      "id": "werewolves",
+      "name": "Werewolves",
+      "description": "Kin of the moon who form protective packs beyond city limits. Their bond survives changes between human, hybrid and bestial forms.",
+      "theme": "moon-silver crescents, slate leather and amber enamel",
+      "color": "#c7b9a2",
+      "bonus_stat": "attack",
+      "set_id": "faction_werewolves",
+      "set_name": "Moonclan Heirloom",
+      "bonus_two": 0.018,
+      "bonus_three": 0.028
+    },
+    "demons": {
+      "id": "demons",
+      "name": "Demons",
+      "description": "Exiles and wanderers from planes beyond the Hollow. Infernal power tempts them, but allegiance to their origins is a matter of choice.",
+      "theme": "obsidian lacquer, orange coals and antique bronze sigils",
+      "color": "#df8063",
+      "bonus_stat": "status_accuracy",
+      "set_id": "faction_demons",
+      "set_name": "Ember Covenant",
+      "bonus_two": 0.03,
+      "bonus_three": 0.05
+    },
+    "angels": {
+      "id": "angels",
+      "name": "Angels",
+      "description": "Radiant and fallen emissaries of a fractured heaven, united by the ancient language of oaths rather than any common moral purpose.",
+      "theme": "pearl-white ceramic, pale gold halos and silver feathers",
+      "color": "#dcc895",
+      "bonus_stat": "defense",
+      "set_id": "faction_angels",
+      "set_name": "Silver Halo",
+      "bonus_two": 0.03,
+      "bonus_three": 0.05
+    },
+    "killers": {
+      "id": "killers",
+      "name": "Killers",
+      "description": "Fictional urban legends and enigmatic masked antagonists drawn into the same supernatural struggle as the city’s protectors. No real-world figures are represented.",
+      "theme": "dark oxblood lacquer, blackened chrome and fractured mirror motifs",
+      "color": "#c293a9",
+      "bonus_stat": "crit",
+      "set_id": "faction_killers",
+      "set_name": "Mirror Mask",
+      "bonus_two": 0.03,
+      "bonus_three": 0.05
+    },
+    "spirits": {
+      "id": "spirits",
+      "name": "Spirits",
+      "description": "Half-seen souls and incorporeal presences caught between the city and the Veil; they seek release, remembrance or a new form of existence.",
+      "theme": "spectral lilac glass, luminous smoke and moonstone",
+      "color": "#ad9ad1",
+      "bonus_stat": "status_accuracy",
+      "set_id": "faction_spirits",
+      "set_name": "Pale Resonance",
+      "bonus_two": 0.03,
+      "bonus_three": 0.05
+    }
+  },
+  "sets": {
+    "faction_hunters": {
+      "name": "Lantern Compact",
+      "theme": "etched steel lantern, tarnished silver and storm-blue enamel",
+      "bonuses": {
+        "2": {
+          "accuracy": 0.025
+        },
+        "3": {
+          "status_resistance": 0.035,
+          "attack": 4
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "hunters"
+    },
+    "faction_vampires": {
+      "name": "Sanguine Covenant",
+      "theme": "wine-red velvet, antique silver filigree and garnet",
+      "bonuses": {
+        "2": {
+          "attack": 4
+        },
+        "3": {
+          "hp": 45,
+          "crit": 0.025
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "vampires"
+    },
+    "faction_undead": {
+      "name": "Grave Lantern",
+      "theme": "grave-green enamel, weathered bronze and bone-like ceramic",
+      "bonuses": {
+        "2": {
+          "defense": 5
+        },
+        "3": {
+          "hp": 45,
+          "resistance": 0.02
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "undead"
+    },
+    "faction_werewolves": {
+      "name": "Moonclan Heirloom",
+      "theme": "moon-silver crescents, slate leather and amber enamel",
+      "bonuses": {
+        "2": {
+          "attack": 4
+        },
+        "3": {
+          "initiative": 4,
+          "hp": 40
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "werewolves"
+    },
+    "faction_demons": {
+      "name": "Ember Covenant",
+      "theme": "obsidian lacquer, orange coals and antique bronze sigils",
+      "bonuses": {
+        "2": {
+          "status_accuracy": 0.025
+        },
+        "3": {
+          "crit": 0.035,
+          "attack": 3
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "demons"
+    },
+    "faction_angels": {
+      "name": "Silver Halo",
+      "theme": "pearl-white ceramic, pale gold halos and silver feathers",
+      "bonuses": {
+        "2": {
+          "hp": 40
+        },
+        "3": {
+          "defense": 5,
+          "status_resistance": 0.03
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "angels"
+    },
+    "faction_killers": {
+      "name": "Mirror Mask",
+      "theme": "dark oxblood lacquer, blackened chrome and fractured mirror motifs",
+      "bonuses": {
+        "2": {
+          "crit": 0.03
+        },
+        "3": {
+          "initiative": 5,
+          "evasion": 0.025
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "killers"
+    },
+    "faction_spirits": {
+      "name": "Pale Resonance",
+      "theme": "spectral lilac glass, luminous smoke and moonstone",
+      "bonuses": {
+        "2": {
+          "evasion": 0.025
+        },
+        "3": {
+          "status_accuracy": 0.035,
+          "status_resistance": 0.025
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "spirits"
+    }
+  },
+  "tiers": [
+    [
+      0,
+      "Stranger"
+    ],
+    [
+      15,
+      "Initiate"
+    ],
+    [
+      50,
+      "Sworn"
+    ],
+    [
+      120,
+      "Sanctuary Keeper"
+    ],
+    [
+      250,
+      "Veilbound"
+    ],
+    [
+      450,
+      "Night Eternal"
+    ]
+  ],
+  "gear_tiers": [
+    [
+      1,
+      7,
+      1,
+      5
+    ],
+    [
+      2,
+      16,
+      2,
+      20
+    ],
+    [
+      3,
+      28,
+      3,
+      40
+    ],
+    [
+      4,
+      45,
+      4,
+      70
+    ],
+    [
+      5,
+      65,
+      5,
+      100
+    ]
+  ],
+  "contracts": {
+    "daily": {
+      "target": 2,
+      "reputation": 10,
+      "credits": 5
+    },
+    "weekly": {
+      "target": 8,
+      "reputation": 30,
+      "credits": 15
+    }
+  },
+  "assignment": "explicit",
+  "shop_supplies": {
+    "id": "supplies",
+    "name": "Order requisition",
+    "tier": 1,
+    "cost": 4,
+    "kind": "materials",
+    "materials": {
+      "components": 5,
+      "alloy": 1,
+      "cores": 0
+    }
+  }
+}

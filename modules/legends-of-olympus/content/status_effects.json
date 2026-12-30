@@ -1,0 +1,634 @@
+[
+  {
+    "id": "burning",
+    "name": "Burning",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.04,
+    "hot": 0,
+    "stack": 2,
+    "damage_type": "fire",
+    "description": "Burning: ; 4.0% HP damage per turn",
+    "icon_prompt": "Burning, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text"
+  },
+  {
+    "id": "frozen",
+    "name": "Frostbound",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.24,
+      "evasion": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Frostbound: initiative -24%; evasion -12%",
+    "icon_prompt": "Frostbound, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text"
+  },
+  {
+    "id": "shocked",
+    "name": "Shocked",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.15
+    },
+    "dot": 0.022,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "lightning",
+    "description": "Shocked: accuracy -15%; 2.2% HP damage per turn",
+    "icon_prompt": "Shocked, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text"
+  },
+  {
+    "id": "poisoned",
+    "name": "Poisoned",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.034,
+    "hot": 0,
+    "stack": 3,
+    "damage_type": "poison",
+    "description": "Poisoned: ; 3.4% HP damage per turn",
+    "icon_prompt": "Poisoned, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text"
+  },
+  {
+    "id": "bleeding",
+    "name": "Bleeding",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.035,
+    "hot": 0,
+    "stack": 3,
+    "damage_type": "physical",
+    "description": "Bleeding: ; 3.5% HP damage per turn",
+    "icon_prompt": "Bleeding, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text"
+  },
+  {
+    "id": "cursed",
+    "name": "Cursed",
+    "kind": "negative",
+    "mods": {
+      "status_resistance": -0.12,
+      "attack": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Cursed: status_resistance -12%; attack -10%",
+    "icon_prompt": "Cursed, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text"
+  },
+  {
+    "id": "silenced",
+    "name": "Silenced",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Silenced: temporary battlefield condition",
+    "icon_prompt": "Silenced, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text",
+    "silence": true
+  },
+  {
+    "id": "rooted",
+    "name": "Rooted",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.2,
+      "evasion": -0.15
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Rooted: initiative -20%; evasion -15%",
+    "icon_prompt": "Rooted, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text"
+  },
+  {
+    "id": "feared",
+    "name": "Terrified",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.17,
+      "accuracy": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Terrified: attack -17%; accuracy -10%",
+    "icon_prompt": "Terrified, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text"
+  },
+  {
+    "id": "blinded",
+    "name": "Blinded",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.25
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Blinded: accuracy -25%",
+    "icon_prompt": "Blinded, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text"
+  },
+  {
+    "id": "weakened",
+    "name": "Weakened",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.2
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Weakened: attack -20%",
+    "icon_prompt": "Weakened, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text"
+  },
+  {
+    "id": "regenerating",
+    "name": "Regenerating",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0.045,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Regenerating: ; 4.5% healing per turn",
+    "icon_prompt": "Regenerating, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text"
+  },
+  {
+    "id": "shielded",
+    "name": "Divine Protection",
+    "kind": "positive",
+    "mods": {
+      "damage_taken": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Divine Protection: damage_taken -12%",
+    "icon_prompt": "Divine Protection, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text"
+  },
+  {
+    "id": "inspired",
+    "name": "Inspired",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.1,
+      "accuracy": 0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Inspired: attack +10%; accuracy +8%",
+    "icon_prompt": "Inspired, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text"
+  },
+  {
+    "id": "empowered",
+    "name": "Empowered",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.2
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Empowered: attack +20%",
+    "icon_prompt": "Empowered, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text"
+  },
+  {
+    "id": "enraged",
+    "name": "Titan’s Rage",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.23,
+      "defense": -0.15
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Titan’s Rage: attack +23%; defense -15%",
+    "icon_prompt": "Titan’s Rage, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text"
+  },
+  {
+    "id": "blessed",
+    "name": "Blessed",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.15,
+      "defense": 0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Blessed: status_resistance +15%; defense +10%",
+    "icon_prompt": "Blessed, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text"
+  },
+  {
+    "id": "corrupted",
+    "name": "Corrupted",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.13
+    },
+    "dot": 0.023,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "soul",
+    "description": "Corrupted: defense -13%; 2.3% HP damage per turn",
+    "icon_prompt": "Corrupted, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text"
+  },
+  {
+    "id": "mana_drain",
+    "name": "Divine Exhaustion",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.1,
+      "status_accuracy": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Divine Exhaustion: attack -10%; status_accuracy -12%",
+    "icon_prompt": "Divine Exhaustion, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text"
+  },
+  {
+    "id": "spell_vulnerability",
+    "name": "Spell Vulnerability",
+    "kind": "negative",
+    "mods": {
+      "damage_taken": 0.2
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Spell Vulnerability: damage_taken +20%",
+    "icon_prompt": "Spell Vulnerability, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text"
+  },
+  {
+    "id": "stunned",
+    "name": "Stunned",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Stunned: temporary battlefield condition; next action lost; stun guard prevents loops",
+    "icon_prompt": "Stunned, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text",
+    "stun": true
+  },
+  {
+    "id": "exposed",
+    "name": "Exposed",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.22
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Exposed: defense -22%",
+    "icon_prompt": "Exposed, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text"
+  },
+  {
+    "id": "slowed",
+    "name": "Slowed",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.25
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Slowed: initiative -25%",
+    "icon_prompt": "Slowed, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text"
+  },
+  {
+    "id": "temporary_immunity",
+    "name": "Immortal Grace",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Immortal Grace: temporary battlefield condition",
+    "icon_prompt": "Immortal Grace, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text",
+    "immunity": true
+  },
+  {
+    "id": "counterattack",
+    "name": "Counterattack",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Counterattack: temporary battlefield condition",
+    "icon_prompt": "Counterattack, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text",
+    "counter": true
+  },
+  {
+    "id": "guarded",
+    "name": "Guarded",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.2
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Guarded: defense +20%",
+    "icon_prompt": "Guarded, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text"
+  },
+  {
+    "id": "haste",
+    "name": "Haste",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.25
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Haste: initiative +25%",
+    "icon_prompt": "Haste, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text"
+  },
+  {
+    "id": "focused",
+    "name": "Focused",
+    "kind": "positive",
+    "mods": {
+      "accuracy": 0.18,
+      "crit": 0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Focused: accuracy +18%; crit +8%",
+    "icon_prompt": "Focused, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text"
+  },
+  {
+    "id": "marked",
+    "name": "Marked",
+    "kind": "negative",
+    "mods": {
+      "damage_taken": 0.16
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Marked: damage_taken +16%",
+    "icon_prompt": "Marked, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text"
+  },
+  {
+    "id": "warded",
+    "name": "Warded",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.2
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Warded: status_resistance +20%",
+    "icon_prompt": "Warded, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text"
+  },
+  {
+    "id": "fortified",
+    "name": "Fortified",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.25
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Fortified: defense +25%",
+    "icon_prompt": "Fortified, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text"
+  },
+  {
+    "id": "disarmed",
+    "name": "Disarmed",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Disarmed: temporary battlefield condition",
+    "icon_prompt": "Disarmed, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text",
+    "disarm": true
+  },
+  {
+    "id": "spectral_veil",
+    "name": "Spectral Veil",
+    "kind": "positive",
+    "mods": {
+      "evasion": 0.18
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Spectral Veil: evasion +18%",
+    "icon_prompt": "Spectral Veil, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text"
+  },
+  {
+    "id": "frostbite",
+    "name": "Frostbite",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.1
+    },
+    "dot": 0.025,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "frost",
+    "description": "Frostbite: initiative -10%; 2.5% HP damage per turn",
+    "icon_prompt": "Frostbite, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text"
+  },
+  {
+    "id": "soul_scourge",
+    "name": "Soulbound",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.035,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "shadow",
+    "description": "Soulbound: ; 3.5% HP damage per turn",
+    "icon_prompt": "Soulbound, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text"
+  },
+  {
+    "id": "earthbind",
+    "name": "Earthbind",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.1,
+      "initiative": -0.14
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Earthbind: defense -10%; initiative -14%",
+    "icon_prompt": "Earthbind, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text"
+  },
+  {
+    "id": "renewed",
+    "name": "Renewed",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.08
+    },
+    "dot": 0,
+    "hot": 0.025,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Renewed: status_resistance +8%; 2.5% healing per turn",
+    "icon_prompt": "Renewed, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text"
+  },
+  {
+    "id": "discordant",
+    "name": "Discordant",
+    "kind": "negative",
+    "mods": {
+      "status_accuracy": -0.2,
+      "accuracy": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Discordant: status_accuracy -20%; accuracy -8%",
+    "icon_prompt": "Discordant, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text"
+  },
+  {
+    "id": "rune_guard",
+    "name": "Rune Guard",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Rune Guard: defense +12%",
+    "icon_prompt": "Rune Guard, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text",
+    "reflect": 0.08
+  },
+  {
+    "id": "thornskin",
+    "name": "Thornskin",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Thornskin: defense +8%",
+    "icon_prompt": "Thornskin, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text",
+    "reflect": 0.08
+  },
+  {
+    "id": "dazed",
+    "name": "Dazed",
+    "kind": "negative",
+    "mods": {
+      "crit": -0.12,
+      "initiative": -0.13
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Dazed: crit -12%; initiative -13%",
+    "icon_prompt": "Dazed, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text"
+  },
+  {
+    "id": "lucid",
+    "name": "Oracle’s Insight",
+    "kind": "positive",
+    "mods": {
+      "status_accuracy": 0.14,
+      "accuracy": 0.09
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Oracle’s Insight: status_accuracy +14%; accuracy +9%",
+    "icon_prompt": "Oracle’s Insight, Greek ornamental medallion showing this mythic condition, centered on neutral gray, no text"
+  },
+  {
+    "id": "petrified",
+    "name": "Petrified",
+    "kind": "negative",
+    "mods": {
+      "defense": 0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "earth",
+    "description": "Petrified temporarily impairs combat performance; petrification uses the shared stun guard.",
+    "icon_prompt": "Petrified, centered Greek myth condition medallion, neutral gray",
+    "stun": true
+  },
+  {
+    "id": "charmed",
+    "name": "Charmed",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.15,
+      "accuracy": -0.15
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "psychic",
+    "description": "Charmed temporarily impairs combat performance; petrification uses the shared stun guard.",
+    "icon_prompt": "Charmed, centered Greek myth condition medallion, neutral gray"
+  },
+  {
+    "id": "drowning",
+    "name": "Drowning",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.12
+    },
+    "dot": 0.025,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "water",
+    "description": "Drowning temporarily impairs combat performance; petrification uses the shared stun guard.",
+    "icon_prompt": "Drowning, centered Greek myth condition medallion, neutral gray"
+  }
+]

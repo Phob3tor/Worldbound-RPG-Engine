@@ -1,0 +1,523 @@
+[
+  {
+    "id": "bleeding",
+    "name": "Bleeding",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.043,
+    "hot": 0,
+    "stack": 3,
+    "damage_type": "bleeding",
+    "description": "Bleeding: 4.3% maximum stamina/HP loss each turn (bleeding); maximum 3 stacks",
+    "icon_prompt": "Bleeding represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "burning",
+    "name": "Burning",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.048,
+    "hot": 0,
+    "stack": 2,
+    "damage_type": "fire",
+    "description": "Burning: 4.8% maximum stamina/HP loss each turn (fire); maximum 2 stacks",
+    "icon_prompt": "Burning represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "poisoned",
+    "name": "Poisoned",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.037,
+    "hot": 0,
+    "stack": 3,
+    "damage_type": "poison",
+    "description": "Poisoned: 3.7% maximum stamina/HP loss each turn (poison); maximum 3 stacks",
+    "icon_prompt": "Poisoned represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "stunned",
+    "name": "Stunned",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "stun": true,
+    "description": "Stunned: next turn denied; shared guard prevents consecutive control",
+    "icon_prompt": "Stunned represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "silenced",
+    "name": "Interrupted Rhythm",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "silence": true,
+    "description": "Interrupted Rhythm: only basic arena action and rest are allowed",
+    "icon_prompt": "Interrupted Rhythm represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "disarmed",
+    "name": "Disarmed",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "disarm": true,
+    "description": "Disarmed: slashing, piercing and projectile skill actions disabled",
+    "icon_prompt": "Disarmed represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "weakened",
+    "name": "Weakened",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.22
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Weakened: attack -22%",
+    "icon_prompt": "Weakened represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "exposed",
+    "name": "Exposed",
+    "kind": "negative",
+    "mods": {
+      "damage_taken": 0.25
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Exposed: damage taken +25%",
+    "icon_prompt": "Exposed represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "exhausted",
+    "name": "Exhausted",
+    "kind": "negative",
+    "mods": {
+      "ap": -1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Exhausted: action points -1",
+    "icon_prompt": "Exhausted represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "slowed",
+    "name": "Slowed",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.25
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Slowed: initiative -25%",
+    "icon_prompt": "Slowed represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "intimidated",
+    "name": "Intimidated",
+    "kind": "negative",
+    "mods": {
+      "crit": -0.18,
+      "status_accuracy": -0.15
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Intimidated: crit -18%; status accuracy -15%",
+    "icon_prompt": "Intimidated represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "suppressed",
+    "name": "Pressed Rhythm",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.16,
+      "initiative": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Pressed Rhythm: accuracy -16%; initiative -12%",
+    "icon_prompt": "Pressed Rhythm represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "reduced_accuracy",
+    "name": "Reduced Accuracy",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.26
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Reduced Accuracy: accuracy -26%",
+    "icon_prompt": "Reduced Accuracy represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "reduced_defense",
+    "name": "Reduced Defense",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.35
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Reduced Defense: defense -35%",
+    "icon_prompt": "Reduced Defense represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "healing_reduction",
+    "name": "Recovery Suppressed",
+    "kind": "negative",
+    "mods": {
+      "healing": -0.45
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Recovery Suppressed: healing -45%",
+    "icon_prompt": "Recovery Suppressed represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "regeneration",
+    "name": "Second Wind",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0.048,
+    "stack": 2,
+    "description": "Second Wind: recovers 4.8% maximum stamina/HP each turn; maximum 2 stacks",
+    "icon_prompt": "Second Wind represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "increased_attack",
+    "name": "Increased Attack",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.25
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Increased Attack: attack +25%",
+    "icon_prompt": "Increased Attack represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "increased_defense",
+    "name": "Increased Defense",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.3
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Increased Defense: defense +30%",
+    "icon_prompt": "Increased Defense represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "increased_accuracy",
+    "name": "Increased Accuracy",
+    "kind": "positive",
+    "mods": {
+      "accuracy": 0.16
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Increased Accuracy: accuracy +16%",
+    "icon_prompt": "Increased Accuracy represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "increased_evasion",
+    "name": "Increased Evasion",
+    "kind": "positive",
+    "mods": {
+      "evasion": 0.14
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Increased Evasion: evasion +14%",
+    "icon_prompt": "Increased Evasion represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "increased_initiative",
+    "name": "Increased Initiative",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.25
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Increased Initiative: initiative +25%",
+    "icon_prompt": "Increased Initiative represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "critical_bonus",
+    "name": "Critical Chance Bonus",
+    "kind": "positive",
+    "mods": {
+      "crit": 0.18
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Critical Chance Bonus: crit +18%",
+    "icon_prompt": "Critical Chance Bonus represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "resistance_bonus",
+    "name": "Resistance Bonus",
+    "kind": "positive",
+    "mods": {
+      "resistance": 0.2,
+      "status_resistance": 0.15
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Resistance Bonus: resistance +20%; status resistance +15%",
+    "icon_prompt": "Resistance Bonus represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "protected",
+    "name": "Protected",
+    "kind": "positive",
+    "mods": {
+      "damage_taken": -0.25
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Protected: damage taken -25%",
+    "icon_prompt": "Protected represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "focused",
+    "name": "Focused",
+    "kind": "positive",
+    "mods": {
+      "accuracy": 0.1,
+      "crit": 0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Focused: accuracy +10%; crit +8%",
+    "icon_prompt": "Focused represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "inspired",
+    "name": "Inspired Formation",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.12,
+      "initiative": 0.12,
+      "ap": 1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Inspired Formation: attack +12%; initiative +12%; action points +1",
+    "icon_prompt": "Inspired Formation represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "shielded",
+    "name": "Raised Guard",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "shield": true,
+    "description": "Raised Guard: abstract guard marker",
+    "icon_prompt": "Raised Guard represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "counterattack",
+    "name": "Counterattack",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "counter": true,
+    "description": "Counterattack: chance for a scoring response",
+    "icon_prompt": "Counterattack represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "temporary_immunity",
+    "name": "Steady Resolve",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "immunity": true,
+    "description": "Steady Resolve: temporarily resists negative statuses",
+    "icon_prompt": "Steady Resolve represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "guarded",
+    "name": "Guarded",
+    "kind": "positive",
+    "mods": {
+      "damage_taken": -0.18
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Guarded: damage taken -18%",
+    "icon_prompt": "Guarded represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "fortified",
+    "name": "Fortified",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.22
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Fortified: defense +22%",
+    "icon_prompt": "Fortified represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "rally",
+    "name": "Rally",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.11,
+      "initiative": 0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Rally: attack +11%; initiative +10%",
+    "icon_prompt": "Rally represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "frenzy",
+    "name": "Contest Frenzy",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.18,
+      "crit": 0.07,
+      "defense": -0.07
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Contest Frenzy: attack +18%; crit +7%; defense -7%",
+    "icon_prompt": "Contest Frenzy represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "vulnerable",
+    "name": "Vulnerable",
+    "kind": "negative",
+    "mods": {
+      "damage_taken": 0.18
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Vulnerable: damage taken +18%",
+    "icon_prompt": "Vulnerable represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "off_balance",
+    "name": "Off Balance",
+    "kind": "negative",
+    "mods": {
+      "evasion": -0.09,
+      "initiative": -0.13
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Off Balance: evasion -9%; initiative -13%",
+    "icon_prompt": "Off Balance represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "steady_breath",
+    "name": "Steady Breath",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0.04,
+    "stack": 1,
+    "description": "Steady Breath: recovers 4.0% maximum stamina/HP each turn",
+    "icon_prompt": "Steady Breath represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "marked",
+    "name": "Marked",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.13,
+      "accuracy": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Marked: defense -13%; accuracy -8%",
+    "icon_prompt": "Marked represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "winded",
+    "name": "Winded",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.12,
+      "ap": -1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Winded: initiative -12%; action points -1",
+    "icon_prompt": "Winded represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "brace",
+    "name": "Brace",
+    "kind": "positive",
+    "mods": {
+      "damage_taken": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "reflect": 0.09,
+    "description": "Brace: damage taken -10%; returns 9% direct pressure as abstract guard response, bounded",
+    "icon_prompt": "Brace represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  },
+  {
+    "id": "roused",
+    "name": "Roused",
+    "kind": "positive",
+    "mods": {
+      "accuracy": 0.09,
+      "crit": 0.07
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Roused: accuracy +9%; crit +7%",
+    "icon_prompt": "Roused represented by a simple bronze relief symbol on neutral sandstone-grey, distinct clean centered arena condition icon, no lettering or graphic violence"
+  }
+]

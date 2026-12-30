@@ -1,0 +1,1857 @@
+{
+  "default_scene": "subway",
+  "legacy_campaign_anchor": null,
+  "legacy_campaign_expansion": null,
+  "boss_tiers": {
+    "street": {
+      "label": "Veilbound",
+      "rank_bonus": 0,
+      "level_bonus": 0,
+      "minions": 1,
+      "hp": 1.0,
+      "attack": 1.0,
+      "reward": 28
+    },
+    "elite": {
+      "label": "Night Trial",
+      "rank_bonus": 1,
+      "level_bonus": 15,
+      "minions": 2,
+      "hp": 1.15,
+      "attack": 1.03,
+      "reward": 55
+    },
+    "legendary": {
+      "label": "Eclipse Trial",
+      "rank_bonus": 2,
+      "level_bonus": 35,
+      "minions": 3,
+      "hp": 1.3,
+      "attack": 1.07,
+      "reward": 95
+    }
+  },
+  "raid_modifiers": {
+    "reinforced": {
+      "name": "Runic reinforcement",
+      "description": "All enemies start with 12% additional defense.",
+      "stat": "defense",
+      "side": "B",
+      "factor": 1.12
+    },
+    "fortified": {
+      "name": "Ward barrier",
+      "description": "All enemies start with a shield worth 10% of maximum HP.",
+      "shield": 0.1,
+      "side": "B"
+    },
+    "fast_enemy": {
+      "name": "Spectral haste",
+      "description": "Enemy initiative is increased by 15%.",
+      "stat": "initiative",
+      "side": "B",
+      "factor": 1.15
+    },
+    "pressure": {
+      "name": "Sundering pressure",
+      "description": "Enemy attack is increased by 10%.",
+      "stat": "attack",
+      "side": "B",
+      "factor": 1.1
+    },
+    "charged": {
+      "name": "Lantern's blessing",
+      "description": "Challengers begin inspired for two turns.",
+      "status": "inspired",
+      "side": "A"
+    },
+    "drained": {
+      "name": "Veil's hunger",
+      "description": "Challengers lose 1 opening AP.",
+      "ap": -1,
+      "side": "A"
+    },
+    "supply": {
+      "name": "Silver ward",
+      "description": "Challengers gain a shield worth 10% of maximum HP.",
+      "shield": 0.1,
+      "side": "A"
+    },
+    "slow_field": {
+      "name": "Heavy miasma",
+      "description": "Challenger initiative is reduced by 10%.",
+      "stat": "initiative",
+      "side": "A",
+      "factor": 0.9
+    },
+    "toxic_haze": {
+      "name": "Grave miasma",
+      "description": "Challengers begin with one poison stack for two turns.",
+      "status": "poisoned",
+      "side": "A"
+    },
+    "exposed_enemy": {
+      "name": "Broken sigils",
+      "description": "Enemies begin exposed for two turns.",
+      "status": "exposed",
+      "side": "B"
+    }
+  },
+  "tower": {
+    "total": 40,
+    "set_id": "veil_summit",
+    "set_name": "Veil Summit",
+    "bands": [
+      [
+        "The Threshold",
+        "A forgotten arch opens into the Tower Beyond the Veil.",
+        2,
+        6,
+        4,
+        3,
+        "normal",
+        "catacombs"
+      ],
+      [
+        "Sleepless Corridor",
+        "Lost residents of Vesperbridge haunt the corridor.",
+        3,
+        24,
+        5,
+        4,
+        "normal",
+        "hospital"
+      ],
+      [
+        "The Crimson Galleries",
+        "Blood-red glass casts flickering reflections of a hidden Court.",
+        4,
+        45,
+        6,
+        4,
+        "hard",
+        "manor"
+      ],
+      [
+        "The Lunar Courts",
+        "The moon hangs between floors, watched by its guardians.",
+        5,
+        70,
+        6,
+        5,
+        "hard",
+        "forest"
+      ],
+      [
+        "The Bell Beyond",
+        "A choir of restless voices surrounds the hollow bell.",
+        6,
+        96,
+        7,
+        5,
+        "hard",
+        "cathedral"
+      ],
+      [
+        "Ashen Spiral",
+        "Hot embers drift upward through an impossible spiral staircase.",
+        6,
+        126,
+        6,
+        5,
+        "expert",
+        "hellgate"
+      ],
+      [
+        "Fractured Celestial Ring",
+        "The heavens above the city threaten to unravel.",
+        6,
+        150,
+        0,
+        5,
+        "expert",
+        "heavenrift"
+      ],
+      [
+        "Covenant Summit",
+        "The ultimate challenge lies past the threshold of time.",
+        6,
+        150,
+        0,
+        5,
+        "expert",
+        "tower"
+      ]
+    ],
+    "compositions": [
+      [
+        "guardian",
+        "reaper",
+        "channeler",
+        "hexbinder",
+        "executioner"
+      ],
+      [
+        "revenant",
+        "channeler",
+        "occultist",
+        "nightstalker",
+        "warden"
+      ],
+      [
+        "hexbinder",
+        "reaper",
+        "guardian",
+        "channeler",
+        "harbinger"
+      ],
+      [
+        "executioner",
+        "bloodmancer",
+        "guardian",
+        "exorcist",
+        "channeler"
+      ],
+      [
+        "harbinger",
+        "revenant",
+        "occultist",
+        "nightstalker",
+        "channeler"
+      ]
+    ],
+    "milestone_tokens": {
+      "5": "elite",
+      "10": "rare",
+      "15": "epic",
+      "20": "legendary",
+      "25": "legendary",
+      "30": "mythic",
+      "35": "mythic",
+      "40": "mythic"
+    },
+    "scaling": {
+      "after_floor": 30,
+      "step": 0.035,
+      "round_limit": 55,
+      "late_after": 25,
+      "late_round_limit": 70,
+      "promotion_base": 10,
+      "promotion_per_floor": 2,
+      "milestone_bonus": 20,
+      "milestone_per_floor": 1,
+      "training_bonus": 8,
+      "xp_base": 90,
+      "xp_per_floor": 5,
+      "milestone_xp": 80,
+      "early_gear_count": 1,
+      "late_gear_count": 2,
+      "gear_after_floor": 20
+    }
+  },
+  "bounty": {
+    "set_id": "nightwatch_mark",
+    "set_name": "Nightwatch Mark",
+    "tiers": {
+      "street": {
+        "label": "Whisper",
+        "description": "A wandering nocturnal cell tests your allegiance to the Sanctuary.",
+        "rank": [
+          2,
+          3
+        ],
+        "level": [
+          10,
+          22
+        ],
+        "size": 3,
+        "difficulty": "normal",
+        "multiplier": 1.06,
+        "round_limit": 50,
+        "promotion": 35,
+        "training": 45,
+        "xp": 180,
+        "gear_count": 1,
+        "token": "standard"
+      },
+      "veteran": {
+        "label": "Veil",
+        "description": "An organized occult group tests your understanding of the hidden world.",
+        "rank": [
+          4,
+          5
+        ],
+        "level": [
+          35,
+          58
+        ],
+        "size": 4,
+        "difficulty": "hard",
+        "multiplier": 1.1,
+        "round_limit": 60,
+        "promotion": 75,
+        "training": 95,
+        "xp": 340,
+        "gear_count": 2,
+        "token": "elite"
+      },
+      "legendary": {
+        "label": "Nightfall",
+        "description": "A formidable assembly leads the Nightwatch's final daily encounter.",
+        "rank": [
+          6,
+          6
+        ],
+        "level": [
+          82,
+          120
+        ],
+        "size": 5,
+        "difficulty": "expert",
+        "multiplier": 1.18,
+        "round_limit": 70,
+        "promotion": 140,
+        "training": 170,
+        "xp": 650,
+        "gear_count": 2,
+        "token": "rare"
+      }
+    },
+    "adjectives": [
+      "Ashen",
+      "Crimson",
+      "Lunar",
+      "Silver",
+      "Hollow",
+      "Veiled",
+      "Restless",
+      "Twilight",
+      "Ivory",
+      "Nocturnal",
+      "Fallen",
+      "Umbral"
+    ],
+    "nouns": [
+      "Choir",
+      "Shades",
+      "Court",
+      "Wardens",
+      "Coven",
+      "Pack",
+      "Watch",
+      "Heralds",
+      "Echoes",
+      "Collective",
+      "Circle",
+      "Legion"
+    ],
+    "backgrounds": [
+      "catacombs",
+      "hospital",
+      "manor",
+      "forest",
+      "cathedral",
+      "hellgate",
+      "heavenrift",
+      "tower",
+      "cemetery",
+      "subway",
+      "library",
+      "hotel",
+      "observatory"
+    ],
+    "lead_classes": [
+      "channeler",
+      "guardian",
+      "occultist",
+      "warden"
+    ]
+  },
+  "expeditions": [
+    {
+      "id": "lantern_round",
+      "name": "Lantern Round",
+      "description": "Survey a forgotten station with the Lantern Watch.",
+      "seconds": 900,
+      "rank": 1,
+      "level": 1,
+      "size": 1,
+      "reward": {
+        "promotion": 3,
+        "training": 5,
+        "materials": {
+          "components": 3,
+          "alloy": 0,
+          "cores": 0
+        },
+        "tokens": {}
+      },
+      "background": "subway"
+    },
+    {
+      "id": "lost_relic",
+      "name": "Lost Relic Recovery",
+      "description": "Recover a seal fragment from a deserted municipal hospital.",
+      "seconds": 2700,
+      "rank": 1,
+      "level": 5,
+      "size": 2,
+      "reward": {
+        "promotion": 8,
+        "training": 12,
+        "materials": {
+          "components": 8,
+          "alloy": 1,
+          "cores": 0
+        },
+        "tokens": {
+          "standard": 1
+        }
+      },
+      "background": "hospital"
+    },
+    {
+      "id": "veil_archive",
+      "name": "Veil Archive",
+      "description": "Document spectral testimony in a library existing on both sides of the Veil.",
+      "seconds": 7200,
+      "rank": 2,
+      "level": 15,
+      "size": 2,
+      "reward": {
+        "promotion": 20,
+        "training": 25,
+        "materials": {
+          "components": 16,
+          "alloy": 3,
+          "cores": 1
+        },
+        "tokens": {
+          "standard": 2
+        }
+      },
+      "background": "library"
+    },
+    {
+      "id": "moon_survey",
+      "name": "Moonlit Survey",
+      "description": "Study shifting lunar wardstones in the surrounding forest.",
+      "seconds": 21600,
+      "rank": 3,
+      "level": 30,
+      "size": 3,
+      "reward": {
+        "promotion": 40,
+        "training": 50,
+        "materials": {
+          "components": 30,
+          "alloy": 6,
+          "cores": 2
+        },
+        "tokens": {
+          "elite": 1,
+          "standard": 1
+        }
+      },
+      "background": "forest"
+    },
+    {
+      "id": "celestial_pact",
+      "name": "Celestial Pact",
+      "description": "Escort a peace envoy through the ruins of the celestial crossing.",
+      "seconds": 43200,
+      "rank": 4,
+      "level": 45,
+      "size": 3,
+      "reward": {
+        "promotion": 80,
+        "training": 95,
+        "materials": {
+          "components": 55,
+          "alloy": 12,
+          "cores": 4
+        },
+        "tokens": {
+          "rare": 1,
+          "standard": 2
+        }
+      },
+      "background": "heavenrift"
+    }
+  ],
+  "challenges": {
+    "limited_name": "The Mortal's Trial",
+    "limited_description": "Complete the Veil's challenge with no recruit above four stars.",
+    "allegiance_name": "The Eightfold Oath",
+    "allegiance_description": "Include at least two recruits from the featured faction in an oathbound trial.",
+    "daily": {
+      "rank": 4,
+      "level": 40,
+      "size": 3,
+      "difficulty": "hard",
+      "round_limit": 65,
+      "strong_resistance": 0.52,
+      "weak_resistance": -0.22,
+      "reward": {
+        "promotion": 85,
+        "training": 105,
+        "xp": 350,
+        "gear_count": 2,
+        "tokens": {
+          "elite": 1
+        }
+      }
+    },
+    "weekly": {
+      "limited": {
+        "rank": 3,
+        "level": 28,
+        "size": 4,
+        "difficulty": "hard",
+        "restriction": {
+          "max_rank": 4
+        }
+      },
+      "allegiance": {
+        "rank": 4,
+        "level": 42,
+        "size": 4,
+        "difficulty": "hard",
+        "restriction": {
+          "min_faction": 2
+        }
+      },
+      "round_limit": 70,
+      "reward": {
+        "promotion": 110,
+        "training": 145,
+        "xp": 550,
+        "gear_count": 2,
+        "tokens": {
+          "rare": 1
+        }
+      }
+    }
+  },
+  "quests": {
+    "daily_groups": [
+      [
+        {
+          "id": "d_victories",
+          "name": "Silence the Echoes",
+          "metric": "wins",
+          "target": 2,
+          "label": "Rewarded victories",
+          "reward": {
+            "training": 5,
+            "promotion": 0,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_arena",
+          "name": "Moonlit Duelist",
+          "metric": "arena",
+          "target": 2,
+          "label": "Arena victories",
+          "reward": {
+            "training": 6,
+            "promotion": 0,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_campaign",
+          "name": "Lantern Patrol",
+          "metric": "campaign",
+          "target": 1,
+          "label": "Campaign victories",
+          "reward": {
+            "training": 6,
+            "promotion": 2,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ],
+      [
+        {
+          "id": "d_kills",
+          "name": "Gravewatch",
+          "metric": "kills",
+          "target": 4,
+          "label": "Enemies defeated in rewarded victories",
+          "reward": {
+            "training": 6,
+            "promotion": 0,
+            "tokens": {},
+            "materials": {
+              "components": 4
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_damage",
+          "name": "Strike the Veil",
+          "metric": "damage",
+          "target": 700,
+          "label": "Team damage in rewarded victories",
+          "reward": {
+            "training": 7,
+            "promotion": 0,
+            "tokens": {},
+            "materials": {
+              "components": 3
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_uses",
+          "name": "Occult Practice",
+          "metric": "uses",
+          "target": 10,
+          "label": "Ability activations in rewarded victories",
+          "reward": {
+            "training": 6,
+            "promotion": 0,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ],
+      [
+        {
+          "id": "d_loot",
+          "name": "Relic Recovery",
+          "metric": "loot",
+          "target": 2,
+          "label": "Combat loot items recovered",
+          "reward": {
+            "training": 3,
+            "promotion": 0,
+            "tokens": {},
+            "materials": {
+              "components": 5,
+              "alloy": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_survival",
+          "name": "Defend the Sanctuary",
+          "metric": "survival",
+          "target": 1,
+          "label": "Survival victories",
+          "reward": {
+            "training": 6,
+            "promotion": 0,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_hard",
+          "name": "Beyond the Shadows",
+          "metric": "hard",
+          "target": 1,
+          "label": "Hard or Expert victories",
+          "reward": {
+            "training": 5,
+            "promotion": 3,
+            "tokens": {},
+            "materials": {
+              "components": 4
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ]
+    ],
+    "weekly_groups": [
+      [
+        {
+          "id": "w_victories",
+          "name": "Veil Veteran",
+          "metric": "wins",
+          "target": 10,
+          "label": "Rewarded victories",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "components": 5
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_arena",
+          "name": "Midnight Circuit",
+          "metric": "arena",
+          "target": 7,
+          "label": "Arena victories",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "components": 5
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_campaign",
+          "name": "Seal the Gates",
+          "metric": "campaign",
+          "target": 5,
+          "label": "Campaign victories",
+          "reward": {
+            "training": 18,
+            "promotion": 6,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {},
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        }
+      ],
+      [
+        {
+          "id": "w_kills",
+          "name": "Unbroken Oath",
+          "metric": "kills",
+          "target": 20,
+          "label": "Enemies defeated in rewarded victories",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "standard": 2
+            },
+            "materials": {
+              "alloy": 3
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_damage",
+          "name": "Break the Sigils",
+          "metric": "damage",
+          "target": 5000,
+          "label": "Team damage in rewarded victories",
+          "reward": {
+            "training": 20,
+            "promotion": 0,
+            "tokens": {
+              "standard": 2
+            },
+            "materials": {
+              "components": 6
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_uses",
+          "name": "Rites of Resolve",
+          "metric": "uses",
+          "target": 50,
+          "label": "Ability activations in rewarded victories",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {},
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        }
+      ],
+      [
+        {
+          "id": "w_loot",
+          "name": "Archive of Relics",
+          "metric": "loot",
+          "target": 10,
+          "label": "Combat loot items recovered",
+          "reward": {
+            "training": 12,
+            "promotion": 0,
+            "tokens": {},
+            "materials": {
+              "components": 10,
+              "alloy": 3
+            },
+            "gear_specs": [
+              {
+                "rank": 2,
+                "level": 1
+              }
+            ],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_survival",
+          "name": "Survive the Night",
+          "metric": "survival",
+          "target": 3,
+          "label": "Survival victories",
+          "reward": {
+            "training": 15,
+            "promotion": 0,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {},
+            "gear_specs": [
+              {
+                "rank": 2,
+                "level": 1
+              }
+            ],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_hard",
+          "name": "Trial of Shadows",
+          "metric": "hard",
+          "target": 3,
+          "label": "Hard or Expert victories",
+          "reward": {
+            "training": 16,
+            "promotion": 5,
+            "tokens": {},
+            "materials": {
+              "components": 8,
+              "alloy": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        }
+      ],
+      [
+        {
+          "id": "w_boss",
+          "name": "Keeper's Trial",
+          "metric": "boss",
+          "target": 1,
+          "label": "Boss victories",
+          "reward": {
+            "training": 15,
+            "promotion": 0,
+            "tokens": {
+              "rare": 1
+            },
+            "materials": {
+              "alloy": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_raid",
+          "name": "Crossing Master",
+          "metric": "raid",
+          "target": 1,
+          "label": "Raid victories",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "rare": 1
+            },
+            "materials": {
+              "cores": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_tower",
+          "name": "Ascend the Veil",
+          "metric": "tower",
+          "target": 3,
+          "label": "Tower first clears",
+          "reward": {
+            "training": 16,
+            "promotion": 0,
+            "tokens": {
+              "rare": 1
+            },
+            "materials": {
+              "alloy": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_extra",
+          "name": "Nightlong Vigil",
+          "metric": "wins",
+          "target": 15,
+          "label": "Rewarded victories",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "rare": 1
+            },
+            "materials": {
+              "components": 8
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        }
+      ]
+    ],
+    "achievements": [
+      {
+        "id": "first_recruit",
+        "name": "First Oath",
+        "metric": "roster",
+        "target": 1,
+        "label": "Recruits currently owned",
+        "reward": {
+          "training": 5,
+          "promotion": 0,
+          "tokens": {
+            "standard": 1
+          },
+          "materials": {},
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "roster_10",
+        "name": "New Sanctuary",
+        "metric": "roster",
+        "target": 10,
+        "label": "Recruits currently owned",
+        "reward": {
+          "training": 10,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {},
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "roster_30",
+        "name": "The Midnight Council",
+        "metric": "roster",
+        "target": 30,
+        "label": "Recruits currently owned",
+        "reward": {
+          "training": 15,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {},
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "roster_100",
+        "name": "Eightfold Assembly",
+        "metric": "roster",
+        "target": 100,
+        "label": "Recruits currently owned",
+        "reward": {
+          "training": 40,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {},
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "rank_5",
+        "name": "Legendary Covenant",
+        "metric": "max_rank",
+        "target": 5,
+        "label": "Highest current recruit rank",
+        "reward": {
+          "training": 12,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {},
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "rank_6",
+        "name": "Mythic Presence",
+        "metric": "max_rank",
+        "target": 6,
+        "label": "Highest current recruit rank",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {},
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "classes_6",
+        "name": "Many Paths",
+        "metric": "classes",
+        "target": 6,
+        "label": "Distinct recruit classes currently owned",
+        "reward": {
+          "training": 12,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "components": 8
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "classes_12",
+        "name": "Twelve Traditions",
+        "metric": "classes",
+        "target": 12,
+        "label": "Distinct recruit classes currently owned",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {},
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "generated_10",
+        "name": "Lantern's Call",
+        "metric": "generated",
+        "target": 10,
+        "label": "Successful recruit generations",
+        "reward": {
+          "training": 12,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {},
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "generated_50",
+        "name": "Faces of Vesperbridge",
+        "metric": "generated",
+        "target": 50,
+        "label": "Successful recruit generations",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {},
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "wins_1",
+        "name": "First Light",
+        "metric": "wins",
+        "target": 1,
+        "label": "Rewarded victories",
+        "reward": {
+          "training": 8,
+          "promotion": 0,
+          "tokens": {
+            "standard": 1
+          },
+          "materials": {},
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "wins_10",
+        "name": "Night Veteran",
+        "metric": "wins",
+        "target": 10,
+        "label": "Rewarded victories",
+        "reward": {
+          "training": 16,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {},
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "wins_50",
+        "name": "Veil Commander",
+        "metric": "wins",
+        "target": 50,
+        "label": "Rewarded victories",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "alloy": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "wins_150",
+        "name": "Legend Beyond the Veil",
+        "metric": "wins",
+        "target": 150,
+        "label": "Rewarded victories",
+        "reward": {
+          "training": 40,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "cores": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "arena_20",
+        "name": "Midnight Champion",
+        "metric": "arena",
+        "target": 20,
+        "label": "Arena victories",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {},
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "kills_100",
+        "name": "Unbroken Circle",
+        "metric": "kills",
+        "target": 100,
+        "label": "Enemies defeated in rewarded victories",
+        "reward": {
+          "training": 22,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "components": 12,
+            "alloy": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "damage_10000",
+        "name": "Arcane Force",
+        "metric": "damage",
+        "target": 10000,
+        "label": "Team damage in rewarded victories",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {},
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "healing_5000",
+        "name": "Sanctuary's Guardian",
+        "metric": "healing",
+        "target": 5000,
+        "label": "Team healing in rewarded victories",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {},
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "campaign_5",
+        "name": "Whispers Silenced",
+        "metric": "campaign_clear",
+        "target": 5,
+        "label": "Unique campaign missions cleared",
+        "reward": {
+          "training": 15,
+          "promotion": 7,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {},
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "campaign_15",
+        "name": "Wardstone Seeker",
+        "metric": "campaign_clear",
+        "target": 15,
+        "label": "Unique campaign missions cleared",
+        "reward": {
+          "training": 30,
+          "promotion": 15,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {},
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "campaign_19",
+        "name": "Voice of Ash",
+        "metric": "campaign_clear",
+        "target": 21,
+        "label": "Unique campaign missions cleared",
+        "reward": {
+          "training": 45,
+          "promotion": 24,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {},
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "campaign_23",
+        "name": "Keeper of the Compact",
+        "metric": "campaign_clear",
+        "target": 27,
+        "label": "Unique campaign missions cleared",
+        "reward": {
+          "training": 60,
+          "promotion": 35,
+          "tokens": {
+            "mythic": 1
+          },
+          "materials": {},
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "boss_1",
+        "name": "Seal the Crossing",
+        "metric": "boss_clear",
+        "target": 1,
+        "label": "Boss tiers cleared",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {},
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "boss_12",
+        "name": "Master of Catacombs",
+        "metric": "boss_clear",
+        "target": 12,
+        "label": "Boss tiers cleared",
+        "reward": {
+          "training": 40,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {},
+          "gear_specs": [
+            {
+              "rank": 4,
+              "level": 20
+            }
+          ],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "raid_1",
+        "name": "Through the Shadows",
+        "metric": "raid_clear",
+        "target": 1,
+        "label": "Unique raids cleared",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "alloy": 4
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "raid_4",
+        "name": "Raid of the Veil",
+        "metric": "raid_clear",
+        "target": 6,
+        "label": "Unique raids cleared",
+        "reward": {
+          "training": 45,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "cores": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "tower_5",
+        "name": "Through the Threshold",
+        "metric": "tower_floor",
+        "target": 5,
+        "label": "Highest Tower floor cleared",
+        "reward": {
+          "training": 15,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {},
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "tower_20",
+        "name": "Tower Walker",
+        "metric": "tower_floor",
+        "target": 20,
+        "label": "Highest Tower floor cleared",
+        "reward": {
+          "training": 30,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {},
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "tower_40",
+        "name": "Beyond the Veil",
+        "metric": "tower_floor",
+        "target": 40,
+        "label": "Highest Tower floor cleared",
+        "reward": {
+          "training": 50,
+          "promotion": 0,
+          "tokens": {
+            "mythic": 1
+          },
+          "materials": {
+            "cores": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "expedition_1",
+        "name": "First Vigil",
+        "metric": "expedition_claims",
+        "target": 1,
+        "label": "Expeditions completed and claimed",
+        "reward": {
+          "training": 8,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "components": 5
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "expedition_10",
+        "name": "Lantern Veteran",
+        "metric": "expedition_claims",
+        "target": 10,
+        "label": "Expeditions completed and claimed",
+        "reward": {
+          "training": 18,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "alloy": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "expedition_30",
+        "name": "Nightlong Pilgrim",
+        "metric": "expedition_claims",
+        "target": 30,
+        "label": "Expeditions completed and claimed",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "cores": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "train_10",
+        "name": "First Rite",
+        "metric": "training_total",
+        "target": 10,
+        "label": "Training attribute allocations",
+        "reward": {
+          "training": 8,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "components": 4
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "train_100",
+        "name": "Keeper of Rites",
+        "metric": "training_total",
+        "target": 100,
+        "label": "Training attribute allocations",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {},
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "promote_1",
+        "name": "Ascension",
+        "metric": "promotions",
+        "target": 1,
+        "label": "Ranks gained through promotion",
+        "reward": {
+          "training": 12,
+          "promotion": 5,
+          "tokens": {
+            "standard": 1
+          },
+          "materials": {},
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "level_20",
+        "name": "Awakened",
+        "metric": "max_level",
+        "target": 20,
+        "label": "Highest current recruit level",
+        "reward": {
+          "training": 15,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {},
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "level_50",
+        "name": "Vesper Adept",
+        "metric": "max_level",
+        "target": 50,
+        "label": "Highest current recruit level",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {},
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "level_100",
+        "name": "Master of Wards",
+        "metric": "max_level",
+        "target": 100,
+        "label": "Highest current recruit level",
+        "reward": {
+          "training": 40,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {},
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "talent_5",
+        "name": "Hidden Gift",
+        "metric": "talent_max",
+        "target": 5,
+        "label": "Talent points spent on one recruit",
+        "reward": {
+          "training": 15,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "components": 8
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "talent_15",
+        "name": "Arcane Master",
+        "metric": "talent_max",
+        "target": 15,
+        "label": "Talent points spent on one recruit",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {},
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "loot_10",
+        "name": "Relic Hunter",
+        "metric": "loot",
+        "target": 10,
+        "label": "Combat loot items recovered",
+        "reward": {
+          "training": 10,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "components": 8,
+            "alloy": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Equipment"
+      },
+      {
+        "id": "loot_50",
+        "name": "Ancient Collector",
+        "metric": "loot",
+        "target": 50,
+        "label": "Combat loot items recovered",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "cores": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Equipment"
+      },
+      {
+        "id": "gear_upgrade_5",
+        "name": "Bound Relic",
+        "metric": "gear_upgrade",
+        "target": 5,
+        "label": "Highest owned gear enhancement",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "alloy": 4
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Equipment"
+      },
+      {
+        "id": "gear_set",
+        "name": "Complete Reliquary",
+        "metric": "set_pieces",
+        "target": 3,
+        "label": "Matching set pieces equipped on one recruit",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {},
+          "gear_specs": [
+            {
+              "rank": 3,
+              "level": 1
+            }
+          ],
+          "farm_marks": 3
+        },
+        "category": "Equipment"
+      }
+    ],
+    "login_rewards": [
+      {
+        "training": 5,
+        "promotion": 0,
+        "tokens": {
+          "standard": 1
+        },
+        "materials": {},
+        "gear_specs": []
+      },
+      {
+        "training": 6,
+        "promotion": 0,
+        "tokens": {},
+        "materials": {
+          "components": 5,
+          "alloy": 1
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 8,
+        "promotion": 0,
+        "tokens": {
+          "standard": 1
+        },
+        "materials": {},
+        "gear_specs": []
+      },
+      {
+        "training": 8,
+        "promotion": 3,
+        "tokens": {
+          "elite": 1
+        },
+        "materials": {},
+        "gear_specs": []
+      },
+      {
+        "training": 6,
+        "promotion": 0,
+        "tokens": {},
+        "materials": {},
+        "gear_specs": [
+          {
+            "rank": 2,
+            "level": 1
+          }
+        ]
+      },
+      {
+        "training": 10,
+        "promotion": 0,
+        "tokens": {
+          "rare": 1
+        },
+        "materials": {
+          "alloy": 2
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 15,
+        "promotion": 0,
+        "tokens": {
+          "epic": 1
+        },
+        "materials": {
+          "cores": 1
+        },
+        "gear_specs": []
+      }
+    ],
+    "rotation_salt": "vesperbridge-contracts-1"
+  }
+}

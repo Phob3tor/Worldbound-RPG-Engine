@@ -1,0 +1,42 @@
+[
+  {
+    "id":"glass_warden","name":"The Glass Warden","description":"An abandoned underground gallery is ruled by an armored collector whose crystalline barrier changes with every breach.",
+    "background":"warehouse","color":"#74d5eb","archetype":"bodyguard","rank":2,"level":6,"hp_factor":2.4,"attack_factor":0.95,"minion_archetype":"enforcer",
+    "set_id":"wardens_guard","set_name":"Warden's Guard",
+    "phases":[
+      {"name":"Crystal Sentinel","threshold":1.0,"description":"The Warden rebuilds a small barrier every third turn.","mechanic":"shield","power":0.07,"telegraph":"Barrier renewal: adds a shield worth 7% of boss HP.","defense":1.0,"attack":1.0,"initiative":1.0},
+      {"name":"Fractured Shell","threshold":0.66,"description":"The shell fractures and a new defensive barrier forms.","mechanic":"shield","power":0.11,"entry_shield":0.10,"telegraph":"Crystal renewal: adds a shield worth 11% of boss HP.","defense":1.12,"attack":1.06,"initiative":1.0},
+      {"name":"Shatterstorm","threshold":0.33,"description":"The shattered shell releases periodic bursts across the opposing team.","mechanic":"pulse","power":0.075,"telegraph":"Shatterstorm: all living challengers take a small burst of damage.","defense":0.85,"attack":1.22,"initiative":1.04}
+    ]
+  },
+  {
+    "id":"signal_ghost","name":"The Signal Ghost","description":"A mysterious presence haunts a ruined communications hub. Strange interference weakens even experienced challengers.",
+    "background":"factory","color":"#ad83fa","archetype":"hacker","rank":3,"level":12,"hp_factor":2.05,"attack_factor":1.0,"minion_archetype":"technician",
+    "set_id":"ghost_protocol","set_name":"Ghost Protocol",
+    "phases":[
+      {"name":"Lost Frequency","threshold":1.0,"description":"Interference periodically drains action points.","mechanic":"drain","power":1,"telegraph":"Interference: all living challengers lose 1 AP.","defense":1.0,"attack":1.0,"initiative":1.0},
+      {"name":"Signal Collapse","threshold":0.66,"description":"A distortion field reduces accuracy temporarily.","mechanic":"debuff","status":"reduced_accuracy","power":2,"entry_shield":0.06,"telegraph":"Distortion field: temporary reduced accuracy for all challengers.","defense":0.92,"attack":1.08,"initiative":1.15},
+      {"name":"Feedback Loop","threshold":0.33,"description":"The unstable network releases pulses that also drain action points.","mechanic":"feedback","power":0.055,"telegraph":"Feedback loop: team-wide damage and 1 AP loss.","defense":0.85,"attack":1.16,"initiative":1.22}
+    ]
+  },
+  {
+    "id":"black_vault","name":"The Black Vault","description":"A hulking guardian stands watch over a forgotten vault, absorbing punishment before entering a volatile last stand.",
+    "background":"garage","color":"#f2b56c","archetype":"enforcer","rank":3,"level":20,"hp_factor":2.65,"attack_factor":1.05,"minion_archetype":"bodyguard",
+    "set_id":"vault_breaker","set_name":"Vault Breaker",
+    "phases":[
+      {"name":"Sealed Vault","threshold":1.0,"description":"The guardian raises its barrier on a predictable cycle.","mechanic":"shield","power":0.09,"telegraph":"Vault seal: adds a shield worth 9% of boss HP.","defense":1.10,"attack":1.0,"initiative":0.9},
+      {"name":"Recovery Core","threshold":0.66,"description":"An internal core occasionally repairs a little damage, without resetting phases.","mechanic":"repair","power":0.045,"telegraph":"Recovery core: restores up to 4.5% HP, capped at the phase boundary.","defense":1.14,"attack":1.04,"initiative":0.95},
+      {"name":"Last Stand","threshold":0.33,"description":"The guardian abandons its defenses and releases focused bursts.","mechanic":"strike","power":0.18,"telegraph":"Final surge: a single living challenger with the highest HP takes a heavy burst.","defense":0.80,"attack":1.28,"initiative":1.05}
+    ]
+  },
+  {
+    "id":"midnight_oracle","name":"The Midnight Oracle","description":"A shadowy figure on the roof of a deserted tower weaves an illusion that grows more unstable as the duel progresses.",
+    "background":"penthouse","color":"#f28acb","archetype":"mastermind","rank":4,"level":30,"hp_factor":2.35,"attack_factor":1.08,"minion_archetype":"strategist",
+    "set_id":"oracle_focus","set_name":"Oracle Focus",
+    "phases":[
+      {"name":"Velvet Mirage","threshold":1.0,"description":"Confusing illusions weaken the challengers' offensive capabilities.","mechanic":"debuff","status":"weakened","power":2,"telegraph":"Mirage: temporary weakened status for all living challengers.","defense":1.04,"attack":1.0,"initiative":1.03},
+      {"name":"Twilight Mirror","threshold":0.66,"description":"The illusion purges one positive effect per challenger.","mechanic":"purge","power":1,"entry_shield":0.07,"telegraph":"Twilight mirror: removes one positive effect from each challenger.","defense":0.98,"attack":1.12,"initiative":1.08},
+      {"name":"Midnight Eclipse","threshold":0.33,"description":"The illusion collapses in a wave of psychic energy.","mechanic":"pulse_debuff","power":0.07,"status":"exposed","telegraph":"Midnight eclipse: small team-wide damage and temporary exposure.","defense":0.86,"attack":1.25,"initiative":1.16}
+    ]
+  }
+]

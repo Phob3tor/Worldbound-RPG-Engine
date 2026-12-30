@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "target": "class",
+      "when": {
+        "faction": [
+          "velvet_circuit"
+        ]
+      },
+      "weights": {
+        "hacker": 3.0,
+        "technician": 3.0,
+        "strategist": 3.0
+      },
+      "deny": [
+        "enforcer"
+      ]
+    },
+    {
+      "target": "class",
+      "when": {
+        "faction": [
+          "iron_harbor"
+        ]
+      },
+      "weights": {
+        "bodyguard": 3.0,
+        "brawler": 3.0,
+        "enforcer": 3.0
+      },
+      "deny": [
+        "hacker"
+      ]
+    },
+    {
+      "target": "class",
+      "when": {
+        "faction": [
+          "glass_ward"
+        ]
+      },
+      "weights": {
+        "medic": 3.0,
+        "bodyguard": 3.0,
+        "negotiator": 3.0
+      },
+      "deny": [
+        "saboteur"
+      ]
+    },
+    {
+      "target": "class",
+      "when": {
+        "faction": [
+          "midnight_ledger"
+        ]
+      },
+      "weights": {
+        "negotiator": 3.0,
+        "mastermind": 3.0,
+        "strategist": 3.0
+      },
+      "deny": [
+        "brawler"
+      ]
+    },
+    {
+      "target": "class",
+      "when": {
+        "faction": [
+          "ember_union"
+        ]
+      },
+      "weights": {
+        "technician": 3.0,
+        "saboteur": 3.0,
+        "enforcer": 3.0
+      }
+    },
+    {
+      "target": "class",
+      "when": {
+        "faction": [
+          "violet_quorum"
+        ]
+      },
+      "weights": {
+        "strategist": 3.0,
+        "negotiator": 3.0,
+        "medic": 3.0
+      },
+      "deny": [
+        "marksman"
+      ]
+    },
+    {
+      "target": "class",
+      "when": {
+        "faction": [
+          "silver_routes"
+        ]
+      },
+      "weights": {
+        "infiltrator": 3.0,
+        "marksman": 3.0,
+        "hacker": 3.0
+      }
+    },
+    {
+      "target": "class",
+      "when": {
+        "faction": [
+          "obsidian_lantern"
+        ]
+      },
+      "weights": {
+        "infiltrator": 3.0,
+        "mastermind": 3.0,
+        "negotiator": 3.0
+      }
+    },
+    {
+      "target": "ability",
+      "when": {
+        "class": [
+          "infiltrator"
+        ]
+      },
+      "deny": [
+        "emergency_treatment_recovery",
+        "reinforced_guard_recovery",
+        "second_wind_recovery",
+        "countermeasures_recovery",
+        "last_stand_recovery"
+      ]
+    }
+  ]
+}

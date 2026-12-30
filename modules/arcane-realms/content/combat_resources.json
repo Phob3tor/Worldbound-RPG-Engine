@@ -1,0 +1,271 @@
+{
+  "definitions": [
+    {
+      "id": "stamina",
+      "name": "Stamina",
+      "color": "#73bd72",
+      "max": 10,
+      "start": 6,
+      "regen": 2,
+      "action_gain": 0,
+      "description": "Stamina fuels specialized combat abilities.",
+      "icon_prompt": "Fantasy RPG crystal resource icon for stamina, luminous #73bd72, bold isolated symbol, no letters, neutral medium-gray background"
+    },
+    {
+      "id": "divine_power",
+      "name": "Divine Power",
+      "color": "#ffc96a",
+      "max": 8,
+      "start": 3,
+      "regen": 1,
+      "action_gain": 1,
+      "description": "Divine Power fuels specialized combat abilities.",
+      "icon_prompt": "Fantasy RPG crystal resource icon for divine power, luminous #ffc96a, bold isolated symbol, no letters, neutral medium-gray background"
+    },
+    {
+      "id": "rage",
+      "name": "Rage",
+      "color": "#ed665c",
+      "max": 8,
+      "start": 2,
+      "regen": 1,
+      "action_gain": 1,
+      "description": "Rage fuels specialized combat abilities.",
+      "icon_prompt": "Fantasy RPG crystal resource icon for rage, luminous #ed665c, bold isolated symbol, no letters, neutral medium-gray background"
+    },
+    {
+      "id": "focus",
+      "name": "Focus",
+      "color": "#71cee4",
+      "max": 8,
+      "start": 5,
+      "regen": 2,
+      "action_gain": 0,
+      "description": "Focus fuels specialized combat abilities.",
+      "icon_prompt": "Fantasy RPG crystal resource icon for focus, luminous #71cee4, bold isolated symbol, no letters, neutral medium-gray background"
+    },
+    {
+      "id": "energy",
+      "name": "Energy",
+      "color": "#edb84c",
+      "max": 8,
+      "start": 5,
+      "regen": 2,
+      "action_gain": 0,
+      "description": "Energy fuels specialized combat abilities.",
+      "icon_prompt": "Fantasy RPG crystal resource icon for energy, luminous #edb84c, bold isolated symbol, no letters, neutral medium-gray background"
+    },
+    {
+      "id": "mana",
+      "name": "Mana",
+      "color": "#638ce8",
+      "max": 10,
+      "start": 6,
+      "regen": 2,
+      "action_gain": 0,
+      "description": "Mana fuels specialized combat abilities.",
+      "icon_prompt": "Fantasy RPG crystal resource icon for mana, luminous #638ce8, bold isolated symbol, no letters, neutral medium-gray background"
+    },
+    {
+      "id": "spirit",
+      "name": "Spirit",
+      "color": "#b0dfb8",
+      "max": 8,
+      "start": 4,
+      "regen": 1,
+      "action_gain": 1,
+      "description": "Spirit fuels specialized combat abilities.",
+      "icon_prompt": "Fantasy RPG crystal resource icon for spirit, luminous #b0dfb8, bold isolated symbol, no letters, neutral medium-gray background"
+    },
+    {
+      "id": "runic_power",
+      "name": "Runic Power",
+      "color": "#89bad4",
+      "max": 8,
+      "start": 3,
+      "regen": 1,
+      "action_gain": 1,
+      "description": "Runic Power fuels specialized combat abilities.",
+      "icon_prompt": "Fantasy RPG crystal resource icon for runic power, luminous #89bad4, bold isolated symbol, no letters, neutral medium-gray background"
+    },
+    {
+      "id": "inspiration",
+      "name": "Inspiration",
+      "color": "#e992bf",
+      "max": 8,
+      "start": 4,
+      "regen": 2,
+      "action_gain": 0,
+      "description": "Inspiration fuels specialized combat abilities.",
+      "icon_prompt": "Fantasy RPG crystal resource icon for inspiration, luminous #e992bf, bold isolated symbol, no letters, neutral medium-gray background"
+    },
+    {
+      "id": "ki",
+      "name": "Ki",
+      "color": "#ffe18b",
+      "max": 8,
+      "start": 4,
+      "regen": 2,
+      "action_gain": 0,
+      "description": "Ki fuels specialized combat abilities.",
+      "icon_prompt": "Fantasy RPG crystal resource icon for ki, luminous #ffe18b, bold isolated symbol, no letters, neutral medium-gray background"
+    },
+    {
+      "id": "arcane_charges",
+      "name": "Arcane Charges",
+      "color": "#ba82ff",
+      "max": 7,
+      "start": 2,
+      "regen": 1,
+      "action_gain": 1,
+      "description": "Arcane Charges fuels specialized combat abilities.",
+      "icon_prompt": "Fantasy RPG crystal resource icon for arcane charges, luminous #ba82ff, bold isolated symbol, no letters, neutral medium-gray background"
+    },
+    {
+      "id": "arcane_power",
+      "name": "Arcane Power",
+      "color": "#956be8",
+      "max": 9,
+      "start": 4,
+      "regen": 1,
+      "action_gain": 1,
+      "description": "Arcane Power fuels specialized combat abilities.",
+      "icon_prompt": "Fantasy RPG crystal resource icon for arcane power, luminous #956be8, bold isolated symbol, no letters, neutral medium-gray background"
+    }
+  ],
+  "classes": {
+    "warrior": [
+      "stamina",
+      "rage"
+    ],
+    "paladin": [
+      "stamina",
+      "divine_power"
+    ],
+    "berserker": [
+      "rage",
+      "stamina"
+    ],
+    "ranger": [
+      "focus",
+      "stamina"
+    ],
+    "assassin": [
+      "energy",
+      "focus"
+    ],
+    "rogue": [
+      "energy",
+      "focus"
+    ],
+    "necromancer": [
+      "mana",
+      "spirit"
+    ],
+    "warlock": [
+      "mana",
+      "arcane_power"
+    ],
+    "mage": [
+      "mana",
+      "arcane_charges"
+    ],
+    "sorcerer": [
+      "mana",
+      "arcane_power"
+    ],
+    "druid": [
+      "mana",
+      "spirit"
+    ],
+    "shaman": [
+      "mana",
+      "spirit"
+    ],
+    "priest": [
+      "mana",
+      "divine_power"
+    ],
+    "death_knight": [
+      "stamina",
+      "runic_power"
+    ],
+    "bard": [
+      "inspiration",
+      "mana"
+    ],
+    "monk": [
+      "ki",
+      "stamina"
+    ],
+    "runemaster": [
+      "arcane_charges",
+      "mana"
+    ],
+    "alchemist": [
+      "focus",
+      "energy"
+    ],
+    "summoner": [
+      "mana",
+      "spirit"
+    ],
+    "spellblade": [
+      "arcane_power",
+      "stamina"
+    ]
+  },
+  "default": [],
+  "groups": {
+    "faction": {
+      "humans": [
+        "stamina"
+      ],
+      "high_elves": [
+        "arcane_charges"
+      ],
+      "dark_elves": [
+        "energy"
+      ],
+      "wood_elves": [
+        "spirit"
+      ],
+      "dwarves": [
+        "stamina"
+      ],
+      "orcs": [
+        "rage"
+      ],
+      "goblins": [
+        "energy"
+      ],
+      "trolls": [
+        "rage"
+      ],
+      "undead": [
+        "runic_power"
+      ],
+      "dragonkin": [
+        "arcane_power"
+      ],
+      "lizardfolk": [
+        "focus"
+      ],
+      "fae": [
+        "spirit"
+      ],
+      "infernals": [
+        "arcane_power"
+      ],
+      "celestials": [
+        "divine_power"
+      ],
+      "elementals": [
+        "spirit"
+      ],
+      "constructs": [
+        "arcane_charges"
+      ]
+    }
+  }
+}

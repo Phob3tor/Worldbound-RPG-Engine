@@ -1,0 +1,2265 @@
+{
+  "default_scene": "delphi",
+  "legacy_campaign_anchor": null,
+  "legacy_campaign_expansion": null,
+  "boss_tiers": {
+    "street": {
+      "label": "Pilgrim's Trial",
+      "rank_bonus": 0,
+      "level_bonus": 0,
+      "minions": 1,
+      "hp": 1.0,
+      "attack": 1.0,
+      "reward": 28
+    },
+    "elite": {
+      "label": "Sanctuary Trial",
+      "rank_bonus": 1,
+      "level_bonus": 15,
+      "minions": 2,
+      "hp": 1.15,
+      "attack": 1.03,
+      "reward": 55
+    },
+    "legendary": {
+      "label": "Divine Trial",
+      "rank_bonus": 2,
+      "level_bonus": 35,
+      "minions": 3,
+      "hp": 1.3,
+      "attack": 1.07,
+      "reward": 95
+    }
+  },
+  "raid_modifiers": {
+    "reinforced": {
+      "name": "Engraved Armor",
+      "description": "All opponents start with 12% additional defense.",
+      "stat": "defense",
+      "side": "B",
+      "factor": 1.12
+    },
+    "fortified": {
+      "name": "Ancient Wards",
+      "description": "All opponents start with a barrier worth 10% of maximum health.",
+      "shield": 0.1,
+      "side": "B"
+    },
+    "fast_enemy": {
+      "name": "Wind's Favor",
+      "description": "Opponent initiative is increased by 15%.",
+      "stat": "initiative",
+      "side": "B",
+      "factor": 1.15
+    },
+    "pressure": {
+      "name": "Primal Surge",
+      "description": "Opponent attack is increased by 10%.",
+      "stat": "attack",
+      "side": "B",
+      "factor": 1.1
+    },
+    "charged": {
+      "name": "Sanctuary's Blessing",
+      "description": "Challengers begin inspired for two turns.",
+      "status": "inspired",
+      "side": "A"
+    },
+    "drained": {
+      "name": "Fractured Leyline",
+      "description": "Challengers lose 1 opening action point.",
+      "ap": -1,
+      "side": "A"
+    },
+    "supply": {
+      "name": "Moonstone Ward",
+      "description": "Challengers gain a barrier worth 10% of maximum health.",
+      "shield": 0.1,
+      "side": "A"
+    },
+    "slow_field": {
+      "name": "Heavy Earth Current",
+      "description": "Challenger initiative is reduced by 10%.",
+      "stat": "initiative",
+      "side": "A",
+      "factor": 0.9
+    },
+    "toxic_haze": {
+      "name": "Spore Veil",
+      "description": "Challengers begin poisoned for two turns.",
+      "status": "poisoned",
+      "side": "A"
+    },
+    "exposed_enemy": {
+      "name": "Broken Enchantment",
+      "description": "Opponents begin exposed for two turns.",
+      "status": "exposed",
+      "side": "B"
+    }
+  },
+  "tower": {
+    "total": 40,
+    "set_id": "ascension_set",
+    "set_name": "Ascension of Olympus",
+    "bands": [
+      [
+        "Pilgrim Sanctuary Trial",
+        "Ascend through the Pilgrim Sanctuary and contend with its champions.",
+        2,
+        6,
+        4,
+        3,
+        "normal",
+        "sanctuary"
+      ],
+      [
+        "Athens Acropolis Trial",
+        "Ascend through the Athens Acropolis and contend with its champions.",
+        3,
+        24,
+        5,
+        4,
+        "normal",
+        "athens"
+      ],
+      [
+        "Sacred Grove of Pelion Trial",
+        "Ascend through the Sacred Grove of Pelion and contend with its champions.",
+        4,
+        45,
+        6,
+        4,
+        "hard",
+        "pelion"
+      ],
+      [
+        "Ruins of Cadmea Trial",
+        "Ascend through the Ruins of Cadmea and contend with its champions.",
+        5,
+        70,
+        6,
+        5,
+        "hard",
+        "thebes"
+      ],
+      [
+        "Banks of the Styx Trial",
+        "Ascend through the Banks of the Styx and contend with its champions.",
+        6,
+        96,
+        7,
+        5,
+        "hard",
+        "styx"
+      ],
+      [
+        "Tartarus Trial",
+        "Ascend through the Tartarus and contend with its champions.",
+        6,
+        126,
+        6,
+        5,
+        "expert",
+        "tartarus"
+      ],
+      [
+        "Forge of Mount Etna Trial",
+        "Ascend through the Forge of Mount Etna and contend with its champions.",
+        6,
+        150,
+        0,
+        5,
+        "expert",
+        "etna"
+      ],
+      [
+        "Ascension of Olympus Trial",
+        "Ascend through the Ascension of Olympus and contend with its champions.",
+        6,
+        150,
+        0,
+        5,
+        "expert",
+        "acropolis_tower"
+      ]
+    ],
+    "compositions": [
+      [
+        "divine_champion",
+        "hunter",
+        "priest",
+        "oracle",
+        "hoplite"
+      ],
+      [
+        "spartan_vanguard",
+        "beastmaster",
+        "tidecaller",
+        "trickster"
+      ],
+      [
+        "divine_smith",
+        "stormcaller",
+        "divine_champion",
+        "enchantress",
+        "trickster"
+      ],
+      [
+        "titan_warrior",
+        "oracle",
+        "spartan_vanguard",
+        "myrmidon",
+        "priest"
+      ],
+      [
+        "beastmaster",
+        "pyromancer",
+        "pankratiast",
+        "hunter"
+      ]
+    ],
+    "milestone_tokens": {
+      "5": "elite",
+      "10": "rare",
+      "15": "epic",
+      "20": "legendary",
+      "25": "legendary",
+      "30": "mythic",
+      "35": "mythic",
+      "40": "mythic"
+    },
+    "scaling": {
+      "after_floor": 30,
+      "step": 0.035,
+      "round_limit": 55,
+      "late_after": 25,
+      "late_round_limit": 70,
+      "promotion_base": 10,
+      "promotion_per_floor": 2,
+      "milestone_bonus": 20,
+      "milestone_per_floor": 1,
+      "training_bonus": 8,
+      "xp_base": 90,
+      "xp_per_floor": 5,
+      "milestone_xp": 80,
+      "early_gear_count": 1,
+      "late_gear_count": 2,
+      "gear_after_floor": 20
+    }
+  },
+  "bounty": {
+    "set_id": "hero_mark",
+    "set_name": "Hero’s Mark",
+    "tiers": {
+      "street": {
+        "label": "Pilgrim's Mark",
+        "description": "A traveling group offers the sanctuary the day's opening contest.",
+        "rank": [
+          2,
+          3
+        ],
+        "level": [
+          10,
+          22
+        ],
+        "size": 3,
+        "difficulty": "normal",
+        "multiplier": 1.06,
+        "round_limit": 50,
+        "promotion": 35,
+        "training": 45,
+        "xp": 180,
+        "gear_count": 1,
+        "token": "standard"
+      },
+      "veteran": {
+        "label": "Sanctuary's Mark",
+        "description": "An experienced covenant challenges a developed company.",
+        "rank": [
+          4,
+          5
+        ],
+        "level": [
+          35,
+          58
+        ],
+        "size": 4,
+        "difficulty": "hard",
+        "multiplier": 1.1,
+        "round_limit": 60,
+        "promotion": 75,
+        "training": 95,
+        "xp": 340,
+        "gear_count": 2,
+        "token": "elite"
+      },
+      "legendary": {
+        "label": "Divine Mark",
+        "description": "A legendary coalition presents the final daily contest.",
+        "rank": [
+          6,
+          6
+        ],
+        "level": [
+          82,
+          120
+        ],
+        "size": 5,
+        "difficulty": "expert",
+        "multiplier": 1.18,
+        "round_limit": 70,
+        "promotion": 140,
+        "training": 170,
+        "xp": 650,
+        "gear_count": 2,
+        "token": "rare"
+      }
+    },
+    "adjectives": [
+      "Bronze",
+      "Laurel",
+      "Crimson",
+      "Sea-born",
+      "Stygian",
+      "Golden",
+      "Olympian",
+      "Spear-bearing"
+    ],
+    "nouns": [
+      "Pilgrims",
+      "Champions",
+      "Oathkeepers",
+      "Hoplites",
+      "Envoys",
+      "Guardians",
+      "Heralds",
+      "Seekers"
+    ],
+    "backgrounds": [
+      "sanctuary",
+      "delphi",
+      "athens",
+      "crete",
+      "aegean",
+      "siren_cliffs",
+      "pelion",
+      "ocean_court",
+      "styx",
+      "asphodel",
+      "tartarus",
+      "othrys",
+      "etna",
+      "olympus",
+      "delos",
+      "sparta"
+    ],
+    "lead_classes": [
+      "hoplite",
+      "oracle",
+      "myrmidon",
+      "hunter",
+      "divine_champion"
+    ]
+  },
+  "expeditions": [
+    {
+      "id": "olive_harvest",
+      "name": "Olive Harvest",
+      "description": "Assist the pilgrims’ covenant at Sacred Grove of Pelion.",
+      "seconds": 900,
+      "rank": 1,
+      "level": 1,
+      "size": 1,
+      "reward": {
+        "promotion": 3,
+        "training": 5,
+        "materials": {
+          "components": 3,
+          "alloy": 0,
+          "cores": 0,
+          "rare_herbs": 2,
+          "ancient_timber": 1
+        },
+        "tokens": {}
+      },
+      "background": "pelion"
+    },
+    {
+      "id": "bronze_caravan",
+      "name": "Bronze Caravan",
+      "description": "Assist the pilgrims’ covenant at Mount Othrys.",
+      "seconds": 2700,
+      "rank": 1,
+      "level": 5,
+      "size": 2,
+      "reward": {
+        "promotion": 8,
+        "training": 12,
+        "materials": {
+          "components": 8,
+          "alloy": 1,
+          "cores": 0,
+          "silver_ore": 3,
+          "leather": 2
+        },
+        "tokens": {
+          "standard": 1
+        }
+      },
+      "background": "othrys"
+    },
+    {
+      "id": "agora_trade",
+      "name": "Agora Trade",
+      "description": "Assist the pilgrims’ covenant at Agora.",
+      "seconds": 7200,
+      "rank": 2,
+      "level": 15,
+      "size": 2,
+      "reward": {
+        "promotion": 20,
+        "training": 25,
+        "materials": {
+          "components": 16,
+          "alloy": 3,
+          "cores": 1,
+          "enchanted_cloth": 3,
+          "obsidian": 2
+        },
+        "tokens": {
+          "standard": 2
+        }
+      },
+      "background": "market"
+    },
+    {
+      "id": "sea_relics",
+      "name": "Sea Relics",
+      "description": "Assist the pilgrims’ covenant at Ocean Court.",
+      "seconds": 21600,
+      "rank": 3,
+      "level": 30,
+      "size": 3,
+      "reward": {
+        "promotion": 40,
+        "training": 50,
+        "materials": {
+          "components": 30,
+          "alloy": 6,
+          "cores": 2,
+          "elemental_essence": 5,
+          "mana_crystals": 3
+        },
+        "tokens": {
+          "elite": 1,
+          "standard": 1
+        }
+      },
+      "background": "ocean_court"
+    },
+    {
+      "id": "delphi_archives",
+      "name": "Delphi Archives",
+      "description": "Assist the pilgrims’ covenant at Oracle of Delphi.",
+      "seconds": 43200,
+      "rank": 4,
+      "level": 45,
+      "size": 3,
+      "reward": {
+        "promotion": 80,
+        "training": 95,
+        "materials": {
+          "components": 55,
+          "alloy": 12,
+          "cores": 4,
+          "mana_crystals": 5,
+          "soul_fragments": 3,
+          "precious_gems": 2
+        },
+        "tokens": {
+          "rare": 1,
+          "standard": 2
+        }
+      },
+      "background": "delphi"
+    },
+    {
+      "id": "olympus_envoys",
+      "name": "Olympus Envoys",
+      "description": "Assist the pilgrims’ covenant at Olympian Court.",
+      "seconds": 64800,
+      "rank": 4,
+      "level": 45,
+      "size": 3,
+      "reward": {
+        "promotion": 95,
+        "training": 115,
+        "materials": {
+          "components": 55,
+          "alloy": 12,
+          "cores": 4,
+          "elemental_essence": 7,
+          "enchanted_cloth": 4,
+          "precious_gems": 3
+        },
+        "tokens": {
+          "rare": 1,
+          "standard": 2
+        }
+      },
+      "background": "olympus"
+    },
+    {
+      "id": "lemnos_exchange",
+      "name": "Lemnos Exchange",
+      "description": "Assist the pilgrims’ covenant at Forge of Mount Etna.",
+      "seconds": 86400,
+      "rank": 4,
+      "level": 45,
+      "size": 3,
+      "reward": {
+        "promotion": 115,
+        "training": 140,
+        "materials": {
+          "components": 55,
+          "alloy": 12,
+          "cores": 4,
+          "mana_crystals": 8,
+          "dragon_scales": 4,
+          "obsidian": 6,
+          "ancient_timber": 5
+        },
+        "tokens": {
+          "rare": 1,
+          "elite": 1
+        }
+      },
+      "background": "etna"
+    }
+  ],
+  "challenges": {
+    "limited_name": "Laurel Trial",
+    "limited_description": "Win an exhibition with no hero above four stars.",
+    "allegiance_name": "Ancestral Covenant",
+    "allegiance_description": "Include at least two champions of the featured people.",
+    "daily": {
+      "rank": 4,
+      "level": 40,
+      "size": 3,
+      "difficulty": "hard",
+      "round_limit": 65,
+      "strong_resistance": 0.52,
+      "weak_resistance": -0.22,
+      "reward": {
+        "promotion": 85,
+        "training": 105,
+        "xp": 350,
+        "gear_count": 2,
+        "tokens": {
+          "elite": 1
+        },
+        "materials": {
+          "elemental_essence": 4,
+          "mana_crystals": 3,
+          "silver_ore": 4
+        }
+      }
+    },
+    "weekly": {
+      "limited": {
+        "rank": 3,
+        "level": 28,
+        "size": 4,
+        "difficulty": "hard",
+        "restriction": {
+          "max_rank": 4
+        }
+      },
+      "allegiance": {
+        "rank": 4,
+        "level": 42,
+        "size": 4,
+        "difficulty": "hard",
+        "restriction": {
+          "min_faction": 2
+        }
+      },
+      "round_limit": 70,
+      "reward": {
+        "promotion": 110,
+        "training": 145,
+        "xp": 550,
+        "gear_count": 2,
+        "tokens": {
+          "rare": 1
+        },
+        "materials": {
+          "soul_fragments": 5,
+          "dragon_scales": 5,
+          "precious_gems": 4
+        }
+      },
+      "rotations": {
+        "limited": [
+          {
+            "name": "The Apprentice's Trial",
+            "description": "Complete an exhibition with no adventurer above four stars.",
+            "restriction": {
+              "max_rank": 4
+            }
+          },
+          {
+            "name": "Warding Without Clergy",
+            "description": "Complete the trial without any Priest in the party.",
+            "restriction": {
+              "excluded_classes": [
+                "priest"
+              ]
+            }
+          },
+          {
+            "name": "The Lightfoot Way",
+            "description": "Complete the trial without heavy armor on any adventurer.",
+            "restriction": {
+              "excluded_gear_categories": [
+                "heavy_armor"
+              ]
+            }
+          },
+          {
+            "name": "Song of the Company",
+            "description": "Include at least one Bard in your company.",
+            "restriction": {
+              "required_classes": [
+                "enchantress"
+              ]
+            }
+          }
+        ],
+        "allegiance": [
+          {
+            "name": "The People's Accord",
+            "description": "Include at least two adventurers of the featured people.",
+            "restriction": {
+              "min_faction": 2,
+              "featured_faction": true
+            }
+          },
+          {
+            "name": "Ties of Homeland",
+            "description": "All adventurers must belong to the featured people.",
+            "restriction": {
+              "only_faction": true,
+              "featured_faction": true
+            }
+          },
+          {
+            "name": "Olympian Alliance",
+            "description": "Include at least three different peoples in your company.",
+            "restriction": {
+              "min_distinct_factions": 3
+            }
+          }
+        ]
+      }
+    }
+  },
+  "quests": {
+    "daily_groups": [
+      [
+        {
+          "id": "d_victories",
+          "name": "Olympian Rewarded victories",
+          "metric": "wins",
+          "target": 2,
+          "label": "Rewarded victories",
+          "reward": {
+            "training": 5,
+            "promotion": 0,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {
+              "rare_herbs": 1,
+              "ancient_timber": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_arena",
+          "name": "Olympian Arena victories",
+          "metric": "arena",
+          "target": 2,
+          "label": "Arena victories",
+          "reward": {
+            "training": 6,
+            "promotion": 0,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {
+              "rare_herbs": 1,
+              "ancient_timber": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_campaign",
+          "name": "Olympian Campaign victories",
+          "metric": "campaign",
+          "target": 1,
+          "label": "Campaign victories",
+          "reward": {
+            "training": 6,
+            "promotion": 2,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {
+              "rare_herbs": 1,
+              "ancient_timber": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ],
+      [
+        {
+          "id": "d_kills",
+          "name": "Olympian Enemies defeated in rewarded victories",
+          "metric": "kills",
+          "target": 4,
+          "label": "Enemies defeated in rewarded victories",
+          "reward": {
+            "training": 6,
+            "promotion": 0,
+            "tokens": {},
+            "materials": {
+              "components": 4,
+              "silver_ore": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_damage",
+          "name": "Olympian Team damage in rewarded victories",
+          "metric": "damage",
+          "target": 700,
+          "label": "Team damage in rewarded victories",
+          "reward": {
+            "training": 7,
+            "promotion": 0,
+            "tokens": {},
+            "materials": {
+              "components": 3,
+              "silver_ore": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_uses",
+          "name": "Olympian Ability activations in rewarded victories",
+          "metric": "uses",
+          "target": 10,
+          "label": "Ability activations in rewarded victories",
+          "reward": {
+            "training": 6,
+            "promotion": 0,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {
+              "silver_ore": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ],
+      [
+        {
+          "id": "d_loot",
+          "name": "Olympian Combat loot items recovered",
+          "metric": "loot",
+          "target": 2,
+          "label": "Combat loot items recovered",
+          "reward": {
+            "training": 3,
+            "promotion": 0,
+            "tokens": {},
+            "materials": {
+              "components": 5,
+              "alloy": 1,
+              "leather": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_survival",
+          "name": "Olympian Survival victories",
+          "metric": "survival",
+          "target": 1,
+          "label": "Survival victories",
+          "reward": {
+            "training": 6,
+            "promotion": 0,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {
+              "leather": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_hard",
+          "name": "Olympian Hard or Expert victories",
+          "metric": "hard",
+          "target": 1,
+          "label": "Hard or Expert victories",
+          "reward": {
+            "training": 5,
+            "promotion": 3,
+            "tokens": {},
+            "materials": {
+              "components": 4,
+              "leather": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ]
+    ],
+    "weekly_groups": [
+      [
+        {
+          "id": "w_victories",
+          "name": "Olympian Rewarded victories",
+          "metric": "wins",
+          "target": 10,
+          "label": "Rewarded victories",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "components": 5,
+              "enchanted_cloth": 3,
+              "silver_ore": 4
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_arena",
+          "name": "Olympian Arena victories",
+          "metric": "arena",
+          "target": 7,
+          "label": "Arena victories",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "components": 5,
+              "enchanted_cloth": 3,
+              "silver_ore": 4
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_campaign",
+          "name": "Olympian Campaign victories",
+          "metric": "campaign",
+          "target": 5,
+          "label": "Campaign victories",
+          "reward": {
+            "training": 18,
+            "promotion": 6,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "enchanted_cloth": 3,
+              "silver_ore": 4
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        }
+      ],
+      [
+        {
+          "id": "w_kills",
+          "name": "Olympian Enemies defeated in rewarded victories",
+          "metric": "kills",
+          "target": 20,
+          "label": "Enemies defeated in rewarded victories",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "standard": 2
+            },
+            "materials": {
+              "alloy": 3,
+              "elemental_essence": 3,
+              "obsidian": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_damage",
+          "name": "Olympian Team damage in rewarded victories",
+          "metric": "damage",
+          "target": 5000,
+          "label": "Team damage in rewarded victories",
+          "reward": {
+            "training": 20,
+            "promotion": 0,
+            "tokens": {
+              "standard": 2
+            },
+            "materials": {
+              "components": 6,
+              "elemental_essence": 3,
+              "obsidian": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_uses",
+          "name": "Olympian Ability activations in rewarded victories",
+          "metric": "uses",
+          "target": 50,
+          "label": "Ability activations in rewarded victories",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "elemental_essence": 3,
+              "obsidian": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        }
+      ],
+      [
+        {
+          "id": "w_loot",
+          "name": "Olympian Combat loot items recovered",
+          "metric": "loot",
+          "target": 10,
+          "label": "Combat loot items recovered",
+          "reward": {
+            "training": 12,
+            "promotion": 0,
+            "tokens": {},
+            "materials": {
+              "components": 10,
+              "alloy": 3,
+              "rare_herbs": 5,
+              "mana_crystals": 2
+            },
+            "gear_specs": [
+              {
+                "rank": 2,
+                "level": 1
+              }
+            ],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_survival",
+          "name": "Olympian Survival victories",
+          "metric": "survival",
+          "target": 3,
+          "label": "Survival victories",
+          "reward": {
+            "training": 15,
+            "promotion": 0,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "rare_herbs": 5,
+              "mana_crystals": 2
+            },
+            "gear_specs": [
+              {
+                "rank": 2,
+                "level": 1
+              }
+            ],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_hard",
+          "name": "Olympian Hard or Expert victories",
+          "metric": "hard",
+          "target": 3,
+          "label": "Hard or Expert victories",
+          "reward": {
+            "training": 16,
+            "promotion": 5,
+            "tokens": {},
+            "materials": {
+              "components": 8,
+              "alloy": 2,
+              "rare_herbs": 5,
+              "mana_crystals": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        }
+      ],
+      [
+        {
+          "id": "w_boss",
+          "name": "Olympian Boss victories",
+          "metric": "boss",
+          "target": 1,
+          "label": "Boss victories",
+          "reward": {
+            "training": 15,
+            "promotion": 0,
+            "tokens": {
+              "rare": 1
+            },
+            "materials": {
+              "alloy": 2,
+              "soul_fragments": 3,
+              "dragon_scales": 2,
+              "precious_gems": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_raid",
+          "name": "Olympian Raid victories",
+          "metric": "raid",
+          "target": 1,
+          "label": "Raid victories",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "rare": 1
+            },
+            "materials": {
+              "cores": 1,
+              "soul_fragments": 3,
+              "dragon_scales": 2,
+              "precious_gems": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_tower",
+          "name": "Olympian Tower first clears",
+          "metric": "tower",
+          "target": 3,
+          "label": "Tower first clears",
+          "reward": {
+            "training": 16,
+            "promotion": 0,
+            "tokens": {
+              "rare": 1
+            },
+            "materials": {
+              "alloy": 2,
+              "soul_fragments": 3,
+              "dragon_scales": 2,
+              "precious_gems": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_extra",
+          "name": "Olympian Rewarded victories",
+          "metric": "wins",
+          "target": 15,
+          "label": "Rewarded victories",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "rare": 1
+            },
+            "materials": {
+              "components": 8,
+              "soul_fragments": 3,
+              "dragon_scales": 2,
+              "precious_gems": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        }
+      ]
+    ],
+    "achievements": [
+      {
+        "id": "first_recruit",
+        "name": "First Adventurer",
+        "metric": "roster",
+        "target": 1,
+        "label": "Recruits currently owned",
+        "reward": {
+          "training": 5,
+          "promotion": 0,
+          "tokens": {
+            "standard": 1
+          },
+          "materials": {
+            "rare_herbs": 3,
+            "silver_ore": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "roster_10",
+        "name": "Growing Company",
+        "metric": "roster",
+        "target": 10,
+        "label": "Recruits currently owned",
+        "reward": {
+          "training": 10,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "rare_herbs": 3,
+            "silver_ore": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "roster_30",
+        "name": "The Sanctuary Hall",
+        "metric": "roster",
+        "target": 30,
+        "label": "Recruits currently owned",
+        "reward": {
+          "training": 15,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "rare_herbs": 3,
+            "silver_ore": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "roster_100",
+        "name": "the mythic Aegean Company",
+        "metric": "roster",
+        "target": 100,
+        "label": "Recruits currently owned",
+        "reward": {
+          "training": 40,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "rare_herbs": 3,
+            "silver_ore": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "rank_5",
+        "name": "Legendary Companions",
+        "metric": "max_rank",
+        "target": 5,
+        "label": "Highest current recruit rank",
+        "reward": {
+          "training": 12,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "rare_herbs": 3,
+            "silver_ore": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "rank_6",
+        "name": "Divineborn",
+        "metric": "max_rank",
+        "target": 6,
+        "label": "Highest current recruit rank",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "rare_herbs": 3,
+            "silver_ore": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "classes_6",
+        "name": "Many Traditions",
+        "metric": "classes",
+        "target": 6,
+        "label": "Distinct recruit classes currently owned",
+        "reward": {
+          "training": 12,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "components": 8,
+            "rare_herbs": 3,
+            "silver_ore": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "classes_12",
+        "name": "All Paths",
+        "metric": "classes",
+        "target": 20,
+        "label": "Distinct recruit classes currently owned",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "rare_herbs": 3,
+            "silver_ore": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "generated_10",
+        "name": "The Summoning Hall",
+        "metric": "generated",
+        "target": 10,
+        "label": "Successful recruit generations",
+        "reward": {
+          "training": 12,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "rare_herbs": 3,
+            "silver_ore": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "generated_50",
+        "name": "Faces of the mythic Aegean",
+        "metric": "generated",
+        "target": 50,
+        "label": "Successful recruit generations",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "rare_herbs": 3,
+            "silver_ore": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "wins_1",
+        "name": "First Accord",
+        "metric": "wins",
+        "target": 1,
+        "label": "Rewarded victories",
+        "reward": {
+          "training": 8,
+          "promotion": 0,
+          "tokens": {
+            "standard": 1
+          },
+          "materials": {
+            "rare_herbs": 3,
+            "silver_ore": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "wins_10",
+        "name": "Battle Veteran",
+        "metric": "wins",
+        "target": 10,
+        "label": "Rewarded victories",
+        "reward": {
+          "training": 16,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "rare_herbs": 3,
+            "silver_ore": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "wins_50",
+        "name": "Acclaimed Company",
+        "metric": "wins",
+        "target": 50,
+        "label": "Rewarded victories",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "alloy": 3,
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "wins_150",
+        "name": "Immortal Company",
+        "metric": "wins",
+        "target": 150,
+        "label": "Rewarded victories",
+        "reward": {
+          "training": 40,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "cores": 2,
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "arena_20",
+        "name": "Arena of Realms",
+        "metric": "arena",
+        "target": 20,
+        "label": "Arena victories",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "kills_100",
+        "name": "Unbroken Watch",
+        "metric": "kills",
+        "target": 100,
+        "label": "Enemies defeated in rewarded victories",
+        "reward": {
+          "training": 22,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "components": 12,
+            "alloy": 3,
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "damage_10000",
+        "name": "Primal Force",
+        "metric": "damage",
+        "target": 10000,
+        "label": "Team damage in rewarded victories",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "healing_5000",
+        "name": "Keeper of Life",
+        "metric": "healing",
+        "target": 5000,
+        "label": "Team healing in rewarded victories",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "campaign_5",
+        "name": "The First Lenses",
+        "metric": "campaign_clear",
+        "target": 5,
+        "label": "Unique campaign missions cleared",
+        "reward": {
+          "training": 15,
+          "promotion": 7,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "campaign_15",
+        "name": "Across the Realms",
+        "metric": "campaign_clear",
+        "target": 15,
+        "label": "Unique campaign missions cleared",
+        "reward": {
+          "training": 30,
+          "promotion": 15,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "campaign_19",
+        "name": "The Celestial Accord",
+        "metric": "campaign_clear",
+        "target": 24,
+        "label": "Unique campaign missions cleared",
+        "reward": {
+          "training": 45,
+          "promotion": 24,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "campaign_23",
+        "name": "The New Covenant",
+        "metric": "campaign_clear",
+        "target": 36,
+        "label": "Unique campaign missions cleared",
+        "reward": {
+          "training": 60,
+          "promotion": 35,
+          "tokens": {
+            "mythic": 1
+          },
+          "materials": {
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "boss_1",
+        "name": "First Dungeon",
+        "metric": "boss_clear",
+        "target": 1,
+        "label": "Boss tiers cleared",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "boss_12",
+        "name": "Master of Dungeons",
+        "metric": "boss_clear",
+        "target": 12,
+        "label": "Boss tiers cleared",
+        "reward": {
+          "training": 40,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [
+            {
+              "rank": 4,
+              "level": 20
+            }
+          ],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "raid_1",
+        "name": "The Long Passage",
+        "metric": "raid_clear",
+        "target": 1,
+        "label": "Unique raids cleared",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "alloy": 4,
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "raid_4",
+        "name": "Master of the Raids",
+        "metric": "raid_clear",
+        "target": 7,
+        "label": "Unique raids cleared",
+        "reward": {
+          "training": 45,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "cores": 2,
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "tower_5",
+        "name": "Into the Spire",
+        "metric": "tower_floor",
+        "target": 5,
+        "label": "Highest Tower floor cleared",
+        "reward": {
+          "training": 15,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "tower_20",
+        "name": "Spire Traveler",
+        "metric": "tower_floor",
+        "target": 20,
+        "label": "Highest Tower floor cleared",
+        "reward": {
+          "training": 30,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "tower_40",
+        "name": "The Eternal Summit",
+        "metric": "tower_floor",
+        "target": 40,
+        "label": "Highest Tower floor cleared",
+        "reward": {
+          "training": 50,
+          "promotion": 0,
+          "tokens": {
+            "mythic": 1
+          },
+          "materials": {
+            "cores": 3,
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "expedition_1",
+        "name": "First Expedition",
+        "metric": "expedition_claims",
+        "target": 1,
+        "label": "Expeditions completed and claimed",
+        "reward": {
+          "training": 8,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "components": 5,
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "expedition_10",
+        "name": "Seasoned Pilgrim",
+        "metric": "expedition_claims",
+        "target": 10,
+        "label": "Expeditions completed and claimed",
+        "reward": {
+          "training": 18,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "alloy": 2,
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "expedition_30",
+        "name": "The World's Paths",
+        "metric": "expedition_claims",
+        "target": 30,
+        "label": "Expeditions completed and claimed",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "cores": 1,
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "train_10",
+        "name": "First Lesson",
+        "metric": "training_total",
+        "target": 10,
+        "label": "Training attribute allocations",
+        "reward": {
+          "training": 8,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "components": 4,
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "train_100",
+        "name": "Dedicated Apprentice",
+        "metric": "training_total",
+        "target": 100,
+        "label": "Training attribute allocations",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "promote_1",
+        "name": "Rising Adventurer",
+        "metric": "promotions",
+        "target": 1,
+        "label": "Ranks gained through promotion",
+        "reward": {
+          "training": 12,
+          "promotion": 5,
+          "tokens": {
+            "standard": 1
+          },
+          "materials": {
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "level_20",
+        "name": "Awakened Path",
+        "metric": "max_level",
+        "target": 20,
+        "label": "Highest current recruit level",
+        "reward": {
+          "training": 15,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "level_50",
+        "name": "Realm Adept",
+        "metric": "max_level",
+        "target": 50,
+        "label": "Highest current recruit level",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "level_100",
+        "name": "Master of the Company",
+        "metric": "max_level",
+        "target": 100,
+        "label": "Highest current recruit level",
+        "reward": {
+          "training": 40,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "talent_5",
+        "name": "Hidden Spark",
+        "metric": "talent_max",
+        "target": 5,
+        "label": "Talent points spent on one recruit",
+        "reward": {
+          "training": 15,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "components": 8,
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "talent_15",
+        "name": "Master of Talents",
+        "metric": "talent_max",
+        "target": 15,
+        "label": "Talent points spent on one recruit",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "loot_10",
+        "name": "Relic Collector",
+        "metric": "loot",
+        "target": 10,
+        "label": "Combat loot items recovered",
+        "reward": {
+          "training": 10,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "components": 8,
+            "alloy": 2,
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Equipment"
+      },
+      {
+        "id": "loot_50",
+        "name": "Vault Curator",
+        "metric": "loot",
+        "target": 50,
+        "label": "Combat loot items recovered",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "cores": 2,
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Equipment"
+      },
+      {
+        "id": "gear_upgrade_5",
+        "name": "Forge's Favor",
+        "metric": "gear_upgrade",
+        "target": 5,
+        "label": "Highest owned gear enhancement",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "alloy": 4,
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Equipment"
+      },
+      {
+        "id": "gear_set",
+        "name": "Complete Regalia",
+        "metric": "set_pieces",
+        "target": 3,
+        "label": "Matching set pieces equipped on one recruit",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [
+            {
+              "rank": 3,
+              "level": 1
+            }
+          ],
+          "farm_marks": 3
+        },
+        "category": "Equipment"
+      }
+    ],
+    "login_rewards": [
+      {
+        "training": 5,
+        "promotion": 0,
+        "tokens": {
+          "standard": 1
+        },
+        "materials": {
+          "rare_herbs": 2
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 6,
+        "promotion": 0,
+        "tokens": {},
+        "materials": {
+          "components": 5,
+          "alloy": 1,
+          "leather": 2,
+          "ancient_timber": 2
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 8,
+        "promotion": 0,
+        "tokens": {
+          "standard": 1
+        },
+        "materials": {
+          "silver_ore": 2
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 8,
+        "promotion": 3,
+        "tokens": {
+          "elite": 1
+        },
+        "materials": {
+          "enchanted_cloth": 2
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 6,
+        "promotion": 0,
+        "tokens": {},
+        "materials": {
+          "elemental_essence": 2
+        },
+        "gear_specs": [
+          {
+            "rank": 2,
+            "level": 1
+          }
+        ]
+      },
+      {
+        "training": 10,
+        "promotion": 0,
+        "tokens": {
+          "rare": 1
+        },
+        "materials": {
+          "alloy": 2,
+          "obsidian": 2,
+          "mana_crystals": 2
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 15,
+        "promotion": 0,
+        "tokens": {
+          "epic": 1
+        },
+        "materials": {
+          "cores": 1,
+          "dragon_scales": 2,
+          "precious_gems": 2
+        },
+        "gear_specs": []
+      }
+    ],
+    "rotation_salt": "olympus-covenant"
+  },
+  "enabled_modes": [
+    "arena",
+    "roster",
+    "sandbox",
+    "training",
+    "campaign",
+    "survival",
+    "scenario",
+    "boss",
+    "raid",
+    "tower",
+    "bounty",
+    "daily_boss",
+    "weekly_challenge"
+  ],
+  "scene_conditions": {
+    "etna": {
+      "name": "Volcanic Heat",
+      "description": "Both teams begin weakened by the forge heat.",
+      "status": "weakened",
+      "duration": 1
+    },
+    "ocean_court": {
+      "name": "Sea Pressure",
+      "description": "The deep currents slow both teams.",
+      "status": "slowed",
+      "duration": 1
+    },
+    "pelion": {
+      "name": "Sacred Grove",
+      "description": "The grove grants brief regeneration.",
+      "status": "regenerating",
+      "duration": 2
+    },
+    "olympus": {
+      "name": "Divine Light",
+      "description": "Olympian radiance blesses both teams.",
+      "status": "blessed",
+      "duration": 1
+    }
+  },
+  "relationships": {
+    "labels": {
+      "Acquaintances": "Pilgrim Companions",
+      "Friends": "Oathbound Friends",
+      "Rivals": "Friendly Rivals",
+      "Teammates": "Sanctuary Companions"
+    },
+    "contexts": [
+      {
+        "id": "travel",
+        "name": "Traveling Companions"
+      },
+      {
+        "id": "old_treaty",
+        "name": "Keepers of an Old Treaty"
+      },
+      {
+        "id": "friends",
+        "name": "Friends"
+      },
+      {
+        "id": "rivals",
+        "name": "Rivals"
+      },
+      {
+        "id": "mentor",
+        "name": "Mentor and Apprentice"
+      },
+      {
+        "id": "shared_lore",
+        "name": "Shared Magical Tradition"
+      },
+      {
+        "id": "homeland",
+        "name": "Shared Homeland"
+      },
+      {
+        "id": "expedition",
+        "name": "Fellow Explorers"
+      }
+    ],
+    "bonuses": {
+      "Friends": {
+        "defense": 0.03,
+        "initiative": 0.02
+      },
+      "Rivals": {
+        "attack": 0.03
+      }
+    },
+    "training_routes": [
+      "delphi_archives",
+      "lemnos_exchange"
+    ]
+  }
+}

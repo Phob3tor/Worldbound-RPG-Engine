@@ -1,0 +1,2598 @@
+{
+  "enabled": true,
+  "max_queue": 8,
+  "stations": {
+    "blacksmith": {
+      "id": "blacksmith",
+      "name": "Blacksmith",
+      "description": "Blacksmith workshop within an ancient Greek agora or temple court.",
+      "icon_prompt": "Centered Greek bronze relief of Blacksmith workshop on grey",
+      "background_prompt": "Ancient Greek Blacksmith workshop with carved marble and bronze tools; no figures"
+    },
+    "weaver": {
+      "id": "weaver",
+      "name": "Weaver",
+      "description": "Weaver workshop within an ancient Greek agora or temple court.",
+      "icon_prompt": "Centered Greek bronze relief of Weaver workshop on grey",
+      "background_prompt": "Ancient Greek Weaver workshop with carved marble and bronze tools; no figures"
+    },
+    "woodshop": {
+      "id": "woodshop",
+      "name": "Woodworker",
+      "description": "Woodworker workshop within an ancient Greek agora or temple court.",
+      "icon_prompt": "Centered Greek bronze relief of Woodworker workshop on grey",
+      "background_prompt": "Ancient Greek Woodworker workshop with carved marble and bronze tools; no figures"
+    },
+    "oracle": {
+      "id": "oracle",
+      "name": "Alchemist",
+      "description": "Alchemist workshop within an ancient Greek agora or temple court.",
+      "icon_prompt": "Centered Greek bronze relief of Alchemist workshop on grey",
+      "background_prompt": "Ancient Greek Alchemist workshop with carved marble and bronze tools; no figures"
+    },
+    "enchanter": {
+      "id": "enchanter",
+      "name": "Enchanter",
+      "description": "Enchanter workshop within an ancient Greek agora or temple court.",
+      "icon_prompt": "Centered Greek bronze relief of Enchanter workshop on grey",
+      "background_prompt": "Ancient Greek Enchanter workshop with carved marble and bronze tools; no figures"
+    },
+    "jeweler": {
+      "id": "jeweler",
+      "name": "Jeweler",
+      "description": "Jeweler workshop within an ancient Greek agora or temple court.",
+      "icon_prompt": "Centered Greek bronze relief of Jeweler workshop on grey",
+      "background_prompt": "Ancient Greek Jeweler workshop with carved marble and bronze tools; no figures"
+    }
+  },
+  "categories": {
+    "blacksmithing": {
+      "id": "blacksmithing",
+      "name": "Blacksmithing",
+      "description": "Blacksmithing tradition of the mythical Aegean.",
+      "icon_prompt": "Centered icon for blacksmithing, fantasy material emblem"
+    },
+    "tailoring": {
+      "id": "tailoring",
+      "name": "Tailoring",
+      "description": "Tailoring tradition of the mythical Aegean.",
+      "icon_prompt": "Centered icon for tailoring, fantasy material emblem"
+    },
+    "leatherworking": {
+      "id": "leatherworking",
+      "name": "Leatherworking",
+      "description": "Leatherworking tradition of the mythical Aegean.",
+      "icon_prompt": "Centered icon for leatherworking, fantasy material emblem"
+    },
+    "woodworking": {
+      "id": "woodworking",
+      "name": "Woodworking",
+      "description": "Woodworking tradition of the mythical Aegean.",
+      "icon_prompt": "Centered icon for woodworking, fantasy material emblem"
+    },
+    "alchemy": {
+      "id": "alchemy",
+      "name": "Alchemy",
+      "description": "Alchemy tradition of the mythical Aegean.",
+      "icon_prompt": "Centered icon for alchemy, fantasy material emblem"
+    },
+    "jewelcrafting": {
+      "id": "jewelcrafting",
+      "name": "Jewelcrafting",
+      "description": "Jewelcrafting tradition of the mythical Aegean.",
+      "icon_prompt": "Centered icon for jewelcrafting, fantasy material emblem"
+    },
+    "enchanting": {
+      "id": "enchanting",
+      "name": "Enchanting",
+      "description": "Enchanting tradition of the mythical Aegean.",
+      "icon_prompt": "Centered icon for enchanting, fantasy material emblem"
+    },
+    "runecrafting": {
+      "id": "runecrafting",
+      "name": "Runecrafting",
+      "description": "Runecrafting tradition of the mythical Aegean.",
+      "icon_prompt": "Centered icon for runecrafting, fantasy material emblem"
+    }
+  },
+  "recipes": {
+    "craft_0_0": {
+      "id": "craft_0_0",
+      "name": "Initiate Blacksmithing – Sword",
+      "description": "Initiate Blacksmithing – Sword: covenant-sanctioned crafting recipe.",
+      "station": "blacksmith",
+      "category": "blacksmithing",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "components": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:steel_sword",
+          "main_hand:moon_sword",
+          "main_hand:iron_greatsword",
+          "main_hand:runed_greatsword",
+          "main_hand:iron_axe",
+          "main_hand:silver_axe",
+          "main_hand:double_axe",
+          "main_hand:war_mace",
+          "main_hand:stone_hammer",
+          "off_hand:steel_sword",
+          "off_hand:iron_axe",
+          "off_hand:war_mace"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered fantasy crafting emblem showing apprentice blacksmithing – sword, neutral gray background",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_0_1": {
+      "id": "craft_0_1",
+      "name": "Artisan Blacksmithing – Sword",
+      "description": "Artisan Blacksmithing – Sword: covenant-sanctioned crafting recipe.",
+      "station": "blacksmith",
+      "category": "blacksmithing",
+      "cost": {
+        "training": 13,
+        "promotion": 0,
+        "materials": {
+          "components": 6,
+          "silver_ore": 3
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:steel_sword",
+          "main_hand:moon_sword",
+          "main_hand:iron_greatsword",
+          "main_hand:runed_greatsword",
+          "main_hand:iron_axe",
+          "main_hand:silver_axe",
+          "main_hand:double_axe",
+          "main_hand:war_mace",
+          "main_hand:stone_hammer",
+          "off_hand:steel_sword",
+          "off_hand:iron_axe",
+          "off_hand:war_mace"
+        ],
+        "rarity_weights": {
+          "2": 5,
+          "3": 5
+        },
+        "level": 16,
+        "amount": 1
+      },
+      "duration": 12,
+      "icon_prompt": "Centered fantasy crafting emblem showing journeyman blacksmithing – sword, neutral gray background",
+      "unlocks": {
+        "min_level": 8
+      }
+    },
+    "craft_0_2": {
+      "id": "craft_0_2",
+      "name": "Adept Blacksmithing – Sword",
+      "description": "Adept Blacksmithing – Sword: covenant-sanctioned crafting recipe.",
+      "station": "blacksmith",
+      "category": "blacksmithing",
+      "cost": {
+        "training": 18,
+        "promotion": 0,
+        "materials": {
+          "components": 8,
+          "alloy": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:steel_sword",
+          "main_hand:moon_sword",
+          "main_hand:iron_greatsword",
+          "main_hand:runed_greatsword",
+          "main_hand:iron_axe",
+          "main_hand:silver_axe",
+          "main_hand:double_axe",
+          "main_hand:war_mace",
+          "main_hand:stone_hammer",
+          "off_hand:steel_sword",
+          "off_hand:iron_axe",
+          "off_hand:war_mace"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 5,
+          "5": 1
+        },
+        "level": 35,
+        "amount": 1
+      },
+      "duration": 24,
+      "icon_prompt": "Centered fantasy crafting emblem showing adept blacksmithing – sword, neutral gray background",
+      "unlocks": {
+        "min_level": 18
+      }
+    },
+    "craft_0_3": {
+      "id": "craft_0_3",
+      "name": "Divine Blacksmithing – Sword",
+      "description": "Divine Blacksmithing – Sword: covenant-sanctioned crafting recipe.",
+      "station": "blacksmith",
+      "category": "blacksmithing",
+      "cost": {
+        "training": 23,
+        "promotion": 0,
+        "materials": {
+          "components": 10,
+          "obsidian": 5
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:steel_sword",
+          "main_hand:moon_sword",
+          "main_hand:iron_greatsword",
+          "main_hand:runed_greatsword",
+          "main_hand:iron_axe",
+          "main_hand:silver_axe",
+          "main_hand:double_axe",
+          "main_hand:war_mace",
+          "main_hand:stone_hammer",
+          "off_hand:steel_sword",
+          "off_hand:iron_axe",
+          "off_hand:war_mace"
+        ],
+        "rarity_weights": {
+          "4": 4,
+          "5": 5,
+          "6": 1
+        },
+        "level": 65,
+        "amount": 1
+      },
+      "duration": 36,
+      "icon_prompt": "Centered fantasy crafting emblem showing master blacksmithing – sword, neutral gray background",
+      "unlocks": {
+        "min_level": 35
+      }
+    },
+    "craft_1_0": {
+      "id": "craft_1_0",
+      "name": "Initiate Blacksmithing – Helmet",
+      "description": "Initiate Blacksmithing – Helmet: covenant-sanctioned crafting recipe.",
+      "station": "blacksmith",
+      "category": "blacksmithing",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "components": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:wood_shield",
+          "off_hand:rune_shield",
+          "head:steel_helm",
+          "head:rune_helm",
+          "head:dragon_helm",
+          "body_armor:chain_tunic",
+          "body_armor:scale_jerkin",
+          "body_armor:plate_cuirass",
+          "body_armor:mithril_cuirass",
+          "arm_guards:bronze_bracer",
+          "arm_guards:rune_bracer",
+          "arm_guards:leather_bracer",
+          "leg_guards:iron_greaves",
+          "leg_guards:silk_leggings",
+          "leg_guards:mithril_greaves"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered fantasy crafting emblem showing apprentice blacksmithing – helmet, neutral gray background",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_1_1": {
+      "id": "craft_1_1",
+      "name": "Artisan Blacksmithing – Helmet",
+      "description": "Artisan Blacksmithing – Helmet: covenant-sanctioned crafting recipe.",
+      "station": "blacksmith",
+      "category": "blacksmithing",
+      "cost": {
+        "training": 13,
+        "promotion": 0,
+        "materials": {
+          "components": 6,
+          "leather": 3
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:wood_shield",
+          "off_hand:rune_shield",
+          "head:steel_helm",
+          "head:rune_helm",
+          "head:dragon_helm",
+          "body_armor:chain_tunic",
+          "body_armor:scale_jerkin",
+          "body_armor:plate_cuirass",
+          "body_armor:mithril_cuirass",
+          "arm_guards:bronze_bracer",
+          "arm_guards:rune_bracer",
+          "arm_guards:leather_bracer",
+          "leg_guards:iron_greaves",
+          "leg_guards:silk_leggings",
+          "leg_guards:mithril_greaves"
+        ],
+        "rarity_weights": {
+          "2": 5,
+          "3": 5
+        },
+        "level": 16,
+        "amount": 1
+      },
+      "duration": 12,
+      "icon_prompt": "Centered fantasy crafting emblem showing journeyman blacksmithing – helmet, neutral gray background",
+      "unlocks": {
+        "min_level": 8
+      }
+    },
+    "craft_1_2": {
+      "id": "craft_1_2",
+      "name": "Adept Blacksmithing – Helmet",
+      "description": "Adept Blacksmithing – Helmet: covenant-sanctioned crafting recipe.",
+      "station": "blacksmith",
+      "category": "blacksmithing",
+      "cost": {
+        "training": 18,
+        "promotion": 0,
+        "materials": {
+          "components": 8,
+          "alloy": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:wood_shield",
+          "off_hand:rune_shield",
+          "head:steel_helm",
+          "head:rune_helm",
+          "head:dragon_helm",
+          "body_armor:chain_tunic",
+          "body_armor:scale_jerkin",
+          "body_armor:plate_cuirass",
+          "body_armor:mithril_cuirass",
+          "arm_guards:bronze_bracer",
+          "arm_guards:rune_bracer",
+          "arm_guards:leather_bracer",
+          "leg_guards:iron_greaves",
+          "leg_guards:silk_leggings",
+          "leg_guards:mithril_greaves"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 5,
+          "5": 1
+        },
+        "level": 35,
+        "amount": 1
+      },
+      "duration": 24,
+      "icon_prompt": "Centered fantasy crafting emblem showing adept blacksmithing – helmet, neutral gray background",
+      "unlocks": {
+        "min_level": 18
+      }
+    },
+    "craft_1_3": {
+      "id": "craft_1_3",
+      "name": "Divine Blacksmithing – Helmet",
+      "description": "Divine Blacksmithing – Helmet: covenant-sanctioned crafting recipe.",
+      "station": "blacksmith",
+      "category": "blacksmithing",
+      "cost": {
+        "training": 23,
+        "promotion": 0,
+        "materials": {
+          "components": 10,
+          "dragon_scales": 5
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:wood_shield",
+          "off_hand:rune_shield",
+          "head:steel_helm",
+          "head:rune_helm",
+          "head:dragon_helm",
+          "body_armor:chain_tunic",
+          "body_armor:scale_jerkin",
+          "body_armor:plate_cuirass",
+          "body_armor:mithril_cuirass",
+          "arm_guards:bronze_bracer",
+          "arm_guards:rune_bracer",
+          "arm_guards:leather_bracer",
+          "leg_guards:iron_greaves",
+          "leg_guards:silk_leggings",
+          "leg_guards:mithril_greaves"
+        ],
+        "rarity_weights": {
+          "4": 4,
+          "5": 5,
+          "6": 1
+        },
+        "level": 65,
+        "amount": 1
+      },
+      "duration": 36,
+      "icon_prompt": "Centered fantasy crafting emblem showing master blacksmithing – helmet, neutral gray background",
+      "unlocks": {
+        "min_level": 35
+      }
+    },
+    "craft_2_0": {
+      "id": "craft_2_0",
+      "name": "Initiate Tailoring – Robe",
+      "description": "Initiate Tailoring – Robe: covenant-sanctioned crafting recipe.",
+      "station": "weaver",
+      "category": "tailoring",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "enchanted_cloth": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "head:shadow_hood",
+          "head:silk_hood",
+          "head:forest_hood",
+          "body_armor:arcane_robe",
+          "body_armor:grove_robe",
+          "body_armor:ember_robe",
+          "gloves:leather_gloves",
+          "gloves:woven_gloves",
+          "gloves:scale_gloves",
+          "cloak:wayfarer_cloak",
+          "cloak:shadow_cloak",
+          "cloak:woodland_cloak",
+          "cloak:star_cloak"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered fantasy crafting emblem showing apprentice tailoring – robe, neutral gray background",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_2_1": {
+      "id": "craft_2_1",
+      "name": "Artisan Tailoring – Robe",
+      "description": "Artisan Tailoring – Robe: covenant-sanctioned crafting recipe.",
+      "station": "weaver",
+      "category": "tailoring",
+      "cost": {
+        "training": 13,
+        "promotion": 0,
+        "materials": {
+          "enchanted_cloth": 6,
+          "rare_herbs": 3
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "head:shadow_hood",
+          "head:silk_hood",
+          "head:forest_hood",
+          "body_armor:arcane_robe",
+          "body_armor:grove_robe",
+          "body_armor:ember_robe",
+          "gloves:leather_gloves",
+          "gloves:woven_gloves",
+          "gloves:scale_gloves",
+          "cloak:wayfarer_cloak",
+          "cloak:shadow_cloak",
+          "cloak:woodland_cloak",
+          "cloak:star_cloak"
+        ],
+        "rarity_weights": {
+          "2": 5,
+          "3": 5
+        },
+        "level": 16,
+        "amount": 1
+      },
+      "duration": 12,
+      "icon_prompt": "Centered fantasy crafting emblem showing journeyman tailoring – robe, neutral gray background",
+      "unlocks": {
+        "min_level": 8
+      }
+    },
+    "craft_2_2": {
+      "id": "craft_2_2",
+      "name": "Adept Tailoring – Robe",
+      "description": "Adept Tailoring – Robe: covenant-sanctioned crafting recipe.",
+      "station": "weaver",
+      "category": "tailoring",
+      "cost": {
+        "training": 18,
+        "promotion": 0,
+        "materials": {
+          "enchanted_cloth": 8,
+          "cores": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "head:shadow_hood",
+          "head:silk_hood",
+          "head:forest_hood",
+          "body_armor:arcane_robe",
+          "body_armor:grove_robe",
+          "body_armor:ember_robe",
+          "gloves:leather_gloves",
+          "gloves:woven_gloves",
+          "gloves:scale_gloves",
+          "cloak:wayfarer_cloak",
+          "cloak:shadow_cloak",
+          "cloak:woodland_cloak",
+          "cloak:star_cloak"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 5,
+          "5": 1
+        },
+        "level": 35,
+        "amount": 1
+      },
+      "duration": 24,
+      "icon_prompt": "Centered fantasy crafting emblem showing adept tailoring – robe, neutral gray background",
+      "unlocks": {
+        "min_level": 18
+      }
+    },
+    "craft_2_3": {
+      "id": "craft_2_3",
+      "name": "Divine Tailoring – Robe",
+      "description": "Divine Tailoring – Robe: covenant-sanctioned crafting recipe.",
+      "station": "weaver",
+      "category": "tailoring",
+      "cost": {
+        "training": 23,
+        "promotion": 0,
+        "materials": {
+          "enchanted_cloth": 10,
+          "mana_crystals": 5
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "head:shadow_hood",
+          "head:silk_hood",
+          "head:forest_hood",
+          "body_armor:arcane_robe",
+          "body_armor:grove_robe",
+          "body_armor:ember_robe",
+          "gloves:leather_gloves",
+          "gloves:woven_gloves",
+          "gloves:scale_gloves",
+          "cloak:wayfarer_cloak",
+          "cloak:shadow_cloak",
+          "cloak:woodland_cloak",
+          "cloak:star_cloak"
+        ],
+        "rarity_weights": {
+          "4": 4,
+          "5": 5,
+          "6": 1
+        },
+        "level": 65,
+        "amount": 1
+      },
+      "duration": 36,
+      "icon_prompt": "Centered fantasy crafting emblem showing master tailoring – robe, neutral gray background",
+      "unlocks": {
+        "min_level": 35
+      }
+    },
+    "craft_3_0": {
+      "id": "craft_3_0",
+      "name": "Initiate Leatherworking – Light Armor",
+      "description": "Initiate Leatherworking – Light Armor: covenant-sanctioned crafting recipe.",
+      "station": "weaver",
+      "category": "leatherworking",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "leather": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "body_armor:leather_jerkin",
+          "body_armor:silk_vest",
+          "arm_guards:bronze_bracer",
+          "arm_guards:rune_bracer",
+          "arm_guards:leather_bracer",
+          "gloves:leather_gloves",
+          "gloves:woven_gloves",
+          "gloves:scale_gloves",
+          "footwear:travel_boots",
+          "footwear:rune_boots",
+          "footwear:forest_boots"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered fantasy crafting emblem showing apprentice leatherworking – light armor, neutral gray background",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_3_1": {
+      "id": "craft_3_1",
+      "name": "Artisan Leatherworking – Light Armor",
+      "description": "Artisan Leatherworking – Light Armor: covenant-sanctioned crafting recipe.",
+      "station": "weaver",
+      "category": "leatherworking",
+      "cost": {
+        "training": 13,
+        "promotion": 0,
+        "materials": {
+          "leather": 6,
+          "components": 3
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "body_armor:leather_jerkin",
+          "body_armor:silk_vest",
+          "arm_guards:bronze_bracer",
+          "arm_guards:rune_bracer",
+          "arm_guards:leather_bracer",
+          "gloves:leather_gloves",
+          "gloves:woven_gloves",
+          "gloves:scale_gloves",
+          "footwear:travel_boots",
+          "footwear:rune_boots",
+          "footwear:forest_boots"
+        ],
+        "rarity_weights": {
+          "2": 5,
+          "3": 5
+        },
+        "level": 16,
+        "amount": 1
+      },
+      "duration": 12,
+      "icon_prompt": "Centered fantasy crafting emblem showing journeyman leatherworking – light armor, neutral gray background",
+      "unlocks": {
+        "min_level": 8
+      }
+    },
+    "craft_3_2": {
+      "id": "craft_3_2",
+      "name": "Adept Leatherworking – Light Armor",
+      "description": "Adept Leatherworking – Light Armor: covenant-sanctioned crafting recipe.",
+      "station": "weaver",
+      "category": "leatherworking",
+      "cost": {
+        "training": 18,
+        "promotion": 0,
+        "materials": {
+          "leather": 8,
+          "silver_ore": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "body_armor:leather_jerkin",
+          "body_armor:silk_vest",
+          "arm_guards:bronze_bracer",
+          "arm_guards:rune_bracer",
+          "arm_guards:leather_bracer",
+          "gloves:leather_gloves",
+          "gloves:woven_gloves",
+          "gloves:scale_gloves",
+          "footwear:travel_boots",
+          "footwear:rune_boots",
+          "footwear:forest_boots"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 5,
+          "5": 1
+        },
+        "level": 35,
+        "amount": 1
+      },
+      "duration": 24,
+      "icon_prompt": "Centered fantasy crafting emblem showing adept leatherworking – light armor, neutral gray background",
+      "unlocks": {
+        "min_level": 18
+      }
+    },
+    "craft_3_3": {
+      "id": "craft_3_3",
+      "name": "Divine Leatherworking – Light Armor",
+      "description": "Divine Leatherworking – Light Armor: covenant-sanctioned crafting recipe.",
+      "station": "weaver",
+      "category": "leatherworking",
+      "cost": {
+        "training": 23,
+        "promotion": 0,
+        "materials": {
+          "leather": 10,
+          "dragon_scales": 5
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "body_armor:leather_jerkin",
+          "body_armor:silk_vest",
+          "arm_guards:bronze_bracer",
+          "arm_guards:rune_bracer",
+          "arm_guards:leather_bracer",
+          "gloves:leather_gloves",
+          "gloves:woven_gloves",
+          "gloves:scale_gloves",
+          "footwear:travel_boots",
+          "footwear:rune_boots",
+          "footwear:forest_boots"
+        ],
+        "rarity_weights": {
+          "4": 4,
+          "5": 5,
+          "6": 1
+        },
+        "level": 65,
+        "amount": 1
+      },
+      "duration": 36,
+      "icon_prompt": "Centered fantasy crafting emblem showing master leatherworking – light armor, neutral gray background",
+      "unlocks": {
+        "min_level": 35
+      }
+    },
+    "craft_4_0": {
+      "id": "craft_4_0",
+      "name": "Initiate Woodworking – Bow",
+      "description": "Initiate Woodworking – Bow: covenant-sanctioned crafting recipe.",
+      "station": "woodshop",
+      "category": "woodworking",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "ancient_timber": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:guard_spear",
+          "main_hand:thorn_halberd",
+          "main_hand:woodland_bow",
+          "main_hand:moon_bow",
+          "main_hand:oak_crossbow",
+          "main_hand:crystal_staff",
+          "main_hand:root_staff",
+          "main_hand:silver_wand",
+          "main_hand:ember_wand",
+          "off_hand:silver_wand",
+          "main_hand:abyss_trident"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered fantasy crafting emblem showing apprentice woodworking – bow, neutral gray background",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_4_1": {
+      "id": "craft_4_1",
+      "name": "Artisan Woodworking – Bow",
+      "description": "Artisan Woodworking – Bow: covenant-sanctioned crafting recipe.",
+      "station": "woodshop",
+      "category": "woodworking",
+      "cost": {
+        "training": 13,
+        "promotion": 0,
+        "materials": {
+          "ancient_timber": 6,
+          "leather": 3
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:guard_spear",
+          "main_hand:thorn_halberd",
+          "main_hand:woodland_bow",
+          "main_hand:moon_bow",
+          "main_hand:oak_crossbow",
+          "main_hand:crystal_staff",
+          "main_hand:root_staff",
+          "main_hand:silver_wand",
+          "main_hand:ember_wand",
+          "off_hand:silver_wand",
+          "main_hand:abyss_trident"
+        ],
+        "rarity_weights": {
+          "2": 5,
+          "3": 5
+        },
+        "level": 16,
+        "amount": 1
+      },
+      "duration": 12,
+      "icon_prompt": "Centered fantasy crafting emblem showing journeyman woodworking – bow, neutral gray background",
+      "unlocks": {
+        "min_level": 8
+      }
+    },
+    "craft_4_2": {
+      "id": "craft_4_2",
+      "name": "Adept Woodworking – Bow",
+      "description": "Adept Woodworking – Bow: covenant-sanctioned crafting recipe.",
+      "station": "woodshop",
+      "category": "woodworking",
+      "cost": {
+        "training": 18,
+        "promotion": 0,
+        "materials": {
+          "ancient_timber": 8,
+          "silver_ore": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:guard_spear",
+          "main_hand:thorn_halberd",
+          "main_hand:woodland_bow",
+          "main_hand:moon_bow",
+          "main_hand:oak_crossbow",
+          "main_hand:crystal_staff",
+          "main_hand:root_staff",
+          "main_hand:silver_wand",
+          "main_hand:ember_wand",
+          "off_hand:silver_wand",
+          "main_hand:abyss_trident"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 5,
+          "5": 1
+        },
+        "level": 35,
+        "amount": 1
+      },
+      "duration": 24,
+      "icon_prompt": "Centered fantasy crafting emblem showing adept woodworking – bow, neutral gray background",
+      "unlocks": {
+        "min_level": 18
+      }
+    },
+    "craft_4_3": {
+      "id": "craft_4_3",
+      "name": "Divine Woodworking – Bow",
+      "description": "Divine Woodworking – Bow: covenant-sanctioned crafting recipe.",
+      "station": "woodshop",
+      "category": "woodworking",
+      "cost": {
+        "training": 23,
+        "promotion": 0,
+        "materials": {
+          "ancient_timber": 10,
+          "alloy": 5
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:guard_spear",
+          "main_hand:thorn_halberd",
+          "main_hand:woodland_bow",
+          "main_hand:moon_bow",
+          "main_hand:oak_crossbow",
+          "main_hand:crystal_staff",
+          "main_hand:root_staff",
+          "main_hand:silver_wand",
+          "main_hand:ember_wand",
+          "off_hand:silver_wand",
+          "main_hand:abyss_trident"
+        ],
+        "rarity_weights": {
+          "4": 4,
+          "5": 5,
+          "6": 1
+        },
+        "level": 65,
+        "amount": 1
+      },
+      "duration": 36,
+      "icon_prompt": "Centered fantasy crafting emblem showing master woodworking – bow, neutral gray background",
+      "unlocks": {
+        "min_level": 35
+      }
+    },
+    "craft_5_0": {
+      "id": "craft_5_0",
+      "name": "Initiate Jewelcrafting – Ring",
+      "description": "Initiate Jewelcrafting – Ring: covenant-sanctioned crafting recipe.",
+      "station": "jeweler",
+      "category": "jewelcrafting",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "precious_gems": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:crystal_focus",
+          "off_hand:amber_focus",
+          "off_hand:ancient_relic",
+          "ring_left:silver_ring",
+          "ring_left:ruby_ring",
+          "ring_left:moonstone_ring",
+          "ring_right:silver_ring",
+          "ring_right:emerald_ring",
+          "ring_right:obsidian_ring",
+          "amulet:laurel_pendant",
+          "amulet:moon_talisman",
+          "amulet:sun_medallion",
+          "amulet:crystal_relic"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered fantasy crafting emblem showing apprentice jewelcrafting – ring, neutral gray background",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_5_1": {
+      "id": "craft_5_1",
+      "name": "Artisan Jewelcrafting – Ring",
+      "description": "Artisan Jewelcrafting – Ring: covenant-sanctioned crafting recipe.",
+      "station": "jeweler",
+      "category": "jewelcrafting",
+      "cost": {
+        "training": 13,
+        "promotion": 0,
+        "materials": {
+          "precious_gems": 6,
+          "silver_ore": 3
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:crystal_focus",
+          "off_hand:amber_focus",
+          "off_hand:ancient_relic",
+          "ring_left:silver_ring",
+          "ring_left:ruby_ring",
+          "ring_left:moonstone_ring",
+          "ring_right:silver_ring",
+          "ring_right:emerald_ring",
+          "ring_right:obsidian_ring",
+          "amulet:laurel_pendant",
+          "amulet:moon_talisman",
+          "amulet:sun_medallion",
+          "amulet:crystal_relic"
+        ],
+        "rarity_weights": {
+          "2": 5,
+          "3": 5
+        },
+        "level": 16,
+        "amount": 1
+      },
+      "duration": 12,
+      "icon_prompt": "Centered fantasy crafting emblem showing journeyman jewelcrafting – ring, neutral gray background",
+      "unlocks": {
+        "min_level": 8
+      }
+    },
+    "craft_5_2": {
+      "id": "craft_5_2",
+      "name": "Adept Jewelcrafting – Ring",
+      "description": "Adept Jewelcrafting – Ring: covenant-sanctioned crafting recipe.",
+      "station": "jeweler",
+      "category": "jewelcrafting",
+      "cost": {
+        "training": 18,
+        "promotion": 0,
+        "materials": {
+          "precious_gems": 8,
+          "cores": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:crystal_focus",
+          "off_hand:amber_focus",
+          "off_hand:ancient_relic",
+          "ring_left:silver_ring",
+          "ring_left:ruby_ring",
+          "ring_left:moonstone_ring",
+          "ring_right:silver_ring",
+          "ring_right:emerald_ring",
+          "ring_right:obsidian_ring",
+          "amulet:laurel_pendant",
+          "amulet:moon_talisman",
+          "amulet:sun_medallion",
+          "amulet:crystal_relic"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 5,
+          "5": 1
+        },
+        "level": 35,
+        "amount": 1
+      },
+      "duration": 24,
+      "icon_prompt": "Centered fantasy crafting emblem showing adept jewelcrafting – ring, neutral gray background",
+      "unlocks": {
+        "min_level": 18
+      }
+    },
+    "craft_5_3": {
+      "id": "craft_5_3",
+      "name": "Divine Jewelcrafting – Ring",
+      "description": "Divine Jewelcrafting – Ring: covenant-sanctioned crafting recipe.",
+      "station": "jeweler",
+      "category": "jewelcrafting",
+      "cost": {
+        "training": 23,
+        "promotion": 0,
+        "materials": {
+          "precious_gems": 10,
+          "mana_crystals": 5
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:crystal_focus",
+          "off_hand:amber_focus",
+          "off_hand:ancient_relic",
+          "ring_left:silver_ring",
+          "ring_left:ruby_ring",
+          "ring_left:moonstone_ring",
+          "ring_right:silver_ring",
+          "ring_right:emerald_ring",
+          "ring_right:obsidian_ring",
+          "amulet:laurel_pendant",
+          "amulet:moon_talisman",
+          "amulet:sun_medallion",
+          "amulet:crystal_relic"
+        ],
+        "rarity_weights": {
+          "4": 4,
+          "5": 5,
+          "6": 1
+        },
+        "level": 65,
+        "amount": 1
+      },
+      "duration": 36,
+      "icon_prompt": "Centered fantasy crafting emblem showing master jewelcrafting – ring, neutral gray background",
+      "unlocks": {
+        "min_level": 35
+      }
+    },
+    "craft_6_0": {
+      "id": "craft_6_0",
+      "name": "Initiate Runecrafting – Grimoire",
+      "description": "Initiate Runecrafting – Grimoire: covenant-sanctioned crafting recipe.",
+      "station": "enchanter",
+      "category": "runecrafting",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "ancient_timber": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:crystal_focus",
+          "off_hand:amber_focus",
+          "off_hand:wild_totem",
+          "off_hand:arcane_grimoire",
+          "off_hand:ancient_relic",
+          "amulet:grove_totem",
+          "amulet:crystal_relic"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered fantasy crafting emblem showing apprentice runecrafting – grimoire, neutral gray background",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_6_1": {
+      "id": "craft_6_1",
+      "name": "Artisan Runecrafting – Grimoire",
+      "description": "Artisan Runecrafting – Grimoire: covenant-sanctioned crafting recipe.",
+      "station": "enchanter",
+      "category": "runecrafting",
+      "cost": {
+        "training": 13,
+        "promotion": 0,
+        "materials": {
+          "ancient_timber": 6,
+          "cores": 3
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:crystal_focus",
+          "off_hand:amber_focus",
+          "off_hand:wild_totem",
+          "off_hand:arcane_grimoire",
+          "off_hand:ancient_relic",
+          "amulet:grove_totem",
+          "amulet:crystal_relic"
+        ],
+        "rarity_weights": {
+          "2": 5,
+          "3": 5
+        },
+        "level": 16,
+        "amount": 1
+      },
+      "duration": 12,
+      "icon_prompt": "Centered fantasy crafting emblem showing journeyman runecrafting – grimoire, neutral gray background",
+      "unlocks": {
+        "min_level": 8
+      }
+    },
+    "craft_6_2": {
+      "id": "craft_6_2",
+      "name": "Adept Runecrafting – Grimoire",
+      "description": "Adept Runecrafting – Grimoire: covenant-sanctioned crafting recipe.",
+      "station": "enchanter",
+      "category": "runecrafting",
+      "cost": {
+        "training": 18,
+        "promotion": 0,
+        "materials": {
+          "ancient_timber": 8,
+          "mana_crystals": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:crystal_focus",
+          "off_hand:amber_focus",
+          "off_hand:wild_totem",
+          "off_hand:arcane_grimoire",
+          "off_hand:ancient_relic",
+          "amulet:grove_totem",
+          "amulet:crystal_relic"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 5,
+          "5": 1
+        },
+        "level": 35,
+        "amount": 1
+      },
+      "duration": 24,
+      "icon_prompt": "Centered fantasy crafting emblem showing adept runecrafting – grimoire, neutral gray background",
+      "unlocks": {
+        "min_level": 18
+      }
+    },
+    "craft_6_3": {
+      "id": "craft_6_3",
+      "name": "Divine Runecrafting – Grimoire",
+      "description": "Divine Runecrafting – Grimoire: covenant-sanctioned crafting recipe.",
+      "station": "enchanter",
+      "category": "runecrafting",
+      "cost": {
+        "training": 23,
+        "promotion": 0,
+        "materials": {
+          "ancient_timber": 10,
+          "elemental_essence": 5
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:crystal_focus",
+          "off_hand:amber_focus",
+          "off_hand:wild_totem",
+          "off_hand:arcane_grimoire",
+          "off_hand:ancient_relic",
+          "amulet:grove_totem",
+          "amulet:crystal_relic"
+        ],
+        "rarity_weights": {
+          "4": 4,
+          "5": 5,
+          "6": 1
+        },
+        "level": 65,
+        "amount": 1
+      },
+      "duration": 36,
+      "icon_prompt": "Centered fantasy crafting emblem showing master runecrafting – grimoire, neutral gray background",
+      "unlocks": {
+        "min_level": 35
+      }
+    },
+    "forge_steel_sword": {
+      "id": "forge_steel_sword",
+      "name": "Forge Steel Sword",
+      "description": "Forge Steel Sword: covenant-sanctioned crafting recipe.",
+      "station": "blacksmith",
+      "category": "blacksmithing",
+      "cost": {
+        "training": 10,
+        "promotion": 0,
+        "materials": {
+          "components": 7,
+          "leather": 2
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:steel_sword"
+        ],
+        "rarity_weights": {
+          "1": 1
+        },
+        "level": 5,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered fantasy crafting emblem showing forge steel sword, neutral gray background"
+    },
+    "weave_apprentice_cloak": {
+      "id": "weave_apprentice_cloak",
+      "name": "Weave Initiate Cloak",
+      "description": "Weave Initiate Cloak: covenant-sanctioned crafting recipe.",
+      "station": "weaver",
+      "category": "tailoring",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "enchanted_cloth": 5
+        }
+      },
+      "result": {
+        "kind": "catalog",
+        "item_id": "catalog_cloak_wayfarer_cloak",
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered fantasy crafting emblem showing weave apprentice cloak, neutral gray background"
+    },
+    "craft_ruby_shard": {
+      "id": "craft_ruby_shard",
+      "name": "Craft Ruby Shard",
+      "description": "Craft Ruby Shard: covenant-sanctioned crafting recipe.",
+      "station": "jeweler",
+      "category": "jewelcrafting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "precious_gems": 2,
+          "silver_ore": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "ruby_shard",
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered fantasy crafting emblem showing craft ruby shard, neutral gray background"
+    },
+    "craft_sapphire_shard": {
+      "id": "craft_sapphire_shard",
+      "name": "Craft Sapphire Shard",
+      "description": "Craft Sapphire Shard: covenant-sanctioned crafting recipe.",
+      "station": "jeweler",
+      "category": "jewelcrafting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "precious_gems": 2,
+          "silver_ore": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "sapphire_shard",
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered fantasy crafting emblem showing craft sapphire shard, neutral gray background"
+    },
+    "craft_emerald_shard": {
+      "id": "craft_emerald_shard",
+      "name": "Craft Emerald Shard",
+      "description": "Craft Emerald Shard: covenant-sanctioned crafting recipe.",
+      "station": "jeweler",
+      "category": "jewelcrafting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "precious_gems": 2,
+          "silver_ore": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "emerald_shard",
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered fantasy crafting emblem showing craft emerald shard, neutral gray background"
+    },
+    "craft_garnet_shard": {
+      "id": "craft_garnet_shard",
+      "name": "Craft Garnet Shard",
+      "description": "Craft Garnet Shard: covenant-sanctioned crafting recipe.",
+      "station": "jeweler",
+      "category": "jewelcrafting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "precious_gems": 2,
+          "silver_ore": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "garnet_shard",
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered fantasy crafting emblem showing craft garnet shard, neutral gray background"
+    },
+    "craft_moonstone_gem": {
+      "id": "craft_moonstone_gem",
+      "name": "Craft Moonstone Gem",
+      "description": "Craft Moonstone Gem: covenant-sanctioned crafting recipe.",
+      "station": "jeweler",
+      "category": "jewelcrafting",
+      "cost": {
+        "training": 9,
+        "promotion": 0,
+        "materials": {
+          "precious_gems": 2,
+          "silver_ore": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "moonstone_gem",
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered fantasy crafting emblem showing craft moonstone gem, neutral gray background"
+    },
+    "craft_ward_rune": {
+      "id": "craft_ward_rune",
+      "name": "Craft Ward Rune",
+      "description": "Craft Ward Rune: covenant-sanctioned crafting recipe.",
+      "station": "enchanter",
+      "category": "runecrafting",
+      "cost": {
+        "training": 9,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "alloy": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "ward_rune",
+        "amount": 1
+      },
+      "duration": 8,
+      "icon_prompt": "Centered fantasy crafting emblem showing craft ward rune, neutral gray background"
+    },
+    "craft_focus_rune": {
+      "id": "craft_focus_rune",
+      "name": "Craft Focus Rune",
+      "description": "Craft Focus Rune: covenant-sanctioned crafting recipe.",
+      "station": "enchanter",
+      "category": "runecrafting",
+      "cost": {
+        "training": 9,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "alloy": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "focus_rune",
+        "amount": 1
+      },
+      "duration": 8,
+      "icon_prompt": "Centered fantasy crafting emblem showing craft focus rune, neutral gray background"
+    },
+    "craft_swift_rune": {
+      "id": "craft_swift_rune",
+      "name": "Craft Swift Rune",
+      "description": "Craft Swift Rune: covenant-sanctioned crafting recipe.",
+      "station": "enchanter",
+      "category": "runecrafting",
+      "cost": {
+        "training": 9,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "alloy": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "swift_rune",
+        "amount": 1
+      },
+      "duration": 8,
+      "icon_prompt": "Centered fantasy crafting emblem showing craft swift rune, neutral gray background"
+    },
+    "craft_resolute_rune": {
+      "id": "craft_resolute_rune",
+      "name": "Craft Resolute Rune",
+      "description": "Craft Resolute Rune: covenant-sanctioned crafting recipe.",
+      "station": "enchanter",
+      "category": "runecrafting",
+      "cost": {
+        "training": 12,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "alloy": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "resolute_rune",
+        "amount": 1
+      },
+      "duration": 8,
+      "icon_prompt": "Centered fantasy crafting emblem showing craft resolute rune, neutral gray background"
+    },
+    "craft_mana_rune": {
+      "id": "craft_mana_rune",
+      "name": "Craft Mana Rune",
+      "description": "Craft Mana Rune: covenant-sanctioned crafting recipe.",
+      "station": "enchanter",
+      "category": "runecrafting",
+      "cost": {
+        "training": 12,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "alloy": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "mana_rune",
+        "amount": 1
+      },
+      "duration": 8,
+      "icon_prompt": "Centered fantasy crafting emblem showing craft mana rune, neutral gray background"
+    },
+    "craft_vital_essence": {
+      "id": "craft_vital_essence",
+      "name": "Craft Vital Essence",
+      "description": "Craft Vital Essence: covenant-sanctioned crafting recipe.",
+      "station": "oracle",
+      "category": "alchemy",
+      "cost": {
+        "training": 12,
+        "promotion": 0,
+        "materials": {
+          "elemental_essence": 2,
+          "rare_herbs": 2
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "vital_essence",
+        "amount": 1
+      },
+      "duration": 16,
+      "icon_prompt": "Centered fantasy crafting emblem showing craft vital essence, neutral gray background"
+    },
+    "craft_ember_essence": {
+      "id": "craft_ember_essence",
+      "name": "Craft Ember Essence",
+      "description": "Craft Ember Essence: covenant-sanctioned crafting recipe.",
+      "station": "oracle",
+      "category": "alchemy",
+      "cost": {
+        "training": 12,
+        "promotion": 0,
+        "materials": {
+          "elemental_essence": 2,
+          "rare_herbs": 2
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "ember_essence",
+        "amount": 1
+      },
+      "duration": 16,
+      "icon_prompt": "Centered fantasy crafting emblem showing craft ember essence, neutral gray background"
+    },
+    "craft_frost_essence": {
+      "id": "craft_frost_essence",
+      "name": "Craft Frost Essence",
+      "description": "Craft Frost Essence: covenant-sanctioned crafting recipe.",
+      "station": "oracle",
+      "category": "alchemy",
+      "cost": {
+        "training": 15,
+        "promotion": 0,
+        "materials": {
+          "elemental_essence": 2,
+          "rare_herbs": 2
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "frost_essence",
+        "amount": 1
+      },
+      "duration": 16,
+      "icon_prompt": "Centered fantasy crafting emblem showing craft frost essence, neutral gray background"
+    },
+    "craft_arcane_essence": {
+      "id": "craft_arcane_essence",
+      "name": "Craft Arcane Essence",
+      "description": "Craft Arcane Essence: covenant-sanctioned crafting recipe.",
+      "station": "oracle",
+      "category": "alchemy",
+      "cost": {
+        "training": 15,
+        "promotion": 0,
+        "materials": {
+          "elemental_essence": 2,
+          "rare_herbs": 2
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "arcane_essence",
+        "amount": 1
+      },
+      "duration": 16,
+      "icon_prompt": "Centered fantasy crafting emblem showing craft arcane essence, neutral gray background"
+    },
+    "inscribe_flame_inscription": {
+      "id": "inscribe_flame_inscription",
+      "name": "Flame Inscription",
+      "description": "Flame Inscription: covenant-sanctioned crafting recipe.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "mana_crystals": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "flame_inscription",
+        "amount": 1
+      },
+      "duration": 4,
+      "icon_prompt": "Centered fantasy crafting emblem showing flame inscription, neutral gray background"
+    },
+    "inscribe_frost_inscription": {
+      "id": "inscribe_frost_inscription",
+      "name": "Frost Inscription",
+      "description": "Frost Inscription: covenant-sanctioned crafting recipe.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "mana_crystals": 1,
+          "elemental_essence": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "frost_inscription",
+        "amount": 1
+      },
+      "duration": 5,
+      "icon_prompt": "Centered fantasy crafting emblem showing frost inscription, neutral gray background"
+    },
+    "inscribe_precision_inscription": {
+      "id": "inscribe_precision_inscription",
+      "name": "Precision Inscription",
+      "description": "Precision Inscription: covenant-sanctioned crafting recipe.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "mana_crystals": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "precision_inscription",
+        "amount": 1
+      },
+      "duration": 6,
+      "icon_prompt": "Centered fantasy crafting emblem showing precision inscription, neutral gray background"
+    },
+    "inscribe_blood_inscription": {
+      "id": "inscribe_blood_inscription",
+      "name": "Blood Inscription",
+      "description": "Blood Inscription: covenant-sanctioned crafting recipe.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "mana_crystals": 1,
+          "elemental_essence": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "blood_inscription",
+        "amount": 1
+      },
+      "duration": 7,
+      "icon_prompt": "Centered fantasy crafting emblem showing blood inscription, neutral gray background"
+    },
+    "inscribe_divine_inscription": {
+      "id": "inscribe_divine_inscription",
+      "name": "Divine Inscription",
+      "description": "Divine Inscription: covenant-sanctioned crafting recipe.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "mana_crystals": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "divine_inscription",
+        "amount": 1
+      },
+      "duration": 8,
+      "icon_prompt": "Centered fantasy crafting emblem showing divine inscription, neutral gray background"
+    },
+    "inscribe_ward_inscription": {
+      "id": "inscribe_ward_inscription",
+      "name": "Ward Inscription",
+      "description": "Ward Inscription: covenant-sanctioned crafting recipe.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "mana_crystals": 1,
+          "elemental_essence": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "ward_inscription",
+        "amount": 1
+      },
+      "duration": 9,
+      "icon_prompt": "Centered fantasy crafting emblem showing ward inscription, neutral gray background"
+    },
+    "inscribe_shadow_inscription": {
+      "id": "inscribe_shadow_inscription",
+      "name": "Shadow Inscription",
+      "description": "Shadow Inscription: covenant-sanctioned crafting recipe.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "mana_crystals": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "shadow_inscription",
+        "amount": 1
+      },
+      "duration": 10,
+      "icon_prompt": "Centered fantasy crafting emblem showing shadow inscription, neutral gray background"
+    },
+    "inscribe_elemental_inscription": {
+      "id": "inscribe_elemental_inscription",
+      "name": "Elemental Inscription",
+      "description": "Elemental Inscription: covenant-sanctioned crafting recipe.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "mana_crystals": 1,
+          "elemental_essence": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "elemental_inscription",
+        "amount": 1
+      },
+      "duration": 11,
+      "icon_prompt": "Centered fantasy crafting emblem showing elemental inscription, neutral gray background"
+    },
+    "inscribe_mana_inscription": {
+      "id": "inscribe_mana_inscription",
+      "name": "Mana Inscription",
+      "description": "Mana Inscription: covenant-sanctioned crafting recipe.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "mana_crystals": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "mana_inscription",
+        "amount": 1
+      },
+      "duration": 12,
+      "icon_prompt": "Centered fantasy crafting emblem showing mana inscription, neutral gray background"
+    },
+    "inscribe_vital_inscription": {
+      "id": "inscribe_vital_inscription",
+      "name": "Vital Inscription",
+      "description": "Vital Inscription: covenant-sanctioned crafting recipe.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "mana_crystals": 1,
+          "elemental_essence": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "vital_inscription",
+        "amount": 1
+      },
+      "duration": 13,
+      "icon_prompt": "Centered fantasy crafting emblem showing vital inscription, neutral gray background"
+    }
+  },
+  "socket_types": {
+    "gem": {
+      "id": "gem",
+      "name": "Gem Socket",
+      "description": "A modular slot for compatible gem socket components.",
+      "icon_prompt": "Centered emblem representing gem socket",
+      "removable": true,
+      "return_component": true,
+      "install_cost": {
+        "training": 1,
+        "promotion": 0,
+        "materials": {}
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      }
+    },
+    "rune": {
+      "id": "rune",
+      "name": "Rune Socket",
+      "description": "A modular slot for compatible rune socket components.",
+      "icon_prompt": "Centered emblem representing rune socket",
+      "removable": true,
+      "return_component": true,
+      "install_cost": {
+        "training": 1,
+        "promotion": 0,
+        "materials": {}
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      }
+    },
+    "essence": {
+      "id": "essence",
+      "name": "Essence Socket",
+      "description": "A modular slot for compatible essence socket components.",
+      "icon_prompt": "Centered emblem representing essence socket",
+      "removable": true,
+      "return_component": true,
+      "install_cost": {
+        "training": 1,
+        "promotion": 0,
+        "materials": {}
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      }
+    }
+  },
+  "components": {
+    "ruby_shard": {
+      "id": "ruby_shard",
+      "name": "Ruby Shard",
+      "description": "Ruby Shard: sacred seal granting bounded equipment bonuses.",
+      "type": "gem",
+      "material_id": "ruby_shard",
+      "rarity": 2,
+      "bonuses": {
+        "attack": 1.5
+      },
+      "icon_prompt": "Centered single Ruby Shard, antique Greek seal, medium grey background"
+    },
+    "sapphire_shard": {
+      "id": "sapphire_shard",
+      "name": "Sapphire Shard",
+      "description": "Sapphire Shard: sacred seal granting bounded equipment bonuses.",
+      "type": "gem",
+      "material_id": "sapphire_shard",
+      "rarity": 2,
+      "bonuses": {
+        "accuracy": 0.008
+      },
+      "icon_prompt": "Centered single Sapphire Shard, antique Greek seal, medium grey background"
+    },
+    "emerald_shard": {
+      "id": "emerald_shard",
+      "name": "Emerald Shard",
+      "description": "Emerald Shard: sacred seal granting bounded equipment bonuses.",
+      "type": "gem",
+      "material_id": "emerald_shard",
+      "rarity": 2,
+      "bonuses": {
+        "hp": 10
+      },
+      "icon_prompt": "Centered single Emerald Shard, antique Greek seal, medium grey background"
+    },
+    "garnet_shard": {
+      "id": "garnet_shard",
+      "name": "Garnet Shard",
+      "description": "Garnet Shard: sacred seal granting bounded equipment bonuses.",
+      "type": "gem",
+      "material_id": "garnet_shard",
+      "rarity": 3,
+      "bonuses": {
+        "crit": 0.009
+      },
+      "icon_prompt": "Centered single Garnet Shard, antique Greek seal, medium grey background"
+    },
+    "moonstone_gem": {
+      "id": "moonstone_gem",
+      "name": "Moonstone",
+      "description": "Moonstone: sacred seal granting bounded equipment bonuses.",
+      "type": "gem",
+      "material_id": "moonstone_gem",
+      "rarity": 3,
+      "bonuses": {
+        "evasion": 0.009
+      },
+      "icon_prompt": "Centered single Moonstone, antique Greek seal, medium grey background"
+    },
+    "ward_rune": {
+      "id": "ward_rune",
+      "name": "Aegis Seal",
+      "description": "Aegis Seal: sacred seal granting bounded equipment bonuses.",
+      "type": "rune",
+      "material_id": "ward_rune",
+      "rarity": 3,
+      "bonuses": {
+        "defense": 1.5
+      },
+      "icon_prompt": "Centered single Aegis Seal, antique Greek seal, medium grey background"
+    },
+    "focus_rune": {
+      "id": "focus_rune",
+      "name": "Oracle Seal",
+      "description": "Oracle Seal: sacred seal granting bounded equipment bonuses.",
+      "type": "rune",
+      "material_id": "focus_rune",
+      "rarity": 3,
+      "bonuses": {
+        "status_accuracy": 0.01
+      },
+      "icon_prompt": "Centered single Oracle Seal, antique Greek seal, medium grey background"
+    },
+    "swift_rune": {
+      "id": "swift_rune",
+      "name": "Hermes Seal",
+      "description": "Hermes Seal: sacred seal granting bounded equipment bonuses.",
+      "type": "rune",
+      "material_id": "swift_rune",
+      "rarity": 4,
+      "bonuses": {
+        "initiative": 1.5
+      },
+      "icon_prompt": "Centered single Hermes Seal, antique Greek seal, medium grey background"
+    },
+    "resolute_rune": {
+      "id": "resolute_rune",
+      "name": "Spartan Seal",
+      "description": "Spartan Seal: sacred seal granting bounded equipment bonuses.",
+      "type": "rune",
+      "material_id": "resolute_rune",
+      "rarity": 4,
+      "bonuses": {
+        "status_resistance": 0.012
+      },
+      "icon_prompt": "Centered single Spartan Seal, antique Greek seal, medium grey background"
+    },
+    "mana_rune": {
+      "id": "mana_rune",
+      "name": "Divine Seal",
+      "description": "Divine Seal: sacred seal granting bounded equipment bonuses.",
+      "type": "rune",
+      "material_id": "mana_rune",
+      "rarity": 4,
+      "bonuses": {
+        "resource_max:mana": 1
+      },
+      "icon_prompt": "Centered single Divine Seal, antique Greek seal, medium grey background",
+      "requirements": {
+        "classes": [
+          "soulbinder",
+          "pyromancer",
+          "oracle",
+          "stormcaller",
+          "beastmaster",
+          "priest"
+        ]
+      }
+    },
+    "vital_essence": {
+      "id": "vital_essence",
+      "name": "Ambrosial Essence",
+      "description": "Ambrosial Essence: sacred seal granting bounded equipment bonuses.",
+      "type": "essence",
+      "material_id": "vital_essence",
+      "rarity": 5,
+      "bonuses": {
+        "hp": 14
+      },
+      "icon_prompt": "Centered single Ambrosial Essence, antique Greek seal, medium grey background",
+      "passive_effects": [
+        {
+          "op": "round_heal",
+          "power": 0.004
+        }
+      ]
+    },
+    "ember_essence": {
+      "id": "ember_essence",
+      "name": "Etna Ember",
+      "description": "Etna Ember: sacred seal granting bounded equipment bonuses.",
+      "type": "essence",
+      "material_id": "ember_essence",
+      "rarity": 5,
+      "bonuses": {},
+      "icon_prompt": "Centered single Etna Ember, antique Greek seal, medium grey background",
+      "resistances": {
+        "fire": 0.03
+      }
+    },
+    "frost_essence": {
+      "id": "frost_essence",
+      "name": "Othrys Frost",
+      "description": "Othrys Frost: sacred seal granting bounded equipment bonuses.",
+      "type": "essence",
+      "material_id": "frost_essence",
+      "rarity": 5,
+      "bonuses": {},
+      "icon_prompt": "Centered single Othrys Frost, antique Greek seal, medium grey background",
+      "resistances": {
+        "frost": 0.03
+      }
+    },
+    "arcane_essence": {
+      "id": "arcane_essence",
+      "name": "Olympian Essence Shard",
+      "description": "Olympian Essence Shard: sacred seal granting bounded equipment bonuses.",
+      "type": "essence",
+      "material_id": "arcane_essence",
+      "rarity": 6,
+      "bonuses": {},
+      "icon_prompt": "Centered single Olympian Essence Shard, antique Greek seal, medium grey background",
+      "resistances": {
+        "divine": 0.025
+      },
+      "passive_effects": [
+        {
+          "op": "passive_type",
+          "type": "divine",
+          "power": 0.012
+        }
+      ]
+    }
+  },
+  "enchantments": {
+    "flaming_weapon": {
+      "id": "flaming_weapon",
+      "name": "Etna Flame",
+      "description": "Etna Flame invocation of an Olympian affinity.",
+      "rarity": 3,
+      "bonuses": {
+        "attack": 1
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "Centered bronze Greek relief for Etna Flame, neutral grey",
+      "categories": [
+        "sword",
+        "greatsword",
+        "axe",
+        "greataxe",
+        "staff",
+        "wand"
+      ],
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "flame_inscription": 1,
+          "cores": 1
+        }
+      },
+      "passive_effects": [
+        {
+          "op": "passive_type",
+          "type": "fire",
+          "power": 0.015
+        }
+      ]
+    },
+    "frostbound": {
+      "id": "frostbound",
+      "name": "Boreas Frost",
+      "description": "Boreas Frost invocation of an Olympian affinity.",
+      "rarity": 3,
+      "bonuses": {},
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "Centered bronze Greek relief for Boreas Frost, neutral grey",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "frost_inscription": 1,
+          "cores": 1
+        }
+      },
+      "resistances": {
+        "frost": 0.025
+      }
+    },
+    "arcane_precision": {
+      "id": "arcane_precision",
+      "name": "Arcane Precision",
+      "description": "Arcane Precision invocation of an Olympian affinity.",
+      "rarity": 2,
+      "bonuses": {
+        "accuracy": 0.006
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "Centered bronze Greek relief for Arcane Precision, neutral grey",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "precision_inscription": 1,
+          "silver_ore": 1
+        }
+      }
+    },
+    "vampiric_edge": {
+      "id": "vampiric_edge",
+      "name": "Vampiric Edge",
+      "description": "Vampiric Edge invocation of an Olympian affinity.",
+      "rarity": 4,
+      "bonuses": {},
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "Centered bronze Greek relief for Vampiric Edge, neutral grey",
+      "categories": [
+        "sword",
+        "greatsword",
+        "dagger",
+        "axe",
+        "greataxe"
+      ],
+      "cost": {
+        "training": 12,
+        "promotion": 0,
+        "materials": {
+          "blood_inscription": 1,
+          "soul_fragments": 1
+        }
+      },
+      "passive_effects": [
+        {
+          "op": "round_heal",
+          "power": 0.004
+        }
+      ]
+    },
+    "divine_protection": {
+      "id": "divine_protection",
+      "name": "Divine Protection",
+      "description": "Divine Protection invocation of an Olympian affinity.",
+      "rarity": 4,
+      "bonuses": {
+        "defense": 1
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "Centered bronze Greek relief for Divine Protection, neutral grey",
+      "cost": {
+        "training": 10,
+        "promotion": 0,
+        "materials": {
+          "divine_inscription": 1,
+          "elemental_essence": 1
+        }
+      },
+      "passive_effects": [
+        {
+          "op": "opening_shield",
+          "power": 0.015
+        }
+      ]
+    },
+    "runic_fortification": {
+      "id": "runic_fortification",
+      "name": "Runic Fortification",
+      "description": "Runic Fortification invocation of an Olympian affinity.",
+      "rarity": 3,
+      "bonuses": {
+        "hp": 8,
+        "defense": 1
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "Centered bronze Greek relief for Runic Fortification, neutral grey",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "ward_inscription": 1,
+          "alloy": 1
+        }
+      }
+    },
+    "shadow_infusion": {
+      "id": "shadow_infusion",
+      "name": "Shadow Infusion",
+      "description": "Shadow Infusion invocation of an Olympian affinity.",
+      "rarity": 3,
+      "bonuses": {
+        "evasion": 0.006
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "Centered bronze Greek relief for Shadow Infusion, neutral grey",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "shadow_inscription": 1,
+          "obsidian": 1
+        }
+      },
+      "passive_effects": [
+        {
+          "op": "passive_type",
+          "type": "shadow",
+          "power": 0.012
+        }
+      ]
+    },
+    "elemental_resistance": {
+      "id": "elemental_resistance",
+      "name": "Elemental Resistance",
+      "description": "Elemental Resistance invocation of an Olympian affinity.",
+      "rarity": 4,
+      "bonuses": {},
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "Centered bronze Greek relief for Elemental Resistance, neutral grey",
+      "cost": {
+        "training": 12,
+        "promotion": 0,
+        "materials": {
+          "elemental_inscription": 1,
+          "elemental_essence": 1
+        }
+      },
+      "resistances": {
+        "fire": 0.015,
+        "frost": 0.015,
+        "lightning": 0.015
+      }
+    },
+    "mana_conduit": {
+      "id": "mana_conduit",
+      "name": "Mana Conduit",
+      "description": "Mana Conduit invocation of an Olympian affinity.",
+      "rarity": 5,
+      "bonuses": {
+        "resource_max:mana": 1
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "Centered bronze Greek relief for Mana Conduit, neutral grey",
+      "categories": [
+        "staff",
+        "wand",
+        "focus",
+        "grimoire",
+        "robe"
+      ],
+      "cost": {
+        "training": 15,
+        "promotion": 0,
+        "materials": {
+          "mana_inscription": 1,
+          "mana_crystals": 1
+        }
+      },
+      "requirements": {
+        "classes": [
+          "oracle",
+          "stormcaller",
+          "pyromancer",
+          "soulbinder",
+          "beastmaster",
+          "priest"
+        ]
+      }
+    },
+    "blessing_vitality": {
+      "id": "blessing_vitality",
+      "name": "Blessing of Vitality",
+      "description": "Blessing of Vitality invocation of an Olympian affinity.",
+      "rarity": 2,
+      "bonuses": {
+        "hp": 10
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "Centered bronze Greek relief for Blessing of Vitality, neutral grey",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "vital_inscription": 1,
+          "rare_herbs": 1
+        }
+      }
+    }
+  },
+  "socket_rules": [
+    {
+      "min_rarity": 2,
+      "types": [
+        "gem"
+      ]
+    },
+    {
+      "min_rarity": 4,
+      "types": [
+        "gem",
+        "rune"
+      ]
+    },
+    {
+      "min_rarity": 6,
+      "types": [
+        "gem",
+        "rune",
+        "essence"
+      ]
+    },
+    {
+      "min_rarity": 3,
+      "categories": [
+        "ring",
+        "amulet"
+      ],
+      "types": [
+        "gem"
+      ]
+    },
+    {
+      "min_rarity": 5,
+      "categories": [
+        "ring",
+        "amulet"
+      ],
+      "types": [
+        "gem",
+        "gem"
+      ]
+    }
+  ],
+  "enchant_limit": 1,
+  "bonus_caps": {
+    "hp": 50,
+    "attack": 6,
+    "defense": 7,
+    "initiative": 4,
+    "crit": 0.04,
+    "accuracy": 0.04,
+    "status_accuracy": 0.04,
+    "status_resistance": 0.04,
+    "resource_max:mana": 2
+  },
+  "salvage": {
+    "sockets": "return",
+    "enchantments": "destroy",
+    "training_multiplier": 1,
+    "material_multiplier": 1,
+    "upgrade_bonus": 0.025,
+    "category_materials": {
+      "robe": {
+        "enchanted_cloth": 1
+      },
+      "light_armor": {
+        "leather": 1
+      },
+      "staff": {
+        "ancient_timber": 1
+      },
+      "ring": {
+        "precious_gems": 1
+      },
+      "focus": {
+        "mana_crystals": 1
+      },
+      "heavy_armor": {
+        "silver_ore": 1
+      }
+    }
+  },
+  "combat_materials": [
+    {
+      "min_rank": 1,
+      "rolls": 2,
+      "chance": 0.92,
+      "amount": [
+        1,
+        2
+      ],
+      "weights": {
+        "components": 5,
+        "leather": 4,
+        "rare_herbs": 4,
+        "ancient_timber": 3,
+        "silver_ore": 2,
+        "enchanted_cloth": 2,
+        "precious_gems": 1
+      }
+    },
+    {
+      "min_rank": 3,
+      "rolls": 3,
+      "chance": 0.94,
+      "amount": [
+        1,
+        3
+      ],
+      "weights": {
+        "components": 3,
+        "silver_ore": 4,
+        "alloy": 1,
+        "obsidian": 2,
+        "leather": 2,
+        "enchanted_cloth": 3,
+        "ancient_timber": 2,
+        "cores": 2,
+        "elemental_essence": 2,
+        "mana_crystals": 2,
+        "rare_herbs": 3,
+        "precious_gems": 2
+      }
+    },
+    {
+      "min_rank": 5,
+      "rolls": 4,
+      "chance": 1,
+      "amount": [
+        1,
+        4
+      ],
+      "weights": {
+        "alloy": 4,
+        "cores": 4,
+        "obsidian": 3,
+        "elemental_essence": 4,
+        "soul_fragments": 3,
+        "dragon_scales": 2,
+        "mana_crystals": 4,
+        "precious_gems": 3,
+        "enchanted_cloth": 2,
+        "silver_ore": 2,
+        "rare_herbs": 2
+      }
+    }
+  ]
+}

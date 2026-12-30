@@ -1,0 +1,590 @@
+[
+  {
+    "id": "burning",
+    "name": "Burning",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.04,
+    "hot": 0,
+    "stack": 2,
+    "damage_type": "fire",
+    "description": "Burning: ; 4.0% HP damage (fire) each turn; max 2 stacks",
+    "icon_prompt": "Burning, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering"
+  },
+  {
+    "id": "frozen",
+    "name": "Frozen",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.24,
+      "evasion": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Frozen: initiative -24%; evasion -12%",
+    "icon_prompt": "Frozen, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering"
+  },
+  {
+    "id": "shocked",
+    "name": "Shocked",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.15
+    },
+    "dot": 0.022,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "lightning",
+    "description": "Shocked: accuracy -15%; 2.2% HP damage (lightning) each turn",
+    "icon_prompt": "Shocked, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering"
+  },
+  {
+    "id": "poisoned",
+    "name": "Poisoned",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.034,
+    "hot": 0,
+    "stack": 3,
+    "damage_type": "poison",
+    "description": "Poisoned: ; 3.4% HP damage (poison) each turn; max 3 stacks",
+    "icon_prompt": "Poisoned, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering"
+  },
+  {
+    "id": "bleeding",
+    "name": "Bleeding",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.035,
+    "hot": 0,
+    "stack": 3,
+    "damage_type": "physical",
+    "description": "Bleeding: ; 3.5% HP damage (physical) each turn; max 3 stacks",
+    "icon_prompt": "Bleeding, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering"
+  },
+  {
+    "id": "cursed",
+    "name": "Cursed",
+    "kind": "negative",
+    "mods": {
+      "status_resistance": -0.12,
+      "attack": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Cursed: status_resistance -12%; attack -10%",
+    "icon_prompt": "Cursed, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering"
+  },
+  {
+    "id": "silenced",
+    "name": "Silenced",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Silenced: specialized skills temporarily blocked; basic action and wait remain available.",
+    "icon_prompt": "Silenced, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering",
+    "silence": true
+  },
+  {
+    "id": "rooted",
+    "name": "Rooted",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.2,
+      "evasion": -0.15
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Rooted: initiative -20%; evasion -15%",
+    "icon_prompt": "Rooted, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering"
+  },
+  {
+    "id": "feared",
+    "name": "Feared",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.17,
+      "accuracy": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Feared: attack -17%; accuracy -10%",
+    "icon_prompt": "Feared, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering"
+  },
+  {
+    "id": "blinded",
+    "name": "Blinded",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.25
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Blinded: accuracy -25%",
+    "icon_prompt": "Blinded, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering"
+  },
+  {
+    "id": "weakened",
+    "name": "Weakened",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.2
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Weakened: attack -20%",
+    "icon_prompt": "Weakened, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering"
+  },
+  {
+    "id": "regenerating",
+    "name": "Regenerating",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0.045,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Regenerating: ; 4.5% HP regeneration each turn",
+    "icon_prompt": "Regenerating, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering"
+  },
+  {
+    "id": "shielded",
+    "name": "Shielded",
+    "kind": "positive",
+    "mods": {
+      "damage_taken": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Shielded: damage_taken -12%",
+    "icon_prompt": "Shielded, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering"
+  },
+  {
+    "id": "inspired",
+    "name": "Inspired",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.1,
+      "accuracy": 0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Inspired: attack +10%; accuracy +8%",
+    "icon_prompt": "Inspired, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering"
+  },
+  {
+    "id": "empowered",
+    "name": "Empowered",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.2
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Empowered: attack +20%",
+    "icon_prompt": "Empowered, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering"
+  },
+  {
+    "id": "enraged",
+    "name": "Enraged",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.23,
+      "defense": -0.15
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Enraged: attack +23%; defense -15%",
+    "icon_prompt": "Enraged, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering"
+  },
+  {
+    "id": "blessed",
+    "name": "Blessed",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.15,
+      "defense": 0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Blessed: status_resistance +15%; defense +10%",
+    "icon_prompt": "Blessed, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering"
+  },
+  {
+    "id": "corrupted",
+    "name": "Corrupted",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.13
+    },
+    "dot": 0.023,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "unholy",
+    "description": "Corrupted: defense -13%; 2.3% HP damage (unholy) each turn",
+    "icon_prompt": "Corrupted, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering"
+  },
+  {
+    "id": "mana_drain",
+    "name": "Mana Drain",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.1,
+      "status_accuracy": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Mana Drain: attack -10%, status accuracy -12%. Resource-draining abilities can also remove Mana directly.",
+    "icon_prompt": "Mana Drain, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering"
+  },
+  {
+    "id": "spell_vulnerability",
+    "name": "Spell Vulnerability",
+    "kind": "negative",
+    "mods": {
+      "damage_taken": 0.2
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Spell Vulnerability: damage_taken +20%",
+    "icon_prompt": "Spell Vulnerability, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering"
+  },
+  {
+    "id": "stunned",
+    "name": "Stunned",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Stunned: next action prevented. Shared control guard protects against repeated stun.",
+    "icon_prompt": "Stunned, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering",
+    "stun": true
+  },
+  {
+    "id": "exposed",
+    "name": "Exposed",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.22
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Exposed: defense -22%",
+    "icon_prompt": "Exposed, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering"
+  },
+  {
+    "id": "slowed",
+    "name": "Slowed",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.25
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Slowed: initiative -25%",
+    "icon_prompt": "Slowed, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering"
+  },
+  {
+    "id": "temporary_immunity",
+    "name": "Temporary Immunity",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Temporary Immunity: incoming negative statuses are blocked for the effect duration.",
+    "icon_prompt": "Temporary Immunity, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering",
+    "immunity": true
+  },
+  {
+    "id": "counterattack",
+    "name": "Counterattack",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Counterattack: 40% chance to counter an attacker with a basic action.",
+    "icon_prompt": "Counterattack, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering",
+    "counter": true
+  },
+  {
+    "id": "guarded",
+    "name": "Guarded",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.2
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Guarded: defense +20%",
+    "icon_prompt": "Guarded, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering"
+  },
+  {
+    "id": "haste",
+    "name": "Haste",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.25
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Haste: initiative +25%",
+    "icon_prompt": "Haste, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering"
+  },
+  {
+    "id": "focused",
+    "name": "Focused",
+    "kind": "positive",
+    "mods": {
+      "accuracy": 0.18,
+      "crit": 0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Focused: accuracy +18%; crit +8%",
+    "icon_prompt": "Focused, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering"
+  },
+  {
+    "id": "marked",
+    "name": "Marked",
+    "kind": "negative",
+    "mods": {
+      "damage_taken": 0.16
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Marked: damage_taken +16%",
+    "icon_prompt": "Marked, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering"
+  },
+  {
+    "id": "warded",
+    "name": "Warded",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.2
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Warded: status_resistance +20%",
+    "icon_prompt": "Warded, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering"
+  },
+  {
+    "id": "fortified",
+    "name": "Fortified",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.25
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Fortified: defense +25%",
+    "icon_prompt": "Fortified, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering"
+  },
+  {
+    "id": "disarmed",
+    "name": "Disarmed",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Disarmed: physical damage abilities temporarily unavailable.",
+    "icon_prompt": "Disarmed, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering",
+    "disarm": true
+  },
+  {
+    "id": "spectral_veil",
+    "name": "Spectral Veil",
+    "kind": "positive",
+    "mods": {
+      "evasion": 0.18
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Spectral Veil: evasion +18%",
+    "icon_prompt": "Spectral Veil, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering"
+  },
+  {
+    "id": "frostbite",
+    "name": "Frostbite",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.1
+    },
+    "dot": 0.025,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "frost",
+    "description": "Frostbite: initiative -10%; 2.5% HP damage (frost) each turn",
+    "icon_prompt": "Frostbite, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering"
+  },
+  {
+    "id": "soul_scourge",
+    "name": "Soul Scourge",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.035,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "shadow",
+    "description": "Soul Scourge: ; 3.5% HP damage (shadow) each turn",
+    "icon_prompt": "Soul Scourge, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering"
+  },
+  {
+    "id": "earthbind",
+    "name": "Earthbind",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.1,
+      "initiative": -0.14
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Earthbind: defense -10%; initiative -14%",
+    "icon_prompt": "Earthbind, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering"
+  },
+  {
+    "id": "renewed",
+    "name": "Renewed",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.08
+    },
+    "dot": 0,
+    "hot": 0.025,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Renewed: status_resistance +8%; 2.5% HP regeneration each turn",
+    "icon_prompt": "Renewed, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering"
+  },
+  {
+    "id": "discordant",
+    "name": "Discordant",
+    "kind": "negative",
+    "mods": {
+      "status_accuracy": -0.2,
+      "accuracy": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Discordant: status_accuracy -20%; accuracy -8%",
+    "icon_prompt": "Discordant, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering"
+  },
+  {
+    "id": "rune_guard",
+    "name": "Rune Guard",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Rune Guard: defense +12%; 8% damage reflected.",
+    "icon_prompt": "Rune Guard, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering",
+    "reflect": 0.08
+  },
+  {
+    "id": "thornskin",
+    "name": "Thornskin",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Thornskin: defense +8%; 8% damage reflected.",
+    "icon_prompt": "Thornskin, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering",
+    "reflect": 0.08
+  },
+  {
+    "id": "dazed",
+    "name": "Dazed",
+    "kind": "negative",
+    "mods": {
+      "crit": -0.12,
+      "initiative": -0.13
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Dazed: crit -12%; initiative -13%",
+    "icon_prompt": "Dazed, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering"
+  },
+  {
+    "id": "lucid",
+    "name": "Lucid",
+    "kind": "positive",
+    "mods": {
+      "status_accuracy": 0.14,
+      "accuracy": 0.09
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Lucid: status_accuracy +14%; accuracy +9%",
+    "icon_prompt": "Lucid, abstract luminous fantasy condition rune with distinct symbolic silhouette, centered on plain slate background, no lettering"
+  }
+]

@@ -1,0 +1,1523 @@
+{
+  "hunters": {
+    "name": "Hunters",
+    "species": "human",
+    "name_pool": "human",
+    "allowed_classes": [
+      "executioner",
+      "guardian",
+      "occultist",
+      "exorcist",
+      "reaper",
+      "hexbinder",
+      "warden",
+      "nightstalker",
+      "channeler",
+      "harbinger"
+    ],
+    "subtypes": [
+      {
+        "id": "vigilant",
+        "name": "Vigilant",
+        "weight": 5,
+        "forms": [
+          {
+            "value": "human",
+            "weight": 1
+          }
+        ],
+        "traits": "An attentive investigator who has learned to recognize the signs of breaches in the Veil.",
+        "appearance": {},
+        "resistances": {}
+      },
+      {
+        "id": "sealkeeper",
+        "name": "Sealkeeper",
+        "weight": 3,
+        "forms": [
+          {
+            "value": "human",
+            "weight": 1
+          }
+        ],
+        "traits": "An independent guardian of ancient protective seals.",
+        "appearance": {
+          "occult_marks": [
+            {
+              "value": "faint ash sigils on knuckles",
+              "weight": 1
+            },
+            {
+              "value": "personal protective charm",
+              "weight": 1
+            }
+          ]
+        },
+        "resistances": {}
+      },
+      {
+        "id": "wanderer",
+        "name": "Wayfarer",
+        "weight": 2,
+        "forms": [
+          {
+            "value": "human",
+            "weight": 1
+          }
+        ],
+        "traits": "A traveler who protects ordinary people and investigates cursed places.",
+        "appearance": {},
+        "resistances": {}
+      }
+    ],
+    "resistances": {
+      "psychic": 0.035
+    },
+    "status_resistances": {
+      "fear": 0.15,
+      "stunned": 0.08
+    },
+    "appearance": {
+      "clothes": [
+        {
+          "value": "weathered coat and durable layered clothes",
+          "weight": 1
+        },
+        {
+          "value": "plain wool jacket with occult charms",
+          "weight": 1
+        },
+        {
+          "value": "long protective overcoat",
+          "weight": 1
+        }
+      ]
+    },
+    "actual_age_max": 100
+  },
+  "vampires": {
+    "name": "Vampires",
+    "species": "vampire",
+    "name_pool": "ancient",
+    "allowed_classes": [
+      "executioner",
+      "guardian",
+      "occultist",
+      "reaper",
+      "bloodmancer",
+      "hexbinder",
+      "warden",
+      "revenant",
+      "nightstalker",
+      "channeler",
+      "harbinger"
+    ],
+    "subtypes": [
+      {
+        "id": "courtborn",
+        "name": "Courtborn",
+        "weight": 5,
+        "forms": [
+          {
+            "value": "elegant humanoid",
+            "weight": 1
+          },
+          {
+            "value": "near-human with exposed fangs",
+            "weight": 1
+          }
+        ],
+        "traits": "An ancient or newly inducted member of the nocturnal courts.",
+        "appearance": {
+          "fangs": [
+            {
+              "value": "subtle sharp fangs",
+              "weight": 1
+            },
+            {
+              "value": "delicate visible fangs",
+              "weight": 1
+            }
+          ]
+        },
+        "resistances": {}
+      },
+      {
+        "id": "feral",
+        "name": "Feral",
+        "weight": 2,
+        "forms": [
+          {
+            "value": "monstrous humanoid",
+            "weight": 1
+          },
+          {
+            "value": "predatory nocturnal form",
+            "weight": 1
+          }
+        ],
+        "traits": "A vampire with pronounced nocturnal traits.",
+        "appearance": {
+          "body_build": [
+            {
+              "value": "sinewy athletic",
+              "weight": 1
+            },
+            {
+              "value": "tall and wiry",
+              "weight": 1
+            }
+          ],
+          "eye_color": [
+            {
+              "value": "ember-red",
+              "weight": 1
+            },
+            {
+              "value": "pale gold",
+              "weight": 1
+            }
+          ],
+          "fangs": [
+            {
+              "value": "prominent elongated fangs",
+              "weight": 1
+            }
+          ]
+        },
+        "resistances": {}
+      },
+      {
+        "id": "dayveil",
+        "name": "Dayveil",
+        "weight": 3,
+        "forms": [
+          {
+            "value": "near-human",
+            "weight": 1
+          }
+        ],
+        "traits": "A vampire who passes among ordinary society.",
+        "appearance": {
+          "fangs": [
+            {
+              "value": "concealed fangs",
+              "weight": 1
+            }
+          ],
+          "skin": [
+            {
+              "value": "natural skin",
+              "weight": 1
+            },
+            {
+              "value": "pale human skin",
+              "weight": 1
+            }
+          ]
+        },
+        "resistances": {}
+      }
+    ],
+    "resistances": {
+      "holy": -0.1,
+      "fire": -0.06,
+      "blood": 0.11,
+      "psychic": 0.04,
+      "physical": 0.05
+    },
+    "status_resistances": {
+      "bleeding": 0.13
+    },
+    "appearance": {
+      "skin": [
+        {
+          "value": "cool pale complexion",
+          "weight": 1
+        },
+        {
+          "value": "natural complexion with cool undertone",
+          "weight": 1
+        },
+        {
+          "value": "warm russet complexion",
+          "weight": 1
+        }
+      ],
+      "eye_color": [
+        {
+          "value": "deep ruby irises",
+          "weight": 1
+        },
+        {
+          "value": "hazel",
+          "weight": 1
+        },
+        {
+          "value": "grey",
+          "weight": 1
+        },
+        {
+          "value": "dark brown",
+          "weight": 1
+        }
+      ],
+      "fangs": [
+        {
+          "value": "small fangs",
+          "weight": 1
+        }
+      ],
+      "clothes": [
+        {
+          "value": "elegant midnight coat",
+          "weight": 1
+        },
+        {
+          "value": "dark high-collared evening attire",
+          "weight": 1
+        },
+        {
+          "value": "refined modern streetwear",
+          "weight": 1
+        }
+      ],
+      "supernatural_traits": [
+        {
+          "value": "unearthly poise and unnatural stillness",
+          "weight": 1
+        },
+        {
+          "value": "nocturnal aura",
+          "weight": 1
+        }
+      ]
+    },
+    "actual_age_max": 600
+  },
+  "undead": {
+    "name": "Undead",
+    "species": "undead",
+    "name_pool": "ancient",
+    "allowed_classes": [
+      "executioner",
+      "guardian",
+      "occultist",
+      "exorcist",
+      "reaper",
+      "hexbinder",
+      "warden",
+      "revenant",
+      "nightstalker",
+      "harbinger"
+    ],
+    "subtypes": [
+      {
+        "id": "zombie",
+        "name": "Zombie",
+        "weight": 3,
+        "forms": [
+          {
+            "value": "reanimated humanoid",
+            "weight": 1
+          }
+        ],
+        "traits": "A returned mortal whose memories and body are imperfectly restored.",
+        "appearance": {
+          "skin": [
+            {
+              "value": "ashen desaturated skin",
+              "weight": 1
+            },
+            {
+              "value": "clay-like pallor",
+              "weight": 1
+            }
+          ],
+          "face": [
+            {
+              "value": "weathered features with faint cracks",
+              "weight": 1
+            },
+            {
+              "value": "expressionless rounded face",
+              "weight": 1
+            }
+          ],
+          "eye_color": [
+            {
+              "value": "clouded grey",
+              "weight": 1
+            },
+            {
+              "value": "dim white",
+              "weight": 1
+            }
+          ]
+        },
+        "resistances": {
+          "toxic": 0.04
+        }
+      },
+      {
+        "id": "ghoul",
+        "name": "Ghoul",
+        "weight": 3,
+        "forms": [
+          {
+            "value": "gaunt humanoid",
+            "weight": 1
+          },
+          {
+            "value": "grave-adapted creature",
+            "weight": 1
+          }
+        ],
+        "traits": "A creature adapted to the quiet depths beneath cemeteries.",
+        "appearance": {
+          "body_build": [
+            {
+              "value": "gaunt",
+              "weight": 1
+            },
+            {
+              "value": "sinewy compact",
+              "weight": 1
+            }
+          ],
+          "fangs": [
+            {
+              "value": "uneven pointed teeth",
+              "weight": 1
+            }
+          ],
+          "skin": [
+            {
+              "value": "earth-grey skin",
+              "weight": 1
+            },
+            {
+              "value": "ashen brown skin",
+              "weight": 1
+            }
+          ]
+        },
+        "resistances": {}
+      },
+      {
+        "id": "returner",
+        "name": "Returner",
+        "weight": 2,
+        "forms": [
+          {
+            "value": "restored humanlike form",
+            "weight": 1
+          }
+        ],
+        "traits": "An articulate soul returned to its body through a mysterious rite.",
+        "appearance": {
+          "skin": [
+            {
+              "value": "cool natural complexion",
+              "weight": 1
+            },
+            {
+              "value": "faint alabaster complexion",
+              "weight": 1
+            }
+          ]
+        },
+        "resistances": {}
+      },
+      {
+        "id": "remembered",
+        "name": "Remembered",
+        "weight": 2,
+        "forms": [
+          {
+            "value": "intelligent undead humanoid",
+            "weight": 1
+          }
+        ],
+        "traits": "A lucid revenant holding onto a long-forgotten identity.",
+        "appearance": {
+          "occult_marks": [
+            {
+              "value": "subtle burial glyphs",
+              "weight": 1
+            },
+            {
+              "value": "faint pale script",
+              "weight": 1
+            }
+          ]
+        },
+        "resistances": {}
+      }
+    ],
+    "resistances": {
+      "toxic": 0.17,
+      "blood": 0.06,
+      "holy": -0.085,
+      "fire": -0.075,
+      "physical": 0.085
+    },
+    "status_resistances": {
+      "bleeding": 0.55,
+      "poisoned": 0.25
+    },
+    "appearance": {
+      "clothes": [
+        {
+          "value": "aged wool coat",
+          "weight": 1
+        },
+        {
+          "value": "dusty layered clothing",
+          "weight": 1
+        },
+        {
+          "value": "old-fashioned mourning clothes",
+          "weight": 1
+        }
+      ],
+      "supernatural_traits": [
+        {
+          "value": "cold, motionless breath",
+          "weight": 1
+        },
+        {
+          "value": "quiet grave-bound aura",
+          "weight": 1
+        }
+      ],
+      "hair_texture": [
+        {
+          "value": "thin",
+          "weight": 1
+        },
+        {
+          "value": "straight",
+          "weight": 1
+        },
+        {
+          "value": "wavy",
+          "weight": 1
+        }
+      ]
+    },
+    "actual_age_max": 400
+  },
+  "werewolves": {
+    "name": "Werewolves",
+    "species": "werewolf",
+    "name_pool": "human",
+    "allowed_classes": [
+      "executioner",
+      "guardian",
+      "occultist",
+      "reaper",
+      "bloodmancer",
+      "hexbinder",
+      "warden",
+      "revenant",
+      "nightstalker",
+      "channeler",
+      "harbinger"
+    ],
+    "subtypes": [
+      {
+        "id": "moonbound",
+        "name": "Moonbound",
+        "weight": 5,
+        "forms": [
+          {
+            "value": "human disguise",
+            "weight": 1
+          },
+          {
+            "value": "hybrid lupine form",
+            "weight": 1
+          },
+          {
+            "value": "fully transformed wolf-like humanoid",
+            "weight": 1
+          }
+        ],
+        "traits": "A restless shifter whose path follows the moon cycle.",
+        "appearance": {},
+        "resistances": {}
+      },
+      {
+        "id": "silverfang",
+        "name": "Silverfang",
+        "weight": 3,
+        "forms": [
+          {
+            "value": "hybrid lupine form",
+            "weight": 1
+          },
+          {
+            "value": "fully transformed wolf-like humanoid",
+            "weight": 1
+          }
+        ],
+        "traits": "A formidable pack wanderer with marked lupine instincts.",
+        "appearance": {},
+        "resistances": {}
+      },
+      {
+        "id": "duskkin",
+        "name": "Duskkin",
+        "weight": 2,
+        "forms": [
+          {
+            "value": "human disguise",
+            "weight": 1
+          },
+          {
+            "value": "hybrid lupine form",
+            "weight": 1
+          }
+        ],
+        "traits": "A shifter more comfortable with subtle human guise.",
+        "appearance": {},
+        "resistances": {}
+      }
+    ],
+    "resistances": {
+      "silver": -0.22,
+      "physical": 0.025,
+      "toxic": 0.025,
+      "psychic": -0.05
+    },
+    "status_resistances": {
+      "fear": 0.1
+    },
+    "appearance": {
+      "clothes": [
+        {
+          "value": "heavy travel jacket and natural fiber layers",
+          "weight": 1
+        },
+        {
+          "value": "tattered long coat",
+          "weight": 1
+        },
+        {
+          "value": "rough dark wool clothes",
+          "weight": 1
+        }
+      ],
+      "supernatural_traits": [
+        {
+          "value": "alert predatory senses",
+          "weight": 1
+        },
+        {
+          "value": "lunar aura and canine instincts",
+          "weight": 1
+        }
+      ],
+      "body_build": [
+        {
+          "value": "powerful athletic",
+          "weight": 1
+        },
+        {
+          "value": "broad-shouldered",
+          "weight": 1
+        },
+        {
+          "value": "lean muscular",
+          "weight": 1
+        }
+      ]
+    },
+    "actual_age_max": 100,
+    "form_overrides": {
+      "human disguise": {
+        "fangs": [
+          {
+            "value": "none",
+            "weight": 1
+          }
+        ],
+        "skin": [
+          {
+            "value": "natural human complexion",
+            "weight": 1
+          },
+          {
+            "value": "warm brown complexion",
+            "weight": 1
+          },
+          {
+            "value": "cool pale complexion",
+            "weight": 1
+          }
+        ],
+        "supernatural_traits": [
+          {
+            "value": "alert predatory senses and hidden lunar affinity",
+            "weight": 1
+          }
+        ]
+      },
+      "hybrid lupine form": {
+        "fangs": [
+          {
+            "value": "prominent canine fangs",
+            "weight": 1
+          }
+        ],
+        "eye_color": [
+          {
+            "value": "luminous amber",
+            "weight": 1
+          },
+          {
+            "value": "bright grey",
+            "weight": 1
+          }
+        ],
+        "face": [
+          {
+            "value": "human-wolf hybrid face with pronounced muzzle",
+            "weight": 1
+          }
+        ],
+        "skin": [
+          {
+            "value": "human complexion with patches of grey fur",
+            "weight": 1
+          },
+          {
+            "value": "russet fur",
+            "weight": 1
+          }
+        ]
+      },
+      "fully transformed wolf-like humanoid": {
+        "fangs": [
+          {
+            "value": "prominent canine fangs",
+            "weight": 1
+          }
+        ],
+        "eye_color": [
+          {
+            "value": "amber glow",
+            "weight": 1
+          },
+          {
+            "value": "silver glow",
+            "weight": 1
+          }
+        ],
+        "face": [
+          {
+            "value": "fully lupine head and long muzzle",
+            "weight": 1
+          }
+        ],
+        "skin": [
+          {
+            "value": "thick charcoal fur",
+            "weight": 1
+          },
+          {
+            "value": "silver-grey fur",
+            "weight": 1
+          },
+          {
+            "value": "umber fur",
+            "weight": 1
+          }
+        ],
+        "facial_hair": [
+          {
+            "value": "none",
+            "weight": 1
+          }
+        ],
+        "hairstyle": [
+          {
+            "value": "natural lupine mane",
+            "weight": 1
+          }
+        ]
+      }
+    }
+  },
+  "demons": {
+    "name": "Demons",
+    "species": "demon",
+    "name_pool": "infernal",
+    "allowed_classes": [
+      "executioner",
+      "guardian",
+      "occultist",
+      "reaper",
+      "bloodmancer",
+      "hexbinder",
+      "warden",
+      "revenant",
+      "nightstalker",
+      "harbinger"
+    ],
+    "subtypes": [
+      {
+        "id": "cinderborn",
+        "name": "Cinderborn",
+        "weight": 4,
+        "forms": [
+          {
+            "value": "horned humanoid",
+            "weight": 1
+          },
+          {
+            "value": "ember-lit otherworldly manifestation",
+            "weight": 1
+          }
+        ],
+        "traits": "An exile from the ember realm.",
+        "appearance": {
+          "horns": [
+            {
+              "value": "smoke-black curved horns",
+              "weight": 1
+            },
+            {
+              "value": "small angular horns",
+              "weight": 1
+            }
+          ],
+          "skin": [
+            {
+              "value": "warm copper skin",
+              "weight": 1
+            },
+            {
+              "value": "coal-dark skin with ember highlights",
+              "weight": 1
+            }
+          ],
+          "eye_color": [
+            {
+              "value": "amber flame",
+              "weight": 1
+            },
+            {
+              "value": "sunset gold",
+              "weight": 1
+            }
+          ]
+        },
+        "resistances": {
+          "fire": 0.04
+        }
+      },
+      {
+        "id": "contractor",
+        "name": "Contractor",
+        "weight": 3,
+        "forms": [
+          {
+            "value": "humanlike guise",
+            "weight": 1
+          },
+          {
+            "value": "horned humanoid",
+            "weight": 1
+          }
+        ],
+        "traits": "A calculating traveler who studies the unseen laws of promises.",
+        "appearance": {
+          "horns": [
+            {
+              "value": "hidden horns",
+              "weight": 1
+            },
+            {
+              "value": "small swept-back horns",
+              "weight": 1
+            }
+          ],
+          "occult_marks": [
+            {
+              "value": "ink-like vow sigils",
+              "weight": 1
+            }
+          ]
+        },
+        "resistances": {}
+      },
+      {
+        "id": "abyssal",
+        "name": "Abyssal",
+        "weight": 3,
+        "forms": [
+          {
+            "value": "shadow-bound humanoid",
+            "weight": 1
+          },
+          {
+            "value": "otherworldly horned manifestation",
+            "weight": 1
+          }
+        ],
+        "traits": "A being drawn from a place beyond ordinary light.",
+        "appearance": {
+          "horns": [
+            {
+              "value": "spiraling obsidian horns",
+              "weight": 1
+            }
+          ],
+          "spectral_presence": [
+            {
+              "value": "curling black vapor",
+              "weight": 1
+            }
+          ],
+          "skin": [
+            {
+              "value": "violet-grey skin",
+              "weight": 1
+            },
+            {
+              "value": "obsidian-dark skin",
+              "weight": 1
+            }
+          ]
+        },
+        "resistances": {}
+      }
+    ],
+    "resistances": {
+      "holy": -0.22,
+      "unholy": 0.09,
+      "fire": 0.09
+    },
+    "status_resistances": {
+      "fear": 0.2
+    },
+    "appearance": {
+      "clothes": [
+        {
+          "value": "ornate charred mantle",
+          "weight": 1
+        },
+        {
+          "value": "elegant black layered robes",
+          "weight": 1
+        },
+        {
+          "value": "dark contemporary ceremonial attire",
+          "weight": 1
+        }
+      ],
+      "supernatural_traits": [
+        {
+          "value": "shadowed aura of alien geometry",
+          "weight": 1
+        },
+        {
+          "value": "faint heat shimmer and unnatural voice",
+          "weight": 1
+        }
+      ],
+      "occult_marks": [
+        {
+          "value": "abstract infernal sigils",
+          "weight": 1
+        },
+        {
+          "value": "faint circular glyphs",
+          "weight": 1
+        }
+      ]
+    },
+    "actual_age_max": 600,
+    "form_overrides": {
+      "humanlike guise": {
+        "horns": [
+          {
+            "value": "concealed horns",
+            "weight": 1
+          }
+        ],
+        "skin": [
+          {
+            "value": "natural human complexion",
+            "weight": 1
+          },
+          {
+            "value": "cool pale complexion",
+            "weight": 1
+          }
+        ],
+        "spectral_presence": [
+          {
+            "value": "none",
+            "weight": 1
+          }
+        ]
+      }
+    }
+  },
+  "angels": {
+    "name": "Angels",
+    "species": "angel",
+    "name_pool": "celestial",
+    "allowed_classes": [
+      "executioner",
+      "guardian",
+      "occultist",
+      "exorcist",
+      "reaper",
+      "hexbinder",
+      "warden",
+      "revenant",
+      "nightstalker",
+      "channeler",
+      "harbinger"
+    ],
+    "subtypes": [
+      {
+        "id": "radiant",
+        "name": "Radiant",
+        "weight": 5,
+        "forms": [
+          {
+            "value": "winged celestial humanoid",
+            "weight": 1
+          },
+          {
+            "value": "concealed celestial form",
+            "weight": 1
+          }
+        ],
+        "traits": "A messenger of cold luminous order.",
+        "appearance": {
+          "wings": [
+            {
+              "value": "broad luminous white wings",
+              "weight": 1
+            },
+            {
+              "value": "silver feathered wings",
+              "weight": 1
+            }
+          ],
+          "eye_color": [
+            {
+              "value": "pale gold",
+              "weight": 1
+            },
+            {
+              "value": "silvery blue",
+              "weight": 1
+            }
+          ]
+        },
+        "resistances": {}
+      },
+      {
+        "id": "fallen",
+        "name": "Fallen",
+        "weight": 3,
+        "forms": [
+          {
+            "value": "winged fallen celestial",
+            "weight": 1
+          },
+          {
+            "value": "weathered humanlike guise",
+            "weight": 1
+          }
+        ],
+        "traits": "An angel who abandoned a celestial decree for a personal conviction.",
+        "appearance": {
+          "wings": [
+            {
+              "value": "weathered ash-grey feathered wings",
+              "weight": 1
+            },
+            {
+              "value": "dark opalescent wings",
+              "weight": 1
+            }
+          ],
+          "occult_marks": [
+            {
+              "value": "broken luminous sigil",
+              "weight": 1
+            }
+          ]
+        },
+        "resistances": {}
+      },
+      {
+        "id": "watcher",
+        "name": "Watcher",
+        "weight": 2,
+        "forms": [
+          {
+            "value": "humanlike guise",
+            "weight": 1
+          },
+          {
+            "value": "luminous celestial manifestation",
+            "weight": 1
+          }
+        ],
+        "traits": "A quiet observer of the trials between the realms.",
+        "appearance": {
+          "wings": [
+            {
+              "value": "concealed luminous wings",
+              "weight": 1
+            },
+            {
+              "value": "partially visible translucent wings",
+              "weight": 1
+            }
+          ]
+        },
+        "resistances": {}
+      }
+    ],
+    "resistances": {
+      "unholy": -0.22,
+      "holy": 0.1,
+      "psychic": 0.05
+    },
+    "status_resistances": {
+      "cursed": 0.2
+    },
+    "appearance": {
+      "skin": [
+        {
+          "value": "warm human complexion with luminous undertone",
+          "weight": 1
+        },
+        {
+          "value": "pale luminous complexion",
+          "weight": 1
+        },
+        {
+          "value": "deep bronze complexion",
+          "weight": 1
+        }
+      ],
+      "clothes": [
+        {
+          "value": "modern ivory coat with silver trim",
+          "weight": 1
+        },
+        {
+          "value": "subdued grey formal robes",
+          "weight": 1
+        },
+        {
+          "value": "charcoal coat with luminous embroidery",
+          "weight": 1
+        }
+      ],
+      "supernatural_traits": [
+        {
+          "value": "luminous halo-like outline",
+          "weight": 1
+        },
+        {
+          "value": "quiet celestial resonance",
+          "weight": 1
+        }
+      ]
+    },
+    "actual_age_max": 600,
+    "form_overrides": {
+      "concealed celestial form": {
+        "wings": [
+          {
+            "value": "concealed wings",
+            "weight": 1
+          }
+        ]
+      },
+      "weathered humanlike guise": {
+        "wings": [
+          {
+            "value": "concealed wings",
+            "weight": 1
+          }
+        ]
+      },
+      "humanlike guise": {
+        "wings": [
+          {
+            "value": "concealed wings",
+            "weight": 1
+          }
+        ]
+      }
+    }
+  },
+  "killers": {
+    "name": "Killers",
+    "species": "human",
+    "name_pool": "human",
+    "allowed_classes": [
+      "executioner",
+      "guardian",
+      "occultist",
+      "exorcist",
+      "reaper",
+      "hexbinder",
+      "warden",
+      "nightstalker",
+      "channeler",
+      "harbinger"
+    ],
+    "subtypes": [
+      {
+        "id": "masked",
+        "name": "Masked",
+        "weight": 4,
+        "forms": [
+          {
+            "value": "human in mysterious mask",
+            "weight": 1
+          }
+        ],
+        "traits": "A fictional masked antagonist of the hidden world.",
+        "appearance": {
+          "accessory": [
+            {
+              "value": "blank porcelain mask",
+              "weight": 1
+            },
+            {
+              "value": "weathered stage mask",
+              "weight": 1
+            },
+            {
+              "value": "half-face fabric mask",
+              "weight": 1
+            }
+          ]
+        },
+        "resistances": {}
+      },
+      {
+        "id": "phantom",
+        "name": "Phantom",
+        "weight": 3,
+        "forms": [
+          {
+            "value": "unassuming human",
+            "weight": 1
+          }
+        ],
+        "traits": "A mysterious fictional figure with an unnerving reputation.",
+        "appearance": {
+          "clothes": [
+            {
+              "value": "plain wool coat",
+              "weight": 1
+            },
+            {
+              "value": "dark anonymous city clothes",
+              "weight": 1
+            }
+          ]
+        },
+        "resistances": {}
+      },
+      {
+        "id": "obsessed",
+        "name": "Obsessed",
+        "weight": 3,
+        "forms": [
+          {
+            "value": "human",
+            "weight": 1
+          }
+        ],
+        "traits": "A conflicted individual drawn into the Veil by a private obsession.",
+        "appearance": {
+          "occult_marks": [
+            {
+              "value": "none",
+              "weight": 1
+            },
+            {
+              "value": "faded symbolic tattoo",
+              "weight": 1
+            }
+          ]
+        },
+        "resistances": {}
+      }
+    ],
+    "resistances": {
+      "psychic": 0.04
+    },
+    "status_resistances": {
+      "fear": 0.13
+    },
+    "appearance": {
+      "clothes": [
+        {
+          "value": "drab long coat",
+          "weight": 1
+        },
+        {
+          "value": "weathered dark streetwear",
+          "weight": 1
+        },
+        {
+          "value": "formal charcoal attire",
+          "weight": 1
+        }
+      ],
+      "supernatural_traits": [
+        {
+          "value": "none",
+          "weight": 1
+        },
+        {
+          "value": "uncanny presence",
+          "weight": 1
+        }
+      ]
+    },
+    "actual_age_max": 100
+  },
+  "spirits": {
+    "name": "Spirits",
+    "species": "spirit",
+    "name_pool": "ancient",
+    "allowed_classes": [
+      "executioner",
+      "guardian",
+      "occultist",
+      "exorcist",
+      "reaper",
+      "hexbinder",
+      "warden",
+      "revenant",
+      "nightstalker",
+      "channeler",
+      "harbinger"
+    ],
+    "subtypes": [
+      {
+        "id": "poltergeist",
+        "name": "Poltergeist",
+        "weight": 3,
+        "forms": [
+          {
+            "value": "semi-materialized humanoid",
+            "weight": 1
+          },
+          {
+            "value": "floating silhouette",
+            "weight": 1
+          }
+        ],
+        "traits": "A turbulent spirit that distorts nearby space.",
+        "appearance": {
+          "spectral_presence": [
+            {
+              "value": "swirling translucent bands",
+              "weight": 1
+            },
+            {
+              "value": "fragmented floating silhouette",
+              "weight": 1
+            }
+          ]
+        },
+        "resistances": {}
+      },
+      {
+        "id": "restless",
+        "name": "Restless Soul",
+        "weight": 2,
+        "forms": [
+          {
+            "value": "translucent humanlike form",
+            "weight": 1
+          }
+        ],
+        "traits": "A soul searching for a lost memory.",
+        "appearance": {
+          "spectral_presence": [
+            {
+              "value": "gentle pale haze",
+              "weight": 1
+            }
+          ]
+        },
+        "resistances": {}
+      },
+      {
+        "id": "shadow",
+        "name": "Shadow",
+        "weight": 2,
+        "forms": [
+          {
+            "value": "dark spectral silhouette",
+            "weight": 1
+          }
+        ],
+        "traits": "A spirit encountered in lightless spaces.",
+        "appearance": {
+          "spectral_presence": [
+            {
+              "value": "black vapor with faint glimmering eyes",
+              "weight": 1
+            }
+          ],
+          "skin": [
+            {
+              "value": "shadow-like outline",
+              "weight": 1
+            }
+          ]
+        },
+        "resistances": {}
+      },
+      {
+        "id": "apparition",
+        "name": "Apparition",
+        "weight": 2,
+        "forms": [
+          {
+            "value": "semi-materialized humanlike form",
+            "weight": 1
+          }
+        ],
+        "traits": "A recurring vision anchored to a forgotten place.",
+        "appearance": {
+          "spectral_presence": [
+            {
+              "value": "flickering translucent outline",
+              "weight": 1
+            }
+          ]
+        },
+        "resistances": {}
+      },
+      {
+        "id": "cursed",
+        "name": "Cursed Spirit",
+        "weight": 1,
+        "forms": [
+          {
+            "value": "spectral humanoid",
+            "weight": 1
+          },
+          {
+            "value": "luminous silhouette",
+            "weight": 1
+          }
+        ],
+        "traits": "A spirit tethered by an ancient broken promise.",
+        "appearance": {
+          "occult_marks": [
+            {
+              "value": "faint binding glyphs",
+              "weight": 1
+            }
+          ],
+          "spectral_presence": [
+            {
+              "value": "violet spectral ribbons",
+              "weight": 1
+            }
+          ]
+        },
+        "resistances": {}
+      }
+    ],
+    "resistances": {
+      "physical": 0.11,
+      "ballistic": 0.065,
+      "holy": -0.17,
+      "spectral": -0.08
+    },
+    "status_resistances": {
+      "bleeding": 0.35,
+      "poisoned": 0.25
+    },
+    "appearance": {
+      "skin": [
+        {
+          "value": "translucent pale blue",
+          "weight": 1
+        },
+        {
+          "value": "transparent smoky grey",
+          "weight": 1
+        },
+        {
+          "value": "faintly luminous human complexion",
+          "weight": 1
+        }
+      ],
+      "eye_color": [
+        {
+          "value": "dim silver glow",
+          "weight": 1
+        },
+        {
+          "value": "pale lavender",
+          "weight": 1
+        },
+        {
+          "value": "opaque white",
+          "weight": 1
+        }
+      ],
+      "clothes": [
+        {
+          "value": "faded translucent period coat",
+          "weight": 1
+        },
+        {
+          "value": "floating spectral robes",
+          "weight": 1
+        },
+        {
+          "value": "semi-materialized modern clothes",
+          "weight": 1
+        }
+      ],
+      "supernatural_traits": [
+        {
+          "value": "spectral aura",
+          "weight": 1
+        },
+        {
+          "value": "partial immateriality",
+          "weight": 1
+        }
+      ],
+      "spectral_presence": [
+        {
+          "value": "luminous ectoplasmic haze",
+          "weight": 1
+        },
+        {
+          "value": "ghostly translucent silhouette",
+          "weight": 1
+        }
+      ]
+    },
+    "actual_age_max": 500
+  }
+}

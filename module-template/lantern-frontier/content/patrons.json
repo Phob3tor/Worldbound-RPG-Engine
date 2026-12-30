@@ -1,0 +1,54 @@
+{
+  "enabled": true,
+  "label": "Guiding lantern",
+  "progress_label": "Trust",
+  "max_favor": 1000,
+  "points": {
+    "win": 6,
+    "campaign": 8
+  },
+  "tiers": [
+    {
+      "threshold": 0,
+      "multiplier": 0.25
+    },
+    {
+      "threshold": 50,
+      "multiplier": 0.5
+    },
+    {
+      "threshold": 150,
+      "multiplier": 1
+    }
+  ],
+  "patrons": [
+    {
+      "id": "north_star",
+      "name": "North Star",
+      "description": "Steady hands guide the keepers.",
+      "bonuses": {
+        "accuracy": 0.02,
+        "defense": 0.04
+      },
+      "synergy": {
+        "stat": "defense",
+        "power": 0.02,
+        "min_members": 2
+      }
+    },
+    {
+      "id": "morning_flame",
+      "name": "Morning Flame",
+      "description": "Bright beacons favor wanderers.",
+      "bonuses": {
+        "attack": 0.04,
+        "initiative": 0.02
+      },
+      "synergy": {
+        "stat": "initiative",
+        "power": 0.02,
+        "min_members": 2
+      }
+    }
+  ]
+}

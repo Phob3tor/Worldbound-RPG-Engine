@@ -1,0 +1,120 @@
+import {chromium} from '../.browsers/node_modules/playwright-core/index.mjs';
+import serverChromium from '../.browsers/node_modules/@sparticuz/chromium/build/index.js';
+import assert from 'node:assert/strict';
+const url=process.env.UD_QOL_URL??'http://127.0.0.1:18092';
+const browser=await chromium.launch({executablePath:process.env.CHROMIUM || await serverChromium.executablePath(),args:['--no-sandbox','--disable-dev-shm-usage','--disable-gpu']});
+const page=await browser.newPage({viewport:{width:1440,height:1000}});
+const errors=[],external=[];
+page.on('pageerror',e=>errors.push(e.message));
+page.on('request',r=>{if(!r.url().startsWith(url+'/')&&!r.url().startsWith('data:')&&!r.url().startsWith('blob:'))external.push(r.url())});
+const nav=name=>page.locator('nav').getByRole('button',{name,exact:true});
+const button=(name,scope=page)=>scope.getByRole('button',{name,exact:true});
+const api=(path,method='GET',body)=>page.evaluate(async({path,method,body})=>{
+ const profile=(await (await fetch('/api/auth/me')).json()).id;
+ const headers={'X-UD-Profile':profile};
+ if(body!==undefined)headers['Content-Type']='application/json';
+ const response=await fetch('/api'+path,{method,headers,body:body===undefined?undefined:JSON.stringify(body)});
+ return {status:response.status,body:await response.json()};
+},{path,method,body});
+const ok=async(...args)=>{const r=await api(...args);assert.ok(r.status<400,JSON.stringify(r));return r.body};
+const action=async(path,act,method='POST')=>{
+ const pending=page.waitForResponse(r=>new URL(r.url()).pathname===('/api'+path)&&r.request().method()===method);
+ await act();const r=await pending;if(!r.ok())throw Error(method+' '+path+' '+await r.text());return r.json();
+};
+const until=async(fn,test,timeout=90000)=>{let r;for(const end=Date.now()+timeout;Date.now()<end;){r=await fn();if(test(r))return r;await new Promise(resolve=>setTimeout(resolve,300))}throw Error('Timed out: '+JSON.stringify(r).slice(0,800))};
+const picker=()=>page.locator('.team-picker').first();
+const selectCards=async(chars)=>{await picker().locator('.member-picker[aria-busy=false]').waitFor();for(const c of chars)await picker().locator('.character-card').filter({hasText:c.name}).click()};
+const openFormation=async()=>{const formation=picker().locator('.team-preset-formations');await formation.locator('summary').click();return formation};
+const choosePreset=async(id)=>{const p=picker().getByLabel('Load team preset',{exact:true});await p.selectOption(id);await picker().locator('.team-picker-chip').first().waitFor()};
+try{
+ await page.goto(url,{waitUntil:'networkidle'});
+ await page.getByLabel('Username').fill('qol-browser');await page.getByLabel('Password',{exact:true}).fill('test-password-123');
+ await page.getByLabel('Game mode').selectOption('sandbox');
+ await button('Create account').click();await nav('Headquarters').waitFor();
+ await nav('Settings').click();
+ await page.locator('select').filter({has:page.locator('option[value="mock"]')}).selectOption('mock');
+ await action('/settings',()=>button('Save settings').click(),'PATCH');
+ // Actual mock generation jobs are the only recruitment history source.
+ await ok('/jobs','POST',{token:'custom',count:2,seed:702,overrides:{rank:3,archetype:'marksman'}});
+ await ok('/jobs','POST',{token:'custom',count:1,seed:800,overrides:{rank:6,archetype:'medic'}});
+ const queue=await until(()=>ok('/jobs'),x=>x.counts.complete===3);
+ const original=await ok('/recruitment-history');assert.equal(original.total,3);
+ assert.deepEqual(original.overall.rarities,{'1':0,'2':0,'3':2,'4':0,'5':0,'6':1});
+ const rawRoster=(await ok('/characters?limit=100')).characters;
+ assert.equal(rawRoster.length,3);
+ const chars=[];for(const c of rawRoster)chars.push(await ok('/characters/'+c.id,'PATCH',{rank:6,level:100}));
+ // Cleared queue entries and original rarity are still visible.
+ await nav('Recruit').click();
+ const history=page.locator('.recruitment-history');
+ await history.getByRole('heading',{name:'Recruitment history',exact:true}).waitFor();
+ await history.getByText('3 matching draws',{exact:true}).waitFor();
+ page.once('dialog',d=>d.accept());await action('/jobs/clear',()=>button('Clear finished').click());
+ await page.getByText('Queue is empty',{exact:true}).waitFor();
+ await history.getByLabel('Original rank',{exact:true}).selectOption('3');
+ await history.getByText('2 matching draws',{exact:true}).waitFor();
+ const visible=history.locator('[data-recruit-job-id]');
+ assert.equal(await visible.count(),2);
+ assert.ok((await visible.first().innerText()).includes('→ 6★'));
+ const first=original.records.find(r=>r.rank===3);
+ await history.getByLabel('Search recruitment history',{exact:true}).fill(first.name);
+ await history.getByText('1 matching draws',{exact:true}).waitFor();
+ assert.equal(await history.locator('[data-recruit-job-id="'+first.id+'"]').count(),1);
+ await history.getByLabel('Pity guarantees only',{exact:true}).check();
+ await history.getByText('No matching recruitment draws.',{exact:true}).waitFor();
+ assert.equal((await ok('/recruitment-history')).overall.draws,3);
+ console.log('PASS real recruitment history preserves hidden entries, original rarity after promotion, name/rank/pity filters and totals');
+ // Create a persistent named team directly in pre-battle selection.
+ await nav('Arena').click();
+ await selectCards(chars.slice(0,2));
+ let formations=await openFormation();
+ await formations.getByLabel('Formation for '+chars[0].name,{exact:true}).selectOption('front');
+ await formations.getByLabel('Formation for '+chars[1].name,{exact:true}).selectOption('back');
+ await picker().getByLabel('Preset name',{exact:true}).fill('Noir strike team');
+ const saved=await action('/teams',()=>button('Save team preset',picker()).click());
+ assert.deepEqual(saved.data.members,chars.slice(0,2).map(c=>c.id));
+ assert.deepEqual(saved.data.formation,{[chars[0].id]:'front',[chars[1].id]:'back'});
+ await picker().getByText('Team preset saved',{exact:true}).waitFor();
+ const other=page.locator('.team-picker').nth(1).getByLabel('Load team preset',{exact:true});
+ const option=other.locator('option[value="'+saved.id+'"]');
+ await option.waitFor({state:'attached'});assert.equal(await option.evaluate(o=>o.disabled),true);
+ const before=await ok('/auth/me'),oldBattles=(await ok('/battles')).length,oldGear=(await ok('/gear')).total;
+ const preview=await action('/battles/loot-odds',()=>button('Preview loot odds').click());
+ assert.equal(preview.loot.count,1);assert.equal(preview.loot.rolls[0].rarity['6'],0);
+ await page.getByRole('heading',{name:'Loot and drop chances',exact:true}).waitFor();
+ assert.equal((await ok('/battles')).length,oldBattles);assert.equal((await ok('/gear')).total,oldGear);
+ assert.equal((await ok('/auth/me')).points,before.points);
+ // Same saved team after reload, used in campaign and then farming.
+ await page.reload({waitUntil:'networkidle'});await nav('Campaign').click();await button('Enter mission').first().click();await choosePreset(saved.id);
+ assert.equal(await picker().locator('.team-picker-chip').count(),2);
+ formations=await openFormation();
+ assert.equal(await formations.getByLabel('Formation for '+chars[0].name,{exact:true}).inputValue(),'front');
+ assert.equal(await formations.getByLabel('Formation for '+chars[1].name,{exact:true}).inputValue(),'back');
+ // Update just the selected team, keeping the persistent ID.
+ await selectCards([chars[2]]);
+ page.once('dialog',d=>d.accept());
+ const updated=await action('/teams/'+saved.id,()=>button('Update team preset',picker()).click(),'PUT');
+ assert.equal(updated.id,saved.id);assert.equal(updated.data.members.length,3);
+ const battle=await action('/battles',()=>button('Start battle').click());
+ assert.equal(battle.units.find(u=>u.character===chars[0].id).formation,'front');
+ await action('/battles/'+battle.id+'/move',()=>button('Instant').click());
+ await page.getByRole('heading',{name:'Team A victorious',exact:true}).waitFor();
+ await button('Back to battle setup').click();
+ await page.getByLabel('Repeat battles',{exact:true}).fill('1');
+ const farm=await action('/farming',()=>button('Start auto-farm').click());
+ assert.deepEqual(farm.members,updated.data.members);assert.deepEqual(Object.fromEntries(farm.members.map(id=>[id,farm.formation[id]??'mid'])),updated.data.formation);
+ await until(()=>ok('/farming/'+farm.id),d=>d.status==='complete');
+ // Raid and tower share the same picker. Preview final raid drops, not stage 1.
+ await nav('Raids').click();await button('Enter raid').first().click();await choosePreset(saved.id);
+ const raid=await action('/battles/loot-odds',()=>button('Preview loot odds').click());
+ assert.equal(raid.loot.count,3);assert.equal(raid.loot.rolls[0].set_id,'museum_relics');assert.equal(raid.loot.level,10);
+ await page.getByRole('heading',{name:'Museum Relics',exact:true}).waitFor();
+ await nav('Tower').click();await button('Climb floor').first().click();await choosePreset(saved.id);
+ const tower=await action('/battles/loot-odds',()=>button('Preview loot odds').click());
+ assert.equal(tower.first_victory_only,true);assert.equal(tower.loot.count,0);
+ await page.getByText('No equipment drops in this encounter.',{exact:true}).waitFor();
+ console.log('PASS persistent team presets, update + formation, overlapping opponent exclusion, read-only exact arena/raid/tower loot preview, campaign + farming reuse');
+ assert.deepEqual(errors,[]);assert.deepEqual(external,[]);
+ console.log('PASS no page errors or external browser requests');
+}catch(e){
+ console.error(e,{errors,external});await page.screenshot({path:'test-output/qol-browser-failure.png',fullPage:true}).catch(()=>{});throw e;
+}finally{await browser.close()}

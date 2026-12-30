@@ -1,0 +1,39 @@
+.talent-graph-container{min-width:0;margin-top:1rem}
+.talent-tree-chooser{display:flex;flex-wrap:wrap;gap:.45rem;margin:.5rem 0 1rem}
+.talent-tree-chooser>button{display:flex;align-items:center;gap:.45rem;text-align:left;max-width:100%;padding:.55rem .65rem}
+.talent-tree-chooser>button span{display:grid;gap:.2rem}
+.talent-tree-chooser>button small{font-size:.67rem}
+.talent-graph-heading{margin:.5rem 0}
+.talent-graph-heading h3{margin:.2rem 0}
+.talent-graph-heading p{margin:.2rem 0;max-width:650px;font-size:.8rem}
+.talent-graph-tools{gap:.3rem}
+.talent-graph-tools button{padding:.35rem .5rem;font-size:.73rem}
+.talent-graph-layout{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(205px,1fr);gap:.65rem}
+.talent-graph-viewport{position:relative;overflow:hidden;height:clamp(380px,55vh,680px);border:1px solid var(--line);border-radius:8px;touch-action:none;cursor:grab;background:radial-gradient(ellipse at center,var(--wb-panel),var(--wb-bg));background-size:cover;background-position:center}
+.talent-graph-viewport:active{cursor:grabbing}
+.talent-graph-world{position:absolute;left:0;top:0;transform-origin:0 0;pointer-events:none}
+.talent-graph-edges{position:absolute;inset:0;overflow:visible}
+.talent-graph-edges path{fill:none;stroke-width:3}
+.talent-graph-edges .edge-active{stroke:var(--gold)}
+.talent-graph-edges .edge-locked{stroke:var(--line);stroke-dasharray:7 5}
+.talent-graph-node{position:absolute;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:.18rem;padding:.3rem;border:1px solid var(--line);background:var(--wb-panel);color:var(--wb-text);border-radius:7px;pointer-events:auto;font-size:.74rem;line-height:1.12;box-shadow:0 4px 12px #0006;white-space:normal;text-align:center;overflow:hidden}
+.talent-graph-node b{max-width:100%;overflow-wrap:anywhere}
+.talent-graph-node small{font-size:.62rem;color:var(--wb-muted)}
+[data-world-theme=custom] button.talent-graph-node:not(.secondary){background:var(--wb-panel);color:var(--wb-text);border-color:var(--line)}
+.talent-graph-node.learned{border-color:var(--wb-color-c5fc68d,#5fc68d)!important}
+.talent-graph-node.available{border-color:var(--gold)!important;box-shadow:0 0 10px color-mix(in srgb,var(--gold) 32%,transparent)}
+.talent-graph-node.selected{outline:2px solid var(--gold);outline-offset:3px}
+.talent-graph-detail{border:1px solid var(--line);border-radius:8px;padding:.7rem;background:var(--wb-panel);display:flex;flex-direction:column;gap:.45rem;min-width:0}
+.talent-graph-detail h3{font-size:1.03rem;margin:.1rem 0}
+.talent-graph-detail p{font-size:.8rem;margin:.15rem 0}
+.talent-graph-detail .talent-prerequisites{display:grid;gap:.25rem;font-size:.73rem;color:var(--wb-muted)}
+.talent-graph-detail>button{padding:.45rem .3rem;font-size:.77rem}
+.talent-graph-hint{display:flex;align-items:center;gap:.35rem;color:var(--wb-muted);font-size:.72rem;margin:.45rem 0}
+@media(max-width:850px){.talent-graph-layout{grid-template-columns:1fr}.talent-graph-viewport{height:470px}}
+/* Locked nodes remain inspectable but clearly visually distinct from learned and available paths. */
+.talent-graph-world button.talent-graph-node:not(.available):not(.learned){background:color-mix(in srgb,var(--wb-bg) 78%,var(--wb-secondary))!important;border-color:color-mix(in srgb,var(--wb-muted) 50%,var(--wb-bg))!important;color:var(--wb-text)!important;box-shadow:none}
+.talent-graph-world button.talent-graph-node:not(.available):not(.learned) .asset-icon{opacity:.52}
+.talent-graph-world button.talent-graph-node:not(.available):not(.learned) small{color:var(--wb-muted)}
+.talent-graph-world button.talent-graph-node.available{background:color-mix(in srgb,var(--wb-accent) 28%,var(--wb-panel))!important;color:var(--wb-text)!important;border-color:var(--wb-accent)!important}
+.talent-graph-world button.talent-graph-node.learned{background:color-mix(in srgb,var(--wb-accent) 17%,var(--wb-panel))!important;color:var(--wb-text)!important}
+.talent-graph-world button.talent-graph-node.selected{outline-color:var(--wb-accent);outline-width:3px;box-shadow:0 0 16px color-mix(in srgb,var(--wb-accent) 40%,transparent)}

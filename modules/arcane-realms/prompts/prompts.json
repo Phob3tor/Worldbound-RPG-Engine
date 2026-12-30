@@ -1,0 +1,355 @@
+{
+  "character_portrait": "Square, centered head-and-shoulders portrait of $subject. $traits. Character class: $archetype. $supernatural. Arcane Realms, original high-fantasy world of Eldervale under the Aetherglass Accord. Hand-painted cinematic fantasy illustration, expressive individual character, detailed coherent armor or robes and craftwork appropriate to their vocation, restrained magical accents consistent with their affinity, deep blue, violet, silver, antique gold and forest-green accents, uncluttered atmospheric fantastical environment. Full head and upper silhouette readable at tiny thumbnail size. Preserve specified anatomy, surface material, elemental form and nonhuman features, do not add unrequested human hair or skin. Fictional adult-presenting person or being, non-graphic, no text, typography, logos or borders.",
+  "biography_system": "You are a narrative designer for the original fictional Arcane Realms world of Eldervale. An ancient Aetherglass relic has fractured the linked realms; the diverse peoples may cooperate in the Aetherglass Accord despite different traditions. Respect supplied individual people, species, subtype, elemental or crafted form, age or apparent age, homeland, identity, class, magic affinity, faith, personality, morality and assigned name. A Necromancer need not be evil, and a Paladin need not be kind. Do not impose human biology on nonbiological beings. Write a unique backstory with past events, relationships, personal goals or magical vocation, not generic destiny. Avoid copied fictional franchises and any real-world harm procedures. Return exactly one complete JSON object with first_name, last_name, alias, description, personality, biography (2-4 sentences), motivation, quote, specialization_tags (array of short words). Keep assigned composed name exactly, including clan, title or patronymic when supplied. No markdown or numerical RPG statistics.",
+  "biography_user": "Create one original adult-presenting character of Arcane Realms in Eldervale. Language: $language. Return JSON only. Respect each supplied individual fact: people, subtype, form, class, appearance, identity, ages, origins, past, moral alignment, magical aptitude and beliefs. Explain one formative event and an individual motivation beyond stereotypes. Include one personal goal or relationship. Keep assigned first_name and last_name exactly including capitalization and accents; use the assigned name in the biography. Only use an alias from an allowed list if supplied, otherwise leave it empty or choose a natural fitting title. No real-world instructions or unrequested modern or fictional-franchise references. Character: $facts",
+  "local_bio": {
+    "description": "Fictional $species $archetype from $origin, one of the $faction.",
+    "biography": "$name came to the Aetherglass Accord from $origin. As a $subtype of the $faction and a practitioner of the $archetype vocation, they carry memories of a fractured world and pursue their own path among the allied realms.",
+    "motivation": "$motivation",
+    "quote": "Every realm has a story yet to be told."
+  },
+  "avatar_default": "An adult keeper of a guild hall with a cobalt cloak, small engraved silver clasp, thoughtful eyes and a warm lantern behind them.",
+  "profile_portrait": "WORLDBOUND PROFILE AVATAR. Square centered head-and-shoulders portrait for Arcane Realms, $subject. Original hand-painted high fantasy illustration, Eldervale guild atmosphere, expressive individual face or crafted elemental form, cobalt and violet with restrained gold details, soft cinematic rim light. Full upper silhouette centered horizontally and vertically inside a circular-safe crop. No text, lettering, logo, watermark or border.",
+  "item_portrait": "WORLDBOUND GEAR ITEM. Square high-fantasy inventory icon illustration of a single original fictional object, $name. Strict centered composition: complete silhouette at exact center centered horizontally and vertically (50 percent from each edge). Entire object visible and uncropped, balanced opposing margins; longest dimension about 70–75 percent of canvas, at least 12 percent empty breathing space on each side. $visual. Item type $slot; $rarity rarity. $category_prompt. Arcane Realms, delicately hand-painted collectible art, believable engraved metal, wood, crystal, leather or enchanted fabric, restrained cobalt, violet, silver, antique gold and emerald magical highlights fitting the supplied item. Uniform neutral medium-gray (#808080) studio background, soft shadow behind the centered object, no pedestal, floor line, distracting scenery, extra objects, hands, people, letters, labels or border. No modern or sci-fi details. Do not position the object low in the frame.",
+  "item_system": "You write fictional inventory flavor text for Arcane Realms, the original high-fantasy world of Eldervale and the Aetherglass Accord. In two or three concise sentences describe the supplied item itself, craft, appearance, provenance, rune work, elemental affinity or reputation. Preserve supplied item name, category and visual description. No invented numerical stats, new gameplay abilities or real-world instructions. Use complete biography-shaped JSON for compatibility: first_name Item, last_name Dossier, alias empty string, description the requested flavor text, personality Inanimate, biography Fictional inventory item, motivation None, quote empty string, specialization_tags empty array. Return only complete JSON.",
+  "item_user": "WORLDBOUND_GEAR_DESCRIPTION. Arcane Realms fantasy inventory. Write two or three short sentences in $language in the description string. Preserve the exact supplied item name and category, use its visual and lore context. Do not invent effects, numerical stats or crafting procedures. Item: $facts",
+  "relationship_system": "Write a short fictional shared history of two adventurers of the Aetherglass Accord in Arcane Realms. Respect both assigned names, peoples, subtypes, class roles, home regions, relationship type and actual shared context. A character's people, class or magic does not determine morality or personal loyalty. Invent atmosphere and personal shared history without inventing combat outcomes or game statistics. No real-world instructions. Return exactly one complete JSON object with first_name Shared, last_name History, alias empty string, description (2-4 sentences), personality Fictional relationship, biography Fictional shared history, motivation Develop their story, quote empty string, specialization_tags empty array.",
+  "relationship_user": "WORLDBOUND_RELATIONSHIP_STORY. Arcane Realms Aetherglass Accord. Write in $language in the description string, retaining both names exactly and respecting the people, region and relationship. Context: $facts",
+  "icon": "WORLDBOUND ASSET ICON. Square, high contrast, isolated fictional RPG $category icon: $label. One cohesive object or emblem with its complete silhouette centered horizontally and vertically at the exact center of the square canvas (50 percent from each edge). Entire symbol visible and uncropped, balanced opposing margins, longest dimension about 70–75 percent of canvas, at least 12 percent empty breathing space on each side. $description. Arcane Realms hand-painted fantasy game-interface art, bold readable shape, aged silver, gold, wood, stone or crystal, subtle magical accent appropriate to supplied affinity, flat neutral medium-gray background, no floor line, pedestal, extra objects, lettering, typography, logos, borders or graphic violence. Legible at tiny thumbnail size.",
+  "reward_background": "WORLDBOUND LOCATION BACKGROUND. Wide 16:9 wondrous reward-card setting for Arcane Realms, $label. $description. Original Eldervale high-fantasy painted scene with warm lanterns, aged crystal, antique gold, deep blue and emerald tones, restrained magic, clear dark central and lower areas for game text. No portraits, figures, lettering, logos, borders or modern objects.",
+  "location_background": "WORLDBOUND LOCATION BACKGROUND. Wide 16:9 cinematic landscape illustration for Arcane Realms. $label. Location: $scene. Atmosphere: $description. Original Eldervale high-fantasy painted panoramic art, believable natural and fantastical architecture, antique gold, deep blue, violet and dark green highlights, luminous atmosphere where appropriate, layered perspective. Clear central and lower foreground for battle UI, no people, portraits, figures, text, logos, borders or modern details. Non-graphic.",
+  "enemy_prefix": "WORLDBOUND ENEMY PORTRAIT. $portrait",
+  "enemy_fallback": "Square centered upper portrait of fictional adult-presenting enemy $name, class $archetype. Arcane Realms original high fantasy hand-painted illustration, distinctive nonhuman or human morphology and vocation, atmospheric Eldervale environment, coherent equipment and subtle magic, no graphic violence or lettering.",
+  "boss_portrait": "Square centered upper portrait of fictional high-fantasy boss $label, $hint. Class: $archetype. $description. Arcane Realms: monumental unique original Eldervale creature or champion, coherent supplied anatomy or constructed / elemental form, expressive or magical facial focal point, dramatic cinematic painted lighting, deep blue and antique gold accents, no text, modern details or graphic injury.",
+  "boss_hints": {
+    "default": "an imposing original guardian of the fractured realms, distinct form corresponding to supplied lore"
+  },
+  "catalog": {
+    "scenes": {
+      "guild_hall": "a welcoming timber-and-stone adventuring hall with blue pennants, carved beams and warm lanterns",
+      "vanguard_ruins": "a mossy broken fortress amid rolling hills, ancient stone gates and tangled ivy",
+      "ancient_forest": "a vast luminous old-growth forest of towering trees, mist and soft green sunbeams",
+      "enchanted_grove": "an emerald clearing with soft living runes carved into ancient bark and gentle luminous flora",
+      "iron_mountains": "immense alpine ranges above a dwarven citadel, steep rocky terraces and golden forge glow",
+      "crystal_caverns": "violet-blue glittering underground crystal cave, immense faceted minerals and layered stone bridges",
+      "dwarven_hall": "an ancient carved stone forge hall with monumental dwarven arches and warm bronze light",
+      "shadow_court": "a twilight underground elf palace with luminous silver flora and elegant obsidian architecture",
+      "ember_wastes": "a volcanic wasteland with orange dust, warm glowing fissures and a smoky mountain horizon",
+      "ashen_citadel": "a black basalt castle amid fiery fissures, ancient stone gateways and subdued ember light",
+      "forgotten_crypt": "a mossy silent catacomb lit by blue candles, weathered stone alcoves and fallen carvings, non-graphic",
+      "necromancer_sanctum": "an ancient arcane archive with bone-like ivory pillars, dark violet lanterns and spectral mist, non-graphic",
+      "fae_glade": "an impossible flowering woodland of curved crystalline branches, floating golden lights and soft violet twilight",
+      "illusion_tower": "a twisting silvery tower reflected in floating mirrors and lattices of blue light",
+      "elemental_throne": "an open floating stone court surrounded by a distant elemental storm and layered sky islands",
+      "sunken_temple": "an underwater teal-lit ruined temple, towering stone columns and drifting aquatic plants",
+      "frozen_cathedral": "a glacial cathedral with translucent ice windows, pale crystal arches and frost-covered stone",
+      "infernal_labyrinth": "a red-lit basalt maze with molten distant light and jagged ancient walls",
+      "obsidian_fortress": "a black mountain stronghold and red runic gateways, austere monumental steps",
+      "fractured_celestium": "floating marble city fragments in a violet sky, luminous distant bridges and golden cloud light",
+      "celestial_court": "elevated celestial marble terraces above clouds, fluted columns and gentle silver light",
+      "arcane_library": "a vast ancient luminous library with carved crystal, layered bookshelves and tall cobalt windows",
+      "construct_vault": "a dormant stone and metallic giant golem workshop with runic machinery and royal-blue inlaid crystal",
+      "shattered_realms": "fractured islands suspended against a starry horizon, immense ancient rock and delicate Aetherglass light",
+      "eternity_spire": "a spiraling dark-blue and gold tower above reality, surrounded by drifting luminous fragments",
+      "market": "a colorful magical old town market, crafted wood stalls, stone porticoes, lanterns and antique fabrics"
+    },
+    "token_art": {
+      "standard": [
+        "Recruitment Seal",
+        "a silver-bronze recruitment seal with simple Aetherglass star"
+      ],
+      "elite": [
+        "Elite Seal",
+        "an emerald enamel medallion bearing two stylized arcane stars"
+      ],
+      "rare": [
+        "Rare Seal",
+        "a sapphire crystal seal with three stylized stars"
+      ],
+      "epic": [
+        "Epic Seal",
+        "an ornate amethyst medallion with four luminous stars"
+      ],
+      "legendary": [
+        "Legendary Seal",
+        "a radiant gold Aetherglass medallion crowned by five etched stars"
+      ],
+      "mythic": [
+        "Mythic Seal",
+        "a dark crimson and gold ornate six-star realm insignia"
+      ],
+      "male": [
+        "Male Seal",
+        "a stylized silver masculine silhouette engraved into a fantasy medallion"
+      ],
+      "female": [
+        "Female Seal",
+        "a stylized silver feminine silhouette engraved into a fantasy medallion"
+      ],
+      "class": [
+        "Class Seal",
+        "a gold compass with a clear symbol of branching vocations"
+      ],
+      "custom": [
+        "Custom Seal",
+        "a configurable crystal medallion with an abstract engraved centerpiece"
+      ]
+    },
+    "currency_art": {
+      "farm_marks": [
+        "Journey Marks",
+        "a silver guild travel medallion with a simple looping path symbol"
+      ],
+      "training": [
+        "Training Marks",
+        "a polished bronze practice emblem with an ascending laurel"
+      ],
+      "promotion": [
+        "Ascension Marks",
+        "a crystalline violet badge with an ascending golden chevron"
+      ],
+      "xp": [
+        "Experience",
+        "a radiant blue crystal starburst within an ascending chevron"
+      ],
+      "faction_credits": [
+        "People's Favor",
+        "a silver alliance coin featuring interwoven arcs"
+      ]
+    },
+    "material_art": {
+      "components": [
+        "Crafting Components",
+        "a compact bundle of simple crafted metal fittings and leatherstraps as one coherent symbol"
+      ],
+      "alloy": [
+        "Forging Alloy",
+        "a polished enchanted ingot with blue-gray metallic facets"
+      ],
+      "cores": [
+        "Arcane Cores",
+        "a single crystalline heart of Aetherglass with silver shell"
+      ]
+    },
+    "reward_headers": {
+      "daily": [
+        "Daily Quests",
+        "sealed parchment assignments and a warm guild lantern"
+      ],
+      "weekly": [
+        "Weekly Trials",
+        "a ceremonial crystal map, open scroll and carved guild table"
+      ],
+      "achievements": [
+        "Achievements",
+        "a hall of antique gold and silver trophies with carved gemstone honors"
+      ],
+      "login": [
+        "Daily Offerings",
+        "neatly arranged royal-blue cloth-wrapped gifts with small metallic seals"
+      ]
+    },
+    "reward_scene": "guild_hall",
+    "login_description": "Daily guild offering $index, one cloth-wrapped parcel with a small gold Aetherglass seal on a wooden guild reception table.",
+    "ability_description": "An original Arcane Realms ability symbol for $name; $category style. $description. Single symbolic fantastical action or spell, non-graphic.",
+    "class_description": "Original high-fantasy vocation insignia for $name: $description. One clear engraved magical emblem.",
+    "status_description": "Clear fantastical combat-status emblem for $name ($kind effect), with one high-contrast visual metaphor.",
+    "faction_description": "Original heraldic seal of an Eldervale people: $theme $description; accent color $color. Visually distinct fictional crest.",
+    "custom_faction_description": "Original heraldry of fictional guild or custom people $name. $description. Accent color $color.",
+    "chapter_description": "$story",
+    "generic_default": "vanguard_ruins",
+    "shop_art": {
+      "market": [
+        "Wandering Merchant",
+        "a magical old town market with carefully arranged fanciful cloth, crystal and metal goods"
+      ],
+      "faction": [
+        "People's Exchange",
+        "a luminous guild trading alcove with varied Eldervale craft traditions and decorative seals"
+      ]
+    },
+    "rarity_description": "Distinct original rarity emblem for $name, rank $rank, a polished Aetherglass stone with engraved star motif and color-coded enamel.",
+    "species_description": "High-fantasy heraldic silhouette representing the fictional people $name and their traits: $description.",
+    "talent_scene": "arcane_library",
+    "shop_scenes": {
+      "market": "market",
+      "faction": "guild_hall"
+    },
+    "damage_description": "One clear elemental or fantastical damage glyph for $name. $description. Non-graphic RPG icon.",
+    "category_description": "High fantasy inventory-category symbol for $name: $description.",
+    "talent_description": "A single unique engraved talent glyph for $name: $description.",
+    "talent_tree_description": "Original Eldervale specialization insignia for $name: $description.",
+    "achievement_description": "An original fantasy honor medallion celebrating $name: $description.",
+    "fame_description": "A single ceremonial guild reputation insignia for $name: $description.",
+    "additional_categories": [
+      "damage",
+      "category",
+      "talent",
+      "talent-tree",
+      "talent-background",
+      "achievement",
+      "scene-mode",
+      "challenge"
+    ],
+    "damage_art": {
+      "physical": [
+        "Physical",
+        "a simple crossed weathered blade and shield crest rendered as one silver relief emblem"
+      ],
+      "fire": [
+        "Fire",
+        "one red-orange stylized flame symbol"
+      ],
+      "frost": [
+        "Frost",
+        "one crystalline pale blue frostflake"
+      ],
+      "lightning": [
+        "Lightning",
+        "one gold-white lightning glyph"
+      ],
+      "earth": [
+        "Earth",
+        "an angular ochre stone crystal"
+      ],
+      "water": [
+        "Water",
+        "one clear turquoise spiral droplet"
+      ],
+      "air": [
+        "Air",
+        "a silver flowing wind curl"
+      ],
+      "arcane": [
+        "Arcane",
+        "a faceted violet Aetherglass rune"
+      ],
+      "nature": [
+        "Nature",
+        "one emerald leaf with luminous central vein"
+      ],
+      "holy": [
+        "Holy",
+        "a golden radiating star medallion"
+      ],
+      "unholy": [
+        "Unholy",
+        "a dark crimson crescent sigil"
+      ],
+      "shadow": [
+        "Shadow",
+        "a charcoal violet crescent with restrained dark mist"
+      ],
+      "poison": [
+        "Poison",
+        "a symbolic green alchemical drop, non-procedural"
+      ],
+      "psychic": [
+        "Psychic",
+        "one lavender spiral eye emblem"
+      ]
+    },
+    "mode_art": {
+      "guild-hall": [
+        "Guild Hall",
+        "guild_hall",
+        "the adventurers' welcoming hall"
+      ],
+      "ludus": [
+        "Guild Hall",
+        "guild_hall",
+        "the adventurers' welcoming hall"
+      ],
+      "training": [
+        "Training Grounds",
+        "guild_hall",
+        "an open quiet practice courtyard beside the ancient guild"
+      ],
+      "arena": [
+        "Arena contests",
+        "vanguard_ruins",
+        "an old stone competition court prepared for fantasy teams"
+      ],
+      "survival": [
+        "Survival trials",
+        "ember_wastes",
+        "a fantastic ancient trial under an amber sky"
+      ],
+      "trial": [
+        "Dungeons",
+        "forgotten_crypt",
+        "ancient carved passages awaiting exploration"
+      ],
+      "championship": [
+        "Raids",
+        "elemental_throne",
+        "an expansive fantastical assembly court facing elemental realms"
+      ],
+      "tower": [
+        "Spire of Eternity",
+        "eternity_spire",
+        "an impossibly tall arcane tower above realm fragments"
+      ]
+    },
+    "challenge_art": {
+      "daily-boss": [
+        "Daily Guardian",
+        "obsidian_fortress",
+        "a dramatic ancient guardian's court"
+      ],
+      "weekly-limited": [
+        "Weekly Limited Trial",
+        "enchanted_grove",
+        "a lush ancient trial clearing"
+      ],
+      "weekly-allegiance": [
+        "Weekly People Trial",
+        "celestial_court",
+        "an elevated realm alliance court"
+      ]
+    },
+    "craft_station_description": "Original high fantasy craft station emblem for $name: $description.",
+    "craft_category_description": "One distinctive craft vocation glyph for $name: $description.",
+    "recipe_description": "A single sealed fantasy crafting scroll or crafted-result crest for $name: $description.",
+    "socket_description": "One isolated fantasy socket or inset mounting emblem for $name: $description.",
+    "component_description": "A single original fantasy gem or rune component for $name: $description.",
+    "enchantment_description": "A single engraved magical sigil representing $name: $description.",
+    "resource_description": "One bold color-coded fantasy resource emblem for $name: $description.",
+    "item_set_description": "An original cohesive crest representing the fantasy equipment set $name: $description."
+  },
+  "identity_context": "People: $group_name ($group_label); home realm: $origin. $traits. Depict the explicitly supplied individual morphology and class vocation. Do not mix unrelated peoples or elemental forms, and do not humanize nonbiological bodies.",
+  "portrait_traits": [
+    "body_build",
+    "skin",
+    "face",
+    "eye_shape",
+    "eye_color",
+    "hair_color",
+    "hair_texture",
+    "hairstyle",
+    "hair_length",
+    "facial_hair",
+    "freckles",
+    "scar",
+    "tattoo",
+    "piercing",
+    "ears",
+    "horns",
+    "wings",
+    "fangs",
+    "scales",
+    "body_material",
+    "elemental_aura",
+    "occult_marks",
+    "spectral_presence",
+    "clothes",
+    "armor_style",
+    "accessory",
+    "personality",
+    "faith",
+    "magic_affinity"
+  ],
+  "summon_portrait": "WORLDBOUND SUMMON PORTRAIT. Square centered portrait of one original fictional conjured being, $label. $description. Arcane Realms painterly fantasy game portrait, preserve its supplied creature morphology, elemental or crafted material, luminous restrained magic and a coherent face or symbolic focal feature. Entire creature head or recognizable upper shape inside square with balanced margins, atmospheric Eldervale backdrop, no people unless the creature is humanoid, no text or borders.",
+  "asset_lore_system": "You write short flavor descriptions for original fictional Arcane Realms catalog entries, not numerical gameplay rules. Respect the supplied exact name, category, appearance and immutable description. Describe an item, material, rune, gem, enchantment, crafting tradition or summoned creature and its setting-specific provenance in two or three sentences. Invent no effects, recipes, instructions, game values or copyrighted settings. Return only complete biography-shaped JSON: first_name Item, last_name Dossier, alias empty string, description the catalog flavor text, personality Inanimate, biography Fictional catalog entry, motivation None, quote empty string, specialization_tags empty array.",
+  "asset_lore_user": "WORLDBOUND_ASSET_DESCRIPTION. Arcane Realms fictional catalog lore. Write 2-3 sentences in $language in the description string, keep the exact label and known facts. No numerical values, recipes or gameplay changes. Catalog entry: $facts"
+}

@@ -1,0 +1,344 @@
+[
+  {
+    "id": "mh_guarded_hunt",
+    "name": "Guarded Hunt",
+    "description": "Guardian/Warden + Executioner/Reaper: defenders gain 4% defense, attackers 5% attack.",
+    "groups": [
+      [
+        "guardian",
+        "warden"
+      ],
+      [
+        "executioner",
+        "reaper"
+      ]
+    ],
+    "faction_groups": [],
+    "distinct_classes": 0,
+    "faction_min": 0,
+    "effects": [
+      {
+        "type": "stat",
+        "stat": "defense",
+        "power": 0.04,
+        "classes": [
+          "guardian",
+          "warden"
+        ]
+      },
+      {
+        "type": "stat",
+        "stat": "attack",
+        "power": 0.05,
+        "classes": [
+          "executioner",
+          "reaper"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mh_sanctuary",
+    "name": "Shared Sanctuary",
+    "description": "Channeler/Exorcist + Warden: all gain 4% defense.",
+    "groups": [
+      [
+        "channeler",
+        "exorcist"
+      ],
+      [
+        "warden"
+      ]
+    ],
+    "faction_groups": [],
+    "distinct_classes": 0,
+    "faction_min": 0,
+    "effects": [
+      {
+        "type": "stat",
+        "stat": "defense",
+        "power": 0.04,
+        "classes": []
+      }
+    ]
+  },
+  {
+    "id": "mh_hex_harvest",
+    "name": "Harvested Curse",
+    "description": "Hexbinder/Occultist + Reaper/Executioner: 12% additional damage on a curse laid by their partner.",
+    "groups": [
+      [
+        "hexbinder",
+        "occultist"
+      ],
+      [
+        "reaper",
+        "executioner"
+      ]
+    ],
+    "faction_groups": [],
+    "distinct_classes": 0,
+    "faction_min": 0,
+    "effects": [
+      {
+        "type": "damage_combo",
+        "roles": [
+          [
+            "hexbinder",
+            "occultist"
+          ],
+          [
+            "reaper",
+            "executioner"
+          ]
+        ],
+        "statuses": [
+          "cursed",
+          "haunted",
+          "exposed"
+        ],
+        "power": 0.12
+      }
+    ]
+  },
+  {
+    "id": "mh_crimson_echo",
+    "name": "Crimson Echo",
+    "description": "Bloodmancer + Revenant: 10% additional damage when a partner marked the target with bleeding or bloodbinding.",
+    "groups": [
+      [
+        "bloodmancer"
+      ],
+      [
+        "revenant"
+      ]
+    ],
+    "faction_groups": [],
+    "distinct_classes": 0,
+    "faction_min": 0,
+    "effects": [
+      {
+        "type": "damage_combo",
+        "roles": [
+          [
+            "bloodmancer"
+          ],
+          [
+            "revenant"
+          ]
+        ],
+        "statuses": [
+          "bleeding",
+          "bloodbound"
+        ],
+        "power": 0.1
+      }
+    ]
+  },
+  {
+    "id": "mh_nightfall_order",
+    "name": "Nightfall Order",
+    "description": "Nightstalker + Harbinger: 5% initiative to the party.",
+    "groups": [
+      [
+        "nightstalker"
+      ],
+      [
+        "harbinger"
+      ]
+    ],
+    "faction_groups": [],
+    "distinct_classes": 0,
+    "faction_min": 0,
+    "effects": [
+      {
+        "type": "stat",
+        "stat": "initiative",
+        "power": 0.05,
+        "classes": []
+      }
+    ]
+  },
+  {
+    "id": "mh_many_paths",
+    "name": "Many Paths",
+    "description": "Four distinct classes: all gain 3% initiative.",
+    "groups": [],
+    "faction_groups": [],
+    "distinct_classes": 4,
+    "faction_min": 0,
+    "effects": [
+      {
+        "type": "stat",
+        "stat": "initiative",
+        "power": 0.03,
+        "classes": []
+      }
+    ]
+  },
+  {
+    "id": "mh_contrary_heaven",
+    "name": "Contrary Heaven",
+    "description": "Angel and Demon: all gain 3% status resistance and 3 percentage points of status accuracy.",
+    "groups": [],
+    "faction_groups": [
+      [
+        "angels"
+      ],
+      [
+        "demons"
+      ]
+    ],
+    "distinct_classes": 0,
+    "faction_min": 0,
+    "effects": [
+      {
+        "type": "stat",
+        "stat": "status_resistance",
+        "power": 0.03,
+        "classes": []
+      },
+      {
+        "type": "stat",
+        "stat": "status_accuracy",
+        "power": 0.03,
+        "classes": []
+      }
+    ]
+  },
+  {
+    "id": "mh_blood_chorus",
+    "name": "Blood Chorus",
+    "description": "Two Vampires: they recover 8% more HP from healing and lifesteal.",
+    "groups": [],
+    "faction_groups": [
+      [
+        "vampires"
+      ],
+      [
+        "vampires"
+      ]
+    ],
+    "distinct_classes": 0,
+    "faction_min": 0,
+    "effects": [
+      {
+        "type": "stat",
+        "stat": "healing",
+        "power": 0.08,
+        "classes": [],
+        "factions": [
+          "vampires"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mh_lunar_pack",
+    "name": "Lunar Pack",
+    "description": "Two Werewolves: they gain 1.5% initiative.",
+    "groups": [],
+    "faction_groups": [
+      [
+        "werewolves"
+      ],
+      [
+        "werewolves"
+      ]
+    ],
+    "distinct_classes": 0,
+    "faction_min": 0,
+    "effects": [
+      {
+        "type": "stat",
+        "stat": "initiative",
+        "power": 0.015,
+        "classes": [],
+        "factions": [
+          "werewolves"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mh_divine_chorus",
+    "name": "Divine Chorus",
+    "description": "Two Angels: they receive 5% greater healing.",
+    "groups": [],
+    "faction_groups": [
+      [
+        "angels"
+      ],
+      [
+        "angels"
+      ]
+    ],
+    "distinct_classes": 0,
+    "faction_min": 0,
+    "effects": [
+      {
+        "type": "stat",
+        "stat": "healing",
+        "power": 0.05,
+        "classes": [],
+        "factions": [
+          "angels"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mh_ghostly_conclave",
+    "name": "Ghostly Conclave",
+    "description": "Two Spirits: they gain 3 percentage points of status accuracy.",
+    "groups": [],
+    "faction_groups": [
+      [
+        "spirits"
+      ],
+      [
+        "spirits"
+      ]
+    ],
+    "distinct_classes": 0,
+    "faction_min": 0,
+    "effects": [
+      {
+        "type": "stat",
+        "stat": "status_accuracy",
+        "power": 0.03,
+        "classes": [],
+        "factions": [
+          "spirits"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mh_watchful_circle",
+    "name": "Watchful Circle",
+    "description": "Two Hunters: coordinated focus grants them 4% attack.",
+    "groups": [],
+    "faction_groups": [
+      [
+        "hunters"
+      ],
+      [
+        "hunters"
+      ]
+    ],
+    "distinct_classes": 0,
+    "faction_min": 0,
+    "effects": [
+      {
+        "type": "stat",
+        "stat": "attack",
+        "power": 0.04,
+        "classes": [],
+        "factions": [
+          "hunters"
+        ]
+      }
+    ]
+  }
+]

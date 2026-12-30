@@ -1,0 +1,648 @@
+{
+  "enabled": true,
+  "max_queue": 6,
+  "stations": {
+    "occult_workshop": {
+      "id": "occult_workshop",
+      "name": "Occult Workshop",
+      "description": "Occult Workshop prepares modular equipment.",
+      "icon_prompt": "Single centered occult workshop emblem on neutral gray background",
+      "background_prompt": "An atmospheric occult workshop from this world, no characters"
+    },
+    "relic_workshop": {
+      "id": "relic_workshop",
+      "name": "Relic Workshop",
+      "description": "Relic Workshop prepares modular equipment.",
+      "icon_prompt": "Single centered relic workshop emblem on neutral gray background",
+      "background_prompt": "An atmospheric relic workshop from this world, no characters"
+    },
+    "alchemy_lab": {
+      "id": "alchemy_lab",
+      "name": "Alchemy Lab",
+      "description": "Alchemy Lab prepares modular equipment.",
+      "icon_prompt": "Single centered alchemy lab emblem on neutral gray background",
+      "background_prompt": "An atmospheric alchemy lab from this world, no characters"
+    }
+  },
+  "categories": {
+    "reliccraft": {
+      "id": "reliccraft",
+      "name": "Relic Craft",
+      "description": "Relic Craft recipes for this setting.",
+      "icon_prompt": "Single centered relic craft emblem on neutral gray background"
+    },
+    "warding": {
+      "id": "warding",
+      "name": "Warding",
+      "description": "Warding recipes for this setting.",
+      "icon_prompt": "Single centered warding emblem on neutral gray background"
+    },
+    "elixirs": {
+      "id": "elixirs",
+      "name": "Occult Alchemy",
+      "description": "Occult Alchemy recipes for this setting.",
+      "icon_prompt": "Single centered occult alchemy emblem on neutral gray background"
+    }
+  },
+  "recipes": {
+    "craft_ward_stone": {
+      "id": "craft_ward_stone",
+      "name": "Craft Ward Stone",
+      "description": "Craft Ward Stone: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "occult_workshop",
+      "category": "reliccraft",
+      "cost": {
+        "training": 5,
+        "promotion": 0,
+        "materials": {
+          "components": 4,
+          "alloy": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "ward_stone",
+        "amount": 1
+      },
+      "duration": 5,
+      "icon_prompt": "Centered occult component emblem for ward stone"
+    },
+    "craft_moonstone_fragment": {
+      "id": "craft_moonstone_fragment",
+      "name": "Craft Moonstone Fragment",
+      "description": "Craft Moonstone Fragment: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "relic_workshop",
+      "category": "warding",
+      "cost": {
+        "training": 5,
+        "promotion": 0,
+        "materials": {
+          "components": 4,
+          "alloy": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "moonstone_fragment",
+        "amount": 1
+      },
+      "duration": 5,
+      "icon_prompt": "Centered occult component emblem for moonstone fragment"
+    },
+    "craft_blood_shard": {
+      "id": "craft_blood_shard",
+      "name": "Craft Blood Shard",
+      "description": "Craft Blood Shard: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "alchemy_lab",
+      "category": "elixirs",
+      "cost": {
+        "training": 5,
+        "promotion": 0,
+        "materials": {
+          "components": 4,
+          "alloy": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "blood_shard",
+        "amount": 1
+      },
+      "duration": 5,
+      "icon_prompt": "Centered occult component emblem for blood shard"
+    },
+    "craft_spirit_rune": {
+      "id": "craft_spirit_rune",
+      "name": "Craft Spirit Rune",
+      "description": "Craft Spirit Rune: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "occult_workshop",
+      "category": "reliccraft",
+      "cost": {
+        "training": 5,
+        "promotion": 0,
+        "materials": {
+          "components": 4,
+          "alloy": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "spirit_rune",
+        "amount": 1
+      },
+      "duration": 5,
+      "icon_prompt": "Centered occult component emblem for spirit rune"
+    },
+    "craft_armor_0": {
+      "id": "craft_armor_0",
+      "name": "Basic Warding Garment",
+      "description": "Basic Warding Garment: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "occult_workshop",
+      "category": "reliccraft",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "components": 6,
+          "alloy": 0
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "armor:vigil_coat",
+          "armor:ritual_mantle",
+          "armor:phantom_shroud",
+          "armor:lunar_harness",
+          "armor:catacomb_cowl",
+          "armor:ashen_vestment",
+          "armor:sable_corslet",
+          "armor:raven_raiment",
+          "armor:thornweave_coat",
+          "armor:sanctuary_vest",
+          "armor:mirage_veil",
+          "armor:wolfhide_guard"
+        ],
+        "rarity_weights": {
+          "1": 7,
+          "2": 3
+        },
+        "level": 5,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered in-world equipment emblem for Basic Warding Garment, clear silhouette",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_armor_1": {
+      "id": "craft_armor_1",
+      "name": "Refined Warding Garment",
+      "description": "Refined Warding Garment: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "occult_workshop",
+      "category": "reliccraft",
+      "cost": {
+        "training": 14,
+        "promotion": 0,
+        "materials": {
+          "components": 9,
+          "alloy": 2
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "armor:vigil_coat",
+          "armor:ritual_mantle",
+          "armor:phantom_shroud",
+          "armor:lunar_harness",
+          "armor:catacomb_cowl",
+          "armor:ashen_vestment",
+          "armor:sable_corslet",
+          "armor:raven_raiment",
+          "armor:thornweave_coat",
+          "armor:sanctuary_vest",
+          "armor:mirage_veil",
+          "armor:wolfhide_guard"
+        ],
+        "rarity_weights": {
+          "3": 5,
+          "4": 4,
+          "5": 1
+        },
+        "level": 25,
+        "amount": 1
+      },
+      "duration": 15,
+      "icon_prompt": "Centered in-world equipment emblem for Refined Warding Garment, clear silhouette",
+      "unlocks": {
+        "min_level": 10
+      }
+    },
+    "craft_tool_0": {
+      "id": "craft_tool_0",
+      "name": "Basic Relic or Armament",
+      "description": "Basic Relic or Armament: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "relic_workshop",
+      "category": "warding",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "components": 6,
+          "alloy": 0
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "tool:rune_reliquary",
+          "tool:silverblade",
+          "tool:phantom_grimoire",
+          "tool:blood_grail",
+          "tool:ancestor_bell",
+          "tool:votive_lantern",
+          "tool:sanctified_scepter",
+          "tool:cinder_orb",
+          "tool:hex_prism",
+          "tool:consecrated_medallion",
+          "tool:revenant_standard",
+          "tool:lunar_sigil"
+        ],
+        "rarity_weights": {
+          "1": 7,
+          "2": 3
+        },
+        "level": 5,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered in-world equipment emblem for Basic Relic or Armament, clear silhouette",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_tool_1": {
+      "id": "craft_tool_1",
+      "name": "Refined Relic or Armament",
+      "description": "Refined Relic or Armament: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "relic_workshop",
+      "category": "warding",
+      "cost": {
+        "training": 14,
+        "promotion": 0,
+        "materials": {
+          "components": 9,
+          "alloy": 2
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "tool:rune_reliquary",
+          "tool:silverblade",
+          "tool:phantom_grimoire",
+          "tool:blood_grail",
+          "tool:ancestor_bell",
+          "tool:votive_lantern",
+          "tool:sanctified_scepter",
+          "tool:cinder_orb",
+          "tool:hex_prism",
+          "tool:consecrated_medallion",
+          "tool:revenant_standard",
+          "tool:lunar_sigil"
+        ],
+        "rarity_weights": {
+          "3": 5,
+          "4": 4,
+          "5": 1
+        },
+        "level": 25,
+        "amount": 1
+      },
+      "duration": 15,
+      "icon_prompt": "Centered in-world equipment emblem for Refined Relic or Armament, clear silhouette",
+      "unlocks": {
+        "min_level": 10
+      }
+    },
+    "craft_accessory_0": {
+      "id": "craft_accessory_0",
+      "name": "Basic Talisman",
+      "description": "Basic Talisman: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "alchemy_lab",
+      "category": "elixirs",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "components": 6,
+          "alloy": 0
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "accessory:ward_ring",
+          "accessory:spirit_locket",
+          "accessory:veil_pendant",
+          "accessory:obsidian_rosary",
+          "accessory:bloodstone_brooch",
+          "accessory:moon_charm",
+          "accessory:fallen_feather",
+          "accessory:mirror_mask",
+          "accessory:grave_seal",
+          "accessory:crown_shard",
+          "accessory:hollow_thread",
+          "accessory:dusk_circlet"
+        ],
+        "rarity_weights": {
+          "1": 7,
+          "2": 3
+        },
+        "level": 5,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered in-world equipment emblem for Basic Talisman, clear silhouette",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_accessory_1": {
+      "id": "craft_accessory_1",
+      "name": "Refined Talisman",
+      "description": "Refined Talisman: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "alchemy_lab",
+      "category": "elixirs",
+      "cost": {
+        "training": 14,
+        "promotion": 0,
+        "materials": {
+          "components": 9,
+          "alloy": 2
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "accessory:ward_ring",
+          "accessory:spirit_locket",
+          "accessory:veil_pendant",
+          "accessory:obsidian_rosary",
+          "accessory:bloodstone_brooch",
+          "accessory:moon_charm",
+          "accessory:fallen_feather",
+          "accessory:mirror_mask",
+          "accessory:grave_seal",
+          "accessory:crown_shard",
+          "accessory:hollow_thread",
+          "accessory:dusk_circlet"
+        ],
+        "rarity_weights": {
+          "3": 5,
+          "4": 4,
+          "5": 1
+        },
+        "level": 25,
+        "amount": 1
+      },
+      "duration": 15,
+      "icon_prompt": "Centered in-world equipment emblem for Refined Talisman, clear silhouette",
+      "unlocks": {
+        "min_level": 10
+      }
+    }
+  },
+  "socket_types": {
+    "ward": {
+      "id": "ward",
+      "name": "Ward Socket",
+      "description": "Compatible ward socket. ",
+      "icon_prompt": "Single centered ward socket emblem on neutral gray background",
+      "removable": true,
+      "return_component": true,
+      "install_cost": {
+        "training": 1,
+        "promotion": 0,
+        "materials": {}
+      },
+      "remove_cost": {
+        "training": 1,
+        "promotion": 0,
+        "materials": {}
+      }
+    },
+    "relic": {
+      "id": "relic",
+      "name": "Relic Socket",
+      "description": "Compatible relic socket. ",
+      "icon_prompt": "Single centered relic socket emblem on neutral gray background",
+      "removable": true,
+      "return_component": true,
+      "install_cost": {
+        "training": 1,
+        "promotion": 0,
+        "materials": {}
+      },
+      "remove_cost": {
+        "training": 1,
+        "promotion": 0,
+        "materials": {}
+      }
+    }
+  },
+  "components": {
+    "ward_stone": {
+      "id": "ward_stone",
+      "name": "Ward Stone",
+      "description": "Ward Stone grants a bounded item bonus while installed in a compatible socket.",
+      "type": "ward",
+      "material_id": "ward_stone",
+      "rarity": 3,
+      "bonuses": {
+        "defense": 1
+      },
+      "icon_prompt": "Centered individual ward stone fantasy gem, rune or component, neutral gray background"
+    },
+    "moonstone_fragment": {
+      "id": "moonstone_fragment",
+      "name": "Moonstone Fragment",
+      "description": "Moonstone Fragment grants a bounded item bonus while installed in a compatible socket.",
+      "type": "ward",
+      "material_id": "moonstone_fragment",
+      "rarity": 3,
+      "bonuses": {
+        "evasion": 0.006
+      },
+      "icon_prompt": "Centered individual moonstone fragment fantasy gem, rune or component, neutral gray background"
+    },
+    "blood_shard": {
+      "id": "blood_shard",
+      "name": "Blood Shard",
+      "description": "Blood Shard grants a bounded item bonus while installed in a compatible socket.",
+      "type": "relic",
+      "material_id": "blood_shard",
+      "rarity": 3,
+      "bonuses": {
+        "hp": 8
+      },
+      "icon_prompt": "Centered individual blood shard fantasy gem, rune or component, neutral gray background"
+    },
+    "spirit_rune": {
+      "id": "spirit_rune",
+      "name": "Spirit Rune",
+      "description": "Spirit Rune grants a bounded item bonus while installed in a compatible socket.",
+      "type": "relic",
+      "material_id": "spirit_rune",
+      "rarity": 3,
+      "bonuses": {
+        "status_accuracy": 0.006
+      },
+      "icon_prompt": "Centered individual spirit rune fantasy gem, rune or component, neutral gray background"
+    }
+  },
+  "enchantments": {
+    "moon_blessing": {
+      "id": "moon_blessing",
+      "name": "Moon Blessing",
+      "description": "Moon Blessing enhances compatible equipment with a bounded additional effect.",
+      "rarity": 3,
+      "bonuses": {
+        "evasion": 0.005
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "Centered in-world equipment improvement emblem for moon blessing",
+      "cost": {
+        "training": 7,
+        "promotion": 0,
+        "materials": {
+          "components": 4,
+          "alloy": 1
+        }
+      }
+    },
+    "blood_seal": {
+      "id": "blood_seal",
+      "name": "Blood Seal",
+      "description": "Blood Seal enhances compatible equipment with a bounded additional effect.",
+      "rarity": 3,
+      "bonuses": {
+        "hp": 8
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "Centered in-world equipment improvement emblem for blood seal",
+      "cost": {
+        "training": 7,
+        "promotion": 0,
+        "materials": {
+          "components": 4,
+          "alloy": 1
+        }
+      }
+    },
+    "hollow_mark": {
+      "id": "hollow_mark",
+      "name": "Hollow Mark",
+      "description": "Hollow Mark enhances compatible equipment with a bounded additional effect.",
+      "rarity": 3,
+      "bonuses": {
+        "status_accuracy": 0.006
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "Centered in-world equipment improvement emblem for hollow mark",
+      "cost": {
+        "training": 7,
+        "promotion": 0,
+        "materials": {
+          "components": 4,
+          "alloy": 1
+        }
+      }
+    },
+    "sanctuary_ward": {
+      "id": "sanctuary_ward",
+      "name": "Sanctuary Ward",
+      "description": "Sanctuary Ward enhances compatible equipment with a bounded additional effect.",
+      "rarity": 3,
+      "bonuses": {
+        "defense": 1
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "Centered in-world equipment improvement emblem for sanctuary ward",
+      "cost": {
+        "training": 7,
+        "promotion": 0,
+        "materials": {
+          "components": 4,
+          "alloy": 1
+        }
+      }
+    }
+  },
+  "enchant_limit": 1,
+  "socket_rules": [
+    {
+      "min_rarity": 3,
+      "types": [
+        "ward"
+      ]
+    },
+    {
+      "min_rarity": 5,
+      "types": [
+        "ward",
+        "relic"
+      ]
+    }
+  ],
+  "salvage": {
+    "sockets": "return",
+    "enchantments": "destroy"
+  },
+  "bonus_caps": {
+    "hp": 24,
+    "attack": 3,
+    "defense": 4,
+    "initiative": 3,
+    "accuracy": 0.024,
+    "evasion": 0.024,
+    "crit": 0.024,
+    "status_accuracy": 0.024,
+    "status_resistance": 0.024
+  },
+  "combat_materials": [
+    {
+      "min_rank": 1,
+      "rolls": 1,
+      "chance": 0.4,
+      "amount": [
+        1,
+        2
+      ],
+      "weights": {
+        "components": 9,
+        "alloy": 1
+      }
+    },
+    {
+      "min_rank": 4,
+      "rolls": 1,
+      "chance": 0.55,
+      "amount": [
+        1,
+        2
+      ],
+      "weights": {
+        "components": 6,
+        "alloy": 3,
+        "cores": 1
+      }
+    }
+  ]
+}

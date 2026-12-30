@@ -1,0 +1,28 @@
+.recruitment-history{display:grid;gap:.8rem;border-left:3px solid var(--wb-color-ca68aca,#a68aca);}
+.recruitment-history h2,.recruitment-history h3,.recruitment-history>p{margin:.15rem 0;}
+.recruit-history-stats{display:grid;gap:.55rem;border:1px solid var(--wb-color-c493b54,#493b54);background:var(--wb-color-c19151f,#19151f);padding:.75rem;border-radius:6px;min-width:0;}
+.recruit-history-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:.45rem;}
+.recruit-history-metrics>div{display:grid;gap:.3rem;background:var(--wb-color-c251e2b,#251e2b);padding:.55rem;border:1px solid var(--wb-color-c443549,#443549);border-radius:4px;}
+.recruit-history-metrics small{font-size:.72rem;color:var(--wb-color-cc3b4ca,#c3b4ca);}
+.recruit-history-metrics strong{color:var(--wb-color-ce5c28b,#e5c28b);font-size:1.15rem;}
+.recruit-status-totals{font-size:.72rem;}
+.recruit-rarity-bars{display:grid;gap:.4rem;}
+.recruit-rarity-row{display:grid;grid-template-columns:minmax(108px,1fr) minmax(60px,2fr) minmax(65px,auto) minmax(70px,auto);align-items:center;gap:.45rem;font-size:.75rem;}
+.recruit-rarity-row>span,.recruit-rarity-row>b{color:var(--rarity);}
+.recruit-rarity-row small{text-align:right;color:var(--wb-color-cc1b6c4,#c1b6c4);}
+.recruit-rarity-track{height:8px;background:var(--wb-color-c110d15,#110d15);border-radius:5px;overflow:hidden;}
+.recruit-rarity-track i{height:100%;display:block;background:var(--rarity);border-radius:5px;}
+.recruit-history-filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.55rem;align-items:end;}
+.recruit-history-filters label{min-width:0;}
+.recruit-history-filters select,.recruit-history-filters input[type=search]{width:100%;min-width:0;}
+.recruit-history-pity{display:flex;flex-direction:row;align-items:center;gap:.4rem;}
+.recruit-history-pity input{width:auto;margin:0;}
+.recruit-history-name{display:flex;align-items:center;gap:.45rem;min-width:130px;}
+.recruit-history-name .portrait{width:42px;height:42px;border-radius:4px;flex-shrink:0;object-fit:cover;overflow:hidden;}
+.recruit-history-name .portrait.placeholder svg{width:22px;height:22px;}
+.recruit-history-table th,.recruit-history-table td{font-size:.78rem;}
+.recruit-history-table small{display:block;color:var(--wb-color-cb9aabd,#b9aabd);font-size:.68rem;}
+.recruit-history-table td .badge{white-space:nowrap;display:inline-block;}
+.recruit-history-table td .error{max-width:180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.recruit-history-table td:nth-child(2){white-space:nowrap;}
+@media(max-width:600px){.recruit-rarity-row{grid-template-columns:minmax(100px,1fr) minmax(60px,1fr) minmax(50px,auto);}.recruit-rarity-row small{grid-column:2/-1;text-align:right;}}

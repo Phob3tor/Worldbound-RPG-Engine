@@ -1,0 +1,653 @@
+{
+  "factions": {
+    "humans": {
+      "id": "humans",
+      "name": "Humans",
+      "description": "Humans: adaptable cityfolk and valley settlers. A people of Eldervale under the Aetherglass Accord, with individual loyalties and different paths.",
+      "theme": "silver compass on blue linen",
+      "color": "#b4c8dd",
+      "bonus_stat": "initiative",
+      "bonus_two": 0.027,
+      "bonus_three": 0.041,
+      "bonus_four": 0.053,
+      "bonus_five": 0.065,
+      "set_id": "faction_humans",
+      "set_name": "Human Vanguard",
+      "icon_prompt": "silver compass on blue linen, centered ornate fantasy faction crest, neutral charcoal backdrop, no text"
+    },
+    "high_elves": {
+      "id": "high_elves",
+      "name": "High Elves",
+      "description": "High Elves: star-reading scholars and bright glass citadels. A people of Eldervale under the Aetherglass Accord, with individual loyalties and different paths.",
+      "theme": "ivory star in gold crescent",
+      "color": "#e6ce81",
+      "bonus_stat": "accuracy",
+      "bonus_two": 0.02,
+      "bonus_three": 0.03,
+      "bonus_four": 0.04,
+      "bonus_five": 0.05,
+      "set_id": "faction_high_elves",
+      "set_name": "Highborn Arcana",
+      "icon_prompt": "ivory star in gold crescent, centered ornate fantasy faction crest, neutral charcoal backdrop, no text"
+    },
+    "dark_elves": {
+      "id": "dark_elves",
+      "name": "Dark Elves",
+      "description": "Dark Elves: hidden lantern cities and shadowglass artistry. A people of Eldervale under the Aetherglass Accord, with individual loyalties and different paths.",
+      "theme": "silver crescent on indigo silk",
+      "color": "#9a84ce",
+      "bonus_stat": "crit",
+      "bonus_two": 0.024,
+      "bonus_three": 0.036,
+      "bonus_four": 0.048,
+      "bonus_five": 0.06,
+      "set_id": "faction_dark_elves",
+      "set_name": "Gloamweave",
+      "icon_prompt": "silver crescent on indigo silk, centered ornate fantasy faction crest, neutral charcoal backdrop, no text"
+    },
+    "wood_elves": {
+      "id": "wood_elves",
+      "name": "Wood Elves",
+      "description": "Wood Elves: forest canopy settlements and rootbound traditions. A people of Eldervale under the Aetherglass Accord, with individual loyalties and different paths.",
+      "theme": "leaf-and-antler motif",
+      "color": "#7fac7a",
+      "bonus_stat": "evasion",
+      "bonus_two": 0.016,
+      "bonus_three": 0.025,
+      "bonus_four": 0.033,
+      "bonus_five": 0.04,
+      "set_id": "faction_wood_elves",
+      "set_name": "Verdant Hunt",
+      "icon_prompt": "leaf-and-antler motif, centered ornate fantasy faction crest, neutral charcoal backdrop, no text"
+    },
+    "dwarves": {
+      "id": "dwarves",
+      "name": "Dwarves",
+      "description": "Dwarves: deep halls and mountain craft guilds. A people of Eldervale under the Aetherglass Accord, with individual loyalties and different paths.",
+      "theme": "anvil beneath mountain peak",
+      "color": "#c2a073",
+      "bonus_stat": "defense",
+      "bonus_two": 0.024,
+      "bonus_three": 0.036,
+      "bonus_four": 0.048,
+      "bonus_five": 0.06,
+      "set_id": "faction_dwarves",
+      "set_name": "Mountain Forge",
+      "icon_prompt": "anvil beneath mountain peak, centered ornate fantasy faction crest, neutral charcoal backdrop, no text"
+    },
+    "orcs": {
+      "id": "orcs",
+      "name": "Orcs",
+      "description": "Orcs: diverse steppe and mesa confederacies. A people of Eldervale under the Aetherglass Accord, with individual loyalties and different paths.",
+      "theme": "crossed pennants on iron",
+      "color": "#95ad69",
+      "bonus_stat": "attack",
+      "bonus_two": 0.018,
+      "bonus_three": 0.027,
+      "bonus_four": 0.036,
+      "bonus_five": 0.045,
+      "set_id": "faction_orcs",
+      "set_name": "Iron Horde",
+      "icon_prompt": "crossed pennants on iron, centered ornate fantasy faction crest, neutral charcoal backdrop, no text"
+    },
+    "goblins": {
+      "id": "goblins",
+      "name": "Goblins",
+      "description": "Goblins: small inventive citizens of canal towns and alchemical workshops. A people of Eldervale under the Aetherglass Accord, with individual loyalties and different paths.",
+      "theme": "bright brass gear and green gem",
+      "color": "#a5d570",
+      "bonus_stat": "status_accuracy",
+      "bonus_two": 0.03,
+      "bonus_three": 0.047,
+      "bonus_four": 0.061,
+      "bonus_five": 0.075,
+      "set_id": "faction_goblins",
+      "set_name": "Tinker's Ingenuity",
+      "icon_prompt": "bright brass gear and green gem, centered ornate fantasy faction crest, neutral charcoal backdrop, no text"
+    },
+    "trolls": {
+      "id": "trolls",
+      "name": "Trolls",
+      "description": "Trolls: tall robust folk of ravines and ancient groves. A people of Eldervale under the Aetherglass Accord, with individual loyalties and different paths.",
+      "theme": "stone spiral and living vine",
+      "color": "#839f72",
+      "bonus_stat": "defense",
+      "bonus_two": 0.021,
+      "bonus_three": 0.031,
+      "bonus_four": 0.042,
+      "bonus_five": 0.053,
+      "set_id": "faction_trolls",
+      "set_name": "Stoneblood",
+      "icon_prompt": "stone spiral and living vine, centered ornate fantasy faction crest, neutral charcoal backdrop, no text"
+    },
+    "undead": {
+      "id": "undead",
+      "name": "Undead",
+      "description": "Undead: self-governing remembered souls and reclaimed bodies. A people of Eldervale under the Aetherglass Accord, with individual loyalties and different paths.",
+      "theme": "candle inside ivory arch",
+      "color": "#a8b2bc",
+      "bonus_stat": "resistance",
+      "bonus_two": 0.013,
+      "bonus_three": 0.02,
+      "bonus_four": 0.027,
+      "bonus_five": 0.034,
+      "set_id": "faction_undead",
+      "set_name": "Grave Legacy",
+      "icon_prompt": "candle inside ivory arch, centered ornate fantasy faction crest, neutral charcoal backdrop, no text"
+    },
+    "dragonkin": {
+      "id": "dragonkin",
+      "name": "Dragonkin",
+      "description": "Dragonkin: draconic humanoids of the glass cliffs. A people of Eldervale under the Aetherglass Accord, with individual loyalties and different paths.",
+      "theme": "dragon scale and flame",
+      "color": "#d9915a",
+      "bonus_stat": "resistance",
+      "bonus_two": 0.013,
+      "bonus_three": 0.02,
+      "bonus_four": 0.027,
+      "bonus_five": 0.034,
+      "set_id": "faction_dragonkin",
+      "set_name": "Dragonkin Aegis",
+      "icon_prompt": "dragon scale and flame, centered ornate fantasy faction crest, neutral charcoal backdrop, no text"
+    },
+    "lizardfolk": {
+      "id": "lizardfolk",
+      "name": "Lizardfolk",
+      "description": "Lizardfolk: humanoid reptilian peoples of river cities and salt flats. A people of Eldervale under the Aetherglass Accord, with individual loyalties and different paths.",
+      "theme": "reed and ripple emblem",
+      "color": "#6fb4a2",
+      "bonus_stat": "initiative",
+      "bonus_two": 0.02,
+      "bonus_three": 0.03,
+      "bonus_four": 0.04,
+      "bonus_five": 0.05,
+      "set_id": "faction_lizardfolk",
+      "set_name": "Marshward",
+      "icon_prompt": "reed and ripple emblem, centered ornate fantasy faction crest, neutral charcoal backdrop, no text"
+    },
+    "fae": {
+      "id": "fae",
+      "name": "Fae",
+      "description": "Fae: adult humanoid wanderers from the living mirror plane. A people of Eldervale under the Aetherglass Accord, with individual loyalties and different paths.",
+      "theme": "silver moth and blue lantern",
+      "color": "#c5a7e7",
+      "bonus_stat": "evasion",
+      "bonus_two": 0.012,
+      "bonus_three": 0.019,
+      "bonus_four": 0.026,
+      "bonus_five": 0.032,
+      "set_id": "faction_fae",
+      "set_name": "Fae Court",
+      "icon_prompt": "silver moth and blue lantern, centered ornate fantasy faction crest, neutral charcoal backdrop, no text"
+    },
+    "infernals": {
+      "id": "infernals",
+      "name": "Infernals",
+      "description": "Infernals: independent horned folk with ember-plane ancestry and varied loyalties. A people of Eldervale under the Aetherglass Accord, with individual loyalties and different paths.",
+      "theme": "obsidian horn and ember",
+      "color": "#e17d68",
+      "bonus_stat": "attack",
+      "bonus_two": 0.018,
+      "bonus_three": 0.027,
+      "bonus_four": 0.036,
+      "bonus_five": 0.045,
+      "set_id": "faction_infernals",
+      "set_name": "Infernal Compact",
+      "icon_prompt": "obsidian horn and ember, centered ornate fantasy faction crest, neutral charcoal backdrop, no text"
+    },
+    "celestials": {
+      "id": "celestials",
+      "name": "Celestials",
+      "description": "Celestials: radiant humanoid travelers from the lantern heights. A people of Eldervale under the Aetherglass Accord, with individual loyalties and different paths.",
+      "theme": "eight-point star over ivory wings",
+      "color": "#f0dda3",
+      "bonus_stat": "status_resistance",
+      "bonus_two": 0.025,
+      "bonus_three": 0.038,
+      "bonus_four": 0.05,
+      "bonus_five": 0.06,
+      "set_id": "faction_celestials",
+      "set_name": "Celestial Vow",
+      "icon_prompt": "eight-point star over ivory wings, centered ornate fantasy faction crest, neutral charcoal backdrop, no text"
+    },
+    "elementals": {
+      "id": "elementals",
+      "name": "Elementals",
+      "description": "Elementals: sentient humanoid bodies woven from elemental aether. A people of Eldervale under the Aetherglass Accord, with individual loyalties and different paths.",
+      "theme": "six facets around a central gem",
+      "color": "#7ccfdf",
+      "bonus_stat": "status_accuracy",
+      "bonus_two": 0.03,
+      "bonus_three": 0.047,
+      "bonus_four": 0.061,
+      "bonus_five": 0.075,
+      "set_id": "faction_elementals",
+      "set_name": "Elemental Echo",
+      "icon_prompt": "six facets around a central gem, centered ornate fantasy faction crest, neutral charcoal backdrop, no text"
+    },
+    "constructs": {
+      "id": "constructs",
+      "name": "Constructs",
+      "description": "Constructs: self-aware crafted bodies animated by rune hearts. A people of Eldervale under the Aetherglass Accord, with individual loyalties and different paths.",
+      "theme": "geometric rune in metal circle",
+      "color": "#a9b5b8",
+      "bonus_stat": "defense",
+      "bonus_two": 0.024,
+      "bonus_three": 0.036,
+      "bonus_four": 0.048,
+      "bonus_five": 0.06,
+      "set_id": "faction_constructs",
+      "set_name": "Construct Core",
+      "icon_prompt": "geometric rune in metal circle, centered ornate fantasy faction crest, neutral charcoal backdrop, no text"
+    }
+  },
+  "sets": {
+    "faction_humans": {
+      "name": "Human Vanguard",
+      "theme": "silver compass on blue linen",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "evasion": 0.013,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "humans"
+    },
+    "faction_high_elves": {
+      "name": "Highborn Arcana",
+      "theme": "ivory star in gold crescent",
+      "bonuses": {
+        "2": {
+          "status_accuracy": 0.012
+        },
+        "4": {
+          "status_resistance": 0.015,
+          "hp": 16
+        },
+        "6": {
+          "hp": 16,
+          "status_accuracy": 0.012
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "high_elves"
+    },
+    "faction_dark_elves": {
+      "name": "Gloamweave",
+      "theme": "silver crescent on indigo silk",
+      "bonuses": {
+        "2": {
+          "hp": 18
+        },
+        "4": {
+          "attack": 2,
+          "defense": 2
+        },
+        "6": {
+          "hp": 22,
+          "resistance": 0.01
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "dark_elves"
+    },
+    "faction_wood_elves": {
+      "name": "Verdant Hunt",
+      "theme": "leaf-and-antler motif",
+      "bonuses": {
+        "2": {
+          "accuracy": 0.011
+        },
+        "4": {
+          "crit": 0.015,
+          "initiative": 1
+        },
+        "6": {
+          "attack": 2,
+          "accuracy": 0.017
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "wood_elves"
+    },
+    "faction_dwarves": {
+      "name": "Mountain Forge",
+      "theme": "anvil beneath mountain peak",
+      "bonuses": {
+        "2": {
+          "attack": 2
+        },
+        "4": {
+          "crit": 0.012,
+          "attack": 2
+        },
+        "6": {
+          "accuracy": 0.018,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "dwarves"
+    },
+    "faction_orcs": {
+      "name": "Iron Horde",
+      "theme": "crossed pennants on iron",
+      "bonuses": {
+        "2": {
+          "defense": 3
+        },
+        "4": {
+          "hp": 22,
+          "resistance": 0.008
+        },
+        "6": {
+          "defense": 3,
+          "status_resistance": 0.018
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "orcs"
+    },
+    "faction_goblins": {
+      "name": "Tinker's Ingenuity",
+      "theme": "bright brass gear and green gem",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "evasion": 0.013,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "goblins"
+    },
+    "faction_trolls": {
+      "name": "Stoneblood",
+      "theme": "stone spiral and living vine",
+      "bonuses": {
+        "2": {
+          "status_accuracy": 0.012
+        },
+        "4": {
+          "status_resistance": 0.015,
+          "hp": 16
+        },
+        "6": {
+          "hp": 16,
+          "status_accuracy": 0.012
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "trolls"
+    },
+    "faction_undead": {
+      "name": "Grave Legacy",
+      "theme": "candle inside ivory arch",
+      "bonuses": {
+        "2": {
+          "hp": 18
+        },
+        "4": {
+          "attack": 2,
+          "defense": 2
+        },
+        "6": {
+          "hp": 22,
+          "resistance": 0.01
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "undead"
+    },
+    "faction_dragonkin": {
+      "name": "Dragonkin Aegis",
+      "theme": "dragon scale and flame",
+      "bonuses": {
+        "2": {
+          "accuracy": 0.011
+        },
+        "4": {
+          "crit": 0.015,
+          "initiative": 1
+        },
+        "6": {
+          "attack": 2,
+          "accuracy": 0.017
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "dragonkin"
+    },
+    "faction_lizardfolk": {
+      "name": "Marshward",
+      "theme": "reed and ripple emblem",
+      "bonuses": {
+        "2": {
+          "attack": 2
+        },
+        "4": {
+          "crit": 0.012,
+          "attack": 2
+        },
+        "6": {
+          "accuracy": 0.018,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "lizardfolk"
+    },
+    "faction_fae": {
+      "name": "Fae Court",
+      "theme": "silver moth and blue lantern",
+      "bonuses": {
+        "2": {
+          "defense": 3
+        },
+        "4": {
+          "hp": 22,
+          "resistance": 0.008
+        },
+        "6": {
+          "defense": 3,
+          "status_resistance": 0.018
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "fae"
+    },
+    "faction_infernals": {
+      "name": "Infernal Compact",
+      "theme": "obsidian horn and ember",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "evasion": 0.013,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "infernals"
+    },
+    "faction_celestials": {
+      "name": "Celestial Vow",
+      "theme": "eight-point star over ivory wings",
+      "bonuses": {
+        "2": {
+          "status_accuracy": 0.012
+        },
+        "4": {
+          "status_resistance": 0.015,
+          "hp": 16
+        },
+        "6": {
+          "hp": 16,
+          "status_accuracy": 0.012
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "celestials"
+    },
+    "faction_elementals": {
+      "name": "Elemental Echo",
+      "theme": "six facets around a central gem",
+      "bonuses": {
+        "2": {
+          "hp": 18
+        },
+        "4": {
+          "attack": 2,
+          "defense": 2
+        },
+        "6": {
+          "hp": 22,
+          "resistance": 0.01
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "elementals"
+    },
+    "faction_constructs": {
+      "name": "Construct Core",
+      "theme": "geometric rune in metal circle",
+      "bonuses": {
+        "2": {
+          "accuracy": 0.011
+        },
+        "4": {
+          "crit": 0.015,
+          "initiative": 1
+        },
+        "6": {
+          "attack": 2,
+          "accuracy": 0.017
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "constructs"
+    }
+  },
+  "tiers": [
+    [
+      0,
+      "Traveler"
+    ],
+    [
+      15,
+      "Friend"
+    ],
+    [
+      50,
+      "Ally"
+    ],
+    [
+      120,
+      "Honored"
+    ],
+    [
+      250,
+      "Aetherbound"
+    ],
+    [
+      450,
+      "Accord Champion"
+    ]
+  ],
+  "gear_tiers": [
+    [
+      1,
+      7,
+      1,
+      5
+    ],
+    [
+      2,
+      16,
+      2,
+      20
+    ],
+    [
+      3,
+      28,
+      3,
+      40
+    ],
+    [
+      4,
+      45,
+      4,
+      70
+    ],
+    [
+      5,
+      65,
+      5,
+      100
+    ]
+  ],
+  "contracts": {
+    "daily": {
+      "target": 2,
+      "reputation": 10,
+      "credits": 5
+    },
+    "weekly": {
+      "target": 8,
+      "reputation": 30,
+      "credits": 15
+    }
+  },
+  "assignment": "explicit",
+  "shop_supplies": {
+    "id": "supplies",
+    "name": "Guild Supply Chest",
+    "tier": 1,
+    "cost": 4,
+    "kind": "materials",
+    "materials": {
+      "components": 6,
+      "alloy": 1,
+      "cores": 1,
+      "rare_herbs": 2
+    }
+  },
+  "label": "People",
+  "label_plural": "Peoples",
+  "group_label": "People"
+}

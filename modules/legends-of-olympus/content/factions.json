@@ -1,0 +1,653 @@
+{
+  "factions": {
+    "mortals": {
+      "id": "mortals",
+      "name": "Mortals",
+      "description": "Mortals: polis of the mythic Aegean. Mortal citizen of a Greek polis, human anatomy, linen and bronze.",
+      "theme": "polis, Greek ornamental bronze",
+      "color": "#bf9c56",
+      "bonus_stat": "attack",
+      "bonus_two": 0.026,
+      "bonus_three": 0.04,
+      "bonus_four": 0.052,
+      "bonus_five": 0.065,
+      "set_id": "faction_mortals",
+      "set_name": "Mortals Oath",
+      "icon_prompt": "Greek vase emblem representing Mortal citizen of a Greek polis, human anatomy, linen and bronze, centered isolated bronze relief on gray"
+    },
+    "demigods": {
+      "id": "demigods",
+      "name": "Demigods",
+      "description": "Demigods: heroic bloodline of the mythic Aegean. human hero with subtle radiant divine ancestry, individualized face and heroic gear.",
+      "theme": "heroic bloodline, Greek ornamental bronze",
+      "color": "#2e5696",
+      "bonus_stat": "defense",
+      "bonus_two": 0.026,
+      "bonus_three": 0.04,
+      "bonus_four": 0.052,
+      "bonus_five": 0.065,
+      "set_id": "faction_demigods",
+      "set_name": "Demigods Oath",
+      "icon_prompt": "Greek vase emblem representing human hero with subtle radiant divine ancestry, individualized face and heroic gear, centered isolated bronze relief on gray"
+    },
+    "olympian_descendants": {
+      "id": "olympian_descendants",
+      "name": "Olympian Descendants",
+      "description": "Olympian Descendants: celestial bloodline of the mythic Aegean. adult humanoid descendant of gods with subtle golden radiance, halo-like light and classical attire.",
+      "theme": "celestial bloodline, Greek ornamental bronze",
+      "color": "#82549b",
+      "bonus_stat": "hp",
+      "bonus_two": 0.026,
+      "bonus_three": 0.04,
+      "bonus_four": 0.052,
+      "bonus_five": 0.065,
+      "set_id": "faction_olympian_descendants",
+      "set_name": "Olympian Descendants Oath",
+      "icon_prompt": "Greek vase emblem representing adult humanoid descendant of gods with subtle golden radiance, halo-like light and classical attire, centered isolated bronze relief on gray"
+    },
+    "titanborn": {
+      "id": "titanborn",
+      "name": "Titanborn",
+      "description": "Titanborn: titan ancestry of the mythic Aegean. towering giant humanoid with coarse rock-like skin, massive frame, glowing mineral scars.",
+      "theme": "titan ancestry, Greek ornamental bronze",
+      "color": "#b96748",
+      "bonus_stat": "initiative",
+      "bonus_two": 0.026,
+      "bonus_three": 0.04,
+      "bonus_four": 0.052,
+      "bonus_five": 0.065,
+      "set_id": "faction_titanborn",
+      "set_name": "Titanborn Oath",
+      "icon_prompt": "Greek vase emblem representing towering giant humanoid with coarse rock-like skin, massive frame, glowing mineral scars, centered isolated bronze relief on gray"
+    },
+    "amazons": {
+      "id": "amazons",
+      "name": "Amazons",
+      "description": "Amazons: Amazonian warband of the mythic Aegean. adult warrior of the Amazonian communities, human physique and patterned scale armor with bronze jewelry.",
+      "theme": "Amazonian warband, Greek ornamental bronze",
+      "color": "#5c937f",
+      "bonus_stat": "crit",
+      "bonus_two": 0.026,
+      "bonus_three": 0.04,
+      "bonus_four": 0.052,
+      "bonus_five": 0.065,
+      "set_id": "faction_amazons",
+      "set_name": "Amazons Oath",
+      "icon_prompt": "Greek vase emblem representing adult warrior of the Amazonian communities, human physique and patterned scale armor with bronze jewelry, centered isolated bronze relief on gray"
+    },
+    "spartoi": {
+      "id": "spartoi",
+      "name": "Spartoi",
+      "description": "Spartoi: dragon-tooth lineage of the mythic Aegean. adult earthborn armored warrior, dragon-tooth origin, scaled skin patches and mineral eyes, human frame.",
+      "theme": "dragon-tooth lineage, Greek ornamental bronze",
+      "color": "#bf9c56",
+      "bonus_stat": "accuracy",
+      "bonus_two": 0.026,
+      "bonus_three": 0.04,
+      "bonus_four": 0.052,
+      "bonus_five": 0.065,
+      "set_id": "faction_spartoi",
+      "set_name": "Spartoi Oath",
+      "icon_prompt": "Greek vase emblem representing adult earthborn armored warrior, dragon-tooth origin, scaled skin patches and mineral eyes, human frame, centered isolated bronze relief on gray"
+    },
+    "centaurs": {
+      "id": "centaurs",
+      "name": "Centaurs",
+      "description": "Centaurs: horse-clan of the mythic Aegean. centaur with complete horse body, four equine legs and human torso rising from horse shoulders, no human legs; wider portrait framing.",
+      "theme": "horse-clan, Greek ornamental bronze",
+      "color": "#2e5696",
+      "bonus_stat": "evasion",
+      "bonus_two": 0.026,
+      "bonus_three": 0.04,
+      "bonus_four": 0.052,
+      "bonus_five": 0.065,
+      "set_id": "faction_centaurs",
+      "set_name": "Centaurs Oath",
+      "icon_prompt": "Greek vase emblem representing centaur with complete horse body, four equine legs and human torso rising from horse shoulders, no human legs; wider portrait framing, centered isolated bronze relief on gray"
+    },
+    "cyclopes": {
+      "id": "cyclopes",
+      "name": "Cyclopes",
+      "description": "Cyclopes: one-eyed clan of the mythic Aegean. giant humanoid with EXACTLY one central eye in forehead, no paired eyes, broad face and stone-like physique.",
+      "theme": "one-eyed clan, Greek ornamental bronze",
+      "color": "#82549b",
+      "bonus_stat": "status_accuracy",
+      "bonus_two": 0.026,
+      "bonus_three": 0.04,
+      "bonus_four": 0.052,
+      "bonus_five": 0.065,
+      "set_id": "faction_cyclopes",
+      "set_name": "Cyclopes Oath",
+      "icon_prompt": "Greek vase emblem representing giant humanoid with EXACTLY one central eye in forehead, no paired eyes, broad face and stone-like physique, centered isolated bronze relief on gray"
+    },
+    "gorgons": {
+      "id": "gorgons",
+      "name": "Gorgons",
+      "description": "Gorgons: serpent lineage of the mythic Aegean. visible living serpents instead of hair, scaled neck and serpentine pupils, mythic humanoid anatomy.",
+      "theme": "serpent lineage, Greek ornamental bronze",
+      "color": "#b96748",
+      "bonus_stat": "status_resistance",
+      "bonus_two": 0.026,
+      "bonus_three": 0.04,
+      "bonus_four": 0.052,
+      "bonus_five": 0.065,
+      "set_id": "faction_gorgons",
+      "set_name": "Gorgons Oath",
+      "icon_prompt": "Greek vase emblem representing visible living serpents instead of hair, scaled neck and serpentine pupils, mythic humanoid anatomy, centered isolated bronze relief on gray"
+    },
+    "satyrs": {
+      "id": "satyrs",
+      "name": "Satyrs",
+      "description": "Satyrs: woodland kin of the mythic Aegean. goat horns, pointed ears, goat legs and cloven hooves, expressive humanoid face and coarse fur.",
+      "theme": "woodland kin, Greek ornamental bronze",
+      "color": "#5c937f",
+      "bonus_stat": "attack",
+      "bonus_two": 0.026,
+      "bonus_three": 0.04,
+      "bonus_four": 0.052,
+      "bonus_five": 0.065,
+      "set_id": "faction_satyrs",
+      "set_name": "Satyrs Oath",
+      "icon_prompt": "Greek vase emblem representing goat horns, pointed ears, goat legs and cloven hooves, expressive humanoid face and coarse fur, centered isolated bronze relief on gray"
+    },
+    "nymphs": {
+      "id": "nymphs",
+      "name": "Nymphs",
+      "description": "Nymphs: spring spirit of the mythic Aegean. adult humanoid nature spirit with vines or flowers woven into hair, watery or barklike subtle skin details.",
+      "theme": "spring spirit, Greek ornamental bronze",
+      "color": "#bf9c56",
+      "bonus_stat": "defense",
+      "bonus_two": 0.026,
+      "bonus_three": 0.04,
+      "bonus_four": 0.052,
+      "bonus_five": 0.065,
+      "set_id": "faction_nymphs",
+      "set_name": "Nymphs Oath",
+      "icon_prompt": "Greek vase emblem representing adult humanoid nature spirit with vines or flowers woven into hair, watery or barklike subtle skin details, centered isolated bronze relief on gray"
+    },
+    "sirens": {
+      "id": "sirens",
+      "name": "Sirens",
+      "description": "Sirens: winged singers of the mythic Aegean. humanoid head and feathered avian body with wings, talons and vibrant plumage; entire wing silhouette visible.",
+      "theme": "winged singers, Greek ornamental bronze",
+      "color": "#2e5696",
+      "bonus_stat": "hp",
+      "bonus_two": 0.026,
+      "bonus_three": 0.04,
+      "bonus_four": 0.052,
+      "bonus_five": 0.065,
+      "set_id": "faction_sirens",
+      "set_name": "Sirens Oath",
+      "icon_prompt": "Greek vase emblem representing humanoid head and feathered avian body with wings, talons and vibrant plumage; entire wing silhouette visible, centered isolated bronze relief on gray"
+    },
+    "harpies": {
+      "id": "harpies",
+      "name": "Harpies",
+      "description": "Harpies: wind kin of the mythic Aegean. winged avian humanoid with large feathered wings, bird talons and powerful feathered silhouette, no extra arms unless specified.",
+      "theme": "wind kin, Greek ornamental bronze",
+      "color": "#82549b",
+      "bonus_stat": "initiative",
+      "bonus_two": 0.026,
+      "bonus_three": 0.04,
+      "bonus_four": 0.052,
+      "bonus_five": 0.065,
+      "set_id": "faction_harpies",
+      "set_name": "Harpies Oath",
+      "icon_prompt": "Greek vase emblem representing winged avian humanoid with large feathered wings, bird talons and powerful feathered silhouette, no extra arms unless specified, centered isolated bronze relief on gray"
+    },
+    "tritons": {
+      "id": "tritons",
+      "name": "Tritons",
+      "description": "Tritons: sea lineage of the mythic Aegean. aquatic humanoid torso with fish tail, finned ears, webbed fingers, iridescent scales and no human legs.",
+      "theme": "sea lineage, Greek ornamental bronze",
+      "color": "#b96748",
+      "bonus_stat": "crit",
+      "bonus_two": 0.026,
+      "bonus_three": 0.04,
+      "bonus_four": 0.052,
+      "bonus_five": 0.065,
+      "set_id": "faction_tritons",
+      "set_name": "Tritons Oath",
+      "icon_prompt": "Greek vase emblem representing aquatic humanoid torso with fish tail, finned ears, webbed fingers, iridescent scales and no human legs, centered isolated bronze relief on gray"
+    },
+    "underworld_shades": {
+      "id": "underworld_shades",
+      "name": "Underworld Shades",
+      "description": "Underworld Shades: departed soul of the mythic Aegean. translucent spectral adult silhouette, luminous eyes, shadowy flowing robes and pale ghostly hands.",
+      "theme": "departed soul, Greek ornamental bronze",
+      "color": "#5c937f",
+      "bonus_stat": "accuracy",
+      "bonus_two": 0.026,
+      "bonus_three": 0.04,
+      "bonus_four": 0.052,
+      "bonus_five": 0.065,
+      "set_id": "faction_underworld_shades",
+      "set_name": "Underworld Shades Oath",
+      "icon_prompt": "Greek vase emblem representing translucent spectral adult silhouette, luminous eyes, shadowy flowing robes and pale ghostly hands, centered isolated bronze relief on gray"
+    },
+    "divine_automata": {
+      "id": "divine_automata",
+      "name": "Divine Automata",
+      "description": "Divine Automata: forge creation of the mythic Aegean. articulated hammered bronze or carved marble mechanical humanoid with glowing axle joints, no organic skin or hair.",
+      "theme": "forge creation, Greek ornamental bronze",
+      "color": "#bf9c56",
+      "bonus_stat": "evasion",
+      "bonus_two": 0.026,
+      "bonus_three": 0.04,
+      "bonus_four": 0.052,
+      "bonus_five": 0.065,
+      "set_id": "faction_divine_automata",
+      "set_name": "Divine Automata Oath",
+      "icon_prompt": "Greek vase emblem representing articulated hammered bronze or carved marble mechanical humanoid with glowing axle joints, no organic skin or hair, centered isolated bronze relief on gray"
+    }
+  },
+  "sets": {
+    "faction_mortals": {
+      "name": "Mortals Oath",
+      "theme": "polis",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "mortals"
+    },
+    "faction_demigods": {
+      "name": "Demigods Oath",
+      "theme": "heroic bloodline",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "demigods"
+    },
+    "faction_olympian_descendants": {
+      "name": "Olympian Descendants Oath",
+      "theme": "celestial bloodline",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "olympian_descendants"
+    },
+    "faction_titanborn": {
+      "name": "Titanborn Oath",
+      "theme": "titan ancestry",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "titanborn"
+    },
+    "faction_amazons": {
+      "name": "Amazons Oath",
+      "theme": "Amazonian warband",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "amazons"
+    },
+    "faction_spartoi": {
+      "name": "Spartoi Oath",
+      "theme": "dragon-tooth lineage",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "spartoi"
+    },
+    "faction_centaurs": {
+      "name": "Centaurs Oath",
+      "theme": "horse-clan",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "centaurs"
+    },
+    "faction_cyclopes": {
+      "name": "Cyclopes Oath",
+      "theme": "one-eyed clan",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "cyclopes"
+    },
+    "faction_gorgons": {
+      "name": "Gorgons Oath",
+      "theme": "serpent lineage",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "gorgons"
+    },
+    "faction_satyrs": {
+      "name": "Satyrs Oath",
+      "theme": "woodland kin",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "satyrs"
+    },
+    "faction_nymphs": {
+      "name": "Nymphs Oath",
+      "theme": "spring spirit",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "nymphs"
+    },
+    "faction_sirens": {
+      "name": "Sirens Oath",
+      "theme": "winged singers",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "sirens"
+    },
+    "faction_harpies": {
+      "name": "Harpies Oath",
+      "theme": "wind kin",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "harpies"
+    },
+    "faction_tritons": {
+      "name": "Tritons Oath",
+      "theme": "sea lineage",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "tritons"
+    },
+    "faction_underworld_shades": {
+      "name": "Underworld Shades Oath",
+      "theme": "departed soul",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "underworld_shades"
+    },
+    "faction_divine_automata": {
+      "name": "Divine Automata Oath",
+      "theme": "forge creation",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "divine_automata"
+    }
+  },
+  "tiers": [
+    [
+      0,
+      "Traveler"
+    ],
+    [
+      15,
+      "Friend"
+    ],
+    [
+      50,
+      "Ally"
+    ],
+    [
+      120,
+      "Honored"
+    ],
+    [
+      250,
+      "Aetherbound"
+    ],
+    [
+      450,
+      "Accord Champion"
+    ]
+  ],
+  "gear_tiers": [
+    [
+      1,
+      7,
+      1,
+      5
+    ],
+    [
+      2,
+      16,
+      2,
+      20
+    ],
+    [
+      3,
+      28,
+      3,
+      40
+    ],
+    [
+      4,
+      45,
+      4,
+      70
+    ],
+    [
+      5,
+      65,
+      5,
+      100
+    ]
+  ],
+  "contracts": {
+    "daily": {
+      "target": 2,
+      "reputation": 10,
+      "credits": 5
+    },
+    "weekly": {
+      "target": 8,
+      "reputation": 30,
+      "credits": 15
+    }
+  },
+  "assignment": "explicit",
+  "shop_supplies": {
+    "id": "supplies",
+    "name": "Guild Supply Chest",
+    "tier": 1,
+    "cost": 4,
+    "kind": "materials",
+    "materials": {
+      "components": 6,
+      "alloy": 1,
+      "cores": 1,
+      "rare_herbs": 2
+    }
+  },
+  "label": "People",
+  "label_plural": "Peoples",
+  "group_label": "People"
+}

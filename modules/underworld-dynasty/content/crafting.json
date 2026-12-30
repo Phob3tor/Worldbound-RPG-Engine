@@ -1,0 +1,612 @@
+{
+  "enabled": true,
+  "max_queue": 6,
+  "stations": {
+    "workbench": {
+      "id": "workbench",
+      "name": "Workshop",
+      "description": "Workshop prepares modular equipment.",
+      "icon_prompt": "Single centered workshop emblem on neutral gray background",
+      "background_prompt": "An atmospheric workshop from this world, no characters"
+    },
+    "armory": {
+      "id": "armory",
+      "name": "Armory",
+      "description": "Armory prepares modular equipment.",
+      "icon_prompt": "Single centered armory emblem on neutral gray background",
+      "background_prompt": "An atmospheric armory from this world, no characters"
+    },
+    "bench": {
+      "id": "bench",
+      "name": "Equipment Bench",
+      "description": "Equipment Bench prepares modular equipment.",
+      "icon_prompt": "Single centered equipment bench emblem on neutral gray background",
+      "background_prompt": "An atmospheric equipment bench from this world, no characters"
+    }
+  },
+  "categories": {
+    "assembly": {
+      "id": "assembly",
+      "name": "Assembly",
+      "description": "Assembly recipes for this setting.",
+      "icon_prompt": "Single centered assembly emblem on neutral gray background"
+    },
+    "reinforcement": {
+      "id": "reinforcement",
+      "name": "Reinforcement",
+      "description": "Reinforcement recipes for this setting.",
+      "icon_prompt": "Single centered reinforcement emblem on neutral gray background"
+    },
+    "calibration": {
+      "id": "calibration",
+      "name": "Calibration",
+      "description": "Calibration recipes for this setting.",
+      "icon_prompt": "Single centered calibration emblem on neutral gray background"
+    }
+  },
+  "recipes": {
+    "craft_calibration_chip": {
+      "id": "craft_calibration_chip",
+      "name": "Craft Calibration Chip",
+      "description": "Craft Calibration Chip: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "workbench",
+      "category": "assembly",
+      "cost": {
+        "training": 5,
+        "promotion": 0,
+        "materials": {
+          "components": 4,
+          "alloy": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "calibration_chip",
+        "amount": 1
+      },
+      "duration": 5,
+      "icon_prompt": "Centered single crafting emblem for calibration chip from this world, no magical elements"
+    },
+    "craft_focus_module": {
+      "id": "craft_focus_module",
+      "name": "Craft Focus Module",
+      "description": "Craft Focus Module: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "armory",
+      "category": "reinforcement",
+      "cost": {
+        "training": 5,
+        "promotion": 0,
+        "materials": {
+          "components": 4,
+          "alloy": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "focus_module",
+        "amount": 1
+      },
+      "duration": 5,
+      "icon_prompt": "Centered single crafting emblem for focus module from this world, no magical elements"
+    },
+    "craft_lining_patch": {
+      "id": "craft_lining_patch",
+      "name": "Craft Lining Patch",
+      "description": "Craft Lining Patch: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "bench",
+      "category": "calibration",
+      "cost": {
+        "training": 5,
+        "promotion": 0,
+        "materials": {
+          "components": 4,
+          "alloy": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "lining_patch",
+        "amount": 1
+      },
+      "duration": 5,
+      "icon_prompt": "Centered single crafting emblem for lining patch from this world, no magical elements"
+    },
+    "craft_grip_insert": {
+      "id": "craft_grip_insert",
+      "name": "Craft Grip Insert",
+      "description": "Craft Grip Insert: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "workbench",
+      "category": "assembly",
+      "cost": {
+        "training": 5,
+        "promotion": 0,
+        "materials": {
+          "components": 4,
+          "alloy": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "grip_insert",
+        "amount": 1
+      },
+      "duration": 5,
+      "icon_prompt": "Centered single crafting emblem for grip insert from this world, no magical elements"
+    },
+    "craft_armor_0": {
+      "id": "craft_armor_0",
+      "name": "Basic Armor",
+      "description": "Basic Armor: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "workbench",
+      "category": "assembly",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "components": 6,
+          "alloy": 0
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "armor:padded_jacket",
+          "armor:metro_coat",
+          "armor:guard_vest",
+          "armor:courier_jacket",
+          "armor:nightcloak",
+          "armor:street_shell"
+        ],
+        "rarity_weights": {
+          "1": 7,
+          "2": 3
+        },
+        "level": 5,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered in-world equipment emblem for Basic Armor, clear silhouette",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_armor_1": {
+      "id": "craft_armor_1",
+      "name": "Refined Armor",
+      "description": "Refined Armor: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "workbench",
+      "category": "assembly",
+      "cost": {
+        "training": 14,
+        "promotion": 0,
+        "materials": {
+          "components": 9,
+          "alloy": 2
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "armor:padded_jacket",
+          "armor:metro_coat",
+          "armor:guard_vest",
+          "armor:courier_jacket",
+          "armor:nightcloak",
+          "armor:street_shell"
+        ],
+        "rarity_weights": {
+          "3": 5,
+          "4": 4,
+          "5": 1
+        },
+        "level": 25,
+        "amount": 1
+      },
+      "duration": 15,
+      "icon_prompt": "Centered in-world equipment emblem for Refined Armor, clear silhouette",
+      "unlocks": {
+        "min_level": 10
+      }
+    },
+    "craft_tool_0": {
+      "id": "craft_tool_0",
+      "name": "Basic Tool",
+      "description": "Basic Tool: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "armory",
+      "category": "reinforcement",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "components": 6,
+          "alloy": 0
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "tool:signal_kit",
+          "tool:recovery_pack",
+          "tool:field_tablet",
+          "tool:workshop_case",
+          "tool:scanner",
+          "tool:relay_module"
+        ],
+        "rarity_weights": {
+          "1": 7,
+          "2": 3
+        },
+        "level": 5,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered in-world equipment emblem for Basic Tool, clear silhouette",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_tool_1": {
+      "id": "craft_tool_1",
+      "name": "Refined Tool",
+      "description": "Refined Tool: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "armory",
+      "category": "reinforcement",
+      "cost": {
+        "training": 14,
+        "promotion": 0,
+        "materials": {
+          "components": 9,
+          "alloy": 2
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "tool:signal_kit",
+          "tool:recovery_pack",
+          "tool:field_tablet",
+          "tool:workshop_case",
+          "tool:scanner",
+          "tool:relay_module"
+        ],
+        "rarity_weights": {
+          "3": 5,
+          "4": 4,
+          "5": 1
+        },
+        "level": 25,
+        "amount": 1
+      },
+      "duration": 15,
+      "icon_prompt": "Centered in-world equipment emblem for Refined Tool, clear silhouette",
+      "unlocks": {
+        "min_level": 10
+      }
+    },
+    "craft_accessory_0": {
+      "id": "craft_accessory_0",
+      "name": "Basic Accessory",
+      "description": "Basic Accessory: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "bench",
+      "category": "calibration",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "components": 6,
+          "alloy": 0
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "accessory:focus_lens",
+          "accessory:timepiece",
+          "accessory:lucky_token",
+          "accessory:signet",
+          "accessory:composure_badge",
+          "accessory:city_compass"
+        ],
+        "rarity_weights": {
+          "1": 7,
+          "2": 3
+        },
+        "level": 5,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered in-world equipment emblem for Basic Accessory, clear silhouette",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_accessory_1": {
+      "id": "craft_accessory_1",
+      "name": "Refined Accessory",
+      "description": "Refined Accessory: a controlled recipe with stable material requirements and server-authoritative results.",
+      "station": "bench",
+      "category": "calibration",
+      "cost": {
+        "training": 14,
+        "promotion": 0,
+        "materials": {
+          "components": 9,
+          "alloy": 2
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "accessory:focus_lens",
+          "accessory:timepiece",
+          "accessory:lucky_token",
+          "accessory:signet",
+          "accessory:composure_badge",
+          "accessory:city_compass"
+        ],
+        "rarity_weights": {
+          "3": 5,
+          "4": 4,
+          "5": 1
+        },
+        "level": 25,
+        "amount": 1
+      },
+      "duration": 15,
+      "icon_prompt": "Centered in-world equipment emblem for Refined Accessory, clear silhouette",
+      "unlocks": {
+        "min_level": 10
+      }
+    }
+  },
+  "socket_types": {
+    "mount": {
+      "id": "mount",
+      "name": "Technical Mount",
+      "description": "Compatible technical mount. ",
+      "icon_prompt": "Single centered technical mount emblem on neutral gray background",
+      "removable": true,
+      "return_component": true,
+      "install_cost": {
+        "training": 1,
+        "promotion": 0,
+        "materials": {}
+      },
+      "remove_cost": {
+        "training": 1,
+        "promotion": 0,
+        "materials": {}
+      }
+    },
+    "inlay": {
+      "id": "inlay",
+      "name": "Reinforcement Slot",
+      "description": "Compatible reinforcement slot. ",
+      "icon_prompt": "Single centered reinforcement slot emblem on neutral gray background",
+      "removable": true,
+      "return_component": true,
+      "install_cost": {
+        "training": 1,
+        "promotion": 0,
+        "materials": {}
+      },
+      "remove_cost": {
+        "training": 1,
+        "promotion": 0,
+        "materials": {}
+      }
+    }
+  },
+  "components": {
+    "calibration_chip": {
+      "id": "calibration_chip",
+      "name": "Calibration Chip",
+      "description": "Calibration Chip grants a bounded item bonus while installed in a compatible socket.",
+      "type": "mount",
+      "material_id": "calibration_chip",
+      "rarity": 3,
+      "bonuses": {
+        "accuracy": 0.006
+      },
+      "icon_prompt": "Centered individual calibration chip fantasy gem, rune or component, neutral gray background"
+    },
+    "focus_module": {
+      "id": "focus_module",
+      "name": "Focus Module",
+      "description": "Focus Module grants a bounded item bonus while installed in a compatible socket.",
+      "type": "mount",
+      "material_id": "focus_module",
+      "rarity": 3,
+      "bonuses": {
+        "initiative": 1
+      },
+      "icon_prompt": "Centered individual focus module fantasy gem, rune or component, neutral gray background"
+    },
+    "lining_patch": {
+      "id": "lining_patch",
+      "name": "Lining Patch",
+      "description": "Lining Patch grants a bounded item bonus while installed in a compatible socket.",
+      "type": "inlay",
+      "material_id": "lining_patch",
+      "rarity": 3,
+      "bonuses": {
+        "hp": 7
+      },
+      "icon_prompt": "Centered individual lining patch fantasy gem, rune or component, neutral gray background"
+    },
+    "grip_insert": {
+      "id": "grip_insert",
+      "name": "Grip Insert",
+      "description": "Grip Insert grants a bounded item bonus while installed in a compatible socket.",
+      "type": "inlay",
+      "material_id": "grip_insert",
+      "rarity": 3,
+      "bonuses": {
+        "defense": 1
+      },
+      "icon_prompt": "Centered individual grip insert fantasy gem, rune or component, neutral gray background"
+    }
+  },
+  "enchantments": {
+    "precision_tuning": {
+      "id": "precision_tuning",
+      "name": "Precision Tuning",
+      "description": "Precision Tuning enhances compatible equipment with a bounded additional effect.",
+      "rarity": 3,
+      "bonuses": {
+        "accuracy": 0.005
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "Centered in-world equipment improvement emblem for precision tuning",
+      "cost": {
+        "training": 7,
+        "promotion": 0,
+        "materials": {
+          "components": 4,
+          "alloy": 1
+        }
+      }
+    },
+    "reinforced_lining": {
+      "id": "reinforced_lining",
+      "name": "Reinforced Lining",
+      "description": "Reinforced Lining enhances compatible equipment with a bounded additional effect.",
+      "rarity": 3,
+      "bonuses": {
+        "hp": 7
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "Centered in-world equipment improvement emblem for reinforced lining",
+      "cost": {
+        "training": 7,
+        "promotion": 0,
+        "materials": {
+          "components": 4,
+          "alloy": 1
+        }
+      }
+    },
+    "field_calibration": {
+      "id": "field_calibration",
+      "name": "Field Calibration",
+      "description": "Field Calibration enhances compatible equipment with a bounded additional effect.",
+      "rarity": 3,
+      "bonuses": {
+        "initiative": 1
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "Centered in-world equipment improvement emblem for field calibration",
+      "cost": {
+        "training": 7,
+        "promotion": 0,
+        "materials": {
+          "components": 4,
+          "alloy": 1
+        }
+      }
+    },
+    "durable_finish": {
+      "id": "durable_finish",
+      "name": "Durable Finish",
+      "description": "Durable Finish enhances compatible equipment with a bounded additional effect.",
+      "rarity": 3,
+      "bonuses": {
+        "defense": 1
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "Centered in-world equipment improvement emblem for durable finish",
+      "cost": {
+        "training": 7,
+        "promotion": 0,
+        "materials": {
+          "components": 4,
+          "alloy": 1
+        }
+      }
+    }
+  },
+  "enchant_limit": 1,
+  "socket_rules": [
+    {
+      "min_rarity": 3,
+      "types": [
+        "mount"
+      ]
+    },
+    {
+      "min_rarity": 5,
+      "types": [
+        "mount",
+        "inlay"
+      ]
+    }
+  ],
+  "salvage": {
+    "sockets": "return",
+    "enchantments": "destroy"
+  },
+  "bonus_caps": {
+    "hp": 24,
+    "attack": 3,
+    "defense": 4,
+    "initiative": 3,
+    "accuracy": 0.024,
+    "evasion": 0.024,
+    "crit": 0.024,
+    "status_accuracy": 0.024,
+    "status_resistance": 0.024
+  },
+  "combat_materials": [
+    {
+      "min_rank": 1,
+      "rolls": 1,
+      "chance": 0.4,
+      "amount": [
+        1,
+        2
+      ],
+      "weights": {
+        "components": 9,
+        "alloy": 1
+      }
+    },
+    {
+      "min_rank": 4,
+      "rolls": 1,
+      "chance": 0.55,
+      "amount": [
+        1,
+        2
+      ],
+      "weights": {
+        "components": 6,
+        "alloy": 3,
+        "cores": 1
+      }
+    }
+  ]
+}

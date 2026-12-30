@@ -1,0 +1,799 @@
+[
+  {
+    "id": "warrior",
+    "name": "Warrior",
+    "role": "tank",
+    "secondary_role": "damage",
+    "role_label": "Tank",
+    "description": "Warriors train in Iron Guardian and Weapon Master, combining tank with damage in the Aetherglass Accord.",
+    "preferred": [
+      "strength",
+      "vitality",
+      "endurance"
+    ],
+    "tags": [
+      "physical",
+      "guard"
+    ],
+    "mastery": [
+      "Iron Guardian",
+      "taken",
+      "defense"
+    ],
+    "icon": "target",
+    "portrait_hint": "shield and timeworn steel blade",
+    "icon_prompt": "shield and timeworn steel blade, centered ornate fantasy enamel medallion with restrained magic, neutral charcoal background, no lettering",
+    "gear_recommendation": "shield and timeworn steel blade",
+    "resource": "stamina",
+    "allowed_factions": [
+      "humans",
+      "high_elves",
+      "dark_elves",
+      "wood_elves",
+      "dwarves",
+      "orcs",
+      "goblins",
+      "trolls",
+      "undead",
+      "dragonkin",
+      "lizardfolk",
+      "infernals",
+      "celestials",
+      "elementals",
+      "constructs"
+    ]
+  },
+  {
+    "id": "paladin",
+    "name": "Paladin",
+    "role": "tank",
+    "secondary_role": "healer",
+    "role_label": "Tank",
+    "description": "Paladins train in Divine Protector and Holy Avenger, combining tank with healer in the Aetherglass Accord.",
+    "preferred": [
+      "vitality",
+      "willpower",
+      "charisma"
+    ],
+    "tags": [
+      "holy",
+      "guard"
+    ],
+    "mastery": [
+      "Divine Protector",
+      "taken",
+      "defense"
+    ],
+    "icon": "target",
+    "portrait_hint": "golden sun shield with ivory mantle",
+    "icon_prompt": "golden sun shield with ivory mantle, centered ornate fantasy enamel medallion with restrained magic, neutral charcoal background, no lettering",
+    "gear_recommendation": "golden sun shield with ivory mantle",
+    "resource": "divine_power",
+    "allowed_factions": [
+      "humans",
+      "high_elves",
+      "dwarves",
+      "orcs",
+      "trolls",
+      "dragonkin",
+      "celestials",
+      "constructs"
+    ]
+  },
+  {
+    "id": "berserker",
+    "name": "Berserker",
+    "role": "burst_damage",
+    "secondary_role": "damage",
+    "role_label": "Burst Damage",
+    "description": "Berserkers train in Bloodstorm and Unbroken Fury, combining burst damage with damage in the Aetherglass Accord.",
+    "preferred": [
+      "strength",
+      "endurance",
+      "vitality"
+    ],
+    "tags": [
+      "physical",
+      "fury"
+    ],
+    "mastery": [
+      "Bloodstorm",
+      "crits",
+      "attack"
+    ],
+    "icon": "target",
+    "portrait_hint": "two rune-carved axes and red cloth",
+    "icon_prompt": "two rune-carved axes and red cloth, centered ornate fantasy enamel medallion with restrained magic, neutral charcoal background, no lettering",
+    "gear_recommendation": "two rune-carved axes and red cloth",
+    "resource": "rage",
+    "allowed_factions": [
+      "humans",
+      "dwarves",
+      "orcs",
+      "goblins",
+      "trolls",
+      "dragonkin",
+      "lizardfolk",
+      "infernals",
+      "elementals",
+      "constructs"
+    ]
+  },
+  {
+    "id": "ranger",
+    "name": "Ranger",
+    "role": "damage",
+    "secondary_role": "controller",
+    "role_label": "Damage",
+    "description": "Rangers train in Wild Hunt and Pathfinder, combining damage with controller in the Aetherglass Accord.",
+    "preferred": [
+      "dexterity",
+      "perception",
+      "agility"
+    ],
+    "tags": [
+      "physical",
+      "nature"
+    ],
+    "mastery": [
+      "Wild Hunt",
+      "damage",
+      "attack"
+    ],
+    "icon": "target",
+    "portrait_hint": "leaf-carved bow with leather quiver",
+    "icon_prompt": "leaf-carved bow with leather quiver, centered ornate fantasy enamel medallion with restrained magic, neutral charcoal background, no lettering",
+    "gear_recommendation": "leaf-carved bow with leather quiver",
+    "resource": "focus",
+    "allowed_factions": [
+      "humans",
+      "high_elves",
+      "dark_elves",
+      "wood_elves",
+      "dwarves",
+      "orcs",
+      "goblins",
+      "trolls",
+      "undead",
+      "dragonkin",
+      "lizardfolk",
+      "fae",
+      "celestials",
+      "elementals",
+      "constructs"
+    ]
+  },
+  {
+    "id": "assassin",
+    "name": "Assassin",
+    "role": "burst_damage",
+    "secondary_role": "debuffer",
+    "role_label": "Burst Damage",
+    "description": "Assassins train in Shadowblade and Venom Master, combining burst damage with debuffer in the Aetherglass Accord.",
+    "preferred": [
+      "agility",
+      "dexterity",
+      "perception"
+    ],
+    "tags": [
+      "shadow",
+      "poison"
+    ],
+    "mastery": [
+      "Shadowblade",
+      "crits",
+      "attack"
+    ],
+    "icon": "target",
+    "portrait_hint": "paired dark silver daggers",
+    "icon_prompt": "paired dark silver daggers, centered ornate fantasy enamel medallion with restrained magic, neutral charcoal background, no lettering",
+    "gear_recommendation": "paired dark silver daggers",
+    "resource": "energy",
+    "allowed_factions": [
+      "humans",
+      "dark_elves",
+      "wood_elves",
+      "goblins",
+      "undead",
+      "lizardfolk",
+      "fae",
+      "infernals"
+    ]
+  },
+  {
+    "id": "rogue",
+    "name": "Rogue",
+    "role": "controller",
+    "secondary_role": "damage",
+    "role_label": "Controller",
+    "description": "Rogues train in Trickster and Duelist, combining controller with damage in the Aetherglass Accord.",
+    "preferred": [
+      "agility",
+      "intelligence",
+      "dexterity"
+    ],
+    "tags": [
+      "physical",
+      "shadow"
+    ],
+    "mastery": [
+      "Trickster",
+      "effects",
+      "initiative"
+    ],
+    "icon": "target",
+    "portrait_hint": "concealed tools and crescent dagger",
+    "icon_prompt": "concealed tools and crescent dagger, centered ornate fantasy enamel medallion with restrained magic, neutral charcoal background, no lettering",
+    "gear_recommendation": "concealed tools and crescent dagger",
+    "resource": "energy",
+    "allowed_factions": [
+      "humans",
+      "high_elves",
+      "dark_elves",
+      "wood_elves",
+      "dwarves",
+      "orcs",
+      "goblins",
+      "undead",
+      "lizardfolk",
+      "fae",
+      "infernals"
+    ]
+  },
+  {
+    "id": "necromancer",
+    "name": "Necromancer",
+    "role": "debuffer",
+    "secondary_role": "summoner",
+    "role_label": "Debuffer",
+    "description": "Necromancers train in Deathcaller and Curse Weaver, combining debuffer with summoner in the Aetherglass Accord.",
+    "preferred": [
+      "intelligence",
+      "willpower",
+      "perception"
+    ],
+    "tags": [
+      "unholy",
+      "shadow"
+    ],
+    "mastery": [
+      "Deathcaller",
+      "effects",
+      "attack"
+    ],
+    "icon": "target",
+    "portrait_hint": "bone-white staff and spectral candles",
+    "icon_prompt": "bone-white staff and spectral candles, centered ornate fantasy enamel medallion with restrained magic, neutral charcoal background, no lettering",
+    "gear_recommendation": "bone-white staff and spectral candles",
+    "resource": "mana",
+    "allowed_factions": [
+      "humans",
+      "dark_elves",
+      "trolls",
+      "undead",
+      "infernals"
+    ]
+  },
+  {
+    "id": "warlock",
+    "name": "Warlock",
+    "role": "damage",
+    "secondary_role": "summoner",
+    "role_label": "Damage",
+    "description": "Warlocks train in Infernal Adept and Soulbinder, combining damage with summoner in the Aetherglass Accord.",
+    "preferred": [
+      "intelligence",
+      "willpower",
+      "charisma"
+    ],
+    "tags": [
+      "fire",
+      "unholy"
+    ],
+    "mastery": [
+      "Infernal Adept",
+      "damage",
+      "attack"
+    ],
+    "icon": "target",
+    "portrait_hint": "black iron talisman with ember sigils",
+    "icon_prompt": "black iron talisman with ember sigils, centered ornate fantasy enamel medallion with restrained magic, neutral charcoal background, no lettering",
+    "gear_recommendation": "black iron talisman with ember sigils",
+    "resource": "mana",
+    "allowed_factions": [
+      "humans",
+      "dark_elves",
+      "orcs",
+      "goblins",
+      "trolls",
+      "undead",
+      "dragonkin",
+      "infernals"
+    ]
+  },
+  {
+    "id": "mage",
+    "name": "Mage",
+    "role": "damage",
+    "secondary_role": "controller",
+    "role_label": "Damage",
+    "description": "Mages train in Arcane Scholar and Elementalist, combining damage with controller in the Aetherglass Accord.",
+    "preferred": [
+      "intelligence",
+      "perception",
+      "willpower"
+    ],
+    "tags": [
+      "arcane",
+      "frost"
+    ],
+    "mastery": [
+      "Arcane Scholar",
+      "damage",
+      "attack"
+    ],
+    "icon": "target",
+    "portrait_hint": "violet crystal staff and embroidered robes",
+    "icon_prompt": "violet crystal staff and embroidered robes, centered ornate fantasy enamel medallion with restrained magic, neutral charcoal background, no lettering",
+    "gear_recommendation": "violet crystal staff and embroidered robes",
+    "resource": "mana",
+    "allowed_factions": [
+      "humans",
+      "high_elves",
+      "dark_elves",
+      "wood_elves",
+      "orcs",
+      "goblins",
+      "undead",
+      "dragonkin",
+      "fae",
+      "infernals",
+      "celestials",
+      "elementals",
+      "constructs"
+    ]
+  },
+  {
+    "id": "sorcerer",
+    "name": "Sorcerer",
+    "role": "burst_damage",
+    "secondary_role": "controller",
+    "role_label": "Burst Damage",
+    "description": "Sorcerers train in Stormcaller and Glacier Heart, combining burst damage with controller in the Aetherglass Accord.",
+    "preferred": [
+      "intelligence",
+      "willpower",
+      "dexterity"
+    ],
+    "tags": [
+      "fire",
+      "lightning"
+    ],
+    "mastery": [
+      "Stormcaller",
+      "crits",
+      "attack"
+    ],
+    "icon": "target",
+    "portrait_hint": "branching lightning and ice crystal focus",
+    "icon_prompt": "branching lightning and ice crystal focus, centered ornate fantasy enamel medallion with restrained magic, neutral charcoal background, no lettering",
+    "gear_recommendation": "branching lightning and ice crystal focus",
+    "resource": "mana",
+    "allowed_factions": [
+      "humans",
+      "high_elves",
+      "dark_elves",
+      "wood_elves",
+      "dwarves",
+      "orcs",
+      "goblins",
+      "trolls",
+      "undead",
+      "dragonkin",
+      "lizardfolk",
+      "fae",
+      "infernals",
+      "celestials",
+      "elementals",
+      "constructs"
+    ]
+  },
+  {
+    "id": "druid",
+    "name": "Druid",
+    "role": "healer",
+    "secondary_role": "summoner",
+    "role_label": "Healer",
+    "description": "Druids train in Nature Guardian and Wildheart, combining healer with summoner in the Aetherglass Accord.",
+    "preferred": [
+      "willpower",
+      "intelligence",
+      "endurance"
+    ],
+    "tags": [
+      "nature",
+      "earth"
+    ],
+    "mastery": [
+      "Nature Guardian",
+      "healing",
+      "hp"
+    ],
+    "icon": "target",
+    "portrait_hint": "living wooden staff and fern mantle",
+    "icon_prompt": "living wooden staff and fern mantle, centered ornate fantasy enamel medallion with restrained magic, neutral charcoal background, no lettering",
+    "gear_recommendation": "living wooden staff and fern mantle",
+    "resource": "mana",
+    "allowed_factions": [
+      "humans",
+      "high_elves",
+      "wood_elves",
+      "orcs",
+      "trolls",
+      "lizardfolk",
+      "fae",
+      "celestials",
+      "elementals"
+    ]
+  },
+  {
+    "id": "shaman",
+    "name": "Shaman",
+    "role": "support",
+    "secondary_role": "damage",
+    "role_label": "Support",
+    "description": "Shamans train in Spirit Keeper and Stormspeaker, combining support with damage in the Aetherglass Accord.",
+    "preferred": [
+      "willpower",
+      "charisma",
+      "endurance"
+    ],
+    "tags": [
+      "lightning",
+      "earth"
+    ],
+    "mastery": [
+      "Spirit Keeper",
+      "uses",
+      "initiative"
+    ],
+    "icon": "target",
+    "portrait_hint": "carved totem and woven ceramic charms",
+    "icon_prompt": "carved totem and woven ceramic charms, centered ornate fantasy enamel medallion with restrained magic, neutral charcoal background, no lettering",
+    "gear_recommendation": "carved totem and woven ceramic charms",
+    "resource": "spirit",
+    "allowed_factions": [
+      "humans",
+      "wood_elves",
+      "dwarves",
+      "orcs",
+      "goblins",
+      "trolls",
+      "dragonkin",
+      "lizardfolk",
+      "fae",
+      "celestials",
+      "elementals"
+    ]
+  },
+  {
+    "id": "priest",
+    "name": "Priest",
+    "role": "healer",
+    "secondary_role": "support",
+    "role_label": "Healer",
+    "description": "Priests train in Luminary and Merciful Hand, combining healer with support in the Aetherglass Accord.",
+    "preferred": [
+      "willpower",
+      "intelligence",
+      "charisma"
+    ],
+    "tags": [
+      "holy",
+      "water"
+    ],
+    "mastery": [
+      "Luminary",
+      "healing",
+      "hp"
+    ],
+    "icon": "target",
+    "portrait_hint": "luminous lantern and white-blue vestments",
+    "icon_prompt": "luminous lantern and white-blue vestments, centered ornate fantasy enamel medallion with restrained magic, neutral charcoal background, no lettering",
+    "gear_recommendation": "luminous lantern and white-blue vestments",
+    "resource": "mana",
+    "allowed_factions": [
+      "humans",
+      "high_elves",
+      "wood_elves",
+      "dwarves",
+      "trolls",
+      "dragonkin",
+      "lizardfolk",
+      "fae",
+      "celestials"
+    ]
+  },
+  {
+    "id": "death_knight",
+    "name": "Death Knight",
+    "role": "tank",
+    "secondary_role": "debuffer",
+    "role_label": "Tank",
+    "description": "Death Knights train in Grave Warden and Winterblade, combining tank with debuffer in the Aetherglass Accord.",
+    "preferred": [
+      "vitality",
+      "strength",
+      "willpower"
+    ],
+    "tags": [
+      "unholy",
+      "frost"
+    ],
+    "mastery": [
+      "Grave Warden",
+      "taken",
+      "defense"
+    ],
+    "icon": "target",
+    "portrait_hint": "frosted runic armor and black greatsword",
+    "icon_prompt": "frosted runic armor and black greatsword, centered ornate fantasy enamel medallion with restrained magic, neutral charcoal background, no lettering",
+    "gear_recommendation": "frosted runic armor and black greatsword",
+    "resource": "runic_power",
+    "allowed_factions": [
+      "humans",
+      "dark_elves",
+      "orcs",
+      "undead",
+      "infernals",
+      "constructs"
+    ]
+  },
+  {
+    "id": "bard",
+    "name": "Bard",
+    "role": "support",
+    "secondary_role": "controller",
+    "role_label": "Support",
+    "description": "Bards train in Balladeer and Battle Cantor, combining support with controller in the Aetherglass Accord.",
+    "preferred": [
+      "charisma",
+      "intelligence",
+      "perception"
+    ],
+    "tags": [
+      "psychic",
+      "air"
+    ],
+    "mastery": [
+      "Balladeer",
+      "uses",
+      "initiative"
+    ],
+    "icon": "target",
+    "portrait_hint": "carved lute with copper brooch",
+    "icon_prompt": "carved lute with copper brooch, centered ornate fantasy enamel medallion with restrained magic, neutral charcoal background, no lettering",
+    "gear_recommendation": "carved lute with copper brooch",
+    "resource": "inspiration",
+    "allowed_factions": [
+      "humans",
+      "high_elves",
+      "dark_elves",
+      "wood_elves",
+      "dwarves",
+      "goblins",
+      "undead",
+      "fae",
+      "infernals",
+      "celestials"
+    ]
+  },
+  {
+    "id": "monk",
+    "name": "Monk",
+    "role": "hybrid",
+    "secondary_role": "healer",
+    "role_label": "Hybrid",
+    "description": "Monks train in Still Palm and Wind Fist, combining hybrid with healer in the Aetherglass Accord.",
+    "preferred": [
+      "agility",
+      "willpower",
+      "endurance"
+    ],
+    "tags": [
+      "physical",
+      "air"
+    ],
+    "mastery": [
+      "Still Palm",
+      "damage",
+      "hp"
+    ],
+    "icon": "target",
+    "portrait_hint": "wrapped hands and turquoise prayer beads",
+    "icon_prompt": "wrapped hands and turquoise prayer beads, centered ornate fantasy enamel medallion with restrained magic, neutral charcoal background, no lettering",
+    "gear_recommendation": "wrapped hands and turquoise prayer beads",
+    "resource": "ki",
+    "allowed_factions": [
+      "humans",
+      "high_elves",
+      "dark_elves",
+      "wood_elves",
+      "dwarves",
+      "orcs",
+      "trolls",
+      "dragonkin",
+      "lizardfolk",
+      "fae",
+      "celestials",
+      "elementals",
+      "constructs"
+    ]
+  },
+  {
+    "id": "runemaster",
+    "name": "Runemaster",
+    "role": "tank",
+    "secondary_role": "support",
+    "role_label": "Tank",
+    "description": "Runemasters train in Stone Scribe and Living Sigil, combining tank with support in the Aetherglass Accord.",
+    "preferred": [
+      "intelligence",
+      "vitality",
+      "willpower"
+    ],
+    "tags": [
+      "earth",
+      "arcane"
+    ],
+    "mastery": [
+      "Stone Scribe",
+      "taken",
+      "defense"
+    ],
+    "icon": "target",
+    "portrait_hint": "etched hammer and floating geometric glyphs",
+    "icon_prompt": "etched hammer and floating geometric glyphs, centered ornate fantasy enamel medallion with restrained magic, neutral charcoal background, no lettering",
+    "gear_recommendation": "etched hammer and floating geometric glyphs",
+    "resource": "arcane_charges",
+    "allowed_factions": [
+      "humans",
+      "high_elves",
+      "dwarves",
+      "goblins",
+      "undead",
+      "dragonkin",
+      "lizardfolk",
+      "infernals",
+      "celestials",
+      "elementals",
+      "constructs"
+    ]
+  },
+  {
+    "id": "alchemist",
+    "name": "Alchemist",
+    "role": "debuffer",
+    "secondary_role": "healer",
+    "role_label": "Debuffer",
+    "description": "Alchemists train in Elixir Sage and Catalyst, combining debuffer with healer in the Aetherglass Accord.",
+    "preferred": [
+      "intelligence",
+      "dexterity",
+      "perception"
+    ],
+    "tags": [
+      "poison",
+      "water"
+    ],
+    "mastery": [
+      "Elixir Sage",
+      "effects",
+      "attack"
+    ],
+    "icon": "target",
+    "portrait_hint": "glass vials with verdigris brass case",
+    "icon_prompt": "glass vials with verdigris brass case, centered ornate fantasy enamel medallion with restrained magic, neutral charcoal background, no lettering",
+    "gear_recommendation": "glass vials with verdigris brass case",
+    "resource": "focus",
+    "allowed_factions": [
+      "humans",
+      "high_elves",
+      "dark_elves",
+      "wood_elves",
+      "dwarves",
+      "orcs",
+      "goblins",
+      "trolls",
+      "undead",
+      "lizardfolk",
+      "fae",
+      "infernals",
+      "celestials",
+      "constructs"
+    ]
+  },
+  {
+    "id": "summoner",
+    "name": "Summoner",
+    "role": "support",
+    "secondary_role": "summoner",
+    "role_label": "Support",
+    "description": "Summoners train in Elemental Conjurer and Spirit Master, combining support with summoner in the Aetherglass Accord.",
+    "preferred": [
+      "intelligence",
+      "willpower",
+      "charisma"
+    ],
+    "tags": [
+      "arcane",
+      "nature"
+    ],
+    "mastery": [
+      "Elemental Conjurer",
+      "uses",
+      "initiative"
+    ],
+    "icon": "target",
+    "portrait_hint": "ringed planar gateway and floating familiar",
+    "icon_prompt": "ringed planar gateway and floating familiar, centered ornate fantasy enamel medallion with restrained magic, neutral charcoal background, no lettering",
+    "gear_recommendation": "ringed planar gateway and floating familiar",
+    "resource": "mana",
+    "allowed_factions": [
+      "humans",
+      "high_elves",
+      "dark_elves",
+      "wood_elves",
+      "goblins",
+      "undead",
+      "dragonkin",
+      "lizardfolk",
+      "fae",
+      "infernals",
+      "celestials",
+      "elementals",
+      "constructs"
+    ]
+  },
+  {
+    "id": "spellblade",
+    "name": "Spellblade",
+    "role": "hybrid",
+    "secondary_role": "damage",
+    "role_label": "Hybrid",
+    "description": "Spellblades train in Arcane Duelist and Rune Knight, combining hybrid with damage in the Aetherglass Accord.",
+    "preferred": [
+      "dexterity",
+      "intelligence",
+      "strength"
+    ],
+    "tags": [
+      "arcane",
+      "physical"
+    ],
+    "mastery": [
+      "Arcane Duelist",
+      "damage",
+      "hp"
+    ],
+    "icon": "target",
+    "portrait_hint": "gleaming blade with arcane inscriptions",
+    "icon_prompt": "gleaming blade with arcane inscriptions, centered ornate fantasy enamel medallion with restrained magic, neutral charcoal background, no lettering",
+    "gear_recommendation": "gleaming blade with arcane inscriptions",
+    "resource": "arcane_power",
+    "allowed_factions": [
+      "humans",
+      "high_elves",
+      "dark_elves",
+      "wood_elves",
+      "dwarves",
+      "undead",
+      "dragonkin",
+      "fae",
+      "infernals",
+      "celestials",
+      "elementals",
+      "constructs"
+    ]
+  }
+]

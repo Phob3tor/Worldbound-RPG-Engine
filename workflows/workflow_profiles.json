@@ -1,0 +1,372 @@
+{
+  "flux_fp8": {
+    "kind": "portrait",
+    "file": "portrait/flux_fp8.api.json",
+    "map": {
+      "model": [
+        "1",
+        "ckpt_name"
+      ],
+      "prompt": [
+        "4",
+        "text"
+      ],
+      "width": [
+        "6",
+        "width"
+      ],
+      "height": [
+        "6",
+        "height"
+      ],
+      "seed": [
+        "7",
+        "seed"
+      ],
+      "steps": [
+        "7",
+        "steps"
+      ],
+      "guidance": [
+        "7",
+        "cfg"
+      ]
+    },
+    "output": {
+      "node": "9",
+      "key": "images"
+    }
+  },
+  "flux_fp8_lora": {
+    "kind": "portrait",
+    "file": "portrait/flux_fp8_lora.api.json",
+    "map": {
+      "model": [
+        "1",
+        "ckpt_name"
+      ],
+      "lora": [
+        "11",
+        "lora_name"
+      ],
+      "lora_strength": [
+        "11",
+        "strength_model"
+      ],
+      "prompt": [
+        "4",
+        "text"
+      ],
+      "width": [
+        "6",
+        "width"
+      ],
+      "height": [
+        "6",
+        "height"
+      ],
+      "seed": [
+        "7",
+        "seed"
+      ],
+      "steps": [
+        "7",
+        "steps"
+      ],
+      "guidance": [
+        "7",
+        "cfg"
+      ]
+    },
+    "output": {
+      "node": "9",
+      "key": "images"
+    }
+  },
+  "flux_gguf": {
+    "kind": "portrait",
+    "file": "portrait/flux_gguf.api.json",
+    "map": {
+      "model": [
+        "1",
+        "unet_name"
+      ],
+      "clip_l": [
+        "2",
+        "clip_name1"
+      ],
+      "t5": [
+        "2",
+        "clip_name2"
+      ],
+      "vae": [
+        "3",
+        "vae_name"
+      ],
+      "prompt": [
+        "4",
+        "text"
+      ],
+      "width": [
+        "6",
+        "width"
+      ],
+      "height": [
+        "6",
+        "height"
+      ],
+      "seed": [
+        "7",
+        "seed"
+      ],
+      "steps": [
+        "7",
+        "steps"
+      ],
+      "guidance": [
+        "7",
+        "cfg"
+      ]
+    },
+    "output": {
+      "node": "9",
+      "key": "images"
+    }
+  },
+  "flux_gguf_lora": {
+    "kind": "portrait",
+    "file": "portrait/flux_gguf_lora.api.json",
+    "map": {
+      "model": [
+        "1",
+        "unet_name"
+      ],
+      "clip_l": [
+        "2",
+        "clip_name1"
+      ],
+      "t5": [
+        "2",
+        "clip_name2"
+      ],
+      "vae": [
+        "3",
+        "vae_name"
+      ],
+      "lora": [
+        "11",
+        "lora_name"
+      ],
+      "lora_strength": [
+        "11",
+        "strength_model"
+      ],
+      "prompt": [
+        "4",
+        "text"
+      ],
+      "width": [
+        "6",
+        "width"
+      ],
+      "height": [
+        "6",
+        "height"
+      ],
+      "seed": [
+        "7",
+        "seed"
+      ],
+      "steps": [
+        "7",
+        "steps"
+      ],
+      "guidance": [
+        "7",
+        "cfg"
+      ]
+    },
+    "output": {
+      "node": "9",
+      "key": "images"
+    }
+  },
+  "local_gguf": {
+    "kind": "bio",
+    "file": "biography/local_gguf.api.json",
+    "map": {
+      "llm_model": [
+        "1",
+        "model"
+      ],
+      "system_prompt": [
+        "1",
+        "system_prompt"
+      ],
+      "user_prompt": [
+        "1",
+        "user_prompt"
+      ],
+      "temperature": [
+        "1",
+        "temperature"
+      ],
+      "max_tokens": [
+        "1",
+        "max_tokens"
+      ],
+      "llm_context_size": [
+        "1",
+        "context_size"
+      ],
+      "llm_gpu_layers": [
+        "1",
+        "gpu_layers"
+      ],
+      "llm_keep_gpu_loaded": [
+        "1",
+        "keep_gpu_loaded"
+      ],
+      "seed": [
+        "1",
+        "seed"
+      ]
+    },
+    "output": {
+      "node": "2",
+      "key": "text"
+    }
+  },
+  "local_transformers": {
+    "kind": "bio",
+    "file": "biography/local_transformers.api.json",
+    "map": {
+      "llm_model": [
+        "1",
+        "model"
+      ],
+      "system_prompt": [
+        "1",
+        "system_prompt"
+      ],
+      "user_prompt": [
+        "1",
+        "user_prompt"
+      ],
+      "temperature": [
+        "1",
+        "temperature"
+      ],
+      "max_tokens": [
+        "1",
+        "max_tokens"
+      ],
+      "llm_context_size": [
+        "1",
+        "context_size"
+      ],
+      "llm_gpu_layers": [
+        "1",
+        "gpu_layers"
+      ],
+      "llm_keep_gpu_loaded": [
+        "1",
+        "keep_gpu_loaded"
+      ],
+      "seed": [
+        "1",
+        "seed"
+      ],
+      "top_p": [
+        "1",
+        "top_p"
+      ],
+      "top_k": [
+        "1",
+        "top_k"
+      ],
+      "min_p": [
+        "1",
+        "min_p"
+      ],
+      "repeat_penalty": [
+        "1",
+        "repeat_penalty"
+      ],
+      "cpu_threads": [
+        "1",
+        "cpu_threads"
+      ],
+      "kv_cache": [
+        "1",
+        "kv_cache"
+      ],
+      "stop_sequences": [
+        "1",
+        "stop_sequences"
+      ],
+      "cache_model": [
+        "1",
+        "cache_model"
+      ]
+    },
+    "output": {
+      "node": "2",
+      "key": "text"
+    }
+  },
+  "flux_fp8_split": {
+    "kind": "portrait",
+    "file": "portrait/flux_fp8_split.api.json",
+    "map": {
+      "model": [
+        "1",
+        "unet_name"
+      ],
+      "clip_l": [
+        "2",
+        "clip_name1"
+      ],
+      "t5": [
+        "2",
+        "clip_name2"
+      ],
+      "vae": [
+        "3",
+        "vae_name"
+      ],
+      "prompt": [
+        "4",
+        "text"
+      ],
+      "width": [
+        "6",
+        "width"
+      ],
+      "height": [
+        "6",
+        "height"
+      ],
+      "seed": [
+        "7",
+        "seed"
+      ],
+      "steps": [
+        "7",
+        "steps"
+      ],
+      "guidance": [
+        "7",
+        "cfg"
+      ],
+      "model_precision": [
+        "1",
+        "weight_dtype"
+      ]
+    },
+    "output": {
+      "node": "9",
+      "key": "images"
+    }
+  }
+}

@@ -1,0 +1,923 @@
+{
+  "slots": [
+    "armor",
+    "tool",
+    "accessory"
+  ],
+  "rarities": [
+    "Common",
+    "Uncommon",
+    "Rare",
+    "Epic",
+    "Legendary",
+    "Mythic"
+  ],
+  "slot_labels": {
+    "armor": "Warding Garment",
+    "tool": "Relic or Armament",
+    "accessory": "Talisman"
+  },
+  "sets": {
+    "silver_sigil": {
+      "name": "Silver Sigil",
+      "theme": "oxidized silver filigree and pale wards on slate leather",
+      "bonuses": {
+        "2": {
+          "defense": 5
+        },
+        "3": {
+          "hp": 45,
+          "status_resistance": 0.03
+        }
+      }
+    },
+    "dreadweave": {
+      "name": "Dreadweave",
+      "theme": "indigo smoke and deep violet woven sigil motifs",
+      "bonuses": {
+        "2": {
+          "initiative": 4
+        },
+        "3": {
+          "attack": 4,
+          "status_accuracy": 0.035
+        }
+      }
+    },
+    "gravebloom": {
+      "name": "Gravebloom",
+      "theme": "carved bone-white ceramic, moss and antiqued bronze",
+      "bonuses": {
+        "2": {
+          "hp": 35
+        },
+        "3": {
+          "defense": 7,
+          "resistance": 0.02
+        }
+      }
+    },
+    "pale_echo": {
+      "name": "Pale Echo",
+      "theme": "translucent pale blue glass and lilac ghostlight",
+      "bonuses": {
+        "2": {
+          "evasion": 0.025
+        },
+        "3": {
+          "initiative": 5,
+          "accuracy": 0.025
+        }
+      }
+    },
+    "crimson_wake": {
+      "name": "Crimson Wake",
+      "theme": "garnet enamel, dark velvet and silver blood-drop motifs",
+      "bonuses": {
+        "2": {
+          "attack": 4
+        },
+        "3": {
+          "crit": 0.035,
+          "accuracy": 0.025
+        }
+      }
+    },
+    "dawn_ward": {
+      "name": "Dawn Ward",
+      "theme": "ivory ceramic, pearl and delicate gold halo engravings",
+      "bonuses": {
+        "2": {
+          "hp": 38
+        },
+        "3": {
+          "status_resistance": 0.045,
+          "status_accuracy": 0.025
+        }
+      }
+    },
+    "obsidian_moon": {
+      "name": "Obsidian Moon",
+      "theme": "matte obsidian, moonlit silver and cobalt glaze",
+      "bonuses": {
+        "2": {
+          "attack": 3,
+          "initiative": 2
+        },
+        "3": {
+          "accuracy": 0.025,
+          "evasion": 0.025
+        }
+      }
+    },
+    "cinder_sanctum": {
+      "name": "Cinder Sanctum",
+      "theme": "charcoal leather, ember motifs and copper scripture",
+      "bonuses": {
+        "2": {
+          "status_accuracy": 0.025
+        },
+        "3": {
+          "attack": 4,
+          "resistance": 0.02
+        }
+      }
+    },
+    "wardens_oath": {
+      "name": "Warden's Oath",
+      "theme": "silver lantern etchings, steel and cobalt enamel",
+      "bonuses": {
+        "2": {
+          "attack": 5,
+          "defense": 4
+        },
+        "3": {
+          "hp": 60,
+          "crit": 0.04
+        }
+      },
+      "boss_only": true
+    },
+    "blood_court": {
+      "name": "Blood Court",
+      "theme": "burgundy velvet, garnet and filigreed silver",
+      "bonuses": {
+        "2": {
+          "initiative": 6,
+          "evasion": 0.02
+        },
+        "3": {
+          "accuracy": 0.04,
+          "status_accuracy": 0.04
+        }
+      },
+      "boss_only": true
+    },
+    "grave_tribute": {
+      "name": "Grave Tribute",
+      "theme": "moss-green patina, bone-white ceramic and bronze",
+      "bonuses": {
+        "2": {
+          "accuracy": 0.03,
+          "status_accuracy": 0.025
+        },
+        "3": {
+          "crit": 0.04,
+          "initiative": 6
+        }
+      },
+      "boss_only": true
+    },
+    "moonbound": {
+      "name": "Moonbound",
+      "theme": "radiant crescent moonstone, pewter and charcoal suede",
+      "bonuses": {
+        "2": {
+          "defense": 8,
+          "hp": 20
+        },
+        "3": {
+          "hp": 65,
+          "status_resistance": 0.045
+        }
+      },
+      "boss_only": true
+    },
+    "veilwalker": {
+      "name": "Veilwalker",
+      "theme": "translucent glass, purple spectral gleam, delicate silver",
+      "bonuses": {
+        "2": {
+          "attack": 5,
+          "defense": 4
+        },
+        "3": {
+          "hp": 60,
+          "crit": 0.04
+        }
+      },
+      "boss_only": true
+    },
+    "hollow_grace": {
+      "name": "Hollow Grace",
+      "theme": "cracked ivory, pale gold filigree and bell-shaped engravings",
+      "bonuses": {
+        "2": {
+          "initiative": 6,
+          "evasion": 0.02
+        },
+        "3": {
+          "accuracy": 0.04,
+          "status_accuracy": 0.04
+        }
+      },
+      "boss_only": true
+    },
+    "infernal_seal": {
+      "name": "Infernal Seal",
+      "theme": "obsidian volcanic glass, ember-red crystal and copper",
+      "bonuses": {
+        "2": {
+          "accuracy": 0.03,
+          "status_accuracy": 0.025
+        },
+        "3": {
+          "crit": 0.04,
+          "initiative": 6
+        }
+      },
+      "boss_only": true
+    },
+    "ashen_halo": {
+      "name": "Ashen Halo",
+      "theme": "shattered silver halos, charcoal feather motifs and frosted glass",
+      "bonuses": {
+        "2": {
+          "defense": 8,
+          "hp": 20
+        },
+        "3": {
+          "hp": 65,
+          "status_resistance": 0.045
+        }
+      },
+      "boss_only": true
+    },
+    "nightfall_relics": {
+      "name": "Nightfall Relics",
+      "theme": "midnight glass, amethyst and black-silver miniature stars",
+      "bonuses": {
+        "2": {
+          "attack": 5,
+          "defense": 4
+        },
+        "3": {
+          "hp": 60,
+          "crit": 0.04
+        }
+      },
+      "boss_only": true
+    },
+    "raid_catacomb": {
+      "name": "Catacomb Relics",
+      "theme": "weathered bronze, bone-white ceramic and tomb inscriptions",
+      "bonuses": {
+        "2": {
+          "defense": 8,
+          "resistance": 0.025
+        },
+        "3": {
+          "hp": 70,
+          "status_resistance": 0.04
+        }
+      },
+      "boss_only": true,
+      "raid_only": true
+    },
+    "raid_red_choir": {
+      "name": "Red Choir",
+      "theme": "scarlet gemstones, silver score lines and black velvet",
+      "bonuses": {
+        "2": {
+          "initiative": 6,
+          "accuracy": 0.025
+        },
+        "3": {
+          "attack": 6,
+          "status_accuracy": 0.04
+        }
+      },
+      "boss_only": true,
+      "raid_only": true
+    },
+    "raid_moonrise": {
+      "name": "Moonrise Regalia",
+      "theme": "polished moonstone, pale silver and moonlit midnight-blue",
+      "bonuses": {
+        "2": {
+          "hp": 50,
+          "defense": 5
+        },
+        "3": {
+          "defense": 8,
+          "resistance": 0.035
+        }
+      },
+      "boss_only": true,
+      "raid_only": true
+    },
+    "raid_void": {
+      "name": "Void Reliquary",
+      "theme": "translucent violet-black glass and spectral void-like glimmer",
+      "bonuses": {
+        "2": {
+          "crit": 0.03,
+          "initiative": 4
+        },
+        "3": {
+          "attack": 8,
+          "evasion": 0.035
+        }
+      },
+      "boss_only": true,
+      "raid_only": true
+    },
+    "raid_heavenfall": {
+      "name": "Heavenfall Regalia",
+      "theme": "pearl ceramic, radiant cracked silver and golden sunburst traces",
+      "bonuses": {
+        "2": {
+          "defense": 8,
+          "resistance": 0.025
+        },
+        "3": {
+          "hp": 70,
+          "status_resistance": 0.04
+        }
+      },
+      "boss_only": true,
+      "raid_only": true
+    },
+    "raid_eclipse": {
+      "name": "Eclipse Covenant",
+      "theme": "smoky obsidian, violet stars and an eclipsed silver disk",
+      "bonuses": {
+        "2": {
+          "initiative": 6,
+          "accuracy": 0.025
+        },
+        "3": {
+          "attack": 6,
+          "status_accuracy": 0.04
+        }
+      },
+      "boss_only": true,
+      "raid_only": true
+    },
+    "nightwatch_mark": {
+      "name": "Nightwatch Mark",
+      "theme": "dark steel and silver occult trophy motifs",
+      "bonuses": {
+        "2": {
+          "attack": 5,
+          "status_accuracy": 0.03
+        },
+        "3": {
+          "hp": 62,
+          "status_resistance": 0.04
+        }
+      },
+      "boss_only": true,
+      "bounty_only": true
+    },
+    "veil_summit": {
+      "name": "Veil Summit",
+      "theme": "shimmering violet crystal, blackened silver and celestial motifs",
+      "bonuses": {
+        "2": {
+          "defense": 6,
+          "initiative": 4
+        },
+        "3": {
+          "hp": 70,
+          "attack": 6,
+          "resistance": 0.025
+        }
+      },
+      "boss_only": true,
+      "tower_only": true
+    },
+    "faction_hunters": {
+      "name": "Lantern Compact",
+      "theme": "etched steel lantern, tarnished silver and storm-blue enamel",
+      "bonuses": {
+        "2": {
+          "accuracy": 0.025
+        },
+        "3": {
+          "status_resistance": 0.035,
+          "attack": 4
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "hunters"
+    },
+    "faction_vampires": {
+      "name": "Sanguine Covenant",
+      "theme": "wine-red velvet, antique silver filigree and garnet",
+      "bonuses": {
+        "2": {
+          "attack": 4
+        },
+        "3": {
+          "hp": 45,
+          "crit": 0.025
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "vampires"
+    },
+    "faction_undead": {
+      "name": "Grave Lantern",
+      "theme": "grave-green enamel, weathered bronze and bone-like ceramic",
+      "bonuses": {
+        "2": {
+          "defense": 5
+        },
+        "3": {
+          "hp": 45,
+          "resistance": 0.02
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "undead"
+    },
+    "faction_werewolves": {
+      "name": "Moonclan Heirloom",
+      "theme": "moon-silver crescents, slate leather and amber enamel",
+      "bonuses": {
+        "2": {
+          "attack": 4
+        },
+        "3": {
+          "initiative": 4,
+          "hp": 40
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "werewolves"
+    },
+    "faction_demons": {
+      "name": "Ember Covenant",
+      "theme": "obsidian lacquer, orange coals and antique bronze sigils",
+      "bonuses": {
+        "2": {
+          "status_accuracy": 0.025
+        },
+        "3": {
+          "crit": 0.035,
+          "attack": 3
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "demons"
+    },
+    "faction_angels": {
+      "name": "Silver Halo",
+      "theme": "pearl-white ceramic, pale gold halos and silver feathers",
+      "bonuses": {
+        "2": {
+          "hp": 40
+        },
+        "3": {
+          "defense": 5,
+          "status_resistance": 0.03
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "angels"
+    },
+    "faction_killers": {
+      "name": "Mirror Mask",
+      "theme": "dark oxblood lacquer, blackened chrome and fractured mirror motifs",
+      "bonuses": {
+        "2": {
+          "crit": 0.03
+        },
+        "3": {
+          "initiative": 5,
+          "evasion": 0.025
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "killers"
+    },
+    "faction_spirits": {
+      "name": "Pale Resonance",
+      "theme": "spectral lilac glass, luminous smoke and moonstone",
+      "bonuses": {
+        "2": {
+          "evasion": 0.025
+        },
+        "3": {
+          "status_accuracy": 0.035,
+          "status_resistance": 0.025
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "spirits"
+    }
+  },
+  "bases": {
+    "armor": [
+      {
+        "id": "vigil_coat",
+        "name": "Vigil Coat",
+        "visual": "weathered black leather vigil coat with embroidered occult ward trim"
+      },
+      {
+        "id": "ritual_mantle",
+        "name": "Ritual Mantle",
+        "visual": "folded dark velvet ritual mantle with silver runic hems"
+      },
+      {
+        "id": "phantom_shroud",
+        "name": "Phantom Shroud",
+        "visual": "semi-translucent silken shroud with an eerie spectral shimmer",
+        "factions": [
+          "spirits",
+          "undead",
+          "vampires",
+          "demons",
+          "angels"
+        ]
+      },
+      {
+        "id": "lunar_harness",
+        "name": "Lunar Harness",
+        "visual": "slate layered leather harness with silver crescent decoration"
+      },
+      {
+        "id": "catacomb_cowl",
+        "name": "Catacomb Cowl",
+        "visual": "wrapped ceremonial midnight linen cowl, antique clasp"
+      },
+      {
+        "id": "ashen_vestment",
+        "name": "Ashen Vestment",
+        "visual": "charcoal linen liturgical vestment with ember-red seams"
+      },
+      {
+        "id": "sable_corslet",
+        "name": "Sable Corslet",
+        "visual": "black padded corslet with tarnished decorative metal plates"
+      },
+      {
+        "id": "raven_raiment",
+        "name": "Raven Raiment",
+        "visual": "long black feather-patterned ceremonial garment with matte fabric"
+      },
+      {
+        "id": "thornweave_coat",
+        "name": "Thornweave Coat",
+        "visual": "distressed burgundy fabric coat decorated with thorn-shaped embroidery"
+      },
+      {
+        "id": "sanctuary_vest",
+        "name": "Sanctuary Vest",
+        "visual": "quiet ivory woven vest with interlocking protection knot motifs"
+      },
+      {
+        "id": "mirage_veil",
+        "name": "Mirage Veil",
+        "visual": "gauzy obsidian veil with ghostlight edges, folded neatly"
+      },
+      {
+        "id": "wolfhide_guard",
+        "name": "Wolfhide Guard",
+        "visual": "dark faux-fur decorated hide garment with moonlit metallic thread"
+      }
+    ],
+    "tool": [
+      {
+        "id": "rune_reliquary",
+        "name": "Rune Reliquary",
+        "visual": "closed ornate obsidian reliquary, pale luminous supernatural energy"
+      },
+      {
+        "id": "silverblade",
+        "name": "Silverblade",
+        "visual": "fictional antique silver ceremonial blade with elegant moonstone pommel"
+      },
+      {
+        "id": "phantom_grimoire",
+        "name": "Phantom Grimoire",
+        "visual": "closed ghostly book bound in translucent blue-violet material",
+        "factions": [
+          "spirits",
+          "undead",
+          "vampires",
+          "demons",
+          "angels"
+        ]
+      },
+      {
+        "id": "blood_grail",
+        "name": "Blood Grail",
+        "visual": "elegant antique goblet with deep garnet inlays and ceremonial etching",
+        "requirements": {
+          "classes": [
+            "bloodmancer",
+            "revenant"
+          ]
+        },
+        "binding_chance": 0.65
+      },
+      {
+        "id": "ancestor_bell",
+        "name": "Ancestor Bell",
+        "visual": "weathered bronze hand bell with frost-like spectral accents",
+        "requirements": {
+          "species": [
+            "spirit",
+            "undead"
+          ]
+        },
+        "binding_chance": 0.5
+      },
+      {
+        "id": "votive_lantern",
+        "name": "Votive Lantern",
+        "visual": "ornate gothic brass lantern with pale blue mystical glow",
+        "requirements": {
+          "classes": [
+            "exorcist",
+            "warden",
+            "channeler"
+          ]
+        },
+        "binding_chance": 0.5
+      },
+      {
+        "id": "sanctified_scepter",
+        "name": "Sanctified Scepter",
+        "visual": "fantasy ceremonial ivory scepter with a silver miniature halo"
+      },
+      {
+        "id": "cinder_orb",
+        "name": "Cinder Orb",
+        "visual": "a floating ember-red glass orb veined with supernatural light"
+      },
+      {
+        "id": "hex_prism",
+        "name": "Hex Prism",
+        "visual": "dark six-sided mineral prism with purple occult markings"
+      },
+      {
+        "id": "consecrated_medallion",
+        "name": "Consecrated Medallion",
+        "visual": "round silver ceremonial seal in blackened setting"
+      },
+      {
+        "id": "revenant_standard",
+        "name": "Revenant Standard",
+        "visual": "folded dark ceremonial standard with luminous bone-white tassel"
+      },
+      {
+        "id": "lunar_sigil",
+        "name": "Lunar Sigil",
+        "visual": "carved moonstone ritual disk with slate blue glyphs"
+      }
+    ],
+    "accessory": [
+      {
+        "id": "ward_ring",
+        "name": "Ward Ring",
+        "visual": "antique silver ring with an intricately engraved ward"
+      },
+      {
+        "id": "spirit_locket",
+        "name": "Spirit Locket",
+        "visual": "weathered oval locket with pale translucent moonstone"
+      },
+      {
+        "id": "veil_pendant",
+        "name": "Veil Pendant",
+        "visual": "violet opal pendant suspended from silver chain"
+      },
+      {
+        "id": "obsidian_rosary",
+        "name": "Obsidian Rosary",
+        "visual": "ornate dark ceremonial bead strand and tiny crescent clasp"
+      },
+      {
+        "id": "bloodstone_brooch",
+        "name": "Bloodstone Brooch",
+        "visual": "deep garnet cabochon brooch rimmed with tarnished silver"
+      },
+      {
+        "id": "moon_charm",
+        "name": "Moon Charm",
+        "visual": "small luminous crescent charm of moonstone and slate metal",
+        "requirements": {
+          "factions": [
+            "werewolves"
+          ]
+        },
+        "binding_chance": 0.65
+      },
+      {
+        "id": "fallen_feather",
+        "name": "Fallen Feather",
+        "visual": "luminous ash-colored feather enclosed in glass pendant",
+        "factions": [
+          "angels",
+          "demons",
+          "spirits",
+          "undead",
+          "vampires"
+        ]
+      },
+      {
+        "id": "mirror_mask",
+        "name": "Mirror Mask",
+        "visual": "cracked theatrical silver mask with black velvet ties"
+      },
+      {
+        "id": "grave_seal",
+        "name": "Grave Seal",
+        "visual": "weathered grave-green ceramic seal with carved abstract motif"
+      },
+      {
+        "id": "crown_shard",
+        "name": "Crown Shard",
+        "visual": "jewel-like shard of smoky black glass in antique setting"
+      },
+      {
+        "id": "hollow_thread",
+        "name": "Hollow Thread",
+        "visual": "spool of uncanny pale iridescent thread with carved case"
+      },
+      {
+        "id": "dusk_circlet",
+        "name": "Dusk Circlet",
+        "visual": "small gothic silver circlet with amethyst and black enamel"
+      }
+    ]
+  },
+  "affixes": {
+    "armor": [
+      [
+        "hp",
+        "defense"
+      ],
+      [
+        "hp",
+        "defense",
+        "evasion",
+        "status_resistance",
+        "resistance"
+      ]
+    ],
+    "tool": [
+      [
+        "attack",
+        "initiative",
+        "status_accuracy"
+      ],
+      [
+        "attack",
+        "hp",
+        "initiative",
+        "accuracy",
+        "status_accuracy",
+        "crit"
+      ]
+    ],
+    "accessory": [
+      [
+        "accuracy",
+        "crit",
+        "evasion",
+        "initiative"
+      ],
+      [
+        "crit",
+        "accuracy",
+        "initiative",
+        "status_resistance",
+        "evasion",
+        "status_accuracy",
+        "hp"
+      ]
+    ]
+  },
+  "bounds": {
+    "hp": [
+      25,
+      45
+    ],
+    "attack": [
+      3,
+      6
+    ],
+    "defense": [
+      4,
+      8
+    ],
+    "initiative": [
+      2,
+      4
+    ],
+    "accuracy": [
+      0.012,
+      0.024
+    ],
+    "evasion": [
+      0.009,
+      0.017
+    ],
+    "crit": [
+      0.012,
+      0.023
+    ],
+    "status_accuracy": [
+      0.014,
+      0.027
+    ],
+    "status_resistance": [
+      0.014,
+      0.027
+    ],
+    "resistance": [
+      0.009,
+      0.017
+    ]
+  },
+  "stat_caps": {
+    "hp": 280,
+    "attack": 36,
+    "defense": 45,
+    "initiative": 24,
+    "accuracy": 0.08,
+    "evasion": 0.065,
+    "crit": 0.08,
+    "status_accuracy": 0.09,
+    "status_resistance": 0.09,
+    "resistance": 0.065
+  },
+  "prefix": [
+    "Weathered",
+    "Warded",
+    "Awakened",
+    "Veilbound",
+    "Ascendant",
+    "Eternal"
+  ],
+  "regular_set_chance": 0.72,
+  "rarity_weights": [
+    58,
+    27,
+    11,
+    3.2,
+    0.7,
+    0.1
+  ],
+  "boss_sets": {},
+  "raid_sets": {},
+  "tower_set": "veil_summit",
+  "bounty_set": "nightwatch_mark",
+  "slot_factions": {},
+  "material_definitions": [
+    {
+      "id": "components",
+      "name": "Components",
+      "description": "Components is a modular crafting resource earned through play.",
+      "icon_prompt": "One centered fictional equipment components, isolated neutral gray background, clear silhouette"
+    },
+    {
+      "id": "alloy",
+      "name": "Alloy",
+      "description": "Alloy is a modular crafting resource earned through play.",
+      "icon_prompt": "One centered fictional crafted alloy, isolated neutral gray background, clear silhouette"
+    },
+    {
+      "id": "cores",
+      "name": "Cores",
+      "description": "Cores is a modular crafting resource earned through play.",
+      "icon_prompt": "One centered fictional equipment core, isolated neutral gray background, clear silhouette"
+    },
+    {
+      "id": "ward_stone",
+      "name": "Ward Stone",
+      "description": "Ward Stone is a modular crafting resource earned through play.",
+      "icon_prompt": "One centered ward stone, isolated neutral gray background, clear silhouette"
+    },
+    {
+      "id": "moonstone_fragment",
+      "name": "Moonstone Fragment",
+      "description": "Moonstone Fragment is a modular crafting resource earned through play.",
+      "icon_prompt": "One centered moonstone fragment, isolated neutral gray background, clear silhouette"
+    },
+    {
+      "id": "blood_shard",
+      "name": "Blood Shard",
+      "description": "Blood Shard is a modular crafting resource earned through play.",
+      "icon_prompt": "One centered blood shard, isolated neutral gray background, clear silhouette"
+    },
+    {
+      "id": "spirit_rune",
+      "name": "Spirit Rune",
+      "description": "Spirit Rune is a modular crafting resource earned through play.",
+      "icon_prompt": "One centered spirit rune, isolated neutral gray background, clear silhouette"
+    }
+  ]
+}

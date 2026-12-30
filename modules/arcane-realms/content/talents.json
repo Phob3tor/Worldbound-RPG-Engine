@@ -1,0 +1,5977 @@
+{
+  "format": "graph",
+  "enabled": true,
+  "points": {
+    "cap": 28,
+    "refund_enabled": true,
+    "refund_cost": 12,
+    "sources": [
+      {
+        "source": "level",
+        "start": 1,
+        "end": 50,
+        "every": 5,
+        "amount": 1
+      },
+      {
+        "source": "level",
+        "start": 60,
+        "end": 150,
+        "every": 10,
+        "amount": 1
+      },
+      {
+        "source": "rank",
+        "start": 2,
+        "end": 6,
+        "every": 1,
+        "amount": 1
+      },
+      {
+        "source": "achievement",
+        "metric": "wins",
+        "start": 25,
+        "end": 100,
+        "every": 25,
+        "amount": 1
+      }
+    ]
+  },
+  "trees": [
+    {
+      "id": "ar_tree_warrior",
+      "name": "Warrior Specialization",
+      "description": "Warrior Specialization: train two contrasting disciplines with alternative mastery capstones.",
+      "classes": [
+        "warrior"
+      ],
+      "groups": [],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "ar_tree_warrior_foundation",
+          "name": "Warrior Specialization Foundation",
+          "description": "Warrior Specialization Foundation: Defense +0.0095",
+          "position": {
+            "x": 320,
+            "y": 55
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.0095
+            }
+          ],
+          "icon_prompt": "Warrior Specialization Foundation, centered gold-and-aether fantasy talent medallion representing Defense, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_warrior_path1",
+          "name": "Iron Guardian",
+          "description": "Iron Guardian: Defense +0.025",
+          "position": {
+            "x": 105,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_warrior_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Iron Guardian, centered gold-and-aether fantasy talent medallion representing Defense, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_warrior_refine1",
+          "name": "Iron Guardian Refinement",
+          "description": "Iron Guardian Refinement: Hp +0.033",
+          "position": {
+            "x": 105,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_warrior_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.033
+            }
+          ],
+          "icon_prompt": "Iron Guardian Refinement, centered gold-and-aether fantasy talent medallion representing Hp, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_warrior_mastery1",
+          "name": "Iron Guardian Mastery",
+          "description": "Iron Guardian Mastery: Opening Shield +0.08, Unlock Ability: Ar Last Bastion +1",
+          "position": {
+            "x": 105,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_warrior_refine1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "opening_shield",
+              "label": "Opening Shield",
+              "mode": "add",
+              "amount": 0.08
+            },
+            {
+              "stat": "unlock_ability:ar_last_bastion",
+              "label": "Unlock Ability: Ar Last Bastion",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Iron Guardian Mastery, centered gold-and-aether fantasy talent medallion representing Opening Shield, Unlock Ability: Ar Last Bastion, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_warrior_exclusive"
+        },
+        {
+          "id": "ar_tree_warrior_path2",
+          "name": "Weapon Master",
+          "description": "Weapon Master: Attack +0.026",
+          "position": {
+            "x": 535,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_warrior_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.026
+            }
+          ],
+          "icon_prompt": "Weapon Master, centered gold-and-aether fantasy talent medallion representing Attack, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_warrior_refine2",
+          "name": "Weapon Master Refinement",
+          "description": "Weapon Master Refinement: Crit +0.024",
+          "position": {
+            "x": 535,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_warrior_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit",
+              "label": "Crit",
+              "mode": "add",
+              "amount": 0.024
+            }
+          ],
+          "icon_prompt": "Weapon Master Refinement, centered gold-and-aether fantasy talent medallion representing Crit, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_warrior_mastery2",
+          "name": "Weapon Master Mastery",
+          "description": "Weapon Master Mastery: Damage Bonus: Physical +0.09, Unlock Ability: Ar Warfront Reversal +1, Resource Max: Stamina +1",
+          "position": {
+            "x": 535,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_warrior_refine2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "damage_bonus:physical",
+              "label": "Damage Bonus: Physical",
+              "mode": "add",
+              "amount": 0.09
+            },
+            {
+              "stat": "unlock_ability:ar_warfront_reversal",
+              "label": "Unlock Ability: Ar Warfront Reversal",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:stamina",
+              "label": "Resource Max: Stamina",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Weapon Master Mastery, centered gold-and-aether fantasy talent medallion representing Damage Bonus: Physical, Unlock Ability: Ar Warfront Reversal, Resource Max: Stamina, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_warrior_exclusive"
+        }
+      ],
+      "icon_prompt": "Warrior Specialization, centered illuminated two-branch spellbook talent crest",
+      "background_prompt": "Warrior Specialization, dark arcane library illuminated branching runes, deep ink and teal, unobtrusive fantasy talent background"
+    },
+    {
+      "id": "ar_tree_paladin",
+      "name": "Paladin Specialization",
+      "description": "Paladin Specialization: train two contrasting disciplines with alternative mastery capstones.",
+      "classes": [
+        "paladin"
+      ],
+      "groups": [],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "ar_tree_paladin_foundation",
+          "name": "Paladin Specialization Foundation",
+          "description": "Paladin Specialization Foundation: Defense +0.0095",
+          "position": {
+            "x": 320,
+            "y": 55
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.0095
+            }
+          ],
+          "icon_prompt": "Paladin Specialization Foundation, centered gold-and-aether fantasy talent medallion representing Defense, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_paladin_path1",
+          "name": "Divine Protector",
+          "description": "Divine Protector: Defense +0.025",
+          "position": {
+            "x": 105,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_paladin_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Divine Protector, centered gold-and-aether fantasy talent medallion representing Defense, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_paladin_refine1",
+          "name": "Divine Protector Refinement",
+          "description": "Divine Protector Refinement: Hp +0.033",
+          "position": {
+            "x": 105,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_paladin_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.033
+            }
+          ],
+          "icon_prompt": "Divine Protector Refinement, centered gold-and-aether fantasy talent medallion representing Hp, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_paladin_mastery1",
+          "name": "Divine Protector Mastery",
+          "description": "Divine Protector Mastery: Opening Shield +0.08, Unlock Ability: Ar Beacon Of Resolve +1",
+          "position": {
+            "x": 105,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_paladin_refine1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "opening_shield",
+              "label": "Opening Shield",
+              "mode": "add",
+              "amount": 0.08
+            },
+            {
+              "stat": "unlock_ability:ar_beacon_of_resolve",
+              "label": "Unlock Ability: Ar Beacon Of Resolve",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Divine Protector Mastery, centered gold-and-aether fantasy talent medallion representing Opening Shield, Unlock Ability: Ar Beacon Of Resolve, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_paladin_exclusive"
+        },
+        {
+          "id": "ar_tree_paladin_path2",
+          "name": "Holy Avenger",
+          "description": "Holy Avenger: Attack +0.026",
+          "position": {
+            "x": 535,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_paladin_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.026
+            }
+          ],
+          "icon_prompt": "Holy Avenger, centered gold-and-aether fantasy talent medallion representing Attack, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_paladin_refine2",
+          "name": "Holy Avenger Refinement",
+          "description": "Holy Avenger Refinement: Crit +0.024",
+          "position": {
+            "x": 535,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_paladin_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit",
+              "label": "Crit",
+              "mode": "add",
+              "amount": 0.024
+            }
+          ],
+          "icon_prompt": "Holy Avenger Refinement, centered gold-and-aether fantasy talent medallion representing Crit, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_paladin_mastery2",
+          "name": "Holy Avenger Mastery",
+          "description": "Holy Avenger Mastery: Damage Bonus: Holy +0.09, Unlock Ability: Ar Aether Crusade +1, Resource Max: Divine Power +1",
+          "position": {
+            "x": 535,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_paladin_refine2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "damage_bonus:holy",
+              "label": "Damage Bonus: Holy",
+              "mode": "add",
+              "amount": 0.09
+            },
+            {
+              "stat": "unlock_ability:ar_aether_crusade",
+              "label": "Unlock Ability: Ar Aether Crusade",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:divine_power",
+              "label": "Resource Max: Divine Power",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Holy Avenger Mastery, centered gold-and-aether fantasy talent medallion representing Damage Bonus: Holy, Unlock Ability: Ar Aether Crusade, Resource Max: Divine Power, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_paladin_exclusive"
+        }
+      ],
+      "icon_prompt": "Paladin Specialization, centered illuminated two-branch spellbook talent crest",
+      "background_prompt": "Paladin Specialization, dark arcane library illuminated branching runes, deep ink and teal, unobtrusive fantasy talent background"
+    },
+    {
+      "id": "ar_tree_berserker",
+      "name": "Berserker Specialization",
+      "description": "Berserker Specialization: train two contrasting disciplines with alternative mastery capstones.",
+      "classes": [
+        "berserker"
+      ],
+      "groups": [],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "ar_tree_berserker_foundation",
+          "name": "Berserker Specialization Foundation",
+          "description": "Berserker Specialization Foundation: Attack +0.0095",
+          "position": {
+            "x": 320,
+            "y": 55
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.0095
+            }
+          ],
+          "icon_prompt": "Berserker Specialization Foundation, centered gold-and-aether fantasy talent medallion representing Attack, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_berserker_path1",
+          "name": "Bloodstorm",
+          "description": "Bloodstorm: Crit +0.025",
+          "position": {
+            "x": 105,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_berserker_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit",
+              "label": "Crit",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Bloodstorm, centered gold-and-aether fantasy talent medallion representing Crit, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_berserker_refine1",
+          "name": "Bloodstorm Refinement",
+          "description": "Bloodstorm Refinement: Crit Damage +0.055",
+          "position": {
+            "x": 105,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_berserker_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit_damage",
+              "label": "Crit Damage",
+              "mode": "add",
+              "amount": 0.055
+            }
+          ],
+          "icon_prompt": "Bloodstorm Refinement, centered gold-and-aether fantasy talent medallion representing Crit Damage, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_berserker_mastery1",
+          "name": "Bloodstorm Mastery",
+          "description": "Bloodstorm Mastery: Damage Bonus: Physical +0.09, Unlock Ability: Ar Wrath Of Ancients +1",
+          "position": {
+            "x": 105,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_berserker_refine1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "damage_bonus:physical",
+              "label": "Damage Bonus: Physical",
+              "mode": "add",
+              "amount": 0.09
+            },
+            {
+              "stat": "unlock_ability:ar_wrath_of_ancients",
+              "label": "Unlock Ability: Ar Wrath Of Ancients",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Bloodstorm Mastery, centered gold-and-aether fantasy talent medallion representing Damage Bonus: Physical, Unlock Ability: Ar Wrath Of Ancients, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_berserker_exclusive"
+        },
+        {
+          "id": "ar_tree_berserker_path2",
+          "name": "Unbroken Fury",
+          "description": "Unbroken Fury: Initiative +0.028",
+          "position": {
+            "x": 535,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_berserker_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.028
+            }
+          ],
+          "icon_prompt": "Unbroken Fury, centered gold-and-aether fantasy talent medallion representing Initiative, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_berserker_refine2",
+          "name": "Unbroken Fury Refinement",
+          "description": "Unbroken Fury Refinement: Evasion +0.027",
+          "position": {
+            "x": 535,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_berserker_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "evasion",
+              "label": "Evasion",
+              "mode": "add",
+              "amount": 0.027
+            }
+          ],
+          "icon_prompt": "Unbroken Fury Refinement, centered gold-and-aether fantasy talent medallion representing Evasion, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_berserker_mastery2",
+          "name": "Unbroken Fury Mastery",
+          "description": "Unbroken Fury Mastery: Attack +0.075, Unlock Ability: Ar Crimson Rally +1, Resource Max: Rage +1",
+          "position": {
+            "x": 535,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_berserker_refine2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.075
+            },
+            {
+              "stat": "unlock_ability:ar_crimson_rally",
+              "label": "Unlock Ability: Ar Crimson Rally",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:rage",
+              "label": "Resource Max: Rage",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Unbroken Fury Mastery, centered gold-and-aether fantasy talent medallion representing Attack, Unlock Ability: Ar Crimson Rally, Resource Max: Rage, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_berserker_exclusive"
+        }
+      ],
+      "icon_prompt": "Berserker Specialization, centered illuminated two-branch spellbook talent crest",
+      "background_prompt": "Berserker Specialization, dark arcane library illuminated branching runes, deep ink and teal, unobtrusive fantasy talent background"
+    },
+    {
+      "id": "ar_tree_ranger",
+      "name": "Ranger Specialization",
+      "description": "Ranger Specialization: train two contrasting disciplines with alternative mastery capstones.",
+      "classes": [
+        "ranger"
+      ],
+      "groups": [],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "ar_tree_ranger_foundation",
+          "name": "Ranger Specialization Foundation",
+          "description": "Ranger Specialization Foundation: Attack +0.0095",
+          "position": {
+            "x": 320,
+            "y": 55
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.0095
+            }
+          ],
+          "icon_prompt": "Ranger Specialization Foundation, centered gold-and-aether fantasy talent medallion representing Attack, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_ranger_path1",
+          "name": "Wild Hunt",
+          "description": "Wild Hunt: Attack +0.027",
+          "position": {
+            "x": 105,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_ranger_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.027
+            }
+          ],
+          "icon_prompt": "Wild Hunt, centered gold-and-aether fantasy talent medallion representing Attack, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_ranger_refine1",
+          "name": "Wild Hunt Refinement",
+          "description": "Wild Hunt Refinement: Accuracy +0.025",
+          "position": {
+            "x": 105,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_ranger_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "accuracy",
+              "label": "Accuracy",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Wild Hunt Refinement, centered gold-and-aether fantasy talent medallion representing Accuracy, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_ranger_mastery1",
+          "name": "Wild Hunt Mastery",
+          "description": "Wild Hunt Mastery: Damage Bonus: Physical +0.09, Unlock Ability: Ar Call Of The Wolf +1",
+          "position": {
+            "x": 105,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_ranger_refine1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "damage_bonus:physical",
+              "label": "Damage Bonus: Physical",
+              "mode": "add",
+              "amount": 0.09
+            },
+            {
+              "stat": "unlock_ability:ar_call_of_the_wolf",
+              "label": "Unlock Ability: Ar Call Of The Wolf",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Wild Hunt Mastery, centered gold-and-aether fantasy talent medallion representing Damage Bonus: Physical, Unlock Ability: Ar Call Of The Wolf, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_ranger_exclusive"
+        },
+        {
+          "id": "ar_tree_ranger_path2",
+          "name": "Pathfinder",
+          "description": "Pathfinder: Defense +0.028",
+          "position": {
+            "x": 535,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_ranger_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.028
+            }
+          ],
+          "icon_prompt": "Pathfinder, centered gold-and-aether fantasy talent medallion representing Defense, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_ranger_refine2",
+          "name": "Pathfinder Refinement",
+          "description": "Pathfinder Refinement: Hp +0.026",
+          "position": {
+            "x": 535,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_ranger_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.026
+            }
+          ],
+          "icon_prompt": "Pathfinder Refinement, centered gold-and-aether fantasy talent medallion representing Hp, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_ranger_mastery2",
+          "name": "Pathfinder Mastery",
+          "description": "Pathfinder Mastery: Status Resistance +0.07, Unlock Ability: Ar Wayfinder Signal +1, Resource Max: Focus +1",
+          "position": {
+            "x": 535,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_ranger_refine2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.07
+            },
+            {
+              "stat": "unlock_ability:ar_wayfinder_signal",
+              "label": "Unlock Ability: Ar Wayfinder Signal",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:focus",
+              "label": "Resource Max: Focus",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Pathfinder Mastery, centered gold-and-aether fantasy talent medallion representing Status Resistance, Unlock Ability: Ar Wayfinder Signal, Resource Max: Focus, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_ranger_exclusive"
+        }
+      ],
+      "icon_prompt": "Ranger Specialization, centered illuminated two-branch spellbook talent crest",
+      "background_prompt": "Ranger Specialization, dark arcane library illuminated branching runes, deep ink and teal, unobtrusive fantasy talent background"
+    },
+    {
+      "id": "ar_tree_assassin",
+      "name": "Assassin Specialization",
+      "description": "Assassin Specialization: train two contrasting disciplines with alternative mastery capstones.",
+      "classes": [
+        "assassin"
+      ],
+      "groups": [],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "ar_tree_assassin_foundation",
+          "name": "Assassin Specialization Foundation",
+          "description": "Assassin Specialization Foundation: Attack +0.0095",
+          "position": {
+            "x": 320,
+            "y": 55
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.0095
+            }
+          ],
+          "icon_prompt": "Assassin Specialization Foundation, centered gold-and-aether fantasy talent medallion representing Attack, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_assassin_path1",
+          "name": "Shadowblade",
+          "description": "Shadowblade: Crit +0.025",
+          "position": {
+            "x": 105,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_assassin_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit",
+              "label": "Crit",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Shadowblade, centered gold-and-aether fantasy talent medallion representing Crit, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_assassin_refine1",
+          "name": "Shadowblade Refinement",
+          "description": "Shadowblade Refinement: Crit Damage +0.055",
+          "position": {
+            "x": 105,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_assassin_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit_damage",
+              "label": "Crit Damage",
+              "mode": "add",
+              "amount": 0.055
+            }
+          ],
+          "icon_prompt": "Shadowblade Refinement, centered gold-and-aether fantasy talent medallion representing Crit Damage, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_assassin_mastery1",
+          "name": "Shadowblade Mastery",
+          "description": "Shadowblade Mastery: Damage Bonus: Shadow +0.09, Unlock Ability: Ar Blindside +1",
+          "position": {
+            "x": 105,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_assassin_refine1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "damage_bonus:shadow",
+              "label": "Damage Bonus: Shadow",
+              "mode": "add",
+              "amount": 0.09
+            },
+            {
+              "stat": "unlock_ability:ar_blindside",
+              "label": "Unlock Ability: Ar Blindside",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Shadowblade Mastery, centered gold-and-aether fantasy talent medallion representing Damage Bonus: Shadow, Unlock Ability: Ar Blindside, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_assassin_exclusive"
+        },
+        {
+          "id": "ar_tree_assassin_path2",
+          "name": "Venom Master",
+          "description": "Venom Master: Initiative +0.028",
+          "position": {
+            "x": 535,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_assassin_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.028
+            }
+          ],
+          "icon_prompt": "Venom Master, centered gold-and-aether fantasy talent medallion representing Initiative, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_assassin_refine2",
+          "name": "Venom Master Refinement",
+          "description": "Venom Master Refinement: Evasion +0.027",
+          "position": {
+            "x": 535,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_assassin_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "evasion",
+              "label": "Evasion",
+              "mode": "add",
+              "amount": 0.027
+            }
+          ],
+          "icon_prompt": "Venom Master Refinement, centered gold-and-aether fantasy talent medallion representing Evasion, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_assassin_mastery2",
+          "name": "Venom Master Mastery",
+          "description": "Venom Master Mastery: Attack +0.075, Unlock Ability: Ar Ebon Lullaby +1, Resource Max: Energy +1",
+          "position": {
+            "x": 535,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_assassin_refine2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.075
+            },
+            {
+              "stat": "unlock_ability:ar_ebon_lullaby",
+              "label": "Unlock Ability: Ar Ebon Lullaby",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:energy",
+              "label": "Resource Max: Energy",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Venom Master Mastery, centered gold-and-aether fantasy talent medallion representing Attack, Unlock Ability: Ar Ebon Lullaby, Resource Max: Energy, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_assassin_exclusive"
+        }
+      ],
+      "icon_prompt": "Assassin Specialization, centered illuminated two-branch spellbook talent crest",
+      "background_prompt": "Assassin Specialization, dark arcane library illuminated branching runes, deep ink and teal, unobtrusive fantasy talent background"
+    },
+    {
+      "id": "ar_tree_rogue",
+      "name": "Rogue Specialization",
+      "description": "Rogue Specialization: train two contrasting disciplines with alternative mastery capstones.",
+      "classes": [
+        "rogue"
+      ],
+      "groups": [],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "ar_tree_rogue_foundation",
+          "name": "Rogue Specialization Foundation",
+          "description": "Rogue Specialization Foundation: Accuracy +0.0065",
+          "position": {
+            "x": 320,
+            "y": 55
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "accuracy",
+              "label": "Accuracy",
+              "mode": "add",
+              "amount": 0.0065
+            }
+          ],
+          "icon_prompt": "Rogue Specialization Foundation, centered gold-and-aether fantasy talent medallion representing Accuracy, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_rogue_path1",
+          "name": "Trickster",
+          "description": "Trickster: Status Accuracy +0.028",
+          "position": {
+            "x": 105,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_rogue_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_accuracy",
+              "label": "Status Accuracy",
+              "mode": "add",
+              "amount": 0.028
+            }
+          ],
+          "icon_prompt": "Trickster, centered gold-and-aether fantasy talent medallion representing Status Accuracy, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_rogue_refine1",
+          "name": "Trickster Refinement",
+          "description": "Trickster Refinement: Initiative +0.027",
+          "position": {
+            "x": 105,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_rogue_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.027
+            }
+          ],
+          "icon_prompt": "Trickster Refinement, centered gold-and-aether fantasy talent medallion representing Initiative, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_rogue_mastery1",
+          "name": "Trickster Mastery",
+          "description": "Trickster Mastery: Status Accuracy +0.06, Unlock Ability: Ar Stolen Momentum +1",
+          "position": {
+            "x": 105,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_rogue_refine1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_accuracy",
+              "label": "Status Accuracy",
+              "mode": "add",
+              "amount": 0.06
+            },
+            {
+              "stat": "unlock_ability:ar_stolen_momentum",
+              "label": "Unlock Ability: Ar Stolen Momentum",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Trickster Mastery, centered gold-and-aether fantasy talent medallion representing Status Accuracy, Unlock Ability: Ar Stolen Momentum, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_rogue_exclusive"
+        },
+        {
+          "id": "ar_tree_rogue_path2",
+          "name": "Duelist",
+          "description": "Duelist: Attack +0.026",
+          "position": {
+            "x": 535,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_rogue_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.026
+            }
+          ],
+          "icon_prompt": "Duelist, centered gold-and-aether fantasy talent medallion representing Attack, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_rogue_refine2",
+          "name": "Duelist Refinement",
+          "description": "Duelist Refinement: Crit +0.024",
+          "position": {
+            "x": 535,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_rogue_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit",
+              "label": "Crit",
+              "mode": "add",
+              "amount": 0.024
+            }
+          ],
+          "icon_prompt": "Duelist Refinement, centered gold-and-aether fantasy talent medallion representing Crit, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_rogue_mastery2",
+          "name": "Duelist Mastery",
+          "description": "Duelist Mastery: Damage Bonus: Physical +0.09, Unlock Ability: Ar Shared Deception +1, Resource Max: Energy +1",
+          "position": {
+            "x": 535,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_rogue_refine2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "damage_bonus:physical",
+              "label": "Damage Bonus: Physical",
+              "mode": "add",
+              "amount": 0.09
+            },
+            {
+              "stat": "unlock_ability:ar_shared_deception",
+              "label": "Unlock Ability: Ar Shared Deception",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:energy",
+              "label": "Resource Max: Energy",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Duelist Mastery, centered gold-and-aether fantasy talent medallion representing Damage Bonus: Physical, Unlock Ability: Ar Shared Deception, Resource Max: Energy, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_rogue_exclusive"
+        }
+      ],
+      "icon_prompt": "Rogue Specialization, centered illuminated two-branch spellbook talent crest",
+      "background_prompt": "Rogue Specialization, dark arcane library illuminated branching runes, deep ink and teal, unobtrusive fantasy talent background"
+    },
+    {
+      "id": "ar_tree_necromancer",
+      "name": "Necromancer Specialization",
+      "description": "Necromancer Specialization: train two contrasting disciplines with alternative mastery capstones.",
+      "classes": [
+        "necromancer"
+      ],
+      "groups": [],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "ar_tree_necromancer_foundation",
+          "name": "Necromancer Specialization Foundation",
+          "description": "Necromancer Specialization Foundation: Accuracy +0.0065",
+          "position": {
+            "x": 320,
+            "y": 55
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "accuracy",
+              "label": "Accuracy",
+              "mode": "add",
+              "amount": 0.0065
+            }
+          ],
+          "icon_prompt": "Necromancer Specialization Foundation, centered gold-and-aether fantasy talent medallion representing Accuracy, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_necromancer_path1",
+          "name": "Deathcaller",
+          "description": "Deathcaller: Status Accuracy +0.028",
+          "position": {
+            "x": 105,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_necromancer_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_accuracy",
+              "label": "Status Accuracy",
+              "mode": "add",
+              "amount": 0.028
+            }
+          ],
+          "icon_prompt": "Deathcaller, centered gold-and-aether fantasy talent medallion representing Status Accuracy, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_necromancer_refine1",
+          "name": "Deathcaller Refinement",
+          "description": "Deathcaller Refinement: Initiative +0.027",
+          "position": {
+            "x": 105,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_necromancer_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.027
+            }
+          ],
+          "icon_prompt": "Deathcaller Refinement, centered gold-and-aether fantasy talent medallion representing Initiative, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_necromancer_mastery1",
+          "name": "Deathcaller Mastery",
+          "description": "Deathcaller Mastery: Status Accuracy +0.06, Unlock Ability: Ar Call Of The Grave +1",
+          "position": {
+            "x": 105,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_necromancer_refine1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_accuracy",
+              "label": "Status Accuracy",
+              "mode": "add",
+              "amount": 0.06
+            },
+            {
+              "stat": "unlock_ability:ar_call_of_the_grave",
+              "label": "Unlock Ability: Ar Call Of The Grave",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Deathcaller Mastery, centered gold-and-aether fantasy talent medallion representing Status Accuracy, Unlock Ability: Ar Call Of The Grave, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_necromancer_exclusive"
+        },
+        {
+          "id": "ar_tree_necromancer_path2",
+          "name": "Curse Weaver",
+          "description": "Curse Weaver: Attack +0.026",
+          "position": {
+            "x": 535,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_necromancer_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.026
+            }
+          ],
+          "icon_prompt": "Curse Weaver, centered gold-and-aether fantasy talent medallion representing Attack, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_necromancer_refine2",
+          "name": "Curse Weaver Refinement",
+          "description": "Curse Weaver Refinement: Crit +0.024",
+          "position": {
+            "x": 535,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_necromancer_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit",
+              "label": "Crit",
+              "mode": "add",
+              "amount": 0.024
+            }
+          ],
+          "icon_prompt": "Curse Weaver Refinement, centered gold-and-aether fantasy talent medallion representing Crit, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_necromancer_mastery2",
+          "name": "Curse Weaver Mastery",
+          "description": "Curse Weaver Mastery: Damage Bonus: Unholy +0.09, Unlock Ability: Ar Black Reliquary +1, Resource Max: Mana +1",
+          "position": {
+            "x": 535,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_necromancer_refine2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "damage_bonus:unholy",
+              "label": "Damage Bonus: Unholy",
+              "mode": "add",
+              "amount": 0.09
+            },
+            {
+              "stat": "unlock_ability:ar_black_reliquary",
+              "label": "Unlock Ability: Ar Black Reliquary",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:mana",
+              "label": "Resource Max: Mana",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Curse Weaver Mastery, centered gold-and-aether fantasy talent medallion representing Damage Bonus: Unholy, Unlock Ability: Ar Black Reliquary, Resource Max: Mana, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_necromancer_exclusive"
+        }
+      ],
+      "icon_prompt": "Necromancer Specialization, centered illuminated two-branch spellbook talent crest",
+      "background_prompt": "Necromancer Specialization, dark arcane library illuminated branching runes, deep ink and teal, unobtrusive fantasy talent background"
+    },
+    {
+      "id": "ar_tree_warlock",
+      "name": "Warlock Specialization",
+      "description": "Warlock Specialization: train two contrasting disciplines with alternative mastery capstones.",
+      "classes": [
+        "warlock"
+      ],
+      "groups": [],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "ar_tree_warlock_foundation",
+          "name": "Warlock Specialization Foundation",
+          "description": "Warlock Specialization Foundation: Attack +0.0095",
+          "position": {
+            "x": 320,
+            "y": 55
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.0095
+            }
+          ],
+          "icon_prompt": "Warlock Specialization Foundation, centered gold-and-aether fantasy talent medallion representing Attack, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_warlock_path1",
+          "name": "Infernal Adept",
+          "description": "Infernal Adept: Attack +0.027",
+          "position": {
+            "x": 105,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_warlock_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.027
+            }
+          ],
+          "icon_prompt": "Infernal Adept, centered gold-and-aether fantasy talent medallion representing Attack, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_warlock_refine1",
+          "name": "Infernal Adept Refinement",
+          "description": "Infernal Adept Refinement: Accuracy +0.025",
+          "position": {
+            "x": 105,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_warlock_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "accuracy",
+              "label": "Accuracy",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Infernal Adept Refinement, centered gold-and-aether fantasy talent medallion representing Accuracy, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_warlock_mastery1",
+          "name": "Infernal Adept Mastery",
+          "description": "Infernal Adept Mastery: Damage Bonus: Fire +0.09, Unlock Ability: Ar Infernal Pact +1",
+          "position": {
+            "x": 105,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_warlock_refine1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "damage_bonus:fire",
+              "label": "Damage Bonus: Fire",
+              "mode": "add",
+              "amount": 0.09
+            },
+            {
+              "stat": "unlock_ability:ar_infernal_pact",
+              "label": "Unlock Ability: Ar Infernal Pact",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Infernal Adept Mastery, centered gold-and-aether fantasy talent medallion representing Damage Bonus: Fire, Unlock Ability: Ar Infernal Pact, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_warlock_exclusive"
+        },
+        {
+          "id": "ar_tree_warlock_path2",
+          "name": "Soulbinder",
+          "description": "Soulbinder: Defense +0.028",
+          "position": {
+            "x": 535,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_warlock_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.028
+            }
+          ],
+          "icon_prompt": "Soulbinder, centered gold-and-aether fantasy talent medallion representing Defense, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_warlock_refine2",
+          "name": "Soulbinder Refinement",
+          "description": "Soulbinder Refinement: Hp +0.026",
+          "position": {
+            "x": 535,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_warlock_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.026
+            }
+          ],
+          "icon_prompt": "Soulbinder Refinement, centered gold-and-aether fantasy talent medallion representing Hp, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_warlock_mastery2",
+          "name": "Soulbinder Mastery",
+          "description": "Soulbinder Mastery: Status Resistance +0.07, Unlock Ability: Ar Obsidian Eclipse +1, Resource Max: Mana +1",
+          "position": {
+            "x": 535,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_warlock_refine2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.07
+            },
+            {
+              "stat": "unlock_ability:ar_obsidian_eclipse",
+              "label": "Unlock Ability: Ar Obsidian Eclipse",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:mana",
+              "label": "Resource Max: Mana",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Soulbinder Mastery, centered gold-and-aether fantasy talent medallion representing Status Resistance, Unlock Ability: Ar Obsidian Eclipse, Resource Max: Mana, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_warlock_exclusive"
+        }
+      ],
+      "icon_prompt": "Warlock Specialization, centered illuminated two-branch spellbook talent crest",
+      "background_prompt": "Warlock Specialization, dark arcane library illuminated branching runes, deep ink and teal, unobtrusive fantasy talent background"
+    },
+    {
+      "id": "ar_tree_mage",
+      "name": "Mage Specialization",
+      "description": "Mage Specialization: train two contrasting disciplines with alternative mastery capstones.",
+      "classes": [
+        "mage"
+      ],
+      "groups": [],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "ar_tree_mage_foundation",
+          "name": "Mage Specialization Foundation",
+          "description": "Mage Specialization Foundation: Attack +0.0095",
+          "position": {
+            "x": 320,
+            "y": 55
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.0095
+            }
+          ],
+          "icon_prompt": "Mage Specialization Foundation, centered gold-and-aether fantasy talent medallion representing Attack, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_mage_path1",
+          "name": "Arcane Scholar",
+          "description": "Arcane Scholar: Attack +0.027",
+          "position": {
+            "x": 105,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_mage_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.027
+            }
+          ],
+          "icon_prompt": "Arcane Scholar, centered gold-and-aether fantasy talent medallion representing Attack, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_mage_refine1",
+          "name": "Arcane Scholar Refinement",
+          "description": "Arcane Scholar Refinement: Accuracy +0.025",
+          "position": {
+            "x": 105,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_mage_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "accuracy",
+              "label": "Accuracy",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Arcane Scholar Refinement, centered gold-and-aether fantasy talent medallion representing Accuracy, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_mage_mastery1",
+          "name": "Arcane Scholar Mastery",
+          "description": "Arcane Scholar Mastery: Damage Bonus: Arcane +0.09, Unlock Ability: Ar Arcane Construct +1",
+          "position": {
+            "x": 105,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_mage_refine1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "damage_bonus:arcane",
+              "label": "Damage Bonus: Arcane",
+              "mode": "add",
+              "amount": 0.09
+            },
+            {
+              "stat": "unlock_ability:ar_arcane_construct",
+              "label": "Unlock Ability: Ar Arcane Construct",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Arcane Scholar Mastery, centered gold-and-aether fantasy talent medallion representing Damage Bonus: Arcane, Unlock Ability: Ar Arcane Construct, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_mage_exclusive"
+        },
+        {
+          "id": "ar_tree_mage_path2",
+          "name": "Elementalist",
+          "description": "Elementalist: Defense +0.028",
+          "position": {
+            "x": 535,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_mage_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.028
+            }
+          ],
+          "icon_prompt": "Elementalist, centered gold-and-aether fantasy talent medallion representing Defense, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_mage_refine2",
+          "name": "Elementalist Refinement",
+          "description": "Elementalist Refinement: Hp +0.026",
+          "position": {
+            "x": 535,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_mage_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.026
+            }
+          ],
+          "icon_prompt": "Elementalist Refinement, centered gold-and-aether fantasy talent medallion representing Hp, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_mage_mastery2",
+          "name": "Elementalist Mastery",
+          "description": "Elementalist Mastery: Status Resistance +0.07, Unlock Ability: Ar Shattered Continuum +1, Resource Max: Mana +1",
+          "position": {
+            "x": 535,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_mage_refine2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.07
+            },
+            {
+              "stat": "unlock_ability:ar_shattered_continuum",
+              "label": "Unlock Ability: Ar Shattered Continuum",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:mana",
+              "label": "Resource Max: Mana",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Elementalist Mastery, centered gold-and-aether fantasy talent medallion representing Status Resistance, Unlock Ability: Ar Shattered Continuum, Resource Max: Mana, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_mage_exclusive"
+        }
+      ],
+      "icon_prompt": "Mage Specialization, centered illuminated two-branch spellbook talent crest",
+      "background_prompt": "Mage Specialization, dark arcane library illuminated branching runes, deep ink and teal, unobtrusive fantasy talent background"
+    },
+    {
+      "id": "ar_tree_sorcerer",
+      "name": "Sorcerer Specialization",
+      "description": "Sorcerer Specialization: train two contrasting disciplines with alternative mastery capstones.",
+      "classes": [
+        "sorcerer"
+      ],
+      "groups": [],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "ar_tree_sorcerer_foundation",
+          "name": "Sorcerer Specialization Foundation",
+          "description": "Sorcerer Specialization Foundation: Attack +0.0095",
+          "position": {
+            "x": 320,
+            "y": 55
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.0095
+            }
+          ],
+          "icon_prompt": "Sorcerer Specialization Foundation, centered gold-and-aether fantasy talent medallion representing Attack, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_sorcerer_path1",
+          "name": "Stormcaller",
+          "description": "Stormcaller: Crit +0.025",
+          "position": {
+            "x": 105,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_sorcerer_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit",
+              "label": "Crit",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Stormcaller, centered gold-and-aether fantasy talent medallion representing Crit, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_sorcerer_refine1",
+          "name": "Stormcaller Refinement",
+          "description": "Stormcaller Refinement: Crit Damage +0.055",
+          "position": {
+            "x": 105,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_sorcerer_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit_damage",
+              "label": "Crit Damage",
+              "mode": "add",
+              "amount": 0.055
+            }
+          ],
+          "icon_prompt": "Stormcaller Refinement, centered gold-and-aether fantasy talent medallion representing Crit Damage, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_sorcerer_mastery1",
+          "name": "Stormcaller Mastery",
+          "description": "Stormcaller Mastery: Damage Bonus: Fire +0.09, Unlock Ability: Ar Storm Elemental +1",
+          "position": {
+            "x": 105,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_sorcerer_refine1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "damage_bonus:fire",
+              "label": "Damage Bonus: Fire",
+              "mode": "add",
+              "amount": 0.09
+            },
+            {
+              "stat": "unlock_ability:ar_storm_elemental",
+              "label": "Unlock Ability: Ar Storm Elemental",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Stormcaller Mastery, centered gold-and-aether fantasy talent medallion representing Damage Bonus: Fire, Unlock Ability: Ar Storm Elemental, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_sorcerer_exclusive"
+        },
+        {
+          "id": "ar_tree_sorcerer_path2",
+          "name": "Glacier Heart",
+          "description": "Glacier Heart: Initiative +0.028",
+          "position": {
+            "x": 535,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_sorcerer_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.028
+            }
+          ],
+          "icon_prompt": "Glacier Heart, centered gold-and-aether fantasy talent medallion representing Initiative, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_sorcerer_refine2",
+          "name": "Glacier Heart Refinement",
+          "description": "Glacier Heart Refinement: Evasion +0.027",
+          "position": {
+            "x": 535,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_sorcerer_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "evasion",
+              "label": "Evasion",
+              "mode": "add",
+              "amount": 0.027
+            }
+          ],
+          "icon_prompt": "Glacier Heart Refinement, centered gold-and-aether fantasy talent medallion representing Evasion, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_sorcerer_mastery2",
+          "name": "Glacier Heart Mastery",
+          "description": "Glacier Heart Mastery: Attack +0.075, Unlock Ability: Ar Flow Of Aether +1, Resource Max: Mana +1",
+          "position": {
+            "x": 535,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_sorcerer_refine2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.075
+            },
+            {
+              "stat": "unlock_ability:ar_flow_of_aether",
+              "label": "Unlock Ability: Ar Flow Of Aether",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:mana",
+              "label": "Resource Max: Mana",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Glacier Heart Mastery, centered gold-and-aether fantasy talent medallion representing Attack, Unlock Ability: Ar Flow Of Aether, Resource Max: Mana, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_sorcerer_exclusive"
+        }
+      ],
+      "icon_prompt": "Sorcerer Specialization, centered illuminated two-branch spellbook talent crest",
+      "background_prompt": "Sorcerer Specialization, dark arcane library illuminated branching runes, deep ink and teal, unobtrusive fantasy talent background"
+    },
+    {
+      "id": "ar_tree_druid",
+      "name": "Druid Specialization",
+      "description": "Druid Specialization: train two contrasting disciplines with alternative mastery capstones.",
+      "classes": [
+        "druid"
+      ],
+      "groups": [],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "ar_tree_druid_foundation",
+          "name": "Druid Specialization Foundation",
+          "description": "Druid Specialization Foundation: Hp +0.009",
+          "position": {
+            "x": 320,
+            "y": 55
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.009
+            }
+          ],
+          "icon_prompt": "Druid Specialization Foundation, centered gold-and-aether fantasy talent medallion representing Hp, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_druid_path1",
+          "name": "Nature Guardian",
+          "description": "Nature Guardian: Healing Power +0.045",
+          "position": {
+            "x": 105,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_druid_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "healing_power",
+              "label": "Healing Power",
+              "mode": "fraction",
+              "amount": 0.045
+            }
+          ],
+          "icon_prompt": "Nature Guardian, centered gold-and-aether fantasy talent medallion representing Healing Power, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_druid_refine1",
+          "name": "Nature Guardian Refinement",
+          "description": "Nature Guardian Refinement: Status Resistance +0.027",
+          "position": {
+            "x": 105,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_druid_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.027
+            }
+          ],
+          "icon_prompt": "Nature Guardian Refinement, centered gold-and-aether fantasy talent medallion representing Status Resistance, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_druid_mastery1",
+          "name": "Nature Guardian Mastery",
+          "description": "Nature Guardian Mastery: Round Heal +0.035, Unlock Ability: Ar Spirit Of The Forest +1",
+          "position": {
+            "x": 105,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_druid_refine1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "round_heal",
+              "label": "Round Heal",
+              "mode": "add",
+              "amount": 0.035
+            },
+            {
+              "stat": "unlock_ability:ar_spirit_of_the_forest",
+              "label": "Unlock Ability: Ar Spirit Of The Forest",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Nature Guardian Mastery, centered gold-and-aether fantasy talent medallion representing Round Heal, Unlock Ability: Ar Spirit Of The Forest, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_druid_exclusive"
+        },
+        {
+          "id": "ar_tree_druid_path2",
+          "name": "Wildheart",
+          "description": "Wildheart: Shield Power +0.045",
+          "position": {
+            "x": 535,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_druid_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "shield_power",
+              "label": "Shield Power",
+              "mode": "fraction",
+              "amount": 0.045
+            }
+          ],
+          "icon_prompt": "Wildheart, centered gold-and-aether fantasy talent medallion representing Shield Power, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_druid_refine2",
+          "name": "Wildheart Refinement",
+          "description": "Wildheart Refinement: Initiative +0.027",
+          "position": {
+            "x": 535,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_druid_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.027
+            }
+          ],
+          "icon_prompt": "Wildheart Refinement, centered gold-and-aether fantasy talent medallion representing Initiative, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_druid_mastery2",
+          "name": "Wildheart Mastery",
+          "description": "Wildheart Mastery: Healing Power +0.08, Unlock Ability: Ar Ancient Canopy +1, Resource Max: Mana +1",
+          "position": {
+            "x": 535,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_druid_refine2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "healing_power",
+              "label": "Healing Power",
+              "mode": "fraction",
+              "amount": 0.08
+            },
+            {
+              "stat": "unlock_ability:ar_ancient_canopy",
+              "label": "Unlock Ability: Ar Ancient Canopy",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:mana",
+              "label": "Resource Max: Mana",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Wildheart Mastery, centered gold-and-aether fantasy talent medallion representing Healing Power, Unlock Ability: Ar Ancient Canopy, Resource Max: Mana, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_druid_exclusive"
+        }
+      ],
+      "icon_prompt": "Druid Specialization, centered illuminated two-branch spellbook talent crest",
+      "background_prompt": "Druid Specialization, dark arcane library illuminated branching runes, deep ink and teal, unobtrusive fantasy talent background"
+    },
+    {
+      "id": "ar_tree_shaman",
+      "name": "Shaman Specialization",
+      "description": "Shaman Specialization: train two contrasting disciplines with alternative mastery capstones.",
+      "classes": [
+        "shaman"
+      ],
+      "groups": [],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "ar_tree_shaman_foundation",
+          "name": "Shaman Specialization Foundation",
+          "description": "Shaman Specialization Foundation: Initiative +0.0095",
+          "position": {
+            "x": 320,
+            "y": 55
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.0095
+            }
+          ],
+          "icon_prompt": "Shaman Specialization Foundation, centered gold-and-aether fantasy talent medallion representing Initiative, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_shaman_path1",
+          "name": "Spirit Keeper",
+          "description": "Spirit Keeper: Team Attack +0.017",
+          "position": {
+            "x": 105,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_shaman_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "team_attack",
+              "label": "Team Attack",
+              "mode": "add",
+              "amount": 0.017
+            }
+          ],
+          "icon_prompt": "Spirit Keeper, centered gold-and-aether fantasy talent medallion representing Team Attack, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_shaman_refine1",
+          "name": "Spirit Keeper Refinement",
+          "description": "Spirit Keeper Refinement: Status Resistance +0.028",
+          "position": {
+            "x": 105,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_shaman_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.028
+            }
+          ],
+          "icon_prompt": "Spirit Keeper Refinement, centered gold-and-aether fantasy talent medallion representing Status Resistance, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_shaman_mastery1",
+          "name": "Spirit Keeper Mastery",
+          "description": "Spirit Keeper Mastery: Team Attack +0.045, Unlock Ability: Ar Healing Totem +1",
+          "position": {
+            "x": 105,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_shaman_refine1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "team_attack",
+              "label": "Team Attack",
+              "mode": "add",
+              "amount": 0.045
+            },
+            {
+              "stat": "unlock_ability:ar_healing_totem",
+              "label": "Unlock Ability: Ar Healing Totem",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Spirit Keeper Mastery, centered gold-and-aether fantasy talent medallion representing Team Attack, Unlock Ability: Ar Healing Totem, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_shaman_exclusive"
+        },
+        {
+          "id": "ar_tree_shaman_path2",
+          "name": "Stormspeaker",
+          "description": "Stormspeaker: Status Accuracy +0.028",
+          "position": {
+            "x": 535,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_shaman_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_accuracy",
+              "label": "Status Accuracy",
+              "mode": "add",
+              "amount": 0.028
+            }
+          ],
+          "icon_prompt": "Stormspeaker, centered gold-and-aether fantasy talent medallion representing Status Accuracy, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_shaman_refine2",
+          "name": "Stormspeaker Refinement",
+          "description": "Stormspeaker Refinement: Accuracy +0.023",
+          "position": {
+            "x": 535,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_shaman_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "accuracy",
+              "label": "Accuracy",
+              "mode": "add",
+              "amount": 0.023
+            }
+          ],
+          "icon_prompt": "Stormspeaker Refinement, centered gold-and-aether fantasy talent medallion representing Accuracy, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_shaman_mastery2",
+          "name": "Stormspeaker Mastery",
+          "description": "Stormspeaker Mastery: Shield Power +0.075, Unlock Ability: Ar Echo Of The Ancestors +1, Resource Max: Spirit +1",
+          "position": {
+            "x": 535,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_shaman_refine2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "shield_power",
+              "label": "Shield Power",
+              "mode": "fraction",
+              "amount": 0.075
+            },
+            {
+              "stat": "unlock_ability:ar_echo_of_the_ancestors",
+              "label": "Unlock Ability: Ar Echo Of The Ancestors",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:spirit",
+              "label": "Resource Max: Spirit",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Stormspeaker Mastery, centered gold-and-aether fantasy talent medallion representing Shield Power, Unlock Ability: Ar Echo Of The Ancestors, Resource Max: Spirit, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_shaman_exclusive"
+        }
+      ],
+      "icon_prompt": "Shaman Specialization, centered illuminated two-branch spellbook talent crest",
+      "background_prompt": "Shaman Specialization, dark arcane library illuminated branching runes, deep ink and teal, unobtrusive fantasy talent background"
+    },
+    {
+      "id": "ar_tree_priest",
+      "name": "Priest Specialization",
+      "description": "Priest Specialization: train two contrasting disciplines with alternative mastery capstones.",
+      "classes": [
+        "priest"
+      ],
+      "groups": [],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "ar_tree_priest_foundation",
+          "name": "Priest Specialization Foundation",
+          "description": "Priest Specialization Foundation: Hp +0.009",
+          "position": {
+            "x": 320,
+            "y": 55
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.009
+            }
+          ],
+          "icon_prompt": "Priest Specialization Foundation, centered gold-and-aether fantasy talent medallion representing Hp, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_priest_path1",
+          "name": "Luminary",
+          "description": "Luminary: Healing Power +0.045",
+          "position": {
+            "x": 105,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_priest_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "healing_power",
+              "label": "Healing Power",
+              "mode": "fraction",
+              "amount": 0.045
+            }
+          ],
+          "icon_prompt": "Luminary, centered gold-and-aether fantasy talent medallion representing Healing Power, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_priest_refine1",
+          "name": "Luminary Refinement",
+          "description": "Luminary Refinement: Status Resistance +0.027",
+          "position": {
+            "x": 105,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_priest_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.027
+            }
+          ],
+          "icon_prompt": "Luminary Refinement, centered gold-and-aether fantasy talent medallion representing Status Resistance, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_priest_mastery1",
+          "name": "Luminary Mastery",
+          "description": "Luminary Mastery: Round Heal +0.035, Unlock Ability: Ar Call The Light +1",
+          "position": {
+            "x": 105,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_priest_refine1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "round_heal",
+              "label": "Round Heal",
+              "mode": "add",
+              "amount": 0.035
+            },
+            {
+              "stat": "unlock_ability:ar_call_the_light",
+              "label": "Unlock Ability: Ar Call The Light",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Luminary Mastery, centered gold-and-aether fantasy talent medallion representing Round Heal, Unlock Ability: Ar Call The Light, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_priest_exclusive"
+        },
+        {
+          "id": "ar_tree_priest_path2",
+          "name": "Merciful Hand",
+          "description": "Merciful Hand: Shield Power +0.045",
+          "position": {
+            "x": 535,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_priest_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "shield_power",
+              "label": "Shield Power",
+              "mode": "fraction",
+              "amount": 0.045
+            }
+          ],
+          "icon_prompt": "Merciful Hand, centered gold-and-aether fantasy talent medallion representing Shield Power, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_priest_refine2",
+          "name": "Merciful Hand Refinement",
+          "description": "Merciful Hand Refinement: Initiative +0.027",
+          "position": {
+            "x": 535,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_priest_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.027
+            }
+          ],
+          "icon_prompt": "Merciful Hand Refinement, centered gold-and-aether fantasy talent medallion representing Initiative, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_priest_mastery2",
+          "name": "Merciful Hand Mastery",
+          "description": "Merciful Hand Mastery: Healing Power +0.08, Unlock Ability: Ar Renewal Prayer +1, Resource Max: Mana +1",
+          "position": {
+            "x": 535,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_priest_refine2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "healing_power",
+              "label": "Healing Power",
+              "mode": "fraction",
+              "amount": 0.08
+            },
+            {
+              "stat": "unlock_ability:ar_renewal_prayer",
+              "label": "Unlock Ability: Ar Renewal Prayer",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:mana",
+              "label": "Resource Max: Mana",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Merciful Hand Mastery, centered gold-and-aether fantasy talent medallion representing Healing Power, Unlock Ability: Ar Renewal Prayer, Resource Max: Mana, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_priest_exclusive"
+        }
+      ],
+      "icon_prompt": "Priest Specialization, centered illuminated two-branch spellbook talent crest",
+      "background_prompt": "Priest Specialization, dark arcane library illuminated branching runes, deep ink and teal, unobtrusive fantasy talent background"
+    },
+    {
+      "id": "ar_tree_death_knight",
+      "name": "Death Knight Specialization",
+      "description": "Death Knight Specialization: train two contrasting disciplines with alternative mastery capstones.",
+      "classes": [
+        "death_knight"
+      ],
+      "groups": [],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "ar_tree_death_knight_foundation",
+          "name": "Death Knight Specialization Foundation",
+          "description": "Death Knight Specialization Foundation: Defense +0.0095",
+          "position": {
+            "x": 320,
+            "y": 55
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.0095
+            }
+          ],
+          "icon_prompt": "Death Knight Specialization Foundation, centered gold-and-aether fantasy talent medallion representing Defense, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_death_knight_path1",
+          "name": "Grave Warden",
+          "description": "Grave Warden: Defense +0.025",
+          "position": {
+            "x": 105,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_death_knight_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Grave Warden, centered gold-and-aether fantasy talent medallion representing Defense, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_death_knight_refine1",
+          "name": "Grave Warden Refinement",
+          "description": "Grave Warden Refinement: Hp +0.033",
+          "position": {
+            "x": 105,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_death_knight_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.033
+            }
+          ],
+          "icon_prompt": "Grave Warden Refinement, centered gold-and-aether fantasy talent medallion representing Hp, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_death_knight_mastery1",
+          "name": "Grave Warden Mastery",
+          "description": "Grave Warden Mastery: Opening Shield +0.08, Unlock Ability: Ar Boneguard Legacy +1",
+          "position": {
+            "x": 105,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_death_knight_refine1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "opening_shield",
+              "label": "Opening Shield",
+              "mode": "add",
+              "amount": 0.08
+            },
+            {
+              "stat": "unlock_ability:ar_boneguard_legacy",
+              "label": "Unlock Ability: Ar Boneguard Legacy",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Grave Warden Mastery, centered gold-and-aether fantasy talent medallion representing Opening Shield, Unlock Ability: Ar Boneguard Legacy, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_death_knight_exclusive"
+        },
+        {
+          "id": "ar_tree_death_knight_path2",
+          "name": "Winterblade",
+          "description": "Winterblade: Attack +0.026",
+          "position": {
+            "x": 535,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_death_knight_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.026
+            }
+          ],
+          "icon_prompt": "Winterblade, centered gold-and-aether fantasy talent medallion representing Attack, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_death_knight_refine2",
+          "name": "Winterblade Refinement",
+          "description": "Winterblade Refinement: Crit +0.024",
+          "position": {
+            "x": 535,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_death_knight_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit",
+              "label": "Crit",
+              "mode": "add",
+              "amount": 0.024
+            }
+          ],
+          "icon_prompt": "Winterblade Refinement, centered gold-and-aether fantasy talent medallion representing Crit, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_death_knight_mastery2",
+          "name": "Winterblade Mastery",
+          "description": "Winterblade Mastery: Damage Bonus: Unholy +0.09, Unlock Ability: Ar Revenant S Reckoning +1, Resource Max: Runic Power +1",
+          "position": {
+            "x": 535,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_death_knight_refine2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "damage_bonus:unholy",
+              "label": "Damage Bonus: Unholy",
+              "mode": "add",
+              "amount": 0.09
+            },
+            {
+              "stat": "unlock_ability:ar_revenant_s_reckoning",
+              "label": "Unlock Ability: Ar Revenant S Reckoning",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:runic_power",
+              "label": "Resource Max: Runic Power",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Winterblade Mastery, centered gold-and-aether fantasy talent medallion representing Damage Bonus: Unholy, Unlock Ability: Ar Revenant S Reckoning, Resource Max: Runic Power, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_death_knight_exclusive"
+        }
+      ],
+      "icon_prompt": "Death Knight Specialization, centered illuminated two-branch spellbook talent crest",
+      "background_prompt": "Death Knight Specialization, dark arcane library illuminated branching runes, deep ink and teal, unobtrusive fantasy talent background"
+    },
+    {
+      "id": "ar_tree_bard",
+      "name": "Bard Specialization",
+      "description": "Bard Specialization: train two contrasting disciplines with alternative mastery capstones.",
+      "classes": [
+        "bard"
+      ],
+      "groups": [],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "ar_tree_bard_foundation",
+          "name": "Bard Specialization Foundation",
+          "description": "Bard Specialization Foundation: Initiative +0.0095",
+          "position": {
+            "x": 320,
+            "y": 55
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.0095
+            }
+          ],
+          "icon_prompt": "Bard Specialization Foundation, centered gold-and-aether fantasy talent medallion representing Initiative, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_bard_path1",
+          "name": "Balladeer",
+          "description": "Balladeer: Team Attack +0.017",
+          "position": {
+            "x": 105,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_bard_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "team_attack",
+              "label": "Team Attack",
+              "mode": "add",
+              "amount": 0.017
+            }
+          ],
+          "icon_prompt": "Balladeer, centered gold-and-aether fantasy talent medallion representing Team Attack, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_bard_refine1",
+          "name": "Balladeer Refinement",
+          "description": "Balladeer Refinement: Status Resistance +0.028",
+          "position": {
+            "x": 105,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_bard_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.028
+            }
+          ],
+          "icon_prompt": "Balladeer Refinement, centered gold-and-aether fantasy talent medallion representing Status Resistance, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_bard_mastery1",
+          "name": "Balladeer Mastery",
+          "description": "Balladeer Mastery: Team Attack +0.045, Unlock Ability: Ar Perfect Cadence +1",
+          "position": {
+            "x": 105,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_bard_refine1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "team_attack",
+              "label": "Team Attack",
+              "mode": "add",
+              "amount": 0.045
+            },
+            {
+              "stat": "unlock_ability:ar_perfect_cadence",
+              "label": "Unlock Ability: Ar Perfect Cadence",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Balladeer Mastery, centered gold-and-aether fantasy talent medallion representing Team Attack, Unlock Ability: Ar Perfect Cadence, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_bard_exclusive"
+        },
+        {
+          "id": "ar_tree_bard_path2",
+          "name": "Battle Cantor",
+          "description": "Battle Cantor: Status Accuracy +0.028",
+          "position": {
+            "x": 535,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_bard_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_accuracy",
+              "label": "Status Accuracy",
+              "mode": "add",
+              "amount": 0.028
+            }
+          ],
+          "icon_prompt": "Battle Cantor, centered gold-and-aether fantasy talent medallion representing Status Accuracy, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_bard_refine2",
+          "name": "Battle Cantor Refinement",
+          "description": "Battle Cantor Refinement: Accuracy +0.023",
+          "position": {
+            "x": 535,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_bard_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "accuracy",
+              "label": "Accuracy",
+              "mode": "add",
+              "amount": 0.023
+            }
+          ],
+          "icon_prompt": "Battle Cantor Refinement, centered gold-and-aether fantasy talent medallion representing Accuracy, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_bard_mastery2",
+          "name": "Battle Cantor Mastery",
+          "description": "Battle Cantor Mastery: Shield Power +0.075, Unlock Ability: Ar Final Crescendo +1, Resource Max: Inspiration +1",
+          "position": {
+            "x": 535,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_bard_refine2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "shield_power",
+              "label": "Shield Power",
+              "mode": "fraction",
+              "amount": 0.075
+            },
+            {
+              "stat": "unlock_ability:ar_final_crescendo",
+              "label": "Unlock Ability: Ar Final Crescendo",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:inspiration",
+              "label": "Resource Max: Inspiration",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Battle Cantor Mastery, centered gold-and-aether fantasy talent medallion representing Shield Power, Unlock Ability: Ar Final Crescendo, Resource Max: Inspiration, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_bard_exclusive"
+        }
+      ],
+      "icon_prompt": "Bard Specialization, centered illuminated two-branch spellbook talent crest",
+      "background_prompt": "Bard Specialization, dark arcane library illuminated branching runes, deep ink and teal, unobtrusive fantasy talent background"
+    },
+    {
+      "id": "ar_tree_monk",
+      "name": "Monk Specialization",
+      "description": "Monk Specialization: train two contrasting disciplines with alternative mastery capstones.",
+      "classes": [
+        "monk"
+      ],
+      "groups": [],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "ar_tree_monk_foundation",
+          "name": "Monk Specialization Foundation",
+          "description": "Monk Specialization Foundation: Attack +0.0095",
+          "position": {
+            "x": 320,
+            "y": 55
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.0095
+            }
+          ],
+          "icon_prompt": "Monk Specialization Foundation, centered gold-and-aether fantasy talent medallion representing Attack, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_monk_path1",
+          "name": "Still Palm",
+          "description": "Still Palm: Attack +0.027",
+          "position": {
+            "x": 105,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_monk_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.027
+            }
+          ],
+          "icon_prompt": "Still Palm, centered gold-and-aether fantasy talent medallion representing Attack, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_monk_refine1",
+          "name": "Still Palm Refinement",
+          "description": "Still Palm Refinement: Accuracy +0.025",
+          "position": {
+            "x": 105,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_monk_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "accuracy",
+              "label": "Accuracy",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Still Palm Refinement, centered gold-and-aether fantasy talent medallion representing Accuracy, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_monk_mastery1",
+          "name": "Still Palm Mastery",
+          "description": "Still Palm Mastery: Damage Bonus: Physical +0.09, Unlock Ability: Ar Circle Of Breath +1",
+          "position": {
+            "x": 105,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_monk_refine1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "damage_bonus:physical",
+              "label": "Damage Bonus: Physical",
+              "mode": "add",
+              "amount": 0.09
+            },
+            {
+              "stat": "unlock_ability:ar_circle_of_breath",
+              "label": "Unlock Ability: Ar Circle Of Breath",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Still Palm Mastery, centered gold-and-aether fantasy talent medallion representing Damage Bonus: Physical, Unlock Ability: Ar Circle Of Breath, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_monk_exclusive"
+        },
+        {
+          "id": "ar_tree_monk_path2",
+          "name": "Wind Fist",
+          "description": "Wind Fist: Defense +0.028",
+          "position": {
+            "x": 535,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_monk_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.028
+            }
+          ],
+          "icon_prompt": "Wind Fist, centered gold-and-aether fantasy talent medallion representing Defense, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_monk_refine2",
+          "name": "Wind Fist Refinement",
+          "description": "Wind Fist Refinement: Hp +0.026",
+          "position": {
+            "x": 535,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_monk_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.026
+            }
+          ],
+          "icon_prompt": "Wind Fist Refinement, centered gold-and-aether fantasy talent medallion representing Hp, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_monk_mastery2",
+          "name": "Wind Fist Mastery",
+          "description": "Wind Fist Mastery: Status Resistance +0.07, Unlock Ability: Ar Wind Kata +1, Resource Max: Ki +1",
+          "position": {
+            "x": 535,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_monk_refine2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.07
+            },
+            {
+              "stat": "unlock_ability:ar_wind_kata",
+              "label": "Unlock Ability: Ar Wind Kata",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:ki",
+              "label": "Resource Max: Ki",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Wind Fist Mastery, centered gold-and-aether fantasy talent medallion representing Status Resistance, Unlock Ability: Ar Wind Kata, Resource Max: Ki, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_monk_exclusive"
+        }
+      ],
+      "icon_prompt": "Monk Specialization, centered illuminated two-branch spellbook talent crest",
+      "background_prompt": "Monk Specialization, dark arcane library illuminated branching runes, deep ink and teal, unobtrusive fantasy talent background"
+    },
+    {
+      "id": "ar_tree_runemaster",
+      "name": "Runemaster Specialization",
+      "description": "Runemaster Specialization: train two contrasting disciplines with alternative mastery capstones.",
+      "classes": [
+        "runemaster"
+      ],
+      "groups": [],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "ar_tree_runemaster_foundation",
+          "name": "Runemaster Specialization Foundation",
+          "description": "Runemaster Specialization Foundation: Defense +0.0095",
+          "position": {
+            "x": 320,
+            "y": 55
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.0095
+            }
+          ],
+          "icon_prompt": "Runemaster Specialization Foundation, centered gold-and-aether fantasy talent medallion representing Defense, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_runemaster_path1",
+          "name": "Stone Scribe",
+          "description": "Stone Scribe: Defense +0.025",
+          "position": {
+            "x": 105,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_runemaster_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Stone Scribe, centered gold-and-aether fantasy talent medallion representing Defense, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_runemaster_refine1",
+          "name": "Stone Scribe Refinement",
+          "description": "Stone Scribe Refinement: Hp +0.033",
+          "position": {
+            "x": 105,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_runemaster_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.033
+            }
+          ],
+          "icon_prompt": "Stone Scribe Refinement, centered gold-and-aether fantasy talent medallion representing Hp, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_runemaster_mastery1",
+          "name": "Stone Scribe Mastery",
+          "description": "Stone Scribe Mastery: Opening Shield +0.08, Unlock Ability: Ar Guardian Of Stone +1",
+          "position": {
+            "x": 105,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_runemaster_refine1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "opening_shield",
+              "label": "Opening Shield",
+              "mode": "add",
+              "amount": 0.08
+            },
+            {
+              "stat": "unlock_ability:ar_guardian_of_stone",
+              "label": "Unlock Ability: Ar Guardian Of Stone",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Stone Scribe Mastery, centered gold-and-aether fantasy talent medallion representing Opening Shield, Unlock Ability: Ar Guardian Of Stone, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_runemaster_exclusive"
+        },
+        {
+          "id": "ar_tree_runemaster_path2",
+          "name": "Living Sigil",
+          "description": "Living Sigil: Attack +0.026",
+          "position": {
+            "x": 535,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_runemaster_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.026
+            }
+          ],
+          "icon_prompt": "Living Sigil, centered gold-and-aether fantasy talent medallion representing Attack, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_runemaster_refine2",
+          "name": "Living Sigil Refinement",
+          "description": "Living Sigil Refinement: Crit +0.024",
+          "position": {
+            "x": 535,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_runemaster_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit",
+              "label": "Crit",
+              "mode": "add",
+              "amount": 0.024
+            }
+          ],
+          "icon_prompt": "Living Sigil Refinement, centered gold-and-aether fantasy talent medallion representing Crit, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_runemaster_mastery2",
+          "name": "Living Sigil Mastery",
+          "description": "Living Sigil Mastery: Damage Bonus: Earth +0.09, Unlock Ability: Ar Aether Engraving +1, Resource Max: Arcane Charges +1",
+          "position": {
+            "x": 535,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_runemaster_refine2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "damage_bonus:earth",
+              "label": "Damage Bonus: Earth",
+              "mode": "add",
+              "amount": 0.09
+            },
+            {
+              "stat": "unlock_ability:ar_aether_engraving",
+              "label": "Unlock Ability: Ar Aether Engraving",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:arcane_charges",
+              "label": "Resource Max: Arcane Charges",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Living Sigil Mastery, centered gold-and-aether fantasy talent medallion representing Damage Bonus: Earth, Unlock Ability: Ar Aether Engraving, Resource Max: Arcane Charges, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_runemaster_exclusive"
+        }
+      ],
+      "icon_prompt": "Runemaster Specialization, centered illuminated two-branch spellbook talent crest",
+      "background_prompt": "Runemaster Specialization, dark arcane library illuminated branching runes, deep ink and teal, unobtrusive fantasy talent background"
+    },
+    {
+      "id": "ar_tree_alchemist",
+      "name": "Alchemist Specialization",
+      "description": "Alchemist Specialization: train two contrasting disciplines with alternative mastery capstones.",
+      "classes": [
+        "alchemist"
+      ],
+      "groups": [],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "ar_tree_alchemist_foundation",
+          "name": "Alchemist Specialization Foundation",
+          "description": "Alchemist Specialization Foundation: Accuracy +0.0065",
+          "position": {
+            "x": 320,
+            "y": 55
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "accuracy",
+              "label": "Accuracy",
+              "mode": "add",
+              "amount": 0.0065
+            }
+          ],
+          "icon_prompt": "Alchemist Specialization Foundation, centered gold-and-aether fantasy talent medallion representing Accuracy, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_alchemist_path1",
+          "name": "Elixir Sage",
+          "description": "Elixir Sage: Status Accuracy +0.028",
+          "position": {
+            "x": 105,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_alchemist_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_accuracy",
+              "label": "Status Accuracy",
+              "mode": "add",
+              "amount": 0.028
+            }
+          ],
+          "icon_prompt": "Elixir Sage, centered gold-and-aether fantasy talent medallion representing Status Accuracy, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_alchemist_refine1",
+          "name": "Elixir Sage Refinement",
+          "description": "Elixir Sage Refinement: Initiative +0.027",
+          "position": {
+            "x": 105,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_alchemist_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.027
+            }
+          ],
+          "icon_prompt": "Elixir Sage Refinement, centered gold-and-aether fantasy talent medallion representing Initiative, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_alchemist_mastery1",
+          "name": "Elixir Sage Mastery",
+          "description": "Elixir Sage Mastery: Status Accuracy +0.06, Unlock Ability: Ar Distilled Focus +1",
+          "position": {
+            "x": 105,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_alchemist_refine1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_accuracy",
+              "label": "Status Accuracy",
+              "mode": "add",
+              "amount": 0.06
+            },
+            {
+              "stat": "unlock_ability:ar_distilled_focus",
+              "label": "Unlock Ability: Ar Distilled Focus",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Elixir Sage Mastery, centered gold-and-aether fantasy talent medallion representing Status Accuracy, Unlock Ability: Ar Distilled Focus, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_alchemist_exclusive"
+        },
+        {
+          "id": "ar_tree_alchemist_path2",
+          "name": "Catalyst",
+          "description": "Catalyst: Attack +0.026",
+          "position": {
+            "x": 535,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_alchemist_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.026
+            }
+          ],
+          "icon_prompt": "Catalyst, centered gold-and-aether fantasy talent medallion representing Attack, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_alchemist_refine2",
+          "name": "Catalyst Refinement",
+          "description": "Catalyst Refinement: Crit +0.024",
+          "position": {
+            "x": 535,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_alchemist_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit",
+              "label": "Crit",
+              "mode": "add",
+              "amount": 0.024
+            }
+          ],
+          "icon_prompt": "Catalyst Refinement, centered gold-and-aether fantasy talent medallion representing Crit, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_alchemist_mastery2",
+          "name": "Catalyst Mastery",
+          "description": "Catalyst Mastery: Damage Bonus: Poison +0.09, Unlock Ability: Ar Prismatic Reagent +1, Resource Max: Focus +1",
+          "position": {
+            "x": 535,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_alchemist_refine2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "damage_bonus:poison",
+              "label": "Damage Bonus: Poison",
+              "mode": "add",
+              "amount": 0.09
+            },
+            {
+              "stat": "unlock_ability:ar_prismatic_reagent",
+              "label": "Unlock Ability: Ar Prismatic Reagent",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:focus",
+              "label": "Resource Max: Focus",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Catalyst Mastery, centered gold-and-aether fantasy talent medallion representing Damage Bonus: Poison, Unlock Ability: Ar Prismatic Reagent, Resource Max: Focus, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_alchemist_exclusive"
+        }
+      ],
+      "icon_prompt": "Alchemist Specialization, centered illuminated two-branch spellbook talent crest",
+      "background_prompt": "Alchemist Specialization, dark arcane library illuminated branching runes, deep ink and teal, unobtrusive fantasy talent background"
+    },
+    {
+      "id": "ar_tree_summoner",
+      "name": "Summoner Specialization",
+      "description": "Summoner Specialization: train two contrasting disciplines with alternative mastery capstones.",
+      "classes": [
+        "summoner"
+      ],
+      "groups": [],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "ar_tree_summoner_foundation",
+          "name": "Summoner Specialization Foundation",
+          "description": "Summoner Specialization Foundation: Initiative +0.0095",
+          "position": {
+            "x": 320,
+            "y": 55
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.0095
+            }
+          ],
+          "icon_prompt": "Summoner Specialization Foundation, centered gold-and-aether fantasy talent medallion representing Initiative, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_summoner_path1",
+          "name": "Elemental Conjurer",
+          "description": "Elemental Conjurer: Team Attack +0.017",
+          "position": {
+            "x": 105,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_summoner_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "team_attack",
+              "label": "Team Attack",
+              "mode": "add",
+              "amount": 0.017
+            }
+          ],
+          "icon_prompt": "Elemental Conjurer, centered gold-and-aether fantasy talent medallion representing Team Attack, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_summoner_refine1",
+          "name": "Elemental Conjurer Refinement",
+          "description": "Elemental Conjurer Refinement: Status Resistance +0.028",
+          "position": {
+            "x": 105,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_summoner_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.028
+            }
+          ],
+          "icon_prompt": "Elemental Conjurer Refinement, centered gold-and-aether fantasy talent medallion representing Status Resistance, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_summoner_mastery1",
+          "name": "Elemental Conjurer Mastery",
+          "description": "Elemental Conjurer Mastery: Team Attack +0.045, Unlock Ability: Ar Call Flame +1",
+          "position": {
+            "x": 105,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_summoner_refine1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "team_attack",
+              "label": "Team Attack",
+              "mode": "add",
+              "amount": 0.045
+            },
+            {
+              "stat": "unlock_ability:ar_call_flame",
+              "label": "Unlock Ability: Ar Call Flame",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Elemental Conjurer Mastery, centered gold-and-aether fantasy talent medallion representing Team Attack, Unlock Ability: Ar Call Flame, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_summoner_exclusive"
+        },
+        {
+          "id": "ar_tree_summoner_path2",
+          "name": "Spirit Master",
+          "description": "Spirit Master: Status Accuracy +0.028",
+          "position": {
+            "x": 535,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_summoner_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_accuracy",
+              "label": "Status Accuracy",
+              "mode": "add",
+              "amount": 0.028
+            }
+          ],
+          "icon_prompt": "Spirit Master, centered gold-and-aether fantasy talent medallion representing Status Accuracy, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_summoner_refine2",
+          "name": "Spirit Master Refinement",
+          "description": "Spirit Master Refinement: Accuracy +0.023",
+          "position": {
+            "x": 535,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_summoner_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "accuracy",
+              "label": "Accuracy",
+              "mode": "add",
+              "amount": 0.023
+            }
+          ],
+          "icon_prompt": "Spirit Master Refinement, centered gold-and-aether fantasy talent medallion representing Accuracy, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_summoner_mastery2",
+          "name": "Spirit Master Mastery",
+          "description": "Spirit Master Mastery: Shield Power +0.075, Unlock Ability: Ar Planar Collision +1, Resource Max: Mana +1",
+          "position": {
+            "x": 535,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_summoner_refine2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "shield_power",
+              "label": "Shield Power",
+              "mode": "fraction",
+              "amount": 0.075
+            },
+            {
+              "stat": "unlock_ability:ar_planar_collision",
+              "label": "Unlock Ability: Ar Planar Collision",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:mana",
+              "label": "Resource Max: Mana",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Spirit Master Mastery, centered gold-and-aether fantasy talent medallion representing Shield Power, Unlock Ability: Ar Planar Collision, Resource Max: Mana, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_summoner_exclusive"
+        }
+      ],
+      "icon_prompt": "Summoner Specialization, centered illuminated two-branch spellbook talent crest",
+      "background_prompt": "Summoner Specialization, dark arcane library illuminated branching runes, deep ink and teal, unobtrusive fantasy talent background"
+    },
+    {
+      "id": "ar_tree_spellblade",
+      "name": "Spellblade Specialization",
+      "description": "Spellblade Specialization: train two contrasting disciplines with alternative mastery capstones.",
+      "classes": [
+        "spellblade"
+      ],
+      "groups": [],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "ar_tree_spellblade_foundation",
+          "name": "Spellblade Specialization Foundation",
+          "description": "Spellblade Specialization Foundation: Attack +0.0095",
+          "position": {
+            "x": 320,
+            "y": 55
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.0095
+            }
+          ],
+          "icon_prompt": "Spellblade Specialization Foundation, centered gold-and-aether fantasy talent medallion representing Attack, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_spellblade_path1",
+          "name": "Arcane Duelist",
+          "description": "Arcane Duelist: Attack +0.027",
+          "position": {
+            "x": 105,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_spellblade_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.027
+            }
+          ],
+          "icon_prompt": "Arcane Duelist, centered gold-and-aether fantasy talent medallion representing Attack, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_spellblade_refine1",
+          "name": "Arcane Duelist Refinement",
+          "description": "Arcane Duelist Refinement: Accuracy +0.025",
+          "position": {
+            "x": 105,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_spellblade_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "accuracy",
+              "label": "Accuracy",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Arcane Duelist Refinement, centered gold-and-aether fantasy talent medallion representing Accuracy, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_spellblade_mastery1",
+          "name": "Arcane Duelist Mastery",
+          "description": "Arcane Duelist Mastery: Damage Bonus: Arcane +0.09, Unlock Ability: Ar Silver Arc +1",
+          "position": {
+            "x": 105,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_spellblade_refine1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "damage_bonus:arcane",
+              "label": "Damage Bonus: Arcane",
+              "mode": "add",
+              "amount": 0.09
+            },
+            {
+              "stat": "unlock_ability:ar_silver_arc",
+              "label": "Unlock Ability: Ar Silver Arc",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Arcane Duelist Mastery, centered gold-and-aether fantasy talent medallion representing Damage Bonus: Arcane, Unlock Ability: Ar Silver Arc, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_spellblade_exclusive"
+        },
+        {
+          "id": "ar_tree_spellblade_path2",
+          "name": "Rune Knight",
+          "description": "Rune Knight: Defense +0.028",
+          "position": {
+            "x": 535,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_tree_spellblade_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.028
+            }
+          ],
+          "icon_prompt": "Rune Knight, centered gold-and-aether fantasy talent medallion representing Defense, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_spellblade_refine2",
+          "name": "Rune Knight Refinement",
+          "description": "Rune Knight Refinement: Hp +0.026",
+          "position": {
+            "x": 535,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_tree_spellblade_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.026
+            }
+          ],
+          "icon_prompt": "Rune Knight Refinement, centered gold-and-aether fantasy talent medallion representing Hp, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_tree_spellblade_mastery2",
+          "name": "Rune Knight Mastery",
+          "description": "Rune Knight Mastery: Status Resistance +0.07, Unlock Ability: Ar Radiant Parry +1, Resource Max: Arcane Power +1",
+          "position": {
+            "x": 535,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_tree_spellblade_refine2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.07
+            },
+            {
+              "stat": "unlock_ability:ar_radiant_parry",
+              "label": "Unlock Ability: Ar Radiant Parry",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:arcane_power",
+              "label": "Resource Max: Arcane Power",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Rune Knight Mastery, centered gold-and-aether fantasy talent medallion representing Status Resistance, Unlock Ability: Ar Radiant Parry, Resource Max: Arcane Power, charcoal background, no lettering",
+          "exclusive_group": "ar_tree_spellblade_exclusive"
+        }
+      ],
+      "icon_prompt": "Spellblade Specialization, centered illuminated two-branch spellbook talent crest",
+      "background_prompt": "Spellblade Specialization, dark arcane library illuminated branching runes, deep ink and teal, unobtrusive fantasy talent background"
+    },
+    {
+      "id": "ar_univ_martial",
+      "name": "Martial Combat",
+      "description": "Martial Combat: train two contrasting disciplines with alternative mastery capstones.",
+      "classes": [],
+      "groups": [],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "ar_univ_martial_foundation",
+          "name": "Martial Combat Foundation",
+          "description": "Martial Combat Foundation: Attack +0.0085",
+          "position": {
+            "x": 320,
+            "y": 55
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.0085
+            }
+          ],
+          "icon_prompt": "Martial Combat Foundation, centered gold-and-aether fantasy talent medallion representing Attack, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_univ_martial_path1",
+          "name": "Vanguard",
+          "description": "Vanguard: Defense +0.025",
+          "position": {
+            "x": 105,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_univ_martial_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Vanguard, centered gold-and-aether fantasy talent medallion representing Defense, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_univ_martial_refine1",
+          "name": "Vanguard Refinement",
+          "description": "Vanguard Refinement: Hp +0.025",
+          "position": {
+            "x": 105,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_univ_martial_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Vanguard Refinement, centered gold-and-aether fantasy talent medallion representing Hp, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_univ_martial_mastery1",
+          "name": "Vanguard Mastery",
+          "description": "Vanguard Mastery: Opening Shield +0.06",
+          "position": {
+            "x": 105,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_univ_martial_refine1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "opening_shield",
+              "label": "Opening Shield",
+              "mode": "add",
+              "amount": 0.06
+            }
+          ],
+          "icon_prompt": "Vanguard Mastery, centered gold-and-aether fantasy talent medallion representing Opening Shield, charcoal background, no lettering",
+          "exclusive_group": "ar_univ_martial_exclusive"
+        },
+        {
+          "id": "ar_univ_martial_path2",
+          "name": "Precision",
+          "description": "Precision: Crit +0.024",
+          "position": {
+            "x": 535,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_univ_martial_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit",
+              "label": "Crit",
+              "mode": "add",
+              "amount": 0.024
+            }
+          ],
+          "icon_prompt": "Precision, centered gold-and-aether fantasy talent medallion representing Crit, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_univ_martial_refine2",
+          "name": "Precision Refinement",
+          "description": "Precision Refinement: Accuracy +0.024",
+          "position": {
+            "x": 535,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_univ_martial_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "accuracy",
+              "label": "Accuracy",
+              "mode": "add",
+              "amount": 0.024
+            }
+          ],
+          "icon_prompt": "Precision Refinement, centered gold-and-aether fantasy talent medallion representing Accuracy, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_univ_martial_mastery2",
+          "name": "Precision Mastery",
+          "description": "Precision Mastery: Damage Bonus: Physical +0.08",
+          "position": {
+            "x": 535,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_univ_martial_refine2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "damage_bonus:physical",
+              "label": "Damage Bonus: Physical",
+              "mode": "add",
+              "amount": 0.08
+            }
+          ],
+          "icon_prompt": "Precision Mastery, centered gold-and-aether fantasy talent medallion representing Damage Bonus: Physical, charcoal background, no lettering",
+          "exclusive_group": "ar_univ_martial_exclusive"
+        }
+      ],
+      "icon_prompt": "Martial Combat, centered illuminated two-branch spellbook talent crest",
+      "background_prompt": "Martial Combat, dark arcane library illuminated branching runes, deep ink and teal, unobtrusive fantasy talent background"
+    },
+    {
+      "id": "ar_univ_arcane",
+      "name": "Arcane Knowledge",
+      "description": "Arcane Knowledge: train two contrasting disciplines with alternative mastery capstones.",
+      "classes": [],
+      "groups": [],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "ar_univ_arcane_foundation",
+          "name": "Arcane Knowledge Foundation",
+          "description": "Arcane Knowledge Foundation: Accuracy +0.006",
+          "position": {
+            "x": 320,
+            "y": 55
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "accuracy",
+              "label": "Accuracy",
+              "mode": "add",
+              "amount": 0.006
+            }
+          ],
+          "icon_prompt": "Arcane Knowledge Foundation, centered gold-and-aether fantasy talent medallion representing Accuracy, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_univ_arcane_path1",
+          "name": "Aether Study",
+          "description": "Aether Study: Damage Bonus: Arcane +0.025",
+          "position": {
+            "x": 105,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_univ_arcane_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "damage_bonus:arcane",
+              "label": "Damage Bonus: Arcane",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Aether Study, centered gold-and-aether fantasy talent medallion representing Damage Bonus: Arcane, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_univ_arcane_refine1",
+          "name": "Aether Study Refinement",
+          "description": "Aether Study Refinement: Crit Damage +0.05",
+          "position": {
+            "x": 105,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_univ_arcane_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit_damage",
+              "label": "Crit Damage",
+              "mode": "add",
+              "amount": 0.05
+            }
+          ],
+          "icon_prompt": "Aether Study Refinement, centered gold-and-aether fantasy talent medallion representing Crit Damage, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_univ_arcane_mastery1",
+          "name": "Aether Study Mastery",
+          "description": "Aether Study Mastery: Damage Bonus: Arcane +0.08",
+          "position": {
+            "x": 105,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_univ_arcane_refine1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "damage_bonus:arcane",
+              "label": "Damage Bonus: Arcane",
+              "mode": "add",
+              "amount": 0.08
+            }
+          ],
+          "icon_prompt": "Aether Study Mastery, centered gold-and-aether fantasy talent medallion representing Damage Bonus: Arcane, charcoal background, no lettering",
+          "exclusive_group": "ar_univ_arcane_exclusive"
+        },
+        {
+          "id": "ar_univ_arcane_path2",
+          "name": "Counterspell Study",
+          "description": "Counterspell Study: Status Resistance +0.024",
+          "position": {
+            "x": 535,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_univ_arcane_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.024
+            }
+          ],
+          "icon_prompt": "Counterspell Study, centered gold-and-aether fantasy talent medallion representing Status Resistance, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_univ_arcane_refine2",
+          "name": "Counterspell Study Refinement",
+          "description": "Counterspell Study Refinement: Status Accuracy +0.025",
+          "position": {
+            "x": 535,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_univ_arcane_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_accuracy",
+              "label": "Status Accuracy",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Counterspell Study Refinement, centered gold-and-aether fantasy talent medallion representing Status Accuracy, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_univ_arcane_mastery2",
+          "name": "Counterspell Study Mastery",
+          "description": "Counterspell Study Mastery: Damage Resistance: Arcane +0.08",
+          "position": {
+            "x": 535,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_univ_arcane_refine2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "damage_resistance:arcane",
+              "label": "Damage Resistance: Arcane",
+              "mode": "add",
+              "amount": 0.08
+            }
+          ],
+          "icon_prompt": "Counterspell Study Mastery, centered gold-and-aether fantasy talent medallion representing Damage Resistance: Arcane, charcoal background, no lettering",
+          "exclusive_group": "ar_univ_arcane_exclusive"
+        }
+      ],
+      "icon_prompt": "Arcane Knowledge, centered illuminated two-branch spellbook talent crest",
+      "background_prompt": "Arcane Knowledge, dark arcane library illuminated branching runes, deep ink and teal, unobtrusive fantasy talent background"
+    },
+    {
+      "id": "ar_univ_elemental",
+      "name": "Elemental Mastery",
+      "description": "Elemental Mastery: train two contrasting disciplines with alternative mastery capstones.",
+      "classes": [],
+      "groups": [],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "ar_univ_elemental_foundation",
+          "name": "Elemental Mastery Foundation",
+          "description": "Elemental Mastery Foundation: Status Accuracy +0.006",
+          "position": {
+            "x": 320,
+            "y": 55
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "status_accuracy",
+              "label": "Status Accuracy",
+              "mode": "add",
+              "amount": 0.006
+            }
+          ],
+          "icon_prompt": "Elemental Mastery Foundation, centered gold-and-aether fantasy talent medallion representing Status Accuracy, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_univ_elemental_path1",
+          "name": "Fire and Storm",
+          "description": "Fire and Storm: Damage Bonus: Fire +0.025",
+          "position": {
+            "x": 105,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_univ_elemental_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "damage_bonus:fire",
+              "label": "Damage Bonus: Fire",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Fire and Storm, centered gold-and-aether fantasy talent medallion representing Damage Bonus: Fire, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_univ_elemental_refine1",
+          "name": "Fire and Storm Refinement",
+          "description": "Fire and Storm Refinement: Damage Bonus: Lightning +0.025",
+          "position": {
+            "x": 105,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_univ_elemental_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "damage_bonus:lightning",
+              "label": "Damage Bonus: Lightning",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Fire and Storm Refinement, centered gold-and-aether fantasy talent medallion representing Damage Bonus: Lightning, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_univ_elemental_mastery1",
+          "name": "Fire and Storm Mastery",
+          "description": "Fire and Storm Mastery: Damage Bonus: Fire +0.08",
+          "position": {
+            "x": 105,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_univ_elemental_refine1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "damage_bonus:fire",
+              "label": "Damage Bonus: Fire",
+              "mode": "add",
+              "amount": 0.08
+            }
+          ],
+          "icon_prompt": "Fire and Storm Mastery, centered gold-and-aether fantasy talent medallion representing Damage Bonus: Fire, charcoal background, no lettering",
+          "exclusive_group": "ar_univ_elemental_exclusive"
+        },
+        {
+          "id": "ar_univ_elemental_path2",
+          "name": "Earth and Frost",
+          "description": "Earth and Frost: Damage Resistance: Earth +0.025",
+          "position": {
+            "x": 535,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_univ_elemental_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "damage_resistance:earth",
+              "label": "Damage Resistance: Earth",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Earth and Frost, centered gold-and-aether fantasy talent medallion representing Damage Resistance: Earth, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_univ_elemental_refine2",
+          "name": "Earth and Frost Refinement",
+          "description": "Earth and Frost Refinement: Damage Resistance: Frost +0.025",
+          "position": {
+            "x": 535,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_univ_elemental_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "damage_resistance:frost",
+              "label": "Damage Resistance: Frost",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Earth and Frost Refinement, centered gold-and-aether fantasy talent medallion representing Damage Resistance: Frost, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_univ_elemental_mastery2",
+          "name": "Earth and Frost Mastery",
+          "description": "Earth and Frost Mastery: Damage Bonus: Earth +0.08",
+          "position": {
+            "x": 535,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_univ_elemental_refine2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "damage_bonus:earth",
+              "label": "Damage Bonus: Earth",
+              "mode": "add",
+              "amount": 0.08
+            }
+          ],
+          "icon_prompt": "Earth and Frost Mastery, centered gold-and-aether fantasy talent medallion representing Damage Bonus: Earth, charcoal background, no lettering",
+          "exclusive_group": "ar_univ_elemental_exclusive"
+        }
+      ],
+      "icon_prompt": "Elemental Mastery, centered illuminated two-branch spellbook talent crest",
+      "background_prompt": "Elemental Mastery, dark arcane library illuminated branching runes, deep ink and teal, unobtrusive fantasy talent background"
+    },
+    {
+      "id": "ar_univ_survival",
+      "name": "Survival",
+      "description": "Survival: train two contrasting disciplines with alternative mastery capstones.",
+      "classes": [],
+      "groups": [],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "ar_univ_survival_foundation",
+          "name": "Survival Foundation",
+          "description": "Survival Foundation: Hp +0.0085",
+          "position": {
+            "x": 320,
+            "y": 55
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.0085
+            }
+          ],
+          "icon_prompt": "Survival Foundation, centered gold-and-aether fantasy talent medallion representing Hp, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_univ_survival_path1",
+          "name": "Enduring Traveler",
+          "description": "Enduring Traveler: Hp +0.028",
+          "position": {
+            "x": 105,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_univ_survival_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.028
+            }
+          ],
+          "icon_prompt": "Enduring Traveler, centered gold-and-aether fantasy talent medallion representing Hp, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_univ_survival_refine1",
+          "name": "Enduring Traveler Refinement",
+          "description": "Enduring Traveler Refinement: Status Resistance +0.024",
+          "position": {
+            "x": 105,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_univ_survival_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.024
+            }
+          ],
+          "icon_prompt": "Enduring Traveler Refinement, centered gold-and-aether fantasy talent medallion representing Status Resistance, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_univ_survival_mastery1",
+          "name": "Enduring Traveler Mastery",
+          "description": "Enduring Traveler Mastery: Round Heal +0.03",
+          "position": {
+            "x": 105,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_univ_survival_refine1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "round_heal",
+              "label": "Round Heal",
+              "mode": "add",
+              "amount": 0.03
+            }
+          ],
+          "icon_prompt": "Enduring Traveler Mastery, centered gold-and-aether fantasy talent medallion representing Round Heal, charcoal background, no lettering",
+          "exclusive_group": "ar_univ_survival_exclusive"
+        },
+        {
+          "id": "ar_univ_survival_path2",
+          "name": "Quick Escape",
+          "description": "Quick Escape: Evasion +0.023",
+          "position": {
+            "x": 535,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_univ_survival_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "evasion",
+              "label": "Evasion",
+              "mode": "add",
+              "amount": 0.023
+            }
+          ],
+          "icon_prompt": "Quick Escape, centered gold-and-aether fantasy talent medallion representing Evasion, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_univ_survival_refine2",
+          "name": "Quick Escape Refinement",
+          "description": "Quick Escape Refinement: Initiative +0.025",
+          "position": {
+            "x": 535,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_univ_survival_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Quick Escape Refinement, centered gold-and-aether fantasy talent medallion representing Initiative, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_univ_survival_mastery2",
+          "name": "Quick Escape Mastery",
+          "description": "Quick Escape Mastery: Status Resistance +0.07",
+          "position": {
+            "x": 535,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_univ_survival_refine2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.07
+            }
+          ],
+          "icon_prompt": "Quick Escape Mastery, centered gold-and-aether fantasy talent medallion representing Status Resistance, charcoal background, no lettering",
+          "exclusive_group": "ar_univ_survival_exclusive"
+        }
+      ],
+      "icon_prompt": "Survival, centered illuminated two-branch spellbook talent crest",
+      "background_prompt": "Survival, dark arcane library illuminated branching runes, deep ink and teal, unobtrusive fantasy talent background"
+    },
+    {
+      "id": "ar_univ_tactics",
+      "name": "Battle Tactics",
+      "description": "Battle Tactics: train two contrasting disciplines with alternative mastery capstones.",
+      "classes": [],
+      "groups": [],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "ar_univ_tactics_foundation",
+          "name": "Battle Tactics Foundation",
+          "description": "Battle Tactics Foundation: Initiative +0.008",
+          "position": {
+            "x": 320,
+            "y": 55
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.008
+            }
+          ],
+          "icon_prompt": "Battle Tactics Foundation, centered gold-and-aether fantasy talent medallion representing Initiative, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_univ_tactics_path1",
+          "name": "Coordinated Defense",
+          "description": "Coordinated Defense: Defense +0.025",
+          "position": {
+            "x": 105,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_univ_tactics_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Coordinated Defense, centered gold-and-aether fantasy talent medallion representing Defense, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_univ_tactics_refine1",
+          "name": "Coordinated Defense Refinement",
+          "description": "Coordinated Defense Refinement: Opening Shield +0.035",
+          "position": {
+            "x": 105,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_univ_tactics_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "opening_shield",
+              "label": "Opening Shield",
+              "mode": "add",
+              "amount": 0.035
+            }
+          ],
+          "icon_prompt": "Coordinated Defense Refinement, centered gold-and-aether fantasy talent medallion representing Opening Shield, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_univ_tactics_mastery1",
+          "name": "Coordinated Defense Mastery",
+          "description": "Coordinated Defense Mastery: Team Attack +0.035",
+          "position": {
+            "x": 105,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_univ_tactics_refine1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "team_attack",
+              "label": "Team Attack",
+              "mode": "add",
+              "amount": 0.035
+            }
+          ],
+          "icon_prompt": "Coordinated Defense Mastery, centered gold-and-aether fantasy talent medallion representing Team Attack, charcoal background, no lettering",
+          "exclusive_group": "ar_univ_tactics_exclusive"
+        },
+        {
+          "id": "ar_univ_tactics_path2",
+          "name": "Swift Advance",
+          "description": "Swift Advance: Initiative +0.025",
+          "position": {
+            "x": 535,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_univ_tactics_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Swift Advance, centered gold-and-aether fantasy talent medallion representing Initiative, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_univ_tactics_refine2",
+          "name": "Swift Advance Refinement",
+          "description": "Swift Advance Refinement: Accuracy +0.025",
+          "position": {
+            "x": 535,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_univ_tactics_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "accuracy",
+              "label": "Accuracy",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Swift Advance Refinement, centered gold-and-aether fantasy talent medallion representing Accuracy, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_univ_tactics_mastery2",
+          "name": "Swift Advance Mastery",
+          "description": "Swift Advance Mastery: Team Attack +0.035",
+          "position": {
+            "x": 535,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_univ_tactics_refine2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "team_attack",
+              "label": "Team Attack",
+              "mode": "add",
+              "amount": 0.035
+            }
+          ],
+          "icon_prompt": "Swift Advance Mastery, centered gold-and-aether fantasy talent medallion representing Team Attack, charcoal background, no lettering",
+          "exclusive_group": "ar_univ_tactics_exclusive"
+        }
+      ],
+      "icon_prompt": "Battle Tactics, centered illuminated two-branch spellbook talent crest",
+      "background_prompt": "Battle Tactics, dark arcane library illuminated branching runes, deep ink and teal, unobtrusive fantasy talent background"
+    },
+    {
+      "id": "ar_univ_craft",
+      "name": "Crafting Mastery",
+      "description": "Crafting Mastery: train two contrasting disciplines with alternative mastery capstones.",
+      "classes": [],
+      "groups": [],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "ar_univ_craft_foundation",
+          "name": "Crafting Mastery Foundation",
+          "description": "Crafting Mastery Foundation: Defense +0.0085",
+          "position": {
+            "x": 320,
+            "y": 55
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.0085
+            }
+          ],
+          "icon_prompt": "Crafting Mastery Foundation, centered gold-and-aether fantasy talent medallion representing Defense, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_univ_craft_path1",
+          "name": "Temperate Metal",
+          "description": "Temperate Metal: Defense +0.025",
+          "position": {
+            "x": 105,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_univ_craft_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Temperate Metal, centered gold-and-aether fantasy talent medallion representing Defense, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_univ_craft_refine1",
+          "name": "Temperate Metal Refinement",
+          "description": "Temperate Metal Refinement: Shield Power +0.045",
+          "position": {
+            "x": 105,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_univ_craft_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "shield_power",
+              "label": "Shield Power",
+              "mode": "fraction",
+              "amount": 0.045
+            }
+          ],
+          "icon_prompt": "Temperate Metal Refinement, centered gold-and-aether fantasy talent medallion representing Shield Power, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_univ_craft_mastery1",
+          "name": "Temperate Metal Mastery",
+          "description": "Temperate Metal Mastery: Opening Shield +0.07",
+          "position": {
+            "x": 105,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_univ_craft_refine1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "opening_shield",
+              "label": "Opening Shield",
+              "mode": "add",
+              "amount": 0.07
+            }
+          ],
+          "icon_prompt": "Temperate Metal Mastery, centered gold-and-aether fantasy talent medallion representing Opening Shield, charcoal background, no lettering",
+          "exclusive_group": "ar_univ_craft_exclusive"
+        },
+        {
+          "id": "ar_univ_craft_path2",
+          "name": "Runic Finish",
+          "description": "Runic Finish: Damage Bonus: Physical +0.026",
+          "position": {
+            "x": 535,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_univ_craft_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "damage_bonus:physical",
+              "label": "Damage Bonus: Physical",
+              "mode": "add",
+              "amount": 0.026
+            }
+          ],
+          "icon_prompt": "Runic Finish, centered gold-and-aether fantasy talent medallion representing Damage Bonus: Physical, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_univ_craft_refine2",
+          "name": "Runic Finish Refinement",
+          "description": "Runic Finish Refinement: Damage Bonus: Arcane +0.026",
+          "position": {
+            "x": 535,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_univ_craft_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "damage_bonus:arcane",
+              "label": "Damage Bonus: Arcane",
+              "mode": "add",
+              "amount": 0.026
+            }
+          ],
+          "icon_prompt": "Runic Finish Refinement, centered gold-and-aether fantasy talent medallion representing Damage Bonus: Arcane, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_univ_craft_mastery2",
+          "name": "Runic Finish Mastery",
+          "description": "Runic Finish Mastery: Damage Resistance: Arcane +0.08",
+          "position": {
+            "x": 535,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_univ_craft_refine2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "damage_resistance:arcane",
+              "label": "Damage Resistance: Arcane",
+              "mode": "add",
+              "amount": 0.08
+            }
+          ],
+          "icon_prompt": "Runic Finish Mastery, centered gold-and-aether fantasy talent medallion representing Damage Resistance: Arcane, charcoal background, no lettering",
+          "exclusive_group": "ar_univ_craft_exclusive"
+        }
+      ],
+      "icon_prompt": "Crafting Mastery, centered illuminated two-branch spellbook talent crest",
+      "background_prompt": "Crafting Mastery, dark arcane library illuminated branching runes, deep ink and teal, unobtrusive fantasy talent background"
+    },
+    {
+      "id": "ar_univ_wards",
+      "name": "Magical Defense",
+      "description": "Magical Defense: train two contrasting disciplines with alternative mastery capstones.",
+      "classes": [],
+      "groups": [],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "ar_univ_wards_foundation",
+          "name": "Magical Defense Foundation",
+          "description": "Magical Defense Foundation: Status Resistance +0.006",
+          "position": {
+            "x": 320,
+            "y": 55
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.006
+            }
+          ],
+          "icon_prompt": "Magical Defense Foundation, centered gold-and-aether fantasy talent medallion representing Status Resistance, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_univ_wards_path1",
+          "name": "Spell Ward",
+          "description": "Spell Ward: Shield Power +0.045",
+          "position": {
+            "x": 105,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_univ_wards_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "shield_power",
+              "label": "Shield Power",
+              "mode": "fraction",
+              "amount": 0.045
+            }
+          ],
+          "icon_prompt": "Spell Ward, centered gold-and-aether fantasy talent medallion representing Shield Power, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_univ_wards_refine1",
+          "name": "Spell Ward Refinement",
+          "description": "Spell Ward Refinement: Damage Resistance: Shadow +0.025",
+          "position": {
+            "x": 105,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_univ_wards_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "damage_resistance:shadow",
+              "label": "Damage Resistance: Shadow",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Spell Ward Refinement, centered gold-and-aether fantasy talent medallion representing Damage Resistance: Shadow, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_univ_wards_mastery1",
+          "name": "Spell Ward Mastery",
+          "description": "Spell Ward Mastery: Damage Resistance: Unholy +0.08",
+          "position": {
+            "x": 105,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_univ_wards_refine1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "damage_resistance:unholy",
+              "label": "Damage Resistance: Unholy",
+              "mode": "add",
+              "amount": 0.08
+            }
+          ],
+          "icon_prompt": "Spell Ward Mastery, centered gold-and-aether fantasy talent medallion representing Damage Resistance: Unholy, charcoal background, no lettering",
+          "exclusive_group": "ar_univ_wards_exclusive"
+        },
+        {
+          "id": "ar_univ_wards_path2",
+          "name": "Inner Resolve",
+          "description": "Inner Resolve: Status Resistance +0.025",
+          "position": {
+            "x": 535,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "ar_univ_wards_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Inner Resolve, centered gold-and-aether fantasy talent medallion representing Status Resistance, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_univ_wards_refine2",
+          "name": "Inner Resolve Refinement",
+          "description": "Inner Resolve Refinement: Damage Resistance: Psychic +0.025",
+          "position": {
+            "x": 535,
+            "y": 365
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "ar_univ_wards_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "damage_resistance:psychic",
+              "label": "Damage Resistance: Psychic",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Inner Resolve Refinement, centered gold-and-aether fantasy talent medallion representing Damage Resistance: Psychic, charcoal background, no lettering"
+        },
+        {
+          "id": "ar_univ_wards_mastery2",
+          "name": "Inner Resolve Mastery",
+          "description": "Inner Resolve Mastery: Status Resistance +0.065",
+          "position": {
+            "x": 535,
+            "y": 530
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "ar_univ_wards_refine2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.065
+            }
+          ],
+          "icon_prompt": "Inner Resolve Mastery, centered gold-and-aether fantasy talent medallion representing Status Resistance, charcoal background, no lettering",
+          "exclusive_group": "ar_univ_wards_exclusive"
+        }
+      ],
+      "icon_prompt": "Magical Defense, centered illuminated two-branch spellbook talent crest",
+      "background_prompt": "Magical Defense, dark arcane library illuminated branching runes, deep ink and teal, unobtrusive fantasy talent background"
+    }
+  ]
+}

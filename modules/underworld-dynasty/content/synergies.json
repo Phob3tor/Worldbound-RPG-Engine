@@ -1,0 +1,56 @@
+[
+  {
+    "id": "frontline_partners",
+    "name": "Frontline partners",
+    "description": "Bodyguard + Brawler or Enforcer: Brawlers and Enforcers gain 5% attack; Bodyguards gain 4% defense.",
+    "groups": [["bodyguard"], ["brawler", "enforcer"]],
+    "effects": [
+      {"type": "stat", "stat": "attack", "power": 0.05, "classes": ["brawler", "enforcer"]},
+      {"type": "stat", "stat": "defense", "power": 0.04, "classes": ["bodyguard"]}
+    ]
+  },
+  {
+    "id": "protective_care",
+    "name": "Protective care",
+    "description": "Bodyguard + Medic: everyone gains 4% defense.",
+    "groups": [["bodyguard"], ["medic"]],
+    "effects": [{"type": "stat", "stat": "defense", "power": 0.04}]
+  },
+  {
+    "id": "digital_precision",
+    "name": "Digital precision",
+    "description": "Marksman + Hacker or Saboteur: 12% bonus damage when one role attacks a target Exposed or Defense Reduced by the other role.",
+    "groups": [["marksman"], ["hacker", "saboteur"]],
+    "effects": [
+      {"type": "damage_combo", "power": 0.12, "roles": [["marksman"], ["hacker", "saboteur"]], "statuses": ["exposed", "reduced_defense"]}
+    ]
+  },
+  {
+    "id": "signal_network",
+    "name": "Signal network",
+    "description": "Technician + Hacker or Saboteur: those three classes gain 5 percentage points of status accuracy.",
+    "groups": [["technician"], ["hacker", "saboteur"]],
+    "effects": [{"type": "stat", "stat": "status_accuracy", "power": 0.05, "classes": ["technician", "hacker", "saboteur"]}]
+  },
+  {
+    "id": "coordinated_command",
+    "name": "Coordinated command",
+    "description": "Strategist + Mastermind or Negotiator: everyone gains 5% initiative.",
+    "groups": [["strategist"], ["mastermind", "negotiator"]],
+    "effects": [{"type": "stat", "stat": "initiative", "power": 0.05}]
+  },
+  {
+    "id": "versatile_team",
+    "name": "Versatile team",
+    "description": "At least 4 different classes: everyone gains 4% initiative.",
+    "distinct_classes": 4,
+    "effects": [{"type": "stat", "stat": "initiative", "power": 0.04}]
+  },
+  {
+    "id": "family_bonds",
+    "name": "Family bonds",
+    "description": "At least 3 recruits of the same faction: its members gain 3% attack and defense. Only the largest shared faction counts.",
+    "faction_min": 3,
+    "effects": [{"type": "stat", "stat": "attack", "power": 0.03}, {"type": "stat", "stat": "defense", "power": 0.03}]
+  }
+]

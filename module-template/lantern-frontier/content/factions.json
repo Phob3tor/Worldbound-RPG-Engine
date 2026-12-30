@@ -1,0 +1,142 @@
+{
+  "factions": {
+    "velvet_circuit": {
+      "id": "velvet_circuit",
+      "name": "Lamplighters",
+      "description": "An example alliance on the lantern frontier.",
+      "theme": "purple circuit weave with amethyst enamel",
+      "color": "#ad82e6",
+      "bonus_stat": "status_accuracy",
+      "set_id": "faction_velvet_circuit",
+      "set_name": "Velvet Relay"
+    },
+    "iron_harbor": {
+      "id": "iron_harbor",
+      "name": "Bridgekeepers",
+      "description": "An example alliance on the lantern frontier.",
+      "theme": "steel-blue bridge motifs and aged copper",
+      "color": "#79a7cf",
+      "bonus_stat": "defense",
+      "set_id": "faction_iron_harbor",
+      "set_name": "Harbor Steel"
+    }
+  },
+  "sets": {
+    "faction_velvet_circuit": {
+      "name": "Velvet Relay",
+      "theme": "purple circuit weave with amethyst enamel",
+      "bonuses": {
+        "2": {
+          "status_accuracy": 0.025
+        },
+        "3": {
+          "initiative": 4,
+          "crit": 0.025
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "velvet_circuit"
+    },
+    "faction_iron_harbor": {
+      "name": "Harbor Steel",
+      "theme": "steel-blue bridge motifs and aged copper",
+      "bonuses": {
+        "2": {
+          "defense": 5
+        },
+        "3": {
+          "hp": 40,
+          "resistance": 0.02
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "iron_harbor"
+    }
+  },
+  "tiers": [
+    [
+      0,
+      "Unaffiliated"
+    ],
+    [
+      15,
+      "Contact"
+    ],
+    [
+      50,
+      "Associate"
+    ],
+    [
+      120,
+      "Trusted"
+    ],
+    [
+      250,
+      "Renowned"
+    ],
+    [
+      450,
+      "Faction Legend"
+    ]
+  ],
+  "gear_tiers": [
+    [
+      1,
+      7,
+      1,
+      5
+    ],
+    [
+      2,
+      16,
+      2,
+      20
+    ],
+    [
+      3,
+      28,
+      3,
+      40
+    ],
+    [
+      4,
+      45,
+      4,
+      70
+    ],
+    [
+      5,
+      65,
+      5,
+      100
+    ]
+  ],
+  "contracts": {
+    "daily": {
+      "target": 2,
+      "reputation": 10,
+      "credits": 5
+    },
+    "weekly": {
+      "target": 8,
+      "reputation": 30,
+      "credits": 15
+    }
+  },
+  "assignment": "explicit",
+  "shop_supplies": {
+    "id": "supplies",
+    "name": "Faction supply cache",
+    "tier": 1,
+    "cost": 4,
+    "kind": "materials",
+    "materials": {
+      "components": 5,
+      "alloy": 1,
+      "cores": 0
+    }
+  },
+  "legacy_seed_assignment": true
+}

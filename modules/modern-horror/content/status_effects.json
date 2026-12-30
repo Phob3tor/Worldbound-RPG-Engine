@@ -1,0 +1,579 @@
+[
+  {
+    "id": "bleeding",
+    "name": "Bleeding",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.055,
+    "hot": 0,
+    "stack": 3,
+    "damage_type": "blood",
+    "description": "Bleeding: 5.5% maximum HP as blood damage at start of each turn; maximum 3 stacks",
+    "icon_prompt": "Bleeding condition, an abstract occult sigil conveying Bleeding: 5.5% maximum HP as blood damage at start of each turn; maximum 3 stacks, centered icon"
+  },
+  {
+    "id": "burning",
+    "name": "Burning",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.065,
+    "hot": 0,
+    "stack": 2,
+    "damage_type": "fire",
+    "description": "Burning: 6.5% maximum HP as fire damage at start of each turn; maximum 2 stacks",
+    "icon_prompt": "Burning condition, an abstract occult sigil conveying Burning: 6.5% maximum HP as fire damage at start of each turn; maximum 2 stacks, centered icon"
+  },
+  {
+    "id": "poisoned",
+    "name": "Poisoned",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.045,
+    "hot": 0,
+    "stack": 3,
+    "damage_type": "toxic",
+    "description": "Poisoned: 4.5% maximum HP as toxic damage at start of each turn; maximum 3 stacks",
+    "icon_prompt": "Poisoned condition, an abstract occult sigil conveying Poisoned: 4.5% maximum HP as toxic damage at start of each turn; maximum 3 stacks, centered icon"
+  },
+  {
+    "id": "stunned",
+    "name": "Stunned",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "stun": true,
+    "description": "Stunned: next turn denied; shared guard prevents consecutive control",
+    "icon_prompt": "Stunned condition, an abstract occult sigil conveying Stunned: next turn denied; shared guard prevents consecutive control, centered icon"
+  },
+  {
+    "id": "silenced",
+    "name": "Silenced",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "silence": true,
+    "description": "Silenced: only basic action and wait are allowed",
+    "icon_prompt": "Silenced condition, an abstract occult sigil conveying Silenced: only basic action and wait are allowed, centered icon"
+  },
+  {
+    "id": "disarmed",
+    "name": "Disarmed",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "disarm": true,
+    "description": "Disarmed: ballistic and silver damage skills disabled",
+    "icon_prompt": "Disarmed condition, an abstract occult sigil conveying Disarmed: ballistic and silver damage skills disabled, centered icon"
+  },
+  {
+    "id": "weakened",
+    "name": "Weakened",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.22
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Weakened: attack -22%",
+    "icon_prompt": "Weakened condition, an abstract occult sigil conveying Weakened: attack -22%, centered icon"
+  },
+  {
+    "id": "exposed",
+    "name": "Exposed",
+    "kind": "negative",
+    "mods": {
+      "damage_taken": 0.25
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Exposed: damage taken +25%",
+    "icon_prompt": "Exposed condition, an abstract occult sigil conveying Exposed: damage taken +25%, centered icon"
+  },
+  {
+    "id": "exhausted",
+    "name": "Exhausted",
+    "kind": "negative",
+    "mods": {
+      "ap": -1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Exhausted: action points -1",
+    "icon_prompt": "Exhausted condition, an abstract occult sigil conveying Exhausted: action points -1, centered icon"
+  },
+  {
+    "id": "slowed",
+    "name": "Slowed",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.25
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Slowed: initiative -25%",
+    "icon_prompt": "Slowed condition, an abstract occult sigil conveying Slowed: initiative -25%, centered icon"
+  },
+  {
+    "id": "intimidated",
+    "name": "Unnerved",
+    "kind": "negative",
+    "mods": {
+      "crit": -0.18,
+      "status_accuracy": -0.15
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Unnerved: crit -18%; status accuracy -15%",
+    "icon_prompt": "Unnerved condition, an abstract occult sigil conveying Unnerved: crit -18%; status accuracy -15%, centered icon"
+  },
+  {
+    "id": "suppressed",
+    "name": "Dread Pressure",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.16,
+      "initiative": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Dread Pressure: accuracy -16%; initiative -12%",
+    "icon_prompt": "Dread Pressure condition, an abstract occult sigil conveying Dread Pressure: accuracy -16%; initiative -12%, centered icon"
+  },
+  {
+    "id": "reduced_accuracy",
+    "name": "Reduced Accuracy",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.26
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Reduced Accuracy: accuracy -26%",
+    "icon_prompt": "Reduced Accuracy condition, an abstract occult sigil conveying Reduced Accuracy: accuracy -26%, centered icon"
+  },
+  {
+    "id": "reduced_defense",
+    "name": "Reduced Defense",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.35
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Reduced Defense: defense -35%",
+    "icon_prompt": "Reduced Defense condition, an abstract occult sigil conveying Reduced Defense: defense -35%, centered icon"
+  },
+  {
+    "id": "healing_reduction",
+    "name": "Healing Reduction",
+    "kind": "negative",
+    "mods": {
+      "healing": -0.45
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Healing Reduction: healing -45%",
+    "icon_prompt": "Healing Reduction condition, an abstract occult sigil conveying Healing Reduction: healing -45%, centered icon"
+  },
+  {
+    "id": "regeneration",
+    "name": "Regeneration",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0.065,
+    "stack": 2,
+    "description": "Regeneration: restores 6.5% maximum HP at start of each turn; maximum 2 stacks",
+    "icon_prompt": "Regeneration condition, an abstract occult sigil conveying Regeneration: restores 6.5% maximum HP at start of each turn; maximum 2 stacks, centered icon"
+  },
+  {
+    "id": "increased_attack",
+    "name": "Increased Attack",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.25
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Increased Attack: attack +25%",
+    "icon_prompt": "Increased Attack condition, an abstract occult sigil conveying Increased Attack: attack +25%, centered icon"
+  },
+  {
+    "id": "increased_defense",
+    "name": "Increased Defense",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.3
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Increased Defense: defense +30%",
+    "icon_prompt": "Increased Defense condition, an abstract occult sigil conveying Increased Defense: defense +30%, centered icon"
+  },
+  {
+    "id": "increased_accuracy",
+    "name": "Increased Accuracy",
+    "kind": "positive",
+    "mods": {
+      "accuracy": 0.16
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Increased Accuracy: accuracy +16%",
+    "icon_prompt": "Increased Accuracy condition, an abstract occult sigil conveying Increased Accuracy: accuracy +16%, centered icon"
+  },
+  {
+    "id": "increased_evasion",
+    "name": "Increased Evasion",
+    "kind": "positive",
+    "mods": {
+      "evasion": 0.14
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Increased Evasion: evasion +14%",
+    "icon_prompt": "Increased Evasion condition, an abstract occult sigil conveying Increased Evasion: evasion +14%, centered icon"
+  },
+  {
+    "id": "increased_initiative",
+    "name": "Increased Initiative",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.25
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Increased Initiative: initiative +25%",
+    "icon_prompt": "Increased Initiative condition, an abstract occult sigil conveying Increased Initiative: initiative +25%, centered icon"
+  },
+  {
+    "id": "critical_bonus",
+    "name": "Critical Chance Bonus",
+    "kind": "positive",
+    "mods": {
+      "crit": 0.18
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Critical Chance Bonus: crit +18%",
+    "icon_prompt": "Critical Chance Bonus condition, an abstract occult sigil conveying Critical Chance Bonus: crit +18%, centered icon"
+  },
+  {
+    "id": "resistance_bonus",
+    "name": "Resistance Bonus",
+    "kind": "positive",
+    "mods": {
+      "resistance": 0.2,
+      "status_resistance": 0.15
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Resistance Bonus: resistance +20%; status resistance +15%",
+    "icon_prompt": "Resistance Bonus condition, an abstract occult sigil conveying Resistance Bonus: resistance +20%; status resistance +15%, centered icon"
+  },
+  {
+    "id": "protected",
+    "name": "Protected",
+    "kind": "positive",
+    "mods": {
+      "damage_taken": -0.25
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Protected: damage taken -25%",
+    "icon_prompt": "Protected condition, an abstract occult sigil conveying Protected: damage taken -25%, centered icon"
+  },
+  {
+    "id": "focused",
+    "name": "Focused",
+    "kind": "positive",
+    "mods": {
+      "accuracy": 0.1,
+      "crit": 0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Focused: accuracy +10%; crit +8%",
+    "icon_prompt": "Focused condition, an abstract occult sigil conveying Focused: accuracy +10%; crit +8%, centered icon"
+  },
+  {
+    "id": "inspired",
+    "name": "Supernatural Resolve",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.12,
+      "initiative": 0.12,
+      "ap": 1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Supernatural Resolve: attack +12%; initiative +12%; action points +1",
+    "icon_prompt": "Supernatural Resolve condition, an abstract occult sigil conveying Supernatural Resolve: attack +12%; initiative +12%; action points +1, centered icon"
+  },
+  {
+    "id": "shielded",
+    "name": "Shielded",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "shield": true,
+    "description": "Shielded: shield marker",
+    "icon_prompt": "Shielded condition, an abstract occult sigil conveying Shielded: shield marker, centered icon"
+  },
+  {
+    "id": "counterattack",
+    "name": "Counterattack",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "counter": true,
+    "description": "Counterattack: chance to counterattack",
+    "icon_prompt": "Counterattack condition, an abstract occult sigil conveying Counterattack: chance to counterattack, centered icon"
+  },
+  {
+    "id": "temporary_immunity",
+    "name": "Temporary Immunity",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "immunity": true,
+    "description": "Temporary Immunity: immune to negative statuses",
+    "icon_prompt": "Temporary Immunity condition, an abstract occult sigil conveying Temporary Immunity: immune to negative statuses, centered icon"
+  },
+  {
+    "id": "fear",
+    "name": "Fear",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.12,
+      "ap": -1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Fear: accuracy -12%; action points -1",
+    "icon_prompt": "Fear condition, an abstract occult sigil conveying Fear: accuracy -12%; action points -1, centered icon"
+  },
+  {
+    "id": "cursed",
+    "name": "Cursed",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.13,
+      "damage_taken": 0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Cursed: attack -13%; damage taken +12%",
+    "icon_prompt": "Cursed condition, an abstract occult sigil conveying Cursed: attack -13%; damage taken +12%, centered icon"
+  },
+  {
+    "id": "haunted",
+    "name": "Haunted",
+    "kind": "negative",
+    "mods": {
+      "status_resistance": -0.14,
+      "evasion": -0.07
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Haunted: status resistance -14%; evasion -7%",
+    "icon_prompt": "Haunted condition, an abstract occult sigil conveying Haunted: status resistance -14%; evasion -7%, centered icon"
+  },
+  {
+    "id": "possessed",
+    "name": "Possessed",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "stun": true,
+    "description": "Possessed: next turn denied; shared guard prevents consecutive control",
+    "icon_prompt": "Possessed condition, an abstract occult sigil conveying Possessed: next turn denied; shared guard prevents consecutive control, centered icon"
+  },
+  {
+    "id": "silver_burn",
+    "name": "Silver Burn",
+    "kind": "negative",
+    "mods": {
+      "resistance": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Silver Burn: resistance -8%",
+    "icon_prompt": "Silver Burn condition, an abstract occult sigil conveying Silver Burn: resistance -8%, centered icon"
+  },
+  {
+    "id": "bloodbound",
+    "name": "Bloodbound",
+    "kind": "negative",
+    "mods": {
+      "healing": -0.24
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Bloodbound: healing -24%",
+    "icon_prompt": "Bloodbound condition, an abstract occult sigil conveying Bloodbound: healing -24%, centered icon"
+  },
+  {
+    "id": "grave_rot",
+    "name": "Grave Rot",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.18,
+      "initiative": -0.09
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Grave Rot: defense -18%; initiative -9%",
+    "icon_prompt": "Grave Rot condition, an abstract occult sigil conveying Grave Rot: defense -18%; initiative -9%, centered icon"
+  },
+  {
+    "id": "lunar_rage",
+    "name": "Lunar Rage",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.19,
+      "crit": 0.1,
+      "defense": -0.06
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Lunar Rage: attack +19%; crit +10%; defense -6%",
+    "icon_prompt": "Lunar Rage condition, an abstract occult sigil conveying Lunar Rage: attack +19%; crit +10%; defense -6%, centered icon"
+  },
+  {
+    "id": "blessed",
+    "name": "Blessed",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.14,
+      "healing": 0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Blessed: status resistance +14%; healing +10%",
+    "icon_prompt": "Blessed condition, an abstract occult sigil conveying Blessed: status resistance +14%; healing +10%, centered icon"
+  },
+  {
+    "id": "ethereal",
+    "name": "Ethereal",
+    "kind": "positive",
+    "mods": {
+      "evasion": 0.16,
+      "damage_taken": -0.09
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Ethereal: evasion +16%; damage taken -9%",
+    "icon_prompt": "Ethereal condition, an abstract occult sigil conveying Ethereal: evasion +16%; damage taken -9%, centered icon"
+  },
+  {
+    "id": "dread_aura",
+    "name": "Dread Aura",
+    "kind": "positive",
+    "mods": {
+      "status_accuracy": 0.15,
+      "crit": 0.06
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Dread Aura: status accuracy +15%; crit +6%",
+    "icon_prompt": "Dread Aura condition, an abstract occult sigil conveying Dread Aura: status accuracy +15%; crit +6%, centered icon"
+  },
+  {
+    "id": "veilwalk",
+    "name": "Veilwalk",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "invulnerability": true,
+    "description": "Veilwalk: temporarily immune to all damage",
+    "icon_prompt": "Veilwalk condition, an abstract occult sigil conveying Veilwalk: temporarily immune to all damage, centered icon"
+  },
+  {
+    "id": "sanctified",
+    "name": "Sanctified",
+    "kind": "positive",
+    "mods": {
+      "resistance": 0.13,
+      "status_resistance": 0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Sanctified: resistance +13%; status resistance +10%",
+    "icon_prompt": "Sanctified condition, an abstract occult sigil conveying Sanctified: resistance +13%; status resistance +10%, centered icon"
+  },
+  {
+    "id": "blood_frenzy",
+    "name": "Blood Frenzy",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.17,
+      "healing": 0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "description": "Blood Frenzy: attack +17%; healing +8%",
+    "icon_prompt": "Blood Frenzy condition, an abstract occult sigil conveying Blood Frenzy: attack +17%; healing +8%, centered icon"
+  },
+  {
+    "id": "mirror_ward",
+    "name": "Mirror Ward",
+    "kind": "positive",
+    "mods": {
+      "damage_taken": -0.13
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "reflect": 0.12,
+    "description": "Mirror Ward: damage taken -13%; reflects 12% direct HP damage, bounded",
+    "icon_prompt": "Mirror Ward condition, an abstract occult sigil conveying Mirror Ward: damage taken -13%; reflects 12% direct HP damage, bounded, centered icon"
+  }
+]

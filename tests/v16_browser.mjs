@@ -1,0 +1,48 @@
+import {chromium} from '../.browsers/node_modules/playwright-core/index.mjs';
+import serverChromium from '../.browsers/node_modules/@sparticuz/chromium/build/index.js';
+import assert from 'node:assert/strict';
+const url=process.env.UD_V16_URL;
+const browser=await chromium.launch({executablePath:process.env.CHROMIUM || await serverChromium.executablePath(),args:['--no-sandbox','--disable-dev-shm-usage','--disable-gpu']});
+const page=await browser.newPage({viewport:{width:1440,height:1000}});
+page.setDefaultTimeout(30000);page.on('dialog',d=>d.accept());
+const errors=[],external=[];page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>{if(!r.url().startsWith(url+'/')&&!r.url().startsWith('data:')&&!r.url().startsWith('blob:'))external.push(r.url())});
+const nav=name=>page.locator('nav').getByRole('button',{name,exact:true});
+const button=(name,scope=page)=>scope.getByRole('button',{name,exact:true});
+const api=(path,method='GET',body)=>page.evaluate(async({path,method,body})=>{const a=await (await fetch('/api/auth/me')).json();const headers={'X-UD-Profile':a.id};if(body!==undefined)headers['Content-Type']='application/json';const r=await fetch('/api'+path,{method,headers,body:body===undefined?undefined:JSON.stringify(body)});return {status:r.status,body:await r.json()}},{path,method,body});
+const ok=async(...args)=>{const r=await api(...args);assert.ok(r.status<400,JSON.stringify(r));return r.body};
+const waitFor=async(fn,test,timeout=90000)=>{let r;for(const end=Date.now()+timeout;Date.now()<end;){r=await fn();if(test(r))return r;await page.waitForTimeout(300)}throw Error('Timed out: '+JSON.stringify(r).slice(0,500))};
+try{
+ await page.goto(url,{waitUntil:'networkidle'});
+ await page.getByLabel('Username').fill('v16-browser');await page.getByLabel('Password',{exact:true}).fill('test-password-123');await page.getByLabel('Game mode').selectOption('sandbox');await button('Create account').click();await nav('Headquarters').waitFor();
+ await nav('Settings').click();await page.locator('select').filter({has:page.locator('option[value="mock"]')}).selectOption('mock');await button('Save settings').click();await waitFor(()=>ok('/auth/me'),a=>a.settings.comfy_mode==='mock');
+ const catalog=await ok('/mission-backgrounds');assert.ok(catalog.total>=388);
+ await page.getByLabel('Asset category').selectOption('token');
+ await page.locator('[data-asset-card="token:standard"]').getByRole('button',{name:'Generate',exact:true}).click();
+ await waitFor(()=>ok('/mission-backgrounds/map'),r=>r.assets['token:standard']);
+ await page.getByLabel('Asset category').selectOption('reward');
+ await page.getByLabel('Search assets').fill('Daily login rewards');
+ const rewardCard=page.locator('[data-asset-card="reward:login:cover"]');
+ await rewardCard.getByRole('button',{name:'Generate',exact:true}).click();
+ const map=await waitFor(()=>ok('/mission-backgrounds/map'),r=>r.assets['reward:login:cover']);
+ await nav('Recruit').click();await page.locator('img[data-asset-key="token:standard"]').first().waitFor();
+ await page.locator('.recruitment-history').waitFor();
+ await nav('Contracts').click();await page.locator('.contract-login').waitFor();
+ await page.waitForFunction(id=>document.querySelector('.contract-login')?.getAttribute('style')?.includes(id),map.assets['reward:login:cover']);
+ await page.getByTestId('claim-all-contracts').click();await waitFor(()=>ok('/contracts'),r=>!r.login.claimable);
+ const team=[];
+ for(let i=0;i<5;i++){const c=await ok('/characters','POST',{seed:1000+8*i,overrides:{rank:6,archetype:['brawler','enforcer','medic','bodyguard','mastermind'][i]}});team.push(await ok('/characters/'+c.id,'PATCH',{level:100}));}
+ assert.equal(new Set(team.map(c=>c.faction_id)).size,1);
+ const start=await ok('/battles','POST',{mode:'arena',members:team.map(c=>c.id),size:2,rank:2,level:10,seed:12,control:'auto'});
+ const end=await ok('/battles/'+start.id+'/move','POST',{auto:true,steps:1000});assert.equal(end.winner,'A');assert.ok(end.rewards.factions.length);
+ await nav('Factions').click();await page.locator('.faction-card').first().waitFor();assert.equal(await page.locator('.faction-card').count(),8);await page.getByRole('button',{name:'Custom families',exact:true}).click();await button('Faction reputation').click();
+ await nav('Mastery').click();await page.locator('.mastery-view').first().waitFor();assert.ok((await ok('/mastery')).characters.every(x=>x.mastery.wins===1));
+ await nav('Black market').click();await page.getByRole('heading',{name:'Black Market',exact:false}).first().waitFor();assert.ok((await ok('/market')).offers.length>=4);
+ await nav('Bounties').click();await page.locator('.daily-bounty-card').first().waitFor();assert.equal(await page.locator('.daily-bounty-card').count(),3);await button('Fight bounty').first().click();await page.getByRole('heading',{name:'Battle configuration'}).waitFor();
+ await nav('Roster').click();await page.locator('.character-card').filter({hasText:team[0].name}).first().click();
+ await button('Manage equipment').click();await page.getByLabel('Equip character').waitFor();assert.equal(await page.getByLabel('Equip character').inputValue(),team[0].id);
+ const gear=(await ok('/gear')).items[0];assert.ok(gear);
+ await page.getByRole('button',{name:'Equip',exact:true}).first().click();await waitFor(()=>ok('/characters/'+team[0].id),x=>Object.values(x.state.equipment).some(g=>g.id===gear.id));
+ await page.locator(`.gear-slots img.gear-equipped-thumb[data-equipped-gear-id="${gear.id}"]`).waitFor({timeout:90000});
+ assert.deepEqual(errors,[]);assert.deepEqual(external,[]);
+ console.log('PASS v1.6 real Chromium: generate token and reward artwork, claim all, faction combat reputation/tabs, mastery, market+bounty navigation, recruitment history, Roster → selected recruit equipment and equip; no JS errors or external requests.');
+}catch(e){await page.screenshot({path:'test-output/v16_failure.png',fullPage:true}).catch(()=>{});throw e}finally{await browser.close()}

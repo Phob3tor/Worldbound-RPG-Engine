@@ -1,0 +1,105 @@
+{
+  "format": "graph",
+  "enabled": true,
+  "points": {
+    "cap": 12,
+    "refund_enabled": true,
+    "refund_cost": 2,
+    "sources": [
+      {
+        "source": "level",
+        "start": 1,
+        "end": 150,
+        "every": 5,
+        "amount": 1
+      }
+    ]
+  },
+  "trees": [
+    {
+      "id": "frontier_training",
+      "name": "Frontier training",
+      "description": "A small connected graph; add more trees as needed.",
+      "nodes": [
+        {
+          "id": "frontier_root",
+          "name": "Foundation",
+          "description": "Foundation training.",
+          "position": {
+            "x": 240,
+            "y": 40
+          },
+          "cap": 1,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ]
+        },
+        {
+          "id": "frontier_guard",
+          "name": "Guard",
+          "description": "Guard training.",
+          "position": {
+            "x": 120,
+            "y": 180
+          },
+          "cap": 1,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "frontier_root",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ],
+          "exclusive_group": "frontier_path"
+        },
+        {
+          "id": "frontier_strike",
+          "name": "Strike",
+          "description": "Strike training.",
+          "position": {
+            "x": 360,
+            "y": 180
+          },
+          "cap": 1,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "frontier_root",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ],
+          "exclusive_group": "frontier_path"
+        }
+      ]
+    }
+  ]
+}

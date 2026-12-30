@@ -1,0 +1,674 @@
+{
+  "max_per_team": 3,
+  "max_per_owner": 1,
+  "max_total_per_team": 18,
+  "templates": [
+    {
+      "id": "skeletal_guard",
+      "name": "Skeletal Guard",
+      "description": "Animated ivory bones under weathered iron armor, luminous green runes.",
+      "portrait_hint": "Animated ivory bones under weathered iron armor, luminous green runes",
+      "animation": "unholy",
+      "archetype": "death_knight",
+      "duration": 4,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.47,
+        "attack": 0.48,
+        "defense": 0.85,
+        "initiative": 0.85
+      },
+      "damage_type": "unholy",
+      "basic_action": "damage",
+      "basic_power": 0.85,
+      "abilities": [],
+      "ai_priority": "damage",
+      "skills": [
+        {
+          "id": "summon_skill_skeletal_guard",
+          "name": "Bone Bulwark",
+          "description": "A temporary companion's signature skill.",
+          "target": "ally",
+          "category": "support",
+          "ap": 3,
+          "cooldown": 1,
+          "accuracy": 0.96,
+          "critical": false,
+          "animation": "unholy",
+          "effects": [
+            {
+              "op": "shield",
+              "power": 0.23
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "restless_spirit",
+      "name": "Restless Spirit",
+      "description": "Translucent ghostly apparition with rippling violet spectral wisps.",
+      "portrait_hint": "Translucent ghostly apparition with rippling violet spectral wisps",
+      "animation": "psychic",
+      "archetype": "necromancer",
+      "duration": 3,
+      "owner_death": "persist",
+      "stats": {
+        "hp": 0.38,
+        "attack": 0.51,
+        "defense": 0.48,
+        "initiative": 1.05
+      },
+      "damage_type": "psychic",
+      "basic_action": "damage",
+      "basic_power": 0.85,
+      "abilities": [],
+      "ai_priority": "damage",
+      "skills": [
+        {
+          "id": "summon_skill_restless_spirit",
+          "name": "Echo of Dread",
+          "description": "A temporary companion's signature skill.",
+          "target": "enemy",
+          "category": "direct",
+          "ap": 3,
+          "cooldown": 1,
+          "accuracy": 0.96,
+          "critical": false,
+          "animation": "psychic",
+          "effects": [
+            {
+              "op": "damage",
+              "power": 1.2,
+              "type": "psychic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "imp",
+      "name": "Infernal Imp",
+      "description": "Small fantastical crimson horned creature, glowing ember hands.",
+      "portrait_hint": "Small fantastical crimson horned creature, glowing ember hands",
+      "animation": "fire",
+      "archetype": "warlock",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.38,
+        "attack": 0.6,
+        "defense": 0.4,
+        "initiative": 1.1
+      },
+      "damage_type": "fire",
+      "basic_action": "damage",
+      "basic_power": 0.85,
+      "abilities": [],
+      "ai_priority": "damage",
+      "skills": [
+        {
+          "id": "summon_skill_imp",
+          "name": "Ember Rain",
+          "description": "A temporary companion's signature skill.",
+          "target": "all_enemies",
+          "category": "area",
+          "ap": 3,
+          "cooldown": 1,
+          "accuracy": 0.96,
+          "critical": false,
+          "animation": "fire",
+          "effects": [
+            {
+              "op": "damage",
+              "power": 0.56,
+              "type": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shadow_familiar",
+      "name": "Shadow Familiar",
+      "description": "Sleek shadow-born catlike entity with violet luminous eyes.",
+      "portrait_hint": "Sleek shadow-born catlike entity with violet luminous eyes",
+      "animation": "shadow",
+      "archetype": "assassin",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.4,
+        "attack": 0.56,
+        "defense": 0.45,
+        "initiative": 1.1
+      },
+      "damage_type": "shadow",
+      "basic_action": "damage",
+      "basic_power": 0.85,
+      "abilities": [],
+      "ai_priority": "damage",
+      "skills": [
+        {
+          "id": "summon_skill_shadow_familiar",
+          "name": "Umbral Fang",
+          "description": "A temporary companion's signature skill.",
+          "target": "enemy",
+          "category": "direct",
+          "ap": 3,
+          "cooldown": 1,
+          "accuracy": 0.96,
+          "critical": false,
+          "animation": "shadow",
+          "effects": [
+            {
+              "op": "damage",
+              "power": 1.3,
+              "type": "shadow"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fire_elemental",
+      "name": "Fire Elemental",
+      "description": "Towering humanoid shape of molten orange flame.",
+      "portrait_hint": "Towering humanoid shape of molten orange flame",
+      "animation": "fire",
+      "archetype": "mage",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.44,
+        "attack": 0.55,
+        "defense": 0.55,
+        "initiative": 0.85
+      },
+      "damage_type": "fire",
+      "basic_action": "damage",
+      "basic_power": 0.85,
+      "abilities": [],
+      "ai_priority": "damage",
+      "skills": [
+        {
+          "id": "summon_skill_fire_elemental",
+          "name": "Living Pyre",
+          "description": "A temporary companion's signature skill.",
+          "target": "all_enemies",
+          "category": "area",
+          "ap": 3,
+          "cooldown": 1,
+          "accuracy": 0.96,
+          "critical": false,
+          "animation": "fire",
+          "effects": [
+            {
+              "op": "damage",
+              "power": 0.6,
+              "type": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frost_elemental",
+      "name": "Frost Elemental",
+      "description": "Crystalline blue ice guardian with frost mist.",
+      "portrait_hint": "Crystalline blue ice guardian with frost mist",
+      "animation": "frost",
+      "archetype": "mage",
+      "duration": 4,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.49,
+        "attack": 0.45,
+        "defense": 0.8,
+        "initiative": 0.85
+      },
+      "damage_type": "frost",
+      "basic_action": "damage",
+      "basic_power": 0.85,
+      "abilities": [],
+      "ai_priority": "damage",
+      "skills": [
+        {
+          "id": "summon_skill_frost_elemental",
+          "name": "Glacial Ward",
+          "description": "A temporary companion's signature skill.",
+          "target": "ally",
+          "category": "support",
+          "ap": 3,
+          "cooldown": 1,
+          "accuracy": 0.96,
+          "critical": false,
+          "animation": "frost",
+          "effects": [
+            {
+              "op": "shield",
+              "power": 0.25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "storm_elemental",
+      "name": "Storm Elemental",
+      "description": "Swirling airborne cloud form with violet electrical arcs.",
+      "portrait_hint": "Swirling airborne cloud form with violet electrical arcs",
+      "animation": "lightning",
+      "archetype": "sorcerer",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.39,
+        "attack": 0.5,
+        "defense": 0.45,
+        "initiative": 1.12
+      },
+      "damage_type": "lightning",
+      "basic_action": "damage",
+      "basic_power": 0.85,
+      "abilities": [],
+      "ai_priority": "damage",
+      "skills": [
+        {
+          "id": "summon_skill_storm_elemental",
+          "name": "Thundering Echo",
+          "description": "A temporary companion's signature skill.",
+          "target": "all_enemies",
+          "category": "area",
+          "ap": 3,
+          "cooldown": 1,
+          "accuracy": 0.96,
+          "critical": false,
+          "animation": "lightning",
+          "effects": [
+            {
+              "op": "damage",
+              "power": 0.55,
+              "type": "lightning"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stone_elemental",
+      "name": "Stone Elemental",
+      "description": "Massive rough stone golem with amber eyes.",
+      "portrait_hint": "Massive rough stone golem with amber eyes",
+      "animation": "earth",
+      "archetype": "warrior",
+      "duration": 4,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.6,
+        "attack": 0.42,
+        "defense": 1.0,
+        "initiative": 0.65
+      },
+      "damage_type": "earth",
+      "basic_action": "damage",
+      "basic_power": 0.85,
+      "abilities": [],
+      "ai_priority": "damage",
+      "skills": [
+        {
+          "id": "summon_skill_stone_elemental",
+          "name": "Earthen Bastion",
+          "description": "A temporary companion's signature skill.",
+          "target": "all_allies",
+          "category": "support",
+          "ap": 3,
+          "cooldown": 1,
+          "accuracy": 0.96,
+          "critical": false,
+          "animation": "earth",
+          "effects": [
+            {
+              "op": "shield",
+              "power": 0.14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wolf_companion",
+      "name": "Spirit Wolf",
+      "description": "Grey spectral wilderness wolf, silver fur and luminous eyes.",
+      "portrait_hint": "Grey spectral wilderness wolf, silver fur and luminous eyes",
+      "animation": "physical",
+      "archetype": "ranger",
+      "duration": 3,
+      "owner_death": "persist",
+      "stats": {
+        "hp": 0.52,
+        "attack": 0.62,
+        "defense": 0.62,
+        "initiative": 1.02
+      },
+      "damage_type": "physical",
+      "basic_action": "damage",
+      "basic_power": 0.85,
+      "abilities": [],
+      "ai_priority": "damage",
+      "skills": [
+        {
+          "id": "summon_skill_wolf_companion",
+          "name": "Spirit Pounce",
+          "description": "A temporary companion's signature skill.",
+          "target": "enemy",
+          "category": "direct",
+          "ap": 3,
+          "cooldown": 1,
+          "accuracy": 0.96,
+          "critical": false,
+          "animation": "physical",
+          "effects": [
+            {
+              "op": "damage",
+              "power": 1.25,
+              "type": "physical"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "treant",
+      "name": "Treant",
+      "description": "Ancient tree guardian with lush leaves and rootlike limbs.",
+      "portrait_hint": "Ancient tree guardian with lush leaves and rootlike limbs",
+      "animation": "nature",
+      "archetype": "druid",
+      "duration": 4,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.74,
+        "attack": 0.35,
+        "defense": 1.0,
+        "initiative": 0.62
+      },
+      "damage_type": "nature",
+      "basic_action": "shield",
+      "basic_power": 0.14,
+      "abilities": [],
+      "ai_priority": "protection",
+      "skills": [
+        {
+          "id": "summon_skill_treant",
+          "name": "Canopy Sanctuary",
+          "description": "A temporary companion's signature skill.",
+          "target": "all_allies",
+          "category": "support",
+          "ap": 3,
+          "cooldown": 1,
+          "accuracy": 0.96,
+          "critical": false,
+          "animation": "nature",
+          "effects": [
+            {
+              "op": "shield",
+              "power": 0.15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light_wisp",
+      "name": "Light Wisp",
+      "description": "Gentle glowing golden magical orb with featherlike halos.",
+      "portrait_hint": "Gentle glowing golden magical orb with featherlike halos",
+      "animation": "holy",
+      "archetype": "priest",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.36,
+        "attack": 0.4,
+        "defense": 0.48,
+        "initiative": 1.02
+      },
+      "damage_type": "holy",
+      "basic_action": "heal",
+      "basic_power": 0.18,
+      "abilities": [],
+      "ai_priority": "healing",
+      "skills": [
+        {
+          "id": "summon_skill_light_wisp",
+          "name": "Radiant Renewal",
+          "description": "A temporary companion's signature skill.",
+          "target": "all_allies",
+          "category": "support",
+          "ap": 3,
+          "cooldown": 1,
+          "accuracy": 0.96,
+          "critical": false,
+          "animation": "holy",
+          "effects": [
+            {
+              "op": "heal",
+              "power": 0.13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ancestral_spirit",
+      "name": "Ancestral Spirit",
+      "description": "Weathered ancestral spectral guardian, flowing air ribbons.",
+      "portrait_hint": "Weathered ancestral spectral guardian, flowing air ribbons",
+      "animation": "air",
+      "archetype": "shaman",
+      "duration": 3,
+      "owner_death": "persist",
+      "stats": {
+        "hp": 0.52,
+        "attack": 0.56,
+        "defense": 0.6,
+        "initiative": 0.9
+      },
+      "damage_type": "air",
+      "basic_action": "damage",
+      "basic_power": 0.85,
+      "abilities": [],
+      "ai_priority": "damage",
+      "skills": [
+        {
+          "id": "summon_skill_ancestral_spirit",
+          "name": "Ancestral Benediction",
+          "description": "A temporary companion's signature skill.",
+          "target": "ally",
+          "category": "support",
+          "ap": 3,
+          "cooldown": 1,
+          "accuracy": 0.96,
+          "critical": false,
+          "animation": "air",
+          "effects": [
+            {
+              "op": "heal",
+              "power": 0.26
+            },
+            {
+              "op": "cleanse",
+              "power": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arcane_construct",
+      "name": "Arcane Construct",
+      "description": "Floating ornate arcane runestone construct, blue luminescent glyphs.",
+      "portrait_hint": "Floating ornate arcane runestone construct, blue luminescent glyphs",
+      "animation": "arcane",
+      "archetype": "runemaster",
+      "duration": 4,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.7,
+        "attack": 0.4,
+        "defense": 0.95,
+        "initiative": 0.75
+      },
+      "damage_type": "arcane",
+      "basic_action": "shield",
+      "basic_power": 0.14,
+      "abilities": [],
+      "ai_priority": "protection",
+      "skills": [
+        {
+          "id": "summon_skill_arcane_construct",
+          "name": "Runic Barrier",
+          "description": "A temporary companion's signature skill.",
+          "target": "ally",
+          "category": "support",
+          "ap": 3,
+          "cooldown": 1,
+          "accuracy": 0.96,
+          "critical": false,
+          "animation": "arcane",
+          "effects": [
+            {
+              "op": "shield",
+              "power": 0.28
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faerie_ally",
+      "name": "Faerie Ally",
+      "description": "Tiny delicate winged woodland faerie with green glow.",
+      "portrait_hint": "Tiny delicate winged woodland faerie with green glow",
+      "animation": "nature",
+      "archetype": "bard",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.34,
+        "attack": 0.44,
+        "defense": 0.45,
+        "initiative": 1.15
+      },
+      "damage_type": "nature",
+      "basic_action": "damage",
+      "basic_power": 0.85,
+      "abilities": [],
+      "ai_priority": "damage",
+      "skills": [
+        {
+          "id": "summon_skill_faerie_ally",
+          "name": "Fae Benediction",
+          "description": "A temporary companion's signature skill.",
+          "target": "ally",
+          "category": "support",
+          "ap": 3,
+          "cooldown": 1,
+          "accuracy": 0.96,
+          "critical": false,
+          "animation": "nature",
+          "effects": [
+            {
+              "op": "heal",
+              "power": 0.25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drake_whelp",
+      "name": "Drake Whelp",
+      "description": "Small fantastical winged drake with bronze scales and glowing eyes.",
+      "portrait_hint": "Small fantastical winged drake with bronze scales and glowing eyes",
+      "animation": "fire",
+      "archetype": "summoner",
+      "duration": 3,
+      "owner_death": "persist",
+      "stats": {
+        "hp": 0.51,
+        "attack": 0.56,
+        "defense": 0.72,
+        "initiative": 0.92
+      },
+      "damage_type": "fire",
+      "basic_action": "damage",
+      "basic_power": 0.85,
+      "abilities": [],
+      "ai_priority": "damage",
+      "skills": [
+        {
+          "id": "summon_skill_drake_whelp",
+          "name": "Whelp's Fire",
+          "description": "A temporary companion's signature skill.",
+          "target": "all_enemies",
+          "category": "area",
+          "ap": 3,
+          "cooldown": 1,
+          "accuracy": 0.96,
+          "critical": false,
+          "animation": "fire",
+          "effects": [
+            {
+              "op": "damage",
+              "power": 0.64,
+              "type": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "healing_totem",
+      "name": "Healing Totem",
+      "description": "Magical carved wooden totem with jade stones and soothing light.",
+      "portrait_hint": "Magical carved wooden totem with jade stones and soothing light",
+      "animation": "nature",
+      "archetype": "shaman",
+      "duration": 4,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.6,
+        "attack": 0.2,
+        "defense": 0.75,
+        "initiative": 0.7
+      },
+      "damage_type": "nature",
+      "basic_action": "heal",
+      "basic_power": 0.18,
+      "abilities": [],
+      "ai_priority": "healing",
+      "skills": [
+        {
+          "id": "summon_skill_healing_totem",
+          "name": "Restoring Pulse",
+          "description": "A temporary companion's signature skill.",
+          "target": "all_allies",
+          "category": "support",
+          "ap": 3,
+          "cooldown": 1,
+          "accuracy": 0.96,
+          "critical": false,
+          "animation": "nature",
+          "effects": [
+            {
+              "op": "heal",
+              "power": 0.13
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

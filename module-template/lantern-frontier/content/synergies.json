@@ -1,0 +1,42 @@
+[
+  {
+    "id": "lantern_pair",
+    "name": "Lantern pair",
+    "description": "A keeper protects a wanderer.",
+    "groups": [
+      [
+        "keeper"
+      ],
+      [
+        "wanderer"
+      ]
+    ],
+    "effects": [
+      {
+        "type": "stat",
+        "stat": "defense",
+        "power": 0.04,
+        "classes": [
+          "keeper"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "guild_pair",
+    "name": "Guild partnership",
+    "description": "Two members of the same guild share training.",
+    "group_conditions": {
+      "guild": {
+        "same": 2
+      }
+    },
+    "effects": [
+      {
+        "type": "stat",
+        "stat": "initiative",
+        "power": 0.03
+      }
+    ]
+  }
+]

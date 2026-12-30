@@ -1,0 +1,40 @@
+[
+  {
+    "id":"fractured_museum","name":"Fractured Museum","description":"Explore the deserted gallery, past its crystalline defenses and into the Warden's collection chamber.",
+    "background":"warehouse","color":"#74d5eb","set_name":"Museum Relics","set_id":"museum_relics","reward":120,
+    "stages":[
+      {"id":"entrance","name":"Abandoned Entrance","description":"Clear the outer gallery and make a first foothold.","background":"warehouse","rank":2,"level":4,"size":2,"difficulty":"normal","round_limit":45,"recovery":0,"modifiers":["reinforced","charged"]},
+      {"id":"mirror_hall","name":"Mirror Hall","description":"Moving through the maze reveals an altered field.","background":"office","rank":2,"level":7,"size":3,"difficulty":"normal","round_limit":50,"recovery":0.16,"modifiers":["slow_field","supply"]},
+      {"id":"collection","name":"Collection Chamber","description":"Defeat the Glass Warden and its supporting forces in all three phases.","background":"warehouse","rank":3,"level":10,"size":2,"difficulty":"normal","round_limit":55,"recovery":0.18,"boss_id":"glass_warden","boss_tier":"street","modifiers":["fortified","exposed_enemy"]}
+    ]
+  },
+  {
+    "id":"relay_labyrinth","name":"Relay Labyrinth","description":"A shifting communication maze tests endurance and action-point management before the Signal Ghost appears.",
+    "background":"factory","color":"#ad83fa","set_name":"Relay Circuit","set_id":"relay_circuit","reward":175,
+    "stages":[
+      {"id":"relay_gate","name":"Relay Gate","description":"Interference disrupts the first encounter.","background":"factory","rank":3,"level":10,"size":3,"difficulty":"normal","round_limit":45,"recovery":0,"modifiers":["drained","charged"]},
+      {"id":"signal_maze","name":"Signal Maze","description":"The signal shifts in a room full of unstable machinery.","background":"office","rank":3,"level":15,"size":3,"difficulty":"hard","round_limit":50,"recovery":0.12,"modifiers":["fast_enemy","slow_field"]},
+      {"id":"ghost_core","name":"Ghost Core","description":"The Signal Ghost's distortion phases challenge the remaining team.","background":"factory","rank":4,"level":20,"size":3,"difficulty":"hard","round_limit":60,"recovery":0.18,"boss_id":"signal_ghost","boss_tier":"elite","modifiers":["supply","pressure"]}
+    ]
+  },
+  {
+    "id":"vault_depths","name":"Vault Depths","description":"Descend through a sealed complex where every fight wears down the party. Defeat the guardian of the deepest vault.",
+    "background":"garage","color":"#e7b46b","set_name":"Deep Vault","set_id":"deep_vault","reward":245,
+    "stages":[
+      {"id":"locked_gate","name":"Locked Gate","description":"The first chamber is heavily defended.","background":"garage","rank":3,"level":22,"size":3,"difficulty":"hard","round_limit":50,"recovery":0,"modifiers":["fortified","reinforced"]},
+      {"id":"lower_corridor","name":"Lower Corridor","description":"A strained path rewards protection and healing.","background":"warehouse","rank":4,"level":25,"size":3,"difficulty":"hard","round_limit":50,"recovery":0.12,"modifiers":["toxic_haze","supply"]},
+      {"id":"reserve_room","name":"Reserve Room","description":"A final trial separates the party from the deepest vault.","background":"office","rank":4,"level":31,"size":4,"difficulty":"hard","round_limit":55,"recovery":0.17,"modifiers":["pressure","exposed_enemy"]},
+      {"id":"deep_vault","name":"Deep Vault Guardian","description":"Bring down the Black Vault before its recovery core overwhelms the party.","background":"garage","rank":5,"level":38,"size":3,"difficulty":"hard","round_limit":60,"recovery":0.20,"boss_id":"black_vault","boss_tier":"elite","modifiers":["charged","reinforced"]}
+    ]
+  },
+  {
+    "id":"eclipse_spire","name":"Eclipse Spire","description":"The final ascent twists the city's skyline into shadow. Four trials culminate in an encounter with the Midnight Oracle.",
+    "background":"penthouse","color":"#f28acb","set_name":"Eclipse Regalia","set_id":"eclipse_regalia","reward":350,
+    "stages":[
+      {"id":"spire_lobby","name":"Spire Lobby","description":"A demanding encounter begins the ascent.","background":"nightclub","rank":4,"level":40,"size":4,"difficulty":"hard","round_limit":50,"recovery":0,"modifiers":["fast_enemy","toxic_haze"]},
+      {"id":"shadow_floor","name":"Shadow Floor","description":"The air of the upper floors weakens the challengers.","background":"office","rank":5,"level":46,"size":4,"difficulty":"hard","round_limit":55,"recovery":0.12,"modifiers":["slow_field","pressure"]},
+      {"id":"eclipse_mirror","name":"Eclipse Mirror","description":"The remaining team passes through a strange distorted field.","background":"penthouse","rank":5,"level":52,"size":4,"difficulty":"hard","round_limit":55,"recovery":0.16,"modifiers":["drained","supply"]},
+      {"id":"oracle_roof","name":"Oracle Rooftop","description":"The Midnight Oracle's final illusion must be overcome across three phases.","background":"penthouse","rank":6,"level":60,"size":4,"difficulty":"hard","round_limit":65,"recovery":0.22,"boss_id":"midnight_oracle","boss_tier":"legendary","modifiers":["fortified","exposed_enemy"]}
+    ]
+  }
+]

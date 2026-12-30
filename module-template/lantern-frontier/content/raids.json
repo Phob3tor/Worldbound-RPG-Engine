@@ -1,0 +1,64 @@
+[
+  {
+    "id": "lantern_vault",
+    "name": "Lantern Vault",
+    "description": "A short sample dungeon route.",
+    "background": "warehouse",
+    "color": "#74d5eb",
+    "set_name": "Museum Relics",
+    "set_id": "museum_relics",
+    "reward": 120,
+    "stages": [
+      {
+        "id": "entrance",
+        "name": "Abandoned Entrance",
+        "description": "Clear the outer gallery and make a first foothold.",
+        "background": "warehouse",
+        "rank": 2,
+        "level": 4,
+        "size": 2,
+        "difficulty": "normal",
+        "round_limit": 45,
+        "recovery": 0,
+        "modifiers": [
+          "reinforced",
+          "charged"
+        ]
+      },
+      {
+        "id": "mirror_hall",
+        "name": "Mirror Hall",
+        "description": "Moving through the maze reveals an altered field.",
+        "background": "office",
+        "rank": 2,
+        "level": 7,
+        "size": 3,
+        "difficulty": "normal",
+        "round_limit": 50,
+        "recovery": 0.16,
+        "modifiers": [
+          "slow_field",
+          "supply"
+        ]
+      },
+      {
+        "id": "collection",
+        "name": "Collection Chamber",
+        "description": "Defeat the Glass Warden and its supporting forces in all three phases.",
+        "background": "warehouse",
+        "rank": 3,
+        "level": 10,
+        "size": 2,
+        "difficulty": "normal",
+        "round_limit": 55,
+        "recovery": 0.18,
+        "boss_id": "frontier_warden",
+        "boss_tier": "street",
+        "modifiers": [
+          "fortified",
+          "exposed_enemy"
+        ]
+      }
+    ]
+  }
+]

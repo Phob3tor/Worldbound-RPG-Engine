@@ -1,0 +1,3912 @@
+{
+  "format": "graph",
+  "points": {
+    "cap": 28,
+    "refund_enabled": true,
+    "refund_cost": 12,
+    "sources": [
+      {
+        "source": "level",
+        "start": 1,
+        "end": 50,
+        "every": 5,
+        "amount": 1
+      },
+      {
+        "source": "level",
+        "start": 60,
+        "end": 150,
+        "every": 10,
+        "amount": 1
+      },
+      {
+        "source": "rank",
+        "start": 2,
+        "end": 6,
+        "every": 1,
+        "amount": 1
+      },
+      {
+        "source": "achievement",
+        "metric": "wins",
+        "start": 25,
+        "end": 100,
+        "every": 25,
+        "amount": 1
+      }
+    ]
+  },
+  "trees": [
+    {
+      "id": "combat_mastery",
+      "name": "Martial Mastery",
+      "description": "Control your offensive rhythm and refine decisive strikes.",
+      "classes": [],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "combat_mastery_foundation",
+          "name": "Foundation",
+          "description": "Begin martial mastery training.",
+          "position": {
+            "x": 320,
+            "y": 60
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, foundation, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "combat_mastery_branch1",
+          "name": "Precision",
+          "description": "Develop the precision discipline.",
+          "position": {
+            "x": 100,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "combat_mastery_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "accuracy",
+              "label": "Accuracy",
+              "mode": "add",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, precision, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "combat_mastery_refinement1",
+          "name": "Precision Refinement",
+          "description": "Improve the precision technique.",
+          "position": {
+            "x": 100,
+            "y": 380
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "combat_mastery_branch1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit",
+              "label": "Crit",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, precision refinement, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "combat_mastery_capstone1",
+          "name": "Precision Mastery",
+          "description": "Commit to the precision specialization.",
+          "position": {
+            "x": 100,
+            "y": 540
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "combat_mastery_refinement1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit_damage",
+              "label": "Crit Damage",
+              "mode": "add",
+              "amount": 0.05
+            },
+            {
+              "stat": "damage_bonus:slashing",
+              "label": "Slashing damage",
+              "mode": "add",
+              "amount": 0.05
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, precision mastery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters",
+          "exclusive_group": "combat_mastery_path"
+        },
+        {
+          "id": "combat_mastery_branch2",
+          "name": "Force",
+          "description": "Develop the force discipline.",
+          "position": {
+            "x": 540,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "combat_mastery_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, force, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "combat_mastery_refinement2",
+          "name": "Force Refinement",
+          "description": "Improve the force technique.",
+          "position": {
+            "x": 540,
+            "y": 380
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "combat_mastery_branch2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_accuracy",
+              "label": "Status Accuracy",
+              "mode": "add",
+              "amount": 0.025
+            },
+            {
+              "stat": "attribute:strength",
+              "label": "Strength",
+              "mode": "relative",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, force refinement, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "combat_mastery_capstone2",
+          "name": "Force Mastery",
+          "description": "Commit to the force specialization.",
+          "position": {
+            "x": 540,
+            "y": 540
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "combat_mastery_refinement2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.05
+            },
+            {
+              "stat": "damage_bonus:blunt",
+              "label": "Blunt damage",
+              "mode": "add",
+              "amount": 0.05
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, force mastery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters",
+          "exclusive_group": "combat_mastery_path"
+        }
+      ],
+      "icon_prompt": "Polished antique arena medallion representing Martial Mastery, no text",
+      "background_prompt": "Ancient arena relief artwork representing Martial Mastery, muted bronze, spacious dark background, no text"
+    },
+    {
+      "id": "endurance",
+      "name": "Iron Constitution",
+      "description": "Build a foundation of lasting resilience.",
+      "classes": [],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "endurance_foundation",
+          "name": "Foundation",
+          "description": "Begin iron constitution training.",
+          "position": {
+            "x": 320,
+            "y": 60
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, foundation, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "endurance_branch1",
+          "name": "Fortitude",
+          "description": "Develop the fortitude discipline.",
+          "position": {
+            "x": 100,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "endurance_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, fortitude, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "endurance_refinement1",
+          "name": "Fortitude Refinement",
+          "description": "Improve the fortitude technique.",
+          "position": {
+            "x": 100,
+            "y": 380
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "endurance_branch1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.025
+            },
+            {
+              "stat": "attribute:endurance",
+              "label": "Endurance",
+              "mode": "relative",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, fortitude refinement, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "endurance_capstone1",
+          "name": "Fortitude Mastery",
+          "description": "Commit to the fortitude specialization.",
+          "position": {
+            "x": 100,
+            "y": 540
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "endurance_refinement1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "resistance",
+              "label": "Resistance",
+              "mode": "add",
+              "amount": 0.05
+            },
+            {
+              "stat": "damage_resistance:slashing",
+              "label": "Slashing resistance",
+              "mode": "add",
+              "amount": 0.1
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, fortitude mastery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters",
+          "exclusive_group": "endurance_path"
+        },
+        {
+          "id": "endurance_branch2",
+          "name": "Recovery",
+          "description": "Develop the recovery discipline.",
+          "position": {
+            "x": 540,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "endurance_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "healing_power",
+              "label": "Healing Power",
+              "mode": "add",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, recovery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "endurance_refinement2",
+          "name": "Recovery Refinement",
+          "description": "Improve the recovery technique.",
+          "position": {
+            "x": 540,
+            "y": 380
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "endurance_branch2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, recovery refinement, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "endurance_capstone2",
+          "name": "Recovery Mastery",
+          "description": "Commit to the recovery specialization.",
+          "position": {
+            "x": 540,
+            "y": 540
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "endurance_refinement2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.05
+            },
+            {
+              "stat": "round_heal",
+              "label": "Turn recovery",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, recovery mastery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters",
+          "exclusive_group": "endurance_path"
+        }
+      ],
+      "icon_prompt": "Polished antique arena medallion representing Iron Constitution, no text",
+      "background_prompt": "Ancient arena relief artwork representing Iron Constitution, muted bronze, spacious dark background, no text"
+    },
+    {
+      "id": "tactics",
+      "name": "Arena Tactics",
+      "description": "Specialize in initiative and battlefield awareness.",
+      "classes": [],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "tactics_foundation",
+          "name": "Foundation",
+          "description": "Begin arena tactics training.",
+          "position": {
+            "x": 320,
+            "y": 60
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, foundation, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "tactics_branch1",
+          "name": "Foresight",
+          "description": "Develop the foresight discipline.",
+          "position": {
+            "x": 100,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tactics_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, foresight, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "tactics_refinement1",
+          "name": "Foresight Refinement",
+          "description": "Improve the foresight technique.",
+          "position": {
+            "x": 100,
+            "y": 380
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tactics_branch1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "accuracy",
+              "label": "Accuracy",
+              "mode": "add",
+              "amount": 0.025
+            },
+            {
+              "stat": "attribute:discipline",
+              "label": "Discipline",
+              "mode": "relative",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, foresight refinement, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "tactics_capstone1",
+          "name": "Foresight Mastery",
+          "description": "Commit to the foresight specialization.",
+          "position": {
+            "x": 100,
+            "y": 540
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "tactics_refinement1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.05
+            },
+            {
+              "stat": "team_attack",
+              "label": "Team attack bonus",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, foresight mastery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters",
+          "exclusive_group": "tactics_path"
+        },
+        {
+          "id": "tactics_branch2",
+          "name": "Resolve",
+          "description": "Develop the resolve discipline.",
+          "position": {
+            "x": 540,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tactics_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, resolve, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "tactics_refinement2",
+          "name": "Resolve Refinement",
+          "description": "Improve the resolve technique.",
+          "position": {
+            "x": 540,
+            "y": 380
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tactics_branch2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_accuracy",
+              "label": "Status Accuracy",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, resolve refinement, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "tactics_capstone2",
+          "name": "Resolve Mastery",
+          "description": "Commit to the resolve specialization.",
+          "position": {
+            "x": 540,
+            "y": 540
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "tactics_refinement2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "shield_power",
+              "label": "Shield Power",
+              "mode": "add",
+              "amount": 0.05
+            },
+            {
+              "stat": "opening_shield",
+              "label": "Opening shield",
+              "mode": "add",
+              "amount": 0.08
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, resolve mastery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters",
+          "exclusive_group": "tactics_path"
+        }
+      ],
+      "icon_prompt": "Polished antique arena medallion representing Arena Tactics, no text",
+      "background_prompt": "Ancient arena relief artwork representing Arena Tactics, muted bronze, spacious dark background, no text"
+    },
+    {
+      "id": "arena_legend",
+      "name": "Survivor’s Instinct",
+      "description": "Choose a path of steadfast survival or agility.",
+      "classes": [],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "arena_legend_foundation",
+          "name": "Foundation",
+          "description": "Begin survivor’s instinct training.",
+          "position": {
+            "x": 320,
+            "y": 60
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, foundation, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "arena_legend_branch1",
+          "name": "Defiance",
+          "description": "Develop the defiance discipline.",
+          "position": {
+            "x": 100,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "arena_legend_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, defiance, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "arena_legend_refinement1",
+          "name": "Defiance Refinement",
+          "description": "Improve the defiance technique.",
+          "position": {
+            "x": 100,
+            "y": 380
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "arena_legend_branch1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "resistance",
+              "label": "Resistance",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, defiance refinement, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "arena_legend_capstone1",
+          "name": "Defiance Mastery",
+          "description": "Commit to the defiance specialization.",
+          "position": {
+            "x": 100,
+            "y": 540
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "arena_legend_refinement1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.05
+            },
+            {
+              "stat": "damage_resistance:poison",
+              "label": "Poison resistance",
+              "mode": "add",
+              "amount": 0.1
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, defiance mastery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters",
+          "exclusive_group": "arena_legend_path"
+        },
+        {
+          "id": "arena_legend_branch2",
+          "name": "Agility",
+          "description": "Develop the agility discipline.",
+          "position": {
+            "x": 540,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "arena_legend_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "evasion",
+              "label": "Evasion",
+              "mode": "add",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, agility, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "arena_legend_refinement2",
+          "name": "Agility Refinement",
+          "description": "Improve the agility technique.",
+          "position": {
+            "x": 540,
+            "y": 380
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "arena_legend_branch2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.025
+            },
+            {
+              "stat": "attribute:agility",
+              "label": "Agility",
+              "mode": "relative",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, agility refinement, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "arena_legend_capstone2",
+          "name": "Agility Mastery",
+          "description": "Commit to the agility specialization.",
+          "position": {
+            "x": 540,
+            "y": 540
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "arena_legend_refinement2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "evasion",
+              "label": "Evasion",
+              "mode": "add",
+              "amount": 0.05
+            },
+            {
+              "stat": "damage_resistance:projectile",
+              "label": "Projectile resistance",
+              "mode": "add",
+              "amount": 0.1
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, agility mastery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters",
+          "exclusive_group": "arena_legend_path"
+        }
+      ],
+      "icon_prompt": "Polished antique arena medallion representing Survivor’s Instinct, no text",
+      "background_prompt": "Ancient arena relief artwork representing Survivor’s Instinct, muted bronze, spacious dark background, no text"
+    },
+    {
+      "id": "specialization_murmillo",
+      "name": "Guarded Triumph",
+      "description": "Advanced Murmillo specialization. Choose between two distinctive capstone paths.",
+      "classes": [
+        "murmillo"
+      ],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "specialization_murmillo_foundation",
+          "name": "Foundation",
+          "description": "Begin guarded triumph training.",
+          "position": {
+            "x": 320,
+            "y": 60
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, foundation, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_murmillo_branch1",
+          "name": "Iron Wall",
+          "description": "Develop the iron wall discipline.",
+          "position": {
+            "x": 100,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "specialization_murmillo_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, iron wall, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_murmillo_refinement1",
+          "name": "Iron Wall Refinement",
+          "description": "Improve the iron wall technique.",
+          "position": {
+            "x": 100,
+            "y": 380
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "specialization_murmillo_branch1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "shield_power",
+              "label": "Shield Power",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, iron wall refinement, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_murmillo_capstone1",
+          "name": "Iron Wall Mastery",
+          "description": "Commit to the iron wall specialization. Requires an equipped shield; the bonus is dormant without it.",
+          "position": {
+            "x": 100,
+            "y": 540
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "specialization_murmillo_refinement1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.05
+            },
+            {
+              "stat": "opening_shield",
+              "label": "Opening shield",
+              "mode": "add",
+              "amount": 0.1
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, iron wall mastery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters",
+          "exclusive_group": "specialization_murmillo_path",
+          "gear_categories": [
+            "shield"
+          ]
+        },
+        {
+          "id": "specialization_murmillo_branch2",
+          "name": "Decisive Finish",
+          "description": "Develop the decisive finish discipline.",
+          "position": {
+            "x": 540,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "specialization_murmillo_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, decisive finish, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_murmillo_refinement2",
+          "name": "Decisive Finish Refinement",
+          "description": "Improve the decisive finish technique.",
+          "position": {
+            "x": 540,
+            "y": 380
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "specialization_murmillo_branch2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit",
+              "label": "Crit",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, decisive finish refinement, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_murmillo_capstone2",
+          "name": "Decisive Finish Mastery",
+          "description": "Commit to the decisive finish specialization.",
+          "position": {
+            "x": 540,
+            "y": 540
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "specialization_murmillo_refinement2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit_damage",
+              "label": "Crit Damage",
+              "mode": "add",
+              "amount": 0.05
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, decisive finish mastery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters",
+          "exclusive_group": "specialization_murmillo_path"
+        }
+      ],
+      "icon_prompt": "Polished antique arena medallion representing Guarded Triumph, no text",
+      "background_prompt": "Ancient arena relief artwork representing Guarded Triumph, muted bronze, spacious dark background, no text"
+    },
+    {
+      "id": "specialization_thraex",
+      "name": "Crescent Discipline",
+      "description": "Advanced Thraex specialization. Choose between two distinctive capstone paths.",
+      "classes": [
+        "thraex"
+      ],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "specialization_thraex_foundation",
+          "name": "Foundation",
+          "description": "Begin crescent discipline training.",
+          "position": {
+            "x": 320,
+            "y": 60
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, foundation, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_thraex_branch1",
+          "name": "Agile Edge",
+          "description": "Develop the agile edge discipline.",
+          "position": {
+            "x": 100,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "specialization_thraex_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "evasion",
+              "label": "Evasion",
+              "mode": "add",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, agile edge, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_thraex_refinement1",
+          "name": "Agile Edge Refinement",
+          "description": "Improve the agile edge technique.",
+          "position": {
+            "x": 100,
+            "y": 380
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "specialization_thraex_branch1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit",
+              "label": "Crit",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, agile edge refinement, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_thraex_capstone1",
+          "name": "Agile Edge Mastery",
+          "description": "Commit to the agile edge specialization.",
+          "position": {
+            "x": 100,
+            "y": 540
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "specialization_thraex_refinement1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.05
+            },
+            {
+              "stat": "damage_bonus:slashing",
+              "label": "Slashing damage",
+              "mode": "add",
+              "amount": 0.07
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, agile edge mastery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters",
+          "exclusive_group": "specialization_thraex_path"
+        },
+        {
+          "id": "specialization_thraex_branch2",
+          "name": "Sustained Pressure",
+          "description": "Develop the sustained pressure discipline.",
+          "position": {
+            "x": 540,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "specialization_thraex_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_accuracy",
+              "label": "Status Accuracy",
+              "mode": "add",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, sustained pressure, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_thraex_refinement2",
+          "name": "Sustained Pressure Refinement",
+          "description": "Improve the sustained pressure technique.",
+          "position": {
+            "x": 540,
+            "y": 380
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "specialization_thraex_branch2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, sustained pressure refinement, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_thraex_capstone2",
+          "name": "Sustained Pressure Mastery",
+          "description": "Commit to the sustained pressure specialization.",
+          "position": {
+            "x": 540,
+            "y": 540
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "specialization_thraex_refinement2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit_damage",
+              "label": "Crit Damage",
+              "mode": "add",
+              "amount": 0.05
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, sustained pressure mastery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters",
+          "exclusive_group": "specialization_thraex_path"
+        }
+      ],
+      "icon_prompt": "Polished antique arena medallion representing Crescent Discipline, no text",
+      "background_prompt": "Ancient arena relief artwork representing Crescent Discipline, muted bronze, spacious dark background, no text"
+    },
+    {
+      "id": "specialization_retiarius",
+      "name": "Net and Rhythm",
+      "description": "Advanced Retiarius specialization. Choose between two distinctive capstone paths.",
+      "classes": [
+        "retiarius"
+      ],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "specialization_retiarius_foundation",
+          "name": "Foundation",
+          "description": "Begin net and rhythm training.",
+          "position": {
+            "x": 320,
+            "y": 60
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, foundation, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_retiarius_branch1",
+          "name": "Control",
+          "description": "Develop the control discipline.",
+          "position": {
+            "x": 100,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "specialization_retiarius_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_accuracy",
+              "label": "Status Accuracy",
+              "mode": "add",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, control, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_retiarius_refinement1",
+          "name": "Control Refinement",
+          "description": "Improve the control technique.",
+          "position": {
+            "x": 100,
+            "y": 380
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "specialization_retiarius_branch1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, control refinement, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_retiarius_capstone1",
+          "name": "Control Mastery",
+          "description": "Commit to the control specialization.",
+          "position": {
+            "x": 100,
+            "y": 540
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "specialization_retiarius_refinement1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.05
+            },
+            {
+              "stat": "damage_bonus:piercing",
+              "label": "Piercing damage",
+              "mode": "add",
+              "amount": 0.07
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, control mastery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters",
+          "exclusive_group": "specialization_retiarius_path"
+        },
+        {
+          "id": "specialization_retiarius_branch2",
+          "name": "Precision",
+          "description": "Develop the precision discipline.",
+          "position": {
+            "x": 540,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "specialization_retiarius_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "accuracy",
+              "label": "Accuracy",
+              "mode": "add",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, precision, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_retiarius_refinement2",
+          "name": "Precision Refinement",
+          "description": "Improve the precision technique.",
+          "position": {
+            "x": 540,
+            "y": 380
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "specialization_retiarius_branch2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit",
+              "label": "Crit",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, precision refinement, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_retiarius_capstone2",
+          "name": "Precision Mastery",
+          "description": "Commit to the precision specialization.",
+          "position": {
+            "x": 540,
+            "y": 540
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "specialization_retiarius_refinement2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit_damage",
+              "label": "Crit Damage",
+              "mode": "add",
+              "amount": 0.05
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, precision mastery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters",
+          "exclusive_group": "specialization_retiarius_path"
+        }
+      ],
+      "icon_prompt": "Polished antique arena medallion representing Net and Rhythm, no text",
+      "background_prompt": "Ancient arena relief artwork representing Net and Rhythm, muted bronze, spacious dark background, no text"
+    },
+    {
+      "id": "specialization_secutor",
+      "name": "Unyielding Pursuit",
+      "description": "Advanced Secutor specialization. Choose between two distinctive capstone paths.",
+      "classes": [
+        "secutor"
+      ],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "specialization_secutor_foundation",
+          "name": "Foundation",
+          "description": "Begin unyielding pursuit training.",
+          "position": {
+            "x": 320,
+            "y": 60
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, foundation, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_secutor_branch1",
+          "name": "Resilience",
+          "description": "Develop the resilience discipline.",
+          "position": {
+            "x": 100,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "specialization_secutor_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, resilience, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_secutor_refinement1",
+          "name": "Resilience Refinement",
+          "description": "Improve the resilience technique.",
+          "position": {
+            "x": 100,
+            "y": 380
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "specialization_secutor_branch1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, resilience refinement, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_secutor_capstone1",
+          "name": "Resilience Mastery",
+          "description": "Commit to the resilience specialization.",
+          "position": {
+            "x": 100,
+            "y": 540
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "specialization_secutor_refinement1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "resistance",
+              "label": "Resistance",
+              "mode": "add",
+              "amount": 0.05
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, resilience mastery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters",
+          "exclusive_group": "specialization_secutor_path"
+        },
+        {
+          "id": "specialization_secutor_branch2",
+          "name": "Momentum",
+          "description": "Develop the momentum discipline.",
+          "position": {
+            "x": 540,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "specialization_secutor_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, momentum, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_secutor_refinement2",
+          "name": "Momentum Refinement",
+          "description": "Improve the momentum technique.",
+          "position": {
+            "x": 540,
+            "y": 380
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "specialization_secutor_branch2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, momentum refinement, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_secutor_capstone2",
+          "name": "Momentum Mastery",
+          "description": "Commit to the momentum specialization.",
+          "position": {
+            "x": 540,
+            "y": 540
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "specialization_secutor_refinement2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit",
+              "label": "Crit",
+              "mode": "add",
+              "amount": 0.05
+            },
+            {
+              "stat": "kill_ap",
+              "label": "AP on defeat",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, momentum mastery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters",
+          "exclusive_group": "specialization_secutor_path"
+        }
+      ],
+      "icon_prompt": "Polished antique arena medallion representing Unyielding Pursuit, no text",
+      "background_prompt": "Ancient arena relief artwork representing Unyielding Pursuit, muted bronze, spacious dark background, no text"
+    },
+    {
+      "id": "specialization_hoplomachus",
+      "name": "Shield of Valor",
+      "description": "Advanced Hoplomachus specialization. Choose between two distinctive capstone paths.",
+      "classes": [
+        "hoplomachus"
+      ],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "specialization_hoplomachus_foundation",
+          "name": "Foundation",
+          "description": "Begin shield of valor training.",
+          "position": {
+            "x": 320,
+            "y": 60
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, foundation, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_hoplomachus_branch1",
+          "name": "Phalanx Spirit",
+          "description": "Develop the phalanx spirit discipline.",
+          "position": {
+            "x": 100,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "specialization_hoplomachus_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "shield_power",
+              "label": "Shield Power",
+              "mode": "add",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, phalanx spirit, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_hoplomachus_refinement1",
+          "name": "Phalanx Spirit Refinement",
+          "description": "Improve the phalanx spirit technique.",
+          "position": {
+            "x": 100,
+            "y": 380
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "specialization_hoplomachus_branch1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, phalanx spirit refinement, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_hoplomachus_capstone1",
+          "name": "Phalanx Spirit Mastery",
+          "description": "Commit to the phalanx spirit specialization. Requires an equipped shield; the bonus is dormant without it.",
+          "position": {
+            "x": 100,
+            "y": 540
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "specialization_hoplomachus_refinement1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.05
+            },
+            {
+              "stat": "opening_shield",
+              "label": "Opening shield",
+              "mode": "add",
+              "amount": 0.1
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, phalanx spirit mastery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters",
+          "exclusive_group": "specialization_hoplomachus_path",
+          "gear_categories": [
+            "shield"
+          ]
+        },
+        {
+          "id": "specialization_hoplomachus_branch2",
+          "name": "Steady Aim",
+          "description": "Develop the steady aim discipline.",
+          "position": {
+            "x": 540,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "specialization_hoplomachus_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "accuracy",
+              "label": "Accuracy",
+              "mode": "add",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, steady aim, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_hoplomachus_refinement2",
+          "name": "Steady Aim Refinement",
+          "description": "Improve the steady aim technique.",
+          "position": {
+            "x": 540,
+            "y": 380
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "specialization_hoplomachus_branch2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, steady aim refinement, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_hoplomachus_capstone2",
+          "name": "Steady Aim Mastery",
+          "description": "Commit to the steady aim specialization.",
+          "position": {
+            "x": 540,
+            "y": 540
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "specialization_hoplomachus_refinement2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit_damage",
+              "label": "Crit Damage",
+              "mode": "add",
+              "amount": 0.05
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, steady aim mastery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters",
+          "exclusive_group": "specialization_hoplomachus_path"
+        }
+      ],
+      "icon_prompt": "Polished antique arena medallion representing Shield of Valor, no text",
+      "background_prompt": "Ancient arena relief artwork representing Shield of Valor, muted bronze, spacious dark background, no text"
+    },
+    {
+      "id": "specialization_dimachaerus",
+      "name": "Twin Blades",
+      "description": "Advanced Dimachaerus specialization. Choose between two distinctive capstone paths.",
+      "classes": [
+        "dimachaerus"
+      ],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "specialization_dimachaerus_foundation",
+          "name": "Foundation",
+          "description": "Begin twin blades training.",
+          "position": {
+            "x": 320,
+            "y": 60
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, foundation, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_dimachaerus_branch1",
+          "name": "Flourish",
+          "description": "Develop the flourish discipline.",
+          "position": {
+            "x": 100,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "specialization_dimachaerus_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit",
+              "label": "Crit",
+              "mode": "add",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, flourish, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_dimachaerus_refinement1",
+          "name": "Flourish Refinement",
+          "description": "Improve the flourish technique.",
+          "position": {
+            "x": 100,
+            "y": 380
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "specialization_dimachaerus_branch1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, flourish refinement, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_dimachaerus_capstone1",
+          "name": "Flourish Mastery",
+          "description": "Commit to the flourish specialization.",
+          "position": {
+            "x": 100,
+            "y": 540
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "specialization_dimachaerus_refinement1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit_damage",
+              "label": "Crit Damage",
+              "mode": "add",
+              "amount": 0.05
+            },
+            {
+              "stat": "damage_bonus:slashing",
+              "label": "Slashing damage",
+              "mode": "add",
+              "amount": 0.07
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, flourish mastery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters",
+          "exclusive_group": "specialization_dimachaerus_path"
+        },
+        {
+          "id": "specialization_dimachaerus_branch2",
+          "name": "Endurance",
+          "description": "Develop the endurance discipline.",
+          "position": {
+            "x": 540,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "specialization_dimachaerus_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, endurance, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_dimachaerus_refinement2",
+          "name": "Endurance Refinement",
+          "description": "Improve the endurance technique.",
+          "position": {
+            "x": 540,
+            "y": 380
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "specialization_dimachaerus_branch2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "evasion",
+              "label": "Evasion",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, endurance refinement, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_dimachaerus_capstone2",
+          "name": "Endurance Mastery",
+          "description": "Commit to the endurance specialization.",
+          "position": {
+            "x": 540,
+            "y": 540
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "specialization_dimachaerus_refinement2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "resistance",
+              "label": "Resistance",
+              "mode": "add",
+              "amount": 0.05
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, endurance mastery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters",
+          "exclusive_group": "specialization_dimachaerus_path"
+        }
+      ],
+      "icon_prompt": "Polished antique arena medallion representing Twin Blades, no text",
+      "background_prompt": "Ancient arena relief artwork representing Twin Blades, muted bronze, spacious dark background, no text"
+    },
+    {
+      "id": "specialization_provocator",
+      "name": "Champion’s Bearing",
+      "description": "Advanced Provocator specialization. Choose between two distinctive capstone paths.",
+      "classes": [
+        "provocator"
+      ],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "specialization_provocator_foundation",
+          "name": "Foundation",
+          "description": "Begin champion’s bearing training.",
+          "position": {
+            "x": 320,
+            "y": 60
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, foundation, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_provocator_branch1",
+          "name": "Honor Guard",
+          "description": "Develop the honor guard discipline.",
+          "position": {
+            "x": 100,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "specialization_provocator_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, honor guard, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_provocator_refinement1",
+          "name": "Honor Guard Refinement",
+          "description": "Improve the honor guard technique.",
+          "position": {
+            "x": 100,
+            "y": 380
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "specialization_provocator_branch1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "shield_power",
+              "label": "Shield Power",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, honor guard refinement, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_provocator_capstone1",
+          "name": "Honor Guard Mastery",
+          "description": "Commit to the honor guard specialization.",
+          "position": {
+            "x": 100,
+            "y": 540
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "specialization_provocator_refinement1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.05
+            },
+            {
+              "stat": "team_attack",
+              "label": "Team attack bonus",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, honor guard mastery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters",
+          "exclusive_group": "specialization_provocator_path"
+        },
+        {
+          "id": "specialization_provocator_branch2",
+          "name": "Valor",
+          "description": "Develop the valor discipline.",
+          "position": {
+            "x": 540,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "specialization_provocator_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, valor, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_provocator_refinement2",
+          "name": "Valor Refinement",
+          "description": "Improve the valor technique.",
+          "position": {
+            "x": 540,
+            "y": 380
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "specialization_provocator_branch2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit",
+              "label": "Crit",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, valor refinement, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_provocator_capstone2",
+          "name": "Valor Mastery",
+          "description": "Commit to the valor specialization.",
+          "position": {
+            "x": 540,
+            "y": 540
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "specialization_provocator_refinement2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.05
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, valor mastery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters",
+          "exclusive_group": "specialization_provocator_path"
+        }
+      ],
+      "icon_prompt": "Polished antique arena medallion representing Champion’s Bearing, no text",
+      "background_prompt": "Ancient arena relief artwork representing Champion’s Bearing, muted bronze, spacious dark background, no text"
+    },
+    {
+      "id": "specialization_sagittarius",
+      "name": "Arc of Focus",
+      "description": "Advanced Sagittarius specialization. Choose between two distinctive capstone paths.",
+      "classes": [
+        "sagittarius"
+      ],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "specialization_sagittarius_foundation",
+          "name": "Foundation",
+          "description": "Begin arc of focus training.",
+          "position": {
+            "x": 320,
+            "y": 60
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "accuracy",
+              "label": "Accuracy",
+              "mode": "add",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, foundation, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_sagittarius_branch1",
+          "name": "Sightline",
+          "description": "Develop the sightline discipline.",
+          "position": {
+            "x": 100,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "specialization_sagittarius_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "accuracy",
+              "label": "Accuracy",
+              "mode": "add",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, sightline, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_sagittarius_refinement1",
+          "name": "Sightline Refinement",
+          "description": "Improve the sightline technique.",
+          "position": {
+            "x": 100,
+            "y": 380
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "specialization_sagittarius_branch1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit",
+              "label": "Crit",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, sightline refinement, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_sagittarius_capstone1",
+          "name": "Sightline Mastery",
+          "description": "Commit to the sightline specialization. Requires an equipped bow; the bonus is dormant without it.",
+          "position": {
+            "x": 100,
+            "y": 540
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "specialization_sagittarius_refinement1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit_damage",
+              "label": "Crit Damage",
+              "mode": "add",
+              "amount": 0.05
+            },
+            {
+              "stat": "damage_bonus:projectile",
+              "label": "Projectile damage",
+              "mode": "add",
+              "amount": 0.08
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, sightline mastery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters",
+          "exclusive_group": "specialization_sagittarius_path",
+          "gear_categories": [
+            "bow"
+          ]
+        },
+        {
+          "id": "specialization_sagittarius_branch2",
+          "name": "Mobility",
+          "description": "Develop the mobility discipline.",
+          "position": {
+            "x": 540,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "specialization_sagittarius_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, mobility, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_sagittarius_refinement2",
+          "name": "Mobility Refinement",
+          "description": "Improve the mobility technique.",
+          "position": {
+            "x": 540,
+            "y": 380
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "specialization_sagittarius_branch2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "evasion",
+              "label": "Evasion",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, mobility refinement, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_sagittarius_capstone2",
+          "name": "Mobility Mastery",
+          "description": "Commit to the mobility specialization.",
+          "position": {
+            "x": 540,
+            "y": 540
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "specialization_sagittarius_refinement2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_accuracy",
+              "label": "Status Accuracy",
+              "mode": "add",
+              "amount": 0.05
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, mobility mastery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters",
+          "exclusive_group": "specialization_sagittarius_path"
+        }
+      ],
+      "icon_prompt": "Polished antique arena medallion representing Arc of Focus, no text",
+      "background_prompt": "Ancient arena relief artwork representing Arc of Focus, muted bronze, spacious dark background, no text"
+    },
+    {
+      "id": "specialization_scissor",
+      "name": "Bronze Resolve",
+      "description": "Advanced Scissor specialization. Choose between two distinctive capstone paths.",
+      "classes": [
+        "scissor"
+      ],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "specialization_scissor_foundation",
+          "name": "Foundation",
+          "description": "Begin bronze resolve training.",
+          "position": {
+            "x": 320,
+            "y": 60
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, foundation, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_scissor_branch1",
+          "name": "Armor",
+          "description": "Develop the armor discipline.",
+          "position": {
+            "x": 100,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "specialization_scissor_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, armor, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_scissor_refinement1",
+          "name": "Armor Refinement",
+          "description": "Improve the armor technique.",
+          "position": {
+            "x": 100,
+            "y": 380
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "specialization_scissor_branch1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "resistance",
+              "label": "Resistance",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, armor refinement, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_scissor_capstone1",
+          "name": "Armor Mastery",
+          "description": "Commit to the armor specialization.",
+          "position": {
+            "x": 100,
+            "y": 540
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "specialization_scissor_refinement1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.05
+            },
+            {
+              "stat": "damage_resistance:blunt",
+              "label": "Blunt resistance",
+              "mode": "add",
+              "amount": 0.1
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, armor mastery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters",
+          "exclusive_group": "specialization_scissor_path"
+        },
+        {
+          "id": "specialization_scissor_branch2",
+          "name": "Grit",
+          "description": "Develop the grit discipline.",
+          "position": {
+            "x": 540,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "specialization_scissor_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, grit, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_scissor_refinement2",
+          "name": "Grit Refinement",
+          "description": "Improve the grit technique.",
+          "position": {
+            "x": 540,
+            "y": 380
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "specialization_scissor_branch2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, grit refinement, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_scissor_capstone2",
+          "name": "Grit Mastery",
+          "description": "Commit to the grit specialization.",
+          "position": {
+            "x": 540,
+            "y": 540
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "specialization_scissor_refinement2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit_damage",
+              "label": "Crit Damage",
+              "mode": "add",
+              "amount": 0.05
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, grit mastery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters",
+          "exclusive_group": "specialization_scissor_path"
+        }
+      ],
+      "icon_prompt": "Polished antique arena medallion representing Bronze Resolve, no text",
+      "background_prompt": "Ancient arena relief artwork representing Bronze Resolve, muted bronze, spacious dark background, no text"
+    },
+    {
+      "id": "specialization_bestiarius",
+      "name": "Beast Arena Discipline",
+      "description": "Advanced Bestiarius specialization. Choose between two distinctive capstone paths.",
+      "classes": [
+        "bestiarius"
+      ],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "specialization_bestiarius_foundation",
+          "name": "Foundation",
+          "description": "Begin beast arena discipline training.",
+          "position": {
+            "x": 320,
+            "y": 60
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, foundation, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_bestiarius_branch1",
+          "name": "Alertness",
+          "description": "Develop the alertness discipline.",
+          "position": {
+            "x": 100,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "specialization_bestiarius_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "accuracy",
+              "label": "Accuracy",
+              "mode": "add",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, alertness, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_bestiarius_refinement1",
+          "name": "Alertness Refinement",
+          "description": "Improve the alertness technique.",
+          "position": {
+            "x": 100,
+            "y": 380
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "specialization_bestiarius_branch1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, alertness refinement, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_bestiarius_capstone1",
+          "name": "Alertness Mastery",
+          "description": "Commit to the alertness specialization.",
+          "position": {
+            "x": 100,
+            "y": 540
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "specialization_bestiarius_refinement1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "evasion",
+              "label": "Evasion",
+              "mode": "add",
+              "amount": 0.05
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, alertness mastery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters",
+          "exclusive_group": "specialization_bestiarius_path"
+        },
+        {
+          "id": "specialization_bestiarius_branch2",
+          "name": "Enduring Spirit",
+          "description": "Develop the enduring spirit discipline.",
+          "position": {
+            "x": 540,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "specialization_bestiarius_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, enduring spirit, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_bestiarius_refinement2",
+          "name": "Enduring Spirit Refinement",
+          "description": "Improve the enduring spirit technique.",
+          "position": {
+            "x": 540,
+            "y": 380
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "specialization_bestiarius_branch2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, enduring spirit refinement, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_bestiarius_capstone2",
+          "name": "Enduring Spirit Mastery",
+          "description": "Commit to the enduring spirit specialization.",
+          "position": {
+            "x": 540,
+            "y": 540
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "specialization_bestiarius_refinement2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.05
+            },
+            {
+              "stat": "round_heal",
+              "label": "Turn recovery",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, enduring spirit mastery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters",
+          "exclusive_group": "specialization_bestiarius_path"
+        }
+      ],
+      "icon_prompt": "Polished antique arena medallion representing Beast Arena Discipline, no text",
+      "background_prompt": "Ancient arena relief artwork representing Beast Arena Discipline, muted bronze, spacious dark background, no text"
+    },
+    {
+      "id": "specialization_tactician",
+      "name": "Commanding Presence",
+      "description": "Advanced Tactician specialization. Choose between two distinctive capstone paths.",
+      "classes": [
+        "tactician"
+      ],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "specialization_tactician_foundation",
+          "name": "Foundation",
+          "description": "Begin commanding presence training.",
+          "position": {
+            "x": 320,
+            "y": 60
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "status_accuracy",
+              "label": "Status Accuracy",
+              "mode": "add",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, foundation, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_tactician_branch1",
+          "name": "Coordination",
+          "description": "Develop the coordination discipline.",
+          "position": {
+            "x": 100,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "specialization_tactician_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, coordination, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_tactician_refinement1",
+          "name": "Coordination Refinement",
+          "description": "Improve the coordination technique.",
+          "position": {
+            "x": 100,
+            "y": 380
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "specialization_tactician_branch1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_accuracy",
+              "label": "Status Accuracy",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, coordination refinement, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_tactician_capstone1",
+          "name": "Coordination Mastery",
+          "description": "Commit to the coordination specialization.",
+          "position": {
+            "x": 100,
+            "y": 540
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "specialization_tactician_refinement1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "accuracy",
+              "label": "Accuracy",
+              "mode": "add",
+              "amount": 0.05
+            },
+            {
+              "stat": "team_attack",
+              "label": "Team attack bonus",
+              "mode": "add",
+              "amount": 0.04
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, coordination mastery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters",
+          "exclusive_group": "specialization_tactician_path"
+        },
+        {
+          "id": "specialization_tactician_branch2",
+          "name": "Inspiration",
+          "description": "Develop the inspiration discipline.",
+          "position": {
+            "x": 540,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "specialization_tactician_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "healing_power",
+              "label": "Healing Power",
+              "mode": "add",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, inspiration, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_tactician_refinement2",
+          "name": "Inspiration Refinement",
+          "description": "Improve the inspiration technique.",
+          "position": {
+            "x": 540,
+            "y": 380
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "specialization_tactician_branch2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "shield_power",
+              "label": "Shield Power",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, inspiration refinement, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_tactician_capstone2",
+          "name": "Inspiration Mastery",
+          "description": "Commit to the inspiration specialization.",
+          "position": {
+            "x": 540,
+            "y": 540
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "specialization_tactician_refinement2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.05
+            },
+            {
+              "stat": "attribute:charisma",
+              "label": "Charisma",
+              "mode": "relative",
+              "amount": 0.05
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, inspiration mastery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters",
+          "exclusive_group": "specialization_tactician_path"
+        }
+      ],
+      "icon_prompt": "Polished antique arena medallion representing Commanding Presence, no text",
+      "background_prompt": "Ancient arena relief artwork representing Commanding Presence, muted bronze, spacious dark background, no text"
+    },
+    {
+      "id": "specialization_medicus",
+      "name": "Healing Arts",
+      "description": "Advanced Medicus specialization. Choose between two distinctive capstone paths.",
+      "classes": [
+        "medicus"
+      ],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "specialization_medicus_foundation",
+          "name": "Foundation",
+          "description": "Begin healing arts training.",
+          "position": {
+            "x": 320,
+            "y": 60
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "healing_power",
+              "label": "Healing Power",
+              "mode": "add",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, foundation, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_medicus_branch1",
+          "name": "Restoration",
+          "description": "Develop the restoration discipline.",
+          "position": {
+            "x": 100,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "specialization_medicus_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "healing_power",
+              "label": "Healing Power",
+              "mode": "add",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, restoration, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_medicus_refinement1",
+          "name": "Restoration Refinement",
+          "description": "Improve the restoration technique.",
+          "position": {
+            "x": 100,
+            "y": 380
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "specialization_medicus_branch1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, restoration refinement, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_medicus_capstone1",
+          "name": "Restoration Mastery",
+          "description": "Commit to the restoration specialization.",
+          "position": {
+            "x": 100,
+            "y": 540
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "specialization_medicus_refinement1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "healing_power",
+              "label": "Healing Power",
+              "mode": "add",
+              "amount": 0.05
+            },
+            {
+              "stat": "round_heal",
+              "label": "Turn recovery",
+              "mode": "add",
+              "amount": 0.03
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, restoration mastery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters",
+          "exclusive_group": "specialization_medicus_path"
+        },
+        {
+          "id": "specialization_medicus_branch2",
+          "name": "Protection",
+          "description": "Develop the protection discipline.",
+          "position": {
+            "x": 540,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "specialization_medicus_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, protection, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_medicus_refinement2",
+          "name": "Protection Refinement",
+          "description": "Improve the protection technique.",
+          "position": {
+            "x": 540,
+            "y": 380
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "specialization_medicus_branch2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "shield_power",
+              "label": "Shield Power",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, protection refinement, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_medicus_capstone2",
+          "name": "Protection Mastery",
+          "description": "Commit to the protection specialization.",
+          "position": {
+            "x": 540,
+            "y": 540
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "specialization_medicus_refinement2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.05
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, protection mastery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters",
+          "exclusive_group": "specialization_medicus_path"
+        }
+      ],
+      "icon_prompt": "Polished antique arena medallion representing Healing Arts, no text",
+      "background_prompt": "Ancient arena relief artwork representing Healing Arts, muted bronze, spacious dark background, no text"
+    },
+    {
+      "id": "specialization_pugilist",
+      "name": "Fist of Resolve",
+      "description": "Advanced Pugilist specialization. Choose between two distinctive capstone paths.",
+      "classes": [
+        "pugilist"
+      ],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "specialization_pugilist_foundation",
+          "name": "Foundation",
+          "description": "Begin fist of resolve training.",
+          "position": {
+            "x": 320,
+            "y": 60
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, foundation, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_pugilist_branch1",
+          "name": "Rhythm",
+          "description": "Develop the rhythm discipline.",
+          "position": {
+            "x": 100,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "specialization_pugilist_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, rhythm, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_pugilist_refinement1",
+          "name": "Rhythm Refinement",
+          "description": "Improve the rhythm technique.",
+          "position": {
+            "x": 100,
+            "y": 380
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "specialization_pugilist_branch1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit",
+              "label": "Crit",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, rhythm refinement, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_pugilist_capstone1",
+          "name": "Rhythm Mastery",
+          "description": "Commit to the rhythm specialization.",
+          "position": {
+            "x": 100,
+            "y": 540
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "specialization_pugilist_refinement1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit_damage",
+              "label": "Crit Damage",
+              "mode": "add",
+              "amount": 0.05
+            },
+            {
+              "stat": "damage_bonus:unarmed",
+              "label": "Unarmed damage",
+              "mode": "add",
+              "amount": 0.08
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, rhythm mastery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters",
+          "exclusive_group": "specialization_pugilist_path"
+        },
+        {
+          "id": "specialization_pugilist_branch2",
+          "name": "Tenacity",
+          "description": "Develop the tenacity discipline.",
+          "position": {
+            "x": 540,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "specialization_pugilist_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, tenacity, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_pugilist_refinement2",
+          "name": "Tenacity Refinement",
+          "description": "Improve the tenacity technique.",
+          "position": {
+            "x": 540,
+            "y": 380
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "specialization_pugilist_branch2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, tenacity refinement, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_pugilist_capstone2",
+          "name": "Tenacity Mastery",
+          "description": "Commit to the tenacity specialization.",
+          "position": {
+            "x": 540,
+            "y": 540
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "specialization_pugilist_refinement2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "resistance",
+              "label": "Resistance",
+              "mode": "add",
+              "amount": 0.05
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, tenacity mastery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters",
+          "exclusive_group": "specialization_pugilist_path"
+        }
+      ],
+      "icon_prompt": "Polished antique arena medallion representing Fist of Resolve, no text",
+      "background_prompt": "Ancient arena relief artwork representing Fist of Resolve, muted bronze, spacious dark background, no text"
+    },
+    {
+      "id": "specialization_skirmisher",
+      "name": "Fleet Footwork",
+      "description": "Advanced Skirmisher specialization. Choose between two distinctive capstone paths.",
+      "classes": [
+        "skirmisher"
+      ],
+      "cap": 12,
+      "nodes": [
+        {
+          "id": "specialization_skirmisher_foundation",
+          "name": "Foundation",
+          "description": "Begin fleet footwork training.",
+          "position": {
+            "x": 320,
+            "y": 60
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, foundation, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_skirmisher_branch1",
+          "name": "Mobility",
+          "description": "Develop the mobility discipline.",
+          "position": {
+            "x": 100,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "specialization_skirmisher_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "evasion",
+              "label": "Evasion",
+              "mode": "add",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, mobility, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_skirmisher_refinement1",
+          "name": "Mobility Refinement",
+          "description": "Improve the mobility technique.",
+          "position": {
+            "x": 100,
+            "y": 380
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "specialization_skirmisher_branch1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, mobility refinement, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_skirmisher_capstone1",
+          "name": "Mobility Mastery",
+          "description": "Commit to the mobility specialization.",
+          "position": {
+            "x": 100,
+            "y": 540
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "specialization_skirmisher_refinement1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "evasion",
+              "label": "Evasion",
+              "mode": "add",
+              "amount": 0.05
+            },
+            {
+              "stat": "damage_resistance:projectile",
+              "label": "Projectile resistance",
+              "mode": "add",
+              "amount": 0.1
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, mobility mastery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters",
+          "exclusive_group": "specialization_skirmisher_path"
+        },
+        {
+          "id": "specialization_skirmisher_branch2",
+          "name": "Precision",
+          "description": "Develop the precision discipline.",
+          "position": {
+            "x": 540,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "specialization_skirmisher_foundation",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "accuracy",
+              "label": "Accuracy",
+              "mode": "add",
+              "amount": 0.02
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, precision, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_skirmisher_refinement2",
+          "name": "Precision Refinement",
+          "description": "Improve the precision technique.",
+          "position": {
+            "x": 540,
+            "y": 380
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 18,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "specialization_skirmisher_branch2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_accuracy",
+              "label": "Status Accuracy",
+              "mode": "add",
+              "amount": 0.025
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, precision refinement, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters"
+        },
+        {
+          "id": "specialization_skirmisher_capstone2",
+          "name": "Precision Mastery",
+          "description": "Commit to the precision specialization.",
+          "position": {
+            "x": 540,
+            "y": 540
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 32,
+          "rank": 3,
+          "requires": [
+            {
+              "id": "specialization_skirmisher_refinement2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit_damage",
+              "label": "Crit Damage",
+              "mode": "add",
+              "amount": 0.05
+            }
+          ],
+          "icon_prompt": "Antique bronze medallion icon, precision mastery, gladiatorial arena fantasy engraving, crisp centered silhouette, dark terracotta background, no letters",
+          "exclusive_group": "specialization_skirmisher_path"
+        }
+      ],
+      "icon_prompt": "Polished antique arena medallion representing Fleet Footwork, no text",
+      "background_prompt": "Ancient arena relief artwork representing Fleet Footwork, muted bronze, spacious dark background, no text"
+    }
+  ]
+}

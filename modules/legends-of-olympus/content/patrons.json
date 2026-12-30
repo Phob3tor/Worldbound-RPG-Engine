@@ -1,0 +1,316 @@
+{
+  "enabled": true,
+  "label": "Patron",
+  "progress_label": "Divine Favor",
+  "max_favor": 1000,
+  "points": {
+    "win": 6,
+    "campaign": 8,
+    "boss": 12,
+    "raid": 18,
+    "challenge": 12,
+    "expedition": 5,
+    "level_milestone": 4
+  },
+  "tiers": [
+    {
+      "threshold": 0,
+      "multiplier": 0.25,
+      "name": "Initiate"
+    },
+    {
+      "threshold": 50,
+      "multiplier": 0.5,
+      "name": "Devotee"
+    },
+    {
+      "threshold": 150,
+      "multiplier": 0.75,
+      "name": "Laureled"
+    },
+    {
+      "threshold": 350,
+      "multiplier": 1,
+      "name": "Favored"
+    },
+    {
+      "threshold": 700,
+      "multiplier": 1.25,
+      "name": "Blessed"
+    }
+  ],
+  "patrons": [
+    {
+      "id": "zeus",
+      "name": "Zeus",
+      "description": "A thunder-bearing sky god who tests justice and hospitality.",
+      "bonuses": {
+        "attack": 0.04,
+        "crit": 0.018
+      },
+      "icon_prompt": "Classical sculptural portrait medallion of Zeus and sacred attribute, antique gold on grey, centered",
+      "ability_id": "ol_thunder_sovereign",
+      "ability_threshold": 150,
+      "synergy": {
+        "stat": "attack",
+        "power": 0.025,
+        "min_members": 2
+      }
+    },
+    {
+      "id": "hera",
+      "name": "Hera",
+      "description": "The guardian of sovereignty, marriage and solemn oaths.",
+      "bonuses": {
+        "defense": 0.035,
+        "status_resistance": 0.025
+      },
+      "icon_prompt": "Classical sculptural portrait medallion of Hera and sacred attribute, antique gold on grey, centered",
+      "ability_id": "ol_queen_s_sanctuary",
+      "ability_threshold": 150,
+      "synergy": {
+        "stat": "defense",
+        "power": 0.025,
+        "min_members": 2
+      }
+    },
+    {
+      "id": "poseidon",
+      "name": "Poseidon",
+      "description": "The earth-shaking lord of tides and the sea.",
+      "bonuses": {
+        "attack": 0.035,
+        "status_accuracy": 0.022
+      },
+      "icon_prompt": "Classical sculptural portrait medallion of Poseidon and sacred attribute, antique gold on grey, centered",
+      "ability_id": "ol_ocean_sovereign",
+      "ability_threshold": 150,
+      "synergy": {
+        "stat": "attack",
+        "power": 0.025,
+        "min_members": 2
+      }
+    },
+    {
+      "id": "hades",
+      "name": "Hades",
+      "description": "The ruler of the dead and riches below the earth.",
+      "bonuses": {
+        "attack": 0.035,
+        "crit": 0.018
+      },
+      "icon_prompt": "Classical sculptural portrait medallion of Hades and sacred attribute, antique gold on grey, centered",
+      "ability_id": "ol_stygian_covenant",
+      "ability_threshold": 150,
+      "synergy": {
+        "stat": "attack",
+        "power": 0.025,
+        "min_members": 2
+      }
+    },
+    {
+      "id": "athena",
+      "name": "Athena",
+      "description": "The protector of wisdom, craft and disciplined strategy.",
+      "bonuses": {
+        "defense": 0.04,
+        "accuracy": 0.02
+      },
+      "icon_prompt": "Classical sculptural portrait medallion of Athena and sacred attribute, antique gold on grey, centered",
+      "ability_id": "ol_strategic_aegis",
+      "ability_threshold": 150,
+      "synergy": {
+        "stat": "defense",
+        "power": 0.025,
+        "min_members": 2
+      }
+    },
+    {
+      "id": "ares",
+      "name": "Ares",
+      "description": "The restless patron of conflict, courage and battle fury.",
+      "bonuses": {
+        "attack": 0.04,
+        "crit": 0.02
+      },
+      "icon_prompt": "Classical sculptural portrait medallion of Ares and sacred attribute, antique gold on grey, centered",
+      "ability_id": "ol_war_god_s_fury",
+      "ability_threshold": 150,
+      "synergy": {
+        "stat": "attack",
+        "power": 0.025,
+        "min_members": 2
+      }
+    },
+    {
+      "id": "apollo",
+      "name": "Apollo",
+      "description": "The radiant patron of prophecy, music and healing.",
+      "bonuses": {
+        "hp": 0.035,
+        "accuracy": 0.022
+      },
+      "icon_prompt": "Classical sculptural portrait medallion of Apollo and sacred attribute, antique gold on grey, centered",
+      "ability_id": "ol_lyre_of_healing",
+      "ability_threshold": 150,
+      "synergy": {
+        "stat": "defense",
+        "power": 0.025,
+        "min_members": 2
+      }
+    },
+    {
+      "id": "artemis",
+      "name": "Artemis",
+      "description": "The protector of wild places, archery and independence.",
+      "bonuses": {
+        "initiative": 0.035,
+        "evasion": 0.018
+      },
+      "icon_prompt": "Classical sculptural portrait medallion of Artemis and sacred attribute, antique gold on grey, centered",
+      "ability_id": "ol_silver_bow_covenant",
+      "ability_threshold": 150,
+      "synergy": {
+        "stat": "initiative",
+        "power": 0.025,
+        "min_members": 2
+      }
+    },
+    {
+      "id": "aphrodite",
+      "name": "Aphrodite",
+      "description": "The patron of attraction, affection and relational harmony.",
+      "bonuses": {
+        "hp": 0.03,
+        "status_accuracy": 0.025
+      },
+      "icon_prompt": "Classical sculptural portrait medallion of Aphrodite and sacred attribute, antique gold on grey, centered",
+      "ability_id": "ol_rose_of_cythera",
+      "ability_threshold": 150,
+      "synergy": {
+        "stat": "defense",
+        "power": 0.025,
+        "min_members": 2
+      }
+    },
+    {
+      "id": "hermes",
+      "name": "Hermes",
+      "description": "The messenger of gods and protector of roads and commerce.",
+      "bonuses": {
+        "initiative": 0.04,
+        "evasion": 0.018
+      },
+      "icon_prompt": "Classical sculptural portrait medallion of Hermes and sacred attribute, antique gold on grey, centered",
+      "ability_id": "ol_fleet_herald",
+      "ability_threshold": 150,
+      "synergy": {
+        "stat": "initiative",
+        "power": 0.025,
+        "min_members": 2
+      }
+    },
+    {
+      "id": "hephaestus",
+      "name": "Hephaestus",
+      "description": "The divine smith whose skill shapes metal and living creations.",
+      "bonuses": {
+        "defense": 0.04,
+        "status_resistance": 0.02
+      },
+      "icon_prompt": "Classical sculptural portrait medallion of Hephaestus and sacred attribute, antique gold on grey, centered",
+      "ability_id": "ol_olympian_forging",
+      "ability_threshold": 150,
+      "synergy": {
+        "stat": "defense",
+        "power": 0.025,
+        "min_members": 2
+      }
+    },
+    {
+      "id": "dionysus",
+      "name": "Dionysus",
+      "description": "The god of theater, celebration and unpredictable transformation.",
+      "bonuses": {
+        "initiative": 0.035,
+        "status_accuracy": 0.022
+      },
+      "icon_prompt": "Classical sculptural portrait medallion of Dionysus and sacred attribute, antique gold on grey, centered",
+      "ability_id": "ol_festival_of_riddles",
+      "ability_threshold": 150,
+      "synergy": {
+        "stat": "initiative",
+        "power": 0.025,
+        "min_members": 2
+      }
+    },
+    {
+      "id": "demeter",
+      "name": "Demeter",
+      "description": "The nurturing keeper of grain, seasons and fertile earth.",
+      "bonuses": {
+        "hp": 0.04,
+        "status_resistance": 0.018
+      },
+      "icon_prompt": "Classical sculptural portrait medallion of Demeter and sacred attribute, antique gold on grey, centered",
+      "ability_id": "ol_golden_harvest",
+      "ability_threshold": 150,
+      "synergy": {
+        "stat": "defense",
+        "power": 0.025,
+        "min_members": 2
+      }
+    },
+    {
+      "id": "hestia",
+      "name": "Hestia",
+      "description": "The steady keeper of domestic fires and sanctuary.",
+      "bonuses": {
+        "defense": 0.03,
+        "status_resistance": 0.025
+      },
+      "icon_prompt": "Classical sculptural portrait medallion of Hestia and sacred attribute, antique gold on grey, centered",
+      "ability_id": "ol_hearth_s_embrace",
+      "ability_threshold": 150,
+      "synergy": {
+        "stat": "defense",
+        "power": 0.025,
+        "min_members": 2
+      }
+    },
+    {
+      "id": "hecate",
+      "name": "Hecate",
+      "description": "The guardian of crossroads, magic and mysteries.",
+      "bonuses": {
+        "attack": 0.03,
+        "status_accuracy": 0.025
+      },
+      "icon_prompt": "Classical sculptural portrait medallion of Hecate and sacred attribute, antique gold on grey, centered",
+      "ability_id": "ol_crossroads_of_night",
+      "ability_threshold": 150,
+      "synergy": {
+        "stat": "attack",
+        "power": 0.025,
+        "min_members": 2
+      }
+    },
+    {
+      "id": "persephone",
+      "name": "Persephone",
+      "description": "The queen whose return brings life to the world above.",
+      "bonuses": {
+        "hp": 0.035,
+        "status_resistance": 0.022
+      },
+      "icon_prompt": "Classical sculptural portrait medallion of Persephone and sacred attribute, antique gold on grey, centered",
+      "ability_id": "ol_spring_from_styx",
+      "ability_threshold": 150,
+      "synergy": {
+        "stat": "defense",
+        "power": 0.025,
+        "min_members": 2
+      }
+    }
+  ]
+}

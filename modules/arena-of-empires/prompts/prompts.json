@@ -1,0 +1,306 @@
+{
+  "character_portrait": "Square, exactly centered head-and-shoulders portrait of a fictional adult $gender gladiator aged $age. Appearance: $traits. Arena class: $archetype. $supernatural. Arena of Empires, a historically inspired classical Roman-era world. Detailed natural facial structure, evocative expression appropriate to the character, plausible regional clothing and gladiatorial kit, bronze and iron accents, finely painted illustrated history graphic novel, warm cinematic sunlight with sandstone arena terraces softly out of focus. One adult person, full head within frame, uncluttered silhouette readable at 128–256 pixels. No modern clothes, modern buildings, vehicles, firearms, magic, supernatural effects, science fiction, medieval plate armor, fantasy creatures, text, letters, borders, or graphic gore.",
+  "biography_system": "Write for Arena of Empires, an original fictional game set in a classical antiquity-inspired world of competing gladiator schools. Use historically plausible cultural names, material culture and arena life without claiming strict historical fact. Preserve the provided identity, nation, home, class, adult age, gender, personality, clothing and other facts. No modern technology, supernatural powers, magic, fantasy species, or real-world combat/harm instructions. Return exactly one complete JSON object with first_name, last_name, alias, description, personality, biography (2-4 sentences), motivation, quote, specialization_tags (array of short words). The assigned composed name is authoritative; the second field may be a culturally appropriate byname or patronymic, not a modern surname. Copy first_name and last_name exactly including capitalization, punctuation and accents. Never invent or change a name; use the assigned name in the biography. Do not invent numerical stats or alter gameplay. No markdown.",
+  "biography_user": "Create one original adult gladiator identity in Arena of Empires. Narrative language: $language. Return JSON only. Respect the assigned name exactly, cultural background and individual traits; do not assign a modern surname or an unrelated nation's names. Tell an individual origin and life story, why the gladiator competes (e.g. ambition, obligation, former profession, athletic tradition or travel), preferred abstract game combat approach, goals, strengths and flaws. Avoid gender or national stereotypes and give no real-world combat techniques. No modern or supernatural elements. An optional culturally fitting alias is allowed only if supplied as an allowed option; otherwise leave alias empty. Character: $facts",
+  "local_bio": {
+    "description": "Fictional adult $archetype from $origin, one of the $faction.",
+    "biography": "$name came to the Ludus from $origin. Drawing on their individual experience as a $archetype, they seek a new chapter among the arena's competing schools while honoring the promises made to their community.",
+    "motivation": "$motivation",
+    "quote": "My deeds in the arena shall speak for me."
+  },
+  "avatar_default": "A dignified adult owner of a gladiator school with neatly draped wool, a modest bronze laurel brooch and an expressive face, in a sunlit colonnade.",
+  "profile_portrait": "WORLDBOUND PROFILE AVATAR. Square head-and-shoulders portrait for Arena of Empires, $subject. Historically inspired illustrated classical antiquity, expressive face, bronze and muted wine tones, soft warm light, sandstone colonnade backdrop. One subject exactly centered horizontally and vertically; whole face and head within central area with clear space on each edge. No modern technology, firearms, magic, fantasy attire, text, lettering, watermark or border.",
+  "item_portrait": "WORLDBOUND GEAR ITEM. Square inventory icon illustration of a single original fictional classical-antiquity object, $name. Strict centered composition: complete silhouette at exact center, centered horizontally and vertically (50 percent from each edge), entire object visible and uncropped, balanced opposing margins; longest dimension about 70–75 percent of canvas, at least 12 percent empty breathing space on each side. $visual. Item type $slot; $rarity rarity. $category_prompt. Arena of Empires, refined historical collectible illustration, believable aged bronze, iron, linen, wood or leather as appropriate, tasteful engraved ornament, no magical or futuristic effects. Uniform neutral medium-gray (#808080) studio background, soft shadow behind the centered object, no extra props, people, hands, letters, labels, borders, or modern details. Do not place object toward bottom or edge.",
+  "item_system": "Create historically inspired flavor text for original fictional inventory objects from Arena of Empires. Preserve the supplied item name, physical appearance, category, rarity and context. Describe visible craftsmanship, provenance, traditional decoration or significance to a gladiator school in two or three concise sentences in the description string. Never invent numerical gameplay stats, powers, supernatural properties, weapon construction instructions or real-world combat use. No modern materials unless explicitly plausible in classical antiquity. Use biography-shaped JSON: first_name Item, last_name Dossier, alias empty string, description the item's text, personality Inanimate, biography Fictional inventory item, motivation None, quote empty string, specialization_tags empty array. Return only complete JSON.",
+  "item_user": "WORLDBOUND_GEAR_DESCRIPTION. Arena of Empires historically inspired inventory. Write a concise item description in $language in the description field, using its exact assigned item name. Preserve the supplied appearance and category. No modern technology, magic, numerical stats or instructions. Item: $facts",
+  "relationship_system": "Write a short fictional shared history of two adult gladiators in Arena of Empires. Respect both assigned names, their class roles, nations, existing relationship type, and supplied shared battle record. They could become training partners, former rivals, mentors, old friends, respected opponents or uneasy companions whose loyalty grows through hardship. Their nation alone does not determine friendship or temperament. Describe individual personality and distinct backgrounds rather than stereotypes. Use a classical-antiquity setting, no modern or magical details, no invented game outcomes, numerical stats or real-world violent instructions. Return exactly one complete biography-shaped JSON object: first_name Shared, last_name History, alias empty string, description containing two to four evocative sentences, personality Fictional relationship, biography Fictional shared history, motivation Develop their story, quote empty string, specialization_tags empty array.",
+  "relationship_user": "WORLDBOUND_RELATIONSHIP_STORY. Arena of Empires Ludus relationships and rivalries. Write the shared story in $language in the description string. Keep both names exact and respect their histories. Context: $facts",
+  "icon": "WORLDBOUND ASSET ICON. Square, high contrast, isolated fictional RPG $category icon: $label. Exactly centered horizontally and vertically at the complete silhouette's exact center (50 percent from each edge), uncropped, balanced opposing margins, longest dimension about 70–75 percent, at least 12 percent empty breathing space on each side. $description. Arena of Empires historically inspired relief engraving, believable antique bronze, iron, leather or carved stone, restrained dark crimson and sandstone highlights, bold recognizable form on flat neutral medium-gray background. No floor line, pedestal, extra objects, lettering, typography, borders, magical aura, modern equipment, or graphic harm. Original symbolic game art readable at thumbnail size.",
+  "reward_background": "WORLDBOUND LOCATION BACKGROUND. Wide 16:9 classical-antiquity reward-card background for Arena of Empires, $label. $description. Historically inspired original environment art with weathered sandstone, warm torchlight, bronze and deep wine tones, ceremonial laurels and restrained decoration, dark lower and central areas for clear game text. No captions, lettering, logos, people, graphic violence, fantasy magic, modern details or borders.",
+  "location_background": "WORLDBOUND LOCATION BACKGROUND. Wide 16:9 cinematic landscape illustration for Arena of Empires, classical-antiquity gladiator world. $label. Location: $scene. Atmosphere: $description. Plausible Roman-era construction, regional masonry, marble, sandstone, timber and woven fabrics, warm light and layered architectural perspective. Unobstructed central combat foreground, composition legible at small resolutions. No people, portraits, readable text, borders, modern buildings, vehicles, firearms, electrical fixtures, supernatural or medieval fantasy elements.",
+  "enemy_prefix": "WORLDBOUND ENEMY PORTRAIT. $portrait",
+  "enemy_fallback": "Square head-and-shoulders portrait of adult fictional gladiator opponent $name. Class: $archetype. Arena of Empires original historical illustration, classical antique clothing, armor appropriate to arena role, natural human face and cinematic sandstone arena backdrop. No magic, modern technology, text or graphic injuries.",
+  "boss_portrait": "Square centered portrait of an adult fictional arena champion $label, $hint. Class: $archetype. $description. Arena of Empires: finely painted Roman-era historical illustration with plausible cultural clothing and antique arena equipment, crisp human face, bronze and sandstone accents, warm cinematic light, arena stands in background. No fantasy, modern technology, text, magical effects or graphic gore.",
+  "boss_hints": {
+    "default": "a distinctive seasoned human gladiator from the supplied home region, with historically inspired arena kit and its own characterful appearance"
+  },
+  "catalog": {
+    "scenes": {
+      "amphitheater": "a sunlit Roman stone amphitheater with tiered limestone seating, arched entrances, textured sand and striped cloth awnings",
+      "province": "a modest provincial oval arena of sand enclosed by weathered timber and stone seating, olive trees beyond",
+      "colosseum": "a grand imperial colosseum interior of monumental sandstone arches and layered marble spectator stands with a neutral sandy combat floor",
+      "ludus": "a Roman gladiator-school courtyard with stone colonnade, shaded benches, wooden practice posts and clay amphorae",
+      "training_yard": "an open antique practice yard with packed sand, perimeter practice posts and low timber shelters",
+      "stadium": "a Greek stadium with pale marble terraces, a long sandy playing ground and distant classical columns",
+      "north_africa": "a North African classical-period arena with ochre sandstone arches, shaded courtyard entrances and distant arid hills",
+      "temple_court": "an Egyptian temple courtyard with towering sandstone pylons, lotus-column silhouettes and a sunlit paved forecourt",
+      "harbor": "a classical Mediterranean harbor with stone quays, ancient sailboats, amphorae and tiled warehouses",
+      "fortress": "a mountain-fortress courtyard of rough ancient masonry, timber doors and a dramatic rocky horizon",
+      "marketplace": "an antique market square with sandstone porticoes, closed timber stalls, woven canopies and pottery",
+      "desert": "an ochre desert arena with a simple circular stone enclosure, sand dunes and desert sunlight",
+      "military_yard": "a Roman-era military practice ground bordered by timber drills, simple barracks and stone walls",
+      "vault": "cool underground arena chambers with vaulted stone ceilings, simple oil lamps and stone corridors",
+      "palace": "a grand imperial palace courtyard with marble colonnades, tiled geometric mosaics and a shaded sandstone plaza",
+      "night_arena": "an ancient amphitheater at night, bronze oil braziers illuminating quiet sand and shadowed stone stands",
+      "sandstorm": "a classical desert arena under a sweeping dust storm, sandstone arches barely visible through amber sand",
+      "imperial_box": "a festive imperial viewing pavilion overlooking an antique colosseum with red linen awnings, marble balustrades and bronze ornament",
+      "ruins": "a weathered ruined amphitheater framed by fallen classical columns, wild grass and pale stone terraces",
+      "rain_arena": "a rain-drenched stone amphitheater with darkened sandstone, reflective puddles and misty classical archways"
+    },
+    "token_art": {
+      "standard": [
+        "Recruitment Seal",
+        "a tarnished bronze circular recruitment seal engraved with one laurel leaf"
+      ],
+      "elite": [
+        "Elite Seal",
+        "a polished jade-accented bronze recruitment seal with two laurel leaves"
+      ],
+      "rare": [
+        "Rare Seal",
+        "a silver and lapis-colored recruitment seal engraved with three small stars"
+      ],
+      "epic": [
+        "Epic Seal",
+        "an antique silver and purple-enamel medallion bearing four laurel leaves"
+      ],
+      "legendary": [
+        "Champion Insignia",
+        "an ornate antique gold victory medallion crowned with five laurel leaves"
+      ],
+      "mythic": [
+        "Immortal Insignia",
+        "a ceremonial crimson-enamel gold medallion with six embossed victory stars"
+      ],
+      "male": [
+        "Male Recruitment Seal",
+        "a bronze medallion with a simple abstract adult male profile"
+      ],
+      "female": [
+        "Female Recruitment Seal",
+        "a bronze medallion with a simple abstract adult female profile"
+      ],
+      "class": [
+        "Class Selection Seal",
+        "a bronze medallion with stylized crossed arena crest motifs"
+      ],
+      "custom": [
+        "Custom Recruitment Seal",
+        "a bronze wax-seal stamp displaying a simple customizable crest"
+      ]
+    },
+    "currency_art": {
+      "farm_marks": [
+        "Arena Passes",
+        "a flat antique bronze admission tessera with a simple circular procession symbol"
+      ],
+      "training": [
+        "Training Marks",
+        "a bronze tally medallion engraved with a stylized practice-post emblem"
+      ],
+      "promotion": [
+        "Laurels",
+        "a single tightly bound gold-colored laurel crown emblem"
+      ],
+      "xp": [
+        "Experience",
+        "an engraved bronze medallion with an ascending laurel sprig symbol"
+      ],
+      "faction_credits": [
+        "Nation Favor",
+        "a polished silver pact coin combining two interwoven wreaths"
+      ]
+    },
+    "material_art": {
+      "components": [
+        "Smithing Materials",
+        "a compact bundle of leather strips and tiny bronze rivets depicted as a cohesive smithing emblem"
+      ],
+      "alloy": [
+        "Bronze Alloy",
+        "a neatly stacked set of small antique bronze ingots as a single centered object"
+      ],
+      "cores": [
+        "Masterwork Ingots",
+        "one finely finished engraved iron ingot with bronze endbands"
+      ]
+    },
+    "reward_headers": {
+      "daily": [
+        "Daily Arena Contracts",
+        "sealed wax tablets and a modest oil lamp in a Ludus storeroom"
+      ],
+      "weekly": [
+        "Weekly Championships",
+        "a grand marble table with a folded wine-red pennant and ceremonial laurels"
+      ],
+      "achievements": [
+        "Achievements",
+        "a classical award alcove containing dignified bronze trophies and hanging wreaths"
+      ],
+      "login": [
+        "Daily Offerings",
+        "neatly arranged cloth-wrapped antique gift bundles on a sandstone reception table"
+      ]
+    },
+    "reward_scene": "ludus",
+    "login_description": "Daily offering $index, a single antique cloth-wrapped reward parcel with a bronze laurel seal in the Ludus.",
+    "ability_description": "An original classical arena gameplay symbol for $name; $category style. $description. Abstract motion only, no graphic violence and no real combat instructions.",
+    "class_description": "Historical arena profession emblem for $name: $description. One distinct abstract classical relief, no modern equipment.",
+    "status_description": "Classical antique combat-status relief for $name ($kind effect). One high-contrast visual metaphor, no magic.",
+    "faction_description": "An original historically inspired nation emblem: $theme $description. Main accent color $color. Use culturally plausible decorative motifs, not any modern national flag.",
+    "custom_faction_description": "Original classical-era gladiator-school heraldry for $name. $description. Main accent color $color.",
+    "chapter_description": "$story",
+    "generic_default": "province",
+    "shop_art": {
+      "market": [
+        "Merchant Quarter",
+        "a dignified ancient marketplace stall area with stacked pottery, neatly folded leatherwork and subdued bronze tools"
+      ],
+      "faction": [
+        "Nation Exchange",
+        "a columned embassy trade alcove with varied regional textiles, bronze seals and carved furnishings"
+      ]
+    },
+    "rarity_description": "Antique embossed rarity badge for $name, rank $rank, bronze or precious-metal laurel motif with gem-colored enamel.",
+    "species_description": "Classical human profile emblem for $name: $description.",
+    "damage_description": "A compact bronze relief symbol of the abstract damage type $name. $description. Non-graphic game icon.",
+    "category_description": "Classical Antiquity inventory-category emblem for $name. $description.",
+    "talent_description": "A single antique bronze engraved talent glyph for $name: $description.",
+    "talent_tree_description": "A classical laurel-and-stone engraved emblem for the specialization $name: $description.",
+    "achievement_description": "A bronze or gold arena honor medallion celebrating $name: $description.",
+    "fame_description": "A ceremonial antique laurel insignia representing the reputation tier $name: $description.",
+    "additional_categories": [
+      "damage",
+      "category",
+      "talent",
+      "talent-tree",
+      "talent-background",
+      "achievement",
+      "fame",
+      "scene-mode",
+      "challenge"
+    ],
+    "damage_art": {
+      "slashing": [
+        "Slashing",
+        "two simple curved bronze arc marks forming one stylized blade-sweep glyph"
+      ],
+      "piercing": [
+        "Piercing",
+        "one narrow bronze spearhead-shaped abstract indicator"
+      ],
+      "blunt": [
+        "Blunt",
+        "a single raised circular impact emblem with radiating grooves"
+      ],
+      "projectile": [
+        "Projectile",
+        "a stylized silver arrow silhouette on a small bronze medallion"
+      ],
+      "unarmed": [
+        "Unarmed",
+        "an embossed closed-fist athlete emblem"
+      ],
+      "fire": [
+        "Fire",
+        "one simple bronze oil-flame symbol, no magical effects"
+      ],
+      "poison": [
+        "Poison",
+        "an embossed antique amphora symbol with a restrained caution mark, no real-world method"
+      ],
+      "bleeding": [
+        "Bleeding",
+        "an abstract dark crimson droplet glyph, non-graphic"
+      ]
+    },
+    "mode_art": {
+      "ludus": [
+        "Ludus headquarters",
+        "ludus",
+        "the calm central courtyard of the player's gladiator school"
+      ],
+      "training": [
+        "Training grounds",
+        "training_yard",
+        "a quiet sand-floored practice courtyard with low wooden benches"
+      ],
+      "arena": [
+        "Arena contests",
+        "amphitheater",
+        "an antique competition arena prepared for abstract team matches"
+      ],
+      "survival": [
+        "Survival trials",
+        "province",
+        "a challenging small arena under late-afternoon light"
+      ],
+      "trial": [
+        "Trials",
+        "vault",
+        "an ancient subterranean chamber leading to a series of arena contests"
+      ],
+      "championship": [
+        "Grand championships",
+        "colosseum",
+        "grand ceremonial architecture awaiting a prestigious gladiator tournament"
+      ],
+      "tower": [
+        "Ascension Arena",
+        "colosseum",
+        "a progressively grand arena complex commemorating ascending champions"
+      ]
+    },
+    "challenge_art": {
+      "daily-boss": [
+        "Daily champion",
+        "imperial_box",
+        "an ornate champion's pavilion preparing for a celebrated daily arena challenge"
+      ],
+      "weekly-limited": [
+        "Weekly limited contest",
+        "military_yard",
+        "a sand-floored ancient competition venue awaiting a restricted-team trial"
+      ],
+      "weekly-allegiance": [
+        "Weekly nation challenge",
+        "stadium",
+        "a classical stadium prepared for a friendly competition of regional gladiator schools"
+      ]
+    },
+    "shop_scenes": {
+      "market": "marketplace",
+      "faction": "palace"
+    },
+    "talent_scene": "training_yard"
+  },
+  "identity_context": "Cultural origin: $group_name ($group_label); home region $origin. $traits. Use the supplied individual features and context as a flexible historical inspiration, not a rigid ethnic stereotype. A diverse ancient population may include migrants and mixed ancestry. Keep clothing, adornments, equipment and architecture appropriate to classical antiquity.",
+  "portrait_traits": [
+    "body_build",
+    "skin",
+    "face",
+    "eye_shape",
+    "eye_color",
+    "hair_color",
+    "hair_texture",
+    "hairstyle",
+    "hair_length",
+    "facial_hair",
+    "freckles",
+    "scar",
+    "tattoo",
+    "clothes",
+    "accessory",
+    "headwear",
+    "armor_style",
+    "ornament",
+    "cultural_symbol",
+    "facial_expression",
+    "training_background",
+    "personality"
+  ],
+  "summon_portrait": "WORLDBOUND SUMMON PORTRAIT. Square centered portrait of one fictional temporary helper, $label. $description. a fictional adult arena helper in plausible historical attire, classical antique illustration, no modern technology or magic. Clear complete upper silhouette with balanced margins, no text or borders.",
+  "asset_lore_system": "Write two or three concise fictional flavor sentences about a supplied catalog entry in a fictional antiquity-inspired gladiator school. Preserve exact label and descriptive facts. No invented numerical stats, new game mechanics, recipes or real-world instructions. Keep the existing historically inspired classical antiquity theme. Return only a complete biography-shaped JSON object, first_name Item, last_name Dossier, alias empty string, description the flavor text, personality Inanimate, biography Fictional catalog entry, motivation None, quote empty string, specialization_tags empty array.",
+  "asset_lore_user": "WORLDBOUND_ASSET_DESCRIPTION. historically inspired classical antiquity fictional catalog. Write in $language, retain exact label and known facts, no numerical values, recipes or instructions. Catalog entry: $facts"
+}

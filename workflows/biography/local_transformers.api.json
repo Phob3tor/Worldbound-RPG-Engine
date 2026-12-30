@@ -1,0 +1,37 @@
+{
+  "1": {
+    "class_type": "UDLocalLLMAdvanced",
+    "inputs": {
+      "model": "qwen2.5-3b-instruct-q4_k_m.gguf",
+      "system_prompt": "Return a single JSON object with the requested fields. Fictional adult RPG character, no real-world instructions.",
+      "user_prompt": "Write an identity for a fictional adult strategist.",
+      "temperature": 0.3,
+      "max_tokens": 1024,
+      "context_size": 4096,
+      "gpu_layers": -1,
+      "keep_gpu_loaded": false,
+      "seed": 12345,
+      "top_p": 0.9,
+      "top_k": 40,
+      "min_p": 0.0,
+      "repeat_penalty": 1.05,
+      "cpu_threads": 0,
+      "kv_cache": "default",
+      "stop_sequences": "[]",
+      "cache_model": true
+    }
+  },
+  "2": {
+    "class_type": "UDTextDiagnosticOutput",
+    "inputs": {
+      "text": [
+        "1",
+        0
+      ],
+      "metrics": [
+        "1",
+        1
+      ]
+    }
+  }
+}
