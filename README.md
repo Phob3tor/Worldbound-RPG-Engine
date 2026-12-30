@@ -12,6 +12,8 @@ A self-hosted, modular collectible RPG engine featuring tactical turn-based comb
 
 </div>
 
+![Worldbound – World Selection](docs/world-selection.png)
+
 ---
 
 ## Overview
