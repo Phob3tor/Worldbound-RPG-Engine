@@ -1,5 +1,7 @@
 # 1.21.0 – Fluid Experience (2027-01-01)
 
+- Packaging correction: release archives now explicitly store 0644 source/asset permissions and 0755 shell scripts; Docker also normalizes bundled source access before dropping root privileges. No gameplay or database changes.
+
 - Performance: paginated equipment and loot gallery queries, compact character picker, bounded list media requests, owner-scoped thumbnail validation, conditional requests, two measured SQLite indexes, bounded statistics and in-flight API deduplication.
 - Equipment: optional strategy-based recommendations with actual before/after comparison, guarded atomic application, locked/favorite protection, selectable suggestions and batch previews.
 - Quality of life: saved filters, editable team presets, live synergies, consolidated rewards, personal statistics, global search, grouped navigation, profile preferences, configurable dashboard and combat presentation.

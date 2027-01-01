@@ -11,3 +11,15 @@
 Die DB-Migration fügt Indizes hinzu. Bilder und vorhandene Custom-Game-Regeln werden weder überschrieben noch automatisch neu generiert. Kein neues KI-Modell und kein neuer ComfyUI-Custom-Node notwendig. Technische Diagnose steht in den Settings sowie in Global Image Management zur Verfügung. Opt-in-Empfehlungen und Vorschauen ändern Ausrüstung erst nach Bestätigung. Bereinigung ist auf nachweislich alte temporäre Dateien beschränkt; bestehende Bilder und bewusst hochgeladene Dateien werden nicht automatisch gelöscht.
 
 Rollback: Vorherige Engine **gemeinsam mit der vor dem Update erstellten Datensicherung** wiederherstellen (siehe [Migration](MIGRATION.de.md)).
+
+## ZIP-Dateirechte (Linux)
+
+Falls bereits das ursprünglich veröffentlichte ZIP entpackt wurde, repariere bei einem Startfehler die Leserechte der Quellen im Projektordner:
+
+```bash
+chmod -R a+rX backend migrations scripts modules workflows
+chmod a+r alembic.ini
+docker compose up -d --build --force-recreate
+```
+
+Das korrigierte Archiv besitzt lesbare Dateirechte. Bestehende Datenvolumes bleiben unangetastet.

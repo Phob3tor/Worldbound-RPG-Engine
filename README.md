@@ -443,6 +443,8 @@ Copy-Item .env.example .env
 docker compose up -d --build
 ```
 
+> **Linux archive permission repair:** If you extracted the original 1.21.0 ZIP and the container starts but the browser reports `ERR_CONNECTION_REFUSED`, the ZIP may have assigned owner-only permissions to source files. From the project root, run `chmod -R a+rX backend migrations scripts modules workflows`, then `chmod a+r alembic.ini` and `docker compose up -d --build --force-recreate`. The corrected archives use ordinary readable source file permissions. No volume removal is necessary.
+
 Open the application at:
 
 **[http://localhost:61984](http://localhost:61984)**

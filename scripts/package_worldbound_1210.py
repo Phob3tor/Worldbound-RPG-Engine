@@ -5,7 +5,7 @@ The update overlay contains changed and added files only; any missing baseline
 file aborts, because overlay archives cannot safely delete installed files.
 """
 from pathlib import Path
-import subprocess, zipfile, hashlib, sys
+import subprocess, zipfile, hashlib, sys, stat
 
 ROOT=Path(__file__).resolve().parents[1]
 OUT=Path(sys.argv[2]).resolve() if len(sys.argv)>2 else ROOT.parent
@@ -18,9 +18,16 @@ def safe(rel):
     return (not p.is_absolute() and ".." not in p.parts and not set(p.parts)&BAD_DIRS
             and p.suffix.lower() not in BAD_SUFFIX and (ROOT/p).is_file()
             and not (ROOT/p).is_symlink())
+def archive_member(name):
+    info=zipfile.ZipInfo(name)
+    info.create_system=3
+    info.external_attr=(stat.S_IFREG | (0o755 if name.endswith(".sh") else 0o644)) << 16
+    info.compress_type=zipfile.ZIP_DEFLATED
+    return info
 def report(target):
     with zipfile.ZipFile(target) as f:
         assert f.testzip() is None
+        assert all(stat.S_IMODE(i.external_attr >> 16) == (0o755 if i.filename.endswith(".sh") else 0o644) for i in f.infolist())
         assert all(not set(Path(n).parts)&BAD_DIRS for n in f.namelist())
         assert len(f.namelist())==len(set(f.namelist()))
     print(target.name,target.stat().st_size,hashlib.sha256(target.read_bytes()).hexdigest())
@@ -30,8 +37,8 @@ def write(name,paths,prefix="",extras=None,strip=""):
         for path in sorted(set(paths)):
             if not safe(path):raise RuntimeError("Unexpected archive member: "+path)
             if strip and not path.startswith(strip):raise RuntimeError("Wrong path prefix: "+path)
-            z.writestr(prefix+path[len(strip):], source[path])
-        for key,value in (extras or {}).items():z.writestr(key,value)
+            z.writestr(archive_member(prefix+path[len(strip):]), source[path], compresslevel=9)
+        for key,value in (extras or {}).items():z.writestr(archive_member(key),value,compresslevel=9)
     report(target)
 all_files=sorted(set(subprocess.check_output(["git","ls-files","--cached","--others","--exclude-standard"],cwd=ROOT).decode().splitlines()))
 all_files=[p for p in all_files if safe(p)]

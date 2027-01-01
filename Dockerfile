@@ -16,6 +16,8 @@ COPY scripts ./scripts
 COPY alembic.ini .
 COPY migrations ./migrations
 COPY --from=build /build/dist ./static
+# The app drops root privileges in its entrypoint. Normalize bundled source permissions.
+RUN chmod -R a+rX /app/backend /app/migrations /app/scripts /app/modules /app/workflows /app/static && chmod a+r /app/alembic.ini
 ENTRYPOINT ["python", "/app/scripts/container_entrypoint.py"]
 EXPOSE 8000
 CMD ["uvicorn", "ud.main:app", "--host", "0.0.0.0", "--port", "8000"]
