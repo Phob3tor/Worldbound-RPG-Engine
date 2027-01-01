@@ -1,34 +1,342 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Worldbound RPG 1.0 species and faction compatibility",
+  "title": "Worldbound species, morphology, taxonomy and faction compatibility (1.8)",
   "type": "object",
   "additionalProperties": {
     "type": "object",
-    "required": ["species", "allowed_classes", "subtypes"],
+    "required": [
+      "species",
+      "allowed_classes",
+      "subtypes"
+    ],
     "properties": {
-      "species": {"type": "string", "minLength": 1},
-      "name_pool": {"type": "string", "minLength": 1},
-      "name": {"type": "string"},
-      "actual_age_max": {"type": "integer", "minimum": 18, "maximum": 10000},
-      "allowed_classes": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type":"string"}},
-      "subtypes": {"type": "array", "minItems": 1, "items": {
-        "type": "object", "required": ["id", "name", "weight", "forms"],
-        "properties": {
-          "id": {"type": "string", "pattern":"^[a-z][a-z0-9_-]{1,79}$"},
-          "name": {"type": "string"}, "weight": {"type":"number", "minimum":0, "maximum":1000},
-          "forms": {"$ref":"#/$defs/weighted"}, "traits": {"type":"string"},
-          "appearance": {"$ref":"#/$defs/appearance"}, "resistances": {"$ref":"#/$defs/resistances"}
+      "species": {
+        "type": "string",
+        "minLength": 1
+      },
+      "name_pool": {
+        "type": "string",
+        "minLength": 1
+      },
+      "name": {
+        "type": "string"
+      },
+      "actual_age_max": {
+        "type": "integer",
+        "minimum": 18,
+        "maximum": 10000
+      },
+      "allowed_classes": {
+        "type": "array",
+        "minItems": 1,
+        "uniqueItems": true,
+        "items": {
+          "type": "string"
         }
-      }},
-      "appearance": {"$ref":"#/$defs/appearance"},
-      "resistances": {"$ref":"#/$defs/resistances"},
-      "status_resistances": {"type":"object", "additionalProperties":{"type":"number","minimum":-0.35,"maximum":0.65}},
-      "form_overrides": {"type":"object", "additionalProperties":{"$ref":"#/$defs/appearance"}}
+      },
+      "subtypes": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "object",
+          "required": [
+            "id",
+            "name",
+            "weight",
+            "forms"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_-]{1,79}$"
+            },
+            "name": {
+              "type": "string"
+            },
+            "weight": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1000
+            },
+            "forms": {
+              "$ref": "#/$defs/weighted"
+            },
+            "traits": {
+              "type": "string"
+            },
+            "appearance": {
+              "$ref": "#/$defs/appearance"
+            },
+            "resistances": {
+              "$ref": "#/$defs/resistances"
+            },
+            "visual": {
+              "$ref": "#/$defs/visual"
+            },
+            "form_visuals": {
+              "$ref": "#/$defs/form_visuals"
+            },
+            "gender_weights": {
+              "$ref": "#/$defs/gender_weights"
+            },
+            "portrait_pool_forms": {
+              "type": "boolean"
+            },
+            "nonbiological": {
+              "type": "boolean"
+            },
+            "biological": {
+              "type": "boolean"
+            },
+            "taxon_id": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_-]{1,99}$"
+            },
+            "anatomy_id": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_-]{1,99}$"
+            },
+            "size_id": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_-]{1,99}$"
+            },
+            "movement_ids": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 300,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_-]{1,99}$"
+              }
+            },
+            "habitat_ids": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 300,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_-]{1,99}$"
+              }
+            },
+            "natural_slots": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 300,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_-]{1,99}$"
+              }
+            },
+            "allowed_classes": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 300,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_-]{1,99}$"
+              }
+            },
+            "taxon_name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            },
+            "scientific_name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            },
+            "variant_kind": {
+              "enum": [
+                "species",
+                "subspecies",
+                "breed",
+                "form"
+              ]
+            },
+            "lifespan_years": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 2,
+              "items": {
+                "type": "number",
+                "minimum": 0.1,
+                "maximum": 250
+              }
+            },
+            "envelope_type": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            },
+            "energy_economy": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            }
+          }
+        }
+      },
+      "appearance": {
+        "$ref": "#/$defs/appearance"
+      },
+      "resistances": {
+        "$ref": "#/$defs/resistances"
+      },
+      "status_resistances": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "number",
+          "minimum": -0.35,
+          "maximum": 0.65
+        }
+      },
+      "form_overrides": {
+        "type": "object",
+        "additionalProperties": {
+          "$ref": "#/$defs/appearance"
+        }
+      },
+      "visual": {
+        "$ref": "#/$defs/visual"
+      },
+      "form_visuals": {
+        "$ref": "#/$defs/form_visuals"
+      },
+      "gender_weights": {
+        "$ref": "#/$defs/gender_weights"
+      },
+      "portrait_pool_forms": {
+        "type": "boolean"
+      },
+      "nonbiological": {
+        "type": "boolean"
+      },
+      "biological": {
+        "type": "boolean"
+      }
     }
   },
   "$defs": {
-    "weighted": {"type":"array","minItems":1,"items":{"type":"object","required":["value","weight"],"properties":{"value":{"type":"string","minLength":1},"weight":{"type":"number","minimum":0,"maximum":1000}}}},
-    "appearance": {"type":"object","additionalProperties":{"$ref":"#/$defs/weighted"}},
-    "resistances": {"type":"object","additionalProperties":{"type":"number","minimum":-0.35,"maximum":0.35}}
+    "weighted": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "value",
+          "weight"
+        ],
+        "properties": {
+          "value": {
+            "type": "string",
+            "minLength": 1
+          },
+          "weight": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1000
+          }
+        }
+      }
+    },
+    "appearance": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/weighted"
+      }
+    },
+    "resistances": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "number",
+        "minimum": -0.35,
+        "maximum": 0.35
+      }
+    },
+    "visual": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "anatomy": {
+          "type": "string",
+          "maxLength": 3000
+        },
+        "details": {
+          "type": "string",
+          "maxLength": 3000
+        },
+        "composition": {
+          "type": "string",
+          "maxLength": 3000
+        },
+        "clothing": {
+          "type": "string",
+          "maxLength": 3000
+        },
+        "accessories": {
+          "type": "string",
+          "maxLength": 3000
+        },
+        "environment": {
+          "type": "string",
+          "maxLength": 3000
+        },
+        "lighting": {
+          "type": "string",
+          "maxLength": 3000
+        },
+        "age_group": {
+          "type": "string",
+          "maxLength": 3000
+        },
+        "omit_traits": {
+          "type": "array",
+          "maxItems": 100,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]{1,79}$"
+          }
+        },
+        "nonhumanoid": {
+          "type": "boolean"
+        },
+        "genderless": {
+          "type": "boolean"
+        }
+      }
+    },
+    "form_visuals": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/visual"
+      }
+    },
+    "gender_weights": {
+      "type": "object",
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "female": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1000
+        },
+        "male": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1000
+        },
+        "nonbinary": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1000
+        }
+      }
+    }
   }
 }

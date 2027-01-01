@@ -1,0 +1,652 @@
+{
+  "enabled": true,
+  "stages": [
+    {
+      "id": "latent",
+      "name": "Latent Potential",
+      "name_de": "Latentes Potenzial",
+      "description": "Individual potential at recruitment.",
+      "description_de": "Individuelles Potenzial bei Rekrutierung.",
+      "rank": 1,
+      "level": 1
+    },
+    {
+      "id": "awakening",
+      "name": "Adaptation",
+      "name_de": "Anpassung",
+      "description": "Voluntarily choose an adaptation using normal talent points.",
+      "description_de": "Wähle freiwillig eine Anpassung mit normalen Talentpunkten.",
+      "rank": 2,
+      "level": 30
+    },
+    {
+      "id": "mastery",
+      "name": "Refinement",
+      "name_de": "Verfeinerung",
+      "description": "Refine a chosen skill.",
+      "description_de": "Verfeinere eine gewählte Fähigkeit.",
+      "rank": 3,
+      "level": 40
+    },
+    {
+      "id": "ascension",
+      "name": "Resilience",
+      "name_de": "Widerstandskraft",
+      "description": "Develop a bounded resistance.",
+      "description_de": "Entwickle eine begrenzte Resistenz.",
+      "rank": 4,
+      "level": 65
+    },
+    {
+      "id": "transcendence",
+      "name": "Veteran Mastery",
+      "name_de": "Veteranenmeisterschaft",
+      "description": "Master the chosen discipline.",
+      "description_de": "Meistere die gewählte Disziplin.",
+      "rank": 6,
+      "level": 110
+    }
+  ],
+  "paths": [
+    {
+      "id": "survivor_adaptation_0",
+      "class_id": "survivor",
+      "tree_id": "aw_survivor",
+      "name": "Lasting Shelter",
+      "name_de": "Dauerhafte Zuflucht",
+      "description": "Develop lasting shelter through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Dauerhafte Zuflucht über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_survivor_adaptation_0_awakening",
+        "mastery": "aw_survivor_adaptation_0_mastery",
+        "ascension": "aw_survivor_adaptation_0_ascension",
+        "transcendence": "aw_survivor_adaptation_0_transcendence"
+      }
+    },
+    {
+      "id": "survivor_adaptation_1",
+      "class_id": "survivor",
+      "tree_id": "aw_survivor",
+      "name": "Reclaimed Resolve",
+      "name_de": "Wiedergewonnener Wille",
+      "description": "Develop reclaimed resolve through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Wiedergewonnener Wille über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_survivor_adaptation_1_awakening",
+        "mastery": "aw_survivor_adaptation_1_mastery",
+        "ascension": "aw_survivor_adaptation_1_ascension",
+        "transcendence": "aw_survivor_adaptation_1_transcendence"
+      }
+    },
+    {
+      "id": "scavenger_adaptation_0",
+      "class_id": "scavenger",
+      "tree_id": "aw_scavenger",
+      "name": "Salvage Sense",
+      "name_de": "Bergungsgespür",
+      "description": "Develop salvage sense through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Bergungsgespür über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_scavenger_adaptation_0_awakening",
+        "mastery": "aw_scavenger_adaptation_0_mastery",
+        "ascension": "aw_scavenger_adaptation_0_ascension",
+        "transcendence": "aw_scavenger_adaptation_0_transcendence"
+      }
+    },
+    {
+      "id": "scavenger_adaptation_1",
+      "class_id": "scavenger",
+      "tree_id": "aw_scavenger",
+      "name": "Supply Steward",
+      "name_de": "Vorratsverwalter",
+      "description": "Develop supply steward through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Vorratsverwalter über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_scavenger_adaptation_1_awakening",
+        "mastery": "aw_scavenger_adaptation_1_mastery",
+        "ascension": "aw_scavenger_adaptation_1_ascension",
+        "transcendence": "aw_scavenger_adaptation_1_transcendence"
+      }
+    },
+    {
+      "id": "marauder_adaptation_0",
+      "class_id": "marauder",
+      "tree_id": "aw_marauder",
+      "name": "Ash Frenzy",
+      "name_de": "Ascheraserei",
+      "description": "Develop ash frenzy through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Ascheraserei über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_marauder_adaptation_0_awakening",
+        "mastery": "aw_marauder_adaptation_0_mastery",
+        "ascension": "aw_marauder_adaptation_0_ascension",
+        "transcendence": "aw_marauder_adaptation_0_transcendence"
+      }
+    },
+    {
+      "id": "marauder_adaptation_1",
+      "class_id": "marauder",
+      "tree_id": "aw_marauder",
+      "name": "Scarred Survivor",
+      "name_de": "Vernarbter Überlebender",
+      "description": "Develop scarred survivor through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Vernarbter Überlebender über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_marauder_adaptation_1_awakening",
+        "mastery": "aw_marauder_adaptation_1_mastery",
+        "ascension": "aw_marauder_adaptation_1_ascension",
+        "transcendence": "aw_marauder_adaptation_1_transcendence"
+      }
+    },
+    {
+      "id": "wasteland_ranger_adaptation_0",
+      "class_id": "wasteland_ranger",
+      "tree_id": "aw_wasteland_ranger",
+      "name": "Horizon Watch",
+      "name_de": "Horizontwache",
+      "description": "Develop horizon watch through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Horizontwache über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_wasteland_ranger_adaptation_0_awakening",
+        "mastery": "aw_wasteland_ranger_adaptation_0_mastery",
+        "ascension": "aw_wasteland_ranger_adaptation_0_ascension",
+        "transcendence": "aw_wasteland_ranger_adaptation_0_transcendence"
+      }
+    },
+    {
+      "id": "wasteland_ranger_adaptation_1",
+      "class_id": "wasteland_ranger",
+      "tree_id": "aw_wasteland_ranger",
+      "name": "Trail Warden",
+      "name_de": "Pfadwächter",
+      "description": "Develop trail warden through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Pfadwächter über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_wasteland_ranger_adaptation_1_awakening",
+        "mastery": "aw_wasteland_ranger_adaptation_1_mastery",
+        "ascension": "aw_wasteland_ranger_adaptation_1_ascension",
+        "transcendence": "aw_wasteland_ranger_adaptation_1_transcendence"
+      }
+    },
+    {
+      "id": "scout_adaptation_0",
+      "class_id": "scout",
+      "tree_id": "aw_scout",
+      "name": "Quiet Pathfinder",
+      "name_de": "Stiller Pfadfinder",
+      "description": "Develop quiet pathfinder through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Stiller Pfadfinder über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_scout_adaptation_0_awakening",
+        "mastery": "aw_scout_adaptation_0_mastery",
+        "ascension": "aw_scout_adaptation_0_ascension",
+        "transcendence": "aw_scout_adaptation_0_transcendence"
+      }
+    },
+    {
+      "id": "scout_adaptation_1",
+      "class_id": "scout",
+      "tree_id": "aw_scout",
+      "name": "Watchful Guide",
+      "name_de": "Wachsamer Führer",
+      "description": "Develop watchful guide through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Wachsamer Führer über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_scout_adaptation_1_awakening",
+        "mastery": "aw_scout_adaptation_1_mastery",
+        "ascension": "aw_scout_adaptation_1_ascension",
+        "transcendence": "aw_scout_adaptation_1_transcendence"
+      }
+    },
+    {
+      "id": "gunslinger_adaptation_0",
+      "class_id": "gunslinger",
+      "tree_id": "aw_gunslinger",
+      "name": "Rapid Echo",
+      "name_de": "Schnelles Echo",
+      "description": "Develop rapid echo through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Schnelles Echo über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_gunslinger_adaptation_0_awakening",
+        "mastery": "aw_gunslinger_adaptation_0_mastery",
+        "ascension": "aw_gunslinger_adaptation_0_ascension",
+        "transcendence": "aw_gunslinger_adaptation_0_transcendence"
+      }
+    },
+    {
+      "id": "gunslinger_adaptation_1",
+      "class_id": "gunslinger",
+      "tree_id": "aw_gunslinger",
+      "name": "Steady Focus",
+      "name_de": "Steter Fokus",
+      "description": "Develop steady focus through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Steter Fokus über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_gunslinger_adaptation_1_awakening",
+        "mastery": "aw_gunslinger_adaptation_1_mastery",
+        "ascension": "aw_gunslinger_adaptation_1_ascension",
+        "transcendence": "aw_gunslinger_adaptation_1_transcendence"
+      }
+    },
+    {
+      "id": "heavy_gunner_adaptation_0",
+      "class_id": "heavy_gunner",
+      "tree_id": "aw_heavy_gunner",
+      "name": "Impact Discipline",
+      "name_de": "Aufpralldisziplin",
+      "description": "Develop impact discipline through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Aufpralldisziplin über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_heavy_gunner_adaptation_0_awakening",
+        "mastery": "aw_heavy_gunner_adaptation_0_mastery",
+        "ascension": "aw_heavy_gunner_adaptation_0_ascension",
+        "transcendence": "aw_heavy_gunner_adaptation_0_transcendence"
+      }
+    },
+    {
+      "id": "heavy_gunner_adaptation_1",
+      "class_id": "heavy_gunner",
+      "tree_id": "aw_heavy_gunner",
+      "name": "Scrap Fortress",
+      "name_de": "Schrottfestung",
+      "description": "Develop scrap fortress through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Schrottfestung über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_heavy_gunner_adaptation_1_awakening",
+        "mastery": "aw_heavy_gunner_adaptation_1_mastery",
+        "ascension": "aw_heavy_gunner_adaptation_1_ascension",
+        "transcendence": "aw_heavy_gunner_adaptation_1_transcendence"
+      }
+    },
+    {
+      "id": "sentinel_adaptation_0",
+      "class_id": "sentinel",
+      "tree_id": "aw_sentinel",
+      "name": "Steel Refuge",
+      "name_de": "Stahlzuflucht",
+      "description": "Develop steel refuge through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Stahlzuflucht über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_sentinel_adaptation_0_awakening",
+        "mastery": "aw_sentinel_adaptation_0_mastery",
+        "ascension": "aw_sentinel_adaptation_0_ascension",
+        "transcendence": "aw_sentinel_adaptation_0_transcendence"
+      }
+    },
+    {
+      "id": "sentinel_adaptation_1",
+      "class_id": "sentinel",
+      "tree_id": "aw_sentinel",
+      "name": "Protective Resolve",
+      "name_de": "Schutzwille",
+      "description": "Develop protective resolve through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Schutzwille über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_sentinel_adaptation_1_awakening",
+        "mastery": "aw_sentinel_adaptation_1_mastery",
+        "ascension": "aw_sentinel_adaptation_1_ascension",
+        "transcendence": "aw_sentinel_adaptation_1_transcendence"
+      }
+    },
+    {
+      "id": "mechanic_adaptation_0",
+      "class_id": "mechanic",
+      "tree_id": "aw_mechanic",
+      "name": "Restore Integrity",
+      "name_de": "Integrität wiederherstellen",
+      "description": "Develop restore integrity through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Integrität wiederherstellen über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_mechanic_adaptation_0_awakening",
+        "mastery": "aw_mechanic_adaptation_0_mastery",
+        "ascension": "aw_mechanic_adaptation_0_ascension",
+        "transcendence": "aw_mechanic_adaptation_0_transcendence"
+      }
+    },
+    {
+      "id": "mechanic_adaptation_1",
+      "class_id": "mechanic",
+      "tree_id": "aw_mechanic",
+      "name": "Resilient Systems",
+      "name_de": "Widerstandsfähige Systeme",
+      "description": "Develop resilient systems through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Widerstandsfähige Systeme über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_mechanic_adaptation_1_awakening",
+        "mastery": "aw_mechanic_adaptation_1_mastery",
+        "ascension": "aw_mechanic_adaptation_1_ascension",
+        "transcendence": "aw_mechanic_adaptation_1_transcendence"
+      }
+    },
+    {
+      "id": "engineer_adaptation_0",
+      "class_id": "engineer",
+      "tree_id": "aw_engineer",
+      "name": "Companion Network",
+      "name_de": "Begleiternetz",
+      "description": "Develop companion network through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Begleiternetz über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_engineer_adaptation_0_awakening",
+        "mastery": "aw_engineer_adaptation_0_mastery",
+        "ascension": "aw_engineer_adaptation_0_ascension",
+        "transcendence": "aw_engineer_adaptation_0_transcendence"
+      }
+    },
+    {
+      "id": "engineer_adaptation_1",
+      "class_id": "engineer",
+      "tree_id": "aw_engineer",
+      "name": "Construct Guard",
+      "name_de": "Konstruktwache",
+      "description": "Develop construct guard through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Konstruktwache über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_engineer_adaptation_1_awakening",
+        "mastery": "aw_engineer_adaptation_1_mastery",
+        "ascension": "aw_engineer_adaptation_1_ascension",
+        "transcendence": "aw_engineer_adaptation_1_transcendence"
+      }
+    },
+    {
+      "id": "combat_medic_adaptation_0",
+      "class_id": "combat_medic",
+      "tree_id": "aw_combat_medic",
+      "name": "Lantern Care",
+      "name_de": "Laternenpflege",
+      "description": "Develop lantern care through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Laternenpflege über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_combat_medic_adaptation_0_awakening",
+        "mastery": "aw_combat_medic_adaptation_0_mastery",
+        "ascension": "aw_combat_medic_adaptation_0_ascension",
+        "transcendence": "aw_combat_medic_adaptation_0_transcendence"
+      }
+    },
+    {
+      "id": "combat_medic_adaptation_1",
+      "class_id": "combat_medic",
+      "tree_id": "aw_combat_medic",
+      "name": "Field Resilience",
+      "name_de": "Feldwiderstandskraft",
+      "description": "Develop field resilience through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Feldwiderstandskraft über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_combat_medic_adaptation_1_awakening",
+        "mastery": "aw_combat_medic_adaptation_1_mastery",
+        "ascension": "aw_combat_medic_adaptation_1_ascension",
+        "transcendence": "aw_combat_medic_adaptation_1_transcendence"
+      }
+    },
+    {
+      "id": "chemist_adaptation_0",
+      "class_id": "chemist",
+      "tree_id": "aw_chemist",
+      "name": "Containment Research",
+      "name_de": "Eindämmungsforschung",
+      "description": "Develop containment research through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Eindämmungsforschung über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_chemist_adaptation_0_awakening",
+        "mastery": "aw_chemist_adaptation_0_mastery",
+        "ascension": "aw_chemist_adaptation_0_ascension",
+        "transcendence": "aw_chemist_adaptation_0_transcendence"
+      }
+    },
+    {
+      "id": "chemist_adaptation_1",
+      "class_id": "chemist",
+      "tree_id": "aw_chemist",
+      "name": "Sealed Support",
+      "name_de": "Abgedichtete Unterstützung",
+      "description": "Develop sealed support through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Abgedichtete Unterstützung über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_chemist_adaptation_1_awakening",
+        "mastery": "aw_chemist_adaptation_1_mastery",
+        "ascension": "aw_chemist_adaptation_1_ascension",
+        "transcendence": "aw_chemist_adaptation_1_transcendence"
+      }
+    },
+    {
+      "id": "mutant_brawler_adaptation_0",
+      "class_id": "mutant_brawler",
+      "tree_id": "aw_mutant_brawler",
+      "name": "Reinforced Skeleton",
+      "name_de": "Verstärktes Skelett",
+      "description": "Develop reinforced skeleton through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Verstärktes Skelett über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_mutant_brawler_adaptation_0_awakening",
+        "mastery": "aw_mutant_brawler_adaptation_0_mastery",
+        "ascension": "aw_mutant_brawler_adaptation_0_ascension",
+        "transcendence": "aw_mutant_brawler_adaptation_0_transcendence"
+      }
+    },
+    {
+      "id": "mutant_brawler_adaptation_1",
+      "class_id": "mutant_brawler",
+      "tree_id": "aw_mutant_brawler",
+      "name": "Organic Frenzy",
+      "name_de": "Organische Raserei",
+      "description": "Develop organic frenzy through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Organische Raserei über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_mutant_brawler_adaptation_1_awakening",
+        "mastery": "aw_mutant_brawler_adaptation_1_mastery",
+        "ascension": "aw_mutant_brawler_adaptation_1_ascension",
+        "transcendence": "aw_mutant_brawler_adaptation_1_transcendence"
+      }
+    },
+    {
+      "id": "biohazard_specialist_adaptation_0",
+      "class_id": "biohazard_specialist",
+      "tree_id": "aw_biohazard_specialist",
+      "name": "Adaptive Skin",
+      "name_de": "Adaptive Haut",
+      "description": "Develop adaptive skin through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Adaptive Haut über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_biohazard_specialist_adaptation_0_awakening",
+        "mastery": "aw_biohazard_specialist_adaptation_0_mastery",
+        "ascension": "aw_biohazard_specialist_adaptation_0_ascension",
+        "transcendence": "aw_biohazard_specialist_adaptation_0_transcendence"
+      }
+    },
+    {
+      "id": "biohazard_specialist_adaptation_1",
+      "class_id": "biohazard_specialist",
+      "tree_id": "aw_biohazard_specialist",
+      "name": "Spore Resilience",
+      "name_de": "Sporenwiderstandskraft",
+      "description": "Develop spore resilience through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Sporenwiderstandskraft über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_biohazard_specialist_adaptation_1_awakening",
+        "mastery": "aw_biohazard_specialist_adaptation_1_mastery",
+        "ascension": "aw_biohazard_specialist_adaptation_1_ascension",
+        "transcendence": "aw_biohazard_specialist_adaptation_1_transcendence"
+      }
+    },
+    {
+      "id": "saboteur_adaptation_0",
+      "class_id": "saboteur",
+      "tree_id": "aw_saboteur",
+      "name": "Silent Network",
+      "name_de": "Stilles Netzwerk",
+      "description": "Develop silent network through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Stilles Netzwerk über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_saboteur_adaptation_0_awakening",
+        "mastery": "aw_saboteur_adaptation_0_mastery",
+        "ascension": "aw_saboteur_adaptation_0_ascension",
+        "transcendence": "aw_saboteur_adaptation_0_transcendence"
+      }
+    },
+    {
+      "id": "saboteur_adaptation_1",
+      "class_id": "saboteur",
+      "tree_id": "aw_saboteur",
+      "name": "Feedback Control",
+      "name_de": "Rückkopplungskontrolle",
+      "description": "Develop feedback control through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Rückkopplungskontrolle über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_saboteur_adaptation_1_awakening",
+        "mastery": "aw_saboteur_adaptation_1_mastery",
+        "ascension": "aw_saboteur_adaptation_1_ascension",
+        "transcendence": "aw_saboteur_adaptation_1_transcendence"
+      }
+    },
+    {
+      "id": "tech_hunter_adaptation_0",
+      "class_id": "tech_hunter",
+      "tree_id": "aw_tech_hunter",
+      "name": "Relic Focus",
+      "name_de": "Reliktfokus",
+      "description": "Develop relic focus through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Reliktfokus über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_tech_hunter_adaptation_0_awakening",
+        "mastery": "aw_tech_hunter_adaptation_0_mastery",
+        "ascension": "aw_tech_hunter_adaptation_0_ascension",
+        "transcendence": "aw_tech_hunter_adaptation_0_transcendence"
+      }
+    },
+    {
+      "id": "tech_hunter_adaptation_1",
+      "class_id": "tech_hunter",
+      "tree_id": "aw_tech_hunter",
+      "name": "Technical Ward",
+      "name_de": "Technikschutz",
+      "description": "Develop technical ward through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Technikschutz über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_tech_hunter_adaptation_1_awakening",
+        "mastery": "aw_tech_hunter_adaptation_1_mastery",
+        "ascension": "aw_tech_hunter_adaptation_1_ascension",
+        "transcendence": "aw_tech_hunter_adaptation_1_transcendence"
+      }
+    },
+    {
+      "id": "outrider_adaptation_0",
+      "class_id": "outrider",
+      "tree_id": "aw_outrider",
+      "name": "Long Road",
+      "name_de": "Langer Weg",
+      "description": "Develop long road through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Langer Weg über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_outrider_adaptation_0_awakening",
+        "mastery": "aw_outrider_adaptation_0_mastery",
+        "ascension": "aw_outrider_adaptation_0_ascension",
+        "transcendence": "aw_outrider_adaptation_0_transcendence"
+      }
+    },
+    {
+      "id": "outrider_adaptation_1",
+      "class_id": "outrider",
+      "tree_id": "aw_outrider",
+      "name": "Convoy Guard",
+      "name_de": "Konvoiwache",
+      "description": "Develop convoy guard through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Konvoiwache über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_outrider_adaptation_1_awakening",
+        "mastery": "aw_outrider_adaptation_1_mastery",
+        "ascension": "aw_outrider_adaptation_1_ascension",
+        "transcendence": "aw_outrider_adaptation_1_transcendence"
+      }
+    },
+    {
+      "id": "beast_handler_adaptation_0",
+      "class_id": "beast_handler",
+      "tree_id": "aw_beast_handler",
+      "name": "Companion Bond",
+      "name_de": "Gefährtenbindung",
+      "description": "Develop companion bond through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Gefährtenbindung über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_beast_handler_adaptation_0_awakening",
+        "mastery": "aw_beast_handler_adaptation_0_mastery",
+        "ascension": "aw_beast_handler_adaptation_0_ascension",
+        "transcendence": "aw_beast_handler_adaptation_0_transcendence"
+      }
+    },
+    {
+      "id": "beast_handler_adaptation_1",
+      "class_id": "beast_handler",
+      "tree_id": "aw_beast_handler",
+      "name": "Wild Adaptation",
+      "name_de": "Wilde Anpassung",
+      "description": "Develop wild adaptation through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Wilde Anpassung über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_beast_handler_adaptation_1_awakening",
+        "mastery": "aw_beast_handler_adaptation_1_mastery",
+        "ascension": "aw_beast_handler_adaptation_1_ascension",
+        "transcendence": "aw_beast_handler_adaptation_1_transcendence"
+      }
+    },
+    {
+      "id": "survivalist_adaptation_0",
+      "class_id": "survivalist",
+      "tree_id": "aw_survivalist",
+      "name": "Accelerated Recovery",
+      "name_de": "Beschleunigte Erholung",
+      "description": "Develop accelerated recovery through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Beschleunigte Erholung über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_survivalist_adaptation_0_awakening",
+        "mastery": "aw_survivalist_adaptation_0_mastery",
+        "ascension": "aw_survivalist_adaptation_0_ascension",
+        "transcendence": "aw_survivalist_adaptation_0_transcendence"
+      }
+    },
+    {
+      "id": "survivalist_adaptation_1",
+      "class_id": "survivalist",
+      "tree_id": "aw_survivalist",
+      "name": "Weathered Shelter",
+      "name_de": "Verwitterte Zuflucht",
+      "description": "Develop weathered shelter through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Verwitterte Zuflucht über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_survivalist_adaptation_1_awakening",
+        "mastery": "aw_survivalist_adaptation_1_mastery",
+        "ascension": "aw_survivalist_adaptation_1_ascension",
+        "transcendence": "aw_survivalist_adaptation_1_transcendence"
+      }
+    },
+    {
+      "id": "field_commander_adaptation_0",
+      "class_id": "field_commander",
+      "tree_id": "aw_field_commander",
+      "name": "Community Leadership",
+      "name_de": "Gemeinschaftsführung",
+      "description": "Develop community leadership through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Gemeinschaftsführung über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_field_commander_adaptation_0_awakening",
+        "mastery": "aw_field_commander_adaptation_0_mastery",
+        "ascension": "aw_field_commander_adaptation_0_ascension",
+        "transcendence": "aw_field_commander_adaptation_0_transcendence"
+      }
+    },
+    {
+      "id": "field_commander_adaptation_1",
+      "class_id": "field_commander",
+      "tree_id": "aw_field_commander",
+      "name": "Unbroken Cohesion",
+      "name_de": "Ungebrochener Zusammenhalt",
+      "description": "Develop unbroken cohesion through voluntary skill and resilience milestones.",
+      "description_de": "Entwickle Ungebrochener Zusammenhalt über freiwillige Fähigkeits- und Widerstandsschritte.",
+      "milestones": {
+        "awakening": "aw_field_commander_adaptation_1_awakening",
+        "mastery": "aw_field_commander_adaptation_1_mastery",
+        "ascension": "aw_field_commander_adaptation_1_ascension",
+        "transcendence": "aw_field_commander_adaptation_1_transcendence"
+      }
+    }
+  ]
+}

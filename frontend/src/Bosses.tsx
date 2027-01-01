@@ -24,7 +24,7 @@ export function BossesPage({refresh}:{refresh:()=>void}){
    <p>{tr(boss.description)}</p>
    <div className="row boss-meta"><span className="badge">{tier.rank}★ · LV {tier.level}</span><span className="badge">{tier.size} {tr("opponents")}</span><span className="badge">{tr("Exclusive set")}: {tr(boss.set_name)}</span></div>
   </div>
-  <BattlePage key={selection.id+':'+selection.tier} defaultMode="boss" bossId={selection.id} bossTier={selection.tier} refresh={onRefresh}/>
+  <BattlePage key={selection.id+':'+selection.tier} defaultMode="boss" bossId={selection.id} bossTier={selection.tier} authoredDuel={!!(tier as any).duel} refresh={onRefresh}/>
  </div>;
  return <div className="grid boss-catalog">
   <section className="panel boss-catalog-header"><div className="row"><Shield size={26}/><div><h2>{tr("Boss encounters")}</h2><p>{tr("Confront four guardians in three difficulty tiers. Break their phases, read the telegraphs and collect exclusive equipment.")}</p></div></div><p className="boss-hint">{tr("Win Street to unlock the next encounter. Win each tier to unlock its higher difficulty.")}</p></section>

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array", "maxItems": 12,
+  "items": {
+    "type": "object", "required": ["id", "name", "members"],
+    "properties": {
+      "id": {"type": "string", "pattern": "^[a-z][a-z0-9_-]{1,79}$"},
+      "name": {"type": "string", "minLength": 1},
+      "members": {
+        "type": "array", "minItems": 1, "maxItems": 100,
+        "items": {
+          "type": "object", "required": ["id", "name"],
+          "properties": {
+            "id": {"type": "string", "pattern": "^[a-z][a-z0-9_-]{1,79}$"},
+            "name": {"type": "string", "minLength": 1},
+            "weight": {"type": "number", "minimum": 0, "maximum": 1000},
+            "classes": {"type": "array", "items": {"type": "string"}},
+            "species": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+            "visual": {"type": "string", "minLength": 1, "maxLength": 1600},
+            "attribute_bonus": {"type": "object", "additionalProperties": {"type": "integer", "minimum": -2, "maximum": 2}},
+            "growth_bonus": {"type": "object", "additionalProperties": {"type": "number", "minimum": -0.06, "maximum": 0.06}},
+            "resistances": {"type": "object", "additionalProperties": {"type": "number", "minimum": -0.25, "maximum": 0.25}},
+            "passives": {"type": "array", "maxItems": 1, "uniqueItems": true, "items": {"type": "string"}},
+            "appearance": {"type": "object"},
+            "name_pool": {"type": "string"}
+          }
+        }
+      }
+    }
+  }
+}

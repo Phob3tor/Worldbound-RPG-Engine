@@ -1,0 +1,1217 @@
+{
+  "basic_type": "physical",
+  "basic_name": "Basic Action",
+  "disarm_types": [
+    "physical"
+  ],
+  "revive_cap": 1,
+  "enforce_ability_classes": true,
+  "effect_aware_ai": true,
+  "attrition": {
+    "start": 10,
+    "damage_per_round": 0.047,
+    "damage_cap": 0.85,
+    "recovery_per_round": 0.075,
+    "recovery_cap": 0.8
+  },
+  "status_combos": [
+    {
+      "id": "celestial_combo_0",
+      "name": "Shared Registry",
+      "required_statuses": [
+        "marked"
+      ],
+      "damage_types": [
+        "ink"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.08,
+      "effects": [
+        {
+          "op": "status",
+          "status": "exposed",
+          "duration": 1,
+          "chance": 0.6
+        }
+      ],
+      "consume_statuses": [
+        "marked"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "celestial_combo_1",
+      "name": "Review Concord",
+      "required_statuses": [
+        "under_review"
+      ],
+      "damage_types": [
+        "judgment"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.08,
+      "effects": [
+        {
+          "op": "status",
+          "status": "overdue",
+          "duration": 1,
+          "chance": 0.6
+        }
+      ],
+      "consume_statuses": [
+        "under_review"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "celestial_combo_2",
+      "name": "Checked Application",
+      "required_statuses": [
+        "red_tape"
+      ],
+      "damage_types": [
+        "procedural"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.08,
+      "effects": [
+        {
+          "op": "status",
+          "status": "returned",
+          "duration": 1,
+          "chance": 0.6
+        }
+      ],
+      "consume_statuses": [
+        "red_tape"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "celestial_combo_3",
+      "name": "Paperwork Relief",
+      "required_statuses": [
+        "overloaded"
+      ],
+      "damage_types": [
+        "administrative"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.08,
+      "effects": [
+        {
+          "op": "status",
+          "status": "slowed",
+          "duration": 1,
+          "chance": 0.6
+        }
+      ],
+      "consume_statuses": [
+        "overloaded"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "celestial_combo_4",
+      "name": "Inspection Review",
+      "required_statuses": [
+        "compliance_hold"
+      ],
+      "damage_types": [
+        "judgment"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.08,
+      "effects": [
+        {
+          "op": "status",
+          "status": "under_review",
+          "duration": 1,
+          "chance": 0.6
+        }
+      ],
+      "consume_statuses": [
+        "compliance_hold"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "celestial_combo_5",
+      "name": "Eternal Deadline",
+      "required_statuses": [
+        "overdue"
+      ],
+      "damage_types": [
+        "karma"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.08,
+      "effects": [
+        {
+          "op": "status",
+          "status": "red_tape",
+          "duration": 1,
+          "chance": 0.6
+        }
+      ],
+      "consume_statuses": [
+        "overdue"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    }
+  ],
+  "max_combo_chain": 2,
+  "encounter": {
+    "stability_name": "Administrative Stability",
+    "initial_stability": 78,
+    "round_delta": 0,
+    "individual_initial": 70,
+    "individual_round_delta": 0,
+    "max_active": 2,
+    "max_layers": 6,
+    "rules": [
+      {
+        "id": "audit_window",
+        "name": "Audit Window",
+        "description": "Temporary, bounded fictional administrative condition.",
+        "duration": 2,
+        "priority": 55,
+        "conflicts": [],
+        "trigger": {
+          "round": 3
+        },
+        "mods": {
+          "status_accuracy": 0.05
+        },
+        "classes": [
+          "auditor",
+          "regulatory_inspector",
+          "quality_assurance_officer"
+        ]
+      },
+      {
+        "id": "lunch_break",
+        "name": "Mandatory Lunch Break",
+        "description": "Temporary, bounded fictional administrative condition.",
+        "duration": 2,
+        "priority": 45,
+        "conflicts": [],
+        "trigger": {
+          "round": 4
+        },
+        "mods": {
+          "healing": 0.05
+        },
+        "resource_regen": {
+          "stamina": 1
+        }
+      },
+      {
+        "id": "signature_required",
+        "name": "Signature Required",
+        "description": "Temporary, bounded fictional administrative condition.",
+        "duration": 2,
+        "priority": 60,
+        "conflicts": [
+          "expedited_queue"
+        ],
+        "trigger": {
+          "round": 5
+        },
+        "mods": {
+          "initiative": -0.045
+        }
+      },
+      {
+        "id": "office_hours",
+        "name": "Office Hours",
+        "description": "Temporary, bounded fictional administrative condition.",
+        "duration": 2,
+        "priority": 35,
+        "conflicts": [],
+        "trigger": {
+          "round": 2
+        },
+        "mods": {
+          "accuracy": 0.04
+        }
+      },
+      {
+        "id": "union_meeting",
+        "name": "Union Meeting",
+        "description": "Temporary, bounded fictional administrative condition.",
+        "duration": 2,
+        "priority": 50,
+        "conflicts": [],
+        "trigger": {
+          "round": 3
+        },
+        "mods": {
+          "defense": 0.05
+        },
+        "affinity": {
+          "dimension": "union",
+          "values": [
+            "grim_reapers_union",
+            "office_workers_union",
+            "constructs_guild",
+            "archivists_union",
+            "independent_professionals"
+          ]
+        }
+      },
+      {
+        "id": "system_unavailable",
+        "name": "System Unavailable",
+        "description": "Temporary, bounded fictional administrative condition.",
+        "duration": 2,
+        "priority": 65,
+        "conflicts": [],
+        "trigger": {
+          "round": 6
+        },
+        "mods": {
+          "status_accuracy": -0.05
+        },
+        "resource_regen": {
+          "focus": -1
+        }
+      },
+      {
+        "id": "expedited_queue",
+        "name": "Expedited Queue",
+        "description": "Temporary, bounded fictional administrative condition.",
+        "duration": 2,
+        "priority": 60,
+        "conflicts": [
+          "signature_required"
+        ],
+        "trigger": {
+          "round": 5
+        },
+        "mods": {
+          "initiative": 0.05
+        },
+        "resource_regen": {
+          "approval": 1
+        }
+      },
+      {
+        "id": "jurisdiction_shift",
+        "name": "Jurisdiction Shift",
+        "description": "Temporary, bounded fictional administrative condition.",
+        "duration": 2,
+        "priority": 40,
+        "conflicts": [],
+        "trigger": {
+          "phase": 2
+        },
+        "mods": {
+          "status_resistance": 0.04
+        },
+        "clear_statuses": [
+          "red_tape",
+          "pending_signature"
+        ]
+      }
+    ]
+  },
+  "operations": {
+    "intel_resource": "focus",
+    "influence_resource": "stamina",
+    "team_intel_max": 20,
+    "team_intel_start": 0,
+    "team_influence_max": 20,
+    "team_influence_start": 0,
+    "exposure_start": 0,
+    "exposure_thresholds": [
+      {
+        "id": "unknown",
+        "name": "Desk Quiet",
+        "at": 0,
+        "description": "Neutral optional attention signal for generic administrative consultations.",
+        "mods": {},
+        "opponent_intel": 0
+      },
+      {
+        "id": "observed",
+        "name": "Received",
+        "at": 20,
+        "description": "Neutral optional attention signal for generic administrative consultations.",
+        "mods": {},
+        "opponent_intel": 0
+      },
+      {
+        "id": "suspected",
+        "name": "Noted",
+        "at": 40,
+        "description": "Neutral optional attention signal for generic administrative consultations.",
+        "mods": {},
+        "opponent_intel": 0
+      },
+      {
+        "id": "identified",
+        "name": "Discussed",
+        "at": 60,
+        "description": "Neutral optional attention signal for generic administrative consultations.",
+        "mods": {},
+        "opponent_intel": 0
+      },
+      {
+        "id": "compromised",
+        "name": "Public Record",
+        "at": 80,
+        "description": "Neutral optional attention signal for generic administrative consultations.",
+        "mods": {},
+        "opponent_intel": 0
+      }
+    ],
+    "negotiation": {
+      "enabled": true,
+      "round_limit": 10,
+      "goal": 14
+    }
+  },
+  "processes": {
+    "approval_resource": "approval",
+    "workload_resource": "paperwork",
+    "karma_resource": "karma",
+    "initial_workload": 0,
+    "round_workload_delta": 0,
+    "team_workload_enabled": true,
+    "max_active_per_team": 3,
+    "max_active_per_owner": 1,
+    "max_total_per_team": 12,
+    "karma_max": 10,
+    "initial_karma": 0,
+    "karma_affinity": {
+      "clerk": "positive",
+      "senior_bureaucrat": "negative",
+      "auditor": "balanced",
+      "tax_collector": "positive",
+      "reaper": "negative",
+      "union_representative": "balanced",
+      "miracle_administrator": "positive",
+      "compliance_officer": "negative",
+      "appeals_specialist": "balanced",
+      "filing_assistant": "positive",
+      "executive_assistant": "negative",
+      "department_director": "balanced",
+      "soul_registrar": "positive",
+      "reincarnation_officer": "negative",
+      "complaint_handler": "balanced",
+      "forms_specialist": "positive",
+      "stamp_master": "negative",
+      "regulatory_inspector": "balanced",
+      "office_mediator": "positive",
+      "legal_advisor": "negative",
+      "archive_keeper": "balanced",
+      "documentation_engineer": "positive",
+      "office_technician": "negative",
+      "investigator": "balanced",
+      "debt_collector": "positive",
+      "bureaucratic_summoner": "negative",
+      "underpaid_intern": "balanced",
+      "quality_assurance_officer": "positive",
+      "process_optimizer": "negative",
+      "ombudsperson": "balanced"
+    },
+    "jurisdictions": [
+      {
+        "id": "miracles",
+        "name": "Miracles",
+        "description": "Optional bounded fictional administrative classification."
+      },
+      {
+        "id": "taxation",
+        "name": "Taxation",
+        "description": "Optional bounded fictional administrative classification."
+      },
+      {
+        "id": "reincarnation",
+        "name": "Reincarnation",
+        "description": "Optional bounded fictional administrative classification."
+      },
+      {
+        "id": "complaints",
+        "name": "Complaints",
+        "description": "Optional bounded fictional administrative classification."
+      },
+      {
+        "id": "auditing",
+        "name": "Auditing",
+        "description": "Optional bounded fictional administrative classification."
+      },
+      {
+        "id": "destiny",
+        "name": "Destiny",
+        "description": "Optional bounded fictional administrative classification."
+      },
+      {
+        "id": "soul_management",
+        "name": "Soul Management",
+        "description": "Optional bounded fictional administrative classification."
+      },
+      {
+        "id": "compliance",
+        "name": "Compliance",
+        "description": "Optional bounded fictional administrative classification."
+      },
+      {
+        "id": "employee_affairs",
+        "name": "Employee Affairs",
+        "description": "Optional bounded fictional administrative classification."
+      },
+      {
+        "id": "extraordinary_events",
+        "name": "Extraordinary Events",
+        "description": "Optional bounded fictional administrative classification."
+      }
+    ],
+    "class_jurisdictions": {
+      "clerk": [
+        "employee_affairs",
+        "reincarnation"
+      ],
+      "senior_bureaucrat": [
+        "destiny",
+        "complaints"
+      ],
+      "auditor": [
+        "auditing"
+      ],
+      "tax_collector": [
+        "taxation",
+        "destiny"
+      ],
+      "reaper": [
+        "soul_management"
+      ],
+      "union_representative": [
+        "employee_affairs",
+        "compliance"
+      ],
+      "miracle_administrator": [
+        "miracles",
+        "employee_affairs"
+      ],
+      "compliance_officer": [
+        "compliance",
+        "extraordinary_events"
+      ],
+      "appeals_specialist": [
+        "complaints",
+        "miracles"
+      ],
+      "filing_assistant": [
+        "soul_management",
+        "taxation"
+      ],
+      "executive_assistant": [
+        "employee_affairs",
+        "reincarnation"
+      ],
+      "department_director": [
+        "destiny",
+        "complaints"
+      ],
+      "soul_registrar": [
+        "soul_management",
+        "auditing"
+      ],
+      "reincarnation_officer": [
+        "reincarnation",
+        "destiny"
+      ],
+      "complaint_handler": [
+        "complaints",
+        "soul_management"
+      ],
+      "forms_specialist": [
+        "compliance"
+      ],
+      "stamp_master": [
+        "miracles",
+        "employee_affairs"
+      ],
+      "regulatory_inspector": [
+        "auditing",
+        "extraordinary_events"
+      ],
+      "office_mediator": [
+        "complaints",
+        "miracles"
+      ],
+      "legal_advisor": [
+        "compliance",
+        "taxation"
+      ],
+      "archive_keeper": [
+        "soul_management",
+        "reincarnation"
+      ],
+      "documentation_engineer": [
+        "extraordinary_events",
+        "complaints"
+      ],
+      "office_technician": [
+        "employee_affairs",
+        "auditing"
+      ],
+      "investigator": [
+        "auditing",
+        "destiny"
+      ],
+      "debt_collector": [
+        "taxation",
+        "soul_management"
+      ],
+      "bureaucratic_summoner": [
+        "extraordinary_events",
+        "compliance"
+      ],
+      "underpaid_intern": [
+        "employee_affairs"
+      ],
+      "quality_assurance_officer": [
+        "compliance",
+        "extraordinary_events"
+      ],
+      "process_optimizer": [
+        "destiny",
+        "miracles"
+      ],
+      "ombudsperson": [
+        "complaints",
+        "taxation"
+      ]
+    },
+    "red_tape_statuses": [
+      "red_tape",
+      "pending_signature",
+      "returned",
+      "overloaded"
+    ],
+    "workload_thresholds": [
+      {
+        "id": "manageable",
+        "name": "Manageable Workload",
+        "at": 0,
+        "description": "No workload penalty.",
+        "initiative": 0,
+        "ap_penalty": 0,
+        "regen_penalty": 0,
+        "delay_penalty": 0
+      },
+      {
+        "id": "growing_backlog",
+        "name": "Growing Backlog",
+        "at": 25,
+        "description": "A small initiative penalty.",
+        "initiative": -0.025,
+        "ap_penalty": 0,
+        "regen_penalty": 0,
+        "delay_penalty": 0
+      },
+      {
+        "id": "administrative_pressure",
+        "name": "Administrative Pressure",
+        "at": 50,
+        "description": "Initiative and regeneration mildly reduced.",
+        "initiative": -0.055,
+        "ap_penalty": 0,
+        "regen_penalty": 1,
+        "delay_penalty": 0
+      },
+      {
+        "id": "critical_overload",
+        "name": "Critical Overload",
+        "at": 75,
+        "description": "Slightly reduced initiative and more expensive specialist actions.",
+        "initiative": -0.085,
+        "ap_penalty": 1,
+        "regen_penalty": 1,
+        "delay_penalty": 0
+      },
+      {
+        "id": "bureaucratic_crisis",
+        "name": "Bureaucratic Crisis",
+        "at": 100,
+        "description": "Maximum bounded penalties; basic actions and relief remain possible.",
+        "initiative": -0.12,
+        "ap_penalty": 1,
+        "regen_penalty": 1,
+        "delay_penalty": 1
+      }
+    ],
+    "applications": [
+      {
+        "id": "miraculous_restoration",
+        "name": "Miraculous Restoration",
+        "description": "Original bounded fictional application. All effects are predefined and terminate by a server deadline.",
+        "jurisdiction": "miracles",
+        "stages": [
+          {
+            "id": "submitted",
+            "name": "Submitted",
+            "rounds": 1
+          },
+          {
+            "id": "under_review",
+            "name": "Under Review",
+            "rounds": 2
+          },
+          {
+            "id": "pending_signature",
+            "name": "Pending Signature",
+            "rounds": 1
+          },
+          {
+            "id": "approved",
+            "name": "Approved",
+            "rounds": 1
+          }
+        ],
+        "approval_cost": 3,
+        "signatures": 1,
+        "max_delay": 2,
+        "priority": 4,
+        "owner_down": "continue",
+        "target": "all_allies",
+        "effects": [
+          {
+            "op": "heal",
+            "power": 0.19
+          },
+          {
+            "op": "status",
+            "status": "approved",
+            "duration": 2,
+            "chance": 1
+          }
+        ]
+      },
+      {
+        "id": "protective_authorization",
+        "name": "Protective Authorization",
+        "description": "Original bounded fictional application. All effects are predefined and terminate by a server deadline.",
+        "jurisdiction": "employee_affairs",
+        "stages": [
+          {
+            "id": "submitted",
+            "name": "Submitted",
+            "rounds": 1
+          },
+          {
+            "id": "under_review",
+            "name": "Under Review",
+            "rounds": 1
+          },
+          {
+            "id": "pending_signature",
+            "name": "Pending Signature",
+            "rounds": 1
+          },
+          {
+            "id": "approved",
+            "name": "Approved",
+            "rounds": 1
+          }
+        ],
+        "approval_cost": 2,
+        "signatures": 1,
+        "max_delay": 2,
+        "priority": 5,
+        "owner_down": "cancel",
+        "target": "ally",
+        "effects": [
+          {
+            "op": "shield",
+            "power": 0.3
+          },
+          {
+            "op": "status",
+            "status": "union_solidarity",
+            "duration": 2,
+            "chance": 1
+          }
+        ]
+      },
+      {
+        "id": "budget_reallocation",
+        "name": "Budget Reallocation",
+        "description": "Original bounded fictional application. All effects are predefined and terminate by a server deadline.",
+        "jurisdiction": "taxation",
+        "stages": [
+          {
+            "id": "submitted",
+            "name": "Submitted",
+            "rounds": 1
+          },
+          {
+            "id": "under_review",
+            "name": "Under Review",
+            "rounds": 1
+          },
+          {
+            "id": "approved",
+            "name": "Approved",
+            "rounds": 1
+          }
+        ],
+        "approval_cost": 2,
+        "signatures": 0,
+        "max_delay": 2,
+        "priority": 6,
+        "owner_down": "cancel",
+        "target": "all_allies",
+        "effects": [
+          {
+            "op": "resource",
+            "power": 1,
+            "resource": "approval"
+          },
+          {
+            "op": "resource",
+            "power": 2,
+            "resource": "focus"
+          }
+        ]
+      },
+      {
+        "id": "reincarnation_request",
+        "name": "Reincarnation Request",
+        "description": "Original bounded fictional application. All effects are predefined and terminate by a server deadline.",
+        "jurisdiction": "reincarnation",
+        "stages": [
+          {
+            "id": "submitted",
+            "name": "Submitted",
+            "rounds": 1
+          },
+          {
+            "id": "under_review",
+            "name": "Under Review",
+            "rounds": 2
+          },
+          {
+            "id": "pending_signature",
+            "name": "Pending Signature",
+            "rounds": 1
+          },
+          {
+            "id": "approved",
+            "name": "Approved",
+            "rounds": 1
+          }
+        ],
+        "approval_cost": 3,
+        "signatures": 1,
+        "max_delay": 2,
+        "priority": 7,
+        "owner_down": "continue",
+        "target": "ally",
+        "effects": [
+          {
+            "op": "revive",
+            "power": 0.19
+          },
+          {
+            "op": "heal",
+            "power": 0.1
+          },
+          {
+            "op": "cleanse",
+            "power": 2
+          }
+        ]
+      },
+      {
+        "id": "formal_complaint",
+        "name": "Formal Complaint",
+        "description": "Original bounded fictional application. All effects are predefined and terminate by a server deadline.",
+        "jurisdiction": "complaints",
+        "stages": [
+          {
+            "id": "submitted",
+            "name": "Submitted",
+            "rounds": 1
+          },
+          {
+            "id": "under_review",
+            "name": "Under Review",
+            "rounds": 1
+          },
+          {
+            "id": "approved",
+            "name": "Approved",
+            "rounds": 1
+          }
+        ],
+        "approval_cost": 1,
+        "signatures": 0,
+        "max_delay": 2,
+        "priority": 8,
+        "owner_down": "cancel",
+        "target": "enemy",
+        "effects": [
+          {
+            "op": "damage",
+            "power": 0.75,
+            "type": "procedural"
+          },
+          {
+            "op": "status",
+            "status": "red_tape",
+            "duration": 2,
+            "chance": 0.82
+          },
+          {
+            "op": "dispel",
+            "power": 1
+          }
+        ]
+      },
+      {
+        "id": "regulatory_injunction",
+        "name": "Regulatory Injunction",
+        "description": "Original bounded fictional application. All effects are predefined and terminate by a server deadline.",
+        "jurisdiction": "compliance",
+        "stages": [
+          {
+            "id": "submitted",
+            "name": "Submitted",
+            "rounds": 1
+          },
+          {
+            "id": "under_review",
+            "name": "Under Review",
+            "rounds": 1
+          },
+          {
+            "id": "pending_signature",
+            "name": "Pending Signature",
+            "rounds": 1
+          },
+          {
+            "id": "approved",
+            "name": "Approved",
+            "rounds": 1
+          }
+        ],
+        "approval_cost": 2,
+        "signatures": 1,
+        "max_delay": 2,
+        "priority": 4,
+        "owner_down": "cancel",
+        "target": "enemy",
+        "effects": [
+          {
+            "op": "damage",
+            "power": 0.88,
+            "type": "judgment"
+          },
+          {
+            "op": "status",
+            "status": "compliance_hold",
+            "duration": 2,
+            "chance": 0.85
+          },
+          {
+            "op": "dispel",
+            "power": 2
+          }
+        ]
+      },
+      {
+        "id": "archival_recovery",
+        "name": "Archival Recovery",
+        "description": "Original bounded fictional application. All effects are predefined and terminate by a server deadline.",
+        "jurisdiction": "soul_management",
+        "stages": [
+          {
+            "id": "submitted",
+            "name": "Submitted",
+            "rounds": 1
+          },
+          {
+            "id": "under_review",
+            "name": "Under Review",
+            "rounds": 2
+          },
+          {
+            "id": "approved",
+            "name": "Approved",
+            "rounds": 1
+          }
+        ],
+        "approval_cost": 1,
+        "signatures": 0,
+        "max_delay": 2,
+        "priority": 5,
+        "owner_down": "continue",
+        "target": "ally",
+        "effects": [
+          {
+            "op": "heal",
+            "power": 0.2
+          },
+          {
+            "op": "cleanse",
+            "power": 1
+          },
+          {
+            "op": "resource",
+            "power": 2,
+            "resource": "focus"
+          }
+        ]
+      },
+      {
+        "id": "emergency_processing",
+        "name": "Emergency Processing",
+        "description": "Original bounded fictional application. All effects are predefined and terminate by a server deadline.",
+        "jurisdiction": "extraordinary_events",
+        "stages": [
+          {
+            "id": "submitted",
+            "name": "Submitted",
+            "rounds": 1
+          },
+          {
+            "id": "under_review",
+            "name": "Under Review",
+            "rounds": 1
+          },
+          {
+            "id": "pending_signature",
+            "name": "Pending Signature",
+            "rounds": 1
+          },
+          {
+            "id": "approved",
+            "name": "Approved",
+            "rounds": 1
+          }
+        ],
+        "approval_cost": 2,
+        "signatures": 1,
+        "max_delay": 2,
+        "priority": 6,
+        "owner_down": "cancel",
+        "target": "all_allies",
+        "effects": [
+          {
+            "op": "shield",
+            "power": 0.12
+          },
+          {
+            "op": "status",
+            "status": "expedited",
+            "duration": 2,
+            "chance": 1
+          },
+          {
+            "op": "workload",
+            "power": -10
+          }
+        ]
+      },
+      {
+        "id": "compliance_review",
+        "name": "Compliance Review",
+        "description": "Original bounded fictional application. All effects are predefined and terminate by a server deadline.",
+        "jurisdiction": "auditing",
+        "stages": [
+          {
+            "id": "submitted",
+            "name": "Submitted",
+            "rounds": 1
+          },
+          {
+            "id": "under_review",
+            "name": "Under Review",
+            "rounds": 1
+          },
+          {
+            "id": "pending_signature",
+            "name": "Pending Signature",
+            "rounds": 1
+          },
+          {
+            "id": "approved",
+            "name": "Approved",
+            "rounds": 1
+          }
+        ],
+        "approval_cost": 2,
+        "signatures": 1,
+        "max_delay": 2,
+        "priority": 7,
+        "owner_down": "cancel",
+        "target": "all_enemies",
+        "effects": [
+          {
+            "op": "dispel",
+            "power": 1
+          },
+          {
+            "op": "status",
+            "status": "under_review",
+            "duration": 2,
+            "chance": 0.78
+          }
+        ]
+      },
+      {
+        "id": "maximum_evaluation",
+        "name": "Maximum Evaluation",
+        "description": "Original bounded fictional application. All effects are predefined and terminate by a server deadline.",
+        "jurisdiction": "destiny",
+        "stages": [
+          {
+            "id": "submitted",
+            "name": "Submitted",
+            "rounds": 1
+          },
+          {
+            "id": "under_review",
+            "name": "Under Review",
+            "rounds": 2
+          },
+          {
+            "id": "pending_signature",
+            "name": "Pending Signature",
+            "rounds": 1
+          },
+          {
+            "id": "approved",
+            "name": "Approved",
+            "rounds": 1
+          }
+        ],
+        "approval_cost": 3,
+        "signatures": 1,
+        "max_delay": 2,
+        "priority": 8,
+        "owner_down": "continue",
+        "target": "enemy",
+        "effects": [
+          {
+            "op": "damage",
+            "power": 1.45,
+            "type": "judgment"
+          },
+          {
+            "op": "status",
+            "status": "overdue",
+            "duration": 2,
+            "chance": 0.8
+          },
+          {
+            "op": "workload",
+            "power": 12
+          }
+        ]
+      },
+      {
+        "id": "collective_agreement",
+        "name": "Collective Agreement",
+        "description": "Original bounded fictional application. All effects are predefined and terminate by a server deadline.",
+        "jurisdiction": "employee_affairs",
+        "stages": [
+          {
+            "id": "submitted",
+            "name": "Submitted",
+            "rounds": 1
+          },
+          {
+            "id": "under_review",
+            "name": "Under Review",
+            "rounds": 1
+          },
+          {
+            "id": "pending_signature",
+            "name": "Pending Signature",
+            "rounds": 1
+          },
+          {
+            "id": "approved",
+            "name": "Approved",
+            "rounds": 1
+          }
+        ],
+        "approval_cost": 2,
+        "signatures": 1,
+        "max_delay": 2,
+        "priority": 4,
+        "owner_down": "cancel",
+        "target": "all_allies",
+        "effects": [
+          {
+            "op": "heal",
+            "power": 0.1
+          },
+          {
+            "op": "shield",
+            "power": 0.1
+          },
+          {
+            "op": "status",
+            "status": "union_solidarity",
+            "duration": 2,
+            "chance": 1
+          }
+        ]
+      },
+      {
+        "id": "closing_documentation",
+        "name": "Closing Documentation",
+        "description": "Original bounded fictional application. All effects are predefined and terminate by a server deadline.",
+        "jurisdiction": "extraordinary_events",
+        "stages": [
+          {
+            "id": "submitted",
+            "name": "Submitted",
+            "rounds": 1
+          },
+          {
+            "id": "under_review",
+            "name": "Under Review",
+            "rounds": 1
+          },
+          {
+            "id": "approved",
+            "name": "Approved",
+            "rounds": 1
+          }
+        ],
+        "approval_cost": 1,
+        "signatures": 0,
+        "max_delay": 2,
+        "priority": 5,
+        "owner_down": "cancel",
+        "target": "self",
+        "effects": [
+          {
+            "op": "resource",
+            "power": 2,
+            "resource": "approval"
+          },
+          {
+            "op": "workload",
+            "power": -15
+          }
+        ]
+      }
+    ],
+    "negotiation_application": "closing_documentation",
+    "basic_application": "closing_documentation"
+  }
+}

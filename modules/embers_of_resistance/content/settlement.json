@@ -1,0 +1,387 @@
+{
+  "enabled": true,
+  "name": "Resistance Headquarters",
+  "description": "Expand optional facilities and assign available adult members to abstract civilian support roles. Offline progress never incurs penalties.",
+  "offline_cap_hours": 24,
+  "buildings": [
+    {
+      "id": "safe_house",
+      "name": "Safe House",
+      "description": "Recovery and temporary accommodation in an abstract fictional facility.",
+      "art_prompt": "Historically inspired 1939\u20131945 European civilian interior representing safe house in a fictional game world. Recovery and temporary accommodation in an abstract fictional facility. Worn wooden furniture, muted natural daylight, documentary photography composition, no operational diagrams or readable text.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "guardian",
+        "civilian_organizer"
+      ],
+      "attribute": "endurance",
+      "production": {
+        "cloth": 1.0
+      },
+      "cost": {
+        "materials": {
+          "cloth": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "training_cost": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "field_hospital",
+      "name": "Field Hospital",
+      "description": "Prepare medical supplies and support ongoing care.",
+      "art_prompt": "Historically inspired 1939\u20131945 European civilian interior representing field hospital in a fictional game world. Prepare medical supplies and support ongoing care. Worn wooden furniture, muted natural daylight, documentary photography composition, no operational diagrams or readable text.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "doctor",
+        "field_medic",
+        "nurse"
+      ],
+      "attribute": "intelligence",
+      "production": {
+        "medical_fabric": 1.0
+      },
+      "cost": {
+        "materials": {
+          "cloth": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "production_bonus": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "radio_station",
+      "name": "Radio Station",
+      "description": "Maintain fictional communication capacity and offer new abstract assignments.",
+      "art_prompt": "Historically inspired 1939\u20131945 European civilian interior representing radio station in a fictional game world. Maintain fictional communication capacity and offer new abstract assignments. Worn wooden furniture, muted natural daylight, documentary photography composition, no operational diagrams or readable text.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "radio_operator",
+        "network_coordinator"
+      ],
+      "attribute": "intelligence",
+      "production": {
+        "radio_parts": 0.7
+      },
+      "cost": {
+        "materials": {
+          "cloth": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "expedition_duration": 0.009
+      },
+      "requirements": {
+        "safe_house": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "workshop",
+      "name": "Workshop",
+      "description": "Prepare and maintain equipment and everyday supplies.",
+      "art_prompt": "Historically inspired 1939\u20131945 European civilian interior representing workshop in a fictional game world. Prepare and maintain equipment and everyday supplies. Worn wooden furniture, muted natural daylight, documentary photography composition, no operational diagrams or readable text.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "mechanic",
+        "engineer"
+      ],
+      "attribute": "dexterity",
+      "production": {
+        "mechanical_parts": 0.7
+      },
+      "cost": {
+        "materials": {
+          "cloth": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "craft_duration": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "supply_depot",
+      "name": "Supply Depot",
+      "description": "Maintain the shared stock of everyday supplies.",
+      "art_prompt": "Historically inspired 1939\u20131945 European civilian interior representing supply depot in a fictional game world. Maintain the shared stock of everyday supplies. Worn wooden furniture, muted natural daylight, documentary photography composition, no operational diagrams or readable text.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "logistician",
+        "quartermaster"
+      ],
+      "attribute": "intelligence",
+      "production": {
+        "wood": 1.0
+      },
+      "cost": {
+        "materials": {
+          "cloth": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "production_bonus": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "meeting_room",
+      "name": "Meeting Room",
+      "description": "Foster cooperation and professional relationships.",
+      "art_prompt": "Historically inspired 1939\u20131945 European civilian interior representing meeting room in a fictional game world. Foster cooperation and professional relationships. Worn wooden furniture, muted natural daylight, documentary photography composition, no operational diagrams or readable text.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "diplomat",
+        "team_leader"
+      ],
+      "attribute": "willpower",
+      "production": {
+        "paper": 0.7
+      },
+      "cost": {
+        "materials": {
+          "cloth": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "training_cost": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "underground_press",
+      "name": "Underground Press",
+      "description": "Create fictional community notices and support local morale.",
+      "art_prompt": "Historically inspired 1939\u20131945 European civilian interior representing underground press in a fictional game world. Create fictional community notices and support local morale. Worn wooden furniture, muted natural daylight, documentary photography composition, no operational diagrams or readable text.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "journalist",
+        "underground_publisher"
+      ],
+      "attribute": "intelligence",
+      "production": {
+        "paper": 0.7
+      },
+      "cost": {
+        "materials": {
+          "cloth": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "production_bonus": 0.009
+      },
+      "requirements": {
+        "safe_house": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "archive",
+      "name": "Archive",
+      "description": "Preserve personal memories, records and fictional chronicle entries.",
+      "art_prompt": "Historically inspired 1939\u20131945 European civilian interior representing archive in a fictional game world. Preserve personal memories, records and fictional chronicle entries. Worn wooden furniture, muted natural daylight, documentary photography composition, no operational diagrams or readable text.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "teacher",
+        "intelligence_analyst"
+      ],
+      "attribute": "perception",
+      "production": {
+        "archival_paper": 0.7
+      },
+      "cost": {
+        "materials": {
+          "cloth": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "expedition_duration": 0.009
+      },
+      "requirements": {
+        "safe_house": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "training_centre",
+      "name": "Training Centre",
+      "description": "Support skill development and everyday education.",
+      "art_prompt": "Historically inspired 1939\u20131945 European civilian interior representing training centre in a fictional game world. Support skill development and everyday education. Worn wooden furniture, muted natural daylight, documentary photography composition, no operational diagrams or readable text.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "teacher",
+        "veteran"
+      ],
+      "attribute": "willpower",
+      "production": {
+        "cloth": 0.7
+      },
+      "cost": {
+        "materials": {
+          "cloth": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "training_cost": 0.009
+      },
+      "requirements": {
+        "safe_house": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "relief_centre",
+      "name": "Relief Centre",
+      "description": "Coordinate abstract community assistance and recovery.",
+      "art_prompt": "Historically inspired 1939\u20131945 European civilian interior representing relief centre in a fictional game world. Coordinate abstract community assistance and recovery. Worn wooden furniture, muted natural daylight, documentary photography composition, no operational diagrams or readable text.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "humanitarian",
+        "rescue_coordinator"
+      ],
+      "attribute": "willpower",
+      "production": {
+        "medical_fabric": 0.7
+      },
+      "cost": {
+        "materials": {
+          "cloth": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "production_bonus": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "intelligence_office",
+      "name": "Intelligence Office",
+      "description": "Organize fictional mission records and evaluate abstract information quality.",
+      "art_prompt": "Historically inspired 1939\u20131945 European civilian interior representing information office in a fictional game world. Organize fictional mission records and evaluate abstract information quality. Worn wooden furniture, muted natural daylight, documentary photography composition, no operational diagrams or readable text.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "intelligence_analyst",
+        "observer"
+      ],
+      "attribute": "perception",
+      "production": {
+        "paper": 0.7
+      },
+      "cost": {
+        "materials": {
+          "cloth": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "expedition_duration": 0.009
+      },
+      "requirements": {
+        "safe_house": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "coordination_centre",
+      "name": "Coordination Centre",
+      "description": "Support fictional international cooperation and administrative coordination.",
+      "art_prompt": "Historically inspired 1939\u20131945 European civilian interior representing coordination centre in a fictional game world. Support fictional international cooperation and administrative coordination. Worn wooden furniture, muted natural daylight, documentary photography composition, no operational diagrams or readable text.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "network_coordinator",
+        "diplomat"
+      ],
+      "attribute": "intelligence",
+      "production": {
+        "brass": 0.7
+      },
+      "cost": {
+        "materials": {
+          "cloth": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "production_bonus": 0.009
+      },
+      "requirements": {
+        "safe_house": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    }
+  ]
+}

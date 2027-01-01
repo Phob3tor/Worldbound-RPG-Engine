@@ -11,12 +11,19 @@ const requirements=[
  ['species','Species','species'],
  ['subtypes','Subtype','subtype'],
  ['origins','Origin','origin'],
+ ['anatomies','Anatomy type','anatomy_id'],
+ ['sizes','Size class','size_id'],
+ ['movements','Movement type','movement_ids'],
+ ['habitats','Natural habitat','habitat_ids'],
+ ['taxa','Species','taxon_id'],
 ] as const;
 function list(a:any,key:string):string[]{
- const x=a[key];return Array.isArray(x)?x.filter((v):v is string=>typeof v==='string'):[];
+ const x=a[key]??a.requirements?.[key];return Array.isArray(x)?x.filter((v):v is string=>typeof v==='string'):[];
 }
 function label(content:any,key:string,id:string):string{
  if(key==='classes'||key==='factions')return tr(content?.[key]?.find((x:any)=>x.id===id)?.name??id);
+ if(key==='taxa'){for(const spec of Object.values(content?.species??{}) as any[]){const match=spec.subtypes?.find((x:any)=>x.taxon_id===id);if(match)return tr(match.taxon_name??match.name)}}
+ const anatomyTable=({anatomies:'types',sizes:'sizes',movements:'movements',habitats:'habitats'} as Record<string,string>)[key];if(anatomyTable)return tr(content?.anatomy?.[anatomyTable]?.[id]?.name??id.replaceAll('_',' '));
  if(key==='subtypes'){for(const spec of Object.values(content?.species??{}) as any[]){const match=spec.subtypes?.find((x:any)=>x.id===id);if(match)return tr(match.name)}}
  return tr(id.replaceAll('_',' '));
 }
@@ -26,7 +33,7 @@ export function abilityEligible(a:any,c:any):boolean{
  return Object.entries(a.groups??{}).every(([dim,values])=>!Array.isArray(values)||values.includes((c.groups??c.state?.groups??{})[dim]))&&requirements.every(([field,,stateKey])=>{
   const allowed=list(a,field);
   const own=c[stateKey]??c.state?.[stateKey];
-  return !allowed.length||allowed.includes(own);
+  return !allowed.length||(Array.isArray(own)?own.some(v=>allowed.includes(v)):allowed.includes(own));
  });
 }
 export function abilityUsable(a:any,c:any):boolean{

@@ -1,0 +1,108 @@
+"""Test real 1.4.0 -> 1.5.0 migrations in two separate processes.
+
+Called from run_worldbound_140_upgrade.sh against a shipped baseline ZIP,
+using only disposable data and module directories.
+"""
+import hashlib, io, json, os, sqlite3
+from pathlib import Path
+from fastapi.testclient import TestClient
+from PIL import Image
+from ud.main import app
+
+DATA=Path(os.environ["UD_DATA"])
+WORLDS=("underworld-dynasty","modern-horror","arena-of-empires","arcane-realms","legends-of-olympus","galactic-dominion")
+PASSWORD="worldbound-upgrade-test-only"
+def sha(content): return hashlib.sha256(content).hexdigest()
+def request(c,method,path,**kwargs):
+    r=c.request(method,"/api/"+path,**kwargs)
+    assert r.is_success,(method,path,r.status_code,r.text[:1000])
+    return r
+def register(c,module,username):
+    a=request(c,"POST","auth/register",json={"username":username,"password":PASSWORD,"game_mode":"sandbox","module_id":module}).json()
+    c.headers["X-UD-Profile"]=a["id"]
+    return a
+def auth(c,module,prior):
+    a=request(c,"POST","auth/login",json={"username":"upgrade-"+module,"password":PASSWORD}).json()
+    c.headers["X-UD-Profile"]=a["id"]
+    assert a["id"]==prior["account"] and a["module_id"]==module
+    return a
+def logout(c):
+    request(c,"POST","auth/logout");c.headers.pop("X-UD-Profile",None)
+def prepare(c):
+    stores={}
+    for i,module in enumerate(WORLDS):
+        a=register(c,module,"upgrade-"+module)
+        request(c,"PATCH","settings",json={"comfy_mode":"mock","bio_language":"de","art_direction":{"global_style":"anime"}})
+        buf=io.BytesIO()
+        Image.new("RGB",(96,96),(20*i,73,125)).save(buf,format="JPEG")
+        media=request(c,"POST","media",files={"file":("portrait.jpg",buf.getvalue(),"image/jpeg")}).json()
+        mid=media["id"]
+        catalog=request(c,"GET","content").json()
+        from ud.content import module_scope
+        from ud.shared_assets import store_shared
+        key="class:"+catalog["classes"][0]["id"]
+        with module_scope(module):
+            shared=store_shared(module,"background",key,buf.getvalue(),{"prompt":"Baseline example art","seed":44})
+        shared_hash=sha(request(c,"GET","media/"+shared).content)
+        char=request(c,"POST","characters",json={"seed":100+i,"overrides":{"rank":6,"archetype":catalog["classes"][0]["id"]},"portrait":mid}).json()
+        cid=char["id"]
+        request(c,"PATCH","characters/"+cid,json={"level":30,"favorite":True})
+        # Fund a disposable fixture, then use the real 1.4 inventory API to
+        # acquire/equip a catalog item that is compatible with this recruit.
+        from ud.db import Session,Account
+        from ud.gear_rules import compatible_gear
+        from ud.content import read
+        with Session() as db:
+            row=db.get(Account,a["id"]);row.training=10000;db.commit()
+        st=request(c,"GET","characters/"+cid).json()["state"]
+        with module_scope(module):
+            gear=next((x for x in read("equipment") if compatible_gear(x,st)),None)
+        assert gear is not None,module
+        request(c,"POST","inventory/buy",json={"item":gear["id"]})
+        request(c,"POST","inventory/equip",json={"item":gear["id"],"character":cid})
+        battle=request(c,"POST","battles",json={"mode":"arena","members":[cid],"size":1,"rank":1,"level":1,"seed":100,"control":"auto"}).json()
+        char=request(c,"GET","characters/"+cid).json()
+        a=request(c,"GET","auth/me").json()
+        raw=request(c,"POST","portable/export",json={"kind":"profile"}).content
+        (DATA/(module+".zip")).write_bytes(raw)
+        stores[module]={"account":a["id"],"prefs":a["settings"],"character":char,"battle":battle["id"],"image":sha(request(c,"GET","media/"+mid).content),"shared_id":shared,"shared_hash":shared_hash}
+        logout(c)
+        print("Created baseline",module,flush=True)
+    (DATA/"before.json").write_text(json.dumps(stores))
+def verify(c):
+    stores=json.loads((DATA/"before.json").read_text())
+    for module,old in stores.items():
+        a=auth(c,module,old)
+        assert a["settings"]==old["prefs"],module
+        char=request(c,"GET","characters/"+old["character"]["id"]).json()
+        assert char["state"]==old["character"]["state"],module
+        assert char["stats"]==old["character"]["stats"] and char["portrait"]==old["character"]["portrait"],module
+        assert not char["state"].get("traits") and not char["state"].get("attribute_potential"),module
+        assert char["state"]["equipment"]==old["character"]["state"]["equipment"] and char["state"]["equipment"],module
+        assert sha(request(c,"GET","media/"+char["portrait"]).content)==old["image"],module
+        assert sha(request(c,"GET","media/"+old["shared_id"]).content)==old["shared_hash"],module
+        b=request(c,"GET","battles/"+old["battle"]).json();assert b["status"]=="active"
+        b=request(c,"POST","battles/"+old["battle"]+"/move",json={"auto":True,"steps":1000}).json();assert b["status"]=="complete"
+        logout(c)
+        register(c,module,"restored-"+module)
+        report=request(c,"POST","portable/import",files={"file":("profile.zip",(DATA/(module+".zip")).read_bytes(),"application/zip")}).json()
+        assert report["characters"]==1
+        imported=request(c,"GET","characters").json()["characters"][0];assert imported["archetype"]==char["archetype"]
+        restored=request(c,"GET","characters/"+imported["id"]).json()
+        assert restored["stats"]==old["character"]["stats"],module
+        assert restored["state"]["equipment"]==old["character"]["state"]["equipment"],module
+        assert imported["portrait"] and imported["portrait"]!=char["portrait"]
+        with Image.open(io.BytesIO(request(c,"GET","media/"+imported["portrait"]).content)) as img:
+            assert img.size==(96,96) and img.format=="JPEG"
+        logout(c)
+        print("PASS 1.4 -> 1.5 SQLite + profile roundtrip",module,flush=True)
+    backups=list((DATA/"backups").glob("before-worldbound-*.sqlite3"));assert backups
+    with sqlite3.connect(max(backups,key=lambda p:p.stat().st_mtime)) as db:
+        assert db.execute("pragma integrity_check").fetchone()[0]=="ok"
+        assert db.execute("select count(*) from accounts").fetchone()[0]==len(WORLDS)
+    with sqlite3.connect(DATA/"underworld.sqlite3") as db:
+        assert db.execute("pragma integrity_check").fetchone()[0]=="ok"
+    print("PASS migration backup and SQLite integrity",flush=True)
+if __name__=="__main__":
+    with TestClient(app) as c:
+        (prepare if os.environ["WB_UPGRADE_PHASE"]=="before" else verify)(c)

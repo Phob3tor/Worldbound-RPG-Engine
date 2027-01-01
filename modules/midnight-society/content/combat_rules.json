@@ -1,0 +1,491 @@
+{
+  "basic_type": "physical",
+  "basic_name": "Basic Action",
+  "disarm_types": [
+    "physical"
+  ],
+  "revive_cap": 1,
+  "enforce_ability_classes": true,
+  "effect_aware_ai": true,
+  "attrition": {
+    "start": 10,
+    "damage_per_round": 0.047,
+    "damage_cap": 0.85,
+    "recovery_per_round": 0.075,
+    "recovery_cap": 0.8
+  },
+  "status_combos": [
+    {
+      "id": "midnight_combo_0",
+      "name": "Shared Assessment",
+      "required_statuses": [
+        "marked"
+      ],
+      "damage_types": [
+        "precision"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.08,
+      "effects": [
+        {
+          "op": "status",
+          "status": "exposed",
+          "duration": 1,
+          "chance": 0.6
+        }
+      ],
+      "consume_statuses": [
+        "marked"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "midnight_combo_1",
+      "name": "Temporary Opening",
+      "required_statuses": [
+        "distraction"
+      ],
+      "damage_types": [
+        "tactical"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.08,
+      "effects": [
+        {
+          "op": "status",
+          "status": "slowed",
+          "duration": 1,
+          "chance": 0.6
+        }
+      ],
+      "consume_statuses": [
+        "distraction"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "midnight_combo_2",
+      "name": "Analytical Concord",
+      "required_statuses": [
+        "redacted"
+      ],
+      "damage_types": [
+        "technical"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.08,
+      "effects": [
+        {
+          "op": "status",
+          "status": "technical_interference",
+          "duration": 1,
+          "chance": 0.6
+        }
+      ],
+      "consume_statuses": [
+        "redacted"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "midnight_combo_3",
+      "name": "Information Advantage",
+      "required_statuses": [
+        "compromised"
+      ],
+      "damage_types": [
+        "pressure"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.08,
+      "effects": [
+        {
+          "op": "status",
+          "status": "shaken",
+          "duration": 1,
+          "chance": 0.6
+        }
+      ],
+      "consume_statuses": [
+        "compromised"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "midnight_combo_4",
+      "name": "Gadget Coordination",
+      "required_statuses": [
+        "technical_interference"
+      ],
+      "damage_types": [
+        "disruptive"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.08,
+      "effects": [
+        {
+          "op": "status",
+          "status": "redacted",
+          "duration": 1,
+          "chance": 0.6
+        }
+      ],
+      "consume_statuses": [
+        "technical_interference"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "midnight_combo_5",
+      "name": "Team Momentum",
+      "required_statuses": [
+        "fatigue"
+      ],
+      "damage_types": [
+        "impact"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.08,
+      "effects": [
+        {
+          "op": "status",
+          "status": "weakened",
+          "duration": 1,
+          "chance": 0.6
+        }
+      ],
+      "consume_statuses": [
+        "fatigue"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    }
+  ],
+  "max_combo_chain": 2,
+  "forms": [
+    {
+      "id": "diplomat",
+      "name": "Diplomat",
+      "mods": {
+        "accuracy": 0.045
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "businessperson",
+      "name": "Businessperson",
+      "mods": {
+        "evasion": 0.045
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "journalist",
+      "name": "Journalist",
+      "mods": {
+        "status_accuracy": 0.045
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "art_collector",
+      "name": "Art Collector",
+      "mods": {
+        "status_resistance": 0.045
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "scientific_advisor",
+      "name": "Scientific Advisor",
+      "mods": {
+        "initiative": 0.045
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "hotel_guest",
+      "name": "Hotel Guest",
+      "mods": {
+        "defense": 0.045
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "event_guest",
+      "name": "Event Guest",
+      "mods": {
+        "accuracy": 0.045
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "technical_specialist",
+      "name": "Technical Specialist",
+      "mods": {
+        "evasion": 0.045
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "private_detective",
+      "name": "Private Detective",
+      "mods": {
+        "status_accuracy": 0.045
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "luxury_traveler",
+      "name": "Luxury Traveler",
+      "mods": {
+        "status_resistance": 0.045
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "legal_advisor",
+      "name": "Legal Advisor",
+      "mods": {
+        "initiative": 0.045
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "security_employee",
+      "name": "Security Employee",
+      "mods": {
+        "defense": 0.045
+      },
+      "abilities": [],
+      "replace_abilities": false
+    }
+  ],
+  "encounter": {
+    "stability_name": "Operational Readiness",
+    "initial_stability": 78,
+    "round_delta": 0,
+    "individual_initial": 70,
+    "individual_round_delta": 0,
+    "max_active": 2,
+    "max_layers": 6,
+    "rules": [
+      {
+        "id": "formal_reception",
+        "name": "Formal Reception",
+        "description": "Temporary, bounded fictional operation condition.",
+        "duration": 2,
+        "priority": 45,
+        "conflicts": [],
+        "trigger": {
+          "round": 2
+        },
+        "mods": {
+          "status_resistance": 0.04
+        },
+        "classes": [
+          "diplomat",
+          "socialite",
+          "negotiator"
+        ]
+      },
+      {
+        "id": "time_pressure",
+        "name": "Time Pressure",
+        "description": "Temporary, bounded fictional operation condition.",
+        "duration": 2,
+        "priority": 50,
+        "conflicts": [],
+        "trigger": {
+          "round": 4
+        },
+        "mods": {
+          "initiative": 0.05
+        }
+      },
+      {
+        "id": "technical_screen",
+        "name": "Technical Screen",
+        "description": "Temporary, bounded fictional operation condition.",
+        "duration": 2,
+        "priority": 55,
+        "conflicts": [
+          "open_exchange"
+        ],
+        "trigger": {
+          "round": 3
+        },
+        "mods": {
+          "defense": 0.06
+        },
+        "classes": [
+          "engineer",
+          "scientist",
+          "gadgeteer"
+        ]
+      },
+      {
+        "id": "open_exchange",
+        "name": "Open Exchange",
+        "description": "Temporary, bounded fictional operation condition.",
+        "duration": 2,
+        "priority": 55,
+        "conflicts": [
+          "technical_screen"
+        ],
+        "trigger": {
+          "round": 5
+        },
+        "mods": {
+          "healing": 0.05
+        }
+      },
+      {
+        "id": "prepared_briefing",
+        "name": "Prepared Briefing",
+        "description": "Temporary, bounded fictional operation condition.",
+        "duration": 2,
+        "priority": 35,
+        "conflicts": [],
+        "trigger": {
+          "round": 2
+        },
+        "mods": {
+          "accuracy": 0.05
+        },
+        "resource_regen": {
+          "intel": 1
+        }
+      },
+      {
+        "id": "diplomatic_pause",
+        "name": "Diplomatic Pause",
+        "description": "Temporary, bounded fictional operation condition.",
+        "duration": 2,
+        "priority": 65,
+        "conflicts": [],
+        "trigger": {
+          "phase": 2
+        },
+        "mods": {
+          "status_resistance": 0.06
+        },
+        "clear_statuses": [
+          "stunned",
+          "silenced"
+        ]
+      },
+      {
+        "id": "tight_focus",
+        "name": "Tight Focus",
+        "description": "Temporary, bounded fictional operation condition.",
+        "duration": 2,
+        "priority": 45,
+        "conflicts": [],
+        "trigger": {
+          "round": 6
+        },
+        "mods": {
+          "status_accuracy": 0.05
+        }
+      },
+      {
+        "id": "resource_review",
+        "name": "Resource Review",
+        "description": "Temporary, bounded fictional operation condition.",
+        "duration": 2,
+        "priority": 35,
+        "conflicts": [],
+        "trigger": {
+          "round": 7
+        },
+        "mods": {},
+        "resource_regen": {
+          "focus": 1,
+          "influence": 1
+        }
+      }
+    ]
+  },
+  "operations": {
+    "intel_resource": "intel",
+    "influence_resource": "influence",
+    "team_intel_max": 20,
+    "team_intel_start": 0,
+    "team_influence_max": 20,
+    "team_influence_start": 0,
+    "exposure_start": 0,
+    "exposure_thresholds": [
+      {
+        "id": "unknown",
+        "name": "Unknown",
+        "at": 0,
+        "description": "No penalties; every ordinary RPG tactic remains available.",
+        "mods": {},
+        "opponent_intel": 0
+      },
+      {
+        "id": "observed",
+        "name": "Observed",
+        "at": 20,
+        "description": "Opponent gains one team Intel; no defensive penalty.",
+        "mods": {},
+        "opponent_intel": 1
+      },
+      {
+        "id": "suspected",
+        "name": "Suspected",
+        "at": 40,
+        "description": "Small evasion penalty and opponent gains one Intel.",
+        "mods": {
+          "evasion": -0.025
+        },
+        "opponent_intel": 1
+      },
+      {
+        "id": "identified",
+        "name": "Identified",
+        "at": 60,
+        "description": "Defensive advantage reduced modestly; opponent gains two Intel.",
+        "mods": {
+          "defense": -0.045,
+          "evasion": -0.035
+        },
+        "opponent_intel": 2
+      },
+      {
+        "id": "compromised",
+        "name": "Compromised",
+        "at": 80,
+        "description": "Modest defense and status resistance penalty; opponent gains three Intel. Not automatic defeat.",
+        "mods": {
+          "defense": -0.075,
+          "evasion": -0.045,
+          "status_resistance": -0.035
+        },
+        "opponent_intel": 3
+      }
+    ],
+    "negotiation": {
+      "enabled": true,
+      "round_limit": 10,
+      "goal": 14
+    }
+  }
+}

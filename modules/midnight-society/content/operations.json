@@ -1,0 +1,1532 @@
+{
+  "enabled": true,
+  "locations": [
+    {
+      "id": "port_azure",
+      "name": "Port Azure",
+      "description": "A Mediterranean shoreline with pastel facades, vintage ferries and a busy arts festival. Its merchants disagree about the Directorate’s financial promises."
+    },
+    {
+      "id": "vesper_heights",
+      "name": "Vesper Heights",
+      "description": "An alpine resort with wood-panelled lounges, shuttered chalets and snowy terraces. Its staff host visitors from many organisations."
+    },
+    {
+      "id": "meridian_city",
+      "name": "Meridian City",
+      "description": "An international capital with anonymous glass offices, monumental plazas and cafes filled with political debate."
+    },
+    {
+      "id": "hotel_nocturne",
+      "name": "Hotel Nocturne",
+      "description": "A luxurious hotel of velvet drapery, brass fittings, warm lamps and attentive concierges. A misplaced guestbook provides a narrative clue."
+    },
+    {
+      "id": "ivory_casino",
+      "name": "The Ivory Casino",
+      "description": "An elegant fictional club with ivory-coloured decor, patterned carpet and velvet curtains. Meetings of patrons are represented as bounded social challenges, not wagering."
+    },
+    {
+      "id": "blackwater_embassy",
+      "name": "Blackwater Embassy",
+      "description": "A diplomatic complex with formal gardens, conference rooms and an impressive reception hall; cooperation is contested but possible."
+    },
+    {
+      "id": "helix_island",
+      "name": "Helix Island",
+      "description": "An isolated research island with mid-century laboratories and bright terraces; researchers insist that their fictional prototypes belong under civilian oversight."
+    },
+    {
+      "id": "continental_express",
+      "name": "The Continental Express",
+      "description": "A fictional luxury train with polished wood, art-deco restaurant cars and snowy landscapes framed by compartment windows."
+    },
+    {
+      "id": "ashford_manor",
+      "name": "Ashford Manor",
+      "description": "A stately country estate whose owner collects unusual inventions, artworks and provocative guests."
+    },
+    {
+      "id": "silver_coast",
+      "name": "Silver Coast",
+      "description": "A sunny coast of villas, vintage sports cars, sailboats and coastal cafes where travellers compare stories."
+    },
+    {
+      "id": "glass_pavilion",
+      "name": "The Glass Pavilion",
+      "description": "A modernist art gallery whose public exhibitions conceal a contentious abstract provenance dispute."
+    },
+    {
+      "id": "white_summit",
+      "name": "White Summit",
+      "description": "A snowy research enclave, with a warm common room set against pale mountains and vintage meteorological displays."
+    },
+    {
+      "id": "copper_district",
+      "name": "The Copper District",
+      "description": "A brick industrial neighbourhood with elevated rail lines and empty assembly floors, where records of an interrupted project are argued over."
+    },
+    {
+      "id": "blue_horizon",
+      "name": "Blue Horizon",
+      "description": "A fictional ocean liner with bright promenade decks, an elegant dining room and lounges filled with guests of competing organisations."
+    },
+    {
+      "id": "observatory_seven",
+      "name": "Observatory Seven",
+      "description": "A remote observatory surrounded by mountain silhouettes; an unpublished fictional finding is the subject of arbitration."
+    },
+    {
+      "id": "midnight_headquarters",
+      "name": "Midnight Headquarters",
+      "description": "A severe modernist headquarters with dramatic windows and a neutral conference atrium, where the Directorate’s competing ideals finally meet."
+    }
+  ],
+  "operations": [
+    {
+      "id": "meridian_initial",
+      "name": "The Meridian Assignment",
+      "description": "An original fictional operation centred on Meridian City with documented, bounded objectives.",
+      "mode": "classified",
+      "scene": "meridian_city",
+      "rank": 1,
+      "level": 3,
+      "size": 2,
+      "stages": [
+        {
+          "type": "briefing",
+          "name": "Mission Briefing",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "meridian_city",
+          "choices": [
+            {
+              "id": "analyse",
+              "name": "Analyse the Briefing",
+              "description": "Begin with a small abstract Intel advantage.",
+              "focus": "intel"
+            },
+            {
+              "id": "liaise",
+              "name": "Liaise with the Delegation",
+              "description": "Begin with bounded Influence.",
+              "focus": "influence"
+            }
+          ]
+        },
+        {
+          "type": "preparation",
+          "name": "Team Preparation",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "hotel_nocturne",
+          "choices": [
+            {
+              "id": "protect",
+              "name": "Protect the Team",
+              "description": "Prepare a small defensive reserve.",
+              "focus": "protection"
+            },
+            {
+              "id": "discretion",
+              "name": "Quiet Professionalism",
+              "description": "Prepare abstract Exposure reduction.",
+              "focus": "exposure"
+            }
+          ]
+        },
+        {
+          "type": "tactical",
+          "name": "Final Assessment",
+          "description": "Complete the bounded fictional RPG objective or a conventional tactical victory.",
+          "scene": "meridian_city",
+          "objectives": [
+            {
+              "id": "intel_at_least",
+              "name": "Collect Intelligence",
+              "kind": "intel_at_least",
+              "target": 4
+            }
+          ],
+          "logic": "any",
+          "allow_defeat": true
+        },
+        {
+          "type": "debriefing",
+          "name": "Mission Debriefing",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "meridian_city",
+          "choices": [
+            {
+              "id": "record",
+              "name": "Record the Conclusion",
+              "description": "Save a fictional operation record.",
+              "focus": "intel"
+            },
+            {
+              "id": "recognise",
+              "name": "Recognise Contributors",
+              "description": "Record the delegation’s represented interests.",
+              "focus": "influence"
+            }
+          ]
+        }
+      ],
+      "reward": {
+        "training": 20,
+        "promotion": 12
+      }
+    },
+    {
+      "id": "hotel_correspondence",
+      "name": "The Nocturne Correspondence",
+      "description": "An original fictional operation centred on Hotel Nocturne with documented, bounded objectives.",
+      "mode": "counterintelligence",
+      "scene": "hotel_nocturne",
+      "rank": 1,
+      "level": 8,
+      "size": 2,
+      "stages": [
+        {
+          "type": "briefing",
+          "name": "Mission Briefing",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "hotel_nocturne",
+          "choices": [
+            {
+              "id": "analyse",
+              "name": "Analyse the Briefing",
+              "description": "Begin with a small abstract Intel advantage.",
+              "focus": "intel"
+            },
+            {
+              "id": "liaise",
+              "name": "Liaise with the Delegation",
+              "description": "Begin with bounded Influence.",
+              "focus": "influence"
+            }
+          ]
+        },
+        {
+          "type": "exploration",
+          "name": "Scheduled Meeting",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "ivory_casino",
+          "choices": [
+            {
+              "id": "review",
+              "name": "Review the Public Record",
+              "description": "Add a small Intel score.",
+              "focus": "intel"
+            },
+            {
+              "id": "cooperate",
+              "name": "Cooperate with the Host",
+              "description": "Add a bounded Influence score.",
+              "focus": "influence"
+            }
+          ]
+        },
+        {
+          "type": "analysis",
+          "name": "Public Record Review",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "blackwater_embassy",
+          "choices": [
+            {
+              "id": "compare",
+              "name": "Compare Fictional Records",
+              "description": "Add a small Intel score.",
+              "focus": "intel"
+            },
+            {
+              "id": "support",
+              "name": "Prepare a Contingency",
+              "description": "Add a bounded defensive reserve.",
+              "focus": "protection"
+            }
+          ]
+        },
+        {
+          "type": "tactical",
+          "name": "Final Assessment",
+          "description": "Complete the bounded fictional RPG objective or a conventional tactical victory.",
+          "scene": "hotel_nocturne",
+          "objectives": [
+            {
+              "id": "reveal_information",
+              "name": "Reveal Defined Information",
+              "kind": "reveal_information",
+              "target": 2
+            }
+          ],
+          "logic": "any",
+          "allow_defeat": true
+        },
+        {
+          "type": "debriefing",
+          "name": "Mission Debriefing",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "ivory_casino",
+          "choices": [
+            {
+              "id": "record",
+              "name": "Record the Conclusion",
+              "description": "Save a fictional operation record.",
+              "focus": "intel"
+            },
+            {
+              "id": "recognise",
+              "name": "Recognise Contributors",
+              "description": "Record the delegation’s represented interests.",
+              "focus": "influence"
+            }
+          ]
+        }
+      ],
+      "reward": {
+        "training": 26,
+        "promotion": 16
+      }
+    },
+    {
+      "id": "ivory_guest",
+      "name": "The Ivory Reception",
+      "description": "An original fictional operation centred on The Ivory Casino with documented, bounded objectives.",
+      "mode": "high_society",
+      "scene": "ivory_casino",
+      "rank": 2,
+      "level": 14,
+      "size": 2,
+      "stages": [
+        {
+          "type": "briefing",
+          "name": "Mission Briefing",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "ivory_casino",
+          "choices": [
+            {
+              "id": "analyse",
+              "name": "Analyse the Briefing",
+              "description": "Begin with a small abstract Intel advantage.",
+              "focus": "intel"
+            },
+            {
+              "id": "liaise",
+              "name": "Liaise with the Delegation",
+              "description": "Begin with bounded Influence.",
+              "focus": "influence"
+            }
+          ]
+        },
+        {
+          "type": "social",
+          "name": "Social Encounter",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "blackwater_embassy",
+          "choices": [
+            {
+              "id": "rapport",
+              "name": "Build Rapport",
+              "description": "Add a small Influence score.",
+              "focus": "influence"
+            },
+            {
+              "id": "respect",
+              "name": "Respect the Setting",
+              "description": "Reduce abstract Exposure.",
+              "focus": "exposure"
+            }
+          ]
+        },
+        {
+          "type": "negotiation",
+          "name": "Professional Deliberation",
+          "description": "Reach an abstract agreement through bounded Influence. No HP combat is required.",
+          "scene": "ivory_casino",
+          "objectives": [
+            {
+              "id": "convince",
+              "name": "Reach a Consensus",
+              "kind": "convince",
+              "target": 8
+            }
+          ],
+          "logic": "any",
+          "allow_defeat": false
+        },
+        {
+          "type": "debriefing",
+          "name": "Mission Debriefing",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "ivory_casino",
+          "choices": [
+            {
+              "id": "record",
+              "name": "Record the Conclusion",
+              "description": "Save a fictional operation record.",
+              "focus": "intel"
+            },
+            {
+              "id": "recognise",
+              "name": "Recognise Contributors",
+              "description": "Record the delegation’s represented interests.",
+              "focus": "influence"
+            }
+          ]
+        }
+      ],
+      "reward": {
+        "training": 32,
+        "promotion": 20
+      }
+    },
+    {
+      "id": "train_dossier",
+      "name": "The Continental File",
+      "description": "An original fictional operation centred on The Continental Express with documented, bounded objectives.",
+      "mode": "classified",
+      "scene": "continental_express",
+      "rank": 2,
+      "level": 20,
+      "size": 3,
+      "stages": [
+        {
+          "type": "briefing",
+          "name": "Mission Briefing",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "continental_express",
+          "choices": [
+            {
+              "id": "analyse",
+              "name": "Analyse the Briefing",
+              "description": "Begin with a small abstract Intel advantage.",
+              "focus": "intel"
+            },
+            {
+              "id": "liaise",
+              "name": "Liaise with the Delegation",
+              "description": "Begin with bounded Influence.",
+              "focus": "influence"
+            }
+          ]
+        },
+        {
+          "type": "preparation",
+          "name": "Team Preparation",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "ashford_manor",
+          "choices": [
+            {
+              "id": "protect",
+              "name": "Protect the Team",
+              "description": "Prepare a small defensive reserve.",
+              "focus": "protection"
+            },
+            {
+              "id": "discretion",
+              "name": "Quiet Professionalism",
+              "description": "Prepare abstract Exposure reduction.",
+              "focus": "exposure"
+            }
+          ]
+        },
+        {
+          "type": "exploration",
+          "name": "Scheduled Meeting",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "silver_coast",
+          "choices": [
+            {
+              "id": "review",
+              "name": "Review the Public Record",
+              "description": "Add a small Intel score.",
+              "focus": "intel"
+            },
+            {
+              "id": "cooperate",
+              "name": "Cooperate with the Host",
+              "description": "Add a bounded Influence score.",
+              "focus": "influence"
+            }
+          ]
+        },
+        {
+          "type": "tactical",
+          "name": "Tactical Assessment",
+          "description": "Complete the bounded fictional RPG objective or a conventional tactical victory.",
+          "scene": "continental_express",
+          "objectives": [
+            {
+              "id": "link_information",
+              "name": "Connect Information",
+              "kind": "link_information",
+              "target": 2
+            }
+          ],
+          "logic": "any",
+          "allow_defeat": true
+        },
+        {
+          "type": "analysis",
+          "name": "Public Record Review",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "ashford_manor",
+          "choices": [
+            {
+              "id": "compare",
+              "name": "Compare Fictional Records",
+              "description": "Add a small Intel score.",
+              "focus": "intel"
+            },
+            {
+              "id": "support",
+              "name": "Prepare a Contingency",
+              "description": "Add a bounded defensive reserve.",
+              "focus": "protection"
+            }
+          ]
+        },
+        {
+          "type": "tactical",
+          "name": "Final Assessment",
+          "description": "Complete the bounded fictional RPG objective or a conventional tactical victory.",
+          "scene": "continental_express",
+          "objectives": [
+            {
+              "id": "link_information",
+              "name": "Connect Information",
+              "kind": "link_information",
+              "target": 2
+            }
+          ],
+          "logic": "any",
+          "allow_defeat": true,
+          "boss": "operation_last_train"
+        },
+        {
+          "type": "debriefing",
+          "name": "Mission Debriefing",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "continental_express",
+          "choices": [
+            {
+              "id": "record",
+              "name": "Record the Conclusion",
+              "description": "Save a fictional operation record.",
+              "focus": "intel"
+            },
+            {
+              "id": "recognise",
+              "name": "Recognise Contributors",
+              "description": "Record the delegation’s represented interests.",
+              "focus": "influence"
+            }
+          ]
+        }
+      ],
+      "reward": {
+        "training": 38,
+        "promotion": 24
+      }
+    },
+    {
+      "id": "port_record",
+      "name": "The Port Azure Review",
+      "description": "An original fictional operation centred on Port Azure with documented, bounded objectives.",
+      "mode": "counterintelligence",
+      "scene": "port_azure",
+      "rank": 3,
+      "level": 25,
+      "size": 3,
+      "stages": [
+        {
+          "type": "briefing",
+          "name": "Mission Briefing",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "port_azure",
+          "choices": [
+            {
+              "id": "analyse",
+              "name": "Analyse the Briefing",
+              "description": "Begin with a small abstract Intel advantage.",
+              "focus": "intel"
+            },
+            {
+              "id": "liaise",
+              "name": "Liaise with the Delegation",
+              "description": "Begin with bounded Influence.",
+              "focus": "influence"
+            }
+          ]
+        },
+        {
+          "type": "exploration",
+          "name": "Scheduled Meeting",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "vesper_heights",
+          "choices": [
+            {
+              "id": "review",
+              "name": "Review the Public Record",
+              "description": "Add a small Intel score.",
+              "focus": "intel"
+            },
+            {
+              "id": "cooperate",
+              "name": "Cooperate with the Host",
+              "description": "Add a bounded Influence score.",
+              "focus": "influence"
+            }
+          ]
+        },
+        {
+          "type": "analysis",
+          "name": "Public Record Review",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "meridian_city",
+          "choices": [
+            {
+              "id": "compare",
+              "name": "Compare Fictional Records",
+              "description": "Add a small Intel score.",
+              "focus": "intel"
+            },
+            {
+              "id": "support",
+              "name": "Prepare a Contingency",
+              "description": "Add a bounded defensive reserve.",
+              "focus": "protection"
+            }
+          ]
+        },
+        {
+          "type": "tactical",
+          "name": "Final Assessment",
+          "description": "Complete the bounded fictional RPG objective or a conventional tactical victory.",
+          "scene": "port_azure",
+          "objectives": [
+            {
+              "id": "exposure_at_most",
+              "name": "Keep Exposure Limited",
+              "kind": "exposure_at_most",
+              "target": 60,
+              "rounds": 4
+            }
+          ],
+          "logic": "any",
+          "allow_defeat": true
+        },
+        {
+          "type": "debriefing",
+          "name": "Mission Debriefing",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "vesper_heights",
+          "choices": [
+            {
+              "id": "record",
+              "name": "Record the Conclusion",
+              "description": "Save a fictional operation record.",
+              "focus": "intel"
+            },
+            {
+              "id": "recognise",
+              "name": "Recognise Contributors",
+              "description": "Record the delegation’s represented interests.",
+              "focus": "influence"
+            }
+          ]
+        }
+      ],
+      "reward": {
+        "training": 44,
+        "promotion": 28
+      }
+    },
+    {
+      "id": "helix_review",
+      "name": "The Helix Oversight Session",
+      "description": "An original fictional operation centred on Helix Island with documented, bounded objectives.",
+      "mode": "classified",
+      "scene": "helix_island",
+      "rank": 3,
+      "level": 34,
+      "size": 3,
+      "stages": [
+        {
+          "type": "briefing",
+          "name": "Mission Briefing",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "helix_island",
+          "choices": [
+            {
+              "id": "analyse",
+              "name": "Analyse the Briefing",
+              "description": "Begin with a small abstract Intel advantage.",
+              "focus": "intel"
+            },
+            {
+              "id": "liaise",
+              "name": "Liaise with the Delegation",
+              "description": "Begin with bounded Influence.",
+              "focus": "influence"
+            }
+          ]
+        },
+        {
+          "type": "preparation",
+          "name": "Team Preparation",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "continental_express",
+          "choices": [
+            {
+              "id": "protect",
+              "name": "Protect the Team",
+              "description": "Prepare a small defensive reserve.",
+              "focus": "protection"
+            },
+            {
+              "id": "discretion",
+              "name": "Quiet Professionalism",
+              "description": "Prepare abstract Exposure reduction.",
+              "focus": "exposure"
+            }
+          ]
+        },
+        {
+          "type": "analysis",
+          "name": "Public Record Review",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "ashford_manor",
+          "choices": [
+            {
+              "id": "compare",
+              "name": "Compare Fictional Records",
+              "description": "Add a small Intel score.",
+              "focus": "intel"
+            },
+            {
+              "id": "support",
+              "name": "Prepare a Contingency",
+              "description": "Add a bounded defensive reserve.",
+              "focus": "protection"
+            }
+          ]
+        },
+        {
+          "type": "tactical",
+          "name": "Final Assessment",
+          "description": "Complete the bounded fictional RPG objective or a conventional tactical victory.",
+          "scene": "helix_island",
+          "objectives": [
+            {
+              "id": "solve_technical",
+              "name": "Resolve the Technical Score",
+              "kind": "solve_technical",
+              "target": 2
+            }
+          ],
+          "logic": "any",
+          "allow_defeat": true,
+          "boss": "operation_island_laboratory"
+        },
+        {
+          "type": "debriefing",
+          "name": "Mission Debriefing",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "continental_express",
+          "choices": [
+            {
+              "id": "record",
+              "name": "Record the Conclusion",
+              "description": "Save a fictional operation record.",
+              "focus": "intel"
+            },
+            {
+              "id": "recognise",
+              "name": "Recognise Contributors",
+              "description": "Record the delegation’s represented interests.",
+              "focus": "influence"
+            }
+          ]
+        }
+      ],
+      "reward": {
+        "training": 50,
+        "promotion": 32
+      }
+    },
+    {
+      "id": "blackwater_accord",
+      "name": "The Blackwater Accord",
+      "description": "An original fictional operation centred on Blackwater Embassy with documented, bounded objectives.",
+      "mode": "high_society",
+      "scene": "blackwater_embassy",
+      "rank": 4,
+      "level": 40,
+      "size": 3,
+      "stages": [
+        {
+          "type": "briefing",
+          "name": "Mission Briefing",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "blackwater_embassy",
+          "choices": [
+            {
+              "id": "analyse",
+              "name": "Analyse the Briefing",
+              "description": "Begin with a small abstract Intel advantage.",
+              "focus": "intel"
+            },
+            {
+              "id": "liaise",
+              "name": "Liaise with the Delegation",
+              "description": "Begin with bounded Influence.",
+              "focus": "influence"
+            }
+          ]
+        },
+        {
+          "type": "social",
+          "name": "Social Encounter",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "helix_island",
+          "choices": [
+            {
+              "id": "rapport",
+              "name": "Build Rapport",
+              "description": "Add a small Influence score.",
+              "focus": "influence"
+            },
+            {
+              "id": "respect",
+              "name": "Respect the Setting",
+              "description": "Reduce abstract Exposure.",
+              "focus": "exposure"
+            }
+          ]
+        },
+        {
+          "type": "negotiation",
+          "name": "Professional Deliberation",
+          "description": "Reach an abstract agreement through bounded Influence. No HP combat is required.",
+          "scene": "blackwater_embassy",
+          "objectives": [
+            {
+              "id": "convince",
+              "name": "Reach a Consensus",
+              "kind": "convince",
+              "target": 6
+            }
+          ],
+          "logic": "any",
+          "allow_defeat": false
+        },
+        {
+          "type": "analysis",
+          "name": "Public Record Review",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "blackwater_embassy",
+          "choices": [
+            {
+              "id": "compare",
+              "name": "Compare Fictional Records",
+              "description": "Add a small Intel score.",
+              "focus": "intel"
+            },
+            {
+              "id": "support",
+              "name": "Prepare a Contingency",
+              "description": "Add a bounded defensive reserve.",
+              "focus": "protection"
+            }
+          ]
+        },
+        {
+          "type": "debriefing",
+          "name": "Mission Debriefing",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "helix_island",
+          "choices": [
+            {
+              "id": "record",
+              "name": "Record the Conclusion",
+              "description": "Save a fictional operation record.",
+              "focus": "intel"
+            },
+            {
+              "id": "recognise",
+              "name": "Recognise Contributors",
+              "description": "Record the delegation’s represented interests.",
+              "focus": "influence"
+            }
+          ]
+        }
+      ],
+      "reward": {
+        "training": 56,
+        "promotion": 36
+      },
+      "contact": {
+        "id": "isabelle_vale",
+        "trust": 2
+      }
+    },
+    {
+      "id": "glass_collection",
+      "name": "The Glass Collection",
+      "description": "An original fictional operation centred on The Glass Pavilion with documented, bounded objectives.",
+      "mode": "high_society",
+      "scene": "glass_pavilion",
+      "rank": 4,
+      "level": 52,
+      "size": 3,
+      "stages": [
+        {
+          "type": "briefing",
+          "name": "Mission Briefing",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "glass_pavilion",
+          "choices": [
+            {
+              "id": "analyse",
+              "name": "Analyse the Briefing",
+              "description": "Begin with a small abstract Intel advantage.",
+              "focus": "intel"
+            },
+            {
+              "id": "liaise",
+              "name": "Liaise with the Delegation",
+              "description": "Begin with bounded Influence.",
+              "focus": "influence"
+            }
+          ]
+        },
+        {
+          "type": "social",
+          "name": "Social Encounter",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "white_summit",
+          "choices": [
+            {
+              "id": "rapport",
+              "name": "Build Rapport",
+              "description": "Add a small Influence score.",
+              "focus": "influence"
+            },
+            {
+              "id": "respect",
+              "name": "Respect the Setting",
+              "description": "Reduce abstract Exposure.",
+              "focus": "exposure"
+            }
+          ]
+        },
+        {
+          "type": "exploration",
+          "name": "Scheduled Meeting",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "copper_district",
+          "choices": [
+            {
+              "id": "review",
+              "name": "Review the Public Record",
+              "description": "Add a small Intel score.",
+              "focus": "intel"
+            },
+            {
+              "id": "cooperate",
+              "name": "Cooperate with the Host",
+              "description": "Add a bounded Influence score.",
+              "focus": "influence"
+            }
+          ]
+        },
+        {
+          "type": "tactical",
+          "name": "Final Assessment",
+          "description": "Complete the bounded fictional RPG objective or a conventional tactical victory.",
+          "scene": "glass_pavilion",
+          "objectives": [
+            {
+              "id": "secure_item",
+              "name": "Confirm the Catalogue Entry",
+              "kind": "secure_item",
+              "target": 1
+            }
+          ],
+          "logic": "any",
+          "allow_defeat": true,
+          "boss": "operation_glass_vault"
+        },
+        {
+          "type": "debriefing",
+          "name": "Mission Debriefing",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "white_summit",
+          "choices": [
+            {
+              "id": "record",
+              "name": "Record the Conclusion",
+              "description": "Save a fictional operation record.",
+              "focus": "intel"
+            },
+            {
+              "id": "recognise",
+              "name": "Recognise Contributors",
+              "description": "Record the delegation’s represented interests.",
+              "focus": "influence"
+            }
+          ]
+        }
+      ],
+      "reward": {
+        "training": 62,
+        "promotion": 40
+      }
+    },
+    {
+      "id": "blue_horizon_meeting",
+      "name": "Blue Horizon Meeting",
+      "description": "An original fictional operation centred on Blue Horizon with documented, bounded objectives.",
+      "mode": "classified",
+      "scene": "blue_horizon",
+      "rank": 4,
+      "level": 57,
+      "size": 4,
+      "stages": [
+        {
+          "type": "briefing",
+          "name": "Mission Briefing",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "blue_horizon",
+          "choices": [
+            {
+              "id": "analyse",
+              "name": "Analyse the Briefing",
+              "description": "Begin with a small abstract Intel advantage.",
+              "focus": "intel"
+            },
+            {
+              "id": "liaise",
+              "name": "Liaise with the Delegation",
+              "description": "Begin with bounded Influence.",
+              "focus": "influence"
+            }
+          ]
+        },
+        {
+          "type": "preparation",
+          "name": "Team Preparation",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "observatory_seven",
+          "choices": [
+            {
+              "id": "protect",
+              "name": "Protect the Team",
+              "description": "Prepare a small defensive reserve.",
+              "focus": "protection"
+            },
+            {
+              "id": "discretion",
+              "name": "Quiet Professionalism",
+              "description": "Prepare abstract Exposure reduction.",
+              "focus": "exposure"
+            }
+          ]
+        },
+        {
+          "type": "social",
+          "name": "Social Encounter",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "midnight_headquarters",
+          "choices": [
+            {
+              "id": "rapport",
+              "name": "Build Rapport",
+              "description": "Add a small Influence score.",
+              "focus": "influence"
+            },
+            {
+              "id": "respect",
+              "name": "Respect the Setting",
+              "description": "Reduce abstract Exposure.",
+              "focus": "exposure"
+            }
+          ]
+        },
+        {
+          "type": "negotiation",
+          "name": "Professional Deliberation",
+          "description": "Reach an abstract agreement through bounded Influence. No HP combat is required.",
+          "scene": "blue_horizon",
+          "objectives": [
+            {
+              "id": "convince",
+              "name": "Reach a Consensus",
+              "kind": "convince",
+              "target": 8
+            }
+          ],
+          "logic": "any",
+          "allow_defeat": false
+        },
+        {
+          "type": "tactical",
+          "name": "Final Assessment",
+          "description": "Complete the bounded fictional RPG objective or a conventional tactical victory.",
+          "scene": "blue_horizon",
+          "objectives": [
+            {
+              "id": "assessment",
+              "name": "Complete the Safe Assessment",
+              "kind": "assessment",
+              "target": 4,
+              "rounds": 4,
+              "limit": 70
+            }
+          ],
+          "logic": "any",
+          "allow_defeat": true
+        },
+        {
+          "type": "debriefing",
+          "name": "Mission Debriefing",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "midnight_headquarters",
+          "choices": [
+            {
+              "id": "record",
+              "name": "Record the Conclusion",
+              "description": "Save a fictional operation record.",
+              "focus": "intel"
+            },
+            {
+              "id": "recognise",
+              "name": "Recognise Contributors",
+              "description": "Record the delegation’s represented interests.",
+              "focus": "influence"
+            }
+          ]
+        }
+      ],
+      "reward": {
+        "training": 68,
+        "promotion": 44
+      },
+      "contact": {
+        "id": "victor_hale",
+        "trust": 2
+      }
+    },
+    {
+      "id": "alpine_file",
+      "name": "The White Summit File",
+      "description": "An original fictional operation centred on White Summit with documented, bounded objectives.",
+      "mode": "black_file",
+      "scene": "white_summit",
+      "rank": 5,
+      "level": 68,
+      "size": 4,
+      "stages": [
+        {
+          "type": "briefing",
+          "name": "Mission Briefing",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "white_summit",
+          "choices": [
+            {
+              "id": "analyse",
+              "name": "Analyse the Briefing",
+              "description": "Begin with a small abstract Intel advantage.",
+              "focus": "intel"
+            },
+            {
+              "id": "liaise",
+              "name": "Liaise with the Delegation",
+              "description": "Begin with bounded Influence.",
+              "focus": "influence"
+            }
+          ]
+        },
+        {
+          "type": "preparation",
+          "name": "Team Preparation",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "copper_district",
+          "choices": [
+            {
+              "id": "protect",
+              "name": "Protect the Team",
+              "description": "Prepare a small defensive reserve.",
+              "focus": "protection"
+            },
+            {
+              "id": "discretion",
+              "name": "Quiet Professionalism",
+              "description": "Prepare abstract Exposure reduction.",
+              "focus": "exposure"
+            }
+          ]
+        },
+        {
+          "type": "analysis",
+          "name": "Public Record Review",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "blue_horizon",
+          "choices": [
+            {
+              "id": "compare",
+              "name": "Compare Fictional Records",
+              "description": "Add a small Intel score.",
+              "focus": "intel"
+            },
+            {
+              "id": "support",
+              "name": "Prepare a Contingency",
+              "description": "Add a bounded defensive reserve.",
+              "focus": "protection"
+            }
+          ]
+        },
+        {
+          "type": "tactical",
+          "name": "Tactical Assessment",
+          "description": "Complete the bounded fictional RPG objective or a conventional tactical victory.",
+          "scene": "white_summit",
+          "objectives": [
+            {
+              "id": "protect",
+              "name": "Protect the Representative",
+              "kind": "protect",
+              "target": 4,
+              "index": 0
+            }
+          ],
+          "logic": "any",
+          "allow_defeat": true
+        },
+        {
+          "type": "tactical",
+          "name": "Final Assessment",
+          "description": "Complete the bounded fictional RPG objective or a conventional tactical victory.",
+          "scene": "white_summit",
+          "objectives": [
+            {
+              "id": "protect",
+              "name": "Protect the Representative",
+              "kind": "protect",
+              "target": 4,
+              "index": 0
+            }
+          ],
+          "logic": "any",
+          "allow_defeat": true,
+          "boss": "operation_alpine_compound"
+        },
+        {
+          "type": "debriefing",
+          "name": "Mission Debriefing",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "blue_horizon",
+          "choices": [
+            {
+              "id": "record",
+              "name": "Record the Conclusion",
+              "description": "Save a fictional operation record.",
+              "focus": "intel"
+            },
+            {
+              "id": "recognise",
+              "name": "Recognise Contributors",
+              "description": "Record the delegation’s represented interests.",
+              "focus": "influence"
+            }
+          ]
+        }
+      ],
+      "reward": {
+        "training": 74,
+        "promotion": 48
+      }
+    },
+    {
+      "id": "observatory_file",
+      "name": "The Observatory File",
+      "description": "An original fictional operation centred on Observatory Seven with documented, bounded objectives.",
+      "mode": "black_file",
+      "scene": "observatory_seven",
+      "rank": 5,
+      "level": 80,
+      "size": 4,
+      "stages": [
+        {
+          "type": "briefing",
+          "name": "Mission Briefing",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "observatory_seven",
+          "choices": [
+            {
+              "id": "analyse",
+              "name": "Analyse the Briefing",
+              "description": "Begin with a small abstract Intel advantage.",
+              "focus": "intel"
+            },
+            {
+              "id": "liaise",
+              "name": "Liaise with the Delegation",
+              "description": "Begin with bounded Influence.",
+              "focus": "influence"
+            }
+          ]
+        },
+        {
+          "type": "exploration",
+          "name": "Scheduled Meeting",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "midnight_headquarters",
+          "choices": [
+            {
+              "id": "review",
+              "name": "Review the Public Record",
+              "description": "Add a small Intel score.",
+              "focus": "intel"
+            },
+            {
+              "id": "cooperate",
+              "name": "Cooperate with the Host",
+              "description": "Add a bounded Influence score.",
+              "focus": "influence"
+            }
+          ]
+        },
+        {
+          "type": "analysis",
+          "name": "Public Record Review",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "port_azure",
+          "choices": [
+            {
+              "id": "compare",
+              "name": "Compare Fictional Records",
+              "description": "Add a small Intel score.",
+              "focus": "intel"
+            },
+            {
+              "id": "support",
+              "name": "Prepare a Contingency",
+              "description": "Add a bounded defensive reserve.",
+              "focus": "protection"
+            }
+          ]
+        },
+        {
+          "type": "tactical",
+          "name": "Tactical Assessment",
+          "description": "Complete the bounded fictional RPG objective or a conventional tactical victory.",
+          "scene": "observatory_seven",
+          "objectives": [
+            {
+              "id": "neutralize_effects",
+              "name": "Neutralise Effects",
+              "kind": "neutralize_effects",
+              "target": 2
+            }
+          ],
+          "logic": "any",
+          "allow_defeat": true
+        },
+        {
+          "type": "tactical",
+          "name": "Final Assessment",
+          "description": "Complete the bounded fictional RPG objective or a conventional tactical victory.",
+          "scene": "observatory_seven",
+          "objectives": [
+            {
+              "id": "neutralize_effects",
+              "name": "Neutralise Effects",
+              "kind": "neutralize_effects",
+              "target": 2
+            }
+          ],
+          "logic": "any",
+          "allow_defeat": true,
+          "boss": "boss_chronos"
+        },
+        {
+          "type": "debriefing",
+          "name": "Mission Debriefing",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "port_azure",
+          "choices": [
+            {
+              "id": "record",
+              "name": "Record the Conclusion",
+              "description": "Save a fictional operation record.",
+              "focus": "intel"
+            },
+            {
+              "id": "recognise",
+              "name": "Recognise Contributors",
+              "description": "Record the delegation’s represented interests.",
+              "focus": "influence"
+            }
+          ]
+        }
+      ],
+      "reward": {
+        "training": 80,
+        "promotion": 52
+      },
+      "unlock": "alpine_file"
+    },
+    {
+      "id": "midnight_file",
+      "name": "The Final Black File",
+      "description": "An original fictional operation centred on Midnight Headquarters with documented, bounded objectives.",
+      "mode": "black_file",
+      "scene": "midnight_headquarters",
+      "rank": 6,
+      "level": 100,
+      "size": 5,
+      "stages": [
+        {
+          "type": "briefing",
+          "name": "Mission Briefing",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "midnight_headquarters",
+          "choices": [
+            {
+              "id": "analyse",
+              "name": "Analyse the Briefing",
+              "description": "Begin with a small abstract Intel advantage.",
+              "focus": "intel"
+            },
+            {
+              "id": "liaise",
+              "name": "Liaise with the Delegation",
+              "description": "Begin with bounded Influence.",
+              "focus": "influence"
+            }
+          ]
+        },
+        {
+          "type": "preparation",
+          "name": "Team Preparation",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "port_azure",
+          "choices": [
+            {
+              "id": "protect",
+              "name": "Protect the Team",
+              "description": "Prepare a small defensive reserve.",
+              "focus": "protection"
+            },
+            {
+              "id": "discretion",
+              "name": "Quiet Professionalism",
+              "description": "Prepare abstract Exposure reduction.",
+              "focus": "exposure"
+            }
+          ]
+        },
+        {
+          "type": "analysis",
+          "name": "Public Record Review",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "vesper_heights",
+          "choices": [
+            {
+              "id": "compare",
+              "name": "Compare Fictional Records",
+              "description": "Add a small Intel score.",
+              "focus": "intel"
+            },
+            {
+              "id": "support",
+              "name": "Prepare a Contingency",
+              "description": "Add a bounded defensive reserve.",
+              "focus": "protection"
+            }
+          ]
+        },
+        {
+          "type": "negotiation",
+          "name": "Professional Deliberation",
+          "description": "Reach an abstract agreement through bounded Influence. No HP combat is required.",
+          "scene": "midnight_headquarters",
+          "objectives": [
+            {
+              "id": "convince",
+              "name": "Reach a Consensus",
+              "kind": "convince",
+              "target": 8
+            }
+          ],
+          "logic": "any",
+          "allow_defeat": false
+        },
+        {
+          "type": "tactical",
+          "name": "Tactical Assessment",
+          "description": "Complete the bounded fictional RPG objective or a conventional tactical victory.",
+          "scene": "port_azure",
+          "objectives": [
+            {
+              "id": "leader_defeated",
+              "name": "Complete the Lead Challenge",
+              "kind": "leader_defeated",
+              "target": 1
+            }
+          ],
+          "logic": "any",
+          "allow_defeat": true
+        },
+        {
+          "type": "tactical",
+          "name": "Final Assessment",
+          "description": "Complete the bounded fictional RPG objective or a conventional tactical victory.",
+          "scene": "midnight_headquarters",
+          "objectives": [
+            {
+              "id": "leader_defeated",
+              "name": "Complete the Lead Challenge",
+              "kind": "leader_defeated",
+              "target": 1
+            }
+          ],
+          "logic": "any",
+          "allow_defeat": true,
+          "boss": "boss_midnight"
+        },
+        {
+          "type": "debriefing",
+          "name": "Mission Debriefing",
+          "description": "Choose a predefined abstract score advantage; no real-world operational procedure is represented.",
+          "scene": "midnight_headquarters",
+          "choices": [
+            {
+              "id": "record",
+              "name": "Record the Conclusion",
+              "description": "Save a fictional operation record.",
+              "focus": "intel"
+            },
+            {
+              "id": "recognise",
+              "name": "Recognise Contributors",
+              "description": "Record the delegation’s represented interests.",
+              "focus": "influence"
+            }
+          ]
+        }
+      ],
+      "reward": {
+        "training": 86,
+        "promotion": 56
+      },
+      "unlock": "observatory_file",
+      "contact": {
+        "id": "nadia_bellamy",
+        "trust": 3
+      }
+    }
+  ]
+}

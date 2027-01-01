@@ -1,0 +1,33 @@
+{
+  "enabled": true,
+  "name": "Lantern station",
+  "description": "Optional frontier rest stop producing workshop supplies.",
+  "offline_cap_hours": 24,
+  "buildings": [
+    {
+      "id": "workshop",
+      "name": "Lantern workshop",
+      "description": "Repair lanterns and gather components.",
+      "art_prompt": "An empty lantern-lit frontier workshop, practical wooden benches, simple tools",
+      "max_level": 3,
+      "initial_level": 1,
+      "assignment_capacity": 1,
+      "preferred_classes": [
+        "sage"
+      ],
+      "attribute": "intelligence",
+      "production": {
+        "components": 1
+      },
+      "cost": {
+        "materials": {
+          "components": 5
+        }
+      },
+      "effects": {
+        "craft_duration": 0.02
+      },
+      "requirements": {}
+    }
+  ]
+}

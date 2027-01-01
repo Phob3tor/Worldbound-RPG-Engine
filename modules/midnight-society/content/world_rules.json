@@ -1,0 +1,3228 @@
+{
+  "default_scene": "meridian_city",
+  "legacy_campaign_anchor": null,
+  "legacy_campaign_expansion": null,
+  "boss_tiers": {
+    "street": {
+      "label": "Routine Assessment",
+      "rank_bonus": 0,
+      "level_bonus": 0,
+      "minions": 1,
+      "hp": 1.0,
+      "attack": 1.0,
+      "reward": 28
+    },
+    "elite": {
+      "label": "Special Assignment",
+      "rank_bonus": 1,
+      "level_bonus": 15,
+      "minions": 2,
+      "hp": 1.15,
+      "attack": 1.03,
+      "reward": 55
+    },
+    "legendary": {
+      "label": "Critical Assignment",
+      "rank_bonus": 2,
+      "level_bonus": 35,
+      "minions": 3,
+      "hp": 1.3,
+      "attack": 1.07,
+      "reward": 95
+    }
+  },
+  "raid_modifiers": {
+    "reinforced": {
+      "name": "Prepared Defenses",
+      "description": "Opponents begin with 12% additional defense.",
+      "stat": "defense",
+      "side": "B",
+      "factor": 1.12
+    },
+    "fortified": {
+      "name": "Protective Reserve",
+      "description": "Opponents start with a 10% HP barrier.",
+      "shield": 0.1,
+      "side": "B"
+    },
+    "fast_enemy": {
+      "name": "Short Deadline",
+      "description": "Opponents gain 15% initiative.",
+      "stat": "initiative",
+      "side": "B",
+      "factor": 1.15
+    },
+    "pressure": {
+      "name": "Conflicting Claims",
+      "description": "Opponents gain 10% attack.",
+      "stat": "attack",
+      "side": "B",
+      "factor": 1.1
+    },
+    "charged": {
+      "name": "Tactical Briefing",
+      "description": "Challengers begin inspired for two turns.",
+      "status": "inspired",
+      "side": "A"
+    },
+    "drained": {
+      "name": "Incomplete Preparation",
+      "description": "Challengers lose 1 opening action point.",
+      "ap": -1,
+      "side": "A"
+    },
+    "supply": {
+      "name": "Prepared Reserve",
+      "description": "Challengers start with a 10% HP barrier.",
+      "shield": 0.1,
+      "side": "A"
+    },
+    "slow_field": {
+      "name": "Unexpected Delay",
+      "description": "Challengers lose 10% initiative.",
+      "stat": "initiative",
+      "side": "A",
+      "factor": 0.9
+    },
+    "exposed_enemy": {
+      "name": "Clarified Information",
+      "description": "Opponents begin exposed for two turns.",
+      "status": "exposed",
+      "side": "B"
+    }
+  },
+  "tower": {
+    "total": 40,
+    "set_id": "black_file_set",
+    "set_name": "Black File Collection",
+    "bands": [
+      [
+        "Introductory Assessment",
+        "The first five files establish professional coordination.",
+        2,
+        6,
+        4,
+        3,
+        "normal",
+        "meridian_city"
+      ],
+      [
+        "International Guests",
+        "Complete the next five contested case assessments.",
+        3,
+        24,
+        5,
+        4,
+        "normal",
+        "hotel_nocturne"
+      ],
+      [
+        "Disputed Briefings",
+        "Compare positions as time pressure rises.",
+        4,
+        45,
+        6,
+        4,
+        "hard",
+        "blackwater_embassy"
+      ],
+      [
+        "Research Review",
+        "Maintain coordination through fictional technical disagreements.",
+        5,
+        70,
+        6,
+        5,
+        "hard",
+        "helix_island"
+      ],
+      [
+        "Velvet Society",
+        "Confront the social and resource advantages of senior rivals.",
+        6,
+        96,
+        7,
+        5,
+        "hard",
+        "midnight_auction"
+      ],
+      [
+        "Winter Files",
+        "Sustain team support across demanding late operations.",
+        6,
+        126,
+        6,
+        5,
+        "expert",
+        "white_summit"
+      ],
+      [
+        "The Directorate Record",
+        "Confront competing tactical styles within the Directorate.",
+        6,
+        150,
+        0,
+        5,
+        "expert",
+        "observatory_seven"
+      ],
+      [
+        "The Final File",
+        "Complete a final bounded series of difficult assessments.",
+        6,
+        150,
+        0,
+        5,
+        "expert",
+        "midnight_headquarters"
+      ]
+    ],
+    "compositions": [
+      [
+        "field_agent",
+        "bodyguard",
+        "medical_officer",
+        "intelligence_analyst",
+        "handler"
+      ],
+      [
+        "diplomat",
+        "negotiator",
+        "socialite",
+        "strategist",
+        "counterintelligence_officer"
+      ],
+      [
+        "engineer",
+        "scientist",
+        "gadgeteer",
+        "communications_officer",
+        "quartermaster"
+      ],
+      [
+        "marksman",
+        "security_specialist",
+        "investigator",
+        "master_of_disguise",
+        "close_combat_specialist"
+      ],
+      [
+        "driver",
+        "pilot",
+        "cryptographer",
+        "informant",
+        "double_agent",
+        "art_specialist"
+      ]
+    ],
+    "milestone_tokens": {
+      "5": "elite",
+      "10": "rare",
+      "15": "epic",
+      "20": "legendary",
+      "25": "legendary",
+      "30": "mythic",
+      "35": "mythic",
+      "40": "mythic"
+    },
+    "scaling": {
+      "after_floor": 30,
+      "step": 0.035,
+      "round_limit": 55,
+      "late_after": 25,
+      "late_round_limit": 70,
+      "promotion_base": 10,
+      "promotion_per_floor": 2,
+      "milestone_bonus": 20,
+      "milestone_per_floor": 1,
+      "training_bonus": 8,
+      "xp_base": 90,
+      "xp_per_floor": 5,
+      "milestone_xp": 80,
+      "early_gear_count": 1,
+      "late_gear_count": 2,
+      "gear_after_floor": 20
+    }
+  },
+  "bounty": {
+    "set_id": "society_bounty_set",
+    "set_name": "Independent Files",
+    "tiers": {
+      "street": {
+        "label": "Routine Challenge",
+        "description": "Complete an original, abstract RPG assessment against an independent rival and earn bounded rewards.",
+        "rank": [
+          2,
+          3
+        ],
+        "level": [
+          10,
+          22
+        ],
+        "size": 1,
+        "difficulty": "normal",
+        "multiplier": 1.06,
+        "round_limit": 50,
+        "promotion": 35,
+        "training": 45,
+        "xp": 180,
+        "gear_count": 1,
+        "token": "standard"
+      },
+      "veteran": {
+        "label": "Special Challenge",
+        "description": "Complete an original, abstract RPG assessment against an independent rival and earn bounded rewards.",
+        "rank": [
+          4,
+          5
+        ],
+        "level": [
+          35,
+          58
+        ],
+        "size": 4,
+        "difficulty": "hard",
+        "multiplier": 1.1,
+        "round_limit": 60,
+        "promotion": 75,
+        "training": 95,
+        "xp": 340,
+        "gear_count": 2,
+        "token": "elite"
+      },
+      "legendary": {
+        "label": "Critical Challenge",
+        "description": "Complete an original, abstract RPG assessment against an independent rival and earn bounded rewards.",
+        "rank": [
+          6,
+          6
+        ],
+        "level": [
+          82,
+          120
+        ],
+        "size": 5,
+        "difficulty": "expert",
+        "multiplier": 1.18,
+        "round_limit": 70,
+        "promotion": 140,
+        "training": 170,
+        "xp": 650,
+        "gear_count": 2,
+        "token": "rare"
+      }
+    },
+    "adjectives": [
+      "Silver",
+      "Pale",
+      "Velvet",
+      "Ivory",
+      "Grey",
+      "Azure",
+      "Midnight",
+      "Amber",
+      "Silent",
+      "Brass"
+    ],
+    "nouns": [
+      "Orchid",
+      "Swan",
+      "Courier",
+      "Guest",
+      "Analyst",
+      "Witness",
+      "Falcon",
+      "Fox",
+      "Echo",
+      "Scholar"
+    ],
+    "backgrounds": [
+      "port_azure",
+      "vesper_heights",
+      "meridian_city",
+      "hotel_nocturne",
+      "ivory_casino",
+      "blackwater_embassy",
+      "helix_island",
+      "continental_express",
+      "ashford_manor",
+      "silver_coast",
+      "glass_pavilion",
+      "white_summit",
+      "copper_district",
+      "blue_horizon",
+      "observatory_seven",
+      "midnight_headquarters"
+    ],
+    "lead_classes": [
+      "field_agent",
+      "diplomat",
+      "investigator",
+      "bodyguard",
+      "negotiator",
+      "handler"
+    ]
+  },
+  "expeditions": [
+    {
+      "id": "meridian_round",
+      "name": "Meridian Office Visit",
+      "description": "Deliver fictional briefing notes to the regional office.",
+      "background": "meridian_city",
+      "kind": "meridian_round",
+      "seconds": 600,
+      "rank": 1,
+      "level": 1,
+      "size": 1,
+      "reward": {
+        "promotion": 3,
+        "training": 5,
+        "materials": {
+          "ledger_pages": 2,
+          "brass_fittings": 2
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "hotel_guest_visit",
+      "name": "Hotel Correspondence",
+      "description": "Attend a hotel reception and collect a fictional invitation.",
+      "background": "hotel_nocturne",
+      "kind": "hotel_guest_visit",
+      "seconds": 900,
+      "rank": 1,
+      "level": 8,
+      "size": 1,
+      "reward": {
+        "promotion": 5,
+        "training": 9,
+        "materials": {
+          "brass_fittings": 2,
+          "precision_parts": 2
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "gallery_opening",
+      "name": "Gallery Opening",
+      "description": "Join a public exhibition and gather catalogue copies.",
+      "background": "glass_pavilion",
+      "kind": "gallery_opening",
+      "seconds": 1200,
+      "rank": 2,
+      "level": 15,
+      "size": 1,
+      "reward": {
+        "promotion": 7,
+        "training": 13,
+        "materials": {
+          "precision_parts": 2,
+          "analog_modules": 2
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "harbour_round",
+      "name": "Port Azure Liaison",
+      "description": "Exchange fictional project status summaries with the harbour delegation.",
+      "background": "port_azure",
+      "kind": "harbour_round",
+      "seconds": 1800,
+      "rank": 2,
+      "level": 22,
+      "size": 1,
+      "reward": {
+        "promotion": 9,
+        "training": 17,
+        "materials": {
+          "analog_modules": 3,
+          "protective_fabric": 3
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "silver_coast_trip",
+      "name": "Silver Coast Roadshow",
+      "description": "Attend an abstract resource trade exhibition, with an optional vehicle and crew.",
+      "background": "silver_coast",
+      "kind": "silver_coast_trip",
+      "seconds": 2400,
+      "rank": 3,
+      "level": 29,
+      "size": 2,
+      "reward": {
+        "promotion": 11,
+        "training": 21,
+        "materials": {
+          "protective_fabric": 3,
+          "archive_seals": 3
+        },
+        "tokens": {}
+      },
+      "vehicle": {
+        "required_roles": [
+          "coordinator"
+        ],
+        "min_quality": 1,
+        "min_vehicle_level": 1,
+        "success_chance": 0.82,
+        "xp": 50,
+        "member_xp": 32,
+        "events": [
+          "early_arrival",
+          "pleasant_meeting",
+          "extra_record",
+          "weather_delay",
+          "schedule_change",
+          "quiet_journey"
+        ]
+      }
+    },
+    {
+      "id": "research_delegation",
+      "name": "Helix Delegation",
+      "description": "Visit a research pavilion for a fictional demonstration.",
+      "background": "helix_island",
+      "kind": "research_delegation",
+      "seconds": 3600,
+      "rank": 3,
+      "level": 36,
+      "size": 2,
+      "reward": {
+        "promotion": 13,
+        "training": 25,
+        "materials": {
+          "archive_seals": 3,
+          "glass_elements": 3
+        },
+        "tokens": {}
+      },
+      "vehicle": {
+        "required_roles": [
+          "coordinator"
+        ],
+        "min_quality": 1,
+        "min_vehicle_level": 1,
+        "success_chance": 0.82,
+        "xp": 55,
+        "member_xp": 35,
+        "events": [
+          "early_arrival",
+          "pleasant_meeting",
+          "extra_record",
+          "weather_delay",
+          "schedule_change",
+          "quiet_journey"
+        ]
+      }
+    },
+    {
+      "id": "continental_journey",
+      "name": "Continental Journey",
+      "description": "Deliver a delegation to the next scheduled conference.",
+      "background": "continental_express",
+      "kind": "continental_journey",
+      "seconds": 5400,
+      "rank": 4,
+      "level": 43,
+      "size": 2,
+      "reward": {
+        "promotion": 15,
+        "training": 29,
+        "materials": {
+          "glass_elements": 4,
+          "signal_capsules": 4
+        },
+        "tokens": {
+          "standard": 1
+        }
+      },
+      "vehicle": {
+        "required_roles": [
+          "coordinator"
+        ],
+        "min_quality": 1,
+        "min_vehicle_level": 1,
+        "success_chance": 0.82,
+        "xp": 60,
+        "member_xp": 38,
+        "events": [
+          "early_arrival",
+          "pleasant_meeting",
+          "extra_record",
+          "weather_delay",
+          "schedule_change",
+          "quiet_journey"
+        ]
+      }
+    },
+    {
+      "id": "alpine_round",
+      "name": "Vesper Conference",
+      "description": "Attend a prearranged gathering of fictional project managers.",
+      "background": "vesper_heights",
+      "kind": "alpine_round",
+      "seconds": 7200,
+      "rank": 4,
+      "level": 50,
+      "size": 2,
+      "reward": {
+        "promotion": 17,
+        "training": 33,
+        "materials": {
+          "signal_capsules": 4,
+          "technical_notes": 4
+        },
+        "tokens": {}
+      },
+      "vehicle": {
+        "required_roles": [
+          "coordinator"
+        ],
+        "min_quality": 2,
+        "min_vehicle_level": 1,
+        "success_chance": 0.82,
+        "xp": 65,
+        "member_xp": 41,
+        "events": [
+          "early_arrival",
+          "pleasant_meeting",
+          "extra_record",
+          "weather_delay",
+          "schedule_change",
+          "quiet_journey"
+        ]
+      }
+    },
+    {
+      "id": "white_summit_visit",
+      "name": "White Summit Review",
+      "description": "Help transport delegates for a bounded research review.",
+      "background": "white_summit",
+      "kind": "white_summit_visit",
+      "seconds": 10800,
+      "rank": 5,
+      "level": 57,
+      "size": 3,
+      "reward": {
+        "promotion": 19,
+        "training": 37,
+        "materials": {
+          "technical_notes": 4,
+          "courier_marks": 4
+        },
+        "tokens": {
+          "standard": 1
+        }
+      },
+      "vehicle": {
+        "required_roles": [
+          "coordinator",
+          "liaison"
+        ],
+        "min_quality": 2,
+        "min_vehicle_level": 4,
+        "success_chance": 0.8,
+        "xp": 70,
+        "member_xp": 44,
+        "events": [
+          "early_arrival",
+          "pleasant_meeting",
+          "extra_record",
+          "weather_delay",
+          "schedule_change",
+          "quiet_journey"
+        ]
+      }
+    },
+    {
+      "id": "liner_exchange",
+      "name": "Blue Horizon Exchange",
+      "description": "Attend a cordial exchange among rival delegations.",
+      "background": "blue_horizon",
+      "kind": "liner_exchange",
+      "seconds": 14400,
+      "rank": 5,
+      "level": 64,
+      "size": 3,
+      "reward": {
+        "promotion": 21,
+        "training": 41,
+        "materials": {
+          "courier_marks": 5,
+          "research_tokens": 5
+        },
+        "tokens": {}
+      },
+      "vehicle": {
+        "required_roles": [
+          "coordinator",
+          "liaison"
+        ],
+        "min_quality": 2,
+        "min_vehicle_level": 4,
+        "success_chance": 0.8,
+        "xp": 75,
+        "member_xp": 47,
+        "events": [
+          "early_arrival",
+          "pleasant_meeting",
+          "extra_record",
+          "weather_delay",
+          "schedule_change",
+          "quiet_journey"
+        ]
+      }
+    },
+    {
+      "id": "observatory_review",
+      "name": "Observatory Review",
+      "description": "Travel to a scheduled fictional scientific presentation.",
+      "background": "observatory_seven",
+      "kind": "observatory_review",
+      "seconds": 21600,
+      "rank": 6,
+      "level": 71,
+      "size": 3,
+      "reward": {
+        "promotion": 23,
+        "training": 45,
+        "materials": {
+          "research_tokens": 5,
+          "midnight_credentials": 5
+        },
+        "tokens": {
+          "standard": 1
+        }
+      },
+      "vehicle": {
+        "required_roles": [
+          "coordinator",
+          "liaison"
+        ],
+        "min_quality": 3,
+        "min_vehicle_level": 8,
+        "success_chance": 0.8,
+        "xp": 80,
+        "member_xp": 50,
+        "events": [
+          "early_arrival",
+          "pleasant_meeting",
+          "extra_record",
+          "weather_delay",
+          "schedule_change",
+          "quiet_journey"
+        ]
+      }
+    },
+    {
+      "id": "board_visit",
+      "name": "Midnight Board Review",
+      "description": "Deliver invented public-record copies to an independent review panel.",
+      "background": "midnight_headquarters",
+      "kind": "board_visit",
+      "seconds": 43200,
+      "rank": 6,
+      "level": 78,
+      "size": 3,
+      "reward": {
+        "promotion": 25,
+        "training": 49,
+        "materials": {
+          "midnight_credentials": 5,
+          "ledger_pages": 5
+        },
+        "tokens": {}
+      },
+      "vehicle": {
+        "required_roles": [
+          "coordinator",
+          "liaison"
+        ],
+        "min_quality": 3,
+        "min_vehicle_level": 8,
+        "success_chance": 0.8,
+        "xp": 85,
+        "member_xp": 53,
+        "events": [
+          "early_arrival",
+          "pleasant_meeting",
+          "extra_record",
+          "weather_delay",
+          "schedule_change",
+          "quiet_journey"
+        ]
+      }
+    }
+  ],
+  "challenges": {
+    "limited_name": "Professional Assessment",
+    "limited_description": "Complete a bounded trial with the featured limitations.",
+    "allegiance_name": "Shared Organisation Assessment",
+    "allegiance_description": "Include at least two individuals from the featured organisation.",
+    "daily": {
+      "rank": 4,
+      "level": 40,
+      "size": 3,
+      "difficulty": "hard",
+      "round_limit": 65,
+      "strong_resistance": 0.52,
+      "weak_resistance": -0.22,
+      "reward": {
+        "promotion": 85,
+        "training": 105,
+        "xp": 350,
+        "gear_count": 2,
+        "tokens": {
+          "elite": 1
+        },
+        "materials": {
+          "precision_parts": 3,
+          "analog_modules": 3
+        }
+      }
+    },
+    "weekly": {
+      "limited": {
+        "rank": 3,
+        "level": 28,
+        "size": 3,
+        "difficulty": "hard",
+        "restriction": {
+          "max_rank": 4
+        }
+      },
+      "allegiance": {
+        "rank": 4,
+        "level": 42,
+        "size": 4,
+        "difficulty": "hard",
+        "restriction": {
+          "min_faction": 2
+        }
+      },
+      "round_limit": 70,
+      "reward": {
+        "promotion": 110,
+        "training": 145,
+        "xp": 550,
+        "gear_count": 2,
+        "tokens": {
+          "rare": 1
+        },
+        "materials": {
+          "protective_fabric": 4,
+          "archive_seals": 4
+        }
+      },
+      "rotations": {
+        "limited": [
+          {
+            "name": "Independent Professionals",
+            "description": "Win with characters of no more than four stars.",
+            "restriction": {
+              "max_rank": 4
+            }
+          },
+          {
+            "name": "Alternate Team",
+            "description": "Win without Field Agents.",
+            "restriction": {
+              "excluded_classes": [
+                "field_agent"
+              ]
+            }
+          },
+          {
+            "name": "Joint Session",
+            "description": "Use three different organisations.",
+            "restriction": {
+              "min_distinct_factions": 3
+            }
+          }
+        ],
+        "allegiance": [
+          {
+            "name": "Shared Organisation",
+            "description": "Include at least two members of the featured organisation.",
+            "restriction": {
+              "min_faction": 2,
+              "featured_faction": true
+            }
+          },
+          {
+            "name": "Bounded Assignment",
+            "description": "Include the featured organisation and use rank five or less.",
+            "restriction": {
+              "min_faction": 2,
+              "featured_faction": true,
+              "max_rank": 5
+            }
+          },
+          {
+            "name": "Joint Delegation",
+            "description": "Use at least three organisations.",
+            "restriction": {
+              "min_distinct_factions": 3
+            }
+          }
+        ]
+      }
+    }
+  },
+  "quests": {
+    "daily_groups": [
+      [
+        {
+          "id": "daily_0_0",
+          "name": "Mission Briefing: Professional assessments won",
+          "metric": "wins",
+          "target": 2,
+          "label": "Professional assessments won",
+          "reward": {
+            "promotion": 3,
+            "training": 8,
+            "materials": {
+              "ledger_pages": 1,
+              "brass_fittings": 1
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "daily_0_1",
+          "name": "Mission Briefing: Tactical Assessment victories",
+          "metric": "arena",
+          "target": 2,
+          "label": "Tactical Assessment victories",
+          "reward": {
+            "promotion": 5,
+            "training": 8,
+            "materials": {
+              "brass_fittings": 2,
+              "precision_parts": 2
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "daily_0_2",
+          "name": "Mission Briefing: Classified Operations victories",
+          "metric": "campaign",
+          "target": 1,
+          "label": "Classified Operations victories",
+          "reward": {
+            "promotion": 7,
+            "training": 8,
+            "materials": {
+              "precision_parts": 3,
+              "analog_modules": 3
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ],
+      [
+        {
+          "id": "daily_1_0",
+          "name": "Mission Briefing: Opponents in fictional trials defeated",
+          "metric": "kills",
+          "target": 4,
+          "label": "Opponents in fictional trials defeated",
+          "reward": {
+            "promotion": 3,
+            "training": 12,
+            "materials": {
+              "brass_fittings": 2,
+              "precision_parts": 2
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "daily_1_1",
+          "name": "Mission Briefing: Abstract tactical damage",
+          "metric": "damage",
+          "target": 700,
+          "label": "Abstract tactical damage",
+          "reward": {
+            "promotion": 5,
+            "training": 12,
+            "materials": {
+              "precision_parts": 3,
+              "analog_modules": 3
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "daily_1_2",
+          "name": "Mission Briefing: Team recovery provided",
+          "metric": "healing",
+          "target": 250,
+          "label": "Team recovery provided",
+          "reward": {
+            "promotion": 7,
+            "training": 12,
+            "materials": {
+              "analog_modules": 1,
+              "protective_fabric": 1
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ],
+      [
+        {
+          "id": "daily_2_0",
+          "name": "Mission Briefing: Support and tactical abilities activated",
+          "metric": "uses",
+          "target": 7,
+          "label": "Support and tactical abilities activated",
+          "reward": {
+            "promotion": 3,
+            "training": 16,
+            "materials": {
+              "precision_parts": 3,
+              "analog_modules": 3
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "daily_2_1",
+          "name": "Mission Briefing: Equipment records obtained",
+          "metric": "loot",
+          "target": 2,
+          "label": "Equipment records obtained",
+          "reward": {
+            "promotion": 5,
+            "training": 16,
+            "materials": {
+              "analog_modules": 1,
+              "protective_fabric": 1
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "daily_2_2",
+          "name": "Mission Briefing: Challenging assessments completed",
+          "metric": "hard",
+          "target": 1,
+          "label": "Challenging assessments completed",
+          "reward": {
+            "promotion": 7,
+            "training": 16,
+            "materials": {
+              "protective_fabric": 2,
+              "archive_seals": 2
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ]
+    ],
+    "weekly_groups": [
+      [
+        {
+          "id": "weekly_0_0",
+          "name": "Weekly Assignment: Assignments completed",
+          "metric": "wins",
+          "target": 12,
+          "label": "Assignments completed",
+          "reward": {
+            "promotion": 25,
+            "training": 35,
+            "materials": {
+              "ledger_pages": 1,
+              "brass_fittings": 1
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "weekly_0_1",
+          "name": "Weekly Assignment: Classified records recovered",
+          "metric": "campaign",
+          "target": 5,
+          "label": "Classified records recovered",
+          "reward": {
+            "promotion": 27,
+            "training": 35,
+            "materials": {
+              "brass_fittings": 2,
+              "precision_parts": 2
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "weekly_0_2",
+          "name": "Weekly Assignment: Unique Special Operations completed",
+          "metric": "boss",
+          "target": 2,
+          "label": "Unique Special Operations completed",
+          "reward": {
+            "promotion": 29,
+            "training": 35,
+            "materials": {
+              "precision_parts": 3,
+              "analog_modules": 3
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        }
+      ],
+      [
+        {
+          "id": "weekly_1_0",
+          "name": "Weekly Assignment: Tactical Assessment victories",
+          "metric": "arena",
+          "target": 8,
+          "label": "Tactical Assessment victories",
+          "reward": {
+            "promotion": 25,
+            "training": 39,
+            "materials": {
+              "brass_fittings": 2,
+              "precision_parts": 2
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "weekly_1_1",
+          "name": "Weekly Assignment: Critical Operations completed",
+          "metric": "raid",
+          "target": 1,
+          "label": "Critical Operations completed",
+          "reward": {
+            "promotion": 27,
+            "training": 39,
+            "materials": {
+              "precision_parts": 3,
+              "analog_modules": 3
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "weekly_1_2",
+          "name": "Weekly Assignment: Recurring assessments won",
+          "metric": "survival",
+          "target": 3,
+          "label": "Recurring assessments won",
+          "reward": {
+            "promotion": 29,
+            "training": 39,
+            "materials": {
+              "analog_modules": 1,
+              "protective_fabric": 1
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        }
+      ],
+      [
+        {
+          "id": "weekly_2_0",
+          "name": "Weekly Assignment: Black File victories",
+          "metric": "tower",
+          "target": 3,
+          "label": "Black File victories",
+          "reward": {
+            "promotion": 25,
+            "training": 43,
+            "materials": {
+              "precision_parts": 3,
+              "analog_modules": 3
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "weekly_2_1",
+          "name": "Weekly Assignment: Opponents in abstract trials defeated",
+          "metric": "kills",
+          "target": 35,
+          "label": "Opponents in abstract trials defeated",
+          "reward": {
+            "promotion": 27,
+            "training": 43,
+            "materials": {
+              "analog_modules": 1,
+              "protective_fabric": 1
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "weekly_2_2",
+          "name": "Weekly Assignment: Professional abilities activated",
+          "metric": "uses",
+          "target": 45,
+          "label": "Professional abilities activated",
+          "reward": {
+            "promotion": 29,
+            "training": 43,
+            "materials": {
+              "protective_fabric": 2,
+              "archive_seals": 2
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        }
+      ]
+    ],
+    "achievements": [
+      {
+        "id": "society_achievement_0",
+        "name": "First Agent",
+        "metric": "roster",
+        "target": 1,
+        "label": "Roster",
+        "category": "Collection",
+        "reward": {
+          "promotion": 10,
+          "training": 10,
+          "materials": {
+            "ledger_pages": 1,
+            "brass_fittings": 1
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 2
+        }
+      },
+      {
+        "id": "society_achievement_1",
+        "name": "An International Network",
+        "metric": "roster",
+        "target": 10,
+        "label": "Roster",
+        "category": "Collection",
+        "reward": {
+          "promotion": 15,
+          "training": 14,
+          "materials": {
+            "brass_fittings": 2,
+            "precision_parts": 2
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 2
+        }
+      },
+      {
+        "id": "society_achievement_2",
+        "name": "Different Professions",
+        "metric": "classes",
+        "target": 12,
+        "label": "Classes",
+        "category": "Collection",
+        "reward": {
+          "promotion": 20,
+          "training": 18,
+          "materials": {
+            "precision_parts": 3,
+            "analog_modules": 3
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 2
+        }
+      },
+      {
+        "id": "society_achievement_3",
+        "name": "A Dossier Complete",
+        "metric": "generated",
+        "target": 10,
+        "label": "Generated",
+        "category": "Collection",
+        "reward": {
+          "promotion": 25,
+          "training": 22,
+          "materials": {
+            "analog_modules": 1,
+            "protective_fabric": 1
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 2
+        }
+      },
+      {
+        "id": "society_achievement_4",
+        "name": "Secrets Never Sleep",
+        "metric": "campaign_clear",
+        "target": 50,
+        "label": "Campaign clear",
+        "category": "Collection",
+        "reward": {
+          "promotion": 30,
+          "training": 26,
+          "materials": {
+            "protective_fabric": 2,
+            "archive_seals": 2
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        }
+      },
+      {
+        "id": "society_achievement_5",
+        "name": "A Hundred Assessments",
+        "metric": "wins",
+        "target": 100,
+        "label": "Wins",
+        "category": "Progression",
+        "reward": {
+          "promotion": 35,
+          "training": 30,
+          "materials": {
+            "archive_seals": 3,
+            "glass_elements": 3
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        }
+      },
+      {
+        "id": "society_achievement_6",
+        "name": "Special Service",
+        "metric": "boss_clear",
+        "target": 8,
+        "label": "Boss clear",
+        "category": "Progression",
+        "reward": {
+          "promotion": 40,
+          "training": 34,
+          "materials": {
+            "glass_elements": 1,
+            "signal_capsules": 1
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        }
+      },
+      {
+        "id": "society_achievement_7",
+        "name": "A Complete Critical Record",
+        "metric": "raid_clear",
+        "target": 8,
+        "label": "Raid clear",
+        "category": "Progression",
+        "reward": {
+          "promotion": 45,
+          "training": 38,
+          "materials": {
+            "signal_capsules": 2,
+            "technical_notes": 2
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        }
+      },
+      {
+        "id": "society_achievement_8",
+        "name": "The Black File Complete",
+        "metric": "tower_floor",
+        "target": 40,
+        "label": "Tower floor",
+        "category": "Progression",
+        "reward": {
+          "promotion": 50,
+          "training": 42,
+          "materials": {
+            "technical_notes": 3,
+            "courier_marks": 3
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 4
+        }
+      },
+      {
+        "id": "society_achievement_9",
+        "name": "An International Career",
+        "metric": "expedition_claims",
+        "target": 20,
+        "label": "Expedition claims",
+        "category": "Progression",
+        "reward": {
+          "promotion": 55,
+          "training": 46,
+          "materials": {
+            "courier_marks": 1,
+            "research_tokens": 1
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 4
+        }
+      },
+      {
+        "id": "society_achievement_10",
+        "name": "Distinguished Veteran",
+        "metric": "max_level",
+        "target": 75,
+        "label": "Max level",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 60,
+          "training": 50,
+          "materials": {
+            "research_tokens": 2,
+            "midnight_credentials": 2
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 4
+        }
+      },
+      {
+        "id": "society_achievement_11",
+        "name": "Exceptional Service",
+        "metric": "max_rank",
+        "target": 6,
+        "label": "Max rank",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 65,
+          "training": 54,
+          "materials": {
+            "midnight_credentials": 3,
+            "ledger_pages": 3
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 4
+        }
+      },
+      {
+        "id": "society_achievement_12",
+        "name": "Professional Development",
+        "metric": "promotions",
+        "target": 15,
+        "label": "Promotions",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 70,
+          "training": 58,
+          "materials": {
+            "ledger_pages": 1,
+            "brass_fittings": 1
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 5
+        }
+      },
+      {
+        "id": "society_achievement_13",
+        "name": "Field Expertise",
+        "metric": "talent_max",
+        "target": 3,
+        "label": "Talent max",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 75,
+          "training": 62,
+          "materials": {
+            "brass_fittings": 2,
+            "precision_parts": 2
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 5
+        }
+      },
+      {
+        "id": "society_achievement_14",
+        "name": "Gadget Laboratory Expert",
+        "metric": "gear_upgrade",
+        "target": 10,
+        "label": "Gear upgrade",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 80,
+          "training": 66,
+          "materials": {
+            "precision_parts": 3,
+            "analog_modules": 3
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 5
+        }
+      },
+      {
+        "id": "society_achievement_15",
+        "name": "Complete Issue",
+        "metric": "set_pieces",
+        "target": 3,
+        "label": "Set pieces",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 85,
+          "training": 70,
+          "materials": {
+            "analog_modules": 1,
+            "protective_fabric": 1
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 5
+        }
+      }
+    ],
+    "login_rewards": [
+      {
+        "promotion": 0,
+        "training": 8,
+        "materials": {
+          "ledger_pages": 1,
+          "brass_fittings": 1
+        },
+        "tokens": {
+          "standard": 1
+        },
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 2,
+        "training": 10,
+        "materials": {
+          "brass_fittings": 2,
+          "precision_parts": 2
+        },
+        "tokens": {},
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 4,
+        "training": 12,
+        "materials": {
+          "precision_parts": 3,
+          "analog_modules": 3
+        },
+        "tokens": {
+          "standard": 1
+        },
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 6,
+        "training": 14,
+        "materials": {
+          "analog_modules": 1,
+          "protective_fabric": 1
+        },
+        "tokens": {},
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 8,
+        "training": 16,
+        "materials": {
+          "protective_fabric": 2,
+          "archive_seals": 2
+        },
+        "tokens": {
+          "standard": 1
+        },
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 10,
+        "training": 18,
+        "materials": {
+          "archive_seals": 3,
+          "glass_elements": 3
+        },
+        "tokens": {},
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 12,
+        "training": 20,
+        "materials": {
+          "glass_elements": 1,
+          "signal_capsules": 1
+        },
+        "tokens": {
+          "elite": 1
+        },
+        "gear_specs": [],
+        "farm_marks": 2
+      }
+    ],
+    "rotation_salt": "midnight-society-secrets-never-sleep"
+  },
+  "enabled_modes": [
+    "arena",
+    "roster",
+    "sandbox",
+    "training",
+    "campaign",
+    "survival",
+    "scenario",
+    "boss",
+    "raid",
+    "tower",
+    "bounty",
+    "daily_boss",
+    "weekly_challenge"
+  ],
+  "scene_conditions": {},
+  "relationships": {
+    "labels": {
+      "Acquaintances": "Professional Contacts",
+      "Friends": "Trusted Partners",
+      "Rivals": "Longtime Rivals",
+      "Teammates": "Colleagues"
+    },
+    "contexts": [
+      {
+        "id": "travel",
+        "name": "Former Partners"
+      },
+      {
+        "id": "old_treaty",
+        "name": "Trusted Contacts"
+      },
+      {
+        "id": "friends",
+        "name": "Childhood Friends"
+      },
+      {
+        "id": "rivals",
+        "name": "Longtime Rivals"
+      },
+      {
+        "id": "mentor",
+        "name": "Former Handler"
+      },
+      {
+        "id": "shared_lore",
+        "name": "Shared History"
+      },
+      {
+        "id": "homeland",
+        "name": "Professional Respect"
+      },
+      {
+        "id": "expedition",
+        "name": "Field Assignment Partners"
+      },
+      {
+        "id": "academic_colleagues",
+        "name": "Academic Colleagues"
+      },
+      {
+        "id": "diplomatic_associates",
+        "name": "Diplomatic Associates"
+      },
+      {
+        "id": "reluctant_allies",
+        "name": "Reluctant Allies"
+      }
+    ],
+    "bonuses": {
+      "Friends": {
+        "defense": 0.025,
+        "status_resistance": 0.03
+      },
+      "Rivals": {
+        "attack": 0.03
+      },
+      "Teammates": {
+        "initiative": 0.02
+      }
+    },
+    "training_routes": [
+      "meridian_round",
+      "gallery_opening"
+    ]
+  },
+  "duels": {
+    "enabled": true,
+    "bounty_slots": [],
+    "weekly_slots": []
+  },
+  "nemesis": {
+    "enabled": true,
+    "max_rivals": 8,
+    "max_stage": 5,
+    "background": "meridian_city",
+    "rank": 1,
+    "level": 1,
+    "stage_levels": 3,
+    "ally_count": 1,
+    "alias_prefixes": [
+      "Silver",
+      "Pale",
+      "Velvet",
+      "Ivory",
+      "Grey",
+      "Azure",
+      "Midnight",
+      "Amber",
+      "Silent",
+      "Brass"
+    ],
+    "alias_suffixes": [
+      "Orchid",
+      "Swan",
+      "Courier",
+      "Guest",
+      "Analyst",
+      "Witness",
+      "Falcon",
+      "Fox",
+      "Echo",
+      "Scholar"
+    ],
+    "reward": {
+      "promotion": 15,
+      "training": 20,
+      "xp": 70,
+      "materials": {
+        "ledger_pages": 3,
+        "brass_fittings": 3
+      },
+      "tokens": {}
+    },
+    "portrait_hint": "Original fictional adult professional from an alternative 1960s–1970s world; retain individual identity and period-appropriate attire; no famous likeness.",
+    "story_hint": "A familiar rival returns to a new professional assessment with another fictional allegiance or perspective. Relationships never delete characters or equipment.",
+    "evolve_factions": true,
+    "evolve_covers": true
+  },
+  "crises": {
+    "enabled": true,
+    "max_active": 3,
+    "max_stages": 4,
+    "templates": [
+      {
+        "id": "crisis_port_azure",
+        "name": "Port Azure: A Disputed File",
+        "description": "A Mediterranean shoreline with pastel facades, vintage ferries and a busy arts festival. Its merchants disagree about the Directorate’s financial promises.",
+        "stages": [
+          {
+            "id": "port_azure_review",
+            "name": "Initial Review",
+            "description": "Hear an incompatible fictional account of this file.",
+            "scenes": [
+              "port_azure"
+            ],
+            "rank": 1,
+            "level": 2,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "port_azure_assessment",
+            "name": "Joint Assessment",
+            "description": "Complete an abstract review without demanding uniform allegiance.",
+            "scenes": [
+              "port_azure",
+              "vesper_heights"
+            ],
+            "rank": 1,
+            "level": 5,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 15,
+          "training": 20,
+          "xp": 120,
+          "materials": {
+            "ledger_pages": 3,
+            "brass_fittings": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_vesper_heights",
+        "name": "Vesper Heights: A Disputed File",
+        "description": "An alpine resort with wood-panelled lounges, shuttered chalets and snowy terraces. Its staff host visitors from many organisations.",
+        "stages": [
+          {
+            "id": "vesper_heights_review",
+            "name": "Initial Review",
+            "description": "Hear an incompatible fictional account of this file.",
+            "scenes": [
+              "vesper_heights"
+            ],
+            "rank": 1,
+            "level": 5,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "vesper_heights_assessment",
+            "name": "Joint Assessment",
+            "description": "Complete an abstract review without demanding uniform allegiance.",
+            "scenes": [
+              "vesper_heights",
+              "meridian_city"
+            ],
+            "rank": 1,
+            "level": 8,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 16,
+          "training": 23,
+          "xp": 132,
+          "materials": {
+            "brass_fittings": 3,
+            "precision_parts": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_meridian_city",
+        "name": "Meridian City: A Disputed File",
+        "description": "An international capital with anonymous glass offices, monumental plazas and cafes filled with political debate.",
+        "stages": [
+          {
+            "id": "meridian_city_review",
+            "name": "Initial Review",
+            "description": "Hear an incompatible fictional account of this file.",
+            "scenes": [
+              "meridian_city"
+            ],
+            "rank": 1,
+            "level": 8,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "meridian_city_assessment",
+            "name": "Joint Assessment",
+            "description": "Complete an abstract review without demanding uniform allegiance.",
+            "scenes": [
+              "meridian_city",
+              "hotel_nocturne"
+            ],
+            "rank": 1,
+            "level": 11,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 17,
+          "training": 26,
+          "xp": 144,
+          "materials": {
+            "precision_parts": 3,
+            "analog_modules": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_hotel_nocturne",
+        "name": "Hotel Nocturne: A Disputed File",
+        "description": "A luxurious hotel of velvet drapery, brass fittings, warm lamps and attentive concierges. A misplaced guestbook provides a narrative clue.",
+        "stages": [
+          {
+            "id": "hotel_nocturne_review",
+            "name": "Initial Review",
+            "description": "Hear an incompatible fictional account of this file.",
+            "scenes": [
+              "hotel_nocturne"
+            ],
+            "rank": 1,
+            "level": 11,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "hotel_nocturne_assessment",
+            "name": "Joint Assessment",
+            "description": "Complete an abstract review without demanding uniform allegiance.",
+            "scenes": [
+              "hotel_nocturne",
+              "ivory_casino"
+            ],
+            "rank": 1,
+            "level": 14,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 18,
+          "training": 29,
+          "xp": 156,
+          "materials": {
+            "analog_modules": 3,
+            "protective_fabric": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_ivory_casino",
+        "name": "The Ivory Casino: A Disputed File",
+        "description": "An elegant fictional club with ivory-coloured decor, patterned carpet and velvet curtains. Meetings of patrons are represented as bounded social challenges, not wagering.",
+        "stages": [
+          {
+            "id": "ivory_casino_review",
+            "name": "Initial Review",
+            "description": "Hear an incompatible fictional account of this file.",
+            "scenes": [
+              "ivory_casino"
+            ],
+            "rank": 2,
+            "level": 14,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "ivory_casino_assessment",
+            "name": "Joint Assessment",
+            "description": "Complete an abstract review without demanding uniform allegiance.",
+            "scenes": [
+              "ivory_casino",
+              "blackwater_embassy"
+            ],
+            "rank": 2,
+            "level": 17,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 19,
+          "training": 32,
+          "xp": 168,
+          "materials": {
+            "protective_fabric": 3,
+            "archive_seals": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_blackwater_embassy",
+        "name": "Blackwater Embassy: A Disputed File",
+        "description": "A diplomatic complex with formal gardens, conference rooms and an impressive reception hall; cooperation is contested but possible.",
+        "stages": [
+          {
+            "id": "blackwater_embassy_review",
+            "name": "Initial Review",
+            "description": "Hear an incompatible fictional account of this file.",
+            "scenes": [
+              "blackwater_embassy"
+            ],
+            "rank": 2,
+            "level": 17,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "blackwater_embassy_assessment",
+            "name": "Joint Assessment",
+            "description": "Complete an abstract review without demanding uniform allegiance.",
+            "scenes": [
+              "blackwater_embassy",
+              "helix_island"
+            ],
+            "rank": 2,
+            "level": 20,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 20,
+          "training": 35,
+          "xp": 180,
+          "materials": {
+            "archive_seals": 3,
+            "glass_elements": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_helix_island",
+        "name": "Helix Island: A Disputed File",
+        "description": "An isolated research island with mid-century laboratories and bright terraces; researchers insist that their fictional prototypes belong under civilian oversight.",
+        "stages": [
+          {
+            "id": "helix_island_review",
+            "name": "Initial Review",
+            "description": "Hear an incompatible fictional account of this file.",
+            "scenes": [
+              "helix_island"
+            ],
+            "rank": 2,
+            "level": 20,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "helix_island_assessment",
+            "name": "Joint Assessment",
+            "description": "Complete an abstract review without demanding uniform allegiance.",
+            "scenes": [
+              "helix_island",
+              "continental_express"
+            ],
+            "rank": 2,
+            "level": 23,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 21,
+          "training": 38,
+          "xp": 192,
+          "materials": {
+            "glass_elements": 3,
+            "signal_capsules": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_continental_express",
+        "name": "The Continental Express: A Disputed File",
+        "description": "A fictional luxury train with polished wood, art-deco restaurant cars and snowy landscapes framed by compartment windows.",
+        "stages": [
+          {
+            "id": "continental_express_review",
+            "name": "Initial Review",
+            "description": "Hear an incompatible fictional account of this file.",
+            "scenes": [
+              "continental_express"
+            ],
+            "rank": 2,
+            "level": 23,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "continental_express_assessment",
+            "name": "Joint Assessment",
+            "description": "Complete an abstract review without demanding uniform allegiance.",
+            "scenes": [
+              "continental_express",
+              "ashford_manor"
+            ],
+            "rank": 2,
+            "level": 26,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 22,
+          "training": 41,
+          "xp": 204,
+          "materials": {
+            "signal_capsules": 3,
+            "technical_notes": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_ashford_manor",
+        "name": "Ashford Manor: A Disputed File",
+        "description": "A stately country estate whose owner collects unusual inventions, artworks and provocative guests.",
+        "stages": [
+          {
+            "id": "ashford_manor_review",
+            "name": "Initial Review",
+            "description": "Hear an incompatible fictional account of this file.",
+            "scenes": [
+              "ashford_manor"
+            ],
+            "rank": 3,
+            "level": 26,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "ashford_manor_assessment",
+            "name": "Joint Assessment",
+            "description": "Complete an abstract review without demanding uniform allegiance.",
+            "scenes": [
+              "ashford_manor",
+              "silver_coast"
+            ],
+            "rank": 3,
+            "level": 29,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 23,
+          "training": 44,
+          "xp": 216,
+          "materials": {
+            "technical_notes": 3,
+            "courier_marks": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_silver_coast",
+        "name": "Silver Coast: A Disputed File",
+        "description": "A sunny coast of villas, vintage sports cars, sailboats and coastal cafes where travellers compare stories.",
+        "stages": [
+          {
+            "id": "silver_coast_review",
+            "name": "Initial Review",
+            "description": "Hear an incompatible fictional account of this file.",
+            "scenes": [
+              "silver_coast"
+            ],
+            "rank": 3,
+            "level": 29,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "silver_coast_assessment",
+            "name": "Joint Assessment",
+            "description": "Complete an abstract review without demanding uniform allegiance.",
+            "scenes": [
+              "silver_coast",
+              "glass_pavilion"
+            ],
+            "rank": 3,
+            "level": 32,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 24,
+          "training": 47,
+          "xp": 228,
+          "materials": {
+            "courier_marks": 3,
+            "research_tokens": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_glass_pavilion",
+        "name": "The Glass Pavilion: A Disputed File",
+        "description": "A modernist art gallery whose public exhibitions conceal a contentious abstract provenance dispute.",
+        "stages": [
+          {
+            "id": "glass_pavilion_review",
+            "name": "Initial Review",
+            "description": "Hear an incompatible fictional account of this file.",
+            "scenes": [
+              "glass_pavilion"
+            ],
+            "rank": 3,
+            "level": 32,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "glass_pavilion_assessment",
+            "name": "Joint Assessment",
+            "description": "Complete an abstract review without demanding uniform allegiance.",
+            "scenes": [
+              "glass_pavilion",
+              "white_summit"
+            ],
+            "rank": 3,
+            "level": 35,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 25,
+          "training": 50,
+          "xp": 240,
+          "materials": {
+            "research_tokens": 3,
+            "midnight_credentials": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_white_summit",
+        "name": "White Summit: A Disputed File",
+        "description": "A snowy research enclave, with a warm common room set against pale mountains and vintage meteorological displays.",
+        "stages": [
+          {
+            "id": "white_summit_review",
+            "name": "Initial Review",
+            "description": "Hear an incompatible fictional account of this file.",
+            "scenes": [
+              "white_summit"
+            ],
+            "rank": 3,
+            "level": 35,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "white_summit_assessment",
+            "name": "Joint Assessment",
+            "description": "Complete an abstract review without demanding uniform allegiance.",
+            "scenes": [
+              "white_summit",
+              "copper_district"
+            ],
+            "rank": 3,
+            "level": 38,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 26,
+          "training": 53,
+          "xp": 252,
+          "materials": {
+            "midnight_credentials": 3,
+            "ledger_pages": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_copper_district",
+        "name": "The Copper District: A Disputed File",
+        "description": "A brick industrial neighbourhood with elevated rail lines and empty assembly floors, where records of an interrupted project are argued over.",
+        "stages": [
+          {
+            "id": "copper_district_review",
+            "name": "Initial Review",
+            "description": "Hear an incompatible fictional account of this file.",
+            "scenes": [
+              "copper_district"
+            ],
+            "rank": 4,
+            "level": 38,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "copper_district_assessment",
+            "name": "Joint Assessment",
+            "description": "Complete an abstract review without demanding uniform allegiance.",
+            "scenes": [
+              "copper_district",
+              "blue_horizon"
+            ],
+            "rank": 4,
+            "level": 41,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 27,
+          "training": 56,
+          "xp": 264,
+          "materials": {
+            "ledger_pages": 3,
+            "brass_fittings": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_blue_horizon",
+        "name": "Blue Horizon: A Disputed File",
+        "description": "A fictional ocean liner with bright promenade decks, an elegant dining room and lounges filled with guests of competing organisations.",
+        "stages": [
+          {
+            "id": "blue_horizon_review",
+            "name": "Initial Review",
+            "description": "Hear an incompatible fictional account of this file.",
+            "scenes": [
+              "blue_horizon"
+            ],
+            "rank": 4,
+            "level": 41,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "blue_horizon_assessment",
+            "name": "Joint Assessment",
+            "description": "Complete an abstract review without demanding uniform allegiance.",
+            "scenes": [
+              "blue_horizon",
+              "observatory_seven"
+            ],
+            "rank": 4,
+            "level": 44,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 28,
+          "training": 59,
+          "xp": 276,
+          "materials": {
+            "brass_fittings": 3,
+            "precision_parts": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_observatory_seven",
+        "name": "Observatory Seven: A Disputed File",
+        "description": "A remote observatory surrounded by mountain silhouettes; an unpublished fictional finding is the subject of arbitration.",
+        "stages": [
+          {
+            "id": "observatory_seven_review",
+            "name": "Initial Review",
+            "description": "Hear an incompatible fictional account of this file.",
+            "scenes": [
+              "observatory_seven"
+            ],
+            "rank": 4,
+            "level": 44,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "observatory_seven_assessment",
+            "name": "Joint Assessment",
+            "description": "Complete an abstract review without demanding uniform allegiance.",
+            "scenes": [
+              "observatory_seven",
+              "midnight_headquarters"
+            ],
+            "rank": 4,
+            "level": 47,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 29,
+          "training": 62,
+          "xp": 288,
+          "materials": {
+            "precision_parts": 3,
+            "analog_modules": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_midnight_headquarters",
+        "name": "Midnight Headquarters: A Disputed File",
+        "description": "A severe modernist headquarters with dramatic windows and a neutral conference atrium, where the Directorate’s competing ideals finally meet.",
+        "stages": [
+          {
+            "id": "midnight_headquarters_review",
+            "name": "Initial Review",
+            "description": "Hear an incompatible fictional account of this file.",
+            "scenes": [
+              "midnight_headquarters"
+            ],
+            "rank": 4,
+            "level": 47,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "midnight_headquarters_assessment",
+            "name": "Joint Assessment",
+            "description": "Complete an abstract review without demanding uniform allegiance.",
+            "scenes": [
+              "midnight_headquarters",
+              "port_azure"
+            ],
+            "rank": 4,
+            "level": 50,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 30,
+          "training": 65,
+          "xp": 300,
+          "materials": {
+            "analog_modules": 3,
+            "protective_fabric": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      }
+    ]
+  },
+  "expedition_vehicles": {
+    "enabled": true,
+    "name": "Travel Fleet",
+    "singular": "Vehicle",
+    "starter_type": "classical_sportscar",
+    "max_level": 30,
+    "max_owned": 12,
+    "stats_labels": {
+      "durability": "Reliability",
+      "speed": "Travel Pace / Range",
+      "maneuver": "Mobility",
+      "cargo": "Capacity",
+      "crew": "Crew Seats",
+      "armament": "Comfort / Discretion"
+    },
+    "types": [
+      {
+        "id": "classical_sportscar",
+        "name": "Classic Sports Car",
+        "description": "Classic Sports Car is a fictional travel option with abstract reliability, travel pace, mobility, capacity, comfort and discretion scores.",
+        "quality": 1,
+        "min_level": 1,
+        "cost": {
+          "promotion": 0,
+          "materials": {}
+        },
+        "stats": {
+          "durability": 52,
+          "speed": 75,
+          "maneuver": 73,
+          "cargo": 25,
+          "crew": 2,
+          "armament": 48
+        },
+        "portrait_prompt": "a generic midnight-blue mid-century sports coupe, chrome trim, soft rounded body, original generic design, full profile view on a neutral grey background, cinematic vintage product photography, no logos, no text"
+      },
+      {
+        "id": "executive_limousine",
+        "name": "Executive Limousine",
+        "description": "Executive Limousine is a fictional travel option with abstract reliability, travel pace, mobility, capacity, comfort and discretion scores.",
+        "quality": 1,
+        "min_level": 1,
+        "cost": {
+          "promotion": 28,
+          "materials": {
+            "brass_fittings": 2,
+            "precision_parts": 2
+          }
+        },
+        "stats": {
+          "durability": 68,
+          "speed": 54,
+          "maneuver": 45,
+          "cargo": 53,
+          "crew": 4,
+          "armament": 70
+        },
+        "portrait_prompt": "an original cream-coloured vintage long-wheelbase sedan with discreet classic detailing, original generic design, full profile view on a neutral grey background, cinematic vintage product photography, no logos, no text"
+      },
+      {
+        "id": "touring_utility",
+        "name": "Touring Utility Vehicle",
+        "description": "Touring Utility Vehicle is a fictional travel option with abstract reliability, travel pace, mobility, capacity, comfort and discretion scores.",
+        "quality": 2,
+        "min_level": 3,
+        "cost": {
+          "promotion": 36,
+          "materials": {
+            "precision_parts": 3,
+            "analog_modules": 3
+          }
+        },
+        "stats": {
+          "durability": 78,
+          "speed": 54,
+          "maneuver": 67,
+          "cargo": 65,
+          "crew": 4,
+          "armament": 57
+        },
+        "portrait_prompt": "a classic generic olive boxy utility station wagon, original generic design, full profile view on a neutral grey background, cinematic vintage product photography, no logos, no text"
+      },
+      {
+        "id": "continental_motorcycle",
+        "name": "Continental Motorcycle",
+        "description": "Continental Motorcycle is a fictional travel option with abstract reliability, travel pace, mobility, capacity, comfort and discretion scores.",
+        "quality": 1,
+        "min_level": 3,
+        "cost": {
+          "promotion": 44,
+          "materials": {
+            "analog_modules": 3,
+            "protective_fabric": 3
+          }
+        },
+        "stats": {
+          "durability": 50,
+          "speed": 82,
+          "maneuver": 84,
+          "cargo": 20,
+          "crew": 2,
+          "armament": 45
+        },
+        "portrait_prompt": "a generic period-correct burgundy touring motorcycle, original generic design, full profile view on a neutral grey background, cinematic vintage product photography, no logos, no text"
+      },
+      {
+        "id": "azure_motorboat",
+        "name": "Azure Motorboat",
+        "description": "Azure Motorboat is a fictional travel option with abstract reliability, travel pace, mobility, capacity, comfort and discretion scores.",
+        "quality": 2,
+        "min_level": 5,
+        "cost": {
+          "promotion": 52,
+          "materials": {
+            "protective_fabric": 4,
+            "archive_seals": 4
+          }
+        },
+        "stats": {
+          "durability": 69,
+          "speed": 69,
+          "maneuver": 67,
+          "cargo": 52,
+          "crew": 4,
+          "armament": 60
+        },
+        "portrait_prompt": "a fictional period varnished wooden cabin motorboat, original generic design, full profile view on a neutral grey background, cinematic vintage product photography, no logos, no text"
+      },
+      {
+        "id": "silver_yacht",
+        "name": "Silver Coast Yacht",
+        "description": "Silver Coast Yacht is a fictional travel option with abstract reliability, travel pace, mobility, capacity, comfort and discretion scores.",
+        "quality": 3,
+        "min_level": 5,
+        "cost": {
+          "promotion": 60,
+          "materials": {
+            "archive_seals": 4,
+            "glass_elements": 4
+          }
+        },
+        "stats": {
+          "durability": 76,
+          "speed": 55,
+          "maneuver": 47,
+          "cargo": 74,
+          "crew": 6,
+          "armament": 83
+        },
+        "portrait_prompt": "an original compact white classical sailing yacht, original generic design, full profile view on a neutral grey background, cinematic vintage product photography, no logos, no text"
+      },
+      {
+        "id": "helix_research_plane",
+        "name": "Helix Research Aircraft",
+        "description": "Helix Research Aircraft is a fictional travel option with abstract reliability, travel pace, mobility, capacity, comfort and discretion scores.",
+        "quality": 3,
+        "min_level": 7,
+        "cost": {
+          "promotion": 68,
+          "materials": {
+            "glass_elements": 5,
+            "signal_capsules": 5
+          }
+        },
+        "stats": {
+          "durability": 71,
+          "speed": 87,
+          "maneuver": 62,
+          "cargo": 69,
+          "crew": 5,
+          "armament": 62
+        },
+        "portrait_prompt": "a generic civilian twin-prop research airplane with period striping, original generic design, full profile view on a neutral grey background, cinematic vintage product photography, no logos, no text"
+      },
+      {
+        "id": "private_aircraft",
+        "name": "Private Aircraft",
+        "description": "Private Aircraft is a fictional travel option with abstract reliability, travel pace, mobility, capacity, comfort and discretion scores.",
+        "quality": 4,
+        "min_level": 7,
+        "cost": {
+          "promotion": 76,
+          "materials": {
+            "signal_capsules": 5,
+            "technical_notes": 5
+          }
+        },
+        "stats": {
+          "durability": 74,
+          "speed": 92,
+          "maneuver": 55,
+          "cargo": 78,
+          "crew": 6,
+          "armament": 75
+        },
+        "portrait_prompt": "a generic retro civil passenger business aircraft, original paint scheme, original generic design, full profile view on a neutral grey background, cinematic vintage product photography, no logos, no text"
+      },
+      {
+        "id": "mountain_helicopter",
+        "name": "Mountain Charter Helicopter",
+        "description": "Mountain Charter Helicopter is a fictional travel option with abstract reliability, travel pace, mobility, capacity, comfort and discretion scores.",
+        "quality": 4,
+        "min_level": 9,
+        "cost": {
+          "promotion": 84,
+          "materials": {
+            "technical_notes": 6,
+            "courier_marks": 6
+          }
+        },
+        "stats": {
+          "durability": 68,
+          "speed": 86,
+          "maneuver": 79,
+          "cargo": 56,
+          "crew": 4,
+          "armament": 58
+        },
+        "portrait_prompt": "a generic classic civilian charter helicopter, original cream and teal design, original generic design, full profile view on a neutral grey background, cinematic vintage product photography, no logos, no text"
+      },
+      {
+        "id": "continental_carriage",
+        "name": "Luxury Train Carriage",
+        "description": "Luxury Train Carriage is a fictional travel option with abstract reliability, travel pace, mobility, capacity, comfort and discretion scores.",
+        "quality": 5,
+        "min_level": 9,
+        "cost": {
+          "promotion": 92,
+          "materials": {
+            "courier_marks": 6,
+            "research_tokens": 6
+          }
+        },
+        "stats": {
+          "durability": 91,
+          "speed": 67,
+          "maneuver": 28,
+          "cargo": 95,
+          "crew": 9,
+          "armament": 92
+        },
+        "portrait_prompt": "an original fictional deep-blue and cream luxury railway carriage, ornate windows, original generic design, full profile view on a neutral grey background, cinematic vintage product photography, no logos, no text"
+      }
+    ],
+    "slots": [
+      {
+        "id": "comfort",
+        "name": "Comfort Finishing"
+      },
+      {
+        "id": "capacity",
+        "name": "Personal Storage"
+      },
+      {
+        "id": "mobility",
+        "name": "Travel Package"
+      },
+      {
+        "id": "reliability",
+        "name": "Service Level"
+      },
+      {
+        "id": "discretion",
+        "name": "Discretion Rating"
+      }
+    ],
+    "equipment": [
+      {
+        "id": "comfort_grade_1",
+        "name": "Comfort Finishing 1",
+        "slot": "comfort",
+        "description": "Abstract expedition rating improvement, not a component plan or technical instruction.",
+        "min_level": 1,
+        "cost": {
+          "promotion": 8,
+          "materials": {
+            "ledger_pages": 1,
+            "brass_fittings": 1
+          }
+        },
+        "bonuses": {
+          "armament": 3
+        }
+      },
+      {
+        "id": "comfort_grade_2",
+        "name": "Comfort Finishing 2",
+        "slot": "comfort",
+        "description": "Abstract expedition rating improvement, not a component plan or technical instruction.",
+        "min_level": 4,
+        "cost": {
+          "promotion": 16,
+          "materials": {
+            "ledger_pages": 2,
+            "brass_fittings": 2
+          }
+        },
+        "bonuses": {
+          "armament": 6
+        }
+      },
+      {
+        "id": "comfort_grade_3",
+        "name": "Comfort Finishing 3",
+        "slot": "comfort",
+        "description": "Abstract expedition rating improvement, not a component plan or technical instruction.",
+        "min_level": 7,
+        "cost": {
+          "promotion": 24,
+          "materials": {
+            "ledger_pages": 3,
+            "brass_fittings": 3
+          }
+        },
+        "bonuses": {
+          "armament": 9
+        }
+      },
+      {
+        "id": "capacity_grade_1",
+        "name": "Personal Storage 1",
+        "slot": "capacity",
+        "description": "Abstract expedition rating improvement, not a component plan or technical instruction.",
+        "min_level": 1,
+        "cost": {
+          "promotion": 8,
+          "materials": {
+            "brass_fittings": 1,
+            "precision_parts": 1
+          }
+        },
+        "bonuses": {
+          "cargo": 3
+        }
+      },
+      {
+        "id": "capacity_grade_2",
+        "name": "Personal Storage 2",
+        "slot": "capacity",
+        "description": "Abstract expedition rating improvement, not a component plan or technical instruction.",
+        "min_level": 4,
+        "cost": {
+          "promotion": 16,
+          "materials": {
+            "brass_fittings": 2,
+            "precision_parts": 2
+          }
+        },
+        "bonuses": {
+          "cargo": 6
+        }
+      },
+      {
+        "id": "capacity_grade_3",
+        "name": "Personal Storage 3",
+        "slot": "capacity",
+        "description": "Abstract expedition rating improvement, not a component plan or technical instruction.",
+        "min_level": 7,
+        "cost": {
+          "promotion": 24,
+          "materials": {
+            "brass_fittings": 3,
+            "precision_parts": 3
+          }
+        },
+        "bonuses": {
+          "cargo": 9
+        }
+      },
+      {
+        "id": "mobility_grade_1",
+        "name": "Travel Package 1",
+        "slot": "mobility",
+        "description": "Abstract expedition rating improvement, not a component plan or technical instruction.",
+        "min_level": 1,
+        "cost": {
+          "promotion": 8,
+          "materials": {
+            "precision_parts": 1,
+            "analog_modules": 1
+          }
+        },
+        "bonuses": {
+          "maneuver": 3
+        }
+      },
+      {
+        "id": "mobility_grade_2",
+        "name": "Travel Package 2",
+        "slot": "mobility",
+        "description": "Abstract expedition rating improvement, not a component plan or technical instruction.",
+        "min_level": 4,
+        "cost": {
+          "promotion": 16,
+          "materials": {
+            "precision_parts": 2,
+            "analog_modules": 2
+          }
+        },
+        "bonuses": {
+          "maneuver": 6
+        }
+      },
+      {
+        "id": "mobility_grade_3",
+        "name": "Travel Package 3",
+        "slot": "mobility",
+        "description": "Abstract expedition rating improvement, not a component plan or technical instruction.",
+        "min_level": 7,
+        "cost": {
+          "promotion": 24,
+          "materials": {
+            "precision_parts": 3,
+            "analog_modules": 3
+          }
+        },
+        "bonuses": {
+          "maneuver": 9
+        }
+      },
+      {
+        "id": "reliability_grade_1",
+        "name": "Service Level 1",
+        "slot": "reliability",
+        "description": "Abstract expedition rating improvement, not a component plan or technical instruction.",
+        "min_level": 1,
+        "cost": {
+          "promotion": 8,
+          "materials": {
+            "analog_modules": 1,
+            "protective_fabric": 1
+          }
+        },
+        "bonuses": {
+          "durability": 3
+        }
+      },
+      {
+        "id": "reliability_grade_2",
+        "name": "Service Level 2",
+        "slot": "reliability",
+        "description": "Abstract expedition rating improvement, not a component plan or technical instruction.",
+        "min_level": 4,
+        "cost": {
+          "promotion": 16,
+          "materials": {
+            "analog_modules": 2,
+            "protective_fabric": 2
+          }
+        },
+        "bonuses": {
+          "durability": 6
+        }
+      },
+      {
+        "id": "reliability_grade_3",
+        "name": "Service Level 3",
+        "slot": "reliability",
+        "description": "Abstract expedition rating improvement, not a component plan or technical instruction.",
+        "min_level": 7,
+        "cost": {
+          "promotion": 24,
+          "materials": {
+            "analog_modules": 3,
+            "protective_fabric": 3
+          }
+        },
+        "bonuses": {
+          "durability": 9
+        }
+      },
+      {
+        "id": "discretion_grade_1",
+        "name": "Discretion Rating 1",
+        "slot": "discretion",
+        "description": "Abstract expedition rating improvement, not a component plan or technical instruction.",
+        "min_level": 1,
+        "cost": {
+          "promotion": 8,
+          "materials": {
+            "protective_fabric": 1,
+            "archive_seals": 1
+          }
+        },
+        "bonuses": {
+          "armament": 3
+        }
+      },
+      {
+        "id": "discretion_grade_2",
+        "name": "Discretion Rating 2",
+        "slot": "discretion",
+        "description": "Abstract expedition rating improvement, not a component plan or technical instruction.",
+        "min_level": 4,
+        "cost": {
+          "promotion": 16,
+          "materials": {
+            "protective_fabric": 2,
+            "archive_seals": 2
+          }
+        },
+        "bonuses": {
+          "armament": 6
+        }
+      },
+      {
+        "id": "discretion_grade_3",
+        "name": "Discretion Rating 3",
+        "slot": "discretion",
+        "description": "Abstract expedition rating improvement, not a component plan or technical instruction.",
+        "min_level": 7,
+        "cost": {
+          "promotion": 24,
+          "materials": {
+            "protective_fabric": 3,
+            "archive_seals": 3
+          }
+        },
+        "bonuses": {
+          "armament": 9
+        }
+      }
+    ],
+    "roles": [
+      {
+        "id": "coordinator",
+        "name": "Journey Coordinator",
+        "attributes": [
+          "discipline",
+          "charisma"
+        ],
+        "classes": [
+          "handler",
+          "strategist",
+          "quartermaster"
+        ],
+        "benefit": "duration",
+        "weight": 0.12
+      },
+      {
+        "id": "liaison",
+        "name": "Regional Liaison",
+        "attributes": [
+          "charisma",
+          "willpower"
+        ],
+        "classes": [
+          "diplomat",
+          "negotiator",
+          "socialite"
+        ],
+        "benefit": "success",
+        "weight": 0.12
+      },
+      {
+        "id": "analyst",
+        "name": "Research Liaison",
+        "attributes": [
+          "intelligence",
+          "perception"
+        ],
+        "classes": [
+          "intelligence_analyst",
+          "scientist",
+          "investigator"
+        ],
+        "benefit": "reward",
+        "weight": 0.1
+      },
+      {
+        "id": "crew_support",
+        "name": "Crew Support",
+        "attributes": [
+          "vitality",
+          "endurance"
+        ],
+        "classes": [
+          "medical_officer",
+          "bodyguard"
+        ],
+        "benefit": "event",
+        "weight": 0.1
+      },
+      {
+        "id": "travel_specialist",
+        "name": "Travel Specialist",
+        "attributes": [
+          "agility",
+          "dexterity"
+        ],
+        "classes": [
+          "driver",
+          "pilot"
+        ],
+        "benefit": "duration",
+        "weight": 0.13
+      },
+      {
+        "id": "supplies",
+        "name": "Supplies Coordinator",
+        "attributes": [
+          "discipline",
+          "intelligence"
+        ],
+        "classes": [
+          "quartermaster",
+          "engineer"
+        ],
+        "benefit": "materials",
+        "weight": 0.12
+      },
+      {
+        "id": "communications",
+        "name": "Communications Liaison",
+        "attributes": [
+          "perception",
+          "discipline"
+        ],
+        "classes": [
+          "communications_officer",
+          "cryptographer"
+        ],
+        "benefit": "success",
+        "weight": 0.1
+      }
+    ],
+    "events": [
+      {
+        "id": "early_arrival",
+        "name": "Early Arrival",
+        "kind": "bonus",
+        "description": "The fictional delegation arrives ahead of the scheduled presentation.",
+        "reward_bonus": 0.08,
+        "material_bonus": 0,
+        "success_bonus": 0.03,
+        "weight": 1
+      },
+      {
+        "id": "pleasant_meeting",
+        "name": "Pleasant Meeting",
+        "kind": "bonus",
+        "description": "A courteous host shares additional abstract game resources.",
+        "reward_bonus": 0.1,
+        "material_bonus": 0.06,
+        "success_bonus": 0.02,
+        "weight": 1
+      },
+      {
+        "id": "extra_record",
+        "name": "Extra Record",
+        "kind": "bonus",
+        "description": "A participant volunteers a harmless invented catalogue note.",
+        "reward_bonus": 0.06,
+        "material_bonus": 0.12,
+        "success_bonus": 0,
+        "weight": 1
+      },
+      {
+        "id": "weather_delay",
+        "name": "Weather Delay",
+        "kind": "hazard",
+        "description": "The route encounters a weather-related delay; reward remains bounded.",
+        "reward_bonus": -0.08,
+        "material_bonus": 0,
+        "success_bonus": -0.04,
+        "weight": 0.8
+      },
+      {
+        "id": "schedule_change",
+        "name": "Schedule Change",
+        "kind": "hazard",
+        "description": "An unexpectedly changed fictional schedule reduces one minor reward.",
+        "reward_bonus": -0.05,
+        "material_bonus": -0.04,
+        "success_bonus": -0.03,
+        "weight": 0.8
+      },
+      {
+        "id": "quiet_journey",
+        "name": "Quiet Journey",
+        "kind": "neutral",
+        "description": "The delegation travels uneventfully.",
+        "reward_bonus": 0,
+        "material_bonus": 0,
+        "success_bonus": 0,
+        "weight": 2
+      }
+    ]
+  }
+}

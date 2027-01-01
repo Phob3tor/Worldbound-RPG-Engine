@@ -1,0 +1,2347 @@
+{
+  "default_scene": "freshwater_droplet",
+  "legacy_campaign_anchor": "first_glimmer",
+  "legacy_campaign_expansion": "the_braided_paths",
+  "boss_tiers": {
+    "street": {
+      "label": "Local Encounter",
+      "rank_bonus": 0,
+      "level_bonus": 0,
+      "minions": 1,
+      "hp": 1.0,
+      "attack": 1.0,
+      "reward": 28
+    },
+    "elite": {
+      "label": "Developed Encounter",
+      "rank_bonus": 1,
+      "level_bonus": 15,
+      "minions": 2,
+      "hp": 1.15,
+      "attack": 1.03,
+      "reward": 55
+    },
+    "legendary": {
+      "label": "Apex Specimen",
+      "rank_bonus": 2,
+      "level_bonus": 35,
+      "minions": 3,
+      "hp": 1.3,
+      "attack": 1.07,
+      "reward": 95
+    }
+  },
+  "raid_modifiers": {
+    "reinforced": {
+      "name": "Stable Matrix",
+      "description": "All opponents start with 12% additional defense.",
+      "stat": "defense",
+      "side": "B",
+      "factor": 1.12
+    },
+    "fortified": {
+      "name": "Protective Pattern",
+      "description": "All opponents start with a barrier worth 10% of maximum health.",
+      "shield": 0.1,
+      "side": "B"
+    },
+    "fast_enemy": {
+      "name": "Rapid Response",
+      "description": "Opponent initiative is increased by 15%.",
+      "stat": "initiative",
+      "side": "B",
+      "factor": 1.15
+    },
+    "pressure": {
+      "name": "Resource Pressure",
+      "description": "Opponent attack is increased by 10%.",
+      "stat": "attack",
+      "side": "B",
+      "factor": 1.1
+    },
+    "charged": {
+      "name": "Coordinated Signal",
+      "description": "Challengers begin focused for two turns.",
+      "status": "focused",
+      "side": "A"
+    },
+    "drained": {
+      "name": "Disruptive Environment",
+      "description": "Challengers lose 1 opening action point.",
+      "ap": -1,
+      "side": "A"
+    },
+    "supply": {
+      "name": "Reserve Shield",
+      "description": "Challengers gain a barrier worth 10% of maximum health.",
+      "shield": 0.1,
+      "side": "A"
+    },
+    "slow_field": {
+      "name": "Resistant Field",
+      "description": "Challenger initiative is reduced by 10%.",
+      "stat": "initiative",
+      "side": "A",
+      "factor": 0.9
+    },
+    "toxic_haze": {
+      "name": "Signal Interference",
+      "description": "Challengers begin disrupted for two turns.",
+      "status": "disrupted",
+      "side": "A"
+    },
+    "exposed_enemy": {
+      "name": "Exposed Pattern",
+      "description": "Opponents begin exposed for two turns.",
+      "status": "exposed",
+      "side": "B"
+    }
+  },
+  "tower": {
+    "total": 40,
+    "set_id": "evolutionary_ascent_set",
+    "set_name": "Evolutionary Ascent",
+    "bands": [
+      [
+        "Freshwater Droplet Ascent",
+        "Cross Freshwater Droplet in a series of progressively harder fictional specimen contests.",
+        2,
+        6,
+        4,
+        3,
+        "normal",
+        "freshwater_droplet"
+      ],
+      [
+        "Open Depth Ascent",
+        "Cross Open Depth in a series of progressively harder fictional specimen contests.",
+        3,
+        24,
+        5,
+        4,
+        "normal",
+        "open_depth"
+      ],
+      [
+        "Film Margin Ascent",
+        "Cross Film Margin in a series of progressively harder fictional specimen contests.",
+        4,
+        45,
+        6,
+        4,
+        "hard",
+        "film_margin"
+      ],
+      [
+        "Mineral Surface Ascent",
+        "Cross Mineral Surface in a series of progressively harder fictional specimen contests.",
+        5,
+        70,
+        6,
+        5,
+        "hard",
+        "mineral_surface"
+      ],
+      [
+        "Silver Pocket Ascent",
+        "Cross Silver Pocket in a series of progressively harder fictional specimen contests.",
+        6,
+        96,
+        7,
+        5,
+        "hard",
+        "silver_pocket"
+      ],
+      [
+        "Sunlit Pond Ascent",
+        "Cross Sunlit Pond in a series of progressively harder fictional specimen contests.",
+        6,
+        126,
+        6,
+        5,
+        "expert",
+        "sunlit_pond"
+      ],
+      [
+        "Quiet Grains Ascent",
+        "Cross Quiet Grains in a series of progressively harder fictional specimen contests.",
+        6,
+        150,
+        0,
+        5,
+        "expert",
+        "quiet_grains"
+      ],
+      [
+        "Soil Network Ascent",
+        "Cross Soil Network in a series of progressively harder fictional specimen contests.",
+        6,
+        150,
+        0,
+        5,
+        "expert",
+        "soil_network"
+      ]
+    ],
+    "compositions": [
+      [
+        "membrane_guardian",
+        "energy_harvester",
+        "cellular_scout",
+        "symbiont",
+        "regenerator"
+      ],
+      [
+        "phagocyte",
+        "membrane_breaker",
+        "cellular_trickster",
+        "signal_disruptor",
+        "molecular_controller"
+      ],
+      [
+        "cellular_juggernaut",
+        "structural_defender",
+        "adaptive_survivor",
+        "osmotic_guardian",
+        "spore_defender"
+      ],
+      [
+        "replicator",
+        "colony_architect",
+        "biofilm_guardian",
+        "dormant_specialist",
+        "evolutionary_specialist"
+      ],
+      [
+        "micro_predator",
+        "phototroph",
+        "chemotroph",
+        "nutrient_specialist",
+        "cellular_scout"
+      ]
+    ],
+    "milestone_tokens": {
+      "5": "elite",
+      "10": "rare",
+      "15": "epic",
+      "20": "legendary",
+      "25": "legendary",
+      "30": "mythic",
+      "35": "mythic",
+      "40": "mythic"
+    },
+    "scaling": {
+      "after_floor": 30,
+      "step": 0.035,
+      "round_limit": 55,
+      "late_after": 25,
+      "late_round_limit": 70,
+      "promotion_base": 10,
+      "promotion_per_floor": 2,
+      "milestone_bonus": 20,
+      "milestone_per_floor": 1,
+      "training_bonus": 8,
+      "xp_base": 90,
+      "xp_per_floor": 5,
+      "milestone_xp": 80,
+      "early_gear_count": 1,
+      "late_gear_count": 2,
+      "gear_after_floor": 20
+    }
+  },
+  "bounty": {
+    "set_id": "microzone_pattern_set",
+    "set_name": "Microzone Pattern",
+    "tiers": {
+      "street": {
+        "label": "Local Microzone",
+        "description": "Test a local collection in an abstract fictional resource contest.",
+        "rank": [
+          2,
+          3
+        ],
+        "level": [
+          10,
+          22
+        ],
+        "size": 3,
+        "difficulty": "normal",
+        "multiplier": 1.06,
+        "round_limit": 50,
+        "promotion": 35,
+        "training": 45,
+        "xp": 180,
+        "gear_count": 1,
+        "token": "standard"
+      },
+      "veteran": {
+        "label": "Developed Microzone",
+        "description": "Meet a coordinated collection of developed fictional forms.",
+        "rank": [
+          4,
+          5
+        ],
+        "level": [
+          35,
+          58
+        ],
+        "size": 4,
+        "difficulty": "hard",
+        "multiplier": 1.1,
+        "round_limit": 60,
+        "promotion": 75,
+        "training": 95,
+        "xp": 340,
+        "gear_count": 2,
+        "token": "elite"
+      },
+      "legendary": {
+        "label": "Legendary Microzone",
+        "description": "Overcome a diverse coalition of exceptionally adapted RPG specimens.",
+        "rank": [
+          6,
+          6
+        ],
+        "level": [
+          82,
+          120
+        ],
+        "size": 5,
+        "difficulty": "expert",
+        "multiplier": 1.18,
+        "round_limit": 70,
+        "promotion": 140,
+        "training": 170,
+        "xp": 650,
+        "gear_count": 2,
+        "token": "rare"
+      }
+    },
+    "adjectives": [
+      "Prismatic",
+      "Azure",
+      "Silver",
+      "Amber",
+      "Luminous",
+      "Quiet",
+      "Coherent",
+      "Linked"
+    ],
+    "nouns": [
+      "Circle",
+      "Field",
+      "Spiral",
+      "Pattern",
+      "Layer",
+      "Mesh",
+      "Current",
+      "Lattice"
+    ],
+    "backgrounds": [
+      "freshwater_droplet",
+      "clear_pool",
+      "ripple_field",
+      "deep_ocean_microzone",
+      "dark_current",
+      "open_depth",
+      "sunlit_pond",
+      "light_field",
+      "glimmer_pool",
+      "soil_network",
+      "grain_maze",
+      "porous_gallery",
+      "moss_habitat",
+      "moss_pocket",
+      "emerald_mesh",
+      "mineral_surface",
+      "prism_ridge",
+      "crystal_terrace",
+      "organic_detritus",
+      "amber_fragments",
+      "nutrient_mosaic",
+      "floating_biofilm",
+      "film_margin",
+      "layered_mesh",
+      "ice_crystal_pocket",
+      "frozen_lattice",
+      "silver_pocket",
+      "thermal_microzone",
+      "warm_glimmer",
+      "amber_current",
+      "saline_basin",
+      "salt_mosaic",
+      "clear_lattice",
+      "sediment_layer",
+      "quiet_grains",
+      "buried_channels"
+    ],
+    "lead_classes": [
+      "membrane_guardian",
+      "structural_defender",
+      "symbiont",
+      "cellular_scout",
+      "signal_disruptor"
+    ]
+  },
+  "expeditions": [
+    {
+      "id": "droplet_exploration",
+      "name": "Droplet Exploration",
+      "description": "Explore an open blue-green field of scattered abstract resource points.",
+      "background": "freshwater_droplet",
+      "kind": "droplet_exploration",
+      "seconds": 600,
+      "rank": 1,
+      "level": 1,
+      "size": 1,
+      "reward": {
+        "promotion": 3,
+        "training": 5,
+        "materials": {
+          "nutrient_points": 2,
+          "exploration_points": 2,
+          "stability_points": 2
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "deep_zone_exploration",
+      "name": "Deep Zone Exploration",
+      "description": "Explore dim indigo patterns and collect abstract discovery points.",
+      "background": "deep_ocean_microzone",
+      "kind": "deep_zone_exploration",
+      "seconds": 1200,
+      "rank": 1,
+      "level": 5,
+      "size": 2,
+      "reward": {
+        "promotion": 5,
+        "training": 9,
+        "materials": {
+          "signal_points": 2,
+          "focus_points": 2,
+          "exploration_points": 2
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "sunlit_exploration",
+      "name": "Sunlit Exploration",
+      "description": "Explore a luminous field of stylized glowing motifs.",
+      "background": "sunlit_pond",
+      "kind": "sunlit_exploration",
+      "seconds": 1800,
+      "rank": 1,
+      "level": 8,
+      "size": 2,
+      "reward": {
+        "promotion": 7,
+        "training": 13,
+        "materials": {
+          "energy_reserve": 3,
+          "focus_points": 3,
+          "nutrient_points": 3
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "soil_exploration",
+      "name": "Soil Network Exploration",
+      "description": "Navigate winding paths between abstract granular structures.",
+      "background": "soil_network",
+      "kind": "soil_exploration",
+      "seconds": 2400,
+      "rank": 2,
+      "level": 12,
+      "size": 2,
+      "reward": {
+        "promotion": 9,
+        "training": 17,
+        "materials": {
+          "structural_points": 3,
+          "exploration_points": 3,
+          "stability_points": 3
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "moss_exploration",
+      "name": "Moss Habitat Exploration",
+      "description": "Discover layered green patterns in a tranquil fictional space.",
+      "background": "moss_habitat",
+      "kind": "moss_exploration",
+      "seconds": 3600,
+      "rank": 2,
+      "level": 18,
+      "size": 2,
+      "reward": {
+        "promotion": 11,
+        "training": 21,
+        "materials": {
+          "repair_points": 4,
+          "stability_points": 4,
+          "exploration_points": 4
+        },
+        "tokens": {
+          "standard": 1
+        }
+      }
+    },
+    {
+      "id": "mineral_exploration",
+      "name": "Mineral Surface Exploration",
+      "description": "Survey geometric facets and collect abstract structural points.",
+      "background": "mineral_surface",
+      "kind": "mineral_exploration",
+      "seconds": 4800,
+      "rank": 2,
+      "level": 22,
+      "size": 3,
+      "reward": {
+        "promotion": 13,
+        "training": 25,
+        "materials": {
+          "structural_points": 4,
+          "stability_points": 4,
+          "adaptation_points": 4
+        },
+        "tokens": {
+          "standard": 1
+        }
+      }
+    },
+    {
+      "id": "detritus_exploration",
+      "name": "Organic Mosaic Exploration",
+      "description": "Explore scattered colored motifs in a symbolic resource zone.",
+      "background": "organic_detritus",
+      "kind": "detritus_exploration",
+      "seconds": 5400,
+      "rank": 3,
+      "level": 28,
+      "size": 3,
+      "reward": {
+        "promotion": 15,
+        "training": 29,
+        "materials": {
+          "nutrient_points": 5,
+          "energy_reserve": 5,
+          "repair_points": 5
+        },
+        "tokens": {
+          "standard": 1
+        }
+      }
+    },
+    {
+      "id": "film_exploration",
+      "name": "Floating Film Exploration",
+      "description": "Observe abstract overlapping networks and collect coordination points.",
+      "background": "floating_biofilm",
+      "kind": "film_exploration",
+      "seconds": 7200,
+      "rank": 3,
+      "level": 35,
+      "size": 3,
+      "reward": {
+        "promotion": 17,
+        "training": 33,
+        "materials": {
+          "coordination_points": 5,
+          "cohesion_points": 5,
+          "signal_points": 5
+        },
+        "tokens": {
+          "standard": 1
+        }
+      }
+    },
+    {
+      "id": "ice_exploration",
+      "name": "Ice Pocket Exploration",
+      "description": "Explore a pale angular field and practise abstract stability.",
+      "background": "ice_crystal_pocket",
+      "kind": "ice_exploration",
+      "seconds": 9000,
+      "rank": 4,
+      "level": 45,
+      "size": 3,
+      "reward": {
+        "promotion": 19,
+        "training": 37,
+        "materials": {
+          "stability_points": 6,
+          "adaptation_points": 6,
+          "equilibrium_points": 6
+        },
+        "tokens": {
+          "elite": 1
+        }
+      }
+    },
+    {
+      "id": "thermal_exploration",
+      "name": "Thermal Zone Exploration",
+      "description": "Observe a contrasting gradient of violet and amber game art.",
+      "background": "thermal_microzone",
+      "kind": "thermal_exploration",
+      "seconds": 10800,
+      "rank": 4,
+      "level": 55,
+      "size": 3,
+      "reward": {
+        "promotion": 21,
+        "training": 41,
+        "materials": {
+          "energy_reserve": 6,
+          "adaptation_points": 6,
+          "repair_points": 6
+        },
+        "tokens": {
+          "elite": 1
+        }
+      }
+    },
+    {
+      "id": "saline_exploration",
+      "name": "Saline Mosaic Exploration",
+      "description": "Navigate a quiet geometric field in a fictional microzone.",
+      "background": "saline_basin",
+      "kind": "saline_exploration",
+      "seconds": 14400,
+      "rank": 5,
+      "level": 70,
+      "size": 3,
+      "reward": {
+        "promotion": 23,
+        "training": 45,
+        "materials": {
+          "focus_points": 7,
+          "equilibrium_points": 7,
+          "stability_points": 7
+        },
+        "tokens": {
+          "rare": 1
+        }
+      }
+    },
+    {
+      "id": "sediment_exploration",
+      "name": "Sediment Layer Exploration",
+      "description": "Explore open channels between stacked symbolic structures.",
+      "background": "sediment_layer",
+      "kind": "sediment_exploration",
+      "seconds": 21600,
+      "rank": 6,
+      "level": 90,
+      "size": 3,
+      "reward": {
+        "promotion": 25,
+        "training": 49,
+        "materials": {
+          "cohesion_points": 7,
+          "equilibrium_points": 7,
+          "adaptation_points": 7
+        },
+        "tokens": {
+          "rare": 1
+        }
+      }
+    }
+  ],
+  "challenges": {
+    "limited_name": "Adaptability Trial",
+    "limited_description": "Win a contest without specimens above four stars.",
+    "allegiance_name": "Biological Group Trial",
+    "allegiance_description": "Include at least two individuals from the featured game group.",
+    "daily": {
+      "rank": 4,
+      "level": 40,
+      "size": 3,
+      "difficulty": "hard",
+      "round_limit": 65,
+      "strong_resistance": 0.52,
+      "weak_resistance": -0.22,
+      "reward": {
+        "promotion": 85,
+        "training": 105,
+        "xp": 350,
+        "gear_count": 2,
+        "tokens": {
+          "elite": 1
+        },
+        "materials": {
+          "stability_points": 4,
+          "signal_points": 3,
+          "nutrient_points": 4
+        }
+      }
+    },
+    "weekly": {
+      "limited": {
+        "rank": 3,
+        "level": 28,
+        "size": 4,
+        "difficulty": "hard",
+        "restriction": {
+          "max_rank": 4
+        }
+      },
+      "allegiance": {
+        "rank": 4,
+        "level": 42,
+        "size": 4,
+        "difficulty": "hard",
+        "restriction": {
+          "min_faction": 2
+        }
+      },
+      "round_limit": 70,
+      "reward": {
+        "promotion": 110,
+        "training": 145,
+        "xp": 550,
+        "gear_count": 2,
+        "tokens": {
+          "rare": 1
+        },
+        "materials": {
+          "focus_points": 5,
+          "exploration_points": 5,
+          "cohesion_points": 4
+        }
+      },
+      "rotations": {
+        "limited": [
+          {
+            "name": "Early Development",
+            "description": "Win with specimens no higher than four stars.",
+            "restriction": {
+              "max_rank": 4
+            }
+          },
+          {
+            "name": "Steady Pattern",
+            "description": "Win without the Replicator class.",
+            "restriction": {
+              "excluded_classes": [
+                "replicator"
+              ]
+            }
+          },
+          {
+            "name": "Pure Focus",
+            "description": "Win without protective layer adaptations.",
+            "restriction": {
+              "excluded_gear_categories": [
+                "protective_layer"
+              ]
+            }
+          },
+          {
+            "name": "The Coordinated",
+            "description": "Include at least one Cellular Scout.",
+            "restriction": {
+              "required_classes": [
+                "cellular_scout"
+              ]
+            }
+          }
+        ],
+        "allegiance": [
+          {
+            "name": "Shared Patterns",
+            "description": "Include two specimens of the featured game group.",
+            "restriction": {
+              "min_faction": 2,
+              "featured_faction": true
+            }
+          },
+          {
+            "name": "Kindred Forms",
+            "description": "All participants belong to the featured biological game group.",
+            "restriction": {
+              "only_faction": true,
+              "featured_faction": true
+            }
+          },
+          {
+            "name": "Many Forms",
+            "description": "Include at least three different biological game groups.",
+            "restriction": {
+              "min_distinct_factions": 3
+            }
+          }
+        ]
+      }
+    }
+  },
+  "quests": {
+    "daily_groups": [
+      [
+        {
+          "id": "d_victories",
+          "name": "Microcosmic Goal: Rewarded contests won",
+          "metric": "wins",
+          "target": 2,
+          "label": "Rewarded contests won",
+          "reward": {
+            "training": 5,
+            "promotion": 0,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {
+              "repair_points": 1,
+              "energy_reserve": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_arena",
+          "name": "Microcosmic Goal: Microzone Arena victories",
+          "metric": "arena",
+          "target": 2,
+          "label": "Microzone Arena victories",
+          "reward": {
+            "training": 6,
+            "promotion": 0,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {
+              "repair_points": 1,
+              "energy_reserve": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_campaign",
+          "name": "Microcosmic Goal: Microcosmic Exploration victories",
+          "metric": "campaign",
+          "target": 1,
+          "label": "Microcosmic Exploration victories",
+          "reward": {
+            "training": 6,
+            "promotion": 2,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {
+              "repair_points": 1,
+              "energy_reserve": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ],
+      [
+        {
+          "id": "d_kills",
+          "name": "Microcosmic Goal: Opposing units that yielded",
+          "metric": "kills",
+          "target": 4,
+          "label": "Opposing units that yielded",
+          "reward": {
+            "training": 6,
+            "promotion": 0,
+            "tokens": {},
+            "materials": {
+              "structural_points": 4,
+              "nutrient_points": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_damage",
+          "name": "Microcosmic Goal: Abstract contest damage",
+          "metric": "damage",
+          "target": 700,
+          "label": "Abstract contest damage",
+          "reward": {
+            "training": 7,
+            "promotion": 0,
+            "tokens": {},
+            "materials": {
+              "structural_points": 3,
+              "nutrient_points": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_uses",
+          "name": "Microcosmic Goal: Game ability activations",
+          "metric": "uses",
+          "target": 10,
+          "label": "Game ability activations",
+          "reward": {
+            "training": 6,
+            "promotion": 0,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {
+              "nutrient_points": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ],
+      [
+        {
+          "id": "d_loot",
+          "name": "Microcosmic Goal: Adaptations earned",
+          "metric": "loot",
+          "target": 2,
+          "label": "Adaptations earned",
+          "reward": {
+            "training": 3,
+            "promotion": 0,
+            "tokens": {},
+            "materials": {
+              "structural_points": 5,
+              "cohesion_points": 1,
+              "energy_reserve": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_survival",
+          "name": "Microcosmic Goal: Endurance contest victories",
+          "metric": "survival",
+          "target": 1,
+          "label": "Endurance contest victories",
+          "reward": {
+            "training": 6,
+            "promotion": 0,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {
+              "energy_reserve": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_hard",
+          "name": "Microcosmic Goal: Hard or Expert victories",
+          "metric": "hard",
+          "target": 1,
+          "label": "Hard or Expert victories",
+          "reward": {
+            "training": 5,
+            "promotion": 3,
+            "tokens": {},
+            "materials": {
+              "structural_points": 4,
+              "energy_reserve": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ]
+    ],
+    "weekly_groups": [
+      [
+        {
+          "id": "w_victories",
+          "name": "Microcosmic Goal: Rewarded contests won",
+          "metric": "wins",
+          "target": 10,
+          "label": "Rewarded contests won",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "structural_points": 8,
+              "nutrient_points": 4
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_arena",
+          "name": "Microcosmic Goal: Microzone Arena victories",
+          "metric": "arena",
+          "target": 7,
+          "label": "Microzone Arena victories",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "structural_points": 8,
+              "nutrient_points": 4
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_campaign",
+          "name": "Microcosmic Goal: Microcosmic Exploration victories",
+          "metric": "campaign",
+          "target": 5,
+          "label": "Microcosmic Exploration victories",
+          "reward": {
+            "training": 18,
+            "promotion": 6,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "structural_points": 3,
+              "nutrient_points": 4
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        }
+      ],
+      [
+        {
+          "id": "w_kills",
+          "name": "Microcosmic Goal: Opposing units that yielded",
+          "metric": "kills",
+          "target": 20,
+          "label": "Opposing units that yielded",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "standard": 2
+            },
+            "materials": {
+              "cohesion_points": 3,
+              "stability_points": 3,
+              "energy_reserve": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_damage",
+          "name": "Microcosmic Goal: Abstract contest damage",
+          "metric": "damage",
+          "target": 5000,
+          "label": "Abstract contest damage",
+          "reward": {
+            "training": 20,
+            "promotion": 0,
+            "tokens": {
+              "standard": 2
+            },
+            "materials": {
+              "structural_points": 6,
+              "stability_points": 3,
+              "energy_reserve": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_uses",
+          "name": "Microcosmic Goal: Game ability activations",
+          "metric": "uses",
+          "target": 50,
+          "label": "Game ability activations",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "stability_points": 3,
+              "energy_reserve": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        }
+      ],
+      [
+        {
+          "id": "w_loot",
+          "name": "Microcosmic Goal: Adaptations earned",
+          "metric": "loot",
+          "target": 10,
+          "label": "Adaptations earned",
+          "reward": {
+            "training": 12,
+            "promotion": 0,
+            "tokens": {},
+            "materials": {
+              "structural_points": 10,
+              "cohesion_points": 3,
+              "repair_points": 5,
+              "signal_points": 2
+            },
+            "gear_specs": [
+              {
+                "rank": 2,
+                "level": 1
+              }
+            ],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_survival",
+          "name": "Microcosmic Goal: Endurance contest victories",
+          "metric": "survival",
+          "target": 3,
+          "label": "Endurance contest victories",
+          "reward": {
+            "training": 15,
+            "promotion": 0,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "repair_points": 5,
+              "signal_points": 2
+            },
+            "gear_specs": [
+              {
+                "rank": 2,
+                "level": 1
+              }
+            ],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_hard",
+          "name": "Microcosmic Goal: Hard or Expert victories",
+          "metric": "hard",
+          "target": 3,
+          "label": "Hard or Expert victories",
+          "reward": {
+            "training": 16,
+            "promotion": 5,
+            "tokens": {},
+            "materials": {
+              "structural_points": 8,
+              "cohesion_points": 2,
+              "repair_points": 5,
+              "signal_points": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        }
+      ],
+      [
+        {
+          "id": "w_boss",
+          "name": "Microcosmic Goal: Apex encounter victories",
+          "metric": "boss",
+          "target": 1,
+          "label": "Apex encounter victories",
+          "reward": {
+            "training": 15,
+            "promotion": 0,
+            "tokens": {
+              "rare": 1
+            },
+            "materials": {
+              "cohesion_points": 4,
+              "focus_points": 3,
+              "exploration_points": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_raid",
+          "name": "Microcosmic Goal: Cooperative challenge victories",
+          "metric": "raid",
+          "target": 1,
+          "label": "Cooperative challenge victories",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "rare": 1
+            },
+            "materials": {
+              "equilibrium_points": 1,
+              "focus_points": 3,
+              "exploration_points": 2,
+              "cohesion_points": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_tower",
+          "name": "Microcosmic Goal: Evolutionary Ascent first clears",
+          "metric": "tower",
+          "target": 3,
+          "label": "Evolutionary Ascent first clears",
+          "reward": {
+            "training": 16,
+            "promotion": 0,
+            "tokens": {
+              "rare": 1
+            },
+            "materials": {
+              "cohesion_points": 4,
+              "focus_points": 3,
+              "exploration_points": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_extra",
+          "name": "Microcosmic Goal: Rewarded contests won",
+          "metric": "wins",
+          "target": 15,
+          "label": "Rewarded contests won",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "rare": 1
+            },
+            "materials": {
+              "structural_points": 8,
+              "focus_points": 3,
+              "exploration_points": 2,
+              "cohesion_points": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        }
+      ]
+    ],
+    "achievements": [
+      {
+        "id": "first_recruit",
+        "name": "First Specimen",
+        "metric": "roster",
+        "target": 1,
+        "label": "Individuals currently discovered",
+        "reward": {
+          "training": 5,
+          "promotion": 0,
+          "tokens": {
+            "standard": 1
+          },
+          "materials": {
+            "repair_points": 3,
+            "nutrient_points": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "roster_10",
+        "name": "Growing Collection",
+        "metric": "roster",
+        "target": 10,
+        "label": "Individuals currently discovered",
+        "reward": {
+          "training": 10,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "repair_points": 3,
+            "nutrient_points": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "roster_30",
+        "name": "Many Patterns",
+        "metric": "roster",
+        "target": 30,
+        "label": "Individuals currently discovered",
+        "reward": {
+          "training": 15,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "repair_points": 3,
+            "nutrient_points": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "roster_100",
+        "name": "Microcosmic Sanctuary",
+        "metric": "roster",
+        "target": 100,
+        "label": "Individuals currently discovered",
+        "reward": {
+          "training": 40,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "repair_points": 3,
+            "nutrient_points": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "rank_5",
+        "name": "Legendary Form",
+        "metric": "max_rank",
+        "target": 5,
+        "label": "Highest current specimen rank",
+        "reward": {
+          "training": 12,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "repair_points": 3,
+            "nutrient_points": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "rank_6",
+        "name": "Mythic Form",
+        "metric": "max_rank",
+        "target": 6,
+        "label": "Highest current specimen rank",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "repair_points": 3,
+            "nutrient_points": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "classes_6",
+        "name": "Mixed Specializations",
+        "metric": "classes",
+        "target": 6,
+        "label": "Distinct classes discovered",
+        "reward": {
+          "training": 12,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "structural_points": 8,
+            "repair_points": 3,
+            "nutrient_points": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "classes_12",
+        "name": "Every Specialization",
+        "metric": "classes",
+        "target": 24,
+        "label": "Distinct classes discovered",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "repair_points": 3,
+            "nutrient_points": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "generated_10",
+        "name": "Specimen Discovery",
+        "metric": "generated",
+        "target": 10,
+        "label": "Successful specimen discoveries",
+        "reward": {
+          "training": 12,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "repair_points": 3,
+            "nutrient_points": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "generated_50",
+        "name": "Forms of the Microcosmos",
+        "metric": "generated",
+        "target": 50,
+        "label": "Successful specimen discoveries",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "repair_points": 3,
+            "nutrient_points": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "wins_1",
+        "name": "First Contest",
+        "metric": "wins",
+        "target": 1,
+        "label": "Rewarded contests won",
+        "reward": {
+          "training": 8,
+          "promotion": 0,
+          "tokens": {
+            "standard": 1
+          },
+          "materials": {
+            "repair_points": 3,
+            "nutrient_points": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "wins_10",
+        "name": "Developed Forms",
+        "metric": "wins",
+        "target": 10,
+        "label": "Rewarded contests won",
+        "reward": {
+          "training": 16,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "repair_points": 3,
+            "nutrient_points": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "wins_50",
+        "name": "Acclaimed Group",
+        "metric": "wins",
+        "target": 50,
+        "label": "Rewarded contests won",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "cohesion_points": 3,
+            "signal_points": 2,
+            "structural_points": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "wins_150",
+        "name": "Legends of Microcosmos",
+        "metric": "wins",
+        "target": 150,
+        "label": "Rewarded contests won",
+        "reward": {
+          "training": 40,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "equilibrium_points": 2,
+            "signal_points": 2,
+            "structural_points": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "arena_20",
+        "name": "Arena Achievement",
+        "metric": "arena",
+        "target": 20,
+        "label": "Microzone Arena victories",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "signal_points": 2,
+            "structural_points": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "kills_100",
+        "name": "Unbroken Pattern",
+        "metric": "kills",
+        "target": 100,
+        "label": "Opposing units that yielded",
+        "reward": {
+          "training": 22,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "structural_points": 15,
+            "cohesion_points": 3,
+            "signal_points": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "damage_10000",
+        "name": "Adaptable Group",
+        "metric": "damage",
+        "target": 10000,
+        "label": "Abstract contest damage",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "signal_points": 2,
+            "structural_points": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "healing_5000",
+        "name": "Shared Stability",
+        "metric": "healing",
+        "target": 5000,
+        "label": "Team recovery during rewarded contests",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "signal_points": 2,
+            "structural_points": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "campaign_5",
+        "name": "First Droplet Explored",
+        "metric": "campaign_clear",
+        "target": 5,
+        "label": "Unique campaign clearances",
+        "reward": {
+          "training": 15,
+          "promotion": 7,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "signal_points": 2,
+            "structural_points": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "campaign_15",
+        "name": "Microcosmic Wanderer",
+        "metric": "campaign_clear",
+        "target": 15,
+        "label": "Unique campaign clearances",
+        "reward": {
+          "training": 30,
+          "promotion": 15,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "signal_points": 2,
+            "structural_points": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "campaign_19",
+        "name": "Across the Microzones",
+        "metric": "campaign_clear",
+        "target": 30,
+        "label": "Unique campaign clearances",
+        "reward": {
+          "training": 45,
+          "promotion": 24,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "signal_points": 2,
+            "structural_points": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "campaign_23",
+        "name": "Equilibrium",
+        "metric": "campaign_clear",
+        "target": 40,
+        "label": "Unique campaign clearances",
+        "reward": {
+          "training": 60,
+          "promotion": 35,
+          "tokens": {
+            "mythic": 1
+          },
+          "materials": {
+            "signal_points": 2,
+            "structural_points": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "boss_1",
+        "name": "First Apex Encounter",
+        "metric": "boss_clear",
+        "target": 1,
+        "label": "Unique boss clearances",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "signal_points": 2,
+            "structural_points": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "boss_12",
+        "name": "Apex Expert",
+        "metric": "boss_clear",
+        "target": 16,
+        "label": "Unique boss clearances",
+        "reward": {
+          "training": 40,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "signal_points": 2,
+            "structural_points": 3
+          },
+          "gear_specs": [
+            {
+              "rank": 4,
+              "level": 20
+            }
+          ],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "raid_1",
+        "name": "First Cooperation Challenge",
+        "metric": "raid_clear",
+        "target": 1,
+        "label": "Unique cooperative challenge clearances",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "cohesion_points": 4,
+            "signal_points": 2,
+            "structural_points": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "raid_4",
+        "name": "Cooperative Experts",
+        "metric": "raid_clear",
+        "target": 8,
+        "label": "Unique cooperative challenge clearances",
+        "reward": {
+          "training": 45,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "equilibrium_points": 2,
+            "signal_points": 2,
+            "structural_points": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "tower_5",
+        "name": "Beyond the Droplet",
+        "metric": "tower_floor",
+        "target": 5,
+        "label": "Highest Evolutionary Ascent floor",
+        "reward": {
+          "training": 15,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "signal_points": 2,
+            "structural_points": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "tower_20",
+        "name": "Ascent Explorer",
+        "metric": "tower_floor",
+        "target": 20,
+        "label": "Highest Evolutionary Ascent floor",
+        "reward": {
+          "training": 30,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "signal_points": 2,
+            "structural_points": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "tower_40",
+        "name": "Evolutionary Ascent",
+        "metric": "tower_floor",
+        "target": 40,
+        "label": "Highest Evolutionary Ascent floor",
+        "reward": {
+          "training": 50,
+          "promotion": 0,
+          "tokens": {
+            "mythic": 1
+          },
+          "materials": {
+            "equilibrium_points": 3,
+            "stability_points": 3,
+            "cohesion_points": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "expedition_1",
+        "name": "First Exploration",
+        "metric": "expedition_claims",
+        "target": 1,
+        "label": "Explorations completed",
+        "reward": {
+          "training": 8,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "structural_points": 5,
+            "stability_points": 3,
+            "cohesion_points": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "expedition_10",
+        "name": "Seasoned Explorer",
+        "metric": "expedition_claims",
+        "target": 10,
+        "label": "Explorations completed",
+        "reward": {
+          "training": 18,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "cohesion_points": 4,
+            "stability_points": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "expedition_30",
+        "name": "Paths of Microcosmos",
+        "metric": "expedition_claims",
+        "target": 30,
+        "label": "Explorations completed",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "equilibrium_points": 1,
+            "stability_points": 3,
+            "cohesion_points": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "train_10",
+        "name": "First Development",
+        "metric": "training_total",
+        "target": 10,
+        "label": "Evolutionary development completed",
+        "reward": {
+          "training": 8,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "structural_points": 4,
+            "stability_points": 3,
+            "cohesion_points": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "train_100",
+        "name": "Development Expert",
+        "metric": "training_total",
+        "target": 100,
+        "label": "Evolutionary development completed",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "stability_points": 3,
+            "cohesion_points": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "promote_1",
+        "name": "Rising Potential",
+        "metric": "promotions",
+        "target": 1,
+        "label": "Rank advancements",
+        "reward": {
+          "training": 12,
+          "promotion": 5,
+          "tokens": {
+            "standard": 1
+          },
+          "materials": {
+            "stability_points": 3,
+            "cohesion_points": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "level_20",
+        "name": "Awakened Potential",
+        "metric": "max_level",
+        "target": 20,
+        "label": "Highest specimen level",
+        "reward": {
+          "training": 15,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "stability_points": 3,
+            "cohesion_points": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "level_50",
+        "name": "Microcosmic Veteran",
+        "metric": "max_level",
+        "target": 50,
+        "label": "Highest specimen level",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "stability_points": 3,
+            "cohesion_points": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "level_100",
+        "name": "Master of Equilibrium",
+        "metric": "max_level",
+        "target": 100,
+        "label": "Highest specimen level",
+        "reward": {
+          "training": 40,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "stability_points": 3,
+            "cohesion_points": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "talent_5",
+        "name": "Hidden Potential",
+        "metric": "talent_max",
+        "target": 5,
+        "label": "Evolutionary talent progress",
+        "reward": {
+          "training": 15,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "structural_points": 8,
+            "stability_points": 3,
+            "cohesion_points": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "talent_15",
+        "name": "Master of Evolution",
+        "metric": "talent_max",
+        "target": 15,
+        "label": "Evolutionary talent progress",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "stability_points": 3,
+            "cohesion_points": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "loot_10",
+        "name": "Adaptation Collector",
+        "metric": "loot",
+        "target": 10,
+        "label": "Adaptations earned",
+        "reward": {
+          "training": 10,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "structural_points": 8,
+            "cohesion_points": 4,
+            "stability_points": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Equipment"
+      },
+      {
+        "id": "loot_50",
+        "name": "Reserve Keeper",
+        "metric": "loot",
+        "target": 50,
+        "label": "Adaptations earned",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "equilibrium_points": 2,
+            "stability_points": 3,
+            "cohesion_points": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Equipment"
+      },
+      {
+        "id": "gear_upgrade_5",
+        "name": "Development Honor",
+        "metric": "gear_upgrade",
+        "target": 5,
+        "label": "Highest adaptation improvement",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "cohesion_points": 6,
+            "stability_points": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Equipment"
+      },
+      {
+        "id": "gear_set",
+        "name": "Complete Adaptations",
+        "metric": "set_pieces",
+        "target": 3,
+        "label": "Adaptation set pieces",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "stability_points": 3,
+            "cohesion_points": 2
+          },
+          "gear_specs": [
+            {
+              "rank": 3,
+              "level": 1
+            }
+          ],
+          "farm_marks": 3
+        },
+        "category": "Equipment"
+      }
+    ],
+    "login_rewards": [
+      {
+        "training": 5,
+        "promotion": 0,
+        "tokens": {
+          "standard": 1
+        },
+        "materials": {
+          "repair_points": 2
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 6,
+        "promotion": 0,
+        "tokens": {},
+        "materials": {
+          "structural_points": 5,
+          "cohesion_points": 1,
+          "energy_reserve": 4
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 8,
+        "promotion": 0,
+        "tokens": {
+          "standard": 1
+        },
+        "materials": {
+          "nutrient_points": 2
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 8,
+        "promotion": 3,
+        "tokens": {
+          "elite": 1
+        },
+        "materials": {
+          "structural_points": 2
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 6,
+        "promotion": 0,
+        "tokens": {},
+        "materials": {
+          "stability_points": 2
+        },
+        "gear_specs": [
+          {
+            "rank": 2,
+            "level": 1
+          }
+        ]
+      },
+      {
+        "training": 10,
+        "promotion": 0,
+        "tokens": {
+          "rare": 1
+        },
+        "materials": {
+          "cohesion_points": 2,
+          "energy_reserve": 2,
+          "signal_points": 2
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 15,
+        "promotion": 0,
+        "tokens": {
+          "epic": 1
+        },
+        "materials": {
+          "equilibrium_points": 1,
+          "exploration_points": 2,
+          "cohesion_points": 2
+        },
+        "gear_specs": []
+      }
+    ],
+    "rotation_salt": "microcosmos-discovery"
+  },
+  "enabled_modes": [
+    "arena",
+    "roster",
+    "sandbox",
+    "training",
+    "campaign",
+    "survival",
+    "scenario",
+    "boss",
+    "raid",
+    "tower",
+    "bounty",
+    "daily_boss",
+    "weekly_challenge"
+  ],
+  "scene_conditions": {},
+  "relationships": {
+    "labels": {
+      "Acquaintances": "Familiar Forms",
+      "Friends": "Complementary Forms",
+      "Rivals": "Competing Forms",
+      "Teammates": "Exploration Partners"
+    },
+    "contexts": [
+      {
+        "id": "travel",
+        "name": "Shared Exploration"
+      },
+      {
+        "id": "old_treaty",
+        "name": "Shared Microzone"
+      },
+      {
+        "id": "friends",
+        "name": "Complementary Forms"
+      },
+      {
+        "id": "rivals",
+        "name": "Competing Forms"
+      },
+      {
+        "id": "mentor",
+        "name": "Shared Development"
+      },
+      {
+        "id": "shared_lore",
+        "name": "Shared Signals"
+      },
+      {
+        "id": "homeland",
+        "name": "Shared Habitat"
+      },
+      {
+        "id": "expedition",
+        "name": "Exploration Partners"
+      }
+    ],
+    "bonuses": {
+      "Friends": {
+        "defense": 0.03,
+        "initiative": 0.02
+      },
+      "Rivals": {
+        "attack": 0.03
+      }
+    },
+    "training_routes": [
+      "droplet_exploration",
+      "soil_exploration"
+    ]
+  }
+}

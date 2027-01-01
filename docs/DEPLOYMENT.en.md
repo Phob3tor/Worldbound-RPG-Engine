@@ -225,3 +225,9 @@ The installer does not grant licenses for Worldbound itself. Before publishing
 container images or weights, review applicable upstream licenses and
 redistribution requirements independently. The source ZIP contains none of
 these large model files.
+
+**Engine 1.12.0:** For an upgrade pin `WB_ENGINE_VERSION=1.12.0`, retain the existing ComfyUI, model and operator configuration. See [upgrade guide](UPDATE-1.12.de.md).
+
+**Engine 1.16.0:** Preserve existing model, CUDA, ComfyUI and operator
+configuration; change any pinned engine version to 1.16.0. See
+[upgrade guide](UPDATE-1.16.de.md).

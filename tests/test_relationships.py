@@ -65,6 +65,10 @@ def test_shared_rewards_friendship_rivalry_and_no_replay(fixture):
 
 def test_bonds_change_real_combat_and_cap_stacking():
     left=[recruit(i) for i in range(1,6)];right=[recruit(7)]
+    # Isolate established relationship math on legacy-neutral recruits.
+    # New trait-based synergy/support effects are tested separately.
+    for c in left+right:
+        for k in ("individualization_version","traits","attribute_potential"):c["state"].pop(k,None)
     pairs=[{"members":[left[0]["id"],other["id"]],"affinity":15,"together":3} for other in left[1:]]
     base=make_battle(left,right,100)
     bonded=make_battle(left,right,100,relationship_pairs=pairs)

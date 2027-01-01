@@ -1,0 +1,28 @@
+# Carnival of Shadows: Grand Performances, Grand Tours and Cabinet of Curiosities
+
+These three opt-in systems are independent of one another and of the other 19 Worldbound worlds. Their fiction is original; no real shows, recordings or historical artifacts are reproduced.
+
+## Grand Performances
+Choose one of nine performance themes, one of twelve fictionalized cities, a stage, up to five available troupe members, optional artists marked as technical crew, and optional stage supplies. Stage levels, suitable performance roles, audience preferences, supplies, successful decisions and the history of the performance influence seven separately calculated 0–100 ratings. A venue's audience can favor a different show than another city's audience. The deterministic evaluator uses the recorded seed, venue, cast and decisions; it does not depend on the real clock.
+
+Each show has nine interactive stages, from preparation through casting, rehearsals, technical work, public performance and review. All 81 events have a safe action and situational alternatives. The system stores each decision and revision on the server. After a successful first performance, repeat the theme automatically or use a saved performance preset. When the rating misses the threshold, the report remains and no completion rewards are granted. A cancelled performance grants no rewards. It is not possible to use the same performer simultaneously in a show and another reserving activity.
+
+A successful show awards a **Performance Programme** in the Cabinet. Its original fictional title, show date, city, actual participating artists, main attractions, recorded special events, scores and audience reaction are derived from that particular completed performance. A local optional ComfyUI job can illustrate its cover and write supplementary lore without replacing these facts. Programme rewards and completion are atomic and idempotent.
+
+## Grand Tours
+Grand Tours are a separate journey system: choose a city on the route board, the troupe members, and travel supplies. Each of the 12 regions has nine independently authored narrative events (108 total). Decide how to resolve travel and artistic encounters, receive a persistent tour report, and discover a curiosity if the goal is reached. First completions unlock automation for that region. Tours cannot accidentally turn into Grand Performances or their programmes. A show and a tour can proceed on separate casts concurrently.
+
+## Cabinet of Curiosities
+Research, restore, document, exhibit and compare finds. The Cabinet includes 10 wearable mask families, 12 curiosity categories, and original performance programmes. Mask material, origin, shape, condition (six states), rarity, compatible existence forms and properties are persistently seeded. A compatible and fully researched mask can be worn by one troupe member; it contributes a bounded passive modifier and one themed, resource-costed, cooldown-limited active gift for newly initiated battles. Some masks have a curse with a modest downside; solving the original fictional glyph puzzle suppresses it. Removing a mask restores the slot and its prior battle-independent state. It is not possible to stack a Cabinet mask and ordinary equipped mask, equip incompatible species, or permanently learn its gift. Ordinary curiosities use the separate existing artifact-association system.
+
+Archive collections can be upgraded and exhibits unlock one-time collection milestone rewards. Generated image and lore use the optional local model and image worker; failed generation is retryable without rerolling the item’s seeded material, property, or programme facts. Generated images are profile-owned, JPEG-compressed and retained in portable profile export where present; generic category icons are shared module artwork. No model is necessary to use the core gameplay. Cabinet storage has the existing finite artifact limit; performance history may be pruned, but reports referenced by retained programmes stay available.
+
+Portable exports preserve programme receipts, current performance stages, presets, tour records and equipped masks. Import revalidates the deterministic show and programme facts, checks reservation conflicts and mask compatibility, and remaps character and media references. Existing older worlds continue using their existing rules.
+
+## Verification
+- 1,000 actual Grand Performance simulations (9,000 decisions), 921 completions and 79 limited results; seven ratings bounded, all nine themes and eight audience profiles exercised; 100 replay checks identical.
+- 300 independent Grand Tour simulations, 2,700 decisions, all 108 events and 12 cities exercised; 274 completions and 26 limited results; 30 exact replays.
+- Eleven targeted regression tests passing: five Carnival schema, deterministic replay, programme, masks and failed-LLM retry tests; six prior Last Broadcast tests.
+- Full HTTP workflow on actual FastAPI server: separate show/tour routes and reservation conflicts, programme receipt and all seven ratings, equipment compatibility and mask exclusivity, curse reversal, mocked ComfyUI JPEG and optional lore, owner isolation, remapped portable imports and continued performance.
+- Real Chromium on the production frontend: authenticated Grand Performances plan and preset, technical artists, all nine stages plus reload/resume, seven score gauges, programme displayed with actual cast, independent Grand Tour started, 390px mobile Cabinet and show pages without overflow or JS errors.
+- Full real GPU FLUX/LLM inference requires the user's own configured local ComfyUI installation. No music, video, or external image download is undertaken.

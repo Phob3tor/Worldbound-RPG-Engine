@@ -42,3 +42,12 @@ def test_generation_preferences_and_native_media_roundtrip():
         image=b.get('/api/media/'+s['avatar'])
         assert image.status_code==200 and image.headers['content-type']=='image/png'
         assert a.get('/api/media/'+s['avatar']).status_code==404
+
+
+def test_portable_feature_gates_continue_across_engine_versions():
+    from ud.portable import _engine_at_least
+    for version in ('1.3.0', '1.8.0', '1.9.0', '1.10.0', '1.11.0', '1.12.0', '1.13.0', '1.14.0', '2.0.0'):
+        assert _engine_at_least({'engine_version': version}, 1, 3)
+    assert not _engine_at_least({'engine_version': '1.2.9'}, 1, 3)
+    assert not _engine_at_least({}, 1, 3)
+    assert not _engine_at_least({'engine_version': 'invalid'}, 1, 3)

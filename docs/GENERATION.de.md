@@ -302,3 +302,16 @@ Stil-LoRAs und gleiche Seeds können die Konsistenz verbessern. Die bisherigen
 Varianten bleiben auf der Festplatte; sehr große Bestände benötigen
 entsprechend Zeit und Speicher. Eine exakte Schätzung ist ohne genügend
 eigene Messwerte nicht möglich.
+
+## Worldbound 1.4 – Speziesmerkmale und Laufzeit
+
+[Portrait-Prompt-Architektur](PORTRAIT-PROMPTS.md) beschreibt die
+modularen Anatomie-, Manifestations- und Kompositionsdefinitionen,
+die finale Vorschau, die Diagnose der Workflow-Nodes und den Vergleich
+mit früheren Prompts. Korrigierte Prompts lösen keine automatische
+Neugenerierung aus. [Generierungszeit und Queue](GENERATION-ETA.md)
+erklärt die serverseitigen Messungen und die Anzeige verbleibender Zeit.
+
+## Optionale Asset-Vorschau in 1.5
+
+Siehe [Asset-Vorschau-Galerie](ASSET_PREVIEWS.de.md) für repräsentative Beispiele, Varianten, Prompts, Seed, LoRA und ausdrücklich bestätigte Wiederverwendung. Die bestehende direkte Generierung bleibt verfügbar.

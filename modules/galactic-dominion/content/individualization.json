@@ -1,0 +1,122 @@
+{
+  "traits_enabled": true,
+  "potential_enabled": true,
+  "traits": [
+    {
+      "id": "gd_enhanced_reflexes",
+      "name": "Enhanced Reflexes",
+      "name_de": "Verbesserte Reflexe",
+      "description": "Rapid sensory feedback shortens reaction time.",
+      "description_de": "Schnelle sensorische Rückkopplung verkürzt die Reaktionszeit.",
+      "kind": "positive",
+      "effects": {
+        "initiative": 0.04,
+        "evasion": 0.015
+      },
+      "weight": 1
+    },
+    {
+      "id": "gd_neural_interface",
+      "name": "Neural Interface",
+      "name_de": "Neuronale Schnittstelle",
+      "description": "A calibrated interface improves coordination.",
+      "description_de": "Eine kalibrierte Schnittstelle verbessert die Koordination.",
+      "kind": "positive",
+      "effects": {
+        "accuracy": 0.025,
+        "team_synergy": 0.025
+      },
+      "weight": 1,
+      "species": [
+        "augmented",
+        "synthari",
+        "replicants"
+      ]
+    },
+    {
+      "id": "gd_radiation_adaptation",
+      "name": "Radiation Adaptation",
+      "name_de": "Strahlungsanpassung",
+      "description": "Unusual cellular or structural resilience slows degradation.",
+      "description_de": "Ungewöhnliche zelluläre oder strukturelle Widerstandskraft bremst Verfall.",
+      "kind": "positive",
+      "effects": {
+        "resistance": 0.025,
+        "hp": 0.03
+      },
+      "weight": 1
+    },
+    {
+      "id": "gd_efficient_processor",
+      "name": "Efficient Processor",
+      "name_de": "Effizienter Prozessor",
+      "description": "Optimized processing helps manage energy.",
+      "description_de": "Optimierte Verarbeitung hilft beim Energiemanagement.",
+      "kind": "positive",
+      "effects": {
+        "resource_regen": 0.12
+      },
+      "weight": 1,
+      "species": [
+        "synthari",
+        "replicants"
+      ]
+    },
+    {
+      "id": "gd_unstable_implant",
+      "name": "Unstable Implant",
+      "name_de": "Instabiles Implantat",
+      "description": "A temperamental implant sacrifices reliability for power.",
+      "description_de": "Ein launisches Implantat opfert Zuverlässigkeit zugunsten von Leistung.",
+      "kind": "mixed",
+      "effects": {
+        "attack": 0.045,
+        "status_resistance": -0.04
+      },
+      "weight": 1,
+      "species": [
+        "augmented",
+        "synthari",
+        "replicants"
+      ]
+    },
+    {
+      "id": "gd_spacefarer",
+      "name": "Veteran Spacefarer",
+      "name_de": "Erfahrener Raumfahrer",
+      "description": "Familiar with the hardships of exploration.",
+      "description_de": "Vertraut mit den Mühen der Erkundung.",
+      "kind": "positive",
+      "effects": {
+        "expedition_reward": 0.075
+      },
+      "weight": 1
+    },
+    {
+      "id": "gd_signal_noise",
+      "name": "Signal Noise",
+      "name_de": "Signalrauschen",
+      "description": "Unwanted sensory inputs cause missed opportunities.",
+      "description_de": "Unerwünschte Sinneseindrücke lassen Möglichkeiten entgehen.",
+      "kind": "negative",
+      "effects": {
+        "accuracy": -0.03,
+        "initiative": -0.025
+      },
+      "weight": 1
+    },
+    {
+      "id": "gd_overclocked",
+      "name": "Overclocked",
+      "name_de": "Übertaktet",
+      "description": "Prioritizes rapid action over efficient recovery.",
+      "description_de": "Priorisiert schnelles Handeln gegenüber effizienter Erholung.",
+      "kind": "mixed",
+      "effects": {
+        "initiative": 0.055,
+        "resource_regen": -0.1
+      },
+      "weight": 1
+    }
+  ]
+}

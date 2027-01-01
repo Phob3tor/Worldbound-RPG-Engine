@@ -1,0 +1,2614 @@
+{
+  "enabled": true,
+  "max_queue": 8,
+  "stations": {
+    "blacksmith": {
+      "id": "blacksmith",
+      "name": "Blacksmith's Forge",
+      "description": "Blacksmith's Forge: a maritime equipment workstation at the harbor.",
+      "icon_prompt": "Centered antique maritime emblem of Blacksmith's Forge, neutral gray",
+      "background_prompt": "Wide empty timber harbor workshop with a Blacksmith's Forge, amber lantern light"
+    },
+    "weaver": {
+      "id": "weaver",
+      "name": "Sailmaker's Bench",
+      "description": "Sailmaker's Bench: a maritime equipment workstation at the harbor.",
+      "icon_prompt": "Centered antique maritime emblem of Sailmaker's Bench, neutral gray",
+      "background_prompt": "Wide empty timber harbor workshop with a Sailmaker's Bench, amber lantern light"
+    },
+    "woodshop": {
+      "id": "woodshop",
+      "name": "Shipwright's Shop",
+      "description": "Shipwright's Shop: a maritime equipment workstation at the harbor.",
+      "icon_prompt": "Centered antique maritime emblem of Shipwright's Shop, neutral gray",
+      "background_prompt": "Wide empty timber harbor workshop with a Shipwright's Shop, amber lantern light"
+    },
+    "navigator": {
+      "id": "navigator",
+      "name": "Apothecary Table",
+      "description": "Apothecary Table: a maritime equipment workstation at the harbor.",
+      "icon_prompt": "Centered antique maritime emblem of Apothecary Table, neutral gray",
+      "background_prompt": "Wide empty timber harbor workshop with a Apothecary Table, amber lantern light"
+    },
+    "enchanter": {
+      "id": "enchanter",
+      "name": "Charm Engraver",
+      "description": "Charm Engraver: a maritime equipment workstation at the harbor.",
+      "icon_prompt": "Centered antique maritime emblem of Charm Engraver, neutral gray",
+      "background_prompt": "Wide empty timber harbor workshop with a Charm Engraver, amber lantern light"
+    },
+    "jeweler": {
+      "id": "jeweler",
+      "name": "Jeweler's Bench",
+      "description": "Jeweler's Bench: a maritime equipment workstation at the harbor.",
+      "icon_prompt": "Centered antique maritime emblem of Jeweler's Bench, neutral gray",
+      "background_prompt": "Wide empty timber harbor workshop with a Jeweler's Bench, amber lantern light"
+    }
+  },
+  "categories": {
+    "blacksmithing": {
+      "id": "blacksmithing",
+      "name": "Smithing",
+      "description": "Smithing, a maritime workshop tradition.",
+      "icon_prompt": "Centered Smithing emblem, neutral gray"
+    },
+    "tailoring": {
+      "id": "tailoring",
+      "name": "Sailmaking",
+      "description": "Sailmaking, a maritime workshop tradition.",
+      "icon_prompt": "Centered Sailmaking emblem, neutral gray"
+    },
+    "leatherworking": {
+      "id": "leatherworking",
+      "name": "Leatherworking",
+      "description": "Leatherworking, a maritime workshop tradition.",
+      "icon_prompt": "Centered Leatherworking emblem, neutral gray"
+    },
+    "woodworking": {
+      "id": "woodworking",
+      "name": "Maritime Woodwork",
+      "description": "Maritime Woodwork, a maritime workshop tradition.",
+      "icon_prompt": "Centered Maritime Woodwork emblem, neutral gray"
+    },
+    "alchemy": {
+      "id": "alchemy",
+      "name": "Apothecary",
+      "description": "Apothecary, a maritime workshop tradition.",
+      "icon_prompt": "Centered Apothecary emblem, neutral gray"
+    },
+    "jewelcrafting": {
+      "id": "jewelcrafting",
+      "name": "Jewelry",
+      "description": "Jewelry, a maritime workshop tradition.",
+      "icon_prompt": "Centered Jewelry emblem, neutral gray"
+    },
+    "enchanting": {
+      "id": "enchanting",
+      "name": "Engraving",
+      "description": "Engraving, a maritime workshop tradition.",
+      "icon_prompt": "Centered Engraving emblem, neutral gray"
+    },
+    "runecrafting": {
+      "id": "runecrafting",
+      "name": "Charmcraft",
+      "description": "Charmcraft, a maritime workshop tradition.",
+      "icon_prompt": "Centered Charmcraft emblem, neutral gray"
+    }
+  },
+  "recipes": {
+    "craft_0_0": {
+      "id": "craft_0_0",
+      "name": "Apprentice Blade Assembly",
+      "description": "Apprentice Blade Assembly: harbor craftsmanship using recovered resources.",
+      "station": "blacksmith",
+      "category": "blacksmithing",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "components": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:steel_sword",
+          "main_hand:moon_sword",
+          "main_hand:iron_greatsword",
+          "main_hand:runed_greatsword",
+          "main_hand:iron_axe",
+          "main_hand:silver_axe",
+          "main_hand:double_axe",
+          "main_hand:war_mace",
+          "main_hand:stone_hammer",
+          "off_hand:steel_sword",
+          "off_hand:iron_axe",
+          "off_hand:war_mace"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered maritime workshop emblem depicting Apprentice Blade Assembly, uniform medium gray",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_0_1": {
+      "id": "craft_0_1",
+      "name": "Journeyman Blade Assembly",
+      "description": "Journeyman Blade Assembly: harbor craftsmanship using recovered resources.",
+      "station": "blacksmith",
+      "category": "blacksmithing",
+      "cost": {
+        "training": 13,
+        "promotion": 0,
+        "materials": {
+          "components": 6,
+          "silver_ore": 3
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:steel_sword",
+          "main_hand:moon_sword",
+          "main_hand:iron_greatsword",
+          "main_hand:runed_greatsword",
+          "main_hand:iron_axe",
+          "main_hand:silver_axe",
+          "main_hand:double_axe",
+          "main_hand:war_mace",
+          "main_hand:stone_hammer",
+          "off_hand:steel_sword",
+          "off_hand:iron_axe",
+          "off_hand:war_mace"
+        ],
+        "rarity_weights": {
+          "2": 5,
+          "3": 5
+        },
+        "level": 16,
+        "amount": 1
+      },
+      "duration": 12,
+      "icon_prompt": "Centered maritime workshop emblem depicting Journeyman Blade Assembly, uniform medium gray",
+      "unlocks": {
+        "min_level": 8
+      }
+    },
+    "craft_0_2": {
+      "id": "craft_0_2",
+      "name": "Adept Blade Assembly",
+      "description": "Adept Blade Assembly: harbor craftsmanship using recovered resources.",
+      "station": "blacksmith",
+      "category": "blacksmithing",
+      "cost": {
+        "training": 18,
+        "promotion": 0,
+        "materials": {
+          "components": 8,
+          "alloy": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:steel_sword",
+          "main_hand:moon_sword",
+          "main_hand:iron_greatsword",
+          "main_hand:runed_greatsword",
+          "main_hand:iron_axe",
+          "main_hand:silver_axe",
+          "main_hand:double_axe",
+          "main_hand:war_mace",
+          "main_hand:stone_hammer",
+          "off_hand:steel_sword",
+          "off_hand:iron_axe",
+          "off_hand:war_mace"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 5,
+          "5": 1
+        },
+        "level": 35,
+        "amount": 1
+      },
+      "duration": 24,
+      "icon_prompt": "Centered maritime workshop emblem depicting Adept Blade Assembly, uniform medium gray",
+      "unlocks": {
+        "min_level": 18
+      }
+    },
+    "craft_0_3": {
+      "id": "craft_0_3",
+      "name": "Master Blade Assembly",
+      "description": "Master Blade Assembly: harbor craftsmanship using recovered resources.",
+      "station": "blacksmith",
+      "category": "blacksmithing",
+      "cost": {
+        "training": 23,
+        "promotion": 0,
+        "materials": {
+          "components": 10,
+          "obsidian": 5
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:steel_sword",
+          "main_hand:moon_sword",
+          "main_hand:iron_greatsword",
+          "main_hand:runed_greatsword",
+          "main_hand:iron_axe",
+          "main_hand:silver_axe",
+          "main_hand:double_axe",
+          "main_hand:war_mace",
+          "main_hand:stone_hammer",
+          "off_hand:steel_sword",
+          "off_hand:iron_axe",
+          "off_hand:war_mace"
+        ],
+        "rarity_weights": {
+          "4": 4,
+          "5": 5,
+          "6": 1
+        },
+        "level": 65,
+        "amount": 1
+      },
+      "duration": 36,
+      "icon_prompt": "Centered maritime workshop emblem depicting Master Blade Assembly, uniform medium gray",
+      "unlocks": {
+        "min_level": 35
+      }
+    },
+    "craft_1_0": {
+      "id": "craft_1_0",
+      "name": "Apprentice Armor Assembly",
+      "description": "Apprentice Armor Assembly: harbor craftsmanship using recovered resources.",
+      "station": "blacksmith",
+      "category": "blacksmithing",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "components": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:wood_shield",
+          "off_hand:rune_shield",
+          "head:steel_helm",
+          "head:rune_helm",
+          "head:dragon_helm",
+          "body_armor:chain_tunic",
+          "body_armor:scale_jerkin",
+          "body_armor:plate_cuirass",
+          "body_armor:mithril_cuirass",
+          "arm_guards:bronze_bracer",
+          "arm_guards:rune_bracer",
+          "arm_guards:leather_bracer",
+          "leg_guards:iron_greaves",
+          "leg_guards:silk_leggings",
+          "leg_guards:mithril_greaves"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered maritime workshop emblem depicting Apprentice Armor Assembly, uniform medium gray",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_1_1": {
+      "id": "craft_1_1",
+      "name": "Journeyman Armor Assembly",
+      "description": "Journeyman Armor Assembly: harbor craftsmanship using recovered resources.",
+      "station": "blacksmith",
+      "category": "blacksmithing",
+      "cost": {
+        "training": 13,
+        "promotion": 0,
+        "materials": {
+          "components": 6,
+          "leather": 3
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:wood_shield",
+          "off_hand:rune_shield",
+          "head:steel_helm",
+          "head:rune_helm",
+          "head:dragon_helm",
+          "body_armor:chain_tunic",
+          "body_armor:scale_jerkin",
+          "body_armor:plate_cuirass",
+          "body_armor:mithril_cuirass",
+          "arm_guards:bronze_bracer",
+          "arm_guards:rune_bracer",
+          "arm_guards:leather_bracer",
+          "leg_guards:iron_greaves",
+          "leg_guards:silk_leggings",
+          "leg_guards:mithril_greaves"
+        ],
+        "rarity_weights": {
+          "2": 5,
+          "3": 5
+        },
+        "level": 16,
+        "amount": 1
+      },
+      "duration": 12,
+      "icon_prompt": "Centered maritime workshop emblem depicting Journeyman Armor Assembly, uniform medium gray",
+      "unlocks": {
+        "min_level": 8
+      }
+    },
+    "craft_1_2": {
+      "id": "craft_1_2",
+      "name": "Adept Armor Assembly",
+      "description": "Adept Armor Assembly: harbor craftsmanship using recovered resources.",
+      "station": "blacksmith",
+      "category": "blacksmithing",
+      "cost": {
+        "training": 18,
+        "promotion": 0,
+        "materials": {
+          "components": 8,
+          "alloy": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:wood_shield",
+          "off_hand:rune_shield",
+          "head:steel_helm",
+          "head:rune_helm",
+          "head:dragon_helm",
+          "body_armor:chain_tunic",
+          "body_armor:scale_jerkin",
+          "body_armor:plate_cuirass",
+          "body_armor:mithril_cuirass",
+          "arm_guards:bronze_bracer",
+          "arm_guards:rune_bracer",
+          "arm_guards:leather_bracer",
+          "leg_guards:iron_greaves",
+          "leg_guards:silk_leggings",
+          "leg_guards:mithril_greaves"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 5,
+          "5": 1
+        },
+        "level": 35,
+        "amount": 1
+      },
+      "duration": 24,
+      "icon_prompt": "Centered maritime workshop emblem depicting Adept Armor Assembly, uniform medium gray",
+      "unlocks": {
+        "min_level": 18
+      }
+    },
+    "craft_1_3": {
+      "id": "craft_1_3",
+      "name": "Master Armor Assembly",
+      "description": "Master Armor Assembly: harbor craftsmanship using recovered resources.",
+      "station": "blacksmith",
+      "category": "blacksmithing",
+      "cost": {
+        "training": 23,
+        "promotion": 0,
+        "materials": {
+          "components": 10,
+          "dragon_scales": 5
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:wood_shield",
+          "off_hand:rune_shield",
+          "head:steel_helm",
+          "head:rune_helm",
+          "head:dragon_helm",
+          "body_armor:chain_tunic",
+          "body_armor:scale_jerkin",
+          "body_armor:plate_cuirass",
+          "body_armor:mithril_cuirass",
+          "arm_guards:bronze_bracer",
+          "arm_guards:rune_bracer",
+          "arm_guards:leather_bracer",
+          "leg_guards:iron_greaves",
+          "leg_guards:silk_leggings",
+          "leg_guards:mithril_greaves"
+        ],
+        "rarity_weights": {
+          "4": 4,
+          "5": 5,
+          "6": 1
+        },
+        "level": 65,
+        "amount": 1
+      },
+      "duration": 36,
+      "icon_prompt": "Centered maritime workshop emblem depicting Master Armor Assembly, uniform medium gray",
+      "unlocks": {
+        "min_level": 35
+      }
+    },
+    "craft_2_0": {
+      "id": "craft_2_0",
+      "name": "Apprentice Occult Garb",
+      "description": "Apprentice Occult Garb: harbor craftsmanship using recovered resources.",
+      "station": "weaver",
+      "category": "tailoring",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "enchanted_cloth": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "head:shadow_hood",
+          "head:silk_hood",
+          "head:forest_hood",
+          "body_armor:arcane_robe",
+          "body_armor:grove_robe",
+          "body_armor:ember_robe",
+          "gloves:leather_gloves",
+          "gloves:woven_gloves",
+          "gloves:scale_gloves",
+          "cloak:wayfarer_cloak",
+          "cloak:shadow_cloak",
+          "cloak:woodland_cloak",
+          "cloak:star_cloak"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered maritime workshop emblem depicting Apprentice Occult Garb, uniform medium gray",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_2_1": {
+      "id": "craft_2_1",
+      "name": "Journeyman Occult Garb",
+      "description": "Journeyman Occult Garb: harbor craftsmanship using recovered resources.",
+      "station": "weaver",
+      "category": "tailoring",
+      "cost": {
+        "training": 13,
+        "promotion": 0,
+        "materials": {
+          "enchanted_cloth": 6,
+          "rare_herbs": 3
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "head:shadow_hood",
+          "head:silk_hood",
+          "head:forest_hood",
+          "body_armor:arcane_robe",
+          "body_armor:grove_robe",
+          "body_armor:ember_robe",
+          "gloves:leather_gloves",
+          "gloves:woven_gloves",
+          "gloves:scale_gloves",
+          "cloak:wayfarer_cloak",
+          "cloak:shadow_cloak",
+          "cloak:woodland_cloak",
+          "cloak:star_cloak"
+        ],
+        "rarity_weights": {
+          "2": 5,
+          "3": 5
+        },
+        "level": 16,
+        "amount": 1
+      },
+      "duration": 12,
+      "icon_prompt": "Centered maritime workshop emblem depicting Journeyman Occult Garb, uniform medium gray",
+      "unlocks": {
+        "min_level": 8
+      }
+    },
+    "craft_2_2": {
+      "id": "craft_2_2",
+      "name": "Adept Occult Garb",
+      "description": "Adept Occult Garb: harbor craftsmanship using recovered resources.",
+      "station": "weaver",
+      "category": "tailoring",
+      "cost": {
+        "training": 18,
+        "promotion": 0,
+        "materials": {
+          "enchanted_cloth": 8,
+          "cores": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "head:shadow_hood",
+          "head:silk_hood",
+          "head:forest_hood",
+          "body_armor:arcane_robe",
+          "body_armor:grove_robe",
+          "body_armor:ember_robe",
+          "gloves:leather_gloves",
+          "gloves:woven_gloves",
+          "gloves:scale_gloves",
+          "cloak:wayfarer_cloak",
+          "cloak:shadow_cloak",
+          "cloak:woodland_cloak",
+          "cloak:star_cloak"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 5,
+          "5": 1
+        },
+        "level": 35,
+        "amount": 1
+      },
+      "duration": 24,
+      "icon_prompt": "Centered maritime workshop emblem depicting Adept Occult Garb, uniform medium gray",
+      "unlocks": {
+        "min_level": 18
+      }
+    },
+    "craft_2_3": {
+      "id": "craft_2_3",
+      "name": "Master Occult Garb",
+      "description": "Master Occult Garb: harbor craftsmanship using recovered resources.",
+      "station": "weaver",
+      "category": "tailoring",
+      "cost": {
+        "training": 23,
+        "promotion": 0,
+        "materials": {
+          "enchanted_cloth": 10,
+          "mana_crystals": 5
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "head:shadow_hood",
+          "head:silk_hood",
+          "head:forest_hood",
+          "body_armor:arcane_robe",
+          "body_armor:grove_robe",
+          "body_armor:ember_robe",
+          "gloves:leather_gloves",
+          "gloves:woven_gloves",
+          "gloves:scale_gloves",
+          "cloak:wayfarer_cloak",
+          "cloak:shadow_cloak",
+          "cloak:woodland_cloak",
+          "cloak:star_cloak"
+        ],
+        "rarity_weights": {
+          "4": 4,
+          "5": 5,
+          "6": 1
+        },
+        "level": 65,
+        "amount": 1
+      },
+      "duration": 36,
+      "icon_prompt": "Centered maritime workshop emblem depicting Master Occult Garb, uniform medium gray",
+      "unlocks": {
+        "min_level": 35
+      }
+    },
+    "craft_3_0": {
+      "id": "craft_3_0",
+      "name": "Apprentice Leather Vest",
+      "description": "Apprentice Leather Vest: harbor craftsmanship using recovered resources.",
+      "station": "weaver",
+      "category": "leatherworking",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "leather": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "body_armor:leather_jerkin",
+          "body_armor:silk_vest",
+          "arm_guards:bronze_bracer",
+          "arm_guards:rune_bracer",
+          "arm_guards:leather_bracer",
+          "gloves:leather_gloves",
+          "gloves:woven_gloves",
+          "gloves:scale_gloves",
+          "footwear:travel_boots",
+          "footwear:rune_boots",
+          "footwear:forest_boots"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered maritime workshop emblem depicting Apprentice Leather Vest, uniform medium gray",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_3_1": {
+      "id": "craft_3_1",
+      "name": "Journeyman Leather Vest",
+      "description": "Journeyman Leather Vest: harbor craftsmanship using recovered resources.",
+      "station": "weaver",
+      "category": "leatherworking",
+      "cost": {
+        "training": 13,
+        "promotion": 0,
+        "materials": {
+          "leather": 6,
+          "components": 3
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "body_armor:leather_jerkin",
+          "body_armor:silk_vest",
+          "arm_guards:bronze_bracer",
+          "arm_guards:rune_bracer",
+          "arm_guards:leather_bracer",
+          "gloves:leather_gloves",
+          "gloves:woven_gloves",
+          "gloves:scale_gloves",
+          "footwear:travel_boots",
+          "footwear:rune_boots",
+          "footwear:forest_boots"
+        ],
+        "rarity_weights": {
+          "2": 5,
+          "3": 5
+        },
+        "level": 16,
+        "amount": 1
+      },
+      "duration": 12,
+      "icon_prompt": "Centered maritime workshop emblem depicting Journeyman Leather Vest, uniform medium gray",
+      "unlocks": {
+        "min_level": 8
+      }
+    },
+    "craft_3_2": {
+      "id": "craft_3_2",
+      "name": "Adept Leather Vest",
+      "description": "Adept Leather Vest: harbor craftsmanship using recovered resources.",
+      "station": "weaver",
+      "category": "leatherworking",
+      "cost": {
+        "training": 18,
+        "promotion": 0,
+        "materials": {
+          "leather": 8,
+          "silver_ore": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "body_armor:leather_jerkin",
+          "body_armor:silk_vest",
+          "arm_guards:bronze_bracer",
+          "arm_guards:rune_bracer",
+          "arm_guards:leather_bracer",
+          "gloves:leather_gloves",
+          "gloves:woven_gloves",
+          "gloves:scale_gloves",
+          "footwear:travel_boots",
+          "footwear:rune_boots",
+          "footwear:forest_boots"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 5,
+          "5": 1
+        },
+        "level": 35,
+        "amount": 1
+      },
+      "duration": 24,
+      "icon_prompt": "Centered maritime workshop emblem depicting Adept Leather Vest, uniform medium gray",
+      "unlocks": {
+        "min_level": 18
+      }
+    },
+    "craft_3_3": {
+      "id": "craft_3_3",
+      "name": "Master Leather Vest",
+      "description": "Master Leather Vest: harbor craftsmanship using recovered resources.",
+      "station": "weaver",
+      "category": "leatherworking",
+      "cost": {
+        "training": 23,
+        "promotion": 0,
+        "materials": {
+          "leather": 10,
+          "dragon_scales": 5
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "body_armor:leather_jerkin",
+          "body_armor:silk_vest",
+          "arm_guards:bronze_bracer",
+          "arm_guards:rune_bracer",
+          "arm_guards:leather_bracer",
+          "gloves:leather_gloves",
+          "gloves:woven_gloves",
+          "gloves:scale_gloves",
+          "footwear:travel_boots",
+          "footwear:rune_boots",
+          "footwear:forest_boots"
+        ],
+        "rarity_weights": {
+          "4": 4,
+          "5": 5,
+          "6": 1
+        },
+        "level": 65,
+        "amount": 1
+      },
+      "duration": 36,
+      "icon_prompt": "Centered maritime workshop emblem depicting Master Leather Vest, uniform medium gray",
+      "unlocks": {
+        "min_level": 35
+      }
+    },
+    "craft_4_0": {
+      "id": "craft_4_0",
+      "name": "Apprentice Range Gear",
+      "description": "Apprentice Range Gear: harbor craftsmanship using recovered resources.",
+      "station": "woodshop",
+      "category": "woodworking",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "ancient_timber": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:guard_spear",
+          "main_hand:thorn_halberd",
+          "main_hand:woodland_bow",
+          "main_hand:moon_bow",
+          "main_hand:oak_crossbow",
+          "main_hand:crystal_staff",
+          "main_hand:root_staff",
+          "main_hand:silver_wand",
+          "main_hand:ember_wand",
+          "off_hand:silver_wand",
+          "main_hand:abyss_trident"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered maritime workshop emblem depicting Apprentice Range Gear, uniform medium gray",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_4_1": {
+      "id": "craft_4_1",
+      "name": "Journeyman Range Gear",
+      "description": "Journeyman Range Gear: harbor craftsmanship using recovered resources.",
+      "station": "woodshop",
+      "category": "woodworking",
+      "cost": {
+        "training": 13,
+        "promotion": 0,
+        "materials": {
+          "ancient_timber": 6,
+          "leather": 3
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:guard_spear",
+          "main_hand:thorn_halberd",
+          "main_hand:woodland_bow",
+          "main_hand:moon_bow",
+          "main_hand:oak_crossbow",
+          "main_hand:crystal_staff",
+          "main_hand:root_staff",
+          "main_hand:silver_wand",
+          "main_hand:ember_wand",
+          "off_hand:silver_wand",
+          "main_hand:abyss_trident"
+        ],
+        "rarity_weights": {
+          "2": 5,
+          "3": 5
+        },
+        "level": 16,
+        "amount": 1
+      },
+      "duration": 12,
+      "icon_prompt": "Centered maritime workshop emblem depicting Journeyman Range Gear, uniform medium gray",
+      "unlocks": {
+        "min_level": 8
+      }
+    },
+    "craft_4_2": {
+      "id": "craft_4_2",
+      "name": "Adept Range Gear",
+      "description": "Adept Range Gear: harbor craftsmanship using recovered resources.",
+      "station": "woodshop",
+      "category": "woodworking",
+      "cost": {
+        "training": 18,
+        "promotion": 0,
+        "materials": {
+          "ancient_timber": 8,
+          "silver_ore": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:guard_spear",
+          "main_hand:thorn_halberd",
+          "main_hand:woodland_bow",
+          "main_hand:moon_bow",
+          "main_hand:oak_crossbow",
+          "main_hand:crystal_staff",
+          "main_hand:root_staff",
+          "main_hand:silver_wand",
+          "main_hand:ember_wand",
+          "off_hand:silver_wand",
+          "main_hand:abyss_trident"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 5,
+          "5": 1
+        },
+        "level": 35,
+        "amount": 1
+      },
+      "duration": 24,
+      "icon_prompt": "Centered maritime workshop emblem depicting Adept Range Gear, uniform medium gray",
+      "unlocks": {
+        "min_level": 18
+      }
+    },
+    "craft_4_3": {
+      "id": "craft_4_3",
+      "name": "Master Range Gear",
+      "description": "Master Range Gear: harbor craftsmanship using recovered resources.",
+      "station": "woodshop",
+      "category": "woodworking",
+      "cost": {
+        "training": 23,
+        "promotion": 0,
+        "materials": {
+          "ancient_timber": 10,
+          "alloy": 5
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:guard_spear",
+          "main_hand:thorn_halberd",
+          "main_hand:woodland_bow",
+          "main_hand:moon_bow",
+          "main_hand:oak_crossbow",
+          "main_hand:crystal_staff",
+          "main_hand:root_staff",
+          "main_hand:silver_wand",
+          "main_hand:ember_wand",
+          "off_hand:silver_wand",
+          "main_hand:abyss_trident"
+        ],
+        "rarity_weights": {
+          "4": 4,
+          "5": 5,
+          "6": 1
+        },
+        "level": 65,
+        "amount": 1
+      },
+      "duration": 36,
+      "icon_prompt": "Centered maritime workshop emblem depicting Master Range Gear, uniform medium gray",
+      "unlocks": {
+        "min_level": 35
+      }
+    },
+    "craft_5_0": {
+      "id": "craft_5_0",
+      "name": "Apprentice Jewelry Craft",
+      "description": "Apprentice Jewelry Craft: harbor craftsmanship using recovered resources.",
+      "station": "jeweler",
+      "category": "jewelcrafting",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "precious_gems": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:crystal_focus",
+          "off_hand:amber_focus",
+          "off_hand:ancient_relic",
+          "ring_left:silver_ring",
+          "ring_left:ruby_ring",
+          "ring_left:moonstone_ring",
+          "ring_right:silver_ring",
+          "ring_right:emerald_ring",
+          "ring_right:obsidian_ring",
+          "amulet:laurel_pendant",
+          "amulet:moon_talisman",
+          "amulet:sun_medallion",
+          "amulet:crystal_relic",
+          "ring_left:mara_compass_ring"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered maritime workshop emblem depicting Apprentice Jewelry Craft, uniform medium gray",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_5_1": {
+      "id": "craft_5_1",
+      "name": "Journeyman Jewelry Craft",
+      "description": "Journeyman Jewelry Craft: harbor craftsmanship using recovered resources.",
+      "station": "jeweler",
+      "category": "jewelcrafting",
+      "cost": {
+        "training": 13,
+        "promotion": 0,
+        "materials": {
+          "precious_gems": 6,
+          "silver_ore": 3
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:crystal_focus",
+          "off_hand:amber_focus",
+          "off_hand:ancient_relic",
+          "ring_left:silver_ring",
+          "ring_left:ruby_ring",
+          "ring_left:moonstone_ring",
+          "ring_right:silver_ring",
+          "ring_right:emerald_ring",
+          "ring_right:obsidian_ring",
+          "amulet:laurel_pendant",
+          "amulet:moon_talisman",
+          "amulet:sun_medallion",
+          "amulet:crystal_relic",
+          "ring_left:mara_compass_ring"
+        ],
+        "rarity_weights": {
+          "2": 5,
+          "3": 5
+        },
+        "level": 16,
+        "amount": 1
+      },
+      "duration": 12,
+      "icon_prompt": "Centered maritime workshop emblem depicting Journeyman Jewelry Craft, uniform medium gray",
+      "unlocks": {
+        "min_level": 8
+      }
+    },
+    "craft_5_2": {
+      "id": "craft_5_2",
+      "name": "Adept Jewelry Craft",
+      "description": "Adept Jewelry Craft: harbor craftsmanship using recovered resources.",
+      "station": "jeweler",
+      "category": "jewelcrafting",
+      "cost": {
+        "training": 18,
+        "promotion": 0,
+        "materials": {
+          "precious_gems": 8,
+          "cores": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:crystal_focus",
+          "off_hand:amber_focus",
+          "off_hand:ancient_relic",
+          "ring_left:silver_ring",
+          "ring_left:ruby_ring",
+          "ring_left:moonstone_ring",
+          "ring_right:silver_ring",
+          "ring_right:emerald_ring",
+          "ring_right:obsidian_ring",
+          "amulet:laurel_pendant",
+          "amulet:moon_talisman",
+          "amulet:sun_medallion",
+          "amulet:crystal_relic",
+          "ring_left:mara_compass_ring"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 5,
+          "5": 1
+        },
+        "level": 35,
+        "amount": 1
+      },
+      "duration": 24,
+      "icon_prompt": "Centered maritime workshop emblem depicting Adept Jewelry Craft, uniform medium gray",
+      "unlocks": {
+        "min_level": 18
+      }
+    },
+    "craft_5_3": {
+      "id": "craft_5_3",
+      "name": "Master Jewelry Craft",
+      "description": "Master Jewelry Craft: harbor craftsmanship using recovered resources.",
+      "station": "jeweler",
+      "category": "jewelcrafting",
+      "cost": {
+        "training": 23,
+        "promotion": 0,
+        "materials": {
+          "precious_gems": 10,
+          "mana_crystals": 5
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:crystal_focus",
+          "off_hand:amber_focus",
+          "off_hand:ancient_relic",
+          "ring_left:silver_ring",
+          "ring_left:ruby_ring",
+          "ring_left:moonstone_ring",
+          "ring_right:silver_ring",
+          "ring_right:emerald_ring",
+          "ring_right:obsidian_ring",
+          "amulet:laurel_pendant",
+          "amulet:moon_talisman",
+          "amulet:sun_medallion",
+          "amulet:crystal_relic",
+          "ring_left:mara_compass_ring"
+        ],
+        "rarity_weights": {
+          "4": 4,
+          "5": 5,
+          "6": 1
+        },
+        "level": 65,
+        "amount": 1
+      },
+      "duration": 36,
+      "icon_prompt": "Centered maritime workshop emblem depicting Master Jewelry Craft, uniform medium gray",
+      "unlocks": {
+        "min_level": 35
+      }
+    },
+    "craft_6_0": {
+      "id": "craft_6_0",
+      "name": "Apprentice Chart Gear",
+      "description": "Apprentice Chart Gear: harbor craftsmanship using recovered resources.",
+      "station": "enchanter",
+      "category": "runecrafting",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "ancient_timber": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:crystal_focus",
+          "off_hand:amber_focus",
+          "off_hand:wild_totem",
+          "off_hand:arcane_grimoire",
+          "off_hand:ancient_relic",
+          "amulet:grove_totem",
+          "amulet:crystal_relic",
+          "off_hand:dueling_pistol",
+          "amulet:ghost_anchor",
+          "off_hand:brass_compass"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered maritime workshop emblem depicting Apprentice Chart Gear, uniform medium gray",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_6_1": {
+      "id": "craft_6_1",
+      "name": "Journeyman Chart Gear",
+      "description": "Journeyman Chart Gear: harbor craftsmanship using recovered resources.",
+      "station": "enchanter",
+      "category": "runecrafting",
+      "cost": {
+        "training": 13,
+        "promotion": 0,
+        "materials": {
+          "ancient_timber": 6,
+          "cores": 3
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:crystal_focus",
+          "off_hand:amber_focus",
+          "off_hand:wild_totem",
+          "off_hand:arcane_grimoire",
+          "off_hand:ancient_relic",
+          "amulet:grove_totem",
+          "amulet:crystal_relic",
+          "off_hand:dueling_pistol",
+          "amulet:ghost_anchor",
+          "off_hand:brass_compass"
+        ],
+        "rarity_weights": {
+          "2": 5,
+          "3": 5
+        },
+        "level": 16,
+        "amount": 1
+      },
+      "duration": 12,
+      "icon_prompt": "Centered maritime workshop emblem depicting Journeyman Chart Gear, uniform medium gray",
+      "unlocks": {
+        "min_level": 8
+      }
+    },
+    "craft_6_2": {
+      "id": "craft_6_2",
+      "name": "Adept Chart Gear",
+      "description": "Adept Chart Gear: harbor craftsmanship using recovered resources.",
+      "station": "enchanter",
+      "category": "runecrafting",
+      "cost": {
+        "training": 18,
+        "promotion": 0,
+        "materials": {
+          "ancient_timber": 8,
+          "mana_crystals": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:crystal_focus",
+          "off_hand:amber_focus",
+          "off_hand:wild_totem",
+          "off_hand:arcane_grimoire",
+          "off_hand:ancient_relic",
+          "amulet:grove_totem",
+          "amulet:crystal_relic",
+          "off_hand:dueling_pistol",
+          "amulet:ghost_anchor",
+          "off_hand:brass_compass"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 5,
+          "5": 1
+        },
+        "level": 35,
+        "amount": 1
+      },
+      "duration": 24,
+      "icon_prompt": "Centered maritime workshop emblem depicting Adept Chart Gear, uniform medium gray",
+      "unlocks": {
+        "min_level": 18
+      }
+    },
+    "craft_6_3": {
+      "id": "craft_6_3",
+      "name": "Master Chart Gear",
+      "description": "Master Chart Gear: harbor craftsmanship using recovered resources.",
+      "station": "enchanter",
+      "category": "runecrafting",
+      "cost": {
+        "training": 23,
+        "promotion": 0,
+        "materials": {
+          "ancient_timber": 10,
+          "elemental_essence": 5
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:crystal_focus",
+          "off_hand:amber_focus",
+          "off_hand:wild_totem",
+          "off_hand:arcane_grimoire",
+          "off_hand:ancient_relic",
+          "amulet:grove_totem",
+          "amulet:crystal_relic",
+          "off_hand:dueling_pistol",
+          "amulet:ghost_anchor",
+          "off_hand:brass_compass"
+        ],
+        "rarity_weights": {
+          "4": 4,
+          "5": 5,
+          "6": 1
+        },
+        "level": 65,
+        "amount": 1
+      },
+      "duration": 36,
+      "icon_prompt": "Centered maritime workshop emblem depicting Master Chart Gear, uniform medium gray",
+      "unlocks": {
+        "min_level": 35
+      }
+    },
+    "forge_steel_sword": {
+      "id": "forge_steel_sword",
+      "name": "Forge Brinewich Cutlass",
+      "description": "Forge Brinewich Cutlass: harbor craftsmanship using recovered resources.",
+      "station": "blacksmith",
+      "category": "blacksmithing",
+      "cost": {
+        "training": 10,
+        "promotion": 0,
+        "materials": {
+          "components": 7,
+          "leather": 2
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:steel_sword"
+        ],
+        "rarity_weights": {
+          "1": 1
+        },
+        "level": 5,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered maritime workshop emblem depicting Forge Brinewich Cutlass, uniform medium gray"
+    },
+    "weave_apprentice_cloak": {
+      "id": "weave_apprentice_cloak",
+      "name": "Weave Freeport Captain Coat",
+      "description": "Weave Freeport Captain Coat: harbor craftsmanship using recovered resources.",
+      "station": "weaver",
+      "category": "tailoring",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "enchanted_cloth": 5
+        }
+      },
+      "result": {
+        "kind": "catalog",
+        "item_id": "catalog_cloak_wayfarer_cloak",
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered maritime workshop emblem depicting Weave Freeport Captain Coat, uniform medium gray"
+    },
+    "craft_ruby_shard": {
+      "id": "craft_ruby_shard",
+      "name": "Craft Ruby Shard",
+      "description": "Craft Ruby Shard: harbor craftsmanship using recovered resources.",
+      "station": "jeweler",
+      "category": "jewelcrafting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "precious_gems": 2,
+          "silver_ore": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "ruby_shard",
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered maritime workshop emblem depicting Craft Ruby Shard, uniform medium gray"
+    },
+    "craft_sapphire_shard": {
+      "id": "craft_sapphire_shard",
+      "name": "Craft Sapphire Shard",
+      "description": "Craft Sapphire Shard: harbor craftsmanship using recovered resources.",
+      "station": "jeweler",
+      "category": "jewelcrafting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "precious_gems": 2,
+          "silver_ore": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "sapphire_shard",
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered maritime workshop emblem depicting Craft Sapphire Shard, uniform medium gray"
+    },
+    "craft_emerald_shard": {
+      "id": "craft_emerald_shard",
+      "name": "Craft Emerald Shard",
+      "description": "Craft Emerald Shard: harbor craftsmanship using recovered resources.",
+      "station": "jeweler",
+      "category": "jewelcrafting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "precious_gems": 2,
+          "silver_ore": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "emerald_shard",
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered maritime workshop emblem depicting Craft Emerald Shard, uniform medium gray"
+    },
+    "craft_garnet_shard": {
+      "id": "craft_garnet_shard",
+      "name": "Craft Amber Shard",
+      "description": "Craft Amber Shard: harbor craftsmanship using recovered resources.",
+      "station": "jeweler",
+      "category": "jewelcrafting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "precious_gems": 2,
+          "silver_ore": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "garnet_shard",
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered maritime workshop emblem depicting Craft Amber Shard, uniform medium gray"
+    },
+    "craft_moonstone_gem": {
+      "id": "craft_moonstone_gem",
+      "name": "Craft Moon Pearl",
+      "description": "Craft Moon Pearl: harbor craftsmanship using recovered resources.",
+      "station": "jeweler",
+      "category": "jewelcrafting",
+      "cost": {
+        "training": 9,
+        "promotion": 0,
+        "materials": {
+          "precious_gems": 2,
+          "silver_ore": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "moonstone_gem",
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered maritime workshop emblem depicting Craft Moon Pearl, uniform medium gray"
+    },
+    "craft_ward_rune": {
+      "id": "craft_ward_rune",
+      "name": "Craft Anchor Charm",
+      "description": "Craft Anchor Charm: harbor craftsmanship using recovered resources.",
+      "station": "enchanter",
+      "category": "runecrafting",
+      "cost": {
+        "training": 9,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "alloy": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "ward_rune",
+        "amount": 1
+      },
+      "duration": 8,
+      "icon_prompt": "Centered maritime workshop emblem depicting Craft Anchor Charm, uniform medium gray"
+    },
+    "craft_focus_rune": {
+      "id": "craft_focus_rune",
+      "name": "Craft Compass Charm",
+      "description": "Craft Compass Charm: harbor craftsmanship using recovered resources.",
+      "station": "enchanter",
+      "category": "runecrafting",
+      "cost": {
+        "training": 9,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "alloy": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "focus_rune",
+        "amount": 1
+      },
+      "duration": 8,
+      "icon_prompt": "Centered maritime workshop emblem depicting Craft Compass Charm, uniform medium gray"
+    },
+    "craft_swift_rune": {
+      "id": "craft_swift_rune",
+      "name": "Craft Wind Charm",
+      "description": "Craft Wind Charm: harbor craftsmanship using recovered resources.",
+      "station": "enchanter",
+      "category": "runecrafting",
+      "cost": {
+        "training": 9,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "alloy": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "swift_rune",
+        "amount": 1
+      },
+      "duration": 8,
+      "icon_prompt": "Centered maritime workshop emblem depicting Craft Wind Charm, uniform medium gray"
+    },
+    "craft_resolute_rune": {
+      "id": "craft_resolute_rune",
+      "name": "Craft Mariner's Charm",
+      "description": "Craft Mariner's Charm: harbor craftsmanship using recovered resources.",
+      "station": "enchanter",
+      "category": "runecrafting",
+      "cost": {
+        "training": 12,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "alloy": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "resolute_rune",
+        "amount": 1
+      },
+      "duration": 8,
+      "icon_prompt": "Centered maritime workshop emblem depicting Craft Mariner's Charm, uniform medium gray"
+    },
+    "craft_mana_rune": {
+      "id": "craft_mana_rune",
+      "name": "Craft Tide Charm",
+      "description": "Craft Tide Charm: harbor craftsmanship using recovered resources.",
+      "station": "enchanter",
+      "category": "runecrafting",
+      "cost": {
+        "training": 12,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "alloy": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "mana_rune",
+        "amount": 1
+      },
+      "duration": 8,
+      "icon_prompt": "Centered maritime workshop emblem depicting Craft Tide Charm, uniform medium gray"
+    },
+    "craft_vital_essence": {
+      "id": "craft_vital_essence",
+      "name": "Craft Vital Sea Essence",
+      "description": "Craft Vital Sea Essence: harbor craftsmanship using recovered resources.",
+      "station": "navigator",
+      "category": "alchemy",
+      "cost": {
+        "training": 12,
+        "promotion": 0,
+        "materials": {
+          "elemental_essence": 2,
+          "rare_herbs": 2
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "vital_essence",
+        "amount": 1
+      },
+      "duration": 16,
+      "icon_prompt": "Centered maritime workshop emblem depicting Craft Vital Sea Essence, uniform medium gray"
+    },
+    "craft_ember_essence": {
+      "id": "craft_ember_essence",
+      "name": "Craft Ember Coral",
+      "description": "Craft Ember Coral: harbor craftsmanship using recovered resources.",
+      "station": "navigator",
+      "category": "alchemy",
+      "cost": {
+        "training": 12,
+        "promotion": 0,
+        "materials": {
+          "elemental_essence": 2,
+          "rare_herbs": 2
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "ember_essence",
+        "amount": 1
+      },
+      "duration": 16,
+      "icon_prompt": "Centered maritime workshop emblem depicting Craft Ember Coral, uniform medium gray"
+    },
+    "craft_frost_essence": {
+      "id": "craft_frost_essence",
+      "name": "Craft Frozen Pearl",
+      "description": "Craft Frozen Pearl: harbor craftsmanship using recovered resources.",
+      "station": "navigator",
+      "category": "alchemy",
+      "cost": {
+        "training": 15,
+        "promotion": 0,
+        "materials": {
+          "elemental_essence": 2,
+          "rare_herbs": 2
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "frost_essence",
+        "amount": 1
+      },
+      "duration": 16,
+      "icon_prompt": "Centered maritime workshop emblem depicting Craft Frozen Pearl, uniform medium gray"
+    },
+    "craft_arcane_essence": {
+      "id": "craft_arcane_essence",
+      "name": "Craft Spectral Pearl",
+      "description": "Craft Spectral Pearl: harbor craftsmanship using recovered resources.",
+      "station": "navigator",
+      "category": "alchemy",
+      "cost": {
+        "training": 15,
+        "promotion": 0,
+        "materials": {
+          "elemental_essence": 2,
+          "rare_herbs": 2
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "arcane_essence",
+        "amount": 1
+      },
+      "duration": 16,
+      "icon_prompt": "Centered maritime workshop emblem depicting Craft Spectral Pearl, uniform medium gray"
+    },
+    "inscribe_flame_inscription": {
+      "id": "inscribe_flame_inscription",
+      "name": "Craft Flame Engraving",
+      "description": "Craft Flame Engraving: harbor craftsmanship using recovered resources.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "mana_crystals": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "flame_inscription",
+        "amount": 1
+      },
+      "duration": 4,
+      "icon_prompt": "Centered maritime workshop emblem depicting Craft Flame Engraving, uniform medium gray"
+    },
+    "inscribe_frost_inscription": {
+      "id": "inscribe_frost_inscription",
+      "name": "Craft Tide Engraving",
+      "description": "Craft Tide Engraving: harbor craftsmanship using recovered resources.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "mana_crystals": 1,
+          "elemental_essence": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "frost_inscription",
+        "amount": 1
+      },
+      "duration": 5,
+      "icon_prompt": "Centered maritime workshop emblem depicting Craft Tide Engraving, uniform medium gray"
+    },
+    "inscribe_precision_inscription": {
+      "id": "inscribe_precision_inscription",
+      "name": "Craft Precision Engraving",
+      "description": "Craft Precision Engraving: harbor craftsmanship using recovered resources.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "mana_crystals": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "precision_inscription",
+        "amount": 1
+      },
+      "duration": 6,
+      "icon_prompt": "Centered maritime workshop emblem depicting Craft Precision Engraving, uniform medium gray"
+    },
+    "inscribe_blood_inscription": {
+      "id": "inscribe_blood_inscription",
+      "name": "Craft Scarlet Engraving",
+      "description": "Craft Scarlet Engraving: harbor craftsmanship using recovered resources.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "mana_crystals": 1,
+          "elemental_essence": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "blood_inscription",
+        "amount": 1
+      },
+      "duration": 7,
+      "icon_prompt": "Centered maritime workshop emblem depicting Craft Scarlet Engraving, uniform medium gray"
+    },
+    "inscribe_divine_inscription": {
+      "id": "inscribe_divine_inscription",
+      "name": "Craft Harbor Engraving",
+      "description": "Craft Harbor Engraving: harbor craftsmanship using recovered resources.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "mana_crystals": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "divine_inscription",
+        "amount": 1
+      },
+      "duration": 8,
+      "icon_prompt": "Centered maritime workshop emblem depicting Craft Harbor Engraving, uniform medium gray"
+    },
+    "inscribe_ward_inscription": {
+      "id": "inscribe_ward_inscription",
+      "name": "Craft Anchor Engraving",
+      "description": "Craft Anchor Engraving: harbor craftsmanship using recovered resources.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "mana_crystals": 1,
+          "elemental_essence": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "ward_inscription",
+        "amount": 1
+      },
+      "duration": 9,
+      "icon_prompt": "Centered maritime workshop emblem depicting Craft Anchor Engraving, uniform medium gray"
+    },
+    "inscribe_shadow_inscription": {
+      "id": "inscribe_shadow_inscription",
+      "name": "Craft Shadow Engraving",
+      "description": "Craft Shadow Engraving: harbor craftsmanship using recovered resources.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "mana_crystals": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "shadow_inscription",
+        "amount": 1
+      },
+      "duration": 10,
+      "icon_prompt": "Centered maritime workshop emblem depicting Craft Shadow Engraving, uniform medium gray"
+    },
+    "inscribe_elemental_inscription": {
+      "id": "inscribe_elemental_inscription",
+      "name": "Craft Storm Engraving",
+      "description": "Craft Storm Engraving: harbor craftsmanship using recovered resources.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "mana_crystals": 1,
+          "elemental_essence": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "elemental_inscription",
+        "amount": 1
+      },
+      "duration": 11,
+      "icon_prompt": "Centered maritime workshop emblem depicting Craft Storm Engraving, uniform medium gray"
+    },
+    "inscribe_mana_inscription": {
+      "id": "inscribe_mana_inscription",
+      "name": "Craft Spirit Engraving",
+      "description": "Craft Spirit Engraving: harbor craftsmanship using recovered resources.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "mana_crystals": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "mana_inscription",
+        "amount": 1
+      },
+      "duration": 12,
+      "icon_prompt": "Centered maritime workshop emblem depicting Craft Spirit Engraving, uniform medium gray"
+    },
+    "inscribe_vital_inscription": {
+      "id": "inscribe_vital_inscription",
+      "name": "Craft Vital Engraving",
+      "description": "Craft Vital Engraving: harbor craftsmanship using recovered resources.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "cores": 2,
+          "mana_crystals": 1,
+          "elemental_essence": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "vital_inscription",
+        "amount": 1
+      },
+      "duration": 13,
+      "icon_prompt": "Centered maritime workshop emblem depicting Craft Vital Engraving, uniform medium gray"
+    }
+  },
+  "socket_types": {
+    "gem": {
+      "id": "gem",
+      "name": "Gem Socket",
+      "description": "A removable socket for compatible gem socket components.",
+      "icon_prompt": "Centered antique emblem of Gem Socket, neutral gray",
+      "removable": true,
+      "return_component": true,
+      "install_cost": {
+        "training": 1,
+        "promotion": 0,
+        "materials": {}
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      }
+    },
+    "rune": {
+      "id": "rune",
+      "name": "Charm Socket",
+      "description": "A removable socket for compatible charm socket components.",
+      "icon_prompt": "Centered antique emblem of Charm Socket, neutral gray",
+      "removable": true,
+      "return_component": true,
+      "install_cost": {
+        "training": 1,
+        "promotion": 0,
+        "materials": {}
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      }
+    },
+    "essence": {
+      "id": "essence",
+      "name": "Essence Socket",
+      "description": "A removable socket for compatible essence socket components.",
+      "icon_prompt": "Centered antique emblem of Essence Socket, neutral gray",
+      "removable": true,
+      "return_component": true,
+      "install_cost": {
+        "training": 1,
+        "promotion": 0,
+        "materials": {}
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      }
+    }
+  },
+  "components": {
+    "ruby_shard": {
+      "id": "ruby_shard",
+      "name": "Ruby Shard",
+      "description": "Ruby Shard: socket component providing bounded equipment adjustments.",
+      "type": "gem",
+      "material_id": "ruby_shard",
+      "rarity": 2,
+      "bonuses": {
+        "attack": 1.5
+      },
+      "icon_prompt": "One centered Ruby Shard, antique maritime ornamental motif, neutral gray"
+    },
+    "sapphire_shard": {
+      "id": "sapphire_shard",
+      "name": "Sapphire Shard",
+      "description": "Sapphire Shard: socket component providing bounded equipment adjustments.",
+      "type": "gem",
+      "material_id": "sapphire_shard",
+      "rarity": 2,
+      "bonuses": {
+        "accuracy": 0.008
+      },
+      "icon_prompt": "One centered Sapphire Shard, antique maritime ornamental motif, neutral gray"
+    },
+    "emerald_shard": {
+      "id": "emerald_shard",
+      "name": "Emerald Shard",
+      "description": "Emerald Shard: socket component providing bounded equipment adjustments.",
+      "type": "gem",
+      "material_id": "emerald_shard",
+      "rarity": 2,
+      "bonuses": {
+        "hp": 10
+      },
+      "icon_prompt": "One centered Emerald Shard, antique maritime ornamental motif, neutral gray"
+    },
+    "garnet_shard": {
+      "id": "garnet_shard",
+      "name": "Amber Shard",
+      "description": "Amber Shard: socket component providing bounded equipment adjustments.",
+      "type": "gem",
+      "material_id": "garnet_shard",
+      "rarity": 3,
+      "bonuses": {
+        "crit": 0.009
+      },
+      "icon_prompt": "One centered Amber Shard, antique maritime ornamental motif, neutral gray"
+    },
+    "moonstone_gem": {
+      "id": "moonstone_gem",
+      "name": "Moon Pearl",
+      "description": "Moon Pearl: socket component providing bounded equipment adjustments.",
+      "type": "gem",
+      "material_id": "moonstone_gem",
+      "rarity": 3,
+      "bonuses": {
+        "evasion": 0.009
+      },
+      "icon_prompt": "One centered Moon Pearl, antique maritime ornamental motif, neutral gray"
+    },
+    "ward_rune": {
+      "id": "ward_rune",
+      "name": "Anchor Charm",
+      "description": "Anchor Charm: socket component providing bounded equipment adjustments.",
+      "type": "rune",
+      "material_id": "ward_rune",
+      "rarity": 3,
+      "bonuses": {
+        "defense": 1.5
+      },
+      "icon_prompt": "One centered Anchor Charm, antique maritime ornamental motif, neutral gray"
+    },
+    "focus_rune": {
+      "id": "focus_rune",
+      "name": "Compass Charm",
+      "description": "Compass Charm: socket component providing bounded equipment adjustments.",
+      "type": "rune",
+      "material_id": "focus_rune",
+      "rarity": 3,
+      "bonuses": {
+        "status_accuracy": 0.01
+      },
+      "icon_prompt": "One centered Compass Charm, antique maritime ornamental motif, neutral gray"
+    },
+    "swift_rune": {
+      "id": "swift_rune",
+      "name": "Wind Charm",
+      "description": "Wind Charm: socket component providing bounded equipment adjustments.",
+      "type": "rune",
+      "material_id": "swift_rune",
+      "rarity": 4,
+      "bonuses": {
+        "initiative": 1.5
+      },
+      "icon_prompt": "One centered Wind Charm, antique maritime ornamental motif, neutral gray"
+    },
+    "resolute_rune": {
+      "id": "resolute_rune",
+      "name": "Mariner's Charm",
+      "description": "Mariner's Charm: socket component providing bounded equipment adjustments.",
+      "type": "rune",
+      "material_id": "resolute_rune",
+      "rarity": 4,
+      "bonuses": {
+        "status_resistance": 0.012
+      },
+      "icon_prompt": "One centered Mariner's Charm, antique maritime ornamental motif, neutral gray"
+    },
+    "mana_rune": {
+      "id": "mana_rune",
+      "name": "Tide Charm",
+      "description": "Tide Charm: socket component providing bounded equipment adjustments.",
+      "type": "rune",
+      "material_id": "mana_rune",
+      "rarity": 4,
+      "bonuses": {
+        "resource_max:curse_energy": 1
+      },
+      "icon_prompt": "One centered Tide Charm, antique maritime ornamental motif, neutral gray",
+      "requirements": {
+        "classes": [
+          "sea_witch",
+          "saboteur",
+          "navigator",
+          "musketeer",
+          "quartermaster",
+          "surgeon"
+        ]
+      }
+    },
+    "vital_essence": {
+      "id": "vital_essence",
+      "name": "Vital Sea Essence",
+      "description": "Vital Sea Essence: socket component providing bounded equipment adjustments.",
+      "type": "essence",
+      "material_id": "vital_essence",
+      "rarity": 5,
+      "bonuses": {
+        "hp": 14
+      },
+      "icon_prompt": "One centered Vital Sea Essence, antique maritime ornamental motif, neutral gray",
+      "passive_effects": [
+        {
+          "op": "round_heal",
+          "power": 0.004
+        }
+      ]
+    },
+    "ember_essence": {
+      "id": "ember_essence",
+      "name": "Ember Coral",
+      "description": "Ember Coral: socket component providing bounded equipment adjustments.",
+      "type": "essence",
+      "material_id": "ember_essence",
+      "rarity": 5,
+      "bonuses": {},
+      "icon_prompt": "One centered Ember Coral, antique maritime ornamental motif, neutral gray",
+      "resistances": {
+        "fire": 0.03
+      }
+    },
+    "frost_essence": {
+      "id": "frost_essence",
+      "name": "Frozen Pearl",
+      "description": "Frozen Pearl: socket component providing bounded equipment adjustments.",
+      "type": "essence",
+      "material_id": "frost_essence",
+      "rarity": 5,
+      "bonuses": {},
+      "icon_prompt": "One centered Frozen Pearl, antique maritime ornamental motif, neutral gray",
+      "resistances": {
+        "water": 0.03
+      }
+    },
+    "arcane_essence": {
+      "id": "arcane_essence",
+      "name": "Spectral Pearl",
+      "description": "Spectral Pearl: socket component providing bounded equipment adjustments.",
+      "type": "essence",
+      "material_id": "arcane_essence",
+      "rarity": 6,
+      "bonuses": {},
+      "icon_prompt": "One centered Spectral Pearl, antique maritime ornamental motif, neutral gray",
+      "resistances": {
+        "spectral": 0.025
+      },
+      "passive_effects": [
+        {
+          "op": "passive_type",
+          "type": "spectral",
+          "power": 0.012
+        }
+      ]
+    }
+  },
+  "enchantments": {
+    "flaming_weapon": {
+      "id": "flaming_weapon",
+      "name": "Ember Engraving",
+      "description": "Ember Engraving: compatible equipment modification with bounded effects.",
+      "rarity": 3,
+      "bonuses": {
+        "attack": 1
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "One centered engraved maritime icon of Ember Engraving, neutral gray",
+      "categories": [
+        "sword",
+        "greatsword",
+        "axe",
+        "greataxe",
+        "staff",
+        "wand"
+      ],
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "flame_inscription": 1,
+          "cores": 1
+        }
+      },
+      "passive_effects": [
+        {
+          "op": "passive_type",
+          "type": "fire",
+          "power": 0.015
+        }
+      ]
+    },
+    "frostbound": {
+      "id": "frostbound",
+      "name": "Tideward",
+      "description": "Tideward: compatible equipment modification with bounded effects.",
+      "rarity": 3,
+      "bonuses": {},
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "One centered engraved maritime icon of Tideward, neutral gray",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "frost_inscription": 1,
+          "cores": 1
+        }
+      },
+      "resistances": {
+        "water": 0.025
+      }
+    },
+    "arcane_precision": {
+      "id": "arcane_precision",
+      "name": "Precision Seal",
+      "description": "Precision Seal: compatible equipment modification with bounded effects.",
+      "rarity": 2,
+      "bonuses": {
+        "accuracy": 0.006
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "One centered engraved maritime icon of Precision Seal, neutral gray",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "precision_inscription": 1,
+          "silver_ore": 1
+        }
+      }
+    },
+    "vampiric_edge": {
+      "id": "vampiric_edge",
+      "name": "Scarlet Charm",
+      "description": "Scarlet Charm: compatible equipment modification with bounded effects.",
+      "rarity": 4,
+      "bonuses": {},
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "One centered engraved maritime icon of Scarlet Charm, neutral gray",
+      "categories": [
+        "sword",
+        "greatsword",
+        "dagger",
+        "axe",
+        "greataxe"
+      ],
+      "cost": {
+        "training": 12,
+        "promotion": 0,
+        "materials": {
+          "blood_inscription": 1,
+          "soul_fragments": 1
+        }
+      },
+      "passive_effects": [
+        {
+          "op": "round_heal",
+          "power": 0.004
+        }
+      ]
+    },
+    "divine_protection": {
+      "id": "divine_protection",
+      "name": "Harbor Protection",
+      "description": "Harbor Protection: compatible equipment modification with bounded effects.",
+      "rarity": 4,
+      "bonuses": {
+        "defense": 1
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "One centered engraved maritime icon of Harbor Protection, neutral gray",
+      "cost": {
+        "training": 10,
+        "promotion": 0,
+        "materials": {
+          "divine_inscription": 1,
+          "elemental_essence": 1
+        }
+      },
+      "passive_effects": [
+        {
+          "op": "opening_shield",
+          "power": 0.015
+        }
+      ]
+    },
+    "runic_fortification": {
+      "id": "runic_fortification",
+      "name": "Anchor Fortification",
+      "description": "Anchor Fortification: compatible equipment modification with bounded effects.",
+      "rarity": 3,
+      "bonuses": {
+        "hp": 8,
+        "defense": 1
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "One centered engraved maritime icon of Anchor Fortification, neutral gray",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "ward_inscription": 1,
+          "alloy": 1
+        }
+      }
+    },
+    "shadow_infusion": {
+      "id": "shadow_infusion",
+      "name": "Spectral Weave",
+      "description": "Spectral Weave: compatible equipment modification with bounded effects.",
+      "rarity": 3,
+      "bonuses": {
+        "evasion": 0.006
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "One centered engraved maritime icon of Spectral Weave, neutral gray",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "shadow_inscription": 1,
+          "obsidian": 1
+        }
+      },
+      "passive_effects": [
+        {
+          "op": "passive_type",
+          "type": "curse",
+          "power": 0.012
+        }
+      ]
+    },
+    "elemental_resistance": {
+      "id": "elemental_resistance",
+      "name": "Storm Resistance",
+      "description": "Storm Resistance: compatible equipment modification with bounded effects.",
+      "rarity": 4,
+      "bonuses": {},
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "One centered engraved maritime icon of Storm Resistance, neutral gray",
+      "cost": {
+        "training": 12,
+        "promotion": 0,
+        "materials": {
+          "elemental_inscription": 1,
+          "elemental_essence": 1
+        }
+      },
+      "resistances": {
+        "fire": 0.015,
+        "water": 0.015,
+        "lightning": 0.015
+      }
+    },
+    "mana_conduit": {
+      "id": "mana_conduit",
+      "name": "Witch Conduit",
+      "description": "Witch Conduit: compatible equipment modification with bounded effects.",
+      "rarity": 5,
+      "bonuses": {
+        "resource_max:curse_energy": 1
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "One centered engraved maritime icon of Witch Conduit, neutral gray",
+      "categories": [
+        "staff",
+        "wand",
+        "focus",
+        "grimoire",
+        "robe"
+      ],
+      "cost": {
+        "training": 15,
+        "promotion": 0,
+        "materials": {
+          "mana_inscription": 1,
+          "mana_crystals": 1
+        }
+      },
+      "requirements": {
+        "classes": [
+          "navigator",
+          "musketeer",
+          "saboteur",
+          "sea_witch",
+          "quartermaster",
+          "surgeon"
+        ]
+      }
+    },
+    "blessing_vitality": {
+      "id": "blessing_vitality",
+      "name": "Vital Sea Blessing",
+      "description": "Vital Sea Blessing: compatible equipment modification with bounded effects.",
+      "rarity": 2,
+      "bonuses": {
+        "hp": 10
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "One centered engraved maritime icon of Vital Sea Blessing, neutral gray",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "vital_inscription": 1,
+          "rare_herbs": 1
+        }
+      }
+    }
+  },
+  "socket_rules": [
+    {
+      "min_rarity": 2,
+      "types": [
+        "gem"
+      ]
+    },
+    {
+      "min_rarity": 4,
+      "types": [
+        "gem",
+        "rune"
+      ]
+    },
+    {
+      "min_rarity": 6,
+      "types": [
+        "gem",
+        "rune",
+        "essence"
+      ]
+    },
+    {
+      "min_rarity": 3,
+      "categories": [
+        "ring",
+        "amulet"
+      ],
+      "types": [
+        "gem"
+      ]
+    },
+    {
+      "min_rarity": 5,
+      "categories": [
+        "ring",
+        "amulet"
+      ],
+      "types": [
+        "gem",
+        "gem"
+      ]
+    }
+  ],
+  "enchant_limit": 1,
+  "bonus_caps": {
+    "hp": 50,
+    "attack": 6,
+    "defense": 7,
+    "initiative": 4,
+    "crit": 0.04,
+    "accuracy": 0.04,
+    "status_accuracy": 0.04,
+    "status_resistance": 0.04,
+    "resource_max:curse_energy": 2
+  },
+  "salvage": {
+    "sockets": "return",
+    "enchantments": "destroy",
+    "training_multiplier": 1,
+    "material_multiplier": 1,
+    "upgrade_bonus": 0.025,
+    "category_materials": {
+      "robe": {
+        "enchanted_cloth": 1
+      },
+      "light_armor": {
+        "leather": 1
+      },
+      "staff": {
+        "ancient_timber": 1
+      },
+      "ring": {
+        "precious_gems": 1
+      },
+      "focus": {
+        "mana_crystals": 1
+      },
+      "heavy_armor": {
+        "silver_ore": 1
+      }
+    }
+  },
+  "combat_materials": [
+    {
+      "min_rank": 1,
+      "rolls": 2,
+      "chance": 0.92,
+      "amount": [
+        1,
+        2
+      ],
+      "weights": {
+        "components": 5,
+        "leather": 4,
+        "rare_herbs": 4,
+        "ancient_timber": 3,
+        "silver_ore": 2,
+        "enchanted_cloth": 2,
+        "precious_gems": 1
+      }
+    },
+    {
+      "min_rank": 3,
+      "rolls": 3,
+      "chance": 0.94,
+      "amount": [
+        1,
+        3
+      ],
+      "weights": {
+        "components": 3,
+        "silver_ore": 4,
+        "alloy": 1,
+        "obsidian": 2,
+        "leather": 2,
+        "enchanted_cloth": 3,
+        "ancient_timber": 2,
+        "cores": 2,
+        "elemental_essence": 2,
+        "mana_crystals": 2,
+        "rare_herbs": 3,
+        "precious_gems": 2
+      }
+    },
+    {
+      "min_rank": 5,
+      "rolls": 4,
+      "chance": 1,
+      "amount": [
+        1,
+        4
+      ],
+      "weights": {
+        "alloy": 4,
+        "cores": 4,
+        "obsidian": 3,
+        "elemental_essence": 4,
+        "soul_fragments": 3,
+        "dragon_scales": 2,
+        "mana_crystals": 4,
+        "precious_gems": 3,
+        "enchanted_cloth": 2,
+        "silver_ore": 2,
+        "rare_herbs": 2
+      }
+    }
+  ]
+}

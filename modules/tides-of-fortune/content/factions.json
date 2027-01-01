@@ -1,0 +1,425 @@
+{
+  "factions": {
+    "humans": {
+      "id": "humans",
+      "name": "Humans",
+      "description": "ordinary adult human anatomy and diverse weather-beaten skin tones; natural human eyes, hair and individual facial features",
+      "theme": "Humans maritime lineage",
+      "color": "#9d8760",
+      "bonus_stat": "accuracy",
+      "bonus_two": 0.024,
+      "bonus_three": 0.037,
+      "bonus_four": 0.05,
+      "bonus_five": 0.062,
+      "set_id": "faction_humans",
+      "set_name": "Humans Lineage",
+      "name_pool": "brinewich",
+      "icon_prompt": "One original nautical crest representing ordinary adult human anatomy and diverse weather-beaten skin tones; natural human eyes, hair and individual facial features, centered brass and sea-glass relief on medium gray"
+    },
+    "cursed_mariners": {
+      "id": "cursed_mariners",
+      "name": "Cursed Mariners",
+      "description": "cursed human-like sailor with visible teal curse veins, luminous sea-glass eyes, barnacle crust on skin and salt-crystal patches visibly grown into the body; not merely wet clothes",
+      "theme": "Cursed Mariners maritime lineage",
+      "color": "#82c4ad",
+      "bonus_stat": "status_accuracy",
+      "bonus_two": 0.024,
+      "bonus_three": 0.037,
+      "bonus_four": 0.05,
+      "bonus_five": 0.062,
+      "set_id": "faction_cursed_mariners",
+      "set_name": "Cursed Mariners Lineage",
+      "name_pool": "brinewich",
+      "icon_prompt": "One original nautical crest representing cursed human-like sailor with visible teal curse veins, luminous sea-glass eyes, barnacle crust on skin and salt-crystal patches visibly grown into the body; not merely wet clothes, centered brass and sea-glass relief on medium gray"
+    },
+    "drowned": {
+      "id": "drowned",
+      "name": "Drowned",
+      "description": "explicitly undead reanimated drowned sailor with corpse-pale gray-green skin, hollow spectral eye sockets, visibly decayed sea-worn flesh, exposed skeletal contours and seaweed or barnacles fused into body; non-graphic supernatural weathering, not a living wet-clothed human",
+      "theme": "Drowned maritime lineage",
+      "color": "#a28272",
+      "bonus_stat": "resistance",
+      "bonus_two": 0.024,
+      "bonus_three": 0.037,
+      "bonus_four": 0.05,
+      "bonus_five": 0.062,
+      "set_id": "faction_drowned",
+      "set_name": "Drowned Lineage",
+      "name_pool": "brinewich",
+      "icon_prompt": "One original nautical crest representing explicitly undead reanimated drowned sailor with corpse-pale gray-green skin, hollow spectral eye sockets, visibly decayed sea-worn flesh, exposed skeletal contours and seaweed or barnacles fused into body; non-graphic supernatural weathering, not a living wet-clothed human, centered brass and sea-glass relief on medium gray"
+    },
+    "sea_wraiths": {
+      "id": "sea_wraiths",
+      "name": "Sea Wraiths",
+      "description": "visibly incorporeal translucent maritime ghost with partially transparent body, luminous spectral eyes, edges dissolving into bluish sea mist, ghostly coat and floating wisps instead of ordinary skin; not a living human",
+      "theme": "Sea Wraiths maritime lineage",
+      "color": "#75b7d4",
+      "bonus_stat": "evasion",
+      "bonus_two": 0.024,
+      "bonus_three": 0.037,
+      "bonus_four": 0.05,
+      "bonus_five": 0.062,
+      "set_id": "faction_sea_wraiths",
+      "set_name": "Sea Wraiths Lineage",
+      "name_pool": "brinewich",
+      "icon_prompt": "One original nautical crest representing visibly incorporeal translucent maritime ghost with partially transparent body, luminous spectral eyes, edges dissolving into bluish sea mist, ghostly coat and floating wisps instead of ordinary skin; not a living human, centered brass and sea-glass relief on medium gray"
+    }
+  },
+  "sets": {
+    "faction_humans": {
+      "name": "Humans Lineage",
+      "theme": "Humans shared seafaring heritage",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "humans"
+    },
+    "faction_cursed_mariners": {
+      "name": "Cursed Mariners Lineage",
+      "theme": "Cursed Mariners shared seafaring heritage",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "cursed_mariners"
+    },
+    "faction_drowned": {
+      "name": "Drowned Lineage",
+      "theme": "Drowned shared seafaring heritage",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "drowned"
+    },
+    "faction_sea_wraiths": {
+      "name": "Sea Wraiths Lineage",
+      "theme": "Sea Wraiths shared seafaring heritage",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "sea_wraiths"
+    }
+  },
+  "tiers": [
+    [
+      0,
+      "Visitor"
+    ],
+    [
+      15,
+      "Deckhand"
+    ],
+    [
+      50,
+      "Crewmate"
+    ],
+    [
+      120,
+      "Trusted Sailor"
+    ],
+    [
+      250,
+      "Maritime Envoy"
+    ],
+    [
+      450,
+      "Sea Legend"
+    ]
+  ],
+  "gear_tiers": [
+    [
+      1,
+      7,
+      1,
+      5
+    ],
+    [
+      2,
+      16,
+      2,
+      20
+    ],
+    [
+      3,
+      28,
+      3,
+      40
+    ],
+    [
+      4,
+      45,
+      4,
+      70
+    ],
+    [
+      5,
+      65,
+      5,
+      100
+    ]
+  ],
+  "contracts": {
+    "daily": {
+      "target": 2,
+      "reputation": 10,
+      "credits": 5
+    },
+    "weekly": {
+      "target": 8,
+      "reputation": 30,
+      "credits": 15
+    }
+  },
+  "assignment": "explicit",
+  "shop_supplies": {
+    "id": "supplies",
+    "name": "Harbor Supply Chest",
+    "tier": 1,
+    "cost": 4,
+    "kind": "materials",
+    "materials": {
+      "components": 6,
+      "alloy": 1,
+      "cores": 1
+    }
+  },
+  "label": "Species",
+  "label_plural": "Species",
+  "group_label": "Species",
+  "reputation_dimension": "power",
+  "reputation_factions": {
+    "black_flag_brotherhood": {
+      "id": "black_flag_brotherhood",
+      "name": "Black Flag Brotherhood",
+      "description": "A loose brotherhood of independent freebooters united by written crew articles and the right to leave a captain.",
+      "theme": "black flag with brass broken chain and a crimson star within an antique brass medallion",
+      "color": "#b64b4d",
+      "bonus_stat": "attack",
+      "bonus_two": 0.025,
+      "bonus_three": 0.025,
+      "bonus_four": 0.025,
+      "bonus_five": 0.025,
+      "set_id": "power_black_flag_brotherhood",
+      "set_name": "Black Flag Brotherhood Regalia",
+      "icon_prompt": "One distinctive original maritime faction crest: black flag with brass broken chain and a crimson star within an antique brass medallion, isolated centered on neutral medium gray"
+    },
+    "royal_armada": {
+      "id": "royal_armada",
+      "name": "Royal Armada",
+      "description": "An organized royal navy defending the Crown’s charters and contested colonial harbors; trained discipline but rigid hierarchy.",
+      "theme": "navy pennant with antique gold crown above waves within an antique brass medallion",
+      "color": "#457fae",
+      "bonus_stat": "defense",
+      "bonus_two": 0.025,
+      "bonus_three": 0.025,
+      "bonus_four": 0.025,
+      "bonus_five": 0.025,
+      "set_id": "power_royal_armada",
+      "set_name": "Royal Armada Regalia",
+      "icon_prompt": "One distinctive original maritime faction crest: navy pennant with antique gold crown above waves within an antique brass medallion, isolated centered on neutral medium gray"
+    },
+    "crimson_corsairs": {
+      "id": "crimson_corsairs",
+      "name": "Crimson Corsairs",
+      "description": "A daring privateering coalition that favors bold raids and spectacle, driven by contracts and a precarious truce.",
+      "theme": "crimson pennant with crossed stylized rapiers and a sunburst within an antique brass medallion",
+      "color": "#c74d53",
+      "bonus_stat": "crit",
+      "bonus_two": 0.025,
+      "bonus_three": 0.025,
+      "bonus_four": 0.025,
+      "bonus_five": 0.025,
+      "set_id": "power_crimson_corsairs",
+      "set_name": "Crimson Corsairs Regalia",
+      "icon_prompt": "One distinctive original maritime faction crest: crimson pennant with crossed stylized rapiers and a sunburst within an antique brass medallion, isolated centered on neutral medium gray"
+    },
+    "silver_trade_company": {
+      "id": "silver_trade_company",
+      "name": "Silver Trade Company",
+      "description": "A wealthy chartered merchant network whose agents balance profit, secure passage and political pressure.",
+      "theme": "silver scales of commerce inside a brass compass within an antique brass medallion",
+      "color": "#adb6bd",
+      "bonus_stat": "accuracy",
+      "bonus_two": 0.025,
+      "bonus_three": 0.025,
+      "bonus_four": 0.025,
+      "bonus_five": 0.025,
+      "set_id": "power_silver_trade_company",
+      "set_name": "Silver Trade Company Regalia",
+      "icon_prompt": "One distinctive original maritime faction crest: silver scales of commerce inside a brass compass within an antique brass medallion, isolated centered on neutral medium gray"
+    },
+    "freeport_alliance": {
+      "id": "freeport_alliance",
+      "name": "Freeport Alliance",
+      "description": "A self-governing federation of independent ports offering refuge to crews of many origins, but struggling to maintain consensus.",
+      "theme": "turquoise harbor arch over three open sails within an antique brass medallion",
+      "color": "#50a4a4",
+      "bonus_stat": "status_resistance",
+      "bonus_two": 0.025,
+      "bonus_three": 0.025,
+      "bonus_four": 0.025,
+      "bonus_five": 0.025,
+      "set_id": "power_freeport_alliance",
+      "set_name": "Freeport Alliance Regalia",
+      "icon_prompt": "One distinctive original maritime faction crest: turquoise harbor arch over three open sails within an antique brass medallion, isolated centered on neutral medium gray"
+    },
+    "ashen_buccaneers": {
+      "id": "ashen_buccaneers",
+      "name": "Ashen Buccaneers",
+      "description": "Veteran mariners displaced by the burning of Ashport’s old dock district, bound by survival and hard-earned trust.",
+      "theme": "weathered orange-gray flag bearing an anchor and a phoenix-like flame within an antique brass medallion",
+      "color": "#ad8063",
+      "bonus_stat": "initiative",
+      "bonus_two": 0.025,
+      "bonus_three": 0.025,
+      "bonus_four": 0.025,
+      "bonus_five": 0.025,
+      "set_id": "power_ashen_buccaneers",
+      "set_name": "Ashen Buccaneers Regalia",
+      "icon_prompt": "One distinctive original maritime faction crest: weathered orange-gray flag bearing an anchor and a phoenix-like flame within an antique brass medallion, isolated centered on neutral medium gray"
+    },
+    "emerald_navigators": {
+      "id": "emerald_navigators",
+      "name": "Emerald Navigators",
+      "description": "Cartographers, astronomers and explorers sharing charts through a mutual-aid society; impatient with political borders.",
+      "theme": "emerald compass rose resting on unlettered parchment within an antique brass medallion",
+      "color": "#58aa7a",
+      "bonus_stat": "initiative",
+      "bonus_two": 0.025,
+      "bonus_three": 0.025,
+      "bonus_four": 0.025,
+      "bonus_five": 0.025,
+      "set_id": "power_emerald_navigators",
+      "set_name": "Emerald Navigators Regalia",
+      "icon_prompt": "One distinctive original maritime faction crest: emerald compass rose resting on unlettered parchment within an antique brass medallion, isolated centered on neutral medium gray"
+    },
+    "broken_crown": {
+      "id": "broken_crown",
+      "name": "Broken Crown",
+      "description": "An uneasy alliance of island councils and rebels seeking self-rule, divided on how to build a lasting peace.",
+      "theme": "brass broken crown framed by a blue wave within an antique brass medallion",
+      "color": "#ad7644",
+      "bonus_stat": "attack",
+      "bonus_two": 0.025,
+      "bonus_three": 0.025,
+      "bonus_four": 0.025,
+      "bonus_five": 0.025,
+      "set_id": "power_broken_crown",
+      "set_name": "Broken Crown Regalia",
+      "icon_prompt": "One distinctive original maritime faction crest: brass broken crown framed by a blue wave within an antique brass medallion, isolated centered on neutral medium gray"
+    },
+    "silent_tide": {
+      "id": "silent_tide",
+      "name": "Silent Tide",
+      "description": "A discreet network of pilots, smugglers and information brokers; excellent coordination but few public allies.",
+      "theme": "navy crescent above black wave on a silver-etched medallion within an antique brass medallion",
+      "color": "#536d85",
+      "bonus_stat": "evasion",
+      "bonus_two": 0.025,
+      "bonus_three": 0.025,
+      "bonus_four": 0.025,
+      "bonus_five": 0.025,
+      "set_id": "power_silent_tide",
+      "set_name": "Silent Tide Regalia",
+      "icon_prompt": "One distinctive original maritime faction crest: navy crescent above black wave on a silver-etched medallion within an antique brass medallion, isolated centered on neutral medium gray"
+    },
+    "golden_compass_society": {
+      "id": "golden_compass_society",
+      "name": "Golden Compass Society",
+      "description": "An explorer society collecting legends, lost charts and artifacts, bound by the disagreement between scholarship and treasure.",
+      "theme": "golden compass with a pearl centerpiece and sea-blue ring within an antique brass medallion",
+      "color": "#d3ac58",
+      "bonus_stat": "crit",
+      "bonus_two": 0.025,
+      "bonus_three": 0.025,
+      "bonus_four": 0.025,
+      "bonus_five": 0.025,
+      "set_id": "power_golden_compass_society",
+      "set_name": "Golden Compass Society Regalia",
+      "icon_prompt": "One distinctive original maritime faction crest: golden compass with a pearl centerpiece and sea-blue ring within an antique brass medallion, isolated centered on neutral medium gray"
+    },
+    "iron_harbor_guild": {
+      "id": "iron_harbor_guild",
+      "name": "Iron Harbor Guild",
+      "description": "A skilled network of shipwrights and maritime guild artisans preserving workshops and shared standards across rival ports.",
+      "theme": "iron anchor with brass guild hammer and oak leaf within an antique brass medallion",
+      "color": "#9a8b7b",
+      "bonus_stat": "defense",
+      "bonus_two": 0.025,
+      "bonus_three": 0.025,
+      "bonus_four": 0.025,
+      "bonus_five": 0.025,
+      "set_id": "power_iron_harbor_guild",
+      "set_name": "Iron Harbor Guild Regalia",
+      "icon_prompt": "One distinctive original maritime faction crest: iron anchor with brass guild hammer and oak leaf within an antique brass medallion, isolated centered on neutral medium gray"
+    },
+    "drowned_covenant": {
+      "id": "drowned_covenant",
+      "name": "The Drowned Covenant",
+      "description": "A mysterious fellowship of curse-marked sailors and the awakened seeking a place at sea without surrendering their identities.",
+      "theme": "sea-glass crest of two luminous ghostly waves and a hollow lantern within an antique brass medallion",
+      "color": "#62a8a4",
+      "bonus_stat": "status_accuracy",
+      "bonus_two": 0.025,
+      "bonus_three": 0.025,
+      "bonus_four": 0.025,
+      "bonus_five": 0.025,
+      "set_id": "power_drowned_covenant",
+      "set_name": "The Drowned Covenant Regalia",
+      "icon_prompt": "One distinctive original maritime faction crest: sea-glass crest of two luminous ghostly waves and a hollow lantern within an antique brass medallion, isolated centered on neutral medium gray"
+    }
+  },
+  "weights": {
+    "humans": 88.0,
+    "cursed_mariners": 7.000000000000001,
+    "drowned": 3.5000000000000004,
+    "sea_wraiths": 1.5
+  }
+}

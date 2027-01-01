@@ -129,6 +129,8 @@ def validate_economy(data):
            "origins":{x["value"] for x in data["appearance"].get("origin",[])}}
     from .groupings import known_group_requirements,definitions as grouping_definitions
     known.update(known_group_requirements(data))
+    from .anatomy import known_requirements as anatomy_requirements
+    known.update(anatomy_requirements(data))
     for profile in species.values():
         for source in [profile,*profile.get("subtypes",[])]:
             known["origins"].update(v["value"] for v in source.get("appearance",{}).get("origin",[]))
@@ -164,6 +166,20 @@ def validate_economy(data):
         a=number(v.get("bonus_two",.03),0,.05,k+": duo bonus")
         number(v.get("bonus_three",.05),a,.08,k+": trio bonus")
         for field in ("bonus_four","bonus_five"):number(v.get(field,v.get("bonus_three",.05)),0,.12,k+" "+field)
+    rep_axis=faction.get("reputation_dimension")
+    rep_factions=faction.get("reputation_factions")
+    if rep_axis is not None or rep_factions is not None:
+        need(isinstance(rep_axis,str) and rep_axis!="faction" and rep_axis in group_defs,"Unknown reputation grouping dimension")
+        need(isinstance(rep_factions,dict) and set(rep_factions)=={m["id"] for m in group_defs[rep_axis]},"Reputation factions must match grouping members")
+        need(not (set(rep_factions)&fids),"Reputation IDs must be independent of primary faction IDs")
+        for k,v in rep_factions.items():
+            need(isinstance(v,dict) and v.get("id")==k,"Reputation faction ID mismatch "+k)
+            for t in ("name","description","theme","color","set_id","set_name"):text(v[t],k+"/"+t)
+            need(re.fullmatch(r"#[a-fA-F0-9]{6}",v["color"]) is not None,k+": invalid reputation color")
+            need(v.get("bonus_stat") in _ALLEGIANCE_STATS,k+": unknown reputation bonus stat")
+            a=number(v.get("bonus_two",.03),0,.05,k+": duo bonus")
+            number(v.get("bonus_three",.05),a,.08,k+": trio bonus")
+            for field in ("bonus_four","bonus_five"):number(v.get(field,v.get("bonus_three",.05)),0,.12,k+" "+field)
     for slot,values in obj(g.get("slot_factions",{}),"Restricted slots").items():
         need(slot in slots,"Unknown restricted slot");allowed_factions(values,fids,slot)
     for slot,values in obj(g.get("slot_requirements",{}),"Restricted slots").items():
@@ -304,6 +320,8 @@ def validate_economy(data):
         sid=f["set_id"]
         need(sid in sids and faction_sets.get(sid)==sets[sid] and sets[sid].get("faction_id")==f["id"],f["id"]+": missing or mismatched faction set")
     need(set(faction_sets)=={f["set_id"] for f in fs.values()},"Orphan faction set")
+    for f in (rep_factions or {}).values():
+        need(f["set_id"] in sids,f["id"]+": unknown reputation shop set")
     for k in ("tower_set","bounty_set"):
         need(g[k] in sids,k+": unknown gear set")
     for req,defs in (("boss_sets","bosses"),("raid_sets","raids")):
@@ -354,6 +372,8 @@ def validate_economy(data):
     need(sorted(set(th))==th,"Drop score thresholds not strictly increasing")
     for v in th:number(v,1,10000,"Drop score threshold",True)
     for v in arr(progression["tier_names"],"Drop tier labels",len(table),len(table)):text(v,"Tier label",100)
+    from .recruitment import validate as validate_recruitment
+    validate_recruitment(data)
     for token,row in obj(progression["pity"],"Pity").items():
         need(token in token_ids,"Unknown pity token")
         n,rank=arr(row,"Pity rule",2,2);number(n,1,10000,"Pity threshold",True);number(rank,1,rank_cap,"Pity rank",True)

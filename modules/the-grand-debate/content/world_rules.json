@@ -1,0 +1,2581 @@
+{
+  "default_scene": "athenian_agora",
+  "legacy_campaign_anchor": null,
+  "legacy_campaign_expansion": null,
+  "boss_tiers": {
+    "street": {
+      "label": "Open Discussion",
+      "rank_bonus": 0,
+      "level_bonus": 0,
+      "minions": 1,
+      "hp": 1.0,
+      "attack": 1.0,
+      "reward": 28
+    },
+    "elite": {
+      "label": "Structured Examination",
+      "rank_bonus": 1,
+      "level_bonus": 15,
+      "minions": 2,
+      "hp": 1.15,
+      "attack": 1.03,
+      "reward": 55
+    },
+    "legendary": {
+      "label": "Grand Symposium",
+      "rank_bonus": 2,
+      "level_bonus": 35,
+      "minions": 3,
+      "hp": 1.3,
+      "attack": 1.07,
+      "reward": 95
+    }
+  },
+  "raid_modifiers": {
+    "reinforced": {
+      "name": "Careful Argumentation",
+      "description": "Opponents begin with 12% additional Intellectual Resilience.",
+      "stat": "defense",
+      "side": "B",
+      "factor": 1.12
+    },
+    "fortified": {
+      "name": "Prepared Qualification",
+      "description": "Opponents start with a 10% Resolve reserve.",
+      "shield": 0.1,
+      "side": "B"
+    },
+    "fast_enemy": {
+      "name": "First to Speak",
+      "description": "Opponents gain 15% initiative.",
+      "stat": "initiative",
+      "side": "B",
+      "factor": 1.15
+    },
+    "pressure": {
+      "name": "Strong Initial Argument",
+      "description": "Opponents gain 10% Argument Strength.",
+      "stat": "attack",
+      "side": "B",
+      "factor": 1.1
+    },
+    "charged": {
+      "name": "Prepared Notes",
+      "description": "Participants begin inspired for two turns.",
+      "status": "inspired",
+      "side": "A"
+    },
+    "drained": {
+      "name": "A Brief Pause",
+      "description": "Participants lose 1 opening action point.",
+      "ap": -1,
+      "side": "A"
+    },
+    "supply": {
+      "name": "Supportive Colleagues",
+      "description": "Participants start with a 10% Resolve reserve.",
+      "shield": 0.1,
+      "side": "A"
+    },
+    "slow_field": {
+      "name": "Time to Reflect",
+      "description": "Participants lose 10% initiative.",
+      "stat": "initiative",
+      "side": "A",
+      "factor": 0.9
+    },
+    "exposed_enemy": {
+      "name": "An Unexamined Assumption",
+      "description": "Opponents begin exposed for two turns.",
+      "status": "exposed",
+      "side": "B"
+    }
+  },
+  "tower": {
+    "total": 40,
+    "set_id": "ascension_reason_set",
+    "set_name": "Ascension of Reason Study Set",
+    "bands": [
+      [
+        "Introductory Questions",
+        "The first five discussions introduce bounded examples.",
+        2,
+        6,
+        4,
+        3,
+        "normal",
+        "olive_grove"
+      ],
+      [
+        "Methods of Inquiry",
+        "Consider increasingly structured abstract arguments.",
+        3,
+        24,
+        5,
+        4,
+        "normal",
+        "school_of_questions"
+      ],
+      [
+        "Public Discourse",
+        "Respond to contrasting claims before a fictional audience.",
+        4,
+        45,
+        6,
+        4,
+        "hard",
+        "athenian_agora"
+      ],
+      [
+        "Forms of Reason",
+        "Practise the development of defined inferential examples.",
+        5,
+        70,
+        6,
+        5,
+        "hard",
+        "hall_of_geometry"
+      ],
+      [
+        "The Examination of Doubt",
+        "Maintain a respectful position while reviewing assumptions.",
+        6,
+        96,
+        7,
+        5,
+        "hard",
+        "paradox_of_certainty"
+      ],
+      [
+        "The Assembly of Ideas",
+        "Understand differing perspectives within finite debate rules.",
+        6,
+        126,
+        6,
+        5,
+        "expert",
+        "symposium_hall"
+      ],
+      [
+        "Limits and Possibilities",
+        "Evaluate the boundaries of authored examples.",
+        6,
+        150,
+        0,
+        5,
+        "expert",
+        "limits_of_knowledge"
+      ],
+      [
+        "The Ascension of Reason",
+        "Complete a finite final series of intellectual exchanges. No real waiting.",
+        6,
+        150,
+        0,
+        5,
+        "expert",
+        "great_philosophical_forum"
+      ]
+    ],
+    "compositions": [
+      [
+        "logician",
+        "dialectician",
+        "mediator",
+        "teacher",
+        "mentor"
+      ],
+      [
+        "skeptic",
+        "questioner",
+        "moral_critic",
+        "epistemologist",
+        "legal_thinker"
+      ],
+      [
+        "natural_philosopher",
+        "mathematician",
+        "geometer",
+        "astronomer",
+        "empirical_observer"
+      ],
+      [
+        "rhetorician",
+        "orator",
+        "poet",
+        "analogy_master",
+        "political_philosopher"
+      ],
+      [
+        "ethicist",
+        "metaphysician",
+        "historian",
+        "archivist",
+        "contemplative",
+        "free_thinker",
+        "systematic_thinker",
+        "scholar",
+        "interdisciplinary_scholar",
+        "provocateur"
+      ]
+    ],
+    "milestone_tokens": {
+      "5": "elite",
+      "10": "rare",
+      "15": "epic",
+      "20": "legendary",
+      "25": "legendary",
+      "30": "mythic",
+      "35": "mythic",
+      "40": "mythic"
+    },
+    "scaling": {
+      "after_floor": 30,
+      "step": 0.035,
+      "round_limit": 55,
+      "late_after": 25,
+      "late_round_limit": 70,
+      "promotion_base": 10,
+      "promotion_per_floor": 2,
+      "milestone_bonus": 20,
+      "milestone_per_floor": 1,
+      "training_bonus": 8,
+      "xp_base": 90,
+      "xp_per_floor": 5,
+      "milestone_xp": 80,
+      "early_gear_count": 1,
+      "late_gear_count": 2,
+      "gear_after_floor": 20
+    }
+  },
+  "bounty": {
+    "set_id": "debate_challenge_set",
+    "set_name": "Scholarly Exchange Collection",
+    "tiers": {
+      "street": {
+        "label": "Friendly Exchange",
+        "description": "Answer a voluntary, abstract intellectual exchange against an independent fictional thinker and earn bounded scholarly resources.",
+        "rank": [
+          2,
+          3
+        ],
+        "level": [
+          10,
+          22
+        ],
+        "size": 1,
+        "difficulty": "normal",
+        "multiplier": 1.06,
+        "round_limit": 50,
+        "promotion": 35,
+        "training": 45,
+        "xp": 180,
+        "gear_count": 1,
+        "token": "standard"
+      },
+      "veteran": {
+        "label": "Distinguished Exchange",
+        "description": "Answer a voluntary, abstract intellectual exchange against an independent fictional thinker and earn bounded scholarly resources.",
+        "rank": [
+          4,
+          5
+        ],
+        "level": [
+          35,
+          58
+        ],
+        "size": 4,
+        "difficulty": "hard",
+        "multiplier": 1.1,
+        "round_limit": 60,
+        "promotion": 75,
+        "training": 95,
+        "xp": 340,
+        "gear_count": 2,
+        "token": "elite"
+      },
+      "legendary": {
+        "label": "Advanced Examination",
+        "description": "Answer a voluntary, abstract intellectual exchange against an independent fictional thinker and earn bounded scholarly resources.",
+        "rank": [
+          6,
+          6
+        ],
+        "level": [
+          82,
+          120
+        ],
+        "size": 5,
+        "difficulty": "expert",
+        "multiplier": 1.18,
+        "round_limit": 70,
+        "promotion": 140,
+        "training": 170,
+        "xp": 650,
+        "gear_count": 2,
+        "token": "rare"
+      }
+    },
+    "adjectives": [
+      "Patient",
+      "Gentle",
+      "Careful",
+      "Curious",
+      "Steady",
+      "Thoughtful",
+      "Reflective",
+      "Independent",
+      "Practical",
+      "Contemplative"
+    ],
+    "nouns": [
+      "Observer",
+      "Questioner",
+      "Teacher",
+      "Scholar",
+      "Speaker",
+      "Mentor",
+      "Companion",
+      "Traveller",
+      "Examiner",
+      "Debater"
+    ],
+    "backgrounds": [
+      "athenian_agora",
+      "olive_grove",
+      "marble_academy",
+      "garden_of_tranquility",
+      "stoa",
+      "harbor_forum",
+      "hall_of_geometry",
+      "hill_of_observation",
+      "silent_library",
+      "amphitheatre",
+      "school_of_questions",
+      "courtyard_of_ideas",
+      "temple_steps",
+      "symposium_hall",
+      "coastal_observatory",
+      "great_philosophical_forum"
+    ],
+    "lead_classes": [
+      "teacher",
+      "mediator",
+      "dialectician",
+      "orator",
+      "skeptic",
+      "logician"
+    ]
+  },
+  "expeditions": [
+    {
+      "id": "grove_visit",
+      "name": "Olive Grove Study Visit",
+      "description": "Join a peaceful exchange with a fictional reflective circle.",
+      "background": "olive_grove",
+      "kind": "grove_visit",
+      "seconds": 600,
+      "rank": 1,
+      "level": 1,
+      "size": 1,
+      "reward": {
+        "promotion": 3,
+        "training": 5,
+        "materials": {
+          "papyrus_sheets": 2,
+          "wax_tablets": 2
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "library_notes",
+      "name": "Library Notes",
+      "description": "Collect copies of original fictional study notes.",
+      "background": "silent_library",
+      "kind": "library_notes",
+      "seconds": 900,
+      "rank": 1,
+      "level": 8,
+      "size": 1,
+      "reward": {
+        "promotion": 5,
+        "training": 9,
+        "materials": {
+          "wax_tablets": 2,
+          "writing_ink": 2
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "agora_observation",
+      "name": "Agora Observation",
+      "description": "Listen to a scheduled public discussion and collect a bounded record.",
+      "background": "athenian_agora",
+      "kind": "agora_observation",
+      "seconds": 1200,
+      "rank": 2,
+      "level": 15,
+      "size": 1,
+      "reward": {
+        "promotion": 7,
+        "training": 13,
+        "materials": {
+          "writing_ink": 2,
+          "bronze_fittings": 2
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "geometry_workshop",
+      "name": "Geometry Workshop",
+      "description": "Study authored pattern examples with visiting pupils.",
+      "background": "hall_of_geometry",
+      "kind": "geometry_workshop",
+      "seconds": 1800,
+      "rank": 2,
+      "level": 22,
+      "size": 1,
+      "reward": {
+        "promotion": 9,
+        "training": 17,
+        "materials": {
+          "bronze_fittings": 3,
+          "clay_tokens": 3
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "harbor_observation",
+      "name": "Harbor Observation",
+      "description": "Compare fictional travel notes with invited observers.",
+      "background": "harbor_forum",
+      "kind": "harbor_observation",
+      "seconds": 2400,
+      "rank": 3,
+      "level": 29,
+      "size": 2,
+      "reward": {
+        "promotion": 11,
+        "training": 21,
+        "materials": {
+          "clay_tokens": 3,
+          "olive_branches": 3
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "garden_correspondence",
+      "name": "Garden Correspondence",
+      "description": "Exchange original fictional letters with a voluntary study group.",
+      "background": "garden_of_tranquility",
+      "kind": "garden_correspondence",
+      "seconds": 3600,
+      "rank": 3,
+      "level": 36,
+      "size": 2,
+      "reward": {
+        "promotion": 13,
+        "training": 25,
+        "materials": {
+          "olive_branches": 3,
+          "parchment_fragments": 3
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "coastal_observation",
+      "name": "Coastal Observation Visit",
+      "description": "Collect invented observation records during a peaceful academic visit.",
+      "background": "coastal_observatory",
+      "kind": "coastal_observation",
+      "seconds": 5400,
+      "rank": 4,
+      "level": 43,
+      "size": 2,
+      "reward": {
+        "promotion": 15,
+        "training": 29,
+        "materials": {
+          "parchment_fragments": 4,
+          "geometry_notes": 4
+        },
+        "tokens": {
+          "standard": 1
+        }
+      }
+    },
+    {
+      "id": "stoa_visit",
+      "name": "Stoa Colloquium",
+      "description": "Attend a respectful exchange with several fictional schools.",
+      "background": "stoa",
+      "kind": "stoa_visit",
+      "seconds": 7200,
+      "rank": 4,
+      "level": 50,
+      "size": 2,
+      "reward": {
+        "promotion": 17,
+        "training": 33,
+        "materials": {
+          "geometry_notes": 4,
+          "observation_records": 4
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "theatre_reception",
+      "name": "Theatre Reading",
+      "description": "Read and discuss an original fictional poem at a scheduled gathering.",
+      "background": "amphitheatre",
+      "kind": "theatre_reception",
+      "seconds": 10800,
+      "rank": 5,
+      "level": 57,
+      "size": 3,
+      "reward": {
+        "promotion": 19,
+        "training": 37,
+        "materials": {
+          "observation_records": 4,
+          "scholarly_letters": 4
+        },
+        "tokens": {
+          "standard": 1
+        }
+      }
+    },
+    {
+      "id": "temple_steps_discussion",
+      "name": "Civic Discussion",
+      "description": "Attend a public discussion of fictional civic examples.",
+      "background": "temple_steps",
+      "kind": "temple_steps_discussion",
+      "seconds": 14400,
+      "rank": 5,
+      "level": 64,
+      "size": 3,
+      "reward": {
+        "promotion": 21,
+        "training": 41,
+        "materials": {
+          "scholarly_letters": 5,
+          "laurel_leaves": 5
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "symposium_exchange",
+      "name": "Symposium Exchange",
+      "description": "Exchange a set of original notes with varied fictional participants.",
+      "background": "symposium_hall",
+      "kind": "symposium_exchange",
+      "seconds": 21600,
+      "rank": 6,
+      "level": 71,
+      "size": 3,
+      "reward": {
+        "promotion": 23,
+        "training": 45,
+        "materials": {
+          "laurel_leaves": 5,
+          "academy_seals": 5
+        },
+        "tokens": {
+          "standard": 1
+        }
+      }
+    },
+    {
+      "id": "forum_archive",
+      "name": "Great Forum Record",
+      "description": "Present the circle’s study notes and receive bounded scholarly materials.",
+      "background": "great_philosophical_forum",
+      "kind": "forum_archive",
+      "seconds": 43200,
+      "rank": 6,
+      "level": 78,
+      "size": 3,
+      "reward": {
+        "promotion": 25,
+        "training": 49,
+        "materials": {
+          "academy_seals": 5,
+          "papyrus_sheets": 5
+        },
+        "tokens": {}
+      }
+    }
+  ],
+  "challenges": {
+    "limited_name": "Ordinary Scholarly Examination",
+    "limited_description": "Complete a bounded fictional debate with the featured limitations.",
+    "allegiance_name": "Shared School Examination",
+    "allegiance_description": "Include at least two individuals from the featured philosophical school.",
+    "daily": {
+      "rank": 4,
+      "level": 40,
+      "size": 3,
+      "difficulty": "hard",
+      "round_limit": 65,
+      "strong_resistance": 0.52,
+      "weak_resistance": -0.22,
+      "reward": {
+        "promotion": 85,
+        "training": 105,
+        "xp": 350,
+        "gear_count": 2,
+        "tokens": {
+          "elite": 1
+        },
+        "materials": {
+          "writing_ink": 3,
+          "bronze_fittings": 3
+        }
+      }
+    },
+    "weekly": {
+      "limited": {
+        "rank": 3,
+        "level": 28,
+        "size": 3,
+        "difficulty": "hard",
+        "restriction": {
+          "max_rank": 4
+        }
+      },
+      "allegiance": {
+        "rank": 4,
+        "level": 42,
+        "size": 4,
+        "difficulty": "hard",
+        "restriction": {
+          "min_faction": 2
+        }
+      },
+      "round_limit": 70,
+      "reward": {
+        "promotion": 110,
+        "training": 145,
+        "xp": 550,
+        "gear_count": 2,
+        "tokens": {
+          "rare": 1
+        },
+        "materials": {
+          "clay_tokens": 4,
+          "olive_branches": 4
+        }
+      },
+      "rotations": {
+        "limited": [
+          {
+            "name": "Introductory Circle",
+            "description": "Resolve the debate with characters of no more than four stars.",
+            "restriction": {
+              "max_rank": 4
+            }
+          },
+          {
+            "name": "Different Methods",
+            "description": "Resolve the debate without Orators.",
+            "restriction": {
+              "excluded_classes": [
+                "orator"
+              ]
+            }
+          },
+          {
+            "name": "Mixed Study Circle",
+            "description": "Use three different schools.",
+            "restriction": {
+              "min_distinct_factions": 3
+            }
+          }
+        ],
+        "allegiance": [
+          {
+            "name": "Shared School",
+            "description": "Include at least two members of the featured school.",
+            "restriction": {
+              "min_faction": 2,
+              "featured_faction": true
+            }
+          },
+          {
+            "name": "Bounded Symposium",
+            "description": "Include the featured school and use rank five or less.",
+            "restriction": {
+              "min_faction": 2,
+              "featured_faction": true,
+              "max_rank": 5
+            }
+          },
+          {
+            "name": "Many Voices",
+            "description": "Use at least three different schools.",
+            "restriction": {
+              "min_distinct_factions": 3
+            }
+          }
+        ]
+      }
+    }
+  },
+  "quests": {
+    "daily_groups": [
+      [
+        {
+          "id": "daily_0_0",
+          "name": "Academic Assignment: Debate resolutions reached",
+          "metric": "wins",
+          "target": 2,
+          "label": "Debate resolutions reached",
+          "reward": {
+            "promotion": 3,
+            "training": 8,
+            "materials": {
+              "papyrus_sheets": 1,
+              "wax_tablets": 1
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "daily_0_1",
+          "name": "Academic Assignment: Agora resolutions reached",
+          "metric": "arena",
+          "target": 2,
+          "label": "Agora resolutions reached",
+          "reward": {
+            "promotion": 5,
+            "training": 8,
+            "materials": {
+              "wax_tablets": 2,
+              "writing_ink": 2
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "daily_0_2",
+          "name": "Academic Assignment: Pursuit of Wisdom resolutions",
+          "metric": "campaign",
+          "target": 1,
+          "label": "Pursuit of Wisdom resolutions",
+          "reward": {
+            "promotion": 7,
+            "training": 8,
+            "materials": {
+              "writing_ink": 3,
+              "bronze_fittings": 3
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ],
+      [
+        {
+          "id": "daily_1_0",
+          "name": "Academic Assignment: Opposing positions conceded",
+          "metric": "kills",
+          "target": 4,
+          "label": "Opposing positions conceded",
+          "reward": {
+            "promotion": 3,
+            "training": 12,
+            "materials": {
+              "wax_tablets": 2,
+              "writing_ink": 2
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "daily_1_1",
+          "name": "Academic Assignment: Abstract argument impact",
+          "metric": "damage",
+          "target": 700,
+          "label": "Abstract argument impact",
+          "reward": {
+            "promotion": 5,
+            "training": 12,
+            "materials": {
+              "writing_ink": 3,
+              "bronze_fittings": 3
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "daily_1_2",
+          "name": "Academic Assignment: Composure restored",
+          "metric": "healing",
+          "target": 250,
+          "label": "Composure restored",
+          "reward": {
+            "promotion": 7,
+            "training": 12,
+            "materials": {
+              "bronze_fittings": 1,
+              "clay_tokens": 1
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ],
+      [
+        {
+          "id": "daily_2_0",
+          "name": "Academic Assignment: Philosophical abilities used",
+          "metric": "uses",
+          "target": 7,
+          "label": "Philosophical abilities used",
+          "reward": {
+            "promotion": 3,
+            "training": 16,
+            "materials": {
+              "writing_ink": 3,
+              "bronze_fittings": 3
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "daily_2_1",
+          "name": "Academic Assignment: Scholarly instruments obtained",
+          "metric": "loot",
+          "target": 2,
+          "label": "Scholarly instruments obtained",
+          "reward": {
+            "promotion": 5,
+            "training": 16,
+            "materials": {
+              "bronze_fittings": 1,
+              "clay_tokens": 1
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "daily_2_2",
+          "name": "Academic Assignment: Challenging debates resolved",
+          "metric": "hard",
+          "target": 1,
+          "label": "Challenging debates resolved",
+          "reward": {
+            "promotion": 7,
+            "training": 16,
+            "materials": {
+              "clay_tokens": 2,
+              "olive_branches": 2
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ]
+    ],
+    "weekly_groups": [
+      [
+        {
+          "id": "weekly_0_0",
+          "name": "Weekly Study: Debate resolutions reached",
+          "metric": "wins",
+          "target": 12,
+          "label": "Debate resolutions reached",
+          "reward": {
+            "promotion": 25,
+            "training": 35,
+            "materials": {
+              "papyrus_sheets": 1,
+              "wax_tablets": 1
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "weekly_0_1",
+          "name": "Weekly Study: Campaign study records completed",
+          "metric": "campaign",
+          "target": 5,
+          "label": "Campaign study records completed",
+          "reward": {
+            "promotion": 27,
+            "training": 35,
+            "materials": {
+              "wax_tablets": 2,
+              "writing_ink": 2
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "weekly_0_2",
+          "name": "Weekly Study: Unique philosophical challenges resolved",
+          "metric": "boss",
+          "target": 2,
+          "label": "Unique philosophical challenges resolved",
+          "reward": {
+            "promotion": 29,
+            "training": 35,
+            "materials": {
+              "writing_ink": 3,
+              "bronze_fittings": 3
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        }
+      ],
+      [
+        {
+          "id": "weekly_1_0",
+          "name": "Weekly Study: Agora resolutions reached",
+          "metric": "arena",
+          "target": 8,
+          "label": "Agora resolutions reached",
+          "reward": {
+            "promotion": 25,
+            "training": 39,
+            "materials": {
+              "wax_tablets": 2,
+              "writing_ink": 2
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "weekly_1_1",
+          "name": "Weekly Study: Grand Symposia completed",
+          "metric": "raid",
+          "target": 1,
+          "label": "Grand Symposia completed",
+          "reward": {
+            "promotion": 27,
+            "training": 39,
+            "materials": {
+              "writing_ink": 3,
+              "bronze_fittings": 3
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "weekly_1_2",
+          "name": "Weekly Study: Extended debates resolved",
+          "metric": "survival",
+          "target": 3,
+          "label": "Extended debates resolved",
+          "reward": {
+            "promotion": 29,
+            "training": 39,
+            "materials": {
+              "bronze_fittings": 1,
+              "clay_tokens": 1
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        }
+      ],
+      [
+        {
+          "id": "weekly_2_0",
+          "name": "Weekly Study: Ascension of Reason resolutions",
+          "metric": "tower",
+          "target": 3,
+          "label": "Ascension of Reason resolutions",
+          "reward": {
+            "promotion": 25,
+            "training": 43,
+            "materials": {
+              "writing_ink": 3,
+              "bronze_fittings": 3
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "weekly_2_1",
+          "name": "Weekly Study: Opposing positions conceded",
+          "metric": "kills",
+          "target": 35,
+          "label": "Opposing positions conceded",
+          "reward": {
+            "promotion": 27,
+            "training": 43,
+            "materials": {
+              "bronze_fittings": 1,
+              "clay_tokens": 1
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "weekly_2_2",
+          "name": "Weekly Study: Scholarly abilities activated",
+          "metric": "uses",
+          "target": 45,
+          "label": "Scholarly abilities activated",
+          "reward": {
+            "promotion": 29,
+            "training": 43,
+            "materials": {
+              "clay_tokens": 2,
+              "olive_branches": 2
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        }
+      ]
+    ],
+    "achievements": [
+      {
+        "id": "debate_achievement_0",
+        "name": "Your First Companion",
+        "metric": "roster",
+        "target": 1,
+        "label": "Roster",
+        "category": "Collection",
+        "reward": {
+          "promotion": 10,
+          "training": 10,
+          "materials": {
+            "papyrus_sheets": 1,
+            "wax_tablets": 1
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 2
+        }
+      },
+      {
+        "id": "debate_achievement_1",
+        "name": "A Growing Circle",
+        "metric": "roster",
+        "target": 10,
+        "label": "Roster",
+        "category": "Collection",
+        "reward": {
+          "promotion": 15,
+          "training": 14,
+          "materials": {
+            "wax_tablets": 2,
+            "writing_ink": 2
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 2
+        }
+      },
+      {
+        "id": "debate_achievement_2",
+        "name": "Different Ways to Think",
+        "metric": "classes",
+        "target": 12,
+        "label": "Classes",
+        "category": "Collection",
+        "reward": {
+          "promotion": 20,
+          "training": 18,
+          "materials": {
+            "writing_ink": 3,
+            "bronze_fittings": 3
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 2
+        }
+      },
+      {
+        "id": "debate_achievement_3",
+        "name": "A Scholar’s Record",
+        "metric": "generated",
+        "target": 10,
+        "label": "Generated",
+        "category": "Collection",
+        "reward": {
+          "promotion": 25,
+          "training": 22,
+          "materials": {
+            "bronze_fittings": 1,
+            "clay_tokens": 1
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 2
+        }
+      },
+      {
+        "id": "debate_achievement_4",
+        "name": "The Pursuit of Wisdom Complete",
+        "metric": "campaign_clear",
+        "target": 50,
+        "label": "Campaign clear",
+        "category": "Collection",
+        "reward": {
+          "promotion": 30,
+          "training": 26,
+          "materials": {
+            "clay_tokens": 2,
+            "olive_branches": 2
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        }
+      },
+      {
+        "id": "debate_achievement_5",
+        "name": "A Hundred Shared Exchanges",
+        "metric": "wins",
+        "target": 100,
+        "label": "Resolutions",
+        "category": "Progression",
+        "reward": {
+          "promotion": 35,
+          "training": 30,
+          "materials": {
+            "olive_branches": 3,
+            "parchment_fragments": 3
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        }
+      },
+      {
+        "id": "debate_achievement_6",
+        "name": "A Patient Examiner",
+        "metric": "boss_clear",
+        "target": 8,
+        "label": "Boss clear",
+        "category": "Progression",
+        "reward": {
+          "promotion": 40,
+          "training": 34,
+          "materials": {
+            "parchment_fragments": 1,
+            "geometry_notes": 1
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        }
+      },
+      {
+        "id": "debate_achievement_7",
+        "name": "A Record of Great Symposia",
+        "metric": "raid_clear",
+        "target": 8,
+        "label": "Raid clear",
+        "category": "Progression",
+        "reward": {
+          "promotion": 45,
+          "training": 38,
+          "materials": {
+            "geometry_notes": 2,
+            "observation_records": 2
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        }
+      },
+      {
+        "id": "debate_achievement_8",
+        "name": "Ascension of Reason",
+        "metric": "tower_floor",
+        "target": 40,
+        "label": "Tower floor",
+        "category": "Progression",
+        "reward": {
+          "promotion": 50,
+          "training": 42,
+          "materials": {
+            "observation_records": 3,
+            "scholarly_letters": 3
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 4
+        }
+      },
+      {
+        "id": "debate_achievement_9",
+        "name": "Fellow Traveller",
+        "metric": "expedition_claims",
+        "target": 20,
+        "label": "Expedition claims",
+        "category": "Progression",
+        "reward": {
+          "promotion": 55,
+          "training": 46,
+          "materials": {
+            "scholarly_letters": 1,
+            "laurel_leaves": 1
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 4
+        }
+      },
+      {
+        "id": "debate_achievement_10",
+        "name": "Experienced Scholar",
+        "metric": "max_level",
+        "target": 75,
+        "label": "Max level",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 60,
+          "training": 50,
+          "materials": {
+            "laurel_leaves": 2,
+            "academy_seals": 2
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 4
+        }
+      },
+      {
+        "id": "debate_achievement_11",
+        "name": "Distinguished Thinker",
+        "metric": "max_rank",
+        "target": 6,
+        "label": "Max rank",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 65,
+          "training": 54,
+          "materials": {
+            "academy_seals": 3,
+            "papyrus_sheets": 3
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 4
+        }
+      },
+      {
+        "id": "debate_achievement_12",
+        "name": "Intellectual Development",
+        "metric": "promotions",
+        "target": 15,
+        "label": "Promotions",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 70,
+          "training": 58,
+          "materials": {
+            "papyrus_sheets": 1,
+            "wax_tablets": 1
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 5
+        }
+      },
+      {
+        "id": "debate_achievement_13",
+        "name": "Philosophical Mastery",
+        "metric": "talent_max",
+        "target": 3,
+        "label": "Talent max",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 75,
+          "training": 62,
+          "materials": {
+            "wax_tablets": 2,
+            "writing_ink": 2
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 5
+        }
+      },
+      {
+        "id": "debate_achievement_14",
+        "name": "The Scriptorium’s Best",
+        "metric": "gear_upgrade",
+        "target": 10,
+        "label": "Gear upgrade",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 80,
+          "training": 66,
+          "materials": {
+            "writing_ink": 3,
+            "bronze_fittings": 3
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 5
+        }
+      },
+      {
+        "id": "debate_achievement_15",
+        "name": "A Scholarly Collection",
+        "metric": "set_pieces",
+        "target": 3,
+        "label": "Set pieces",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 85,
+          "training": 70,
+          "materials": {
+            "bronze_fittings": 1,
+            "clay_tokens": 1
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 5
+        }
+      }
+    ],
+    "login_rewards": [
+      {
+        "promotion": 0,
+        "training": 8,
+        "materials": {
+          "papyrus_sheets": 1,
+          "wax_tablets": 1
+        },
+        "tokens": {
+          "standard": 1
+        },
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 2,
+        "training": 10,
+        "materials": {
+          "wax_tablets": 2,
+          "writing_ink": 2
+        },
+        "tokens": {},
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 4,
+        "training": 12,
+        "materials": {
+          "writing_ink": 3,
+          "bronze_fittings": 3
+        },
+        "tokens": {
+          "standard": 1
+        },
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 6,
+        "training": 14,
+        "materials": {
+          "bronze_fittings": 1,
+          "clay_tokens": 1
+        },
+        "tokens": {},
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 8,
+        "training": 16,
+        "materials": {
+          "clay_tokens": 2,
+          "olive_branches": 2
+        },
+        "tokens": {
+          "standard": 1
+        },
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 10,
+        "training": 18,
+        "materials": {
+          "olive_branches": 3,
+          "parchment_fragments": 3
+        },
+        "tokens": {},
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 12,
+        "training": 20,
+        "materials": {
+          "parchment_fragments": 1,
+          "geometry_notes": 1
+        },
+        "tokens": {
+          "elite": 1
+        },
+        "gear_specs": [],
+        "farm_marks": 2
+      }
+    ],
+    "rotation_salt": "the-grand-debate-pursuit-of-wisdom"
+  },
+  "enabled_modes": [
+    "arena",
+    "roster",
+    "sandbox",
+    "training",
+    "campaign",
+    "survival",
+    "scenario",
+    "boss",
+    "raid",
+    "tower",
+    "bounty",
+    "daily_boss",
+    "weekly_challenge"
+  ],
+  "scene_conditions": {},
+  "relationships": {
+    "labels": {
+      "Acquaintances": "Intellectual Companions",
+      "Friends": "Lifelong Friends",
+      "Rivals": "Respectful Opponents",
+      "Teammates": "Academic Colleagues"
+    },
+    "contexts": [
+      {
+        "id": "mentor_student",
+        "name": "Mentor and Student"
+      },
+      {
+        "id": "philosophical_rivals",
+        "name": "Philosophical Rivals"
+      },
+      {
+        "id": "lifelong_friends",
+        "name": "Lifelong Friends"
+      },
+      {
+        "id": "academic_colleagues",
+        "name": "Academic Colleagues"
+      },
+      {
+        "id": "fellow_travelers",
+        "name": "Fellow Travelers"
+      },
+      {
+        "id": "intellectual_companions",
+        "name": "Intellectual Companions"
+      },
+      {
+        "id": "former_teacher",
+        "name": "Former Teacher"
+      },
+      {
+        "id": "disciples_different_schools",
+        "name": "Disciples of Different Schools"
+      },
+      {
+        "id": "co_authors",
+        "name": "Co-Authors"
+      },
+      {
+        "id": "respectful_opponents",
+        "name": "Respectful Opponents"
+      },
+      {
+        "id": "travel",
+        "name": "Scholarly Journey Colleagues"
+      },
+      {
+        "id": "mentor",
+        "name": "Intellectual Mentoring"
+      },
+      {
+        "id": "friends",
+        "name": "Friends of the Academy"
+      },
+      {
+        "id": "rivals",
+        "name": "Academic Rivals"
+      },
+      {
+        "id": "shared_lore",
+        "name": "Shared Scholarly Notes"
+      },
+      {
+        "id": "expedition",
+        "name": "Travel Companions"
+      },
+      {
+        "id": "homeland",
+        "name": "Study Companions"
+      },
+      {
+        "id": "old_treaty",
+        "name": "Joint Study Agreement"
+      }
+    ],
+    "bonuses": {
+      "Friends": {
+        "defense": 0.025,
+        "status_resistance": 0.03
+      },
+      "Rivals": {
+        "accuracy": 0.02
+      },
+      "Teammates": {
+        "initiative": 0.02
+      }
+    },
+    "training_routes": [
+      "grove_visit",
+      "garden_correspondence"
+    ]
+  },
+  "time_states": {
+    "enabled": true,
+    "states": [
+      {
+        "id": "morning_discussion",
+        "name": "Morning Discussion",
+        "mods": {
+          "accuracy": 0.015
+        },
+        "resource_regen": {
+          "focus": 1
+        }
+      },
+      {
+        "id": "quiet_reading",
+        "name": "Quiet Reading",
+        "mods": {
+          "status_accuracy": 0.025
+        },
+        "resource_regen": {
+          "insight": 1
+        }
+      },
+      {
+        "id": "public_exchange",
+        "name": "Public Exchange",
+        "mods": {
+          "initiative": 0.02
+        }
+      },
+      {
+        "id": "reflective_pause",
+        "name": "Reflective Pause",
+        "mods": {
+          "status_resistance": 0.025
+        },
+        "resource_regen": {
+          "coherence": 1
+        }
+      },
+      {
+        "id": "structured_review",
+        "name": "Structured Review",
+        "mods": {
+          "status_accuracy": 0.025
+        },
+        "resource_regen": {
+          "evidence": 1
+        }
+      },
+      {
+        "id": "evening_symposium",
+        "name": "Evening Symposium",
+        "mods": {
+          "status_resistance": 0.03
+        },
+        "resource_regen": {
+          "insight": 1
+        }
+      }
+    ],
+    "scene_states": {
+      "athenian_agora": [
+        "morning_discussion",
+        "quiet_reading"
+      ],
+      "olive_grove": [
+        "morning_discussion",
+        "quiet_reading"
+      ],
+      "marble_academy": [
+        "morning_discussion",
+        "quiet_reading"
+      ],
+      "garden_of_tranquility": [
+        "morning_discussion",
+        "quiet_reading"
+      ],
+      "stoa": [
+        "morning_discussion",
+        "quiet_reading"
+      ],
+      "harbor_forum": [
+        "structured_review",
+        "public_exchange"
+      ],
+      "hall_of_geometry": [
+        "structured_review",
+        "public_exchange"
+      ],
+      "hill_of_observation": [
+        "structured_review",
+        "public_exchange"
+      ],
+      "silent_library": [
+        "morning_discussion",
+        "quiet_reading"
+      ],
+      "amphitheatre": [
+        "structured_review",
+        "public_exchange"
+      ],
+      "school_of_questions": [
+        "morning_discussion",
+        "quiet_reading"
+      ],
+      "courtyard_of_ideas": [
+        "structured_review",
+        "public_exchange"
+      ],
+      "temple_steps": [
+        "structured_review",
+        "public_exchange"
+      ],
+      "symposium_hall": [
+        "reflective_pause",
+        "evening_symposium"
+      ],
+      "coastal_observatory": [
+        "structured_review",
+        "public_exchange"
+      ],
+      "great_philosophical_forum": [
+        "reflective_pause",
+        "evening_symposium"
+      ],
+      "paradox_of_certainty": [
+        "reflective_pause",
+        "evening_symposium"
+      ],
+      "unanswerable_question": [
+        "reflective_pause",
+        "evening_symposium"
+      ],
+      "assembly_of_contradictions": [
+        "reflective_pause",
+        "evening_symposium"
+      ],
+      "infinite_regress": [
+        "reflective_pause",
+        "evening_symposium"
+      ],
+      "labyrinth_of_premises": [
+        "reflective_pause",
+        "evening_symposium"
+      ],
+      "symposium_twelve_schools": [
+        "reflective_pause",
+        "evening_symposium"
+      ],
+      "great_examination": [
+        "reflective_pause",
+        "evening_symposium"
+      ],
+      "limits_of_knowledge": [
+        "reflective_pause",
+        "evening_symposium"
+      ]
+    }
+  },
+  "duels": {
+    "enabled": true,
+    "bounty_slots": [],
+    "weekly_slots": []
+  },
+  "nemesis": {
+    "enabled": true,
+    "max_rivals": 8,
+    "max_stage": 5,
+    "background": "school_of_questions",
+    "rank": 1,
+    "level": 1,
+    "stage_levels": 3,
+    "ally_count": 1,
+    "alias_prefixes": [
+      "Patient",
+      "Gentle",
+      "Careful",
+      "Curious",
+      "Steady",
+      "Thoughtful",
+      "Reflective",
+      "Independent",
+      "Practical",
+      "Contemplative"
+    ],
+    "alias_suffixes": [
+      "Observer",
+      "Questioner",
+      "Teacher",
+      "Scholar",
+      "Speaker",
+      "Mentor",
+      "Companion",
+      "Traveller",
+      "Examiner",
+      "Debater"
+    ],
+    "reward": {
+      "promotion": 15,
+      "training": 20,
+      "xp": 70,
+      "materials": {
+        "papyrus_sheets": 3,
+        "wax_tablets": 3
+      },
+      "tokens": {}
+    },
+    "portrait_hint": "Original fictional adult Greek-inspired scholar, nonviolent respectful debate, individual face and appearance unchanged. Traditional Renaissance-inspired classical oil painting; no actual historical figure or famous canvas.",
+    "story_hint": "A familiar intellectual rival returns for another peaceful discussion. The participants can revise or concede a position without personal harm; the game does not determine philosophical truth."
+  },
+  "crises": {
+    "enabled": true,
+    "max_active": 3,
+    "max_stages": 4,
+    "templates": [
+      {
+        "id": "discussion_athenian_agora",
+        "name": "Athenian Agora: A New Question",
+        "description": "A sunlit fictional public square bordered by colonnades and market stalls. Citizens gather for a scheduled discussion rather than a contest of force.",
+        "stages": [
+          {
+            "id": "athenian_agora_invitation",
+            "name": "Initial Discussion",
+            "description": "Hear an incompatible fictional account of an abstract example.",
+            "scenes": [
+              "athenian_agora"
+            ],
+            "rank": 1,
+            "level": 2,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "athenian_agora_reflection",
+            "name": "Joint Reflection",
+            "description": "Complete an abstract discussion while preserving participants’ dignity and independent opinions.",
+            "scenes": [
+              "athenian_agora",
+              "olive_grove"
+            ],
+            "rank": 1,
+            "level": 5,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 15,
+          "training": 20,
+          "xp": 120,
+          "materials": {
+            "papyrus_sheets": 3,
+            "wax_tablets": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "discussion_olive_grove",
+        "name": "The Olive Grove: A New Question",
+        "description": "A quiet grove of silver-green leaves and stone seats, an inviting place to test a definition among friends.",
+        "stages": [
+          {
+            "id": "olive_grove_invitation",
+            "name": "Initial Discussion",
+            "description": "Hear an incompatible fictional account of an abstract example.",
+            "scenes": [
+              "olive_grove"
+            ],
+            "rank": 1,
+            "level": 5,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "olive_grove_reflection",
+            "name": "Joint Reflection",
+            "description": "Complete an abstract discussion while preserving participants’ dignity and independent opinions.",
+            "scenes": [
+              "olive_grove",
+              "marble_academy"
+            ],
+            "rank": 1,
+            "level": 8,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 16,
+          "training": 23,
+          "xp": 132,
+          "materials": {
+            "wax_tablets": 3,
+            "writing_ink": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "discussion_marble_academy",
+        "name": "The Marble Academy: A New Question",
+        "description": "A fictional marble courtyard where pupils compare notes, write on wax tablets and welcome visiting thinkers.",
+        "stages": [
+          {
+            "id": "marble_academy_invitation",
+            "name": "Initial Discussion",
+            "description": "Hear an incompatible fictional account of an abstract example.",
+            "scenes": [
+              "marble_academy"
+            ],
+            "rank": 1,
+            "level": 8,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "marble_academy_reflection",
+            "name": "Joint Reflection",
+            "description": "Complete an abstract discussion while preserving participants’ dignity and independent opinions.",
+            "scenes": [
+              "marble_academy",
+              "garden_of_tranquility"
+            ],
+            "rank": 1,
+            "level": 11,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 17,
+          "training": 26,
+          "xp": 144,
+          "materials": {
+            "writing_ink": 3,
+            "bronze_fittings": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "discussion_garden_of_tranquility",
+        "name": "The Garden of Tranquility: A New Question",
+        "description": "A modest enclosed garden with shade and low benches, reserved for reflective discussion.",
+        "stages": [
+          {
+            "id": "garden_of_tranquility_invitation",
+            "name": "Initial Discussion",
+            "description": "Hear an incompatible fictional account of an abstract example.",
+            "scenes": [
+              "garden_of_tranquility"
+            ],
+            "rank": 1,
+            "level": 11,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "garden_of_tranquility_reflection",
+            "name": "Joint Reflection",
+            "description": "Complete an abstract discussion while preserving participants’ dignity and independent opinions.",
+            "scenes": [
+              "garden_of_tranquility",
+              "stoa"
+            ],
+            "rank": 1,
+            "level": 14,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 18,
+          "training": 29,
+          "xp": 156,
+          "materials": {
+            "bronze_fittings": 3,
+            "clay_tokens": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "discussion_stoa",
+        "name": "The Stoa: A New Question",
+        "description": "A long sheltered colonnade where differing philosophical groups share a common public space.",
+        "stages": [
+          {
+            "id": "stoa_invitation",
+            "name": "Initial Discussion",
+            "description": "Hear an incompatible fictional account of an abstract example.",
+            "scenes": [
+              "stoa"
+            ],
+            "rank": 2,
+            "level": 14,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "stoa_reflection",
+            "name": "Joint Reflection",
+            "description": "Complete an abstract discussion while preserving participants’ dignity and independent opinions.",
+            "scenes": [
+              "stoa",
+              "harbor_forum"
+            ],
+            "rank": 2,
+            "level": 17,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 19,
+          "training": 32,
+          "xp": 168,
+          "materials": {
+            "clay_tokens": 3,
+            "olive_branches": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "discussion_harbor_forum",
+        "name": "The Harbor Forum: A New Question",
+        "description": "A stone terrace facing quiet anchored boats, where travellers exchange observations and compare experiences.",
+        "stages": [
+          {
+            "id": "harbor_forum_invitation",
+            "name": "Initial Discussion",
+            "description": "Hear an incompatible fictional account of an abstract example.",
+            "scenes": [
+              "harbor_forum"
+            ],
+            "rank": 2,
+            "level": 17,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "harbor_forum_reflection",
+            "name": "Joint Reflection",
+            "description": "Complete an abstract discussion while preserving participants’ dignity and independent opinions.",
+            "scenes": [
+              "harbor_forum",
+              "hall_of_geometry"
+            ],
+            "rank": 2,
+            "level": 20,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 20,
+          "training": 35,
+          "xp": 180,
+          "materials": {
+            "olive_branches": 3,
+            "parchment_fragments": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "discussion_hall_of_geometry",
+        "name": "The Hall of Geometry: A New Question",
+        "description": "A luminous hall with abstract geometric mosaics, drawing tablets and carefully arranged demonstration models.",
+        "stages": [
+          {
+            "id": "hall_of_geometry_invitation",
+            "name": "Initial Discussion",
+            "description": "Hear an incompatible fictional account of an abstract example.",
+            "scenes": [
+              "hall_of_geometry"
+            ],
+            "rank": 2,
+            "level": 20,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "hall_of_geometry_reflection",
+            "name": "Joint Reflection",
+            "description": "Complete an abstract discussion while preserving participants’ dignity and independent opinions.",
+            "scenes": [
+              "hall_of_geometry",
+              "hill_of_observation"
+            ],
+            "rank": 2,
+            "level": 23,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 21,
+          "training": 38,
+          "xp": 192,
+          "materials": {
+            "parchment_fragments": 3,
+            "geometry_notes": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "discussion_hill_of_observation",
+        "name": "The Hill of Observation: A New Question",
+        "description": "An elevated terrace looking across olive slopes and open water, with a clear view of the changing sky.",
+        "stages": [
+          {
+            "id": "hill_of_observation_invitation",
+            "name": "Initial Discussion",
+            "description": "Hear an incompatible fictional account of an abstract example.",
+            "scenes": [
+              "hill_of_observation"
+            ],
+            "rank": 2,
+            "level": 23,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "hill_of_observation_reflection",
+            "name": "Joint Reflection",
+            "description": "Complete an abstract discussion while preserving participants’ dignity and independent opinions.",
+            "scenes": [
+              "hill_of_observation",
+              "silent_library"
+            ],
+            "rank": 2,
+            "level": 26,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 22,
+          "training": 41,
+          "xp": 204,
+          "materials": {
+            "geometry_notes": 3,
+            "observation_records": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "discussion_silent_library",
+        "name": "The Silent Library: A New Question",
+        "description": "A calm fictional library of scroll cabinets and oil lamps with separate tables for quiet reading and small conversation.",
+        "stages": [
+          {
+            "id": "silent_library_invitation",
+            "name": "Initial Discussion",
+            "description": "Hear an incompatible fictional account of an abstract example.",
+            "scenes": [
+              "silent_library"
+            ],
+            "rank": 3,
+            "level": 26,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "silent_library_reflection",
+            "name": "Joint Reflection",
+            "description": "Complete an abstract discussion while preserving participants’ dignity and independent opinions.",
+            "scenes": [
+              "silent_library",
+              "amphitheatre"
+            ],
+            "rank": 3,
+            "level": 29,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 23,
+          "training": 44,
+          "xp": 216,
+          "materials": {
+            "observation_records": 3,
+            "scholarly_letters": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "discussion_amphitheatre",
+        "name": "The Amphitheatre: A New Question",
+        "description": "A peaceful semicircular theatre where the audience can register different responses to the same argument.",
+        "stages": [
+          {
+            "id": "amphitheatre_invitation",
+            "name": "Initial Discussion",
+            "description": "Hear an incompatible fictional account of an abstract example.",
+            "scenes": [
+              "amphitheatre"
+            ],
+            "rank": 3,
+            "level": 29,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "amphitheatre_reflection",
+            "name": "Joint Reflection",
+            "description": "Complete an abstract discussion while preserving participants’ dignity and independent opinions.",
+            "scenes": [
+              "amphitheatre",
+              "school_of_questions"
+            ],
+            "rank": 3,
+            "level": 32,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 24,
+          "training": 47,
+          "xp": 228,
+          "materials": {
+            "scholarly_letters": 3,
+            "laurel_leaves": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "discussion_school_of_questions",
+        "name": "The School of Questions: A New Question",
+        "description": "A sunlit school courtyard whose entrance bears a fictional invitation to offer another question before an answer.",
+        "stages": [
+          {
+            "id": "school_of_questions_invitation",
+            "name": "Initial Discussion",
+            "description": "Hear an incompatible fictional account of an abstract example.",
+            "scenes": [
+              "school_of_questions"
+            ],
+            "rank": 3,
+            "level": 32,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "school_of_questions_reflection",
+            "name": "Joint Reflection",
+            "description": "Complete an abstract discussion while preserving participants’ dignity and independent opinions.",
+            "scenes": [
+              "school_of_questions",
+              "courtyard_of_ideas"
+            ],
+            "rank": 3,
+            "level": 35,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 25,
+          "training": 50,
+          "xp": 240,
+          "materials": {
+            "laurel_leaves": 3,
+            "academy_seals": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "discussion_courtyard_of_ideas",
+        "name": "The Courtyard of Ideas: A New Question",
+        "description": "An open courtyard with marble benches, an olive tree and simple geometric designs made for comparing perspectives.",
+        "stages": [
+          {
+            "id": "courtyard_of_ideas_invitation",
+            "name": "Initial Discussion",
+            "description": "Hear an incompatible fictional account of an abstract example.",
+            "scenes": [
+              "courtyard_of_ideas"
+            ],
+            "rank": 3,
+            "level": 35,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "courtyard_of_ideas_reflection",
+            "name": "Joint Reflection",
+            "description": "Complete an abstract discussion while preserving participants’ dignity and independent opinions.",
+            "scenes": [
+              "courtyard_of_ideas",
+              "temple_steps"
+            ],
+            "rank": 3,
+            "level": 38,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 26,
+          "training": 53,
+          "xp": 252,
+          "materials": {
+            "academy_seals": 3,
+            "papyrus_sheets": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "discussion_temple_steps",
+        "name": "The Temple Steps: A New Question",
+        "description": "Broad steps of an invented classical-style public meeting building. Reverence for ideas does not require agreement.",
+        "stages": [
+          {
+            "id": "temple_steps_invitation",
+            "name": "Initial Discussion",
+            "description": "Hear an incompatible fictional account of an abstract example.",
+            "scenes": [
+              "temple_steps"
+            ],
+            "rank": 4,
+            "level": 38,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "temple_steps_reflection",
+            "name": "Joint Reflection",
+            "description": "Complete an abstract discussion while preserving participants’ dignity and independent opinions.",
+            "scenes": [
+              "temple_steps",
+              "symposium_hall"
+            ],
+            "rank": 4,
+            "level": 41,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 27,
+          "training": 56,
+          "xp": 264,
+          "materials": {
+            "papyrus_sheets": 3,
+            "wax_tablets": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "discussion_symposium_hall",
+        "name": "The Symposium Hall: A New Question",
+        "description": "An elegant, welcoming meeting hall where different schools share an evening of formal and cooperative inquiry.",
+        "stages": [
+          {
+            "id": "symposium_hall_invitation",
+            "name": "Initial Discussion",
+            "description": "Hear an incompatible fictional account of an abstract example.",
+            "scenes": [
+              "symposium_hall"
+            ],
+            "rank": 4,
+            "level": 41,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "symposium_hall_reflection",
+            "name": "Joint Reflection",
+            "description": "Complete an abstract discussion while preserving participants’ dignity and independent opinions.",
+            "scenes": [
+              "symposium_hall",
+              "coastal_observatory"
+            ],
+            "rank": 4,
+            "level": 44,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 28,
+          "training": 59,
+          "xp": 276,
+          "materials": {
+            "wax_tablets": 3,
+            "writing_ink": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "discussion_coastal_observatory",
+        "name": "The Coastal Observatory: A New Question",
+        "description": "An invented terrace above the sea for comparing observation notes, shadows and simple astronomical models.",
+        "stages": [
+          {
+            "id": "coastal_observatory_invitation",
+            "name": "Initial Discussion",
+            "description": "Hear an incompatible fictional account of an abstract example.",
+            "scenes": [
+              "coastal_observatory"
+            ],
+            "rank": 4,
+            "level": 44,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "coastal_observatory_reflection",
+            "name": "Joint Reflection",
+            "description": "Complete an abstract discussion while preserving participants’ dignity and independent opinions.",
+            "scenes": [
+              "coastal_observatory",
+              "great_philosophical_forum"
+            ],
+            "rank": 4,
+            "level": 47,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 29,
+          "training": 62,
+          "xp": 288,
+          "materials": {
+            "writing_ink": 3,
+            "bronze_fittings": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "discussion_great_philosophical_forum",
+        "name": "The Great Philosophical Forum: A New Question",
+        "description": "A magnificent open classical-style civic forum with seats for many schools and a shared board for recording points of agreement.",
+        "stages": [
+          {
+            "id": "great_philosophical_forum_invitation",
+            "name": "Initial Discussion",
+            "description": "Hear an incompatible fictional account of an abstract example.",
+            "scenes": [
+              "great_philosophical_forum"
+            ],
+            "rank": 4,
+            "level": 47,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "great_philosophical_forum_reflection",
+            "name": "Joint Reflection",
+            "description": "Complete an abstract discussion while preserving participants’ dignity and independent opinions.",
+            "scenes": [
+              "great_philosophical_forum",
+              "athenian_agora"
+            ],
+            "rank": 4,
+            "level": 50,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 30,
+          "training": 65,
+          "xp": 300,
+          "materials": {
+            "bronze_fittings": 3,
+            "clay_tokens": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      }
+    ]
+  }
+}

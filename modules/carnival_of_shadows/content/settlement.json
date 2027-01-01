@@ -1,0 +1,541 @@
+{
+  "enabled": true,
+  "name": "Carnival Grounds",
+  "description": "Develop optional circus departments, assign free performers and collect limited offline materials.",
+  "offline_cap_hours": 24,
+  "buildings": [
+    {
+      "id": "grand_circus_tent",
+      "name": "Grand Circus Tent",
+      "description": "A striped grand tent welcomes the audience and supports the troupe’s rehearsals.",
+      "art_prompt": "Wide interior of an original fictional European carnival facility around 1900, Grand Circus Tent. A striped grand tent welcomes the audience and supports the troupe’s rehearsals. Elegant painterly theatrical composition, period scenic materials, no readable writing, no technical schematic.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "ringmaster",
+        "clown",
+        "storyteller"
+      ],
+      "attribute": "charisma",
+      "production": {
+        "velvet": 1.0
+      },
+      "cost": {
+        "materials": {
+          "thread": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "expedition_duration": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "acrobatics_arena",
+      "name": "Acrobatics Arena",
+      "description": "A dedicated ring provides an abstract practice space for agility performers.",
+      "art_prompt": "Wide interior of an original fictional European carnival facility around 1900, Acrobatics Arena. A dedicated ring provides an abstract practice space for agility performers. Elegant painterly theatrical composition, period scenic materials, no readable writing, no technical schematic.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "acrobat",
+        "trapeze_artist",
+        "tightrope_walker",
+        "contortionist",
+        "strongman",
+        "escape_artist",
+        "juggler",
+        "stunt_performer"
+      ],
+      "attribute": "agility",
+      "production": {
+        "thread": 0.7
+      },
+      "cost": {
+        "materials": {
+          "thread": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "training_cost": 0.009
+      },
+      "requirements": {
+        "grand_circus_tent": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "hall_of_mirrors",
+      "name": "Hall of Mirrors",
+      "description": "Ornate glass reflections support the study of imaginary duplicates.",
+      "art_prompt": "Wide interior of an original fictional European carnival facility around 1900, Hall of Mirrors. Ornate glass reflections support the study of imaginary duplicates. Elegant painterly theatrical composition, period scenic materials, no readable writing, no technical schematic.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "mirror_illusionist",
+        "illusionist",
+        "mask_weaver"
+      ],
+      "attribute": "perception",
+      "production": {
+        "glass": 0.7
+      },
+      "cost": {
+        "materials": {
+          "thread": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "production_bonus": 0.009
+      },
+      "requirements": {
+        "illusionist_stage": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "illusionist_stage",
+      "name": "Illusionist Stage",
+      "description": "A theatrical stage offers velvet curtains and fictional optical illusions.",
+      "art_prompt": "Wide interior of an original fictional European carnival facility around 1900, Illusionist Stage. A theatrical stage offers velvet curtains and fictional optical illusions. Elegant painterly theatrical composition, period scenic materials, no readable writing, no technical schematic.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "illusionist",
+        "mirror_illusionist",
+        "shadow_performer",
+        "hypnotist",
+        "mentalist"
+      ],
+      "attribute": "intelligence",
+      "production": {
+        "arcane_fragments": 0.7
+      },
+      "cost": {
+        "materials": {
+          "thread": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "production_bonus": 0.009
+      },
+      "requirements": {
+        "grand_circus_tent": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "marionette_theatre",
+      "name": "Marionette Theatre",
+      "description": "Painted wooden flats and small velvet curtains welcome living marionettes.",
+      "art_prompt": "Wide interior of an original fictional European carnival facility around 1900, Marionette Theatre. Painted wooden flats and small velvet curtains welcome living marionettes. Elegant painterly theatrical composition, period scenic materials, no readable writing, no technical schematic.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "puppeteer",
+        "marionette_performer",
+        "prop_master"
+      ],
+      "attribute": "dexterity",
+      "production": {
+        "wood": 0.7
+      },
+      "cost": {
+        "materials": {
+          "thread": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "production_bonus": 0.009
+      },
+      "requirements": {
+        "prop_workshop": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "clockwork_workshop",
+      "name": "Clockwork Workshop",
+      "description": "Decorative brass parts and miniature gears support abstract maintenance.",
+      "art_prompt": "Wide interior of an original fictional European carnival facility around 1900, Clockwork Workshop. Decorative brass parts and miniature gears support abstract maintenance. Elegant painterly theatrical composition, period scenic materials, no readable writing, no technical schematic.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "clockwork_artisan",
+        "stage_technician",
+        "prop_master"
+      ],
+      "attribute": "dexterity",
+      "production": {
+        "clockwork_components": 1.0
+      },
+      "cost": {
+        "materials": {
+          "thread": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "craft_duration": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "costume_department",
+      "name": "Costume Department",
+      "description": "Costume racks and samples help distinct performer silhouettes stay visible.",
+      "art_prompt": "Wide interior of an original fictional European carnival facility around 1900, Costume Department. Costume racks and samples help distinct performer silhouettes stay visible. Elegant painterly theatrical composition, period scenic materials, no readable writing, no technical schematic.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "costume_designer",
+        "mask_weaver",
+        "stage_actor"
+      ],
+      "attribute": "dexterity",
+      "production": {
+        "silk": 1.0
+      },
+      "cost": {
+        "materials": {
+          "thread": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "craft_duration": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "mask_atelier",
+      "name": "Mask Atelier",
+      "description": "Artistic theatre masks and decorative face panels line the atelier.",
+      "art_prompt": "Wide interior of an original fictional European carnival facility around 1900, Mask Atelier. Artistic theatre masks and decorative face panels line the atelier. Elegant painterly theatrical composition, period scenic materials, no readable writing, no technical schematic.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "mask_weaver",
+        "costume_designer",
+        "illusionist"
+      ],
+      "attribute": "dexterity",
+      "production": {
+        "porcelain": 0.7
+      },
+      "cost": {
+        "materials": {
+          "thread": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "craft_duration": 0.009
+      },
+      "requirements": {
+        "costume_department": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "prop_workshop",
+      "name": "Prop Workshop",
+      "description": "An abstract work area prepares harmless theatrical props for the troupe.",
+      "art_prompt": "Wide interior of an original fictional European carnival facility around 1900, Prop Workshop. An abstract work area prepares harmless theatrical props for the troupe. Elegant painterly theatrical composition, period scenic materials, no readable writing, no technical schematic.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "prop_master",
+        "stage_technician",
+        "puppeteer"
+      ],
+      "attribute": "dexterity",
+      "production": {
+        "wood": 1.0
+      },
+      "cost": {
+        "materials": {
+          "thread": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "craft_duration": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "fortune_teller_caravan",
+      "name": "Fortune Teller’s Caravan",
+      "description": "A cosy fictional caravan supports contemplative and imaginative performers.",
+      "art_prompt": "Wide interior of an original fictional European carnival facility around 1900, Fortune Teller’s Caravan. A cosy fictional caravan supports contemplative and imaginative performers. Elegant painterly theatrical composition, period scenic materials, no readable writing, no technical schematic.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "fortune_teller",
+        "mentalist",
+        "spirit_medium"
+      ],
+      "attribute": "willpower",
+      "production": {
+        "wax": 0.7
+      },
+      "cost": {
+        "materials": {
+          "thread": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "production_bonus": 0.009
+      },
+      "requirements": {
+        "performer_caravans": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "shadow_theatre",
+      "name": "Shadow Theatre",
+      "description": "An abstract silhouette stage preserves the visual identities of shadows.",
+      "art_prompt": "Wide interior of an original fictional European carnival facility around 1900, Shadow Theatre. An abstract silhouette stage preserves the visual identities of shadows. Elegant painterly theatrical composition, period scenic materials, no readable writing, no technical schematic.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "shadow_performer",
+        "stage_actor",
+        "spirit_medium"
+      ],
+      "attribute": "willpower",
+      "production": {
+        "arcane_fragments": 0.7
+      },
+      "cost": {
+        "materials": {
+          "thread": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "expedition_duration": 0.009
+      },
+      "requirements": {
+        "illusionist_stage": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "rehearsal_grounds",
+      "name": "Rehearsal Grounds",
+      "description": "Available performers rehearse original acts away from the arena.",
+      "art_prompt": "Wide interior of an original fictional European carnival facility around 1900, Rehearsal Grounds. Available performers rehearse original acts away from the arena. Elegant painterly theatrical composition, period scenic materials, no readable writing, no technical schematic.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "ringmaster",
+        "clown",
+        "harlequin",
+        "jester",
+        "comedian",
+        "mime",
+        "storyteller",
+        "stage_actor"
+      ],
+      "attribute": "discipline",
+      "production": {
+        "costume_materials": 1.0
+      },
+      "cost": {
+        "materials": {
+          "thread": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "training_cost": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "performer_caravans",
+      "name": "Performer Caravans",
+      "description": "Colourful travelling wagons support bounded abstract supplies and tours.",
+      "art_prompt": "Wide interior of an original fictional European carnival facility around 1900, Performer Caravans. Colourful travelling wagons support bounded abstract supplies and tours. Elegant painterly theatrical composition, period scenic materials, no readable writing, no technical schematic.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "ringmaster",
+        "storyteller",
+        "stunt_performer"
+      ],
+      "attribute": "endurance",
+      "production": {
+        "velvet": 1.0
+      },
+      "cost": {
+        "materials": {
+          "thread": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "expedition_duration": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "curiosity_cabinet",
+      "name": "Curiosity Cabinet",
+      "description": "Shelves of original imaginary keepsakes and archive records support the cabinet.",
+      "art_prompt": "Wide interior of an original fictional European carnival facility around 1900, Curiosity Cabinet. Shelves of original imaginary keepsakes and archive records support the cabinet. Elegant painterly theatrical composition, period scenic materials, no readable writing, no technical schematic.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "spirit_medium",
+        "fortune_teller",
+        "prop_master"
+      ],
+      "attribute": "intelligence",
+      "production": {
+        "glass": 0.7
+      },
+      "cost": {
+        "materials": {
+          "thread": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "production_bonus": 0.009
+      },
+      "requirements": {
+        "prop_workshop": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "administration_office",
+      "name": "Administration Office",
+      "description": "Coordinate independent performers, city invitations and studio bookings.",
+      "art_prompt": "Wide interior of an original fictional European carnival facility around 1900, Administration Office. Coordinate independent performers, city invitations and studio bookings. Elegant painterly theatrical composition, period scenic materials, no readable writing, no technical schematic.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "ringmaster",
+        "stage_technician",
+        "storyteller"
+      ],
+      "attribute": "discipline",
+      "production": {
+        "costume_materials": 1.0
+      },
+      "cost": {
+        "materials": {
+          "thread": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "expedition_duration": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "medical_wagon",
+      "name": "Medical Wagon",
+      "description": "A calm period wagon supports abstract readiness and recovery of the troupe.",
+      "art_prompt": "Wide interior of an original fictional European carnival facility around 1900, Medical Wagon. A calm period wagon supports abstract readiness and recovery of the troupe. Elegant painterly theatrical composition, period scenic materials, no readable writing, no technical schematic.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "acrobat",
+        "contortionist",
+        "strongman",
+        "stage_technician"
+      ],
+      "attribute": "intelligence",
+      "production": {
+        "thread": 1.0
+      },
+      "cost": {
+        "materials": {
+          "thread": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "training_cost": 0.009
+      },
+      "requirements": {}
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Optional Worldbound Settlement",
+  "description": "The registry also validates referenced materials/classes/attributes, upgrade reachability, and production bounds.",
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "enabled": {
+          "const": false
+        }
+      },
+      "required": [
+        "enabled"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "enabled": {
+          "const": true
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000
+        },
+        "offline_cap_hours": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 72
+        },
+        "buildings": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 40,
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_]{1,63}$"
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2000
+              },
+              "description": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2000
+              },
+              "art_prompt": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2000
+              },
+              "initial_level": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 10
+              },
+              "max_level": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 10
+              },
+              "assignment_capacity": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 3
+              },
+              "preferred_classes": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z][a-z0-9_]{1,63}$"
+                }
+              },
+              "attribute": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_]{1,63}$"
+              },
+              "production": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "number",
+                  "minimum": 0.01,
+                  "maximum": 100
+                }
+              },
+              "cost": {
+                "type": "object",
+                "properties": {
+                  "materials": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 10000
+                    }
+                  },
+                  "training": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 10000
+                  },
+                  "promotion": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 10000
+                  }
+                },
+                "required": [],
+                "additionalProperties": false
+              },
+              "requirements": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "object",
+                  "properties": {
+                    "base": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 10
+                    },
+                    "every": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 10
+                    }
+                  },
+                  "required": [
+                    "base",
+                    "every"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "effects": {
+                "type": "object",
+                "properties": {
+                  "production_bonus": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 0.35
+                  },
+                  "craft_duration": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 0.25
+                  },
+                  "expedition_duration": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 0.25
+                  },
+                  "training_cost": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 0.2
+                  }
+                },
+                "required": [],
+                "additionalProperties": false
+              },
+              "name_de": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2000
+              },
+              "description_de": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2000
+              }
+            },
+            "required": [
+              "id",
+              "name",
+              "description",
+              "art_prompt",
+              "initial_level",
+              "max_level",
+              "assignment_capacity",
+              "preferred_classes",
+              "attribute",
+              "production",
+              "cost",
+              "requirements",
+              "effects"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "enabled",
+        "name",
+        "description",
+        "buildings"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

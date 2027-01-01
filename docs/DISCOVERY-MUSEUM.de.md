@@ -1,0 +1,20 @@
+# Discovery Museum (optionale Modulmechanik)
+`discovery_museum.json` aktiviert ein privates fiktives Forschungsarchiv. Ohne aktiviertem Manifest-Eintrag hat die Engine keine Museumseffekte.
+
+- 10 Abteilungen mit je fünf Stufen und zehn Ausstellungsplätzen je Stufe; Ausstellungsqualität und Sammlungsfortschritt unabhängig vom Besitz eines Originals.
+- 15 Kategorien, 30 Titelmotive, 20 Adjektive, mehrere Materialien, sechs Zustände, neun mögliche Eigenschaften. Kombinationen sind deterministisch aus dem Seed, Seltenheit und Zustand unabhängig. Unbekannte Eigenschaft erst bei 100 % Forschung sichtbar; Name und geschätztes Alter ab 25 %, erfundene Symbolaufgabe ab 50 %. Keine historischen Übersetzungsbehauptungen.
+- Digitaler Datensatz, Replik und dokumentierte Leihgabe zählen gleich. Physische Feldarchive nur für fiktive Memorabilia/Naturproben; keine reale Kulturentnahme erforderlich. Keine Objekte gehen durch Analyse oder KI-Fehler verloren.
+- Forschung/Restaurierung kosten konfigurierbare Materialien; echte eigene aktive Fachkräfte verbessern den Fortschritt. Falsche Zeichenfolge kostet nichts. Ausstellen/Archivieren und Zuordnen lösen keine wiederholbaren Belohnungen aus. Drei vollständig erforschte Ausstellungsstücke schalten einen einmaligen Abteilungsmeilenstein mit drei TP frei. Maximal eine freiwillige, jederzeit lösbare Artefaktzuordnung pro Charakter, ausschließlich vollständig erforscht; höchstens ±4 % pro freigegebenem Kampfwert, keine permanenten Nachteile.
+- Individuelles Bild/Lore nur auf Wunsch nach Entdeckung. Verwendet dieselbe lokale ComfyUI-Warteschlange und konfigurierten Stil/Workflow wie Ausrüstung; eigener Prompt, Einzelobjekt, JPEG-Option. Bereits vorhandene Präsentation bleibt bis zur erfolgreichen Ersetzung erhalten. LLM liefert nur Beschreibung, keine Spielwerte.
+- Journal speichert tatsächlich ausgelöste Ereignisse, Datum, Region und Teilnehmer; Filter im UI. Alle Erkenntnisse sind fiktiv. Das opt-in Museum ist rein lokale Ingame-Simulation.
+
+## Modder API
+`discovery_museum.validate(data)` prüft Kategorien, Abteilungen, Eigenschaften, Materialpreise, Listenlimits und Bonusschranken. Autoritative Abschlusslogik ruft innerhalb derselben Datenbanktransaktion und Sperre
+`discover_artifact(db,a,journey_id,region_id,member_ids,seed,quality,provenance='digital_record')`
+auf; stabile Journey-ID sorgt für idempotente Entdeckung. `record_event(db,a,origin=...,kind=...,region=...,participants=...,label=...)` schreibt deduplizierte Journalbelege. Beide Funktionen committen nicht.
+
+HTTP: `GET /api/museum`, `GET /api/museum/artifact/{id}`, `GET /api/museum/character/{id}`, `POST /api/museum/artifact/{id}/action` (Revision, Aktion, optional Fachkraft und Symbolfolge), `POST /api/museum/artifact/{id}/generate`, `POST /api/museum/departments/{id}/upgrade`, `POST /api/museum/departments/{id}/milestone`. Authentifizierung und Eigentümerprüfung auch bei Medienzugriff. Generierungsjobs erhalten ausschließlich festgelegte Objektmerkmale, keine privaten historischen Notizen.
+
+Portabler Komplettprofil-Export unterstützt die Entry-Typen `discovery_artifact`, `discovery_event`, `museum_profile`; Import validiert kanonische Fakten, Referenzen, Quellenbelege, Zuordnungen und Kapazitäten. Nur in frisches Profil wiederherstellen, damit Meilenstein und Ressourcen nicht doppelt ausgezahlt werden. Generierungseinstellungen/Prompt-IDs sind nicht portabel; Bild und abgeschlossene Beschreibung schon.
+
+Kapazitätsgrenzen: maximal 1.000 individuelle Artefakte pro Profil, 2.000 Journalbelege und 30 gleichzeitig wartende/aktive Artefakt-Generierungsjobs. Nach Erreichen der Archivgrenze kann eine Expedition weiterhin normal enden; ihr Ergebnis bleibt im Expeditionsverlauf erhalten. Wartende (nicht laufende) Artefaktjobs können abgebrochen werden. Ein Vergleich zeigt Seltenheit, Zustand, Forschungswert und Material zweier identifizierter Objekte ohne weitere Belohnungen. Eine Artefaktgeneration ändert nie Namen, Zustand, Herkunft, bekannte Eigenschaften oder Forschung.

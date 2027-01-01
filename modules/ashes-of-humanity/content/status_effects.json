@@ -1,0 +1,779 @@
+[
+  {
+    "id": "burning",
+    "name": "Burning",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.036,
+    "hot": 0,
+    "stack": 2,
+    "damage_type": "fire",
+    "description": "Burning: 3.6% max HP fire damage per turn; up to 2 stacks",
+    "icon_prompt": "Burning, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "shocked",
+    "name": "Shock",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.15
+    },
+    "dot": 0.02,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "electrical",
+    "description": "Shock: accuracy -15%; 2.0% max HP electrical damage per turn",
+    "icon_prompt": "Shock, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "poisoned",
+    "name": "Poisoned",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.029,
+    "hot": 0,
+    "stack": 2,
+    "damage_type": "toxic",
+    "description": "Poisoned: 2.9% max HP toxic damage per turn; up to 2 stacks",
+    "icon_prompt": "Poisoned, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "bleeding",
+    "name": "Bleeding",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.025,
+    "hot": 0,
+    "stack": 2,
+    "damage_type": "slashing",
+    "description": "Bleeding: 2.5% max HP slashing damage per turn; up to 2 stacks",
+    "icon_prompt": "Bleeding, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "silenced",
+    "name": "Jammed",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "electrical",
+    "description": "Jammed: special abilities temporarily disabled; basic attack remains",
+    "icon_prompt": "Jammed, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text",
+    "silence": true
+  },
+  {
+    "id": "rooted",
+    "name": "Entangled",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.2,
+      "evasion": -0.14
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Entangled: initiative -20%; evasion -14%",
+    "icon_prompt": "Entangled, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "feared",
+    "name": "Panicked",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.15,
+      "accuracy": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Panicked: attack -15%; accuracy -10%",
+    "icon_prompt": "Panicked, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "blinded",
+    "name": "Blinded",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.23
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Blinded: accuracy -23%",
+    "icon_prompt": "Blinded, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "weakened",
+    "name": "Weakened",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.18
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "blunt",
+    "description": "Weakened: attack -18%",
+    "icon_prompt": "Weakened, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "regenerating",
+    "name": "Regenerating",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0.032,
+    "stack": 1,
+    "damage_type": "biological",
+    "description": "Regenerating: 3.2% max HP healed per turn",
+    "icon_prompt": "Regenerating, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "shielded",
+    "name": "Sheltered",
+    "kind": "positive",
+    "mods": {
+      "damage_taken": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "blunt",
+    "description": "Sheltered: damage taken -12%",
+    "icon_prompt": "Sheltered, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "inspired",
+    "name": "Inspired",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.1,
+      "accuracy": 0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Inspired: attack +10%; accuracy +8%",
+    "icon_prompt": "Inspired, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "empowered",
+    "name": "Empowered",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.18
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Empowered: attack +18%",
+    "icon_prompt": "Empowered, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "enraged",
+    "name": "Enraged",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.22,
+      "defense": -0.15
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "blunt",
+    "description": "Enraged: attack +22%; defense -15%",
+    "icon_prompt": "Enraged, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "blessed",
+    "name": "Protected",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.14,
+      "defense": 0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Protected: status resistance +14%; defense +10%",
+    "icon_prompt": "Protected, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "stunned",
+    "name": "Disoriented",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "blunt",
+    "description": "Disoriented: next action lost; stun guard prevents lockout",
+    "icon_prompt": "Disoriented, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text",
+    "stun": true
+  },
+  {
+    "id": "exposed",
+    "name": "Armor Gap",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.2
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "piercing",
+    "description": "Armor Gap: defense -20%",
+    "icon_prompt": "Armor Gap, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "slowed",
+    "name": "Slowed",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.22
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Slowed: initiative -22%",
+    "icon_prompt": "Slowed, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "temporary_immunity",
+    "name": "Temporary Protection",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "chemical",
+    "description": "Temporary Protection: negative statuses temporarily resisted",
+    "icon_prompt": "Temporary Protection, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text",
+    "immunity": true
+  },
+  {
+    "id": "counterattack",
+    "name": "Reactive Guard",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "blunt",
+    "description": "Reactive Guard: 40% chance to counter an attacker once per action",
+    "icon_prompt": "Reactive Guard, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text",
+    "counter": true
+  },
+  {
+    "id": "guarded",
+    "name": "Guarded",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.18
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "blunt",
+    "description": "Guarded: defense +18%",
+    "icon_prompt": "Guarded, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "haste",
+    "name": "Quickened",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.22
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Quickened: initiative +22%",
+    "icon_prompt": "Quickened, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "focused",
+    "name": "Focused",
+    "kind": "positive",
+    "mods": {
+      "accuracy": 0.16,
+      "crit": 0.07
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Focused: accuracy +16%; crit +7%",
+    "icon_prompt": "Focused, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "marked",
+    "name": "Target Marked",
+    "kind": "negative",
+    "mods": {
+      "damage_taken": 0.15
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "ballistic",
+    "description": "Target Marked: damage taken +15%",
+    "icon_prompt": "Target Marked, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "warded",
+    "name": "Sealed",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.18
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "chemical",
+    "description": "Sealed: status resistance +18%",
+    "icon_prompt": "Sealed, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "fortified",
+    "name": "Fortified",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.23
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "blunt",
+    "description": "Fortified: defense +23%",
+    "icon_prompt": "Fortified, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "disarmed",
+    "name": "Disarmed",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Disarmed: blocks attacks using disarm-sensitive damage types, not every action",
+    "icon_prompt": "Disarmed, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text",
+    "disarm": true
+  },
+  {
+    "id": "irradiated",
+    "name": "Irradiated",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.08
+    },
+    "dot": 0.018,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "radiation",
+    "description": "Irradiated: defense -8%; 1.8% max HP radiation damage per turn; radiation resistance -10%",
+    "icon_prompt": "Irradiated, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text",
+    "resistance_mods": {
+      "radiation": -0.1
+    }
+  },
+  {
+    "id": "infected",
+    "name": "Infected",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.09
+    },
+    "dot": 0.024,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "biological",
+    "description": "Infected: attack -9%; 2.4% max HP biological damage per turn",
+    "icon_prompt": "Infected, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "exhausted",
+    "name": "Exhausted",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.12,
+      "attack": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Exhausted: initiative -12%; attack -8%",
+    "icon_prompt": "Exhausted, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "corroded",
+    "name": "Corroded",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.17
+    },
+    "dot": 0.015,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "corrosive",
+    "description": "Corroded: defense -17%; 1.5% max HP corrosive damage per turn; corrosive resistance -10%; piercing resistance -6%",
+    "icon_prompt": "Corroded, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text",
+    "resistance_mods": {
+      "corrosive": -0.1,
+      "piercing": -0.06
+    }
+  },
+  {
+    "id": "suppressed",
+    "name": "Suppressed",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.15,
+      "accuracy": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "ballistic",
+    "description": "Suppressed: attack -15%; accuracy -8%",
+    "icon_prompt": "Suppressed, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "dehydrated",
+    "name": "Dehydrated",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.08,
+      "healing": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "fire",
+    "description": "Dehydrated: initiative -8%; healing -10%",
+    "icon_prompt": "Dehydrated, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "contaminated",
+    "name": "Contaminated",
+    "kind": "negative",
+    "mods": {
+      "status_resistance": -0.12
+    },
+    "dot": 0.01,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "chemical",
+    "description": "Contaminated: status resistance -12%; 1.0% max HP chemical damage per turn; chemical resistance -8%; toxic resistance -10%",
+    "icon_prompt": "Contaminated, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text",
+    "resistance_mods": {
+      "chemical": -0.08,
+      "toxic": -0.1
+    }
+  },
+  {
+    "id": "overheated",
+    "name": "Overheated",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.1,
+      "status_accuracy": -0.09
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "fire",
+    "description": "Overheated: attack -10%; status accuracy -9%; electrical resistance -10%",
+    "icon_prompt": "Overheated, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text",
+    "resistance_mods": {
+      "electrical": -0.1
+    }
+  },
+  {
+    "id": "repaired",
+    "name": "Repaired",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.06
+    },
+    "dot": 0,
+    "hot": 0.035,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Repaired: defense +6%; 3.5% max HP healed per turn",
+    "icon_prompt": "Repaired, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "adapted",
+    "name": "Adapted",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.09
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "biological",
+    "description": "Adapted: status resistance +9%; radiation resistance +10%; chemical resistance +10%; toxic resistance +10%",
+    "icon_prompt": "Adapted, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text",
+    "resistance_mods": {
+      "radiation": 0.1,
+      "chemical": 0.1,
+      "toxic": 0.1
+    }
+  },
+  {
+    "id": "spore_infection",
+    "name": "Spore Infection",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.1
+    },
+    "dot": 0.023,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "biological",
+    "description": "Spore Infection: accuracy -10%; 2.3% max HP biological damage per turn; biological resistance -8%",
+    "icon_prompt": "Spore Infection, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text",
+    "resistance_mods": {
+      "biological": -0.08
+    }
+  },
+  {
+    "id": "dust_blind",
+    "name": "Dust Blindness",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Dust Blindness: accuracy -10%",
+    "icon_prompt": "Dust Blindness, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "chilled",
+    "name": "Chilled",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Chilled: initiative -10%",
+    "icon_prompt": "Chilled, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "low_visibility",
+    "name": "Low Visibility",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Low Visibility: accuracy -8%",
+    "icon_prompt": "Low Visibility, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "wet",
+    "name": "Wet",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Wet: electrical resistance -12%; fire resistance +12%",
+    "icon_prompt": "Wet, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text",
+    "resistance_mods": {
+      "electrical": -0.12,
+      "fire": 0.12
+    }
+  },
+  {
+    "id": "thermal_stress",
+    "name": "Thermal Stress",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.08,
+      "defense": -0.06
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "fire",
+    "description": "Thermal Stress: initiative -8%; defense -6%",
+    "icon_prompt": "Thermal Stress, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "cloaked",
+    "name": "Concealed",
+    "kind": "positive",
+    "mods": {
+      "evasion": 0.18
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Concealed: evasion +18%",
+    "icon_prompt": "Concealed, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "last_stand",
+    "name": "Last Stand",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.16,
+      "attack": 0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Last Stand: defense +16%; attack +12%",
+    "icon_prompt": "Last Stand, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "rallying_cry",
+    "name": "Rallying Cry",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.1,
+      "status_resistance": 0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Rallying Cry: initiative +10%; status resistance +8%",
+    "icon_prompt": "Rallying Cry, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "lucky_momentum",
+    "name": "Salvage Instinct",
+    "kind": "positive",
+    "mods": {
+      "crit": 0.09,
+      "evasion": 0.06
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Salvage Instinct: crit +9%; evasion +6%",
+    "icon_prompt": "Salvage Instinct, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "field_seal",
+    "name": "Field Seal",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "chemical",
+    "description": "Field Seal: status resistance +10%; toxic resistance +10%; biological resistance +8%",
+    "icon_prompt": "Field Seal, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text",
+    "resistance_mods": {
+      "toxic": 0.1,
+      "biological": 0.08
+    }
+  },
+  {
+    "id": "fractured",
+    "name": "Fractured",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.11,
+      "initiative": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "blunt",
+    "description": "Fractured: defense -11%; initiative -8%",
+    "icon_prompt": "Fractured, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "jammed",
+    "name": "Systems Jammed",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.11,
+      "status_accuracy": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "electrical",
+    "description": "Systems Jammed: accuracy -11%; status accuracy -12%",
+    "icon_prompt": "Systems Jammed, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "mutated",
+    "name": "Adaptive Mutation",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.1,
+      "defense": 0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "biological",
+    "description": "Adaptive Mutation: attack +10%; defense +8%",
+    "icon_prompt": "Adaptive Mutation, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "overclocked",
+    "name": "Overclocked",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.14,
+      "attack": 0.11,
+      "defense": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "electrical",
+    "description": "Overclocked: initiative +14%; attack +11%; defense -8%",
+    "icon_prompt": "Overclocked, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "shaken",
+    "name": "Shaken",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.11,
+      "initiative": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "explosive",
+    "description": "Shaken: accuracy -11%; initiative -8%",
+    "icon_prompt": "Shaken, one clear high-contrast color-coded weathered industrial status emblem, exactly centered on neutral medium gray, no text"
+  }
+]

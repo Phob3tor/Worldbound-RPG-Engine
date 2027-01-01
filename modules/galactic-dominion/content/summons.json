@@ -1,0 +1,468 @@
+{
+  "max_per_team": 3,
+  "max_per_owner": 1,
+  "max_total_per_team": 14,
+  "templates": [
+    {
+      "id": "assault_drone",
+      "name": "Assault Drone",
+      "description": "compact angular hover drone with blue emission ports",
+      "portrait_hint": "compact angular hover drone with blue emission ports",
+      "animation": "kinetic",
+      "archetype": "drone_controller",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.33,
+        "attack": 0.42,
+        "defense": 0.64,
+        "initiative": 0.93
+      },
+      "damage_type": "kinetic",
+      "basic_action": "damage",
+      "basic_power": 0.68,
+      "abilities": [],
+      "ai_priority": "damage",
+      "skills": [
+        {
+          "id": "summon_skill_gd_assault_drone",
+          "name": "Assault Drone Protocol",
+          "description": "Temporary companion signature ability.",
+          "target": "enemy",
+          "category": "direct",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "kinetic",
+          "effects": [
+            {
+              "op": "damage",
+              "type": "kinetic",
+              "power": 1.05
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repair_drone",
+      "name": "Repair Drone",
+      "description": "rounded white repair drone with teal articulated fictional maintenance tools",
+      "portrait_hint": "rounded white repair drone with teal articulated fictional maintenance tools",
+      "animation": "energy",
+      "archetype": "engineer",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.39,
+        "attack": 0.3,
+        "defense": 0.72,
+        "initiative": 0.85
+      },
+      "damage_type": "energy",
+      "basic_action": "heal",
+      "basic_power": 0.09,
+      "abilities": [],
+      "ai_priority": "healing",
+      "skills": [
+        {
+          "id": "summon_skill_gd_repair_drone",
+          "name": "Repair Drone Protocol",
+          "description": "Temporary companion signature ability.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "energy",
+          "effects": [
+            {
+              "op": "heal",
+              "power": 0.16
+            },
+            {
+              "op": "cleanse",
+              "power": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defense_drone",
+      "name": "Defense Drone",
+      "description": "broad segmented shield drone, luminous hexagonal barrier",
+      "portrait_hint": "broad segmented shield drone, luminous hexagonal barrier",
+      "animation": "energy",
+      "archetype": "engineer",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.39,
+        "attack": 0.3,
+        "defense": 0.72,
+        "initiative": 0.85
+      },
+      "damage_type": "energy",
+      "basic_action": "shield",
+      "basic_power": 0.1,
+      "abilities": [],
+      "ai_priority": "protection",
+      "skills": [
+        {
+          "id": "summon_skill_gd_defense_drone",
+          "name": "Defense Drone Protocol",
+          "description": "Temporary companion signature ability.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "energy",
+          "effects": [
+            {
+              "op": "shield",
+              "power": 0.16
+            },
+            {
+              "op": "status",
+              "status": "guarded",
+              "duration": 2,
+              "chance": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recon_drone",
+      "name": "Recon Drone",
+      "description": "small triangular scanner drone with scanning violet optical emitter",
+      "portrait_hint": "small triangular scanner drone with scanning violet optical emitter",
+      "animation": "energy",
+      "archetype": "drone_controller",
+      "duration": 2,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.33,
+        "attack": 0.42,
+        "defense": 0.64,
+        "initiative": 0.93
+      },
+      "damage_type": "energy",
+      "basic_action": "damage",
+      "basic_power": 0.51,
+      "abilities": [],
+      "ai_priority": "control",
+      "skills": [
+        {
+          "id": "summon_skill_gd_recon_drone",
+          "name": "Recon Drone Protocol",
+          "description": "Temporary companion signature ability.",
+          "target": "enemy",
+          "category": "control",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "energy",
+          "effects": [
+            {
+              "op": "damage",
+              "type": "energy",
+              "power": 0.45
+            },
+            {
+              "op": "status",
+              "status": "target_locked",
+              "duration": 2,
+              "chance": 0.72
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shield_generator",
+      "name": "Mobile Shield Generator",
+      "description": "floating cylindrical compact generator with rotating luminous containment rings",
+      "portrait_hint": "floating cylindrical compact generator with rotating luminous containment rings",
+      "animation": "energy",
+      "archetype": "mechanized_specialist",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.39,
+        "attack": 0.3,
+        "defense": 0.72,
+        "initiative": 0.85
+      },
+      "damage_type": "energy",
+      "basic_action": "shield",
+      "basic_power": 0.08,
+      "abilities": [],
+      "ai_priority": "protection",
+      "skills": [
+        {
+          "id": "summon_skill_gd_shield_generator",
+          "name": "Mobile Shield Generator Protocol",
+          "description": "Temporary companion signature ability.",
+          "target": "all_allies",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "energy",
+          "effects": [
+            {
+              "op": "shield",
+              "power": 0.09
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intercept_drone",
+      "name": "Intercept Drone",
+      "description": "compact swept fin intercept drone with orange trim and optical array",
+      "portrait_hint": "compact swept fin intercept drone with orange trim and optical array",
+      "animation": "plasma",
+      "archetype": "drone_controller",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.33,
+        "attack": 0.42,
+        "defense": 0.64,
+        "initiative": 0.93
+      },
+      "damage_type": "plasma",
+      "basic_action": "damage",
+      "basic_power": 0.72,
+      "abilities": [],
+      "ai_priority": "damage",
+      "skills": [
+        {
+          "id": "summon_skill_gd_intercept_drone",
+          "name": "Intercept Drone Protocol",
+          "description": "Temporary companion signature ability.",
+          "target": "enemy",
+          "category": "direct",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "plasma",
+          "effects": [
+            {
+              "op": "damage",
+              "type": "plasma",
+              "power": 0.67
+            },
+            {
+              "op": "status",
+              "status": "overheated",
+              "duration": 2,
+              "chance": 0.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nanite_swarm",
+      "name": "Nanite Swarm",
+      "description": "discrete silver particles forming translucent luminous swarm cloud, no humanoid body",
+      "portrait_hint": "discrete silver particles forming translucent luminous swarm cloud, no humanoid body",
+      "animation": "electrical",
+      "archetype": "nanite_surgeon",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.39,
+        "attack": 0.3,
+        "defense": 0.72,
+        "initiative": 0.85
+      },
+      "damage_type": "electrical",
+      "basic_action": "heal",
+      "basic_power": 0.07,
+      "abilities": [],
+      "ai_priority": "healing",
+      "skills": [
+        {
+          "id": "summon_skill_gd_nanite_swarm",
+          "name": "Nanite Swarm Protocol",
+          "description": "Temporary companion signature ability.",
+          "target": "all_allies",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "electrical",
+          "effects": [
+            {
+              "op": "heal",
+              "power": 0.1
+            },
+            {
+              "op": "status",
+              "status": "nanite_repair",
+              "duration": 2,
+              "chance": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "void_probe",
+      "name": "Void Probe",
+      "description": "charcoal hovering obsidian sphere wrapped in violet refracting rings",
+      "portrait_hint": "charcoal hovering obsidian sphere wrapped in violet refracting rings",
+      "animation": "void",
+      "archetype": "void_walker",
+      "duration": 2,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.33,
+        "attack": 0.42,
+        "defense": 0.64,
+        "initiative": 0.93
+      },
+      "damage_type": "void",
+      "basic_action": "damage",
+      "basic_power": 0.6,
+      "abilities": [],
+      "ai_priority": "control",
+      "skills": [
+        {
+          "id": "summon_skill_gd_void_probe",
+          "name": "Void Probe Protocol",
+          "description": "Temporary companion signature ability.",
+          "target": "enemy",
+          "category": "control",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "void",
+          "effects": [
+            {
+              "op": "damage",
+              "type": "void",
+              "power": 0.68
+            },
+            {
+              "op": "status",
+              "status": "gravity_distortion",
+              "duration": 2,
+              "chance": 0.62
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio_symbiont",
+      "name": "Bio Symbiont",
+      "description": "living translucent alien organic creature with green gilled appendages",
+      "portrait_hint": "living translucent alien organic creature with green gilled appendages",
+      "animation": "biological",
+      "archetype": "biotech_specialist",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.39,
+        "attack": 0.3,
+        "defense": 0.72,
+        "initiative": 0.85
+      },
+      "damage_type": "biological",
+      "basic_action": "heal",
+      "basic_power": 0.08,
+      "abilities": [],
+      "ai_priority": "healing",
+      "skills": [
+        {
+          "id": "summon_skill_gd_bio_symbiont",
+          "name": "Bio Symbiont Protocol",
+          "description": "Temporary companion signature ability.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "biological",
+          "effects": [
+            {
+              "op": "heal",
+              "power": 0.13
+            },
+            {
+              "op": "status",
+              "status": "regenerating",
+              "duration": 2,
+              "chance": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gravity_node",
+      "name": "Gravity Node",
+      "description": "floating ring assembly surrounding a luminous core with distorted star field",
+      "portrait_hint": "floating ring assembly surrounding a luminous core with distorted star field",
+      "animation": "gravitational",
+      "archetype": "energy_specialist",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.33,
+        "attack": 0.42,
+        "defense": 0.64,
+        "initiative": 0.93
+      },
+      "damage_type": "gravitational",
+      "basic_action": "damage",
+      "basic_power": 0.6,
+      "abilities": [],
+      "ai_priority": "control",
+      "skills": [
+        {
+          "id": "summon_skill_gd_gravity_node",
+          "name": "Gravity Node Protocol",
+          "description": "Temporary companion signature ability.",
+          "target": "all_enemies",
+          "category": "area",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "gravitational",
+          "effects": [
+            {
+              "op": "damage",
+              "type": "gravitational",
+              "power": 0.43
+            },
+            {
+              "op": "status",
+              "status": "slowed",
+              "duration": 1,
+              "chance": 0.52
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

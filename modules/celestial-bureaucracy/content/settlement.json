@@ -1,0 +1,401 @@
+{
+  "enabled": true,
+  "name": "Department Headquarters",
+  "description": "Expand your office, assign employees and collect finite output. Upgrades are optional; an unattended office waits safely without penalties.",
+  "offline_cap_hours": 24,
+  "buildings": [
+    {
+      "id": "reception",
+      "name": "Reception",
+      "description": "Route freshly arrived employees without misfiling their existence.",
+      "art_prompt": "Interior of the fictional supernatural afterlife administration reception. Route freshly arrived employees without misfiling their existence. Vast surreal bureaucratic architecture, impossible drawers, enchanted brass labels, softly glowing paper stacks, distinct functional workstations, no legible text, no humans in foreground.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "clerk",
+        "soul_registrar"
+      ],
+      "attribute": "intelligence",
+      "production": {
+        "parchment_sheets": 1.1
+      },
+      "cost": {
+        "materials": {
+          "parchment_sheets": 2,
+          "celestial_ink": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "production_bonus": 0.008
+      },
+      "requirements": {}
+    },
+    {
+      "id": "filing_department",
+      "name": "Filing Department",
+      "description": "Sort self-replicating forms into folders that insist on alphabetical order.",
+      "art_prompt": "Interior of the fictional supernatural afterlife administration filing department. Sort self-replicating forms into folders that insist on alphabetical order. Vast surreal bureaucratic architecture, impossible drawers, enchanted brass labels, softly glowing paper stacks, distinct functional workstations, no legible text, no humans in foreground.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "filing_assistant",
+        "archive_keeper"
+      ],
+      "attribute": "perception",
+      "production": {
+        "celestial_ink": 1.1
+      },
+      "cost": {
+        "materials": {
+          "parchment_sheets": 2,
+          "celestial_ink": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "craft_duration": 0.008
+      },
+      "requirements": {}
+    },
+    {
+      "id": "complaint_office",
+      "name": "Complaint Office",
+      "description": "Give voices to unresolved complaints without summoning another queue.",
+      "art_prompt": "Interior of the fictional supernatural afterlife administration complaint office. Give voices to unresolved complaints without summoning another queue. Vast surreal bureaucratic architecture, impossible drawers, enchanted brass labels, softly glowing paper stacks, distinct functional workstations, no legible text, no humans in foreground.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "complaint_handler",
+        "ombudsperson"
+      ],
+      "attribute": "willpower",
+      "production": {
+        "approval_slips": 0.6
+      },
+      "cost": {
+        "materials": {
+          "parchment_sheets": 2,
+          "celestial_ink": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "production_bonus": 0.008
+      },
+      "requirements": {
+        "reception": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "employee_lounge",
+      "name": "Employee Lounge",
+      "description": "Provide a lawful rest period for colleagues who have worked for centuries.",
+      "art_prompt": "Interior of the fictional supernatural afterlife administration employee lounge. Provide a lawful rest period for colleagues who have worked for centuries. Vast surreal bureaucratic architecture, impossible drawers, enchanted brass labels, softly glowing paper stacks, distinct functional workstations, no legible text, no humans in foreground.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "union_representative",
+        "office_mediator"
+      ],
+      "attribute": "endurance",
+      "production": {
+        "coffee_tokens": 0.6
+      },
+      "cost": {
+        "materials": {
+          "parchment_sheets": 2,
+          "celestial_ink": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "training_cost": 0.008
+      },
+      "requirements": {
+        "reception": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "approval_desk",
+      "name": "Approval Desk",
+      "description": "Validate requests that have acquired their own opinions.",
+      "art_prompt": "Interior of the fictional supernatural afterlife administration approval desk. Validate requests that have acquired their own opinions. Vast surreal bureaucratic architecture, impossible drawers, enchanted brass labels, softly glowing paper stacks, distinct functional workstations, no legible text, no humans in foreground.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "stamp_master",
+        "miracle_administrator"
+      ],
+      "attribute": "intelligence",
+      "production": {
+        "rubber_seals": 0.6
+      },
+      "cost": {
+        "materials": {
+          "parchment_sheets": 2,
+          "celestial_ink": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "craft_duration": 0.008
+      },
+      "requirements": {
+        "reception": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "audit_department",
+      "name": "Audit Department",
+      "description": "Inspect mutually contradictory ledgers and record coherent findings.",
+      "art_prompt": "Interior of the fictional supernatural afterlife administration audit department. Inspect mutually contradictory ledgers and record coherent findings. Vast surreal bureaucratic architecture, impossible drawers, enchanted brass labels, softly glowing paper stacks, distinct functional workstations, no legible text, no humans in foreground.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "auditor",
+        "regulatory_inspector"
+      ],
+      "attribute": "perception",
+      "production": {
+        "ledger_fragments": 0.6
+      },
+      "cost": {
+        "materials": {
+          "parchment_sheets": 2,
+          "celestial_ink": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "production_bonus": 0.008
+      },
+      "requirements": {
+        "reception": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "interdepartmental_relations",
+      "name": "Interdepartmental Relations",
+      "description": "Arrange cooperation between rival desks without drafting another treaty.",
+      "art_prompt": "Interior of the fictional supernatural afterlife administration interdepartmental relations. Arrange cooperation between rival desks without drafting another treaty. Vast surreal bureaucratic architecture, impossible drawers, enchanted brass labels, softly glowing paper stacks, distinct functional workstations, no legible text, no humans in foreground.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "office_mediator",
+        "department_director"
+      ],
+      "attribute": "willpower",
+      "production": {
+        "union_marks": 0.6
+      },
+      "cost": {
+        "materials": {
+          "parchment_sheets": 2,
+          "celestial_ink": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "expedition_duration": 0.008
+      },
+      "requirements": {
+        "reception": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "payroll_office",
+      "name": "Payroll Office",
+      "description": "Reconcile impossible salaries with equally impossible budgets.",
+      "art_prompt": "Interior of the fictional supernatural afterlife administration payroll office. Reconcile impossible salaries with equally impossible budgets. Vast surreal bureaucratic architecture, impossible drawers, enchanted brass labels, softly glowing paper stacks, distinct functional workstations, no legible text, no humans in foreground.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "tax_collector",
+        "debt_collector"
+      ],
+      "attribute": "intelligence",
+      "production": {
+        "brass_clips": 0.6
+      },
+      "cost": {
+        "materials": {
+          "parchment_sheets": 2,
+          "celestial_ink": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "production_bonus": 0.008
+      },
+      "requirements": {
+        "reception": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "records_archive",
+      "name": "Records Archive",
+      "description": "Recover files that aged into a second dimension.",
+      "art_prompt": "Interior of the fictional supernatural afterlife administration records archive. Recover files that aged into a second dimension. Vast surreal bureaucratic architecture, impossible drawers, enchanted brass labels, softly glowing paper stacks, distinct functional workstations, no legible text, no humans in foreground.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "archive_keeper",
+        "investigator"
+      ],
+      "attribute": "perception",
+      "production": {
+        "archive_threads": 0.6
+      },
+      "cost": {
+        "materials": {
+          "parchment_sheets": 2,
+          "celestial_ink": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "expedition_duration": 0.008
+      },
+      "requirements": {
+        "reception": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "coffee_station",
+      "name": "Coffee Station",
+      "description": "Maintain a reliable stream of inexplicably hot coffee.",
+      "art_prompt": "Interior of the fictional supernatural afterlife administration coffee station. Maintain a reliable stream of inexplicably hot coffee. Vast surreal bureaucratic architecture, impossible drawers, enchanted brass labels, softly glowing paper stacks, distinct functional workstations, no legible text, no humans in foreground.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "underpaid_intern",
+        "office_technician"
+      ],
+      "attribute": "dexterity",
+      "production": {
+        "coffee_tokens": 0.6
+      },
+      "cost": {
+        "materials": {
+          "parchment_sheets": 2,
+          "celestial_ink": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "training_cost": 0.008
+      },
+      "requirements": {}
+    },
+    {
+      "id": "magical_equipment_storage",
+      "name": "Magical Equipment Storage",
+      "description": "Prepare enchanted supplies and quarantine paperwork-eating implements.",
+      "art_prompt": "Interior of the fictional supernatural afterlife administration magical equipment storage. Prepare enchanted supplies and quarantine paperwork-eating implements. Vast surreal bureaucratic architecture, impossible drawers, enchanted brass labels, softly glowing paper stacks, distinct functional workstations, no legible text, no humans in foreground.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "documentation_engineer",
+        "office_technician"
+      ],
+      "attribute": "dexterity",
+      "production": {
+        "miracle_dust": 0.6
+      },
+      "cost": {
+        "materials": {
+          "parchment_sheets": 2,
+          "celestial_ink": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "craft_duration": 0.008
+      },
+      "requirements": {
+        "reception": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "strategic_planning_office",
+      "name": "Strategic Planning Office",
+      "description": "Prepare for the eventuality of all deadlines occurring simultaneously.",
+      "art_prompt": "Interior of the fictional supernatural afterlife administration strategic planning office. Prepare for the eventuality of all deadlines occurring simultaneously. Vast surreal bureaucratic architecture, impossible drawers, enchanted brass labels, softly glowing paper stacks, distinct functional workstations, no legible text, no humans in foreground.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "process_optimizer",
+        "senior_bureaucrat"
+      ],
+      "attribute": "intelligence",
+      "production": {
+        "eternal_credentials": 0.6
+      },
+      "cost": {
+        "materials": {
+          "parchment_sheets": 2,
+          "celestial_ink": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "expedition_duration": 0.008
+      },
+      "requirements": {
+        "reception": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "enabled": true,
+  "regions": [
+    {
+      "id": "lucid_gardens",
+      "name": "The Lucid Gardens",
+      "description": "Paths grow into branches; the Order teaches that choosing a path need not erase the others."
+    },
+    {
+      "id": "endless_hallway",
+      "name": "The Endless Hallway",
+      "description": "Doors slide between identical walls; a handwritten number is more reliable than distance."
+    },
+    {
+      "id": "forgotten_city",
+      "name": "The Forgotten City",
+      "description": "An empty tram once carried the names now falling from rain-soaked signs."
+    },
+    {
+      "id": "inverted_sea",
+      "name": "The Inverted Sea",
+      "description": "An ocean hangs over the sky and its tides pull reflections, not boats."
+    },
+    {
+      "id": "clockless_district",
+      "name": "The Clockless District",
+      "description": "Yesterday and tomorrow share one railway platform, but arrivals must still take turns."
+    },
+    {
+      "id": "childhood_echo",
+      "name": "The Childhood Echo",
+      "description": "Warm invented memories shelter companions whose original dreamers have disappeared."
+    },
+    {
+      "id": "midnight_carnival",
+      "name": "The Midnight Carnival",
+      "description": "The sign says the carnival closed yesterday, yet bells call to an audience that has not arrived."
+    },
+    {
+      "id": "silent_school",
+      "name": "The Silent School",
+      "description": "Every classroom remembers a different lesson; the chalk cannot make a sound."
+    },
+    {
+      "id": "floating_isles",
+      "name": "The Floating Isles",
+      "description": "Fragments of gardens and houses drift over a silver expanse; there is no fixed floor."
+    },
+    {
+      "id": "mirror_kingdom",
+      "name": "The Mirror Kingdom",
+      "description": "Reflections keep their own accounts and refuse to be treated as copies."
+    },
+    {
+      "id": "pale_forest",
+      "name": "The Pale Forest",
+      "description": "Pale trees preserve names in their shade, illuminating absence without assigning blame."
+    },
+    {
+      "id": "impossible_library",
+      "name": "The Impossible Library",
+      "description": "Every volume opens onto a different reality; a full stop is a gate, not a conclusion."
+    },
+    {
+      "id": "house_without_end",
+      "name": "The House Without End",
+      "description": "A familiar entrance leads to a different kitchen each morning; every room is larger inside."
+    },
+    {
+      "id": "fractured_horizon",
+      "name": "The Fractured Horizon",
+      "description": "Several skies disagree over where the paths meet; tender warnings precede each shift."
+    },
+    {
+      "id": "nightmare_depths",
+      "name": "The Nightmare Depths",
+      "description": "Fears take theatrical shapes and negotiate territory; not every frightening creature is an enemy."
+    },
+    {
+      "id": "threshold",
+      "name": "The Threshold",
+      "description": "At the edge of waking, one last door leads to more than a single possible morning."
+    }
+  ],
+  "paths": [
+    {
+      "id": "silent_school_return",
+      "name": "The School We Return To",
+      "description": "A recurring path through The Silent School; keep the central landmark while other bounded encounter details change.",
+      "home": "silent_school",
+      "scenes": [
+        "silent_school",
+        "endless_hallway",
+        "silent_playground",
+        "childhood_echo"
+      ],
+      "rank": 1,
+      "level": 4,
+      "size": 2,
+      "phases": 3,
+      "stability": 80
+    },
+    {
+      "id": "stairs_return",
+      "name": "The Stairwell Again",
+      "description": "A recurring path through The Endless Staircase; keep the central landmark while other bounded encounter details change.",
+      "home": "endless_staircase",
+      "scenes": [
+        "endless_staircase",
+        "house_without_end",
+        "endless_hallway"
+      ],
+      "rank": 2,
+      "level": 11,
+      "size": 3,
+      "phases": 3,
+      "stability": 74,
+      "boss": "dungeon_endless_staircase"
+    },
+    {
+      "id": "train_again",
+      "name": "The Return Ticket",
+      "description": "A recurring path through The Train Without a Destination; keep the central landmark while other bounded encounter details change.",
+      "home": "destinationless_train",
+      "scenes": [
+        "destinationless_train",
+        "clockless_district",
+        "forgotten_city"
+      ],
+      "rank": 2,
+      "level": 15,
+      "size": 3,
+      "phases": 3,
+      "stability": 70,
+      "boss": "dungeon_destinationless_train"
+    },
+    {
+      "id": "city_return",
+      "name": "The Place Without Its Name",
+      "description": "A recurring path through The Forgotten City; keep the central landmark while other bounded encounter details change.",
+      "home": "forgotten_city",
+      "scenes": [
+        "forgotten_city",
+        "pale_forest",
+        "forgotten_names_forest"
+      ],
+      "rank": 3,
+      "level": 24,
+      "size": 3,
+      "phases": 4,
+      "stability": 72,
+      "boss": "dungeon_forgotten_names_forest"
+    },
+    {
+      "id": "mirror_return",
+      "name": "Somewhere Behind the Glass",
+      "description": "A recurring path through The Mirror Kingdom; keep the central landmark while other bounded encounter details change.",
+      "home": "mirror_kingdom",
+      "scenes": [
+        "mirror_kingdom",
+        "mirror_rooms",
+        "fractured_horizon"
+      ],
+      "rank": 4,
+      "level": 38,
+      "size": 4,
+      "phases": 4,
+      "stability": 62,
+      "boss": "boss_forgotten_reflection"
+    },
+    {
+      "id": "carnival_return",
+      "name": "The Carnival Always Opens",
+      "description": "A recurring path through The Midnight Carnival; keep the central landmark while other bounded encounter details change.",
+      "home": "midnight_carnival",
+      "scenes": [
+        "midnight_carnival",
+        "nightmare_depths",
+        "silent_school"
+      ],
+      "rank": 3,
+      "level": 26,
+      "size": 3,
+      "phases": 3,
+      "stability": 64
+    },
+    {
+      "id": "sea_return",
+      "name": "Tides of the Second Sky",
+      "description": "A recurring path through The Inverted Sea; keep the central landmark while other bounded encounter details change.",
+      "home": "inverted_sea",
+      "scenes": [
+        "inverted_sea",
+        "floating_isles",
+        "destinationless_train"
+      ],
+      "rank": 4,
+      "level": 42,
+      "size": 4,
+      "phases": 4,
+      "stability": 58,
+      "boss": "boss_sleeper_beneath_sea"
+    },
+    {
+      "id": "books_return",
+      "name": "The Unwritten Pages",
+      "description": "A recurring path through The Library of Unwritten Books; keep the central landmark while other bounded encounter details change.",
+      "home": "unwritten_books",
+      "scenes": [
+        "unwritten_books",
+        "impossible_library",
+        "mirror_kingdom"
+      ],
+      "rank": 4,
+      "level": 35,
+      "size": 3,
+      "phases": 3,
+      "stability": 65,
+      "boss": "dungeon_unwritten_books"
+    },
+    {
+      "id": "threshold_return",
+      "name": "One More Awakening",
+      "description": "A recurring path through The House of False Awakenings; keep the central landmark while other bounded encounter details change.",
+      "home": "false_awakening_house",
+      "scenes": [
+        "false_awakening_house",
+        "house_without_end",
+        "fractured_horizon",
+        "threshold"
+      ],
+      "rank": 5,
+      "level": 60,
+      "size": 5,
+      "phases": 5,
+      "stability": 52,
+      "boss": "boss_unfinished_ending"
+    }
+  ]
+}

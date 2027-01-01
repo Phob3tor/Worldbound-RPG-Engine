@@ -1,0 +1,1835 @@
+[
+  {
+    "id": "quick_learner",
+    "name": "Quick Learner",
+    "name_de": "Schnelllerner",
+    "description": "Absorbs lessons rapidly and retains new techniques.",
+    "description_de": "Verarbeitet Lektionen schnell und behält neue Techniken.",
+    "kind": "positive",
+    "effects": {
+      "xp": 0.1
+    },
+    "weight": 1,
+    "excludes": [
+      "slow_learner",
+      "forgetful"
+    ]
+  },
+  {
+    "id": "tough",
+    "name": "Tough",
+    "name_de": "Zäh",
+    "description": "Endures long challenges with a sturdy constitution.",
+    "description_de": "Bewältigt lange Herausforderungen mit robuster Konstitution.",
+    "kind": "positive",
+    "effects": {
+      "hp": 0.05
+    },
+    "weight": 1,
+    "excludes": [
+      "fragile",
+      "glass_cannon"
+    ]
+  },
+  {
+    "id": "eagle_eye",
+    "name": "Eagle Eye",
+    "name_de": "Adlerauge",
+    "description": "Recognizes narrow opportunities and lands precise actions.",
+    "description_de": "Erkennt kleine Gelegenheiten und handelt präzise.",
+    "kind": "positive",
+    "effects": {
+      "accuracy": 0.025
+    },
+    "weight": 1,
+    "excludes": [
+      "clumsy",
+      "short_sighted"
+    ]
+  },
+  {
+    "id": "lucky",
+    "name": "Lucky",
+    "name_de": "Glückspilz",
+    "description": "Unexpected openings often favor this individual.",
+    "description_de": "Unerwartete Gelegenheiten begünstigen diese Person.",
+    "kind": "positive",
+    "effects": {
+      "crit": 0.018
+    },
+    "weight": 1,
+    "excludes": [
+      "unlucky"
+    ]
+  },
+  {
+    "id": "survivor",
+    "name": "Survivor",
+    "name_de": "Überlebenskünstler",
+    "description": "Responds especially well to care when badly hurt.",
+    "description_de": "Spricht besonders gut auf Hilfe an, wenn schwer angeschlagen.",
+    "kind": "positive",
+    "effects": {
+      "low_hp_healing": 0.1
+    },
+    "weight": 1,
+    "excludes": [
+      "faint_hearted",
+      "healing_averse"
+    ]
+  },
+  {
+    "id": "loyal",
+    "name": "Loyal",
+    "name_de": "Loyal",
+    "description": "Works better with trusted companions and strengthens established combinations.",
+    "description_de": "Arbeitet besser mit vertrauten Verbündeten und stärkt bestehende Kombinationen.",
+    "kind": "positive",
+    "effects": {
+      "team_synergy": 0.035
+    },
+    "weight": 1,
+    "excludes": [
+      "aloof",
+      "lone_wolf"
+    ]
+  },
+  {
+    "id": "resourceful",
+    "name": "Resourceful",
+    "name_de": "Einfallsreich",
+    "description": "Finds useful supplies and makes better use of expedition opportunities.",
+    "description_de": "Findet nützliche Vorräte und nutzt Expeditionsgelegenheiten besser.",
+    "kind": "positive",
+    "effects": {
+      "expedition_reward": 0.1
+    },
+    "weight": 1,
+    "excludes": [
+      "wasteful"
+    ]
+  },
+  {
+    "id": "swift",
+    "name": "Swift",
+    "name_de": "Flink",
+    "description": "Transitions quickly from observation to action.",
+    "description_de": "Wechselt schnell von Beobachtung zu Handlung.",
+    "kind": "positive",
+    "effects": {
+      "initiative": 0.05
+    },
+    "weight": 1,
+    "excludes": [
+      "lethargic",
+      "slow_starter"
+    ]
+  },
+  {
+    "id": "iron_will",
+    "name": "Iron Will",
+    "name_de": "Eiserner Wille",
+    "description": "Maintains resolve under adverse influences.",
+    "description_de": "Bewahrt Entschlossenheit unter widrigen Einflüssen.",
+    "kind": "positive",
+    "effects": {
+      "status_resistance": 0.035
+    },
+    "weight": 1,
+    "excludes": [
+      "impatient",
+      "vulnerable"
+    ]
+  },
+  {
+    "id": "leadership",
+    "name": "Leadership",
+    "name_de": "Führungsgabe",
+    "description": "Encourages living allies to perform consistently.",
+    "description_de": "Ermutigt lebende Verbündete zu beständiger Leistung.",
+    "kind": "positive",
+    "effects": {
+      "team_support": 0.025
+    },
+    "weight": 1,
+    "excludes": [
+      "uncooperative"
+    ],
+    "class_tags": [
+      "support",
+      "guard",
+      "tank",
+      "buff",
+      "control"
+    ]
+  },
+  {
+    "id": "nimble",
+    "name": "Nimble",
+    "name_de": "Wendig",
+    "description": "Avoids incoming pressure with confident movement.",
+    "description_de": "Weicht gegnerischem Druck durch sichere Bewegung aus.",
+    "kind": "positive",
+    "effects": {
+      "evasion": 0.025
+    },
+    "weight": 1,
+    "excludes": [
+      "clumsy",
+      "heavy_footed"
+    ]
+  },
+  {
+    "id": "steadfast",
+    "name": "Steadfast",
+    "name_de": "Standhaft",
+    "description": "Combines dependable defense with quiet composure.",
+    "description_de": "Verbindet verlässliche Verteidigung mit ruhiger Haltung.",
+    "kind": "positive",
+    "effects": {
+      "defense": 0.035,
+      "status_resistance": 0.012
+    },
+    "weight": 1,
+    "excludes": [
+      "reckless",
+      "nervous"
+    ]
+  },
+  {
+    "id": "hard_hitter",
+    "name": "Hard Hitter",
+    "name_de": "Durchschlagskraft",
+    "description": "Executes decisive actions with controlled force.",
+    "description_de": "Führt entschlossene Aktionen mit kontrollierter Kraft aus.",
+    "kind": "positive",
+    "effects": {
+      "attack": 0.045
+    },
+    "weight": 1,
+    "excludes": [
+      "weak_grip"
+    ]
+  },
+  {
+    "id": "observant",
+    "name": "Observant",
+    "name_de": "Aufmerksam",
+    "description": "Notices changes others overlook and reads the surroundings well.",
+    "description_de": "Bemerkt Veränderungen, die andere übersehen, und liest die Umgebung.",
+    "kind": "positive",
+    "effects": {
+      "attribute:perception": 0.045,
+      "accuracy": 0.008
+    },
+    "weight": 1,
+    "excludes": [
+      "distracted"
+    ]
+  },
+  {
+    "id": "patient",
+    "name": "Patient",
+    "name_de": "Geduldig",
+    "description": "Waits for the right moment and resists distraction.",
+    "description_de": "Wartet auf den richtigen Moment und widersteht Ablenkung.",
+    "kind": "positive",
+    "effects": {
+      "status_resistance": 0.02,
+      "status_accuracy": 0.012
+    },
+    "weight": 1,
+    "excludes": [
+      "impatient"
+    ]
+  },
+  {
+    "id": "disciplined",
+    "name": "Disciplined",
+    "name_de": "Diszipliniert",
+    "description": "Uses a measured rhythm to conserve effort and maintain focus.",
+    "description_de": "Nutzt einen kontrollierten Rhythmus, um Kraft und Konzentration zu bewahren.",
+    "kind": "positive",
+    "effects": {
+      "resource_regen": 0.07,
+      "accuracy": 0.008
+    },
+    "weight": 1,
+    "excludes": [
+      "erratic",
+      "impatient"
+    ]
+  },
+  {
+    "id": "enduring",
+    "name": "Enduring",
+    "name_de": "Ausdauernd",
+    "description": "Sustains effort through extended challenges.",
+    "description_de": "Hält auch bei langwierigen Herausforderungen durch.",
+    "kind": "positive",
+    "effects": {
+      "attribute:endurance": 0.045,
+      "hp": 0.015
+    },
+    "weight": 1,
+    "excludes": [
+      "exhaustible",
+      "frail"
+    ]
+  },
+  {
+    "id": "analytical",
+    "name": "Analytical",
+    "name_de": "Analytisch",
+    "description": "Interprets patterns accurately and plans accordingly.",
+    "description_de": "Deutet Muster präzise und plant entsprechend.",
+    "kind": "positive",
+    "effects": {
+      "attribute:intelligence": 0.045,
+      "status_accuracy": 0.012
+    },
+    "weight": 1,
+    "excludes": [
+      "scatterbrained"
+    ]
+  },
+  {
+    "id": "charismatic",
+    "name": "Charismatic",
+    "name_de": "Charismatisch",
+    "description": "Inspires confidence and communicates clearly.",
+    "description_de": "Erweckt Vertrauen und kommuniziert klar.",
+    "kind": "positive",
+    "effects": {
+      "attribute:charisma": 0.045,
+      "team_support": 0.012
+    },
+    "weight": 1,
+    "excludes": [
+      "abrasive"
+    ]
+  },
+  {
+    "id": "strong_grip",
+    "name": "Strong Grip",
+    "name_de": "Kraftvoller Griff",
+    "description": "Handles strenuous tasks with controlled physical strength.",
+    "description_de": "Bewältigt anstrengende Aufgaben mit kontrollierter Körperkraft.",
+    "kind": "positive",
+    "effects": {
+      "attribute:strength": 0.045,
+      "attack": 0.012
+    },
+    "weight": 1,
+    "excludes": [
+      "weak_grip"
+    ]
+  },
+  {
+    "id": "steady_hands",
+    "name": "Steady Hands",
+    "name_de": "Ruhige Hände",
+    "description": "Maintains fine control in demanding situations.",
+    "description_de": "Bewahrt feine Kontrolle in anspruchsvollen Situationen.",
+    "kind": "positive",
+    "effects": {
+      "attribute:dexterity": 0.045,
+      "accuracy": 0.012
+    },
+    "weight": 1,
+    "excludes": [
+      "shaky_hands"
+    ]
+  },
+  {
+    "id": "light_step",
+    "name": "Light Step",
+    "name_de": "Leichter Schritt",
+    "description": "Moves efficiently with minimal wasted effort.",
+    "description_de": "Bewegt sich effizient mit wenig verschwendeter Kraft.",
+    "kind": "positive",
+    "effects": {
+      "attribute:agility": 0.045,
+      "evasion": 0.008
+    },
+    "weight": 1,
+    "excludes": [
+      "heavy_footed"
+    ]
+  },
+  {
+    "id": "resilient",
+    "name": "Resilient",
+    "name_de": "Widerstandsfähig",
+    "description": "Recovers confidence and resists strain.",
+    "description_de": "Gewinnt Selbstvertrauen zurück und widersteht Belastungen.",
+    "kind": "positive",
+    "effects": {
+      "attribute:willpower": 0.045,
+      "resistance": 0.012
+    },
+    "weight": 1,
+    "excludes": [
+      "vulnerable"
+    ]
+  },
+  {
+    "id": "vigorous",
+    "name": "Vigorous",
+    "name_de": "Vital",
+    "description": "Maintains robust physical reserves.",
+    "description_de": "Bewahrt robuste körperliche Reserven.",
+    "kind": "positive",
+    "effects": {
+      "attribute:vitality": 0.045,
+      "hp": 0.012
+    },
+    "weight": 1,
+    "excludes": [
+      "frail"
+    ]
+  },
+  {
+    "id": "field_scholar",
+    "name": "Field Scholar",
+    "name_de": "Feldgelehrter",
+    "description": "Connects new experiences with existing knowledge.",
+    "description_de": "Verknüpft neue Erfahrungen mit vorhandenem Wissen.",
+    "kind": "positive",
+    "effects": {
+      "xp": 0.055,
+      "attribute:intelligence": 0.022
+    },
+    "weight": 1,
+    "excludes": [
+      "forgetful"
+    ]
+  },
+  {
+    "id": "guardian_instinct",
+    "name": "Guardian Instinct",
+    "name_de": "Beschützerinstinkt",
+    "description": "Keeps allies organized while holding a dependable defensive posture.",
+    "description_de": "Hält Verbündete organisiert und bewahrt eine verlässliche defensive Haltung.",
+    "kind": "positive",
+    "effects": {
+      "defense": 0.025,
+      "team_support": 0.015
+    },
+    "weight": 1,
+    "excludes": [
+      "reckless"
+    ],
+    "class_tags": [
+      "guard",
+      "tank"
+    ]
+  },
+  {
+    "id": "caregiver",
+    "name": "Caregiver",
+    "name_de": "Fürsorglich",
+    "description": "Provides more effective aid to companions in need.",
+    "description_de": "Hilft bedürftigen Gefährten wirksamer.",
+    "kind": "positive",
+    "effects": {
+      "support_healing": 0.1
+    },
+    "weight": 1,
+    "excludes": [
+      "callous"
+    ],
+    "class_tags": [
+      "heal",
+      "healing",
+      "healer",
+      "support",
+      "cleanse",
+      "holy"
+    ]
+  },
+  {
+    "id": "rescue_minded",
+    "name": "Rescue-Minded",
+    "name_de": "Rettungsorientiert",
+    "description": "Excels at helping others recover from a difficult situation.",
+    "description_de": "Ist besonders hilfreich, wenn andere sich aus einer schwierigen Lage erholen.",
+    "kind": "positive",
+    "effects": {
+      "support_healing": 0.065,
+      "team_support": 0.01
+    },
+    "weight": 1,
+    "excludes": [
+      "callous"
+    ],
+    "class_tags": [
+      "heal",
+      "healing",
+      "healer",
+      "support",
+      "cleanse"
+    ]
+  },
+  {
+    "id": "counter_pressure",
+    "name": "Counter Pressure",
+    "name_de": "Gegendruck",
+    "description": "Keeps composure when challenged and exploits openings.",
+    "description_de": "Bewahrt bei Gegenwehr die Fassung und nutzt Gelegenheiten.",
+    "kind": "positive",
+    "effects": {
+      "defense": 0.018,
+      "crit": 0.01
+    },
+    "weight": 1,
+    "excludes": [
+      "reckless"
+    ]
+  },
+  {
+    "id": "cool_headed",
+    "name": "Cool-Headed",
+    "name_de": "Besonnen",
+    "description": "Retains focus and timely reactions when others hesitate.",
+    "description_de": "Behält Konzentration und rechtzeitige Reaktionen, wenn andere zögern.",
+    "kind": "positive",
+    "effects": {
+      "initiative": 0.027,
+      "status_resistance": 0.012
+    },
+    "weight": 1,
+    "excludes": [
+      "nervous",
+      "panic_prone"
+    ]
+  },
+  {
+    "id": "keen_judgment",
+    "name": "Keen Judgment",
+    "name_de": "Scharfes Urteilsvermögen",
+    "description": "Chooses precise moments for difficult effects.",
+    "description_de": "Wählt präzise Momente für schwierige Effekte.",
+    "kind": "positive",
+    "effects": {
+      "status_accuracy": 0.032
+    },
+    "weight": 1,
+    "excludes": [
+      "uncertain"
+    ]
+  },
+  {
+    "id": "durable",
+    "name": "Durable",
+    "name_de": "Robust",
+    "description": "Withstands a broad range of ordinary combat strain.",
+    "description_de": "Hält einem breiten Spektrum gewöhnlicher Kampfbelastung stand.",
+    "kind": "positive",
+    "effects": {
+      "resistance": 0.024,
+      "hp": 0.012
+    },
+    "weight": 1,
+    "excludes": [
+      "fragile",
+      "brittle"
+    ]
+  },
+  {
+    "id": "optimistic",
+    "name": "Optimistic",
+    "name_de": "Optimistisch",
+    "description": "Keeps the group moving through prolonged setbacks.",
+    "description_de": "Hält die Gruppe auch bei längeren Rückschlägen in Bewegung.",
+    "kind": "positive",
+    "effects": {
+      "team_support": 0.015,
+      "xp": 0.025
+    },
+    "weight": 1,
+    "excludes": [
+      "pessimistic"
+    ]
+  },
+  {
+    "id": "thrives_under_pressure",
+    "name": "Thrives Under Pressure",
+    "name_de": "Wächst unter Druck",
+    "description": "Finds renewed purpose and force when severely hurt.",
+    "description_de": "Findet bei schwerer Beeinträchtigung neue Entschlossenheit und Kraft.",
+    "kind": "positive",
+    "effects": {
+      "low_hp_damage": 0.08
+    },
+    "weight": 1,
+    "excludes": [
+      "panic_prone"
+    ]
+  },
+  {
+    "id": "last_stand",
+    "name": "Last Stand",
+    "name_de": "Letztes Aufgebot",
+    "description": "Remains determined when all companions have fallen.",
+    "description_de": "Bleibt entschlossen, wenn alle Gefährten ausgeschieden sind.",
+    "kind": "positive",
+    "effects": {
+      "last_ally_damage": 0.1
+    },
+    "weight": 1,
+    "excludes": [
+      "dependent"
+    ]
+  },
+  {
+    "id": "pathfinder",
+    "name": "Pathfinder",
+    "name_de": "Pfadfinder",
+    "description": "Finds promising routes and valuable detours.",
+    "description_de": "Findet vielversprechende Routen und wertvolle Umwege.",
+    "kind": "positive",
+    "effects": {
+      "expedition_reward": 0.08,
+      "initiative": 0.012
+    },
+    "weight": 1,
+    "excludes": [
+      "poor_sense_of_direction"
+    ]
+  },
+  {
+    "id": "supply_sense",
+    "name": "Supply Sense",
+    "name_de": "Vorratsgespür",
+    "description": "Recognizes useful materials and conserves supplies.",
+    "description_de": "Erkennt nützliche Materialien und spart Vorräte.",
+    "kind": "positive",
+    "effects": {
+      "expedition_reward": 0.065,
+      "resource_regen": 0.035
+    },
+    "weight": 1,
+    "excludes": [
+      "wasteful"
+    ]
+  },
+  {
+    "id": "focused",
+    "name": "Focused",
+    "name_de": "Fokussiert",
+    "description": "Sustains attention on the task rather than distractions.",
+    "description_de": "Konzentriert sich dauerhaft auf die Aufgabe statt auf Ablenkung.",
+    "kind": "positive",
+    "effects": {
+      "accuracy": 0.015,
+      "status_accuracy": 0.018
+    },
+    "weight": 1,
+    "excludes": [
+      "distracted",
+      "scatterbrained"
+    ]
+  },
+  {
+    "id": "renewed_vigor",
+    "name": "Renewed Vigor",
+    "name_de": "Neue Kraft",
+    "description": "Recovers resources smoothly between actions.",
+    "description_de": "Regeneriert Ressourcen gleichmäßig zwischen Aktionen.",
+    "kind": "positive",
+    "effects": {
+      "resource_regen": 0.12
+    },
+    "weight": 1,
+    "excludes": [
+      "exhaustible"
+    ]
+  },
+  {
+    "id": "clear_purpose",
+    "name": "Clear Purpose",
+    "name_de": "Klares Ziel",
+    "description": "Makes steady progress and resists discouragement.",
+    "description_de": "Macht stetige Fortschritte und widersteht Entmutigung.",
+    "kind": "positive",
+    "effects": {
+      "xp": 0.06,
+      "status_resistance": 0.012
+    },
+    "weight": 1,
+    "excludes": [
+      "slow_learner",
+      "pessimistic"
+    ]
+  },
+  {
+    "id": "finisher_instinct",
+    "name": "Finisher Instinct",
+    "name_de": "Abschlussinstinkt",
+    "description": "Recognizes moments of vulnerability and strikes with unusual precision.",
+    "description_de": "Erkennt Momente der Verwundbarkeit und handelt besonders präzise.",
+    "kind": "positive",
+    "effects": {
+      "crit_damage": 0.065,
+      "crit": 0.008
+    },
+    "weight": 1,
+    "excludes": [
+      "hesitant"
+    ]
+  },
+  {
+    "id": "adaptable",
+    "name": "Adaptable",
+    "name_de": "Anpassungsfähig",
+    "description": "Learns from new companions and changing circumstances.",
+    "description_de": "Lernt von neuen Gefährten und wechselnden Umständen.",
+    "kind": "positive",
+    "effects": {
+      "xp": 0.035,
+      "team_synergy": 0.023
+    },
+    "weight": 1,
+    "excludes": [
+      "rigid"
+    ]
+  },
+  {
+    "id": "fragile",
+    "name": "Fragile",
+    "name_de": "Zerbrechlich",
+    "description": "Has smaller physical reserves than peers.",
+    "description_de": "Besitzt geringere körperliche Reserven als vergleichbare Personen.",
+    "kind": "negative",
+    "effects": {
+      "hp": -0.055
+    },
+    "weight": 1,
+    "excludes": [
+      "tough",
+      "durable"
+    ]
+  },
+  {
+    "id": "impatient",
+    "name": "Impatient",
+    "name_de": "Ungeduldig",
+    "description": "Is more easily unsettled when an opportunity does not arrive immediately.",
+    "description_de": "Lässt sich leichter verunsichern, wenn eine Gelegenheit nicht sofort eintritt.",
+    "kind": "negative",
+    "effects": {
+      "status_resistance": -0.026
+    },
+    "weight": 1,
+    "excludes": [
+      "patient",
+      "iron_will",
+      "disciplined"
+    ]
+  },
+  {
+    "id": "clumsy",
+    "name": "Clumsy",
+    "name_de": "Tollpatschig",
+    "description": "Sometimes misjudges distance or timing.",
+    "description_de": "Schätzt Distanz oder Timing mitunter falsch ein.",
+    "kind": "negative",
+    "effects": {
+      "accuracy": -0.025,
+      "evasion": -0.009
+    },
+    "weight": 1,
+    "excludes": [
+      "nimble",
+      "eagle_eye"
+    ]
+  },
+  {
+    "id": "reckless",
+    "name": "Reckless",
+    "name_de": "Leichtsinnig",
+    "description": "Leaves openings by committing too early.",
+    "description_de": "Öffnet Lücken durch voreiliges Handeln.",
+    "kind": "negative",
+    "effects": {
+      "defense": -0.045
+    },
+    "weight": 1,
+    "excludes": [
+      "steadfast",
+      "guardian_instinct",
+      "counter_pressure"
+    ]
+  },
+  {
+    "id": "slow_learner",
+    "name": "Slow Learner",
+    "name_de": "Langsamlerner",
+    "description": "Requires a little more repetition to internalize lessons.",
+    "description_de": "Benötigt etwas mehr Wiederholung, um Lektionen zu verinnerlichen.",
+    "kind": "negative",
+    "effects": {
+      "xp": -0.1
+    },
+    "weight": 1,
+    "excludes": [
+      "quick_learner",
+      "clear_purpose"
+    ]
+  },
+  {
+    "id": "distracted",
+    "name": "Distracted",
+    "name_de": "Leicht ablenkbar",
+    "description": "Misses useful observations when attention drifts.",
+    "description_de": "Übersieht nützliche Beobachtungen, wenn die Aufmerksamkeit nachlässt.",
+    "kind": "negative",
+    "effects": {
+      "attribute:perception": -0.045,
+      "accuracy": -0.008
+    },
+    "weight": 1,
+    "excludes": [
+      "observant",
+      "focused"
+    ]
+  },
+  {
+    "id": "vulnerable",
+    "name": "Vulnerable",
+    "name_de": "Verwundbar",
+    "description": "Is somewhat more susceptible to adverse effects.",
+    "description_de": "Ist etwas anfälliger für nachteilige Einflüsse.",
+    "kind": "negative",
+    "effects": {
+      "status_resistance": -0.03,
+      "resistance": -0.01
+    },
+    "weight": 1,
+    "excludes": [
+      "iron_will",
+      "resilient"
+    ]
+  },
+  {
+    "id": "exhaustible",
+    "name": "Exhaustible",
+    "name_de": "Schnell erschöpft",
+    "description": "Needs longer to regain a comfortable rhythm.",
+    "description_de": "Benötigt länger, um einen angenehmen Rhythmus wiederzufinden.",
+    "kind": "negative",
+    "effects": {
+      "resource_regen": -0.12
+    },
+    "weight": 1,
+    "excludes": [
+      "enduring",
+      "renewed_vigor"
+    ]
+  },
+  {
+    "id": "lethargic",
+    "name": "Lethargic",
+    "name_de": "Träge",
+    "description": "Takes longer to respond to new developments.",
+    "description_de": "Reagiert langsamer auf neue Entwicklungen.",
+    "kind": "negative",
+    "effects": {
+      "initiative": -0.045
+    },
+    "weight": 1,
+    "excludes": [
+      "swift"
+    ]
+  },
+  {
+    "id": "unlucky",
+    "name": "Unlucky",
+    "name_de": "Pechvogel",
+    "description": "Rare opportunities are less likely to become exceptional successes.",
+    "description_de": "Seltene Gelegenheiten führen seltener zu außergewöhnlichen Erfolgen.",
+    "kind": "negative",
+    "effects": {
+      "crit": -0.018
+    },
+    "weight": 1,
+    "excludes": [
+      "lucky"
+    ]
+  },
+  {
+    "id": "aloof",
+    "name": "Aloof",
+    "name_de": "Distanziert",
+    "description": "Has trouble participating in established group routines.",
+    "description_de": "Hat Schwierigkeiten, sich in eingespielte Gruppenabläufe einzufügen.",
+    "kind": "negative",
+    "effects": {
+      "team_synergy": -0.035
+    },
+    "weight": 1,
+    "excludes": [
+      "loyal"
+    ]
+  },
+  {
+    "id": "wasteful",
+    "name": "Wasteful",
+    "name_de": "Verschwenderisch",
+    "description": "Overuses supplies during travel and preparation.",
+    "description_de": "Verbraucht bei Reisen und Vorbereitung zu viele Vorräte.",
+    "kind": "negative",
+    "effects": {
+      "expedition_reward": -0.09
+    },
+    "weight": 1,
+    "excludes": [
+      "resourceful",
+      "supply_sense"
+    ]
+  },
+  {
+    "id": "faint_hearted",
+    "name": "Faint-Hearted",
+    "name_de": "Kleinmütig",
+    "description": "Finds it harder to benefit from recovery under severe pressure.",
+    "description_de": "Profitiert unter starkem Druck weniger von Erholung.",
+    "kind": "negative",
+    "effects": {
+      "low_hp_healing": -0.075
+    },
+    "weight": 1,
+    "excludes": [
+      "survivor"
+    ]
+  },
+  {
+    "id": "uncooperative",
+    "name": "Uncooperative",
+    "name_de": "Unkooperativ",
+    "description": "Makes it harder for nearby companions to coordinate.",
+    "description_de": "Erschwert benachbarten Gefährten die Koordination.",
+    "kind": "negative",
+    "effects": {
+      "team_support": -0.018
+    },
+    "weight": 1,
+    "excludes": [
+      "leadership"
+    ]
+  },
+  {
+    "id": "short_sighted",
+    "name": "Short-Sighted",
+    "name_de": "Kurzsichtig",
+    "description": "Misses fine opportunities at a distance during conflict.",
+    "description_de": "Übersieht feine Gelegenheiten in der Distanz eines Konflikts.",
+    "kind": "negative",
+    "effects": {
+      "accuracy": -0.018,
+      "crit": -0.008
+    },
+    "weight": 1,
+    "excludes": [
+      "eagle_eye"
+    ]
+  },
+  {
+    "id": "weak_grip",
+    "name": "Weak Grip",
+    "name_de": "Schwacher Griff",
+    "description": "Struggles with demanding forceful tasks.",
+    "description_de": "Hat Schwierigkeiten mit anspruchsvollen kraftvollen Aufgaben.",
+    "kind": "negative",
+    "effects": {
+      "attribute:strength": -0.045,
+      "attack": -0.01
+    },
+    "weight": 1,
+    "excludes": [
+      "strong_grip",
+      "hard_hitter"
+    ]
+  },
+  {
+    "id": "shaky_hands",
+    "name": "Shaky Hands",
+    "name_de": "Unsichere Hände",
+    "description": "Fine control falters under sustained pressure.",
+    "description_de": "Feine Kontrolle lässt unter anhaltendem Druck nach.",
+    "kind": "negative",
+    "effects": {
+      "attribute:dexterity": -0.04,
+      "accuracy": -0.012
+    },
+    "weight": 1,
+    "excludes": [
+      "steady_hands"
+    ]
+  },
+  {
+    "id": "heavy_footed",
+    "name": "Heavy-Footed",
+    "name_de": "Schwerfällig",
+    "description": "Changes direction less easily than companions.",
+    "description_de": "Wechselt weniger leicht die Richtung als Gefährten.",
+    "kind": "negative",
+    "effects": {
+      "attribute:agility": -0.04,
+      "evasion": -0.015
+    },
+    "weight": 1,
+    "excludes": [
+      "nimble",
+      "light_step"
+    ]
+  },
+  {
+    "id": "scatterbrained",
+    "name": "Scatterbrained",
+    "name_de": "Zerstreut",
+    "description": "Has difficulty connecting complex instructions and changes.",
+    "description_de": "Hat Schwierigkeiten, komplexe Anweisungen und Veränderungen zu verbinden.",
+    "kind": "negative",
+    "effects": {
+      "attribute:intelligence": -0.04,
+      "status_accuracy": -0.014
+    },
+    "weight": 1,
+    "excludes": [
+      "analytical",
+      "focused"
+    ]
+  },
+  {
+    "id": "abrasive",
+    "name": "Abrasive",
+    "name_de": "Schroff",
+    "description": "Communicates with an edge that discourages collaboration.",
+    "description_de": "Kommuniziert schroff und erschwert Zusammenarbeit.",
+    "kind": "negative",
+    "effects": {
+      "attribute:charisma": -0.045,
+      "team_support": -0.01
+    },
+    "weight": 1,
+    "excludes": [
+      "charismatic"
+    ]
+  },
+  {
+    "id": "frail",
+    "name": "Frail",
+    "name_de": "Kränklich",
+    "description": "Faces a slightly lower level of physical stamina.",
+    "description_de": "Besitzt etwas geringere körperliche Ausdauer.",
+    "kind": "negative",
+    "effects": {
+      "attribute:vitality": -0.045,
+      "hp": -0.015
+    },
+    "weight": 1,
+    "excludes": [
+      "vigorous",
+      "enduring"
+    ]
+  },
+  {
+    "id": "nervous",
+    "name": "Nervous",
+    "name_de": "Nervös",
+    "description": "Has difficulty maintaining composure in difficult moments.",
+    "description_de": "Hat Schwierigkeiten, in schwierigen Momenten die Fassung zu bewahren.",
+    "kind": "negative",
+    "effects": {
+      "attribute:willpower": -0.035,
+      "status_resistance": -0.015
+    },
+    "weight": 1,
+    "excludes": [
+      "steadfast",
+      "cool_headed"
+    ]
+  },
+  {
+    "id": "forgetful",
+    "name": "Forgetful",
+    "name_de": "Vergesslich",
+    "description": "Frequently needs to revisit learned procedures.",
+    "description_de": "Muss erlernte Abläufe häufiger wiederholen.",
+    "kind": "negative",
+    "effects": {
+      "xp": -0.055,
+      "attribute:intelligence": -0.022
+    },
+    "weight": 1,
+    "excludes": [
+      "quick_learner",
+      "field_scholar"
+    ]
+  },
+  {
+    "id": "callous",
+    "name": "Callous",
+    "name_de": "Gefühlskalt",
+    "description": "Offers less effective care to companions.",
+    "description_de": "Bietet Gefährten weniger wirksame Hilfe.",
+    "kind": "negative",
+    "effects": {
+      "support_healing": -0.075
+    },
+    "weight": 1,
+    "excludes": [
+      "caregiver",
+      "rescue_minded"
+    ],
+    "class_tags": [
+      "heal",
+      "healing",
+      "healer",
+      "support",
+      "cleanse"
+    ]
+  },
+  {
+    "id": "erratic",
+    "name": "Erratic",
+    "name_de": "Unbeständig",
+    "description": "A fluctuating rhythm wastes resources and attention.",
+    "description_de": "Ein schwankender Rhythmus verschwendet Ressourcen und Aufmerksamkeit.",
+    "kind": "negative",
+    "effects": {
+      "resource_regen": -0.07,
+      "accuracy": -0.008
+    },
+    "weight": 1,
+    "excludes": [
+      "disciplined"
+    ]
+  },
+  {
+    "id": "uncertain",
+    "name": "Uncertain",
+    "name_de": "Unsicher",
+    "description": "Hesitates when applying difficult specialist effects.",
+    "description_de": "Zögert beim Anwenden schwieriger Spezialeffekte.",
+    "kind": "negative",
+    "effects": {
+      "status_accuracy": -0.03
+    },
+    "weight": 1,
+    "excludes": [
+      "keen_judgment"
+    ]
+  },
+  {
+    "id": "brittle",
+    "name": "Brittle",
+    "name_de": "Spröde",
+    "description": "Does not handle sustained combat strain well.",
+    "description_de": "Verträgt anhaltende Kampfbelastung weniger gut.",
+    "kind": "negative",
+    "effects": {
+      "resistance": -0.022,
+      "defense": -0.012
+    },
+    "weight": 1,
+    "excludes": [
+      "durable"
+    ]
+  },
+  {
+    "id": "pessimistic",
+    "name": "Pessimistic",
+    "name_de": "Pessimistisch",
+    "description": "Setbacks reduce motivation and morale within the group.",
+    "description_de": "Rückschläge mindern Motivation und Moral innerhalb der Gruppe.",
+    "kind": "negative",
+    "effects": {
+      "xp": -0.025,
+      "team_support": -0.012
+    },
+    "weight": 1,
+    "excludes": [
+      "optimistic",
+      "clear_purpose"
+    ]
+  },
+  {
+    "id": "panic_prone",
+    "name": "Panic-Prone",
+    "name_de": "Panikanfällig",
+    "description": "Performs less effectively at critically low health.",
+    "description_de": "Agiert bei kritisch niedrigen Lebenspunkten weniger wirksam.",
+    "kind": "negative",
+    "effects": {
+      "low_hp_damage": -0.08,
+      "status_resistance": -0.012
+    },
+    "weight": 1,
+    "excludes": [
+      "cool_headed",
+      "thrives_under_pressure"
+    ]
+  },
+  {
+    "id": "dependent",
+    "name": "Dependent",
+    "name_de": "Abhängig",
+    "description": "Loses confidence when no other companion remains standing.",
+    "description_de": "Verliert Selbstvertrauen, wenn kein anderer Gefährte mehr aufrecht steht.",
+    "kind": "negative",
+    "effects": {
+      "last_ally_damage": -0.1
+    },
+    "weight": 1,
+    "excludes": [
+      "last_stand",
+      "lone_wolf"
+    ]
+  },
+  {
+    "id": "poor_sense_of_direction",
+    "name": "Poor Sense of Direction",
+    "name_de": "Schlechter Orientierungssinn",
+    "description": "Misses useful travel opportunities and spends extra preparation time.",
+    "description_de": "Übersieht nützliche Reisemöglichkeiten und braucht mehr Vorbereitung.",
+    "kind": "negative",
+    "effects": {
+      "expedition_reward": -0.06,
+      "initiative": -0.012
+    },
+    "weight": 1,
+    "excludes": [
+      "pathfinder"
+    ]
+  },
+  {
+    "id": "healing_averse",
+    "name": "Healing-Averse",
+    "name_de": "Heilungsscheu",
+    "description": "Struggles to accept aid when seriously weakened.",
+    "description_de": "Hat Schwierigkeiten, bei starker Schwächung Hilfe anzunehmen.",
+    "kind": "negative",
+    "effects": {
+      "low_hp_healing": -0.09
+    },
+    "weight": 1,
+    "excludes": [
+      "survivor"
+    ]
+  },
+  {
+    "id": "rigid",
+    "name": "Rigid",
+    "name_de": "Unflexibel",
+    "description": "Needs settled routines and has trouble adapting to unfamiliar teams.",
+    "description_de": "Braucht feste Abläufe und passt sich fremden Teams schwerer an.",
+    "kind": "negative",
+    "effects": {
+      "team_synergy": -0.025,
+      "xp": -0.035
+    },
+    "weight": 1,
+    "excludes": [
+      "adaptable"
+    ]
+  },
+  {
+    "id": "hesitant",
+    "name": "Hesitant",
+    "name_de": "Zögerlich",
+    "description": "Rare critical opportunities are not exploited as effectively.",
+    "description_de": "Seltene kritische Gelegenheiten werden weniger wirksam ausgeschöpft.",
+    "kind": "negative",
+    "effects": {
+      "crit_damage": -0.06,
+      "initiative": -0.012
+    },
+    "weight": 1,
+    "excludes": [
+      "finisher_instinct"
+    ]
+  },
+  {
+    "id": "slow_starter",
+    "name": "Slow Starter",
+    "name_de": "Spätstarter",
+    "description": "Needs more time to build up a reliable pace.",
+    "description_de": "Benötigt mehr Zeit, um ein verlässliches Tempo aufzubauen.",
+    "kind": "negative",
+    "effects": {
+      "initiative": -0.03,
+      "resource_regen": -0.035
+    },
+    "weight": 1,
+    "excludes": [
+      "swift"
+    ]
+  },
+  {
+    "id": "poor_stamina",
+    "name": "Poor Stamina",
+    "name_de": "Geringe Kondition",
+    "description": "Fatigue appears sooner than expected during long effort.",
+    "description_de": "Erschöpfung tritt bei langer Anstrengung früher als erwartet ein.",
+    "kind": "negative",
+    "effects": {
+      "attribute:endurance": -0.045,
+      "resource_regen": -0.035
+    },
+    "weight": 1,
+    "excludes": [
+      "enduring"
+    ]
+  },
+  {
+    "id": "glass_cannon",
+    "name": "Glass Cannon",
+    "name_de": "Glaskanone",
+    "description": "Trades physical resilience for increased offensive output.",
+    "description_de": "Tauscht körperliche Widerstandsfähigkeit gegen erhöhten offensiven Ertrag.",
+    "kind": "mixed",
+    "effects": {
+      "attack": 0.075,
+      "hp": -0.075,
+      "defense": -0.025
+    },
+    "weight": 1,
+    "excludes": [
+      "tough",
+      "fragile",
+      "bulwark"
+    ]
+  },
+  {
+    "id": "berserker",
+    "name": "Berserker",
+    "name_de": "Berserker",
+    "description": "Becomes more dangerous at low health, but leaves defensive openings.",
+    "description_de": "Wird bei niedrigen Lebenspunkten gefährlicher, lässt aber defensive Lücken.",
+    "kind": "mixed",
+    "effects": {
+      "low_hp_damage": 0.105,
+      "defense": -0.03
+    },
+    "weight": 1,
+    "excludes": [
+      "calculated",
+      "panic_prone"
+    ]
+  },
+  {
+    "id": "lone_wolf",
+    "name": "Lone Wolf",
+    "name_de": "Einzelgänger",
+    "description": "Fights hardest alone and gains less from group combinations.",
+    "description_de": "Kämpft allein am entschlossensten und profitiert weniger von Gruppen-Kombinationen.",
+    "kind": "mixed",
+    "effects": {
+      "last_ally_damage": 0.1,
+      "team_synergy": -0.045
+    },
+    "weight": 1,
+    "excludes": [
+      "loyal",
+      "dependent",
+      "last_stand"
+    ]
+  },
+  {
+    "id": "perfectionist",
+    "name": "Perfectionist",
+    "name_de": "Perfektionist",
+    "description": "Refines precise actions but sacrifices quick reactions.",
+    "description_de": "Verfeinert präzise Aktionen, opfert dafür schnelle Reaktionen.",
+    "kind": "mixed",
+    "effects": {
+      "accuracy": 0.032,
+      "initiative": -0.045
+    },
+    "weight": 1,
+    "excludes": [
+      "improviser"
+    ]
+  },
+  {
+    "id": "fearless",
+    "name": "Fearless",
+    "name_de": "Furchtlos",
+    "description": "Resists intimidation but does not readily avoid incoming danger.",
+    "description_de": "Widersteht Einschüchterung, weicht Gefahren aber weniger bereitwillig aus.",
+    "kind": "mixed",
+    "effects": {
+      "status_resistance": 0.042,
+      "evasion": -0.025
+    },
+    "weight": 1,
+    "excludes": [
+      "nervous",
+      "panic_prone"
+    ]
+  },
+  {
+    "id": "risk_taker",
+    "name": "Risk Taker",
+    "name_de": "Risikofreudig",
+    "description": "Wagers defense on unusually decisive openings.",
+    "description_de": "Setzt Verteidigung für besonders entscheidende Gelegenheiten aufs Spiel.",
+    "kind": "mixed",
+    "effects": {
+      "crit": 0.035,
+      "defense": -0.055
+    },
+    "weight": 1,
+    "excludes": [
+      "calculated",
+      "cautious"
+    ]
+  },
+  {
+    "id": "bulwark",
+    "name": "Bulwark",
+    "name_de": "Bollwerk",
+    "description": "Builds a stronger defensive stance at the expense of speed and force.",
+    "description_de": "Baut eine stärkere Verteidigung auf Kosten von Tempo und Kraft auf.",
+    "kind": "mixed",
+    "effects": {
+      "defense": 0.065,
+      "attack": -0.035,
+      "initiative": -0.025
+    },
+    "weight": 1,
+    "excludes": [
+      "glass_cannon"
+    ]
+  },
+  {
+    "id": "cautious",
+    "name": "Cautious",
+    "name_de": "Vorsichtig",
+    "description": "Avoids errors and danger but commits to actions more slowly.",
+    "description_de": "Vermeidet Fehler und Gefahren, entscheidet sich aber langsamer.",
+    "kind": "mixed",
+    "effects": {
+      "evasion": 0.025,
+      "status_resistance": 0.018,
+      "initiative": -0.04
+    },
+    "weight": 1,
+    "excludes": [
+      "reckless",
+      "risk_taker"
+    ]
+  },
+  {
+    "id": "calculated",
+    "name": "Calculated",
+    "name_de": "Abwägend",
+    "description": "Maintains controlled accuracy but avoids spontaneous critical openings.",
+    "description_de": "Bewahrt kontrollierte Präzision, meidet aber spontane kritische Gelegenheiten.",
+    "kind": "mixed",
+    "effects": {
+      "accuracy": 0.025,
+      "status_accuracy": 0.015,
+      "crit": -0.018
+    },
+    "weight": 1,
+    "excludes": [
+      "berserker",
+      "risk_taker"
+    ]
+  },
+  {
+    "id": "improviser",
+    "name": "Improviser",
+    "name_de": "Improvisationstalent",
+    "description": "Responds quickly and creatively while accepting inconsistent precision.",
+    "description_de": "Reagiert schnell und kreativ, akzeptiert aber unbeständige Präzision.",
+    "kind": "mixed",
+    "effects": {
+      "initiative": 0.04,
+      "xp": 0.035,
+      "accuracy": -0.022
+    },
+    "weight": 1,
+    "excludes": [
+      "perfectionist"
+    ]
+  },
+  {
+    "id": "adrenaline_rush",
+    "name": "Adrenaline Rush",
+    "name_de": "Adrenalinschub",
+    "description": "Moves quickly and hits hard when hurt, but burns energy.",
+    "description_de": "Bewegt sich schnell und agiert kraftvoll bei Verletzungen, verbraucht aber Energie.",
+    "kind": "mixed",
+    "effects": {
+      "low_hp_damage": 0.07,
+      "initiative": 0.025,
+      "resource_regen": -0.07
+    },
+    "weight": 1
+  },
+  {
+    "id": "slow_and_steady",
+    "name": "Slow and Steady",
+    "name_de": "Langsam und stetig",
+    "description": "Conserves energy and resists strain at the expense of speed.",
+    "description_de": "Spart Energie und widersteht Belastung auf Kosten des Tempos.",
+    "kind": "mixed",
+    "effects": {
+      "resource_regen": 0.09,
+      "resistance": 0.012,
+      "initiative": -0.05
+    },
+    "weight": 1
+  },
+  {
+    "id": "relentless",
+    "name": "Relentless",
+    "name_de": "Unnachgiebig",
+    "description": "Continues attacking when weakened, but accepts less incoming aid.",
+    "description_de": "Agiert bei Schwächung weiter entschlossen, nimmt aber weniger Hilfe an.",
+    "kind": "mixed",
+    "effects": {
+      "low_hp_damage": 0.075,
+      "low_hp_healing": -0.045
+    },
+    "weight": 1
+  },
+  {
+    "id": "devoted_support",
+    "name": "Devoted Support",
+    "name_de": "Hingebungsvoll",
+    "description": "Prioritizes the wellbeing of companions over personal offensive power.",
+    "description_de": "Stellt das Wohl der Gefährten über die eigene offensive Kraft.",
+    "kind": "mixed",
+    "effects": {
+      "support_healing": 0.075,
+      "team_support": 0.015,
+      "attack": -0.025
+    },
+    "weight": 1,
+    "class_tags": [
+      "support",
+      "heal",
+      "healing",
+      "healer",
+      "cleanse"
+    ]
+  },
+  {
+    "id": "stern_leader",
+    "name": "Stern Leader",
+    "name_de": "Strenge Führung",
+    "description": "Creates strong group discipline but has lower personal morale when unassisted.",
+    "description_de": "Erzeugt starke Gruppendisziplin, besitzt allein aber geringere Moral.",
+    "kind": "mixed",
+    "effects": {
+      "team_support": 0.035,
+      "last_ally_damage": -0.06
+    },
+    "weight": 1,
+    "class_tags": [
+      "support",
+      "guard",
+      "tank",
+      "control",
+      "buff"
+    ]
+  },
+  {
+    "id": "practical",
+    "name": "Practical",
+    "name_de": "Pragmatisch",
+    "description": "Finds material rewards more easily while learning formal lessons more slowly.",
+    "description_de": "Findet materielle Belohnungen leichter, lernt formale Lektionen jedoch langsamer.",
+    "kind": "mixed",
+    "effects": {
+      "expedition_reward": 0.1,
+      "xp": -0.045
+    },
+    "weight": 1
+  },
+  {
+    "id": "bookworm",
+    "name": "Bookworm",
+    "name_de": "Bücherwurm",
+    "description": "Internalizes new knowledge but is less prepared for physically demanding encounters.",
+    "description_de": "Verinnerlicht neues Wissen, ist aber weniger auf körperlich fordernde Begegnungen vorbereitet.",
+    "kind": "mixed",
+    "effects": {
+      "xp": 0.085,
+      "attribute:intelligence": 0.035,
+      "hp": -0.04
+    },
+    "weight": 1
+  },
+  {
+    "id": "restless",
+    "name": "Restless",
+    "name_de": "Ruhelos",
+    "description": "Acts quickly but struggles against disruptive influences.",
+    "description_de": "Agiert schnell, hat aber Schwierigkeiten mit störenden Einflüssen.",
+    "kind": "mixed",
+    "effects": {
+      "initiative": 0.055,
+      "status_resistance": -0.025
+    },
+    "weight": 1
+  },
+  {
+    "id": "heavy_build",
+    "name": "Heavy Build",
+    "name_de": "Massiger Körperbau",
+    "description": "Has strong physical reserves and force at the expense of agility.",
+    "description_de": "Besitzt starke körperliche Reserven und Kraft auf Kosten der Beweglichkeit.",
+    "kind": "mixed",
+    "effects": {
+      "hp": 0.04,
+      "attribute:strength": 0.035,
+      "evasion": -0.022
+    },
+    "weight": 1
+  },
+  {
+    "id": "light_build",
+    "name": "Light Build",
+    "name_de": "Leichter Körperbau",
+    "description": "Moves with ease but carries fewer physical reserves.",
+    "description_de": "Bewegt sich mühelos, besitzt aber geringere körperliche Reserven.",
+    "kind": "mixed",
+    "effects": {
+      "attribute:agility": 0.04,
+      "initiative": 0.03,
+      "hp": -0.04
+    },
+    "weight": 1,
+    "excludes": [
+      "heavy_build"
+    ]
+  },
+  {
+    "id": "razor_focus",
+    "name": "Razor Focus",
+    "name_de": "Rasiermesserscharfer Fokus",
+    "description": "Channels attention into specialist effects at the cost of situational awareness.",
+    "description_de": "Bündelt Aufmerksamkeit auf Spezialeffekte auf Kosten des Situationsbewusstseins.",
+    "kind": "mixed",
+    "effects": {
+      "status_accuracy": 0.045,
+      "attribute:perception": -0.035
+    },
+    "weight": 1
+  },
+  {
+    "id": "keen_instinct",
+    "name": "Keen Instinct",
+    "name_de": "Scharfer Instinkt",
+    "description": "Reacts accurately to opportunities but struggles with formal reasoning.",
+    "description_de": "Reagiert präzise auf Gelegenheiten, hat aber Probleme mit formaler Schlussfolgerung.",
+    "kind": "mixed",
+    "effects": {
+      "accuracy": 0.023,
+      "attribute:perception": 0.03,
+      "attribute:intelligence": -0.035
+    },
+    "weight": 1
+  },
+  {
+    "id": "stubborn",
+    "name": "Stubborn",
+    "name_de": "Stur",
+    "description": "Maintains willpower while resisting new ways of learning.",
+    "description_de": "Bewahrt Willensstärke, sträubt sich aber gegen neue Lernwege.",
+    "kind": "mixed",
+    "effects": {
+      "attribute:willpower": 0.045,
+      "status_resistance": 0.017,
+      "xp": -0.04
+    },
+    "weight": 1
+  },
+  {
+    "id": "charming",
+    "name": "Charming",
+    "name_de": "Charmant",
+    "description": "Inspires allies but tends to overlook environmental details.",
+    "description_de": "Inspiriert Verbündete, übersieht jedoch mitunter Umgebungsdetails.",
+    "kind": "mixed",
+    "effects": {
+      "attribute:charisma": 0.04,
+      "team_support": 0.015,
+      "attribute:perception": -0.035
+    },
+    "weight": 1
+  },
+  {
+    "id": "ambitious",
+    "name": "Ambitious",
+    "name_de": "Ehrgeizig",
+    "description": "Learns quickly and pushes personal limits, sometimes spending resources carelessly.",
+    "description_de": "Lernt schnell und fordert sich selbst, verbraucht Ressourcen aber mitunter sorglos.",
+    "kind": "mixed",
+    "effects": {
+      "xp": 0.07,
+      "resource_regen": -0.055
+    },
+    "weight": 1
+  },
+  {
+    "id": "methodical",
+    "name": "Methodical",
+    "name_de": "Methodisch",
+    "description": "Uses resources efficiently but sees fewer spontaneous offensive openings.",
+    "description_de": "Nutzt Ressourcen effizient, erkennt aber weniger spontane offensive Gelegenheiten.",
+    "kind": "mixed",
+    "effects": {
+      "resource_regen": 0.1,
+      "crit": -0.018
+    },
+    "weight": 1
+  },
+  {
+    "id": "energy_burst",
+    "name": "Energy Burst",
+    "name_de": "Energieschub",
+    "description": "Expends energy rapidly for strong individual offensives.",
+    "description_de": "Verbraucht Energie schnell für starke individuelle Offensiven.",
+    "kind": "mixed",
+    "effects": {
+      "attack": 0.045,
+      "resource_regen": -0.09
+    },
+    "weight": 1
+  },
+  {
+    "id": "sharp_but_brittle",
+    "name": "Sharp but Brittle",
+    "name_de": "Scharf, aber spröde",
+    "description": "Earns precise successes but tolerates strain poorly.",
+    "description_de": "Erzielt präzise Erfolge, verträgt Belastung aber schlechter.",
+    "kind": "mixed",
+    "effects": {
+      "crit_damage": 0.08,
+      "resistance": -0.025
+    },
+    "weight": 1
+  },
+  {
+    "id": "tactical_coordination",
+    "name": "Tactical Coordination",
+    "name_de": "Taktische Koordination",
+    "description": "Amplifies established team routines but performs less effectively without support.",
+    "description_de": "Verstärkt eingespielte Teamabläufe, agiert ohne Unterstützung jedoch weniger wirksam.",
+    "kind": "mixed",
+    "effects": {
+      "team_synergy": 0.055,
+      "last_ally_damage": -0.08
+    },
+    "weight": 1
+  },
+  {
+    "id": "unflinching",
+    "name": "Unflinching",
+    "name_de": "Unerschütterlich",
+    "description": "Resists restrictive effects but moves less fluidly.",
+    "description_de": "Widersteht einschränkenden Effekten, bewegt sich jedoch weniger flüssig.",
+    "kind": "mixed",
+    "effects": {
+      "status_resistance": 0.032,
+      "attribute:agility": -0.045
+    },
+    "weight": 1
+  },
+  {
+    "id": "bold_explorer",
+    "name": "Bold Explorer",
+    "name_de": "Kühner Entdecker",
+    "description": "Finds remarkable expedition opportunities but reacts more impulsively under pressure.",
+    "description_de": "Findet bemerkenswerte Expeditionsgelegenheiten, reagiert unter Druck aber impulsiver.",
+    "kind": "mixed",
+    "effects": {
+      "expedition_reward": 0.12,
+      "status_resistance": -0.018
+    },
+    "weight": 1
+  },
+  {
+    "id": "steadfast_healer",
+    "name": "Steadfast Healer",
+    "name_de": "Standhafter Heiler",
+    "description": "Maximizes recovery for others while reacting more slowly.",
+    "description_de": "Maximiert die Erholung anderer, reagiert selbst jedoch langsamer.",
+    "kind": "mixed",
+    "effects": {
+      "support_healing": 0.11,
+      "initiative": -0.035
+    },
+    "weight": 1,
+    "class_tags": [
+      "heal",
+      "healing",
+      "healer",
+      "support",
+      "cleanse"
+    ]
+  },
+  {
+    "id": "endgame_specialist",
+    "name": "Endurance Specialist",
+    "name_de": "Ausdauerspezialist",
+    "description": "Conserves effort and can finish a difficult encounter, but commits less readily.",
+    "description_de": "Teilt seine Kräfte ein und kann schwierige Begegnungen beenden, handelt aber zögerlicher.",
+    "kind": "mixed",
+    "effects": {
+      "resource_regen": 0.055,
+      "last_ally_damage": 0.065,
+      "initiative": -0.025
+    },
+    "weight": 1
+  },
+  {
+    "id": "precision_payload",
+    "name": "Precision Timing",
+    "name_de": "Präzises Timing",
+    "description": "Creates powerful critical moments but lands fewer routine actions.",
+    "description_de": "Erzeugt starke kritische Momente, erreicht aber weniger alltägliche Treffer.",
+    "kind": "mixed",
+    "effects": {
+      "crit_damage": 0.09,
+      "accuracy": -0.022
+    },
+    "weight": 1
+  },
+  {
+    "id": "rescue_rush",
+    "name": "Rescue Rush",
+    "name_de": "Rettungsimpuls",
+    "description": "Responds especially effectively to urgent recovery, but neglects defensive caution.",
+    "description_de": "Reagiert bei dringender Erholung besonders wirksam, vernachlässigt aber defensive Vorsicht.",
+    "kind": "mixed",
+    "effects": {
+      "low_hp_healing": 0.09,
+      "support_healing": 0.04,
+      "defense": -0.035
+    },
+    "weight": 1
+  },
+  {
+    "id": "peer_mentor",
+    "name": "Peer Mentor",
+    "name_de": "Mentor",
+    "description": "Inspires companions and clarifies group techniques, but spends time helping others rather than personal learning.",
+    "description_de": "Inspiriert Gefährten und verdeutlicht Gruppentechniken, verbringt aber weniger Zeit mit dem eigenen Lernen.",
+    "kind": "mixed",
+    "effects": {
+      "team_support": 0.025,
+      "team_synergy": 0.03,
+      "xp": -0.04
+    },
+    "weight": 1
+  }
+]

@@ -1,0 +1,630 @@
+[
+  {
+    "id": "origin",
+    "name": "Origin",
+    "members": [
+      {
+        "id": "settlement",
+        "name": "Settlement",
+        "description": "Raised in a reclaimed neighborhood or protected settlement.",
+        "weight": 1,
+        "color": "#c1b29a",
+        "icon_prompt": "One centered original worn cartographic mark for Settlement, medium gray"
+      },
+      {
+        "id": "caravan",
+        "name": "Caravan",
+        "description": "Grew up among itinerant traders and route communities.",
+        "weight": 1,
+        "color": "#96b77b",
+        "icon_prompt": "One centered original worn cartographic mark for Caravan, medium gray"
+      },
+      {
+        "id": "ruins",
+        "name": "Ruins",
+        "description": "Found a home among abandoned city districts and reclaimed structures.",
+        "weight": 1,
+        "color": "#ca8a66",
+        "icon_prompt": "One centered original worn cartographic mark for Ruins, medium gray"
+      },
+      {
+        "id": "vault",
+        "name": "Vault",
+        "description": "Lived in an underground archive or shelter community.",
+        "weight": 1,
+        "color": "#a9956d",
+        "icon_prompt": "One centered original worn cartographic mark for Vault, medium gray"
+      },
+      {
+        "id": "workshop",
+        "name": "Workshop",
+        "description": "Learned in a restoration cooperative or mechanical enclave.",
+        "weight": 1,
+        "color": "#71b9af",
+        "icon_prompt": "One centered original worn cartographic mark for Workshop, medium gray"
+      },
+      {
+        "id": "laboratory",
+        "name": "Laboratory",
+        "description": "Came from a surviving or reclaimed research community.",
+        "weight": 1,
+        "color": "#a6adb2",
+        "icon_prompt": "One centered original worn cartographic mark for Laboratory, medium gray"
+      },
+      {
+        "id": "frontier",
+        "name": "Frontier",
+        "description": "Grew up among distant farms, forests and isolated frontier communities.",
+        "weight": 1,
+        "color": "#859fb0",
+        "icon_prompt": "One centered original worn cartographic mark for Frontier, medium gray"
+      },
+      {
+        "id": "refugee",
+        "name": "Refugee",
+        "description": "Joined displaced families recovering after recurring regional disasters.",
+        "weight": 1,
+        "color": "#a4ac70",
+        "icon_prompt": "One centered original worn cartographic mark for Refugee, medium gray"
+      }
+    ]
+  },
+  {
+    "id": "affiliation",
+    "name": "Affiliation",
+    "members": [
+      {
+        "id": "remnants",
+        "name": "The Remnants",
+        "description": "A federation of settlements founded around a shared charter, promising roads, records and accountable councils. Training and communal resources: +4% physical resistance, -4% radiation resistance.",
+        "color": "#c5b88a",
+        "weight": 1,
+        "classes": [
+          "survivor",
+          "scavenger",
+          "wasteland_ranger",
+          "scout",
+          "sentinel",
+          "mechanic",
+          "engineer",
+          "combat_medic",
+          "chemist",
+          "biohazard_specialist",
+          "tech_hunter",
+          "outrider",
+          "beast_handler",
+          "survivalist",
+          "field_commander"
+        ],
+        "resistances": {
+          "physical": 0.04,
+          "radiation": -0.04
+        },
+        "appearance": {
+          "cultural_symbol": [
+            {
+              "value": "open book inside rebuilt arch",
+              "weight": 1
+            },
+            {
+              "value": "small open book inside rebuilt arch",
+              "weight": 1
+            },
+            {
+              "value": "individual original badge",
+              "weight": 1
+            }
+          ]
+        },
+        "icon_prompt": "One original centered rusted enamel faction emblem: open book inside rebuilt arch, medium neutral gray, no lettering."
+      },
+      {
+        "id": "iron_bastion",
+        "name": "Iron Bastion",
+        "description": "Fortified enclaves grown from rescue brigades; order and collective preparedness compete with civil autonomy. Training and communal resources: +4% ballistic resistance, -4% corrosive resistance.",
+        "color": "#aab4bb",
+        "weight": 1,
+        "classes": [
+          "survivor",
+          "marauder",
+          "wasteland_ranger",
+          "gunslinger",
+          "heavy_gunner",
+          "sentinel",
+          "mechanic",
+          "engineer",
+          "combat_medic",
+          "mutant_brawler",
+          "biohazard_specialist",
+          "tech_hunter",
+          "outrider",
+          "survivalist",
+          "field_commander"
+        ],
+        "resistances": {
+          "ballistic": 0.04,
+          "corrosive": -0.04
+        },
+        "appearance": {
+          "cultural_symbol": [
+            {
+              "value": "angular iron tower enclosed by square",
+              "weight": 1
+            },
+            {
+              "value": "small angular iron tower enclosed by square",
+              "weight": 1
+            },
+            {
+              "value": "individual original badge",
+              "weight": 1
+            }
+          ]
+        },
+        "icon_prompt": "One original centered rusted enamel faction emblem: angular iron tower enclosed by square, medium neutral gray, no lettering."
+      },
+      {
+        "id": "dustwalkers",
+        "name": "Dustwalkers",
+        "description": "Nomadic route guilds maintain maps, weather records and paths between remote enclaves. Training and communal resources: +4% toxic resistance, -4% electrical resistance.",
+        "color": "#d6a168",
+        "weight": 1,
+        "classes": [
+          "survivor",
+          "scavenger",
+          "marauder",
+          "wasteland_ranger",
+          "scout",
+          "gunslinger",
+          "sentinel",
+          "mechanic",
+          "combat_medic",
+          "mutant_brawler",
+          "biohazard_specialist",
+          "saboteur",
+          "tech_hunter",
+          "outrider",
+          "beast_handler",
+          "survivalist",
+          "field_commander"
+        ],
+        "resistances": {
+          "toxic": 0.04,
+          "electrical": -0.04
+        },
+        "appearance": {
+          "cultural_symbol": [
+            {
+              "value": "wind spiral over three dunes",
+              "weight": 1
+            },
+            {
+              "value": "small wind spiral over three dunes",
+              "weight": 1
+            },
+            {
+              "value": "individual original badge",
+              "weight": 1
+            }
+          ]
+        },
+        "icon_prompt": "One original centered rusted enamel faction emblem: wind spiral over three dunes, medium neutral gray, no lettering."
+      },
+      {
+        "id": "harvest",
+        "name": "The Harvest",
+        "description": "A coalition of growers and traders cultivating reclaimed soils while debating fair allocation of scarce provisions. Training and communal resources: +4% biological resistance, -4% fire resistance.",
+        "color": "#8cae65",
+        "weight": 1,
+        "classes": [
+          "survivor",
+          "scavenger",
+          "wasteland_ranger",
+          "scout",
+          "sentinel",
+          "mechanic",
+          "engineer",
+          "combat_medic",
+          "chemist",
+          "mutant_brawler",
+          "biohazard_specialist",
+          "outrider",
+          "beast_handler",
+          "survivalist",
+          "field_commander"
+        ],
+        "resistances": {
+          "biological": 0.04,
+          "fire": -0.04
+        },
+        "appearance": {
+          "cultural_symbol": [
+            {
+              "value": "green sprout within broken wheel",
+              "weight": 1
+            },
+            {
+              "value": "small green sprout within broken wheel",
+              "weight": 1
+            },
+            {
+              "value": "individual original badge",
+              "weight": 1
+            }
+          ]
+        },
+        "icon_prompt": "One original centered rusted enamel faction emblem: green sprout within broken wheel, medium neutral gray, no lettering."
+      },
+      {
+        "id": "rustborn_collective",
+        "name": "Rustborn Collective",
+        "description": "A decentralized workshop cooperative restoring obsolete machinery and exchanging repair knowledge across lineages. Training and communal resources: +4% electrical resistance, -4% biological resistance.",
+        "color": "#ba7957",
+        "weight": 1,
+        "classes": [
+          "survivor",
+          "scavenger",
+          "wasteland_ranger",
+          "gunslinger",
+          "heavy_gunner",
+          "sentinel",
+          "mechanic",
+          "engineer",
+          "combat_medic",
+          "chemist",
+          "biohazard_specialist",
+          "saboteur",
+          "tech_hunter",
+          "outrider",
+          "survivalist",
+          "field_commander"
+        ],
+        "resistances": {
+          "electrical": 0.04,
+          "biological": -0.04
+        },
+        "appearance": {
+          "cultural_symbol": [
+            {
+              "value": "copper gear enclosing rivet",
+              "weight": 1
+            },
+            {
+              "value": "small copper gear enclosing rivet",
+              "weight": 1
+            },
+            {
+              "value": "individual original badge",
+              "weight": 1
+            }
+          ]
+        },
+        "icon_prompt": "One original centered rusted enamel faction emblem: copper gear enclosing rivet, medium neutral gray, no lettering."
+      },
+      {
+        "id": "helix_division",
+        "name": "Helix Division",
+        "description": "Surviving research communities seek explanations for altered life; reformers oppose remnants of old secrecy. Training and communal resources: +4% chemical resistance, -4% blunt resistance.",
+        "color": "#75b7aa",
+        "weight": 1,
+        "classes": [
+          "survivor",
+          "scavenger",
+          "scout",
+          "sentinel",
+          "mechanic",
+          "engineer",
+          "combat_medic",
+          "chemist",
+          "mutant_brawler",
+          "biohazard_specialist",
+          "saboteur",
+          "tech_hunter",
+          "beast_handler",
+          "survivalist",
+          "field_commander"
+        ],
+        "resistances": {
+          "chemical": 0.04,
+          "blunt": -0.04
+        },
+        "appearance": {
+          "cultural_symbol": [
+            {
+              "value": "intertwined blue-green cell strands",
+              "weight": 1
+            },
+            {
+              "value": "small intertwined blue-green cell strands",
+              "weight": 1
+            },
+            {
+              "value": "individual original badge",
+              "weight": 1
+            }
+          ]
+        },
+        "icon_prompt": "One original centered rusted enamel faction emblem: intertwined blue-green cell strands, medium neutral gray, no lettering."
+      },
+      {
+        "id": "ash_raiders",
+        "name": "Ash Raiders",
+        "description": "Loose bands compete for salvage and autonomy, ranging from opportunists to communities refusing outside control. Training and communal resources: +4% slashing resistance, -4% chemical resistance.",
+        "color": "#bd6554",
+        "weight": 1,
+        "classes": [
+          "survivor",
+          "scavenger",
+          "marauder",
+          "wasteland_ranger",
+          "scout",
+          "gunslinger",
+          "heavy_gunner",
+          "sentinel",
+          "mechanic",
+          "mutant_brawler",
+          "biohazard_specialist",
+          "saboteur",
+          "tech_hunter",
+          "outrider",
+          "beast_handler",
+          "survivalist",
+          "field_commander"
+        ],
+        "resistances": {
+          "slashing": 0.04,
+          "chemical": -0.04
+        },
+        "appearance": {
+          "cultural_symbol": [
+            {
+              "value": "red triangular ash plume",
+              "weight": 1
+            },
+            {
+              "value": "small red triangular ash plume",
+              "weight": 1
+            },
+            {
+              "value": "individual original badge",
+              "weight": 1
+            }
+          ]
+        },
+        "icon_prompt": "One original centered rusted enamel faction emblem: red triangular ash plume, medium neutral gray, no lettering."
+      },
+      {
+        "id": "forgotten",
+        "name": "The Forgotten",
+        "description": "Mutants and other displaced survivors established an inclusive refuge; their internal policies range from isolation to diplomacy. Training and communal resources: +4% radiation resistance, -4% fire resistance.",
+        "color": "#ba9e8d",
+        "weight": 1,
+        "classes": [
+          "survivor",
+          "scavenger",
+          "marauder",
+          "wasteland_ranger",
+          "scout",
+          "sentinel",
+          "mechanic",
+          "combat_medic",
+          "chemist",
+          "mutant_brawler",
+          "biohazard_specialist",
+          "saboteur",
+          "outrider",
+          "beast_handler",
+          "survivalist",
+          "field_commander"
+        ],
+        "resistances": {
+          "radiation": 0.04,
+          "fire": -0.04
+        },
+        "appearance": {
+          "cultural_symbol": [
+            {
+              "value": "broken circle with shelter arch",
+              "weight": 1
+            },
+            {
+              "value": "small broken circle with shelter arch",
+              "weight": 1
+            },
+            {
+              "value": "individual original badge",
+              "weight": 1
+            }
+          ]
+        },
+        "icon_prompt": "One original centered rusted enamel faction emblem: broken circle with shelter arch, medium neutral gray, no lettering."
+      },
+      {
+        "id": "white_lanterns",
+        "name": "White Lanterns",
+        "description": "Neutral aid networks operate clinics and negotiated shelter routes across conflicting borders. Training and communal resources: +4% toxic resistance, -4% explosive resistance.",
+        "color": "#e0ded1",
+        "weight": 1,
+        "classes": [
+          "survivor",
+          "scavenger",
+          "wasteland_ranger",
+          "scout",
+          "sentinel",
+          "mechanic",
+          "engineer",
+          "combat_medic",
+          "chemist",
+          "mutant_brawler",
+          "biohazard_specialist",
+          "tech_hunter",
+          "outrider",
+          "beast_handler",
+          "survivalist",
+          "field_commander"
+        ],
+        "resistances": {
+          "toxic": 0.04,
+          "explosive": -0.04
+        },
+        "appearance": {
+          "cultural_symbol": [
+            {
+              "value": "white lamp in charcoal ring",
+              "weight": 1
+            },
+            {
+              "value": "small white lamp in charcoal ring",
+              "weight": 1
+            },
+            {
+              "value": "individual original badge",
+              "weight": 1
+            }
+          ]
+        },
+        "icon_prompt": "One original centered rusted enamel faction emblem: white lamp in charcoal ring, medium neutral gray, no lettering."
+      },
+      {
+        "id": "black_road_syndicate",
+        "name": "Black Road Syndicate",
+        "description": "Trade intermediaries traverse forbidden corridors and bargain with rival enclaves; obligations and ambition pull them apart. Training and communal resources: +4% piercing resistance, -4% radiation resistance.",
+        "color": "#907e99",
+        "weight": 1,
+        "classes": [
+          "survivor",
+          "scavenger",
+          "marauder",
+          "wasteland_ranger",
+          "scout",
+          "gunslinger",
+          "heavy_gunner",
+          "sentinel",
+          "mechanic",
+          "engineer",
+          "combat_medic",
+          "chemist",
+          "biohazard_specialist",
+          "saboteur",
+          "tech_hunter",
+          "outrider",
+          "survivalist",
+          "field_commander"
+        ],
+        "resistances": {
+          "piercing": 0.04,
+          "radiation": -0.04
+        },
+        "appearance": {
+          "cultural_symbol": [
+            {
+              "value": "black winding road inside copper hexagon",
+              "weight": 1
+            },
+            {
+              "value": "small black winding road inside copper hexagon",
+              "weight": 1
+            },
+            {
+              "value": "individual original badge",
+              "weight": 1
+            }
+          ]
+        },
+        "icon_prompt": "One original centered rusted enamel faction emblem: black winding road inside copper hexagon, medium neutral gray, no lettering."
+      },
+      {
+        "id": "vaultkeepers",
+        "name": "Vaultkeepers",
+        "description": "Archivists preserve old records and fictional devices while disagreeing over how freely knowledge should circulate. Training and communal resources: +4% radiation resistance, -4% corrosive resistance.",
+        "color": "#c6bd79",
+        "weight": 1,
+        "classes": [
+          "survivor",
+          "scavenger",
+          "wasteland_ranger",
+          "scout",
+          "sentinel",
+          "mechanic",
+          "engineer",
+          "combat_medic",
+          "chemist",
+          "biohazard_specialist",
+          "saboteur",
+          "tech_hunter",
+          "outrider",
+          "survivalist",
+          "field_commander"
+        ],
+        "resistances": {
+          "radiation": 0.04,
+          "corrosive": -0.04
+        },
+        "appearance": {
+          "cultural_symbol": [
+            {
+              "value": "gold archive vault with open page",
+              "weight": 1
+            },
+            {
+              "value": "small gold archive vault with open page",
+              "weight": 1
+            },
+            {
+              "value": "individual original badge",
+              "weight": 1
+            }
+          ]
+        },
+        "icon_prompt": "One original centered rusted enamel faction emblem: gold archive vault with open page, medium neutral gray, no lettering."
+      },
+      {
+        "id": "machine_continuum",
+        "name": "Machine Continuum",
+        "description": "Autonomous machines and allied organic communities negotiate personhood, shared infrastructure and independent choices. Training and communal resources: +4% biological resistance, -4% electrical resistance.",
+        "color": "#75a9c1",
+        "weight": 1,
+        "classes": [
+          "survivor",
+          "scavenger",
+          "wasteland_ranger",
+          "scout",
+          "gunslinger",
+          "heavy_gunner",
+          "sentinel",
+          "mechanic",
+          "engineer",
+          "combat_medic",
+          "chemist",
+          "biohazard_specialist",
+          "saboteur",
+          "tech_hunter",
+          "outrider",
+          "survivalist",
+          "field_commander"
+        ],
+        "resistances": {
+          "biological": 0.04,
+          "electrical": -0.04
+        },
+        "appearance": {
+          "cultural_symbol": [
+            {
+              "value": "interlocking blue geometric circuit rings",
+              "weight": 1
+            },
+            {
+              "value": "small interlocking blue geometric circuit rings",
+              "weight": 1
+            },
+            {
+              "value": "individual original badge",
+              "weight": 1
+            }
+          ]
+        },
+        "icon_prompt": "One original centered rusted enamel faction emblem: interlocking blue geometric circuit rings, medium neutral gray, no lettering."
+      }
+    ]
+  }
+]

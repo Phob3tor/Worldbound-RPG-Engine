@@ -1,0 +1,163 @@
+{
+  "attributes": [
+    {
+      "id": "strength",
+      "name": "Strength"
+    },
+    {
+      "id": "vitality",
+      "name": "Vitality"
+    },
+    {
+      "id": "agility",
+      "name": "Agility"
+    },
+    {
+      "id": "dexterity",
+      "name": "Dexterity"
+    },
+    {
+      "id": "intelligence",
+      "name": "Intelligence"
+    },
+    {
+      "id": "perception",
+      "name": "Perception"
+    },
+    {
+      "id": "charisma",
+      "name": "Charisma"
+    },
+    {
+      "id": "endurance",
+      "name": "Endurance"
+    },
+    {
+      "id": "willpower",
+      "name": "Willpower"
+    },
+    {
+      "id": "discipline",
+      "name": "Discipline"
+    }
+  ],
+  "gender_weights": {
+    "female": 49,
+    "male": 49,
+    "nonbinary": 2
+  },
+  "stats": {
+    "hp": {
+      "base": 90,
+      "terms": {
+        "vitality": 10,
+        "endurance": 4
+      },
+      "level": 4,
+      "decimals": 0
+    },
+    "attack": {
+      "base": 9,
+      "terms": {
+        "perception": 0.45
+      },
+      "level": 0,
+      "decimals": 0,
+      "max_terms": [
+        {
+          "attributes": [
+            "strength",
+            "dexterity",
+            "intelligence"
+          ],
+          "coefficient": 1.5
+        }
+      ]
+    },
+    "defense": {
+      "base": 6,
+      "terms": {
+        "vitality": 1.15,
+        "endurance": 0.5,
+        "discipline": 0.1
+      },
+      "level": 0,
+      "decimals": 0
+    },
+    "initiative": {
+      "base": 12,
+      "terms": {
+        "agility": 1,
+        "perception": 0.43,
+        "discipline": 0.02
+      },
+      "level": 0,
+      "decimals": 0
+    },
+    "accuracy": {
+      "base": 0.77,
+      "terms": {
+        "dexterity": 0.002,
+        "perception": 0.001
+      },
+      "level": 0,
+      "decimals": 3,
+      "max": 0.98
+    },
+    "evasion": {
+      "base": 0.025,
+      "terms": {
+        "agility": 0.0016
+      },
+      "level": 0,
+      "decimals": 3,
+      "max": 0.3
+    },
+    "crit": {
+      "base": 0.05,
+      "terms": {
+        "perception": 0.002
+      },
+      "level": 0,
+      "decimals": 3,
+      "max": 0.55
+    },
+    "crit_damage": {
+      "base": 1.45,
+      "terms": {
+        "dexterity": 0.004
+      },
+      "level": 0,
+      "decimals": 3,
+      "max": 1.95
+    },
+    "status_accuracy": {
+      "base": 0.65,
+      "terms": {
+        "intelligence": 0.003
+      },
+      "level": 0,
+      "decimals": 3,
+      "max": 0.95
+    },
+    "status_resistance": {
+      "base": 0.04,
+      "terms": {
+        "willpower": 0.0035,
+        "discipline": 0.0005
+      },
+      "level": 0,
+      "decimals": 3,
+      "max": 0.65
+    },
+    "resistance": {
+      "base": 0,
+      "terms": {
+        "endurance": 0.0015
+      },
+      "level": 0,
+      "decimals": 3,
+      "max": 0.4
+    }
+  }
+}

@@ -1,3 +1,5 @@
+import {getProfile} from "./api";
+import {applyBroadcastDisplay} from "./broadcastDisplay";
 // Display configuration is data-only. IDs remain the authoritative API values.
 export type ModuleInfo = {
  id:string;name:string;version:string;genre?:string;author?:string;description?:string;long_description?:string;
@@ -28,7 +30,9 @@ export function setModule(m:ModuleInfo|null) {
  root.dataset.module=m?.id??'';
  if(root.dataset.module==='')delete root.dataset.module;
  const theme=m?.theme??{};
+ applyBroadcastDisplay(m?.id,getProfile(),theme.optionalCrt===true);
  root.dataset.worldTheme=Object.keys(theme).length&&theme.stylePreset!=='classic'?'custom':'default';
+ if(theme.stylePreset==='archive')root.dataset.themePreset='archive';else delete root.dataset.themePreset;
  for(const [key,css] of Object.entries(paletteKeys)){ const value=theme[key];root.style.removeProperty(css);if(validColor(value))root.style.setProperty(css,value)}
  for(const [key,css] of [['font','--wb-font'],['headingFont','--wb-heading']]){root.style.removeProperty(css);if(validFont(theme[key]))root.style.setProperty(css,theme[key])}
  const nextTokens=new Map<string,string>();

@@ -1,0 +1,1195 @@
+[
+  {
+    "id": "boss_eternal_presenter",
+    "name": "The Eternal Presenter",
+    "description": "A host who cannot finish a sentence changes from news to sponsor breaks and dramatic emphasis.",
+    "background": "channel_one",
+    "color": "#61cdda",
+    "faction_id": "live_action_human",
+    "archetype": "news_anchor",
+    "subtype": "live_action_human_studio_veteran",
+    "form": "Studio Veteran — original broadcast",
+    "groups": {
+      "network": "news_network"
+    },
+    "gender": "female",
+    "minion_faction_id": "spectral_broadcast",
+    "minion_archetype": "investigative_journalist",
+    "minion_subtype": "spectral_broadcast_chroma_ghost",
+    "minion_form": "Chroma Ghost — original broadcast",
+    "minion_groups": {
+      "network": "news_network"
+    },
+    "minion_gender": "male",
+    "rank": 2,
+    "level": 6,
+    "hp_factor": 1.42,
+    "attack_factor": 0.9,
+    "portrait_hint": "An original fictional 1980s television performer called The Eternal Presenter. A poised, distinctive studio personality with authentic tailored period attire. The character is recognizably drawn from a fictional Channel One broadcast. Preserve the explicitly selected visual medium and anatomical construction; this is not a recognizable real person or existing television character.",
+    "set_id": "boss_eternal_presenter_set",
+    "set_name": "The Eternal Presenter Broadcast Collection",
+    "resistances": {
+      "dramatic": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Studio Shield",
+        "description": "A finite defensive reserve appears; it can be overcome by ordinary play.",
+        "telegraph": "A finite defensive reserve appears; it can be overcome by ordinary play.",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "entry_shield": 0.06
+      },
+      {
+        "name": "Borrowed Airtime",
+        "description": "The next cue consumes a small amount of broadcast signal; basic actions remain available.",
+        "telegraph": "The next cue consumes a small amount of broadcast signal; basic actions remain available.",
+        "threshold": 0.62,
+        "mechanic": "resource_drain",
+        "power": 2,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "resource": "focus"
+      },
+      {
+        "name": "Distorted Frame",
+        "description": "A brief wave of visual distortion applies a bounded negative effect.",
+        "telegraph": "A brief wave of visual distortion applies a bounded negative effect.",
+        "threshold": 0.28,
+        "mechanic": "pulse_debuff",
+        "power": 0.065,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "damage_type": "dramatic",
+        "status": "static_interference"
+      }
+    ]
+  },
+  {
+    "id": "boss_captain_continuity",
+    "name": "Captain Continuity",
+    "description": "A hand-drawn villain insists every scene end in the same frame and rewrites its defence.",
+    "background": "cartoon_dimension",
+    "color": "#f4be69",
+    "faction_id": "cartoon_creature",
+    "archetype": "cartoon_villain",
+    "subtype": "cartoon_creature_cloudhopper",
+    "form": "Cloudhopper — original broadcast",
+    "groups": {
+      "network": "saturday_cartoons"
+    },
+    "gender": "male",
+    "minion_faction_id": "stop_motion_entity",
+    "minion_archetype": "animated_trickster",
+    "minion_subtype": "stop_motion_entity_felt_crawler",
+    "minion_form": "Felt Crawler — original broadcast",
+    "minion_groups": {
+      "network": "saturday_cartoons"
+    },
+    "minion_gender": "female",
+    "rank": 2,
+    "level": 13,
+    "hp_factor": 1.46,
+    "attack_factor": 0.94,
+    "portrait_hint": "An original fictional 1980s television performer called Captain Continuity. Fluffy three-lobed sky creature with sweeping tail and no ordinary human body. The character is recognizably drawn from a fictional Cartoon Dimension broadcast. Preserve the explicitly selected visual medium and anatomical construction; this is not a recognizable real person or existing television character.",
+    "set_id": "boss_captain_continuity_set",
+    "set_name": "Captain Continuity Broadcast Collection",
+    "resistances": {
+      "cartoon": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Fresh Take",
+        "description": "Temporary conditions clear; no permanent ability, property or identity is lost.",
+        "telegraph": "Temporary conditions clear; no permanent ability, property or identity is lost.",
+        "threshold": 1,
+        "mechanic": "purge",
+        "power": 1,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0
+      },
+      {
+        "name": "Studio Feedback",
+        "description": "A fictional feedback pulse reduces one performer’s action opportunities briefly.",
+        "telegraph": "A fictional feedback pulse reduces one performer’s action opportunities briefly.",
+        "threshold": 0.62,
+        "mechanic": "feedback",
+        "power": 0.065,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "damage_type": "cartoon"
+      },
+      {
+        "name": "Studio Shield",
+        "description": "A finite defensive reserve appears; it can be overcome by ordinary play.",
+        "telegraph": "A finite defensive reserve appears; it can be overcome by ordinary play.",
+        "threshold": 0.28,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "entry_shield": 0.06
+      }
+    ]
+  },
+  {
+    "id": "boss_unskippable_commercial",
+    "name": "The Unskippable Commercial",
+    "description": "A grinning package mascot repeats the promotional interval, with finite reserves and a final exposed sales pitch.",
+    "background": "commercial_city",
+    "color": "#f2a0bf",
+    "faction_id": "costume_mascot",
+    "archetype": "product_mascot",
+    "subtype": "costume_mascot_cloth_citrus",
+    "form": "Cloth Citrus — original broadcast",
+    "groups": {
+      "network": "commercial_network"
+    },
+    "gender": "female",
+    "minion_faction_id": "live_action_human",
+    "minion_archetype": "infomercial_host",
+    "minion_subtype": "live_action_human_field_correspondent",
+    "minion_form": "Field Correspondent — original broadcast",
+    "minion_groups": {
+      "network": "commercial_network"
+    },
+    "minion_gender": "male",
+    "rank": 2,
+    "level": 20,
+    "hp_factor": 1.5,
+    "attack_factor": 0.97,
+    "portrait_hint": "An original fictional 1980s television performer called The Unskippable Commercial. Original segmented round textile costume with sunny embroidered expression. The character is recognizably drawn from a fictional Commercial City broadcast. Preserve the explicitly selected visual medium and anatomical construction; this is not a recognizable real person or existing television character.",
+    "set_id": "boss_unskippable_commercial_set",
+    "set_name": "The Unskippable Commercial Broadcast Collection",
+    "resistances": {
+      "psychological": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Makeup Call",
+        "description": "A finite fraction of the boss’s readiness returns at the threshold.",
+        "telegraph": "A finite fraction of the boss’s readiness returns at the threshold.",
+        "threshold": 1,
+        "mechanic": "repair",
+        "power": 0.05,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0
+      },
+      {
+        "name": "Studio Shield",
+        "description": "A finite defensive reserve appears; it can be overcome by ordinary play.",
+        "telegraph": "A finite defensive reserve appears; it can be overcome by ordinary play.",
+        "threshold": 0.62,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "entry_shield": 0.06
+      },
+      {
+        "name": "Broken Cue",
+        "description": "A brief disruption alters performance readiness.",
+        "telegraph": "A brief disruption alters performance readiness.",
+        "threshold": 0.28,
+        "mechanic": "debuff",
+        "power": 1,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "status": "weakened"
+      }
+    ]
+  },
+  {
+    "id": "boss_the_repeat_double",
+    "name": "The Repeat Double",
+    "description": "A practical backlot double tries to prolong the last take with delayed bursts and fast cuts.",
+    "background": "action_boulevard",
+    "color": "#ec926a",
+    "faction_id": "live_action_human",
+    "archetype": "stunt_performer",
+    "subtype": "live_action_human_prime_time_star",
+    "form": "Prime Time Star — original broadcast",
+    "groups": {
+      "network": "action_channel"
+    },
+    "gender": "male",
+    "minion_faction_id": "retro_mechanical_being",
+    "minion_archetype": "field_reporter",
+    "minion_subtype": "retro_mechanical_being_valve_cabinet",
+    "minion_form": "Valve Cabinet — original broadcast",
+    "minion_groups": {
+      "network": "action_channel"
+    },
+    "minion_gender": "female",
+    "rank": 3,
+    "level": 27,
+    "hp_factor": 1.54,
+    "attack_factor": 1.01,
+    "portrait_hint": "An original fictional 1980s television performer called The Repeat Double. A confident dramatic silhouette with practical film costume. The character is recognizably drawn from a fictional Action Boulevard broadcast. Preserve the explicitly selected visual medium and anatomical construction; this is not a recognizable real person or existing television character.",
+    "set_id": "boss_the_repeat_double_set",
+    "set_name": "The Repeat Double Broadcast Collection",
+    "resistances": {
+      "kinetic": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Hard Cut",
+        "description": "The next theatrical cut is signalled before its bounded effect.",
+        "telegraph": "The next theatrical cut is signalled before its bounded effect.",
+        "threshold": 1,
+        "mechanic": "strike",
+        "power": 0.065,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "damage_type": "kinetic"
+      },
+      {
+        "name": "Stand By",
+        "description": "One opening action opportunity is delayed; inexpensive actions remain possible.",
+        "telegraph": "One opening action opportunity is delayed; inexpensive actions remain possible.",
+        "threshold": 0.62,
+        "mechanic": "drain",
+        "power": 1,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02
+      },
+      {
+        "name": "Signal Wave",
+        "description": "A limited theatrical signal pulse reaches participating performers.",
+        "telegraph": "A limited theatrical signal pulse reaches participating performers.",
+        "threshold": 0.28,
+        "mechanic": "pulse",
+        "power": 0.065,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "damage_type": "kinetic"
+      }
+    ]
+  },
+  {
+    "id": "boss_miniature_moon",
+    "name": "The Miniature Moon",
+    "description": "An enormous handmade clay moon jiggles and reassembles its own miniature shadows mid-scene.",
+    "background": "midnight_frequency",
+    "color": "#a99bdc",
+    "faction_id": "stop_motion_entity",
+    "archetype": "midnight_monster",
+    "subtype": "stop_motion_entity_wax_familiar",
+    "form": "Wax Familiar — original broadcast",
+    "groups": {
+      "network": "midnight_horror"
+    },
+    "gender": "female",
+    "minion_faction_id": "spectral_broadcast",
+    "minion_archetype": "creature_performer",
+    "minion_subtype": "spectral_broadcast_chroma_ghost",
+    "minion_form": "Chroma Ghost — original broadcast",
+    "minion_groups": {
+      "network": "midnight_horror"
+    },
+    "minion_gender": "male",
+    "rank": 3,
+    "level": 34,
+    "hp_factor": 1.42,
+    "attack_factor": 0.9,
+    "portrait_hint": "An original fictional 1980s television performer called The Miniature Moon. Matte sculpted wax with carefully patterned nonhuman face. The character is recognizably drawn from a fictional Midnight Frequency broadcast. Preserve the explicitly selected visual medium and anatomical construction; this is not a recognizable real person or existing television character.",
+    "set_id": "boss_miniature_moon_set",
+    "set_name": "The Miniature Moon Broadcast Collection",
+    "resistances": {
+      "spectral": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Signal Wave",
+        "description": "A limited theatrical signal pulse reaches participating performers.",
+        "telegraph": "A limited theatrical signal pulse reaches participating performers.",
+        "threshold": 1,
+        "mechanic": "pulse",
+        "power": 0.065,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "damage_type": "spectral"
+      },
+      {
+        "name": "Makeup Call",
+        "description": "A finite fraction of the boss’s readiness returns at the threshold.",
+        "telegraph": "A finite fraction of the boss’s readiness returns at the threshold.",
+        "threshold": 0.62,
+        "mechanic": "repair",
+        "power": 0.05,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02
+      },
+      {
+        "name": "Studio Feedback",
+        "description": "A fictional feedback pulse reduces one performer’s action opportunities briefly.",
+        "telegraph": "A fictional feedback pulse reduces one performer’s action opportunities briefly.",
+        "threshold": 0.28,
+        "mechanic": "feedback",
+        "power": 0.065,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "damage_type": "spectral"
+      }
+    ]
+  },
+  {
+    "id": "boss_the_unfinished_guest",
+    "name": "The Unfinished Guest",
+    "description": "A performer with missing frames is caught between recollections. Its phases strip and restore effects.",
+    "background": "lost_channel",
+    "color": "#b2b6cc",
+    "faction_id": "signal_fragment",
+    "archetype": "spectral_performer",
+    "subtype": "signal_fragment_phase_scrap",
+    "form": "Phase Scrap — original broadcast",
+    "groups": {
+      "network": "lost_programming"
+    },
+    "gender": "male",
+    "minion_faction_id": "cartoon_creature",
+    "minion_archetype": "signal_manipulator",
+    "minion_subtype": "cartoon_creature_cloudhopper",
+    "minion_form": "Cloudhopper — original broadcast",
+    "minion_groups": {
+      "network": "lost_programming"
+    },
+    "minion_gender": "female",
+    "rank": 3,
+    "level": 41,
+    "hp_factor": 1.46,
+    "attack_factor": 0.94,
+    "portrait_hint": "An original fictional 1980s television performer called The Unfinished Guest. Broken scanlike curves and faded partial forms with no ordinary face. The character is recognizably drawn from a fictional Lost Channel broadcast. Preserve the explicitly selected visual medium and anatomical construction; this is not a recognizable real person or existing television character.",
+    "set_id": "boss_the_unfinished_guest_set",
+    "set_name": "The Unfinished Guest Broadcast Collection",
+    "resistances": {
+      "signal": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Fresh Take",
+        "description": "Temporary conditions clear; no permanent ability, property or identity is lost.",
+        "telegraph": "Temporary conditions clear; no permanent ability, property or identity is lost.",
+        "threshold": 1,
+        "mechanic": "purge",
+        "power": 1,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0
+      },
+      {
+        "name": "Borrowed Airtime",
+        "description": "The next cue consumes a small amount of broadcast signal; basic actions remain available.",
+        "telegraph": "The next cue consumes a small amount of broadcast signal; basic actions remain available.",
+        "threshold": 0.62,
+        "mechanic": "resource_drain",
+        "power": 2,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "resource": "broadcast_energy"
+      },
+      {
+        "name": "Studio Shield",
+        "description": "A finite defensive reserve appears; it can be overcome by ordinary play.",
+        "telegraph": "A finite defensive reserve appears; it can be overcome by ordinary play.",
+        "threshold": 0.28,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "entry_shield": 0.06
+      }
+    ]
+  },
+  {
+    "id": "boss_the_unseen_editor",
+    "name": "The Unseen Editor",
+    "description": "A walking editing cabinet insists all interruptions are part of the final cut. Fast edits disrupt actions.",
+    "background": "lost_channel",
+    "color": "#b2b6cc",
+    "faction_id": "retro_mechanical_being",
+    "archetype": "broadcast_technician",
+    "subtype": "retro_mechanical_being_reel_walker",
+    "form": "Reel Walker — original broadcast",
+    "groups": {
+      "network": "lost_programming"
+    },
+    "gender": "female",
+    "minion_faction_id": "cel_animated_human",
+    "minion_archetype": "signal_manipulator",
+    "minion_subtype": "cel_animated_human_fantasy_cel_wanderer",
+    "minion_form": "Fantasy Cel Wanderer — original broadcast",
+    "minion_groups": {
+      "network": "lost_programming"
+    },
+    "minion_gender": "male",
+    "rank": 4,
+    "level": 48,
+    "hp_factor": 1.5,
+    "attack_factor": 0.97,
+    "portrait_hint": "An original fictional 1980s television performer called The Unseen Editor. Analog spool body with riveted mechanical limbs. The character is recognizably drawn from a fictional Lost Channel broadcast. Preserve the explicitly selected visual medium and anatomical construction; this is not a recognizable real person or existing television character.",
+    "set_id": "boss_the_unseen_editor_set",
+    "set_name": "The Unseen Editor Broadcast Collection",
+    "resistances": {
+      "electrical": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Stand By",
+        "description": "One opening action opportunity is delayed; inexpensive actions remain possible.",
+        "telegraph": "One opening action opportunity is delayed; inexpensive actions remain possible.",
+        "threshold": 1,
+        "mechanic": "drain",
+        "power": 1,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0
+      },
+      {
+        "name": "Studio Feedback",
+        "description": "A fictional feedback pulse reduces one performer’s action opportunities briefly.",
+        "telegraph": "A fictional feedback pulse reduces one performer’s action opportunities briefly.",
+        "threshold": 0.62,
+        "mechanic": "feedback",
+        "power": 0.065,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "damage_type": "electrical"
+      },
+      {
+        "name": "Distorted Frame",
+        "description": "A brief wave of visual distortion applies a bounded negative effect.",
+        "telegraph": "A brief wave of visual distortion applies a bounded negative effect.",
+        "threshold": 0.28,
+        "mechanic": "pulse_debuff",
+        "power": 0.065,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "damage_type": "electrical",
+        "status": "out_of_sync"
+      }
+    ]
+  },
+  {
+    "id": "boss_dead_air",
+    "name": "Dead Air",
+    "description": "A living silence drains fictional resources and cuts the duration of a performance unless its phases are endured.",
+    "background": "static_void",
+    "color": "#80e0d1",
+    "faction_id": "static_entity",
+    "archetype": "static_weaver",
+    "subtype": "static_entity_chroma_tear",
+    "form": "Chroma Tear — original broadcast",
+    "groups": {
+      "network": "static_entities"
+    },
+    "gender": "male",
+    "minion_faction_id": "animated_object",
+    "minion_archetype": "broadcast_technician",
+    "minion_subtype": "animated_object_sneezing_lamp",
+    "minion_form": "Sneezing Lamp — original broadcast",
+    "minion_groups": {
+      "network": "static_entities"
+    },
+    "minion_gender": "female",
+    "rank": 4,
+    "level": 55,
+    "hp_factor": 1.54,
+    "attack_factor": 1.01,
+    "portrait_hint": "An original fictional 1980s television performer called Dead Air. Interleaved cyan and magenta tracking tears forming original body geometry. The character is recognizably drawn from a fictional Static Void broadcast. Preserve the explicitly selected visual medium and anatomical construction; this is not a recognizable real person or existing television character.",
+    "set_id": "boss_dead_air_set",
+    "set_name": "Dead Air Broadcast Collection",
+    "resistances": {
+      "interference": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Borrowed Airtime",
+        "description": "The next cue consumes a small amount of broadcast signal; basic actions remain available.",
+        "telegraph": "The next cue consumes a small amount of broadcast signal; basic actions remain available.",
+        "threshold": 1,
+        "mechanic": "resource_drain",
+        "power": 2,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "resource": "dramatic_momentum"
+      },
+      {
+        "name": "Stand By",
+        "description": "One opening action opportunity is delayed; inexpensive actions remain possible.",
+        "telegraph": "One opening action opportunity is delayed; inexpensive actions remain possible.",
+        "threshold": 0.73,
+        "mechanic": "drain",
+        "power": 1,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02
+      },
+      {
+        "name": "Distorted Frame",
+        "description": "A brief wave of visual distortion applies a bounded negative effect.",
+        "telegraph": "A brief wave of visual distortion applies a bounded negative effect.",
+        "threshold": 0.46,
+        "mechanic": "pulse_debuff",
+        "power": 0.065,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "damage_type": "interference",
+        "status": "weakened"
+      },
+      {
+        "name": "Fresh Take",
+        "description": "Temporary conditions clear; no permanent ability, property or identity is lost.",
+        "telegraph": "Temporary conditions clear; no permanent ability, property or identity is lost.",
+        "threshold": 0.24,
+        "mechanic": "purge",
+        "power": 1,
+        "defense": 0.95,
+        "attack": 1.09,
+        "initiative": 1.06
+      }
+    ]
+  },
+  {
+    "id": "boss_relay_ghost",
+    "name": "The Relay Ghost",
+    "description": "A painted relay athlete runs through duplicated frames and alternates quick, shielded phases.",
+    "background": "sports_arena",
+    "color": "#79d9a8",
+    "faction_id": "cel_animated_human",
+    "archetype": "sports_champion",
+    "subtype": "cel_animated_human_slapstick_character",
+    "form": "Slapstick Character — original broadcast",
+    "groups": {
+      "network": "sports_network"
+    },
+    "gender": "female",
+    "minion_faction_id": "cartoon_creature",
+    "minion_archetype": "fitness_instructor",
+    "minion_subtype": "cartoon_creature_pebblebeak",
+    "minion_form": "Pebblebeak — original broadcast",
+    "minion_groups": {
+      "network": "sports_network"
+    },
+    "minion_gender": "male",
+    "rank": 4,
+    "level": 62,
+    "hp_factor": 1.56,
+    "attack_factor": 0.9,
+    "portrait_hint": "An original fictional 1980s television performer called The Relay Ghost. Elastic drawn proportions, oversized expression and simple comedic color blocks. The character is recognizably drawn from a fictional Sports Arena broadcast. Preserve the explicitly selected visual medium and anatomical construction; this is not a recognizable real person or existing television character.",
+    "set_id": "boss_relay_ghost_set",
+    "set_name": "The Relay Ghost Broadcast Collection",
+    "resistances": {
+      "kinetic": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Studio Shield",
+        "description": "A finite defensive reserve appears; it can be overcome by ordinary play.",
+        "telegraph": "A finite defensive reserve appears; it can be overcome by ordinary play.",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "entry_shield": 0.06
+      },
+      {
+        "name": "Hard Cut",
+        "description": "The next theatrical cut is signalled before its bounded effect.",
+        "telegraph": "The next theatrical cut is signalled before its bounded effect.",
+        "threshold": 0.62,
+        "mechanic": "strike",
+        "power": 0.065,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "damage_type": "kinetic"
+      },
+      {
+        "name": "Signal Wave",
+        "description": "A limited theatrical signal pulse reaches participating performers.",
+        "telegraph": "A limited theatrical signal pulse reaches participating performers.",
+        "threshold": 0.28,
+        "mechanic": "pulse",
+        "power": 0.065,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "damage_type": "kinetic"
+      }
+    ]
+  },
+  {
+    "id": "boss_the_parlour_double",
+    "name": "The Parlour Double",
+    "description": "A soap opera guest repeats every dramatic revelation, clearing effects and demanding a final reaction.",
+    "background": "melodrama_county",
+    "color": "#e5addd",
+    "faction_id": "spectral_broadcast",
+    "archetype": "talk_show_host",
+    "subtype": "spectral_broadcast_projection_wraith",
+    "form": "Projection Wraith — original broadcast",
+    "groups": {
+      "network": "daytime_drama"
+    },
+    "gender": "male",
+    "minion_faction_id": "live_action_human",
+    "minion_archetype": "talk_show_host",
+    "minion_subtype": "live_action_human_prime_time_star",
+    "minion_form": "Prime Time Star — original broadcast",
+    "minion_groups": {
+      "network": "daytime_drama"
+    },
+    "minion_gender": "female",
+    "rank": 5,
+    "level": 69,
+    "hp_factor": 1.6,
+    "attack_factor": 0.94,
+    "portrait_hint": "An original fictional 1980s television performer called The Parlour Double. Repeated transparent outlines like a film projection caught in a loop. The character is recognizably drawn from a fictional Melodrama County broadcast. Preserve the explicitly selected visual medium and anatomical construction; this is not a recognizable real person or existing television character.",
+    "set_id": "boss_the_parlour_double_set",
+    "set_name": "The Parlour Double Broadcast Collection",
+    "resistances": {
+      "dramatic": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Fresh Take",
+        "description": "Temporary conditions clear; no permanent ability, property or identity is lost.",
+        "telegraph": "Temporary conditions clear; no permanent ability, property or identity is lost.",
+        "threshold": 1,
+        "mechanic": "purge",
+        "power": 1,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0
+      },
+      {
+        "name": "Broken Cue",
+        "description": "A brief disruption alters performance readiness.",
+        "telegraph": "A brief disruption alters performance readiness.",
+        "threshold": 0.62,
+        "mechanic": "debuff",
+        "power": 1,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "status": "signal_loss"
+      },
+      {
+        "name": "Distorted Frame",
+        "description": "A brief wave of visual distortion applies a bounded negative effect.",
+        "telegraph": "A brief wave of visual distortion applies a bounded negative effect.",
+        "threshold": 0.28,
+        "mechanic": "pulse_debuff",
+        "power": 0.065,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "damage_type": "dramatic",
+        "status": "signal_loss"
+      }
+    ]
+  },
+  {
+    "id": "boss_professor_prism",
+    "name": "Professor Prism",
+    "description": "An animated laboratory aide divides its imaginary apparatus into defensive and exposed halves.",
+    "background": "science_laboratory",
+    "color": "#78c8e3",
+    "faction_id": "animated_robot",
+    "archetype": "television_scientist",
+    "subtype": "animated_robot_orb_mechanic",
+    "form": "Orb Mechanic — original broadcast",
+    "groups": {
+      "network": "science_channel"
+    },
+    "gender": "female",
+    "minion_faction_id": "live_action_human",
+    "minion_archetype": "television_scientist",
+    "minion_subtype": "live_action_human_daytime_regular",
+    "minion_form": "Daytime Regular — original broadcast",
+    "minion_groups": {
+      "network": "science_channel"
+    },
+    "minion_gender": "male",
+    "rank": 5,
+    "level": 76,
+    "hp_factor": 1.64,
+    "attack_factor": 0.97,
+    "portrait_hint": "An original fictional 1980s television performer called Professor Prism. Curved floating body with small articulated maintenance arms. The character is recognizably drawn from a fictional Science Laboratory broadcast. Preserve the explicitly selected visual medium and anatomical construction; this is not a recognizable real person or existing television character.",
+    "set_id": "boss_professor_prism_set",
+    "set_name": "Professor Prism Broadcast Collection",
+    "resistances": {
+      "electrical": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Studio Shield",
+        "description": "A finite defensive reserve appears; it can be overcome by ordinary play.",
+        "telegraph": "A finite defensive reserve appears; it can be overcome by ordinary play.",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "entry_shield": 0.06
+      },
+      {
+        "name": "Studio Feedback",
+        "description": "A fictional feedback pulse reduces one performer’s action opportunities briefly.",
+        "telegraph": "A fictional feedback pulse reduces one performer’s action opportunities briefly.",
+        "threshold": 0.62,
+        "mechanic": "feedback",
+        "power": 0.065,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "damage_type": "electrical"
+      },
+      {
+        "name": "Borrowed Airtime",
+        "description": "The next cue consumes a small amount of broadcast signal; basic actions remain available.",
+        "telegraph": "The next cue consumes a small amount of broadcast signal; basic actions remain available.",
+        "threshold": 0.28,
+        "mechanic": "resource_drain",
+        "power": 2,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "resource": "signal_strength"
+      }
+    ]
+  },
+  {
+    "id": "boss_the_painted_sheriff",
+    "name": "The Painted Sheriff",
+    "description": "An illustration steps out of the Western backdrop and calls for three stylized showdown cues.",
+    "background": "sunset_frontier",
+    "color": "#e2c47d",
+    "faction_id": "cel_animated_human",
+    "archetype": "action_hero",
+    "subtype": "cel_animated_human_dark_adventure_cel",
+    "form": "Dark Adventure Cel — original broadcast",
+    "groups": {
+      "network": "western_classics"
+    },
+    "gender": "male",
+    "minion_faction_id": "retro_mechanical_being",
+    "minion_archetype": "documentary_presenter",
+    "minion_subtype": "retro_mechanical_being_knob_runner",
+    "minion_form": "Knob Runner — original broadcast",
+    "minion_groups": {
+      "network": "western_classics"
+    },
+    "minion_gender": "female",
+    "rank": 5,
+    "level": 83,
+    "hp_factor": 1.68,
+    "attack_factor": 1.01,
+    "portrait_hint": "An original fictional 1980s television performer called The Painted Sheriff. Deep flat shadow tones and sharply expressive hand-drawn features. The character is recognizably drawn from a fictional Sunset Frontier broadcast. Preserve the explicitly selected visual medium and anatomical construction; this is not a recognizable real person or existing television character.",
+    "set_id": "boss_the_painted_sheriff_set",
+    "set_name": "The Painted Sheriff Broadcast Collection",
+    "resistances": {
+      "cartoon": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Hard Cut",
+        "description": "The next theatrical cut is signalled before its bounded effect.",
+        "telegraph": "The next theatrical cut is signalled before its bounded effect.",
+        "threshold": 1,
+        "mechanic": "strike",
+        "power": 0.065,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "damage_type": "cartoon"
+      },
+      {
+        "name": "Studio Shield",
+        "description": "A finite defensive reserve appears; it can be overcome by ordinary play.",
+        "telegraph": "A finite defensive reserve appears; it can be overcome by ordinary play.",
+        "threshold": 0.62,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "entry_shield": 0.06
+      },
+      {
+        "name": "Signal Wave",
+        "description": "A limited theatrical signal pulse reaches participating performers.",
+        "telegraph": "A limited theatrical signal pulse reaches participating performers.",
+        "threshold": 0.28,
+        "mechanic": "pulse",
+        "power": 0.065,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "damage_type": "cartoon"
+      }
+    ]
+  },
+  {
+    "id": "boss_chorus_of_echoes",
+    "name": "The Chorus of Echoes",
+    "description": "A hand-sewn television singer hears delayed applause and changes its rhythm at each threshold.",
+    "background": "music_district",
+    "color": "#ed8ad1",
+    "faction_id": "living_puppet",
+    "archetype": "music_performer",
+    "subtype": "living_puppet_sock_performer",
+    "form": "Sock Performer — original broadcast",
+    "groups": {
+      "network": "music_television"
+    },
+    "gender": "female",
+    "minion_faction_id": "animated_robot",
+    "minion_archetype": "comedy_performer",
+    "minion_subtype": "animated_robot_coilstrider",
+    "minion_form": "Coilstrider — original broadcast",
+    "minion_groups": {
+      "network": "music_television"
+    },
+    "minion_gender": "male",
+    "rank": 6,
+    "level": 90,
+    "hp_factor": 1.56,
+    "attack_factor": 0.9,
+    "portrait_hint": "An original fictional 1980s television performer called The Chorus of Echoes. Soft wool fiber, simple embroidered features and floppy textile silhouette. The character is recognizably drawn from a fictional Music District broadcast. Preserve the explicitly selected visual medium and anatomical construction; this is not a recognizable real person or existing television character.",
+    "set_id": "boss_chorus_of_echoes_set",
+    "set_name": "The Chorus of Echoes Broadcast Collection",
+    "resistances": {
+      "psychological": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Borrowed Airtime",
+        "description": "The next cue consumes a small amount of broadcast signal; basic actions remain available.",
+        "telegraph": "The next cue consumes a small amount of broadcast signal; basic actions remain available.",
+        "threshold": 1,
+        "mechanic": "resource_drain",
+        "power": 2,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "resource": "focus"
+      },
+      {
+        "name": "Makeup Call",
+        "description": "A finite fraction of the boss’s readiness returns at the threshold.",
+        "telegraph": "A finite fraction of the boss’s readiness returns at the threshold.",
+        "threshold": 0.62,
+        "mechanic": "repair",
+        "power": 0.05,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02
+      },
+      {
+        "name": "Distorted Frame",
+        "description": "A brief wave of visual distortion applies a bounded negative effect.",
+        "telegraph": "A brief wave of visual distortion applies a bounded negative effect.",
+        "threshold": 0.28,
+        "mechanic": "pulse_debuff",
+        "power": 0.065,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "damage_type": "psychological",
+        "status": "weakened"
+      }
+    ]
+  },
+  {
+    "id": "boss_hollow_tower",
+    "name": "The Hollow Tower",
+    "description": "A geometric transmission tower repeats signals with changing defences and a final interference pulse.",
+    "background": "broadcasting_tower",
+    "color": "#87d6e0",
+    "faction_id": "test_pattern_entity",
+    "archetype": "signal_manipulator",
+    "subtype": "test_pattern_entity_grid_hopper",
+    "form": "Grid Hopper — original broadcast",
+    "groups": {
+      "network": "static_entities"
+    },
+    "gender": "male",
+    "minion_faction_id": "animated_object",
+    "minion_archetype": "broadcast_technician",
+    "minion_subtype": "animated_object_roaming_tape_reel",
+    "minion_form": "Roaming Tape Reel — original broadcast",
+    "minion_groups": {
+      "network": "static_entities"
+    },
+    "minion_gender": "female",
+    "rank": 6,
+    "level": 97,
+    "hp_factor": 1.6,
+    "attack_factor": 0.94,
+    "portrait_hint": "An original fictional 1980s television performer called The Hollow Tower. Floating rectangular grid joined by bold colored squares. The character is recognizably drawn from a fictional Static Void broadcast. Preserve the explicitly selected visual medium and anatomical construction; this is not a recognizable real person or existing television character.",
+    "set_id": "boss_hollow_tower_set",
+    "set_name": "The Hollow Tower Broadcast Collection",
+    "resistances": {
+      "signal": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Studio Shield",
+        "description": "A finite defensive reserve appears; it can be overcome by ordinary play.",
+        "telegraph": "A finite defensive reserve appears; it can be overcome by ordinary play.",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "entry_shield": 0.06
+      },
+      {
+        "name": "Borrowed Airtime",
+        "description": "The next cue consumes a small amount of broadcast signal; basic actions remain available.",
+        "telegraph": "The next cue consumes a small amount of broadcast signal; basic actions remain available.",
+        "threshold": 0.73,
+        "mechanic": "resource_drain",
+        "power": 2,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "resource": "broadcast_energy"
+      },
+      {
+        "name": "Signal Wave",
+        "description": "A limited theatrical signal pulse reaches participating performers.",
+        "telegraph": "A limited theatrical signal pulse reaches participating performers.",
+        "threshold": 0.46,
+        "mechanic": "pulse",
+        "power": 0.065,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "damage_type": "signal"
+      },
+      {
+        "name": "Broken Cue",
+        "description": "A brief disruption alters performance readiness.",
+        "telegraph": "A brief disruption alters performance readiness.",
+        "threshold": 0.24,
+        "mechanic": "debuff",
+        "power": 1,
+        "defense": 0.95,
+        "attack": 1.09,
+        "initiative": 1.06,
+        "status": "overexposed"
+      }
+    ]
+  },
+  {
+    "id": "boss_the_empty_test_card",
+    "name": "The Empty Test Card",
+    "description": "A living set of calibration shapes rearranges its identity at each finite phase.",
+    "background": "static_void",
+    "color": "#80e0d1",
+    "faction_id": "test_pattern_entity",
+    "archetype": "static_weaver",
+    "subtype": "test_pattern_entity_stripe_oracle",
+    "form": "Stripe Oracle — original broadcast",
+    "groups": {
+      "network": "static_entities"
+    },
+    "gender": "female",
+    "minion_faction_id": "retro_mechanical_being",
+    "minion_archetype": "signal_manipulator",
+    "minion_subtype": "retro_mechanical_being_relay_companion",
+    "minion_form": "Relay Companion — original broadcast",
+    "minion_groups": {
+      "network": "static_entities"
+    },
+    "minion_gender": "male",
+    "rank": 6,
+    "level": 104,
+    "hp_factor": 1.64,
+    "attack_factor": 0.97,
+    "portrait_hint": "An original fictional 1980s television performer called The Empty Test Card. Unlabeled diagonal bands and centered black-and-white target form. The character is recognizably drawn from a fictional Static Void broadcast. Preserve the explicitly selected visual medium and anatomical construction; this is not a recognizable real person or existing television character.",
+    "set_id": "boss_the_empty_test_card_set",
+    "set_name": "The Empty Test Card Broadcast Collection",
+    "resistances": {
+      "interference": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Studio Feedback",
+        "description": "A fictional feedback pulse reduces one performer’s action opportunities briefly.",
+        "telegraph": "A fictional feedback pulse reduces one performer’s action opportunities briefly.",
+        "threshold": 1,
+        "mechanic": "feedback",
+        "power": 0.065,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "damage_type": "interference"
+      },
+      {
+        "name": "Fresh Take",
+        "description": "Temporary conditions clear; no permanent ability, property or identity is lost.",
+        "telegraph": "Temporary conditions clear; no permanent ability, property or identity is lost.",
+        "threshold": 0.73,
+        "mechanic": "purge",
+        "power": 1,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02
+      },
+      {
+        "name": "Stand By",
+        "description": "One opening action opportunity is delayed; inexpensive actions remain possible.",
+        "telegraph": "One opening action opportunity is delayed; inexpensive actions remain possible.",
+        "threshold": 0.46,
+        "mechanic": "drain",
+        "power": 1,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04
+      },
+      {
+        "name": "Studio Shield",
+        "description": "A finite defensive reserve appears; it can be overcome by ordinary play.",
+        "telegraph": "A finite defensive reserve appears; it can be overcome by ordinary play.",
+        "threshold": 0.24,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 0.95,
+        "attack": 1.09,
+        "initiative": 1.06,
+        "entry_shield": 0.06
+      }
+    ]
+  },
+  {
+    "id": "boss_channel_zero",
+    "name": "Channel Zero",
+    "description": "An unknown channel appears as overlapping hand-painted, practical and geometric manifestations. Its finite phases test the studio’s ability to embrace different formats.",
+    "background": "static_void",
+    "color": "#80e0d1",
+    "faction_id": "signal_fragment",
+    "archetype": "signal_manipulator",
+    "subtype": "signal_fragment_track_before",
+    "form": "Track Before — original broadcast",
+    "groups": {
+      "network": "static_entities"
+    },
+    "gender": "male",
+    "minion_faction_id": "signal_fragment",
+    "minion_archetype": "static_weaver",
+    "minion_subtype": "signal_fragment_loop_remainder",
+    "minion_form": "Loop Remainder — original broadcast",
+    "minion_groups": {
+      "network": "static_entities"
+    },
+    "minion_gender": "female",
+    "rank": 6,
+    "level": 111,
+    "hp_factor": 1.68,
+    "attack_factor": 1.01,
+    "portrait_hint": "An original fictional 1980s television performer called Channel Zero. Ghosted pre-image strips forming a drifting original shape. The character is recognizably drawn from a fictional Static Void broadcast. Preserve the explicitly selected visual medium and anatomical construction; this is not a recognizable real person or existing television character.",
+    "set_id": "boss_channel_zero_set",
+    "set_name": "Channel Zero Broadcast Collection",
+    "resistances": {
+      "signal": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Studio Shield",
+        "description": "A finite defensive reserve appears; it can be overcome by ordinary play.",
+        "telegraph": "A finite defensive reserve appears; it can be overcome by ordinary play.",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "entry_shield": 0.06
+      },
+      {
+        "name": "Borrowed Airtime",
+        "description": "The next cue consumes a small amount of broadcast signal; basic actions remain available.",
+        "telegraph": "The next cue consumes a small amount of broadcast signal; basic actions remain available.",
+        "threshold": 0.73,
+        "mechanic": "resource_drain",
+        "power": 2,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "resource": "dramatic_momentum"
+      },
+      {
+        "name": "Distorted Frame",
+        "description": "A brief wave of visual distortion applies a bounded negative effect.",
+        "telegraph": "A brief wave of visual distortion applies a bounded negative effect.",
+        "threshold": 0.46,
+        "mechanic": "pulse_debuff",
+        "power": 0.065,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "damage_type": "signal",
+        "status": "static_interference"
+      },
+      {
+        "name": "Fresh Take",
+        "description": "Temporary conditions clear; no permanent ability, property or identity is lost.",
+        "telegraph": "Temporary conditions clear; no permanent ability, property or identity is lost.",
+        "threshold": 0.24,
+        "mechanic": "purge",
+        "power": 1,
+        "defense": 0.95,
+        "attack": 1.09,
+        "initiative": 1.06
+      }
+    ]
+  }
+]

@@ -10,23 +10,23 @@ def account(enabled=True):
 
 def test_pity_per_token_roll_and_toggle():
     a=account()
-    low=next(i for i in range(1000) if foundation(i,"standard")["rank"]<5)
+    low=next(i for i in range(1000) if foundation(i,"standard")["rank"]<3)
     for i in range(29):
         b,forced=roll(a,low,"standard")
-        assert not forced and b["rank"]<5
+        assert not forced and b["rank"]<3
     assert view(a)["rules"]["standard"]["until_guaranteed"]==1
     assert view(a)["rules"]["elite"]["misses"]==0
     a.settings["pity_enabled"]=False
-    assert roll(a,low,"standard")[0]["rank"]<5
+    assert roll(a,low,"standard")[0]["rank"]<3
     assert view(a)["rules"]["standard"]["misses"]==29
     a.settings["pity_enabled"]=True
     b,forced=roll(a,low,"standard")
-    assert forced and b["original_rank"]>=5 and b["rank"]>=5
+    assert forced and b["original_rank"]==3 and b["rank"]==3
     assert view(a)["rules"]["standard"]["misses"]==0
     assert roll(a,low,"mythic")[0]["rank"]==6
     a.game_mode="sandbox"
     assert not view(a)["enabled"]
-    assert roll(a,low,"standard")[0]["rank"]<5
+    assert roll(a,low,"standard")[0]["rank"]<3
 
 def test_pity_validation():
     with pytest.raises(ValueError):validate_counts({"standard":30})

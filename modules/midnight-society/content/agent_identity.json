@@ -1,0 +1,596 @@
+{
+  "enabled": true,
+  "culture_dimension": "cultural_origin",
+  "profession_dimension": "professional_background",
+  "loyalty_dimension": "loyalty_profile",
+  "specialization_dimension": "specialization",
+  "culture_languages": {
+    "british_isles": [
+      "English",
+      "Irish",
+      "Welsh"
+    ],
+    "francophone": [
+      "French",
+      "English"
+    ],
+    "italian": [
+      "Italian",
+      "French",
+      "English"
+    ],
+    "iberian": [
+      "Spanish",
+      "Portuguese",
+      "Catalan"
+    ],
+    "germanic": [
+      "German",
+      "French",
+      "English"
+    ],
+    "nordic": [
+      "Swedish",
+      "Danish",
+      "Norwegian",
+      "Finnish",
+      "English"
+    ],
+    "eastern_european": [
+      "Russian",
+      "Polish",
+      "Czech",
+      "Ukrainian"
+    ],
+    "greek": [
+      "Greek",
+      "French",
+      "English"
+    ],
+    "balkan": [
+      "Serbian",
+      "Croatian",
+      "Bosnian",
+      "Bulgarian"
+    ],
+    "arabic": [
+      "Arabic",
+      "French",
+      "English"
+    ],
+    "persian": [
+      "Persian",
+      "French",
+      "English"
+    ],
+    "turkish": [
+      "Turkish",
+      "French",
+      "German"
+    ],
+    "south_asian": [
+      "Hindi",
+      "Urdu",
+      "Bengali",
+      "English"
+    ],
+    "east_asian": [
+      "Mandarin",
+      "Cantonese",
+      "English"
+    ],
+    "japanese": [
+      "Japanese",
+      "English"
+    ],
+    "korean": [
+      "Korean",
+      "English"
+    ],
+    "west_african": [
+      "Yoruba",
+      "Igbo",
+      "Akan",
+      "Wolof",
+      "French",
+      "English"
+    ],
+    "east_african": [
+      "Swahili",
+      "Amharic",
+      "English"
+    ],
+    "latin_american": [
+      "Spanish",
+      "Portuguese",
+      "English"
+    ],
+    "north_american": [
+      "English",
+      "French",
+      "Spanish"
+    ]
+  },
+  "additional_languages": [
+    "English",
+    "French",
+    "German",
+    "Spanish",
+    "Italian",
+    "Portuguese",
+    "Greek",
+    "Turkish",
+    "Arabic",
+    "Persian",
+    "Hindi",
+    "Urdu",
+    "Bengali",
+    "Swedish",
+    "Danish",
+    "Norwegian",
+    "Finnish",
+    "Russian",
+    "Polish",
+    "Czech",
+    "Ukrainian",
+    "Serbian",
+    "Croatian",
+    "Bulgarian",
+    "Japanese",
+    "Korean",
+    "Mandarin",
+    "Cantonese",
+    "Swahili",
+    "Amharic",
+    "Yoruba",
+    "Igbo",
+    "Akan",
+    "Wolof"
+  ],
+  "cover_names": [
+    "Alex Rowan",
+    "Clara Vale",
+    "Elias Arden",
+    "Mara Bell",
+    "Julian Reed",
+    "Vera Lane",
+    "Noah Grant",
+    "Elena West",
+    "Adrian Frost",
+    "Eve Marlow",
+    "Leo Ash",
+    "Anna Shaw",
+    "Theo Hayes",
+    "Valerie Cross",
+    "Nora Mercer",
+    "Roman Winter"
+  ],
+  "covers": [
+    {
+      "id": "diplomat",
+      "name": "Diplomat",
+      "description": "A fictional selectable RPG role; Diplomat modifies selected abstract encounter bonuses.",
+      "classes": [
+        "diplomat",
+        "negotiator",
+        "handler",
+        "socialite"
+      ],
+      "unlock_level": 1,
+      "mods": {
+        "status_resistance": 0.035,
+        "attack": -0.025
+      },
+      "intel_bonus": 0,
+      "influence_bonus": 2,
+      "exposure_delta": -2,
+      "mission_types": [
+        "social",
+        "negotiation"
+      ],
+      "equipment_tags": [
+        "credentials",
+        "suit",
+        "personal_accessory"
+      ],
+      "abilities": [
+        "midnight_diplomat_velvet_reception",
+        "midnight_negotiator_constructive_dialogue"
+      ],
+      "preset": "cover_diplomat"
+    },
+    {
+      "id": "businessperson",
+      "name": "Businessperson",
+      "description": "A fictional selectable RPG role; Businessperson modifies selected abstract encounter bonuses.",
+      "classes": [
+        "quartermaster",
+        "strategist",
+        "negotiator",
+        "diplomat",
+        "handler",
+        "socialite"
+      ],
+      "unlock_level": 3,
+      "mods": {
+        "defense": 0.04,
+        "evasion": -0.02
+      },
+      "intel_bonus": 0,
+      "influence_bonus": 1,
+      "exposure_delta": -1,
+      "mission_types": [
+        "social",
+        "information"
+      ],
+      "equipment_tags": [
+        "credentials",
+        "wristwear",
+        "suit"
+      ],
+      "abilities": [
+        "midnight_quartermaster_shared_logistics",
+        "midnight_handler_professional_trust"
+      ],
+      "preset": "cover_businessperson"
+    },
+    {
+      "id": "journalist",
+      "name": "Journalist",
+      "description": "A fictional selectable RPG role; Journalist modifies selected abstract encounter bonuses.",
+      "classes": [
+        "investigator",
+        "intelligence_analyst",
+        "informant",
+        "surveillance_specialist"
+      ],
+      "unlock_level": 2,
+      "mods": {
+        "accuracy": 0.035,
+        "defense": -0.02
+      },
+      "intel_bonus": 2,
+      "influence_bonus": 0,
+      "exposure_delta": -1,
+      "mission_types": [
+        "information",
+        "reconnaissance"
+      ],
+      "equipment_tags": [
+        "intelligence_tool",
+        "outerwear",
+        "communications_device"
+      ],
+      "abilities": [
+        "midnight_investigator_follow_the_record",
+        "midnight_investigator_link_the_dossier"
+      ],
+      "preset": "cover_journalist"
+    },
+    {
+      "id": "art_collector",
+      "name": "Art Collector",
+      "description": "A fictional selectable RPG role; Art Collector modifies selected abstract encounter bonuses.",
+      "classes": [
+        "art_specialist",
+        "socialite",
+        "forger",
+        "investigator",
+        "diplomat"
+      ],
+      "unlock_level": 3,
+      "mods": {
+        "status_accuracy": 0.04,
+        "attack": -0.02
+      },
+      "intel_bonus": 1,
+      "influence_bonus": 1,
+      "exposure_delta": -2,
+      "mission_types": [
+        "social",
+        "information"
+      ],
+      "equipment_tags": [
+        "personal_accessory",
+        "eyewear",
+        "credentials"
+      ],
+      "abilities": [
+        "midnight_art_specialist_gallery_record",
+        "midnight_art_specialist_catalog_connection"
+      ],
+      "preset": "cover_art_collector"
+    },
+    {
+      "id": "scientific_advisor",
+      "name": "Scientific Advisor",
+      "description": "A fictional selectable RPG role; Scientific Advisor modifies selected abstract encounter bonuses.",
+      "classes": [
+        "scientist",
+        "engineer",
+        "gadgeteer",
+        "medical_officer",
+        "intelligence_analyst",
+        "cryptographer"
+      ],
+      "unlock_level": 2,
+      "mods": {
+        "healing": 0.045,
+        "evasion": -0.025
+      },
+      "intel_bonus": 2,
+      "influence_bonus": 0,
+      "exposure_delta": 0,
+      "mission_types": [
+        "technical",
+        "information"
+      ],
+      "equipment_tags": [
+        "intelligence_tool",
+        "utility_gadget",
+        "eyewear"
+      ],
+      "abilities": [
+        "midnight_scientist_research_findings",
+        "midnight_engineer_equipment_review"
+      ],
+      "preset": "cover_scientific_advisor"
+    },
+    {
+      "id": "hotel_guest",
+      "name": "Hotel Guest",
+      "description": "A fictional selectable RPG role; Hotel Guest modifies selected abstract encounter bonuses.",
+      "classes": [],
+      "unlock_level": 1,
+      "mods": {
+        "status_resistance": 0.025
+      },
+      "intel_bonus": 0,
+      "influence_bonus": 0,
+      "exposure_delta": -2,
+      "mission_types": [
+        "social",
+        "general"
+      ],
+      "equipment_tags": [
+        "outerwear",
+        "footwear",
+        "personal_accessory"
+      ],
+      "abilities": [
+        "midnight_infiltrator_quiet_presence",
+        "midnight_master_of_disguise_prepared_persona"
+      ],
+      "preset": "cover_hotel_guest"
+    },
+    {
+      "id": "event_guest",
+      "name": "Event Guest",
+      "description": "A fictional selectable RPG role; Event Guest modifies selected abstract encounter bonuses.",
+      "classes": [
+        "socialite",
+        "diplomat",
+        "negotiator",
+        "master_of_disguise",
+        "double_agent",
+        "bodyguard"
+      ],
+      "unlock_level": 3,
+      "mods": {
+        "evasion": 0.035,
+        "defense": -0.025
+      },
+      "intel_bonus": 0,
+      "influence_bonus": 2,
+      "exposure_delta": -2,
+      "mission_types": [
+        "social",
+        "negotiation"
+      ],
+      "equipment_tags": [
+        "suit",
+        "personal_accessory",
+        "wristwear"
+      ],
+      "abilities": [
+        "midnight_socialite_mutual_introductions",
+        "midnight_diplomat_common_ground"
+      ],
+      "preset": "cover_event_guest"
+    },
+    {
+      "id": "technical_specialist",
+      "name": "Technical Specialist",
+      "description": "A fictional selectable RPG role; Technical Specialist modifies selected abstract encounter bonuses.",
+      "classes": [
+        "engineer",
+        "gadgeteer",
+        "scientist",
+        "saboteur",
+        "quartermaster",
+        "communications_officer"
+      ],
+      "unlock_level": 2,
+      "mods": {
+        "status_accuracy": 0.045,
+        "crit": -0.02
+      },
+      "intel_bonus": 2,
+      "influence_bonus": 0,
+      "exposure_delta": 1,
+      "mission_types": [
+        "technical",
+        "information"
+      ],
+      "equipment_tags": [
+        "utility_gadget",
+        "communications_device",
+        "class_accessory"
+      ],
+      "abilities": [
+        "midnight_engineer_technical_screen",
+        "midnight_engineer_equipment_review"
+      ],
+      "preset": "cover_technical_specialist"
+    },
+    {
+      "id": "private_detective",
+      "name": "Private Detective",
+      "description": "A fictional selectable RPG role; Private Detective modifies selected abstract encounter bonuses.",
+      "classes": [
+        "investigator",
+        "counterintelligence_officer",
+        "infiltrator",
+        "field_agent",
+        "surveillance_specialist"
+      ],
+      "unlock_level": 2,
+      "mods": {
+        "accuracy": 0.04,
+        "defense": -0.02
+      },
+      "intel_bonus": 2,
+      "influence_bonus": 0,
+      "exposure_delta": -1,
+      "mission_types": [
+        "information",
+        "reconnaissance"
+      ],
+      "equipment_tags": [
+        "outerwear",
+        "intelligence_tool",
+        "eyewear"
+      ],
+      "abilities": [
+        "midnight_investigator_evidence_mark",
+        "midnight_infiltrator_discreet_assistance"
+      ],
+      "preset": "cover_private_detective"
+    },
+    {
+      "id": "luxury_traveler",
+      "name": "Luxury Traveler",
+      "description": "A fictional selectable RPG role; Luxury Traveler modifies selected abstract encounter bonuses.",
+      "classes": [],
+      "unlock_level": 4,
+      "mods": {
+        "initiative": 0.04,
+        "attack": -0.02
+      },
+      "intel_bonus": 1,
+      "influence_bonus": 1,
+      "exposure_delta": -1,
+      "mission_types": [
+        "travel",
+        "social"
+      ],
+      "equipment_tags": [
+        "footwear",
+        "wristwear",
+        "personal_accessory"
+      ],
+      "abilities": [
+        "midnight_driver_travel_readiness",
+        "midnight_driver_safe_passage"
+      ],
+      "preset": "cover_luxury_traveler"
+    },
+    {
+      "id": "legal_advisor",
+      "name": "Legal Advisor",
+      "description": "A fictional selectable RPG role; Legal Advisor modifies selected abstract encounter bonuses.",
+      "classes": [
+        "diplomat",
+        "negotiator",
+        "handler",
+        "strategist",
+        "forger"
+      ],
+      "unlock_level": 3,
+      "mods": {
+        "status_resistance": 0.045,
+        "attack": -0.025
+      },
+      "intel_bonus": 0,
+      "influence_bonus": 2,
+      "exposure_delta": -1,
+      "mission_types": [
+        "negotiation",
+        "information"
+      ],
+      "equipment_tags": [
+        "credentials",
+        "suit",
+        "eyewear"
+      ],
+      "abilities": [
+        "midnight_negotiator_clarify_concerns",
+        "midnight_handler_team_guidance"
+      ],
+      "preset": "cover_legal_advisor"
+    },
+    {
+      "id": "security_employee",
+      "name": "Security Employee",
+      "description": "A fictional selectable RPG role; Security Employee modifies selected abstract encounter bonuses.",
+      "classes": [
+        "bodyguard",
+        "security_specialist",
+        "marksman",
+        "close_combat_specialist",
+        "field_agent",
+        "driver",
+        "pilot"
+      ],
+      "unlock_level": 1,
+      "mods": {
+        "defense": 0.05,
+        "evasion": -0.025
+      },
+      "intel_bonus": 0,
+      "influence_bonus": 0,
+      "exposure_delta": 2,
+      "mission_types": [
+        "protection",
+        "combat"
+      ],
+      "equipment_tags": [
+        "protective_equipment",
+        "communications_device",
+        "footwear"
+      ],
+      "abilities": [
+        "midnight_security_specialist_prepared_barrier",
+        "midnight_field_agent_field_readiness"
+      ],
+      "preset": "cover_security_employee"
+    }
+  ],
+  "starting_cover": "hotel_guest",
+  "clearances": [
+    {
+      "level": 1,
+      "name": "Restricted"
+    },
+    {
+      "level": 5,
+      "name": "Confidential"
+    },
+    {
+      "level": 10,
+      "name": "Secret"
+    },
+    {
+      "level": 20,
+      "name": "Directorate Access"
+    }
+  ],
+  "rank_titles": [
+    "Junior Operative",
+    "Operative",
+    "Special Agent",
+    "Senior Agent",
+    "Principal Agent",
+    "Senior Directorate Agent"
+  ]
+}

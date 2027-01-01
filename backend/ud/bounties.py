@@ -55,8 +55,11 @@ def spec(day,slot,progression=True):
     remaining=[x for x in pool if x!=lead]
     archetypes=[lead,*r.sample(remaining,min(len(remaining),t["size"]-1))]
     archetypes.extend(r.choice(pool) for _ in range(t["size"]-len(archetypes)))
-    return {"id":day+":"+slot,"day":day,"slot":slot,"tier":t["label"],"name":name,
-            "description":t["description"],"rank":rank,"level":level,"size":t["size"],"difficulty":t["difficulty"],
+    from .duels import rules as duel_rules
+    dr=duel_rules();duel=dr.get("enabled") and slot in dr.get("bounty_slots",[])
+    if duel:archetypes=archetypes[:1]
+    return {**({"duel":True} if duel else {}),"id":day+":"+slot,"day":day,"slot":slot,"tier":t["label"],"name":name,
+            "description":t["description"],"rank":rank,"level":level,"size":1 if duel else t["size"],"difficulty":t["difficulty"],
             "multiplier":t["multiplier"],"round_limit":t["round_limit"],"background":r.choice(BACKGROUNDS),
             "archetypes":archetypes,"set_name":config()["set_name"],"set_id":config()["set_id"],
             "reward":{k:t[k] for k in ("promotion","training","xp","gear_count")}|{"tokens":{t["token"]:1} if progression else {}}}
@@ -66,7 +69,7 @@ def opponents(info):
     for i,cl in enumerate(info["archetypes"]):
         b=foundation((seed+7919*i)%2147483648,"custom",{"rank":info["rank"],"archetype":cl})
         b["level"]=info["level"];st=finalize(b,local_bio(b));equip_enemy(st)
-        name=st["identity"]["first_name"]+" "+st["identity"]["last_name"]
+        name=(st["identity"]["first_name"]+" "+st["identity"]["last_name"]).strip()
         rows.append({"id":None,"name":name,"state":st,"portrait":None})
     return rows
 
@@ -84,7 +87,23 @@ def available(db,a,day=None):
 def get_bounties(db=Depends(get_db),a:Account=Depends(account)):
     from .arena import scene_media
     data=available(db,a)
-    for x in data["bounties"]:x["background_media"]=scene_media(db,a,None,x["background"])
+    from .frontier_systems import enabled as frontier_enabled
+    for x in data["bounties"]:
+        x["background_media"]=scene_media(db,a,None,x["background"])
+        if frontier_enabled():
+            from .enemy_portraits import apply_enemy_portraits
+            from .groupings import group_fields
+            from .content import abilities,read
+            defs=abilities();species=read("species",{});wanted=[]
+            for row in apply_enemy_portraits(db,a,opponents(x)):
+                st=row["state"];labels=group_fields(st)["group_labels"]
+                wanted.append({"name":row["name"],"alias":st["identity"].get("alias",""),"portrait":row.get("portrait"),
+                    "archetype":classes()[st["archetype"]]["name"],"faction":labels.get("affiliation",labels.get("faction","")),
+                    "species":species.get(st.get("faction_id"),{}).get("name",st.get("species","")),
+                    "abilities":[defs[i]["name"] for i in st.get("loadout",[]) if i in defs],
+                    "weaknesses":[{"type":k,"value":v} for k,v in sorted(st.get("resistances",{}).items(),key=lambda kv:kv[1]) if v<0][:3]})
+            x["wanted"]={"poster_media":scene_media(db,a,None,"wanted_poster"),"opponents":wanted}
+
     return data
 
 def resolve(db,a,bounty_id):

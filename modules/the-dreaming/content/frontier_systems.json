@@ -1,0 +1,634 @@
+{
+  "enabled": true,
+  "bindings": [
+    {
+      "id": "memory_lantern",
+      "name": "Memory Lantern",
+      "description": "A voluntary dream artifact bond with an explicit bounded tradeoff.",
+      "min_rank": 1,
+      "min_level": 2,
+      "costs": [
+        8,
+        18,
+        35
+      ],
+      "modifiers": {
+        "defense": 0.04,
+        "initiative": -0.025
+      },
+      "phase_modifiers": {
+        "lucid_layer": {
+          "status_resistance": 0.035
+        }
+      },
+      "phase_regen": {
+        "nightmare_layer": {
+          "lucidity": -1
+        }
+      },
+      "passive": {
+        "op": "opening_shield",
+        "power": 0.065
+      },
+      "visual": "a pale warm lantern-shaped light at the heart"
+    },
+    {
+      "id": "mirror_anchor",
+      "name": "Mirror Anchor",
+      "description": "A voluntary dream artifact bond with an explicit bounded tradeoff.",
+      "min_rank": 1,
+      "min_level": 2,
+      "costs": [
+        8,
+        18,
+        35
+      ],
+      "modifiers": {
+        "defense": 0.045,
+        "initiative": -0.025
+      },
+      "phase_modifiers": {
+        "lucid_layer": {
+          "status_resistance": 0.035
+        }
+      },
+      "phase_regen": {
+        "nightmare_layer": {
+          "lucidity": -1
+        }
+      },
+      "passive": {
+        "op": "opening_shield",
+        "power": 0.065
+      },
+      "visual": "a hovering silver facet near the silhouette"
+    },
+    {
+      "id": "floating_key",
+      "name": "Floating Key",
+      "description": "A voluntary dream artifact bond with an explicit bounded tradeoff.",
+      "min_rank": 1,
+      "min_level": 2,
+      "costs": [
+        8,
+        18,
+        35
+      ],
+      "modifiers": {
+        "defense": 0.05,
+        "initiative": -0.025
+      },
+      "phase_modifiers": {
+        "lucid_layer": {
+          "status_resistance": 0.035
+        }
+      },
+      "phase_regen": {
+        "nightmare_layer": {
+          "lucidity": -1
+        }
+      },
+      "passive": {
+        "op": "opening_shield",
+        "power": 0.065
+      },
+      "visual": "a geometrical lucid key symbol by the figure"
+    }
+  ],
+  "standing": [
+    {
+      "id": "memory",
+      "name": "Remembered Paths",
+      "description": "Aid the preservation of fragments and shared dreams."
+    },
+    {
+      "id": "lucid",
+      "name": "Lucid Paths",
+      "description": "Help maintain consensual control and stability."
+    },
+    {
+      "id": "unwritten",
+      "name": "Open Paths",
+      "description": "Protect alternatives and free imagined identities."
+    }
+  ],
+  "regions": [
+    {
+      "id": "lucid_gardens",
+      "name": "The Lucid Gardens",
+      "description": "An authored surreal dream region and its connected paths.",
+      "scene": "lucid_gardens",
+      "scenes": [
+        "lucid_gardens"
+      ],
+      "axis": "memory",
+      "offer_threshold": 0,
+      "affiliation": "lucid_order"
+    },
+    {
+      "id": "endless_hallway",
+      "name": "The Endless Hallway",
+      "description": "An authored surreal dream region and its connected paths.",
+      "scene": "endless_hallway",
+      "scenes": [
+        "endless_hallway"
+      ],
+      "axis": "lucid",
+      "offer_threshold": 0,
+      "affiliation": "somnambulists"
+    },
+    {
+      "id": "forgotten_city",
+      "name": "The Forgotten City",
+      "description": "An authored surreal dream region and its connected paths.",
+      "scene": "forgotten_city",
+      "scenes": [
+        "forgotten_city"
+      ],
+      "axis": "unwritten",
+      "offer_threshold": 0,
+      "affiliation": "memory_keepers"
+    },
+    {
+      "id": "inverted_sea",
+      "name": "The Inverted Sea",
+      "description": "An authored surreal dream region and its connected paths.",
+      "scene": "inverted_sea",
+      "scenes": [
+        "inverted_sea"
+      ],
+      "axis": "memory",
+      "offer_threshold": 0,
+      "affiliation": "architects"
+    },
+    {
+      "id": "clockless_district",
+      "name": "The Clockless District",
+      "description": "An authored surreal dream region and its connected paths.",
+      "scene": "clockless_district",
+      "scenes": [
+        "clockless_district"
+      ],
+      "axis": "lucid",
+      "offer_threshold": 0,
+      "affiliation": "nightmare_court"
+    },
+    {
+      "id": "childhood_echo",
+      "name": "The Childhood Echo",
+      "description": "An authored surreal dream region and its connected paths.",
+      "scene": "childhood_echo",
+      "scenes": [
+        "childhood_echo"
+      ],
+      "axis": "unwritten",
+      "offer_threshold": 0,
+      "affiliation": "imaginary_collective"
+    },
+    {
+      "id": "midnight_carnival",
+      "name": "The Midnight Carnival",
+      "description": "An authored surreal dream region and its connected paths.",
+      "scene": "midnight_carnival",
+      "scenes": [
+        "midnight_carnival"
+      ],
+      "axis": "memory",
+      "offer_threshold": 0,
+      "affiliation": "forgotten_ones"
+    },
+    {
+      "id": "silent_school",
+      "name": "The Silent School",
+      "description": "An authored surreal dream region and its connected paths.",
+      "scene": "silent_school",
+      "scenes": [
+        "silent_school"
+      ],
+      "axis": "lucid",
+      "offer_threshold": 0,
+      "affiliation": "mirror_assembly"
+    },
+    {
+      "id": "floating_isles",
+      "name": "The Floating Isles",
+      "description": "An authored surreal dream region and its connected paths.",
+      "scene": "floating_isles",
+      "scenes": [
+        "floating_isles"
+      ],
+      "axis": "unwritten",
+      "offer_threshold": 0,
+      "affiliation": "stillness"
+    },
+    {
+      "id": "mirror_kingdom",
+      "name": "The Mirror Kingdom",
+      "description": "An authored surreal dream region and its connected paths.",
+      "scene": "mirror_kingdom",
+      "scenes": [
+        "mirror_kingdom"
+      ],
+      "axis": "memory",
+      "offer_threshold": 0,
+      "affiliation": "paradox"
+    },
+    {
+      "id": "pale_forest",
+      "name": "The Pale Forest",
+      "description": "An authored surreal dream region and its connected paths.",
+      "scene": "pale_forest",
+      "scenes": [
+        "pale_forest"
+      ],
+      "axis": "lucid",
+      "offer_threshold": 0,
+      "affiliation": "lantern_bearers"
+    },
+    {
+      "id": "impossible_library",
+      "name": "The Impossible Library",
+      "description": "An authored surreal dream region and its connected paths.",
+      "scene": "impossible_library",
+      "scenes": [
+        "impossible_library"
+      ],
+      "axis": "unwritten",
+      "offer_threshold": 0,
+      "affiliation": "unwritten"
+    },
+    {
+      "id": "house_without_end",
+      "name": "The House Without End",
+      "description": "An authored surreal dream region and its connected paths.",
+      "scene": "house_without_end",
+      "scenes": [
+        "house_without_end"
+      ],
+      "axis": "memory",
+      "offer_threshold": 0,
+      "affiliation": "lucid_order"
+    },
+    {
+      "id": "fractured_horizon",
+      "name": "The Fractured Horizon",
+      "description": "An authored surreal dream region and its connected paths.",
+      "scene": "fractured_horizon",
+      "scenes": [
+        "fractured_horizon"
+      ],
+      "axis": "lucid",
+      "offer_threshold": 0,
+      "affiliation": "somnambulists"
+    },
+    {
+      "id": "nightmare_depths",
+      "name": "The Nightmare Depths",
+      "description": "An authored surreal dream region and its connected paths.",
+      "scene": "nightmare_depths",
+      "scenes": [
+        "nightmare_depths"
+      ],
+      "axis": "unwritten",
+      "offer_threshold": 0,
+      "affiliation": "memory_keepers"
+    },
+    {
+      "id": "threshold",
+      "name": "The Threshold",
+      "description": "An authored surreal dream region and its connected paths.",
+      "scene": "threshold",
+      "scenes": [
+        "threshold"
+      ],
+      "axis": "memory",
+      "offer_threshold": 0,
+      "affiliation": "architects"
+    }
+  ],
+  "events": [
+    {
+      "id": "dream_event_lucid_gardens",
+      "name": "The Lucid Gardens Echo",
+      "description": "Resolve the local disturbance and help the inhabitants of this dream.",
+      "region": "lucid_gardens",
+      "axis": "memory",
+      "required": 0,
+      "wins": 1,
+      "standing": 5,
+      "reward": 18
+    },
+    {
+      "id": "dream_event_endless_hallway",
+      "name": "The Endless Hallway Echo",
+      "description": "Resolve the local disturbance and help the inhabitants of this dream.",
+      "region": "endless_hallway",
+      "axis": "lucid",
+      "required": 0,
+      "wins": 2,
+      "standing": 6,
+      "reward": 19
+    },
+    {
+      "id": "dream_event_forgotten_city",
+      "name": "The Forgotten City Echo",
+      "description": "Resolve the local disturbance and help the inhabitants of this dream.",
+      "region": "forgotten_city",
+      "axis": "unwritten",
+      "required": 0,
+      "wins": 3,
+      "standing": 7,
+      "reward": 20
+    },
+    {
+      "id": "dream_event_inverted_sea",
+      "name": "The Inverted Sea Echo",
+      "description": "Resolve the local disturbance and help the inhabitants of this dream.",
+      "region": "inverted_sea",
+      "axis": "memory",
+      "required": 0,
+      "wins": 1,
+      "standing": 5,
+      "reward": 21
+    },
+    {
+      "id": "dream_event_clockless_district",
+      "name": "The Clockless District Echo",
+      "description": "Resolve the local disturbance and help the inhabitants of this dream.",
+      "region": "clockless_district",
+      "axis": "lucid",
+      "required": 0,
+      "wins": 2,
+      "standing": 6,
+      "reward": 22
+    },
+    {
+      "id": "dream_event_childhood_echo",
+      "name": "The Childhood Echo Echo",
+      "description": "Resolve the local disturbance and help the inhabitants of this dream.",
+      "region": "childhood_echo",
+      "axis": "unwritten",
+      "required": 0,
+      "wins": 3,
+      "standing": 7,
+      "reward": 23
+    },
+    {
+      "id": "dream_event_midnight_carnival",
+      "name": "The Midnight Carnival Echo",
+      "description": "Resolve the local disturbance and help the inhabitants of this dream.",
+      "region": "midnight_carnival",
+      "axis": "memory",
+      "required": 0,
+      "wins": 1,
+      "standing": 5,
+      "reward": 24
+    },
+    {
+      "id": "dream_event_silent_school",
+      "name": "The Silent School Echo",
+      "description": "Resolve the local disturbance and help the inhabitants of this dream.",
+      "region": "silent_school",
+      "axis": "lucid",
+      "required": 0,
+      "wins": 2,
+      "standing": 6,
+      "reward": 25
+    },
+    {
+      "id": "dream_event_floating_isles",
+      "name": "The Floating Isles Echo",
+      "description": "Resolve the local disturbance and help the inhabitants of this dream.",
+      "region": "floating_isles",
+      "axis": "unwritten",
+      "required": 0,
+      "wins": 3,
+      "standing": 7,
+      "reward": 26
+    },
+    {
+      "id": "dream_event_mirror_kingdom",
+      "name": "The Mirror Kingdom Echo",
+      "description": "Resolve the local disturbance and help the inhabitants of this dream.",
+      "region": "mirror_kingdom",
+      "axis": "memory",
+      "required": 0,
+      "wins": 1,
+      "standing": 5,
+      "reward": 27
+    },
+    {
+      "id": "dream_event_pale_forest",
+      "name": "The Pale Forest Echo",
+      "description": "Resolve the local disturbance and help the inhabitants of this dream.",
+      "region": "pale_forest",
+      "axis": "lucid",
+      "required": 0,
+      "wins": 2,
+      "standing": 6,
+      "reward": 28
+    },
+    {
+      "id": "dream_event_impossible_library",
+      "name": "The Impossible Library Echo",
+      "description": "Resolve the local disturbance and help the inhabitants of this dream.",
+      "region": "impossible_library",
+      "axis": "unwritten",
+      "required": 0,
+      "wins": 3,
+      "standing": 7,
+      "reward": 29
+    },
+    {
+      "id": "dream_event_house_without_end",
+      "name": "The House Without End Echo",
+      "description": "Resolve the local disturbance and help the inhabitants of this dream.",
+      "region": "house_without_end",
+      "axis": "memory",
+      "required": 0,
+      "wins": 1,
+      "standing": 5,
+      "reward": 30
+    },
+    {
+      "id": "dream_event_fractured_horizon",
+      "name": "The Fractured Horizon Echo",
+      "description": "Resolve the local disturbance and help the inhabitants of this dream.",
+      "region": "fractured_horizon",
+      "axis": "lucid",
+      "required": 0,
+      "wins": 2,
+      "standing": 6,
+      "reward": 31
+    },
+    {
+      "id": "dream_event_nightmare_depths",
+      "name": "The Nightmare Depths Echo",
+      "description": "Resolve the local disturbance and help the inhabitants of this dream.",
+      "region": "nightmare_depths",
+      "axis": "unwritten",
+      "required": 0,
+      "wins": 3,
+      "standing": 7,
+      "reward": 32
+    },
+    {
+      "id": "dream_event_threshold",
+      "name": "The Threshold Echo",
+      "description": "Resolve the local disturbance and help the inhabitants of this dream.",
+      "region": "threshold",
+      "axis": "memory",
+      "required": 0,
+      "wins": 1,
+      "standing": 5,
+      "reward": 33
+    }
+  ],
+  "curses": {
+    "clock_without_hands": {
+      "name": "Clock Without Hands",
+      "description": "Clock Without Hands — conditional fictional combat advantage and a bounded cost.",
+      "modifiers": {
+        "initiative": 0.025,
+        "defense": -0.018
+      },
+      "phase_modifiers": {
+        "deep_dream": {
+          "initiative": 0.045
+        }
+      },
+      "phase_regen": {
+        "deep_dream": {
+          "lucidity": 1
+        }
+      }
+    },
+    "mirror_of_elsewhere": {
+      "name": "Mirror of Elsewhere",
+      "description": "Mirror of Elsewhere — conditional fictional combat advantage and a bounded cost.",
+      "modifiers": {
+        "status_accuracy": 0.025,
+        "evasion": -0.018
+      },
+      "phase_modifiers": {
+        "fractured_dream": {
+          "status_accuracy": 0.045
+        }
+      },
+      "phase_regen": {
+        "fractured_dream": {
+          "lucidity": -1
+        }
+      }
+    },
+    "lantern_of_the_waking": {
+      "name": "Lantern of the Waking",
+      "description": "Lantern of the Waking — conditional fictional combat advantage and a bounded cost.",
+      "modifiers": {
+        "defense": 0.025,
+        "attack": -0.018
+      },
+      "phase_modifiers": {
+        "lucid_layer": {
+          "defense": 0.045
+        }
+      },
+      "phase_regen": {
+        "lucid_layer": {
+          "lucidity": 1
+        }
+      }
+    },
+    "the_unwritten_book": {
+      "name": "The Unwritten Book",
+      "description": "The Unwritten Book — conditional fictional combat advantage and a bounded cost.",
+      "modifiers": {
+        "status_accuracy": 0.025,
+        "accuracy": -0.018
+      },
+      "phase_modifiers": {
+        "surface_dream": {
+          "status_accuracy": 0.045
+        }
+      },
+      "phase_regen": {
+        "surface_dream": {
+          "lucidity": -1
+        }
+      }
+    },
+    "key_to_no_door": {
+      "name": "Key to No Door",
+      "description": "Key to No Door — conditional fictional combat advantage and a bounded cost.",
+      "modifiers": {
+        "evasion": 0.025,
+        "status_resistance": -0.018
+      },
+      "phase_modifiers": {
+        "threshold": {
+          "evasion": 0.045
+        }
+      },
+      "phase_regen": {
+        "threshold": {
+          "lucidity": 1
+        }
+      }
+    },
+    "pocket_of_yesterday": {
+      "name": "Pocket of Yesterday",
+      "description": "Pocket of Yesterday — conditional fictional combat advantage and a bounded cost.",
+      "modifiers": {
+        "accuracy": 0.025,
+        "initiative": -0.018
+      },
+      "phase_modifiers": {
+        "deep_dream": {
+          "accuracy": 0.045
+        }
+      },
+      "phase_regen": {
+        "deep_dream": {
+          "lucidity": -1
+        }
+      }
+    },
+    "the_sleeping_crown": {
+      "name": "The Sleeping Crown",
+      "description": "The Sleeping Crown — conditional fictional combat advantage and a bounded cost.",
+      "modifiers": {
+        "attack": 0.025,
+        "status_resistance": -0.018
+      },
+      "phase_modifiers": {
+        "nightmare_layer": {
+          "attack": 0.045
+        }
+      },
+      "phase_regen": {
+        "nightmare_layer": {
+          "lucidity": 1
+        }
+      }
+    },
+    "feather_of_falling": {
+      "name": "Feather of Falling",
+      "description": "Feather of Falling — conditional fictional combat advantage and a bounded cost.",
+      "modifiers": {
+        "evasion": 0.025,
+        "defense": -0.018
+      },
+      "phase_modifiers": {
+        "fractured_dream": {
+          "evasion": 0.045
+        }
+      },
+      "phase_regen": {
+        "fractured_dream": {
+          "lucidity": -1
+        }
+      }
+    }
+  },
+  "discovery_group": "affiliation"
+}

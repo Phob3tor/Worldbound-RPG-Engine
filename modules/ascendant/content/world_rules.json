@@ -1,0 +1,4035 @@
+{
+  "default_scene": "meridian_streets",
+  "legacy_campaign_anchor": null,
+  "legacy_campaign_expansion": null,
+  "boss_tiers": {
+    "street": {
+      "label": "Local Threat",
+      "rank_bonus": 0,
+      "level_bonus": 0,
+      "minions": 1,
+      "hp": 1.0,
+      "attack": 1.0,
+      "reward": 28
+    },
+    "elite": {
+      "label": "Elite Threat",
+      "rank_bonus": 1,
+      "level_bonus": 15,
+      "minions": 2,
+      "hp": 1.15,
+      "attack": 1.03,
+      "reward": 55
+    },
+    "legendary": {
+      "label": "Megathreat",
+      "rank_bonus": 2,
+      "level_bonus": 35,
+      "minions": 3,
+      "hp": 1.3,
+      "attack": 1.07,
+      "reward": 95
+    }
+  },
+  "raid_modifiers": {
+    "reinforced": {
+      "name": "Adaptive Armor",
+      "description": "All opponents start with 12% additional defense.",
+      "stat": "defense",
+      "side": "B",
+      "factor": 1.12
+    },
+    "fortified": {
+      "name": "Protective Field",
+      "description": "All opponents start with a barrier worth 10% of maximum health.",
+      "shield": 0.1,
+      "side": "B"
+    },
+    "fast_enemy": {
+      "name": "Accelerated Initiative",
+      "description": "Opponent initiative is increased by 15%.",
+      "stat": "initiative",
+      "side": "B",
+      "factor": 1.15
+    },
+    "pressure": {
+      "name": "Reactor Pressure",
+      "description": "Opponent attack is increased by 10%.",
+      "stat": "attack",
+      "side": "B",
+      "factor": 1.1
+    },
+    "charged": {
+      "name": "Tactical Uplink",
+      "description": "Challengers begin inspired for two turns.",
+      "status": "inspired",
+      "side": "A"
+    },
+    "drained": {
+      "name": "Resource Interference",
+      "description": "Challengers lose 1 opening action point.",
+      "ap": -1,
+      "side": "A"
+    },
+    "supply": {
+      "name": "Emergency Barrier",
+      "description": "Challengers gain a barrier worth 10% of maximum health.",
+      "shield": 0.1,
+      "side": "A"
+    },
+    "slow_field": {
+      "name": "Gravity Flux",
+      "description": "Challenger initiative is reduced by 10%.",
+      "stat": "initiative",
+      "side": "A",
+      "factor": 0.9
+    },
+    "toxic_haze": {
+      "name": "Toxic Haze",
+      "description": "Challengers begin poisoned for two turns.",
+      "status": "poisoned",
+      "side": "A"
+    },
+    "exposed_enemy": {
+      "name": "Exposed Defenses",
+      "description": "Opponents begin exposed for two turns.",
+      "status": "exposed",
+      "side": "B"
+    }
+  },
+  "tower": {
+    "total": 40,
+    "set_id": "infinity_protocol_set",
+    "set_name": "Infinity Protocol Equipment",
+    "bands": [
+      [
+        "Meridian Rooftops Trial",
+        "Cross Meridian Rooftops in a series of progressively harder simulations.",
+        2,
+        6,
+        4,
+        3,
+        "normal",
+        "meridian_rooftops"
+      ],
+      [
+        "Abandoned Transit Station Trial",
+        "Cross Abandoned Transit Station in a series of progressively harder simulations.",
+        3,
+        24,
+        5,
+        4,
+        "normal",
+        "transit_station"
+      ],
+      [
+        "Chimera Research Facility Trial",
+        "Cross Chimera Research Facility in a series of progressively harder simulations.",
+        4,
+        45,
+        6,
+        4,
+        "hard",
+        "chimera_facility"
+      ],
+      [
+        "Omega Blacksite Trial",
+        "Cross Omega Blacksite in a series of progressively harder simulations.",
+        5,
+        70,
+        6,
+        5,
+        "hard",
+        "omega_blacksite"
+      ],
+      [
+        "Abandoned Reactor Trial",
+        "Cross Abandoned Reactor in a series of progressively harder simulations.",
+        6,
+        96,
+        7,
+        5,
+        "hard",
+        "abandoned_reactor"
+      ],
+      [
+        "Temporal Plaza Trial",
+        "Cross Temporal Plaza in a series of progressively harder simulations.",
+        6,
+        126,
+        6,
+        5,
+        "expert",
+        "temporal_plaza"
+      ],
+      [
+        "Astral Gate Trial",
+        "Cross Astral Gate in a series of progressively harder simulations.",
+        6,
+        150,
+        0,
+        5,
+        "expert",
+        "astral_gate"
+      ],
+      [
+        "Infinity Protocol Trial",
+        "Cross Infinity Protocol in a series of progressively harder simulations.",
+        6,
+        150,
+        0,
+        5,
+        "expert",
+        "infinity_protocol"
+      ]
+    ],
+    "compositions": [
+      [
+        "shieldbearer",
+        "sonic",
+        "regenerator",
+        "energy_projector",
+        "gadgeteer"
+      ],
+      [
+        "power_armor_specialist",
+        "summoner",
+        "electromancer",
+        "biomancer"
+      ],
+      [
+        "gravity_manipulator",
+        "telepath",
+        "martial_artist",
+        "voidwalker",
+        "mimic"
+      ],
+      [
+        "pyrokinetic",
+        "speedster",
+        "titan",
+        "telekinetic",
+        "regenerator"
+      ],
+      [
+        "shapeshifter",
+        "mimic",
+        "illusionist",
+        "power_nullifier"
+      ]
+    ],
+    "milestone_tokens": {
+      "5": "elite",
+      "10": "rare",
+      "15": "epic",
+      "20": "legendary",
+      "25": "legendary",
+      "30": "mythic",
+      "35": "mythic",
+      "40": "mythic"
+    },
+    "scaling": {
+      "after_floor": 30,
+      "step": 0.035,
+      "round_limit": 55,
+      "late_after": 25,
+      "late_round_limit": 70,
+      "promotion_base": 10,
+      "promotion_per_floor": 2,
+      "milestone_bonus": 20,
+      "milestone_per_floor": 1,
+      "training_bonus": 8,
+      "xp_base": 90,
+      "xp_per_floor": 5,
+      "milestone_xp": 80,
+      "early_gear_count": 1,
+      "late_gear_count": 2,
+      "gear_after_floor": 20
+    }
+  },
+  "bounty": {
+    "set_id": "nemesis_warrant_set",
+    "set_name": "Nemesis Warrant Gear",
+    "tiers": {
+      "street": {
+        "label": "Local Warrant",
+        "description": "Intercept a local group disputing access to a recovered record.",
+        "rank": [
+          2,
+          3
+        ],
+        "level": [
+          10,
+          22
+        ],
+        "size": 3,
+        "difficulty": "normal",
+        "multiplier": 1.06,
+        "round_limit": 50,
+        "promotion": 35,
+        "training": 45,
+        "xp": 180,
+        "gear_count": 1,
+        "token": "standard"
+      },
+      "veteran": {
+        "label": "Elite Warrant",
+        "description": "Challenge a coordinated crew with extraordinary powers.",
+        "rank": [
+          4,
+          5
+        ],
+        "level": [
+          35,
+          58
+        ],
+        "size": 4,
+        "difficulty": "hard",
+        "multiplier": 1.1,
+        "round_limit": 60,
+        "promotion": 75,
+        "training": 95,
+        "xp": 340,
+        "gear_count": 2,
+        "token": "elite"
+      },
+      "legendary": {
+        "label": "Legendary Warrant",
+        "description": "Overcome a renowned coalition competing for rare archived memories.",
+        "rank": [
+          6,
+          6
+        ],
+        "level": [
+          82,
+          120
+        ],
+        "size": 5,
+        "difficulty": "expert",
+        "multiplier": 1.18,
+        "round_limit": 70,
+        "promotion": 140,
+        "training": 170,
+        "xp": 650,
+        "gear_count": 2,
+        "token": "rare"
+      }
+    },
+    "adjectives": [
+      "Quantum",
+      "Crimson",
+      "Iron",
+      "Astral",
+      "Silent",
+      "Energy",
+      "Void",
+      "Phantom"
+    ],
+    "nouns": [
+      "Vigilantes",
+      "Operatives",
+      "Sentinels",
+      "Envoys",
+      "Surveyors",
+      "Couriers",
+      "Guardians",
+      "Seekers"
+    ],
+    "backgrounds": [
+      "operations_center",
+      "meridian_rooftops",
+      "meridian_streets",
+      "transit_station",
+      "industrial_district",
+      "horizon_lab",
+      "chimera_facility",
+      "containment_center",
+      "omega_blacksite",
+      "corporate_tower",
+      "underground_base",
+      "abandoned_reactor",
+      "mirror_dimension",
+      "fractured_lab",
+      "temporal_plaza",
+      "orbital_station",
+      "orbital_detention",
+      "astral_gate",
+      "alien_world",
+      "cosmic_observatory"
+    ],
+    "lead_classes": [
+      "titan",
+      "martial_artist",
+      "energy_projector",
+      "telepath",
+      "power_nullifier"
+    ]
+  },
+  "expeditions": [
+    {
+      "id": "city_watch",
+      "name": "Meridian City Watch",
+      "description": "Document unusual energy patterns in a public area.",
+      "seconds": 900,
+      "rank": 1,
+      "level": 1,
+      "size": 1,
+      "reward": {
+        "promotion": 3,
+        "training": 5,
+        "materials": {
+          "components": 3,
+          "alloy": 0,
+          "cores": 0,
+          "rare_herbs": 2,
+          "ancient_timber": 1
+        },
+        "tokens": {}
+      },
+      "background": "meridian_streets"
+    },
+    {
+      "id": "horizon_survey",
+      "name": "Horizon Research Survey",
+      "description": "Help independent scientists catalog unusual material samples.",
+      "seconds": 2700,
+      "rank": 1,
+      "level": 5,
+      "size": 2,
+      "reward": {
+        "promotion": 8,
+        "training": 12,
+        "materials": {
+          "components": 8,
+          "alloy": 1,
+          "cores": 0,
+          "silver_ore": 3,
+          "leather": 2
+        },
+        "tokens": {
+          "standard": 1
+        }
+      },
+      "background": "horizon_lab",
+      "vehicle": {
+        "required_roles": [
+          "commander",
+          "engineer"
+        ],
+        "min_vehicle_level": 1,
+        "min_quality": 1,
+        "success_chance": 0.97,
+        "xp": 65,
+        "member_xp": 45,
+        "events": [
+          "samples",
+          "contact",
+          "anomaly"
+        ]
+      }
+    },
+    {
+      "id": "transit_recovery",
+      "name": "Transit Recovery",
+      "description": "Recover archived records from the abandoned station.",
+      "seconds": 7200,
+      "rank": 2,
+      "level": 15,
+      "size": 2,
+      "reward": {
+        "promotion": 20,
+        "training": 25,
+        "materials": {
+          "components": 16,
+          "alloy": 3,
+          "cores": 1,
+          "enchanted_cloth": 3,
+          "obsidian": 2
+        },
+        "tokens": {
+          "standard": 2
+        }
+      },
+      "background": "transit_station"
+    },
+    {
+      "id": "memorial_delegation",
+      "name": "Meridian Memorial Delegation",
+      "description": "Facilitate an exchange of testimony between independent organizations.",
+      "seconds": 21600,
+      "rank": 3,
+      "level": 30,
+      "size": 3,
+      "reward": {
+        "promotion": 40,
+        "training": 50,
+        "materials": {
+          "components": 30,
+          "alloy": 6,
+          "cores": 2,
+          "elemental_essence": 5,
+          "mana_crystals": 3
+        },
+        "tokens": {
+          "elite": 1,
+          "standard": 1
+        }
+      },
+      "background": "public_memorial"
+    },
+    {
+      "id": "arcane_survey",
+      "name": "Arcane Sanctuary Survey",
+      "description": "Investigate a mystical signal in a preserved sanctuary.",
+      "seconds": 43200,
+      "rank": 4,
+      "level": 45,
+      "size": 3,
+      "reward": {
+        "promotion": 80,
+        "training": 95,
+        "materials": {
+          "components": 55,
+          "alloy": 12,
+          "cores": 4,
+          "mana_crystals": 5,
+          "soul_fragments": 3,
+          "precious_gems": 2
+        },
+        "tokens": {
+          "rare": 1,
+          "standard": 2
+        }
+      },
+      "background": "arcane_sanctuary"
+    },
+    {
+      "id": "orbital_exchange",
+      "name": "Orbital Archive Exchange",
+      "description": "Compare unusual readings against independent orbital archives.",
+      "seconds": 64800,
+      "rank": 4,
+      "level": 45,
+      "size": 3,
+      "reward": {
+        "promotion": 95,
+        "training": 115,
+        "materials": {
+          "components": 55,
+          "alloy": 12,
+          "cores": 4,
+          "elemental_essence": 7,
+          "enchanted_cloth": 4,
+          "precious_gems": 3
+        },
+        "tokens": {
+          "rare": 1,
+          "standard": 2
+        }
+      },
+      "background": "orbital_station"
+    },
+    {
+      "id": "astral_observation",
+      "name": "Astral Observation",
+      "description": "Study a preserved record of cosmic energy anomalies.",
+      "seconds": 86400,
+      "rank": 4,
+      "level": 45,
+      "size": 3,
+      "reward": {
+        "promotion": 115,
+        "training": 140,
+        "materials": {
+          "components": 55,
+          "alloy": 12,
+          "cores": 4,
+          "mana_crystals": 8,
+          "dragon_scales": 4,
+          "obsidian": 6,
+          "ancient_timber": 5
+        },
+        "tokens": {
+          "rare": 1,
+          "elite": 1
+        }
+      },
+      "background": "cosmic_observatory"
+    },
+    {
+      "id": "alien_archaeology",
+      "name": "Alien Archaeology",
+      "description": "Survey a remote alien cultural archive.",
+      "seconds": 86400,
+      "rank": 4,
+      "level": 50,
+      "size": 3,
+      "reward": {
+        "promotion": 110,
+        "training": 135,
+        "materials": {
+          "components": 55,
+          "alloy": 13,
+          "cores": 4,
+          "mana_crystals": 6,
+          "soul_fragments": 4
+        },
+        "tokens": {
+          "rare": 1,
+          "elite": 1
+        }
+      },
+      "background": "alien_world",
+      "vehicle": {
+        "required_roles": [
+          "commander",
+          "navigator",
+          "researcher"
+        ],
+        "min_vehicle_level": 5,
+        "min_quality": 2,
+        "success_chance": 0.91,
+        "xp": 180,
+        "member_xp": 130,
+        "events": [
+          "samples",
+          "contact",
+          "phase"
+        ]
+      }
+    },
+    {
+      "id": "timeline_survey",
+      "name": "Timeline Survey",
+      "description": "Compare divergent records without rewriting their testimony.",
+      "seconds": 108000,
+      "rank": 4,
+      "level": 55,
+      "size": 3,
+      "reward": {
+        "promotion": 120,
+        "training": 150,
+        "materials": {
+          "components": 55,
+          "alloy": 13,
+          "cores": 4,
+          "mana_crystals": 6,
+          "soul_fragments": 4
+        },
+        "tokens": {
+          "rare": 1,
+          "elite": 1
+        }
+      },
+      "background": "temporal_plaza"
+    },
+    {
+      "id": "void_boundary",
+      "name": "Void Boundary Observation",
+      "description": "Document strange dimensional boundaries and return an independent record.",
+      "seconds": 129600,
+      "rank": 4,
+      "level": 60,
+      "size": 3,
+      "reward": {
+        "promotion": 130,
+        "training": 165,
+        "materials": {
+          "components": 55,
+          "alloy": 13,
+          "cores": 4,
+          "mana_crystals": 6,
+          "soul_fragments": 4
+        },
+        "tokens": {
+          "rare": 1,
+          "elite": 1
+        }
+      },
+      "background": "void_frontier",
+      "vehicle": {
+        "required_roles": [
+          "commander",
+          "navigator",
+          "researcher"
+        ],
+        "min_vehicle_level": 10,
+        "min_quality": 4,
+        "success_chance": 0.86,
+        "xp": 260,
+        "member_xp": 185,
+        "events": [
+          "anomaly",
+          "phase",
+          "contact",
+          "samples"
+        ]
+      }
+    }
+  ],
+  "challenges": {
+    "limited_name": "Restricted Power Trial",
+    "limited_description": "Win an exhibition with no recruit above four stars.",
+    "allegiance_name": "United Responders",
+    "allegiance_description": "Include at least two recruits of the featured species.",
+    "daily": {
+      "rank": 4,
+      "level": 40,
+      "size": 3,
+      "difficulty": "hard",
+      "round_limit": 65,
+      "strong_resistance": 0.52,
+      "weak_resistance": -0.22,
+      "reward": {
+        "promotion": 85,
+        "training": 105,
+        "xp": 350,
+        "gear_count": 2,
+        "tokens": {
+          "elite": 1
+        },
+        "materials": {
+          "elemental_essence": 4,
+          "mana_crystals": 3,
+          "silver_ore": 4
+        }
+      }
+    },
+    "weekly": {
+      "limited": {
+        "rank": 3,
+        "level": 28,
+        "size": 4,
+        "difficulty": "hard",
+        "restriction": {
+          "max_rank": 4
+        }
+      },
+      "allegiance": {
+        "rank": 4,
+        "level": 42,
+        "size": 4,
+        "difficulty": "hard",
+        "restriction": {
+          "min_faction": 2
+        }
+      },
+      "round_limit": 70,
+      "reward": {
+        "promotion": 110,
+        "training": 145,
+        "xp": 550,
+        "gear_count": 2,
+        "tokens": {
+          "rare": 1
+        },
+        "materials": {
+          "soul_fragments": 5,
+          "dragon_scales": 5,
+          "precious_gems": 4
+        }
+      },
+      "rotations": {
+        "limited": [
+          {
+            "name": "Basic Certification",
+            "description": "Win without recruits above four stars.",
+            "restriction": {
+              "max_rank": 4
+            }
+          },
+          {
+            "name": "Emergency Drill",
+            "description": "Complete a combat simulation without Regenerators.",
+            "restriction": {
+              "excluded_classes": [
+                "regenerator"
+              ]
+            }
+          },
+          {
+            "name": "Light Force",
+            "description": "Win without using heavy armor.",
+            "restriction": {
+              "excluded_gear_categories": [
+                "heavy_armor"
+              ]
+            }
+          },
+          {
+            "name": "Technical Support",
+            "description": "Include one Gadgeteer.",
+            "restriction": {
+              "required_classes": [
+                "gadgeteer"
+              ]
+            }
+          }
+        ],
+        "allegiance": [
+          {
+            "name": "Shared Heritage",
+            "description": "Include at least two recruits of the featured species.",
+            "restriction": {
+              "min_faction": 2,
+              "featured_faction": true
+            }
+          },
+          {
+            "name": "Species Specialist",
+            "description": "All recruits belong to the featured species.",
+            "restriction": {
+              "only_faction": true,
+              "featured_faction": true
+            }
+          },
+          {
+            "name": "United Origins",
+            "description": "Include at least three different species.",
+            "restriction": {
+              "min_distinct_factions": 3
+            }
+          }
+        ]
+      }
+    }
+  },
+  "quests": {
+    "daily_groups": [
+      [
+        {
+          "id": "d_victories",
+          "name": "Assignment: Rewarded victories",
+          "metric": "wins",
+          "target": 2,
+          "label": "Rewarded victories",
+          "reward": {
+            "training": 5,
+            "promotion": 0,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {
+              "rare_herbs": 1,
+              "ancient_timber": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_arena",
+          "name": "Assignment: Power Arena victories",
+          "metric": "arena",
+          "target": 2,
+          "label": "Power Arena victories",
+          "reward": {
+            "training": 6,
+            "promotion": 0,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {
+              "rare_herbs": 1,
+              "ancient_timber": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_campaign",
+          "name": "Assignment: World Chronicles victories",
+          "metric": "campaign",
+          "target": 1,
+          "label": "World Chronicles victories",
+          "reward": {
+            "training": 6,
+            "promotion": 2,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {
+              "rare_herbs": 1,
+              "ancient_timber": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ],
+      [
+        {
+          "id": "d_kills",
+          "name": "Assignment: Enemies defeated in rewarded victories",
+          "metric": "kills",
+          "target": 4,
+          "label": "Enemies defeated in rewarded victories",
+          "reward": {
+            "training": 6,
+            "promotion": 0,
+            "tokens": {},
+            "materials": {
+              "components": 4,
+              "silver_ore": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_damage",
+          "name": "Assignment: Team damage in rewarded victories",
+          "metric": "damage",
+          "target": 700,
+          "label": "Team damage in rewarded victories",
+          "reward": {
+            "training": 7,
+            "promotion": 0,
+            "tokens": {},
+            "materials": {
+              "components": 3,
+              "silver_ore": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_uses",
+          "name": "Assignment: Ability activations in rewarded victories",
+          "metric": "uses",
+          "target": 10,
+          "label": "Ability activations in rewarded victories",
+          "reward": {
+            "training": 6,
+            "promotion": 0,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {
+              "silver_ore": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ],
+      [
+        {
+          "id": "d_loot",
+          "name": "Assignment: Combat loot items recovered",
+          "metric": "loot",
+          "target": 2,
+          "label": "Combat loot items recovered",
+          "reward": {
+            "training": 3,
+            "promotion": 0,
+            "tokens": {},
+            "materials": {
+              "components": 5,
+              "alloy": 1,
+              "leather": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_survival",
+          "name": "Assignment: Survival victories",
+          "metric": "survival",
+          "target": 1,
+          "label": "Survival victories",
+          "reward": {
+            "training": 6,
+            "promotion": 0,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {
+              "leather": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_hard",
+          "name": "Assignment: Hard or Expert victories",
+          "metric": "hard",
+          "target": 1,
+          "label": "Hard or Expert victories",
+          "reward": {
+            "training": 5,
+            "promotion": 3,
+            "tokens": {},
+            "materials": {
+              "components": 4,
+              "leather": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ]
+    ],
+    "weekly_groups": [
+      [
+        {
+          "id": "w_victories",
+          "name": "Assignment: Rewarded victories",
+          "metric": "wins",
+          "target": 10,
+          "label": "Rewarded victories",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "components": 5,
+              "enchanted_cloth": 3,
+              "silver_ore": 4
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_arena",
+          "name": "Assignment: Power Arena victories",
+          "metric": "arena",
+          "target": 7,
+          "label": "Power Arena victories",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "components": 5,
+              "enchanted_cloth": 3,
+              "silver_ore": 4
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_campaign",
+          "name": "Assignment: World Chronicles victories",
+          "metric": "campaign",
+          "target": 5,
+          "label": "World Chronicles victories",
+          "reward": {
+            "training": 18,
+            "promotion": 6,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "enchanted_cloth": 3,
+              "silver_ore": 4
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        }
+      ],
+      [
+        {
+          "id": "w_kills",
+          "name": "Assignment: Enemies defeated in rewarded victories",
+          "metric": "kills",
+          "target": 20,
+          "label": "Enemies defeated in rewarded victories",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "standard": 2
+            },
+            "materials": {
+              "alloy": 3,
+              "elemental_essence": 3,
+              "obsidian": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_damage",
+          "name": "Assignment: Team damage in rewarded victories",
+          "metric": "damage",
+          "target": 5000,
+          "label": "Team damage in rewarded victories",
+          "reward": {
+            "training": 20,
+            "promotion": 0,
+            "tokens": {
+              "standard": 2
+            },
+            "materials": {
+              "components": 6,
+              "elemental_essence": 3,
+              "obsidian": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_uses",
+          "name": "Assignment: Ability activations in rewarded victories",
+          "metric": "uses",
+          "target": 50,
+          "label": "Ability activations in rewarded victories",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "elemental_essence": 3,
+              "obsidian": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        }
+      ],
+      [
+        {
+          "id": "w_loot",
+          "name": "Assignment: Combat loot items recovered",
+          "metric": "loot",
+          "target": 10,
+          "label": "Combat loot items recovered",
+          "reward": {
+            "training": 12,
+            "promotion": 0,
+            "tokens": {},
+            "materials": {
+              "components": 10,
+              "alloy": 3,
+              "rare_herbs": 5,
+              "mana_crystals": 2
+            },
+            "gear_specs": [
+              {
+                "rank": 2,
+                "level": 1
+              }
+            ],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_survival",
+          "name": "Assignment: Survival victories",
+          "metric": "survival",
+          "target": 3,
+          "label": "Survival victories",
+          "reward": {
+            "training": 15,
+            "promotion": 0,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "rare_herbs": 5,
+              "mana_crystals": 2
+            },
+            "gear_specs": [
+              {
+                "rank": 2,
+                "level": 1
+              }
+            ],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_hard",
+          "name": "Assignment: Hard or Expert victories",
+          "metric": "hard",
+          "target": 3,
+          "label": "Hard or Expert victories",
+          "reward": {
+            "training": 16,
+            "promotion": 5,
+            "tokens": {},
+            "materials": {
+              "components": 8,
+              "alloy": 2,
+              "rare_herbs": 5,
+              "mana_crystals": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        }
+      ],
+      [
+        {
+          "id": "w_boss",
+          "name": "Assignment: Threat Zone victories",
+          "metric": "boss",
+          "target": 1,
+          "label": "Threat Zone victories",
+          "reward": {
+            "training": 15,
+            "promotion": 0,
+            "tokens": {
+              "rare": 1
+            },
+            "materials": {
+              "alloy": 2,
+              "soul_fragments": 3,
+              "dragon_scales": 2,
+              "precious_gems": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_raid",
+          "name": "Assignment: Megathreat victories",
+          "metric": "raid",
+          "target": 1,
+          "label": "Megathreat victories",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "rare": 1
+            },
+            "materials": {
+              "cores": 1,
+              "soul_fragments": 3,
+              "dragon_scales": 2,
+              "precious_gems": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_tower",
+          "name": "Assignment: Infinity Protocol first clears",
+          "metric": "tower",
+          "target": 3,
+          "label": "Infinity Protocol first clears",
+          "reward": {
+            "training": 16,
+            "promotion": 0,
+            "tokens": {
+              "rare": 1
+            },
+            "materials": {
+              "alloy": 2,
+              "soul_fragments": 3,
+              "dragon_scales": 2,
+              "precious_gems": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_extra",
+          "name": "Assignment: Rewarded victories",
+          "metric": "wins",
+          "target": 15,
+          "label": "Rewarded victories",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "rare": 1
+            },
+            "materials": {
+              "components": 8,
+              "soul_fragments": 3,
+              "dragon_scales": 2,
+              "precious_gems": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        }
+      ]
+    ],
+    "achievements": [
+      {
+        "id": "first_recruit",
+        "name": "First Acquisition",
+        "metric": "roster",
+        "target": 1,
+        "label": "Recruits currently owned",
+        "reward": {
+          "training": 5,
+          "promotion": 0,
+          "tokens": {
+            "standard": 1
+          },
+          "materials": {
+            "rare_herbs": 3,
+            "silver_ore": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "roster_10",
+        "name": "Growing Team",
+        "metric": "roster",
+        "target": 10,
+        "label": "Recruits currently owned",
+        "reward": {
+          "training": 10,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "rare_herbs": 3,
+            "silver_ore": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "roster_30",
+        "name": "Full Registry",
+        "metric": "roster",
+        "target": 30,
+        "label": "Recruits currently owned",
+        "reward": {
+          "training": 15,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "rare_herbs": 3,
+            "silver_ore": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "roster_100",
+        "name": "Meridian Defenders",
+        "metric": "roster",
+        "target": 100,
+        "label": "Recruits currently owned",
+        "reward": {
+          "training": 40,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "rare_herbs": 3,
+            "silver_ore": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "rank_5",
+        "name": "Legendary Responders",
+        "metric": "max_rank",
+        "target": 5,
+        "label": "Highest current recruit rank",
+        "reward": {
+          "training": 12,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "rare_herbs": 3,
+            "silver_ore": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "rank_6",
+        "name": "Mythic Ascendant",
+        "metric": "max_rank",
+        "target": 6,
+        "label": "Highest current recruit rank",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "rare_herbs": 3,
+            "silver_ore": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "classes_6",
+        "name": "Mixed Disciplines",
+        "metric": "classes",
+        "target": 6,
+        "label": "Distinct recruit classes currently owned",
+        "reward": {
+          "training": 12,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "components": 8,
+            "rare_herbs": 3,
+            "silver_ore": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "classes_12",
+        "name": "Every Discipline",
+        "metric": "classes",
+        "target": 24,
+        "label": "Distinct recruit classes currently owned",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "rare_herbs": 3,
+            "silver_ore": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "generated_10",
+        "name": "Acquisition Office",
+        "metric": "generated",
+        "target": 10,
+        "label": "Successful recruit generations",
+        "reward": {
+          "training": 12,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "rare_herbs": 3,
+            "silver_ore": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "generated_50",
+        "name": "Faces of the City",
+        "metric": "generated",
+        "target": 50,
+        "label": "Successful recruit generations",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "rare_herbs": 3,
+            "silver_ore": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "wins_1",
+        "name": "First Response",
+        "metric": "wins",
+        "target": 1,
+        "label": "Rewarded victories",
+        "reward": {
+          "training": 8,
+          "promotion": 0,
+          "tokens": {
+            "standard": 1
+          },
+          "materials": {
+            "rare_herbs": 3,
+            "silver_ore": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "wins_10",
+        "name": "Battle Veteran",
+        "metric": "wins",
+        "target": 10,
+        "label": "Rewarded victories",
+        "reward": {
+          "training": 16,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "rare_herbs": 3,
+            "silver_ore": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "wins_50",
+        "name": "Acclaimed Team",
+        "metric": "wins",
+        "target": 50,
+        "label": "Rewarded victories",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "alloy": 3,
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "wins_150",
+        "name": "World Legends",
+        "metric": "wins",
+        "target": 150,
+        "label": "Rewarded victories",
+        "reward": {
+          "training": 40,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "cores": 2,
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "arena_20",
+        "name": "Arena Champion",
+        "metric": "arena",
+        "target": 20,
+        "label": "Arena victories",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "kills_100",
+        "name": "Unbroken Watch",
+        "metric": "kills",
+        "target": 100,
+        "label": "Enemies defeated in rewarded victories",
+        "reward": {
+          "training": 22,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "components": 12,
+            "alloy": 3,
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "damage_10000",
+        "name": "Cosmic Force",
+        "metric": "damage",
+        "target": 10000,
+        "label": "Team damage in rewarded victories",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "healing_5000",
+        "name": "Keeper of Life",
+        "metric": "healing",
+        "target": 5000,
+        "label": "Team healing in rewarded victories",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "campaign_5",
+        "name": "First Signal Solved",
+        "metric": "campaign_clear",
+        "target": 5,
+        "label": "Unique campaign missions cleared",
+        "reward": {
+          "training": 15,
+          "promotion": 7,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "campaign_15",
+        "name": "Meridian Investigation",
+        "metric": "campaign_clear",
+        "target": 15,
+        "label": "Unique campaign missions cleared",
+        "reward": {
+          "training": 30,
+          "promotion": 15,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "campaign_19",
+        "name": "Through the Timeline",
+        "metric": "campaign_clear",
+        "target": 30,
+        "label": "Unique campaign missions cleared",
+        "reward": {
+          "training": 45,
+          "promotion": 24,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "campaign_23",
+        "name": "Age of Oblivion",
+        "metric": "campaign_clear",
+        "target": 40,
+        "label": "Unique campaign missions cleared",
+        "reward": {
+          "training": 60,
+          "promotion": 35,
+          "tokens": {
+            "mythic": 1
+          },
+          "materials": {
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "boss_1",
+        "name": "First Threat Zone",
+        "metric": "boss_clear",
+        "target": 1,
+        "label": "Boss tiers cleared",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "boss_12",
+        "name": "Threat Zone Specialist",
+        "metric": "boss_clear",
+        "target": 15,
+        "label": "Boss tiers cleared",
+        "reward": {
+          "training": 40,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [
+            {
+              "rank": 4,
+              "level": 20
+            }
+          ],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "raid_1",
+        "name": "First Megathreat",
+        "metric": "raid_clear",
+        "target": 1,
+        "label": "Unique raids cleared",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "alloy": 4,
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "raid_4",
+        "name": "Megathreat Master",
+        "metric": "raid_clear",
+        "target": 8,
+        "label": "Unique raids cleared",
+        "reward": {
+          "training": 45,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "cores": 2,
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "tower_5",
+        "name": "Beyond the City",
+        "metric": "tower_floor",
+        "target": 5,
+        "label": "Highest Tower floor cleared",
+        "reward": {
+          "training": 15,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "tower_20",
+        "name": "Infinity Traveler",
+        "metric": "tower_floor",
+        "target": 20,
+        "label": "Highest Tower floor cleared",
+        "reward": {
+          "training": 30,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "tower_40",
+        "name": "Final Infinity",
+        "metric": "tower_floor",
+        "target": 40,
+        "label": "Highest Tower floor cleared",
+        "reward": {
+          "training": 50,
+          "promotion": 0,
+          "tokens": {
+            "mythic": 1
+          },
+          "materials": {
+            "cores": 3,
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "expedition_1",
+        "name": "First Field Operation",
+        "metric": "expedition_claims",
+        "target": 1,
+        "label": "Expeditions completed and claimed",
+        "reward": {
+          "training": 8,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "components": 5,
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "expedition_10",
+        "name": "Seasoned Explorer",
+        "metric": "expedition_claims",
+        "target": 10,
+        "label": "Expeditions completed and claimed",
+        "reward": {
+          "training": 18,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "alloy": 2,
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "expedition_30",
+        "name": "The World's Paths",
+        "metric": "expedition_claims",
+        "target": 30,
+        "label": "Expeditions completed and claimed",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "cores": 1,
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "train_10",
+        "name": "First Simulation",
+        "metric": "training_total",
+        "target": 10,
+        "label": "Training attribute allocations",
+        "reward": {
+          "training": 8,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "components": 4,
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "train_100",
+        "name": "Simulation Expert",
+        "metric": "training_total",
+        "target": 100,
+        "label": "Training attribute allocations",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "promote_1",
+        "name": "Rising Operator",
+        "metric": "promotions",
+        "target": 1,
+        "label": "Ranks gained through promotion",
+        "reward": {
+          "training": 12,
+          "promotion": 5,
+          "tokens": {
+            "standard": 1
+          },
+          "materials": {
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "level_20",
+        "name": "Awakened Potential",
+        "metric": "max_level",
+        "target": 20,
+        "label": "Highest current recruit level",
+        "reward": {
+          "training": 15,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "level_50",
+        "name": "World Veteran",
+        "metric": "max_level",
+        "target": 50,
+        "label": "Highest current recruit level",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "level_100",
+        "name": "Master of the Center",
+        "metric": "max_level",
+        "target": 100,
+        "label": "Highest current recruit level",
+        "reward": {
+          "training": 40,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "talent_5",
+        "name": "Hidden Potential",
+        "metric": "talent_max",
+        "target": 5,
+        "label": "Talent points spent on one recruit",
+        "reward": {
+          "training": 15,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "components": 8,
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "talent_15",
+        "name": "Master of Disciplines",
+        "metric": "talent_max",
+        "target": 15,
+        "label": "Talent points spent on one recruit",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "loot_10",
+        "name": "Salvage Collector",
+        "metric": "loot",
+        "target": 10,
+        "label": "Combat loot items recovered",
+        "reward": {
+          "training": 10,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "components": 8,
+            "alloy": 2,
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Equipment"
+      },
+      {
+        "id": "loot_50",
+        "name": "Arsenal Curator",
+        "metric": "loot",
+        "target": 50,
+        "label": "Combat loot items recovered",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "cores": 2,
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Equipment"
+      },
+      {
+        "id": "gear_upgrade_5",
+        "name": "Laboratory Honor",
+        "metric": "gear_upgrade",
+        "target": 5,
+        "label": "Highest owned gear enhancement",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "alloy": 4,
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Equipment"
+      },
+      {
+        "id": "gear_set",
+        "name": "Complete Loadout",
+        "metric": "set_pieces",
+        "target": 3,
+        "label": "Matching set pieces equipped on one recruit",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [
+            {
+              "rank": 3,
+              "level": 1
+            }
+          ],
+          "farm_marks": 3
+        },
+        "category": "Equipment"
+      }
+    ],
+    "login_rewards": [
+      {
+        "training": 5,
+        "promotion": 0,
+        "tokens": {
+          "standard": 1
+        },
+        "materials": {
+          "rare_herbs": 2
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 6,
+        "promotion": 0,
+        "tokens": {},
+        "materials": {
+          "components": 5,
+          "alloy": 1,
+          "leather": 2,
+          "ancient_timber": 2
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 8,
+        "promotion": 0,
+        "tokens": {
+          "standard": 1
+        },
+        "materials": {
+          "silver_ore": 2
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 8,
+        "promotion": 3,
+        "tokens": {
+          "elite": 1
+        },
+        "materials": {
+          "enchanted_cloth": 2
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 6,
+        "promotion": 0,
+        "tokens": {},
+        "materials": {
+          "elemental_essence": 2
+        },
+        "gear_specs": [
+          {
+            "rank": 2,
+            "level": 1
+          }
+        ]
+      },
+      {
+        "training": 10,
+        "promotion": 0,
+        "tokens": {
+          "rare": 1
+        },
+        "materials": {
+          "alloy": 2,
+          "obsidian": 2,
+          "mana_crystals": 2
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 15,
+        "promotion": 0,
+        "tokens": {
+          "epic": 1
+        },
+        "materials": {
+          "cores": 1,
+          "dragon_scales": 2,
+          "precious_gems": 2
+        },
+        "gear_specs": []
+      }
+    ],
+    "rotation_salt": "ascendant-world-chronicles"
+  },
+  "enabled_modes": [
+    "arena",
+    "roster",
+    "sandbox",
+    "training",
+    "campaign",
+    "survival",
+    "scenario",
+    "boss",
+    "raid",
+    "tower",
+    "bounty",
+    "daily_boss",
+    "weekly_challenge"
+  ],
+  "scene_conditions": {
+    "volcanic_zone": {
+      "name": "Radiant Heat",
+      "description": "Both teams begin weakened by ambient heat.",
+      "status": "weakened",
+      "duration": 1
+    },
+    "temporal_plaza": {
+      "name": "Temporal Flux",
+      "description": "Both teams begin slowed.",
+      "status": "slowed",
+      "duration": 1
+    },
+    "void_frontier": {
+      "name": "Reality Flux",
+      "description": "Both teams experience distorted reality.",
+      "status": "reality_distortion",
+      "duration": 1
+    },
+    "horizon_lab": {
+      "name": "Medical Support",
+      "description": "Both teams gain brief regeneration.",
+      "status": "regenerating",
+      "duration": 2
+    }
+  },
+  "relationships": {
+    "labels": {
+      "Acquaintances": "Civic Acquaintances",
+      "Friends": "Trusted Allies",
+      "Rivals": "Professional Rivals",
+      "Teammates": "Response Team"
+    },
+    "contexts": [
+      {
+        "id": "travel",
+        "name": "Shared Mission"
+      },
+      {
+        "id": "old_treaty",
+        "name": "Shared Accord"
+      },
+      {
+        "id": "friends",
+        "name": "Friends"
+      },
+      {
+        "id": "rivals",
+        "name": "Rivals"
+      },
+      {
+        "id": "mentor",
+        "name": "Mentor and Trainee"
+      },
+      {
+        "id": "shared_lore",
+        "name": "Shared Research"
+      },
+      {
+        "id": "homeland",
+        "name": "Shared City"
+      },
+      {
+        "id": "expedition",
+        "name": "Fellow Explorers"
+      }
+    ],
+    "bonuses": {
+      "Friends": {
+        "defense": 0.03,
+        "initiative": 0.02
+      },
+      "Rivals": {
+        "attack": 0.03
+      }
+    },
+    "training_routes": [
+      "horizon_survey",
+      "timeline_survey"
+    ]
+  },
+  "expedition_vehicles": {
+    "enabled": true,
+    "name": "Expedition Carriers",
+    "singular": "Carrier",
+    "starter_type": "command_van",
+    "max_level": 30,
+    "max_owned": 6,
+    "stats_labels": {
+      "durability": "Frame Integrity",
+      "speed": "Speed",
+      "maneuver": "Mobility",
+      "cargo": "Cargo Capacity",
+      "crew": "Crew Capacity",
+      "armament": "Protection Rating"
+    },
+    "types": [
+      {
+        "id": "command_van",
+        "name": "Command Van",
+        "description": "A compact civic operations carrier for city research missions.",
+        "portrait_prompt": "Single complete original comic-book civilian command van with blue-gray protective panels and an abstract geometric operations emblem, parked in a clean city garage",
+        "quality": 1,
+        "min_level": 1,
+        "cost": {
+          "promotion": 0,
+          "materials": {
+            "components": 0,
+            "alloy": 0,
+            "cores": 0
+          }
+        },
+        "stats": {
+          "durability": 35,
+          "speed": 62,
+          "maneuver": 70,
+          "cargo": 30,
+          "crew": 3,
+          "armament": 15
+        }
+      },
+      {
+        "id": "recovery_rover",
+        "name": "Recovery Rover",
+        "description": "An all-terrain recovery and survey carrier for rough environments.",
+        "portrait_prompt": "Single complete original fictional research rover, articulated wide wheels, weathered gray panels and clean sampling storage, wide three quarter side view",
+        "quality": 2,
+        "min_level": 3,
+        "cost": {
+          "promotion": 30,
+          "materials": {
+            "components": 15,
+            "alloy": 4,
+            "cores": 0
+          }
+        },
+        "stats": {
+          "durability": 60,
+          "speed": 48,
+          "maneuver": 75,
+          "cargo": 60,
+          "crew": 4,
+          "armament": 22
+        }
+      },
+      {
+        "id": "hover_carrier",
+        "name": "Hover Carrier",
+        "description": "A versatile high-mobility research transport with space for a larger crew.",
+        "portrait_prompt": "Single complete original futuristic hover carrier with wide blue energy lift profiles and modular glass canopy, noncombat field transport",
+        "quality": 3,
+        "min_level": 6,
+        "cost": {
+          "promotion": 65,
+          "materials": {
+            "components": 28,
+            "alloy": 8,
+            "cores": 1
+          }
+        },
+        "stats": {
+          "durability": 62,
+          "speed": 77,
+          "maneuver": 82,
+          "cargo": 55,
+          "crew": 5,
+          "armament": 28
+        }
+      },
+      {
+        "id": "orbital_shuttle",
+        "name": "Orbital Shuttle",
+        "description": "A specialist carrier for orbital and extraordinary dimensional expeditions.",
+        "portrait_prompt": "Single complete original compact orbital research shuttle, geometric swept silhouette, blue-white alloy panels and distinctive gold markings, panoramic launch platform",
+        "quality": 4,
+        "min_level": 10,
+        "cost": {
+          "promotion": 125,
+          "materials": {
+            "components": 45,
+            "alloy": 14,
+            "cores": 3
+          }
+        },
+        "stats": {
+          "durability": 80,
+          "speed": 85,
+          "maneuver": 72,
+          "cargo": 72,
+          "crew": 6,
+          "armament": 40
+        }
+      }
+    ],
+    "slots": [
+      {
+        "id": "frame",
+        "name": "Protective Frame"
+      },
+      {
+        "id": "drive",
+        "name": "Drive Unit"
+      },
+      {
+        "id": "sensors",
+        "name": "Sensor Array"
+      },
+      {
+        "id": "cargo",
+        "name": "Cargo Module"
+      },
+      {
+        "id": "barrier",
+        "name": "Barrier Module"
+      }
+    ],
+    "equipment": [
+      {
+        "id": "adaptive_frame",
+        "name": "Adaptive Frame",
+        "slot": "frame",
+        "description": "Adaptive Frame: a bounded upgrade for expedition performance.",
+        "min_level": 1,
+        "cost": {
+          "promotion": 8,
+          "materials": {
+            "components": 4,
+            "alloy": 0
+          }
+        },
+        "bonuses": {
+          "durability": 8
+        }
+      },
+      {
+        "id": "quantum_frame",
+        "name": "Quantum Frame",
+        "slot": "frame",
+        "description": "Quantum Frame: a bounded upgrade for expedition performance.",
+        "min_level": 7,
+        "cost": {
+          "promotion": 26,
+          "materials": {
+            "components": 10,
+            "alloy": 3
+          }
+        },
+        "bonuses": {
+          "durability": 16,
+          "maneuver": 4
+        }
+      },
+      {
+        "id": "servo_drive",
+        "name": "Servo Drive Unit",
+        "slot": "drive",
+        "description": "Servo Drive Unit: a bounded upgrade for expedition performance.",
+        "min_level": 1,
+        "cost": {
+          "promotion": 8,
+          "materials": {
+            "components": 4,
+            "alloy": 0
+          }
+        },
+        "bonuses": {
+          "speed": 7,
+          "maneuver": 3
+        }
+      },
+      {
+        "id": "field_drive",
+        "name": "Field Drive Unit",
+        "slot": "drive",
+        "description": "Field Drive Unit: a bounded upgrade for expedition performance.",
+        "min_level": 7,
+        "cost": {
+          "promotion": 26,
+          "materials": {
+            "components": 10,
+            "alloy": 3
+          }
+        },
+        "bonuses": {
+          "speed": 14,
+          "maneuver": 8
+        }
+      },
+      {
+        "id": "survey_array",
+        "name": "Survey Sensor Array",
+        "slot": "sensors",
+        "description": "Survey Sensor Array: a bounded upgrade for expedition performance.",
+        "min_level": 2,
+        "cost": {
+          "promotion": 11,
+          "materials": {
+            "components": 5,
+            "alloy": 1
+          }
+        },
+        "bonuses": {
+          "maneuver": 8
+        }
+      },
+      {
+        "id": "phase_array",
+        "name": "Phase Sensor Array",
+        "slot": "sensors",
+        "description": "Phase Sensor Array: a bounded upgrade for expedition performance.",
+        "min_level": 8,
+        "cost": {
+          "promotion": 29,
+          "materials": {
+            "components": 11,
+            "alloy": 4
+          }
+        },
+        "bonuses": {
+          "maneuver": 14,
+          "speed": 4
+        }
+      },
+      {
+        "id": "storage_crate",
+        "name": "Modular Storage Crate",
+        "slot": "cargo",
+        "description": "Modular Storage Crate: a bounded upgrade for expedition performance.",
+        "min_level": 1,
+        "cost": {
+          "promotion": 8,
+          "materials": {
+            "components": 4,
+            "alloy": 0
+          }
+        },
+        "bonuses": {
+          "cargo": 8
+        }
+      },
+      {
+        "id": "storage_grid",
+        "name": "Adaptive Storage Grid",
+        "slot": "cargo",
+        "description": "Adaptive Storage Grid: a bounded upgrade for expedition performance.",
+        "min_level": 8,
+        "cost": {
+          "promotion": 29,
+          "materials": {
+            "components": 11,
+            "alloy": 4
+          }
+        },
+        "bonuses": {
+          "cargo": 18
+        }
+      },
+      {
+        "id": "field_barrier",
+        "name": "Field Barrier",
+        "slot": "barrier",
+        "description": "Field Barrier: a bounded upgrade for expedition performance.",
+        "min_level": 2,
+        "cost": {
+          "promotion": 11,
+          "materials": {
+            "components": 5,
+            "alloy": 1
+          }
+        },
+        "bonuses": {
+          "durability": 7,
+          "armament": 5
+        }
+      },
+      {
+        "id": "astral_barrier",
+        "name": "Astral Barrier",
+        "slot": "barrier",
+        "description": "Astral Barrier: a bounded upgrade for expedition performance.",
+        "min_level": 10,
+        "cost": {
+          "promotion": 35,
+          "materials": {
+            "components": 13,
+            "alloy": 5
+          }
+        },
+        "bonuses": {
+          "durability": 14,
+          "armament": 10
+        }
+      }
+    ],
+    "roles": [
+      {
+        "id": "commander",
+        "name": "Field Commander",
+        "attributes": [
+          "charisma",
+          "willpower"
+        ],
+        "classes": [
+          "shieldbearer",
+          "power_nullifier",
+          "gadgeteer"
+        ],
+        "benefit": "success",
+        "weight": 0.12
+      },
+      {
+        "id": "navigator",
+        "name": "Navigator",
+        "attributes": [
+          "intelligence",
+          "perception"
+        ],
+        "classes": [
+          "speedster",
+          "time_manipulator",
+          "gravity_manipulator"
+        ],
+        "benefit": "duration",
+        "weight": 0.12
+      },
+      {
+        "id": "medic",
+        "name": "Medic",
+        "attributes": [
+          "intelligence",
+          "willpower"
+        ],
+        "classes": [
+          "regenerator",
+          "biomancer"
+        ],
+        "benefit": "success",
+        "weight": 0.1
+      },
+      {
+        "id": "engineer",
+        "name": "Engineer",
+        "attributes": [
+          "intelligence",
+          "dexterity"
+        ],
+        "classes": [
+          "gadgeteer",
+          "power_armor_specialist"
+        ],
+        "benefit": "materials",
+        "weight": 0.12
+      },
+      {
+        "id": "scout",
+        "name": "Scout",
+        "attributes": [
+          "perception",
+          "agility"
+        ],
+        "classes": [
+          "speedster",
+          "illusionist"
+        ],
+        "benefit": "event",
+        "weight": 0.1
+      },
+      {
+        "id": "researcher",
+        "name": "Researcher",
+        "attributes": [
+          "intelligence",
+          "perception"
+        ],
+        "classes": [
+          "telepath",
+          "telekinetic",
+          "summoner"
+        ],
+        "benefit": "reward",
+        "weight": 0.1
+      }
+    ],
+    "events": [
+      {
+        "id": "anomaly",
+        "name": "Energy Anomaly",
+        "description": "An unusual energy reading disrupts the survey.",
+        "kind": "hazard",
+        "reward_bonus": -0.06,
+        "material_bonus": -0.08,
+        "success_bonus": -0.08,
+        "weight": 4
+      },
+      {
+        "id": "samples",
+        "name": "Material Samples",
+        "description": "The team collects useful research materials.",
+        "kind": "bonus",
+        "reward_bonus": 0.04,
+        "material_bonus": 0.18,
+        "success_bonus": 0.03,
+        "weight": 8
+      },
+      {
+        "id": "contact",
+        "name": "Independent Witness",
+        "description": "An independent witness shares a valuable record.",
+        "kind": "bonus",
+        "reward_bonus": 0.15,
+        "material_bonus": 0.06,
+        "success_bonus": 0.05,
+        "weight": 6
+      },
+      {
+        "id": "phase",
+        "name": "Dimensional Fluctuation",
+        "description": "A strange dimensional fluctuation complicates the route.",
+        "kind": "hazard",
+        "reward_bonus": -0.08,
+        "material_bonus": -0.05,
+        "success_bonus": -0.08,
+        "weight": 3
+      },
+      {
+        "id": "clear_path",
+        "name": "Clear Passage",
+        "description": "A calm passage provides a safe rest for the team.",
+        "kind": "neutral",
+        "reward_bonus": 0,
+        "material_bonus": 0,
+        "success_bonus": 0.03,
+        "weight": 5
+      }
+    ]
+  },
+  "nemesis": {
+    "enabled": true,
+    "max_rivals": 8,
+    "max_stage": 5,
+    "background": "meridian_rooftops",
+    "rank": 1,
+    "level": 1,
+    "stage_levels": 3,
+    "ally_count": 1,
+    "alias_prefixes": [
+      "Prism",
+      "Quantum",
+      "Crimson",
+      "Iron",
+      "Astral",
+      "Null",
+      "Mirror",
+      "Rift",
+      "Silver",
+      "Helix",
+      "Nova",
+      "Shadow"
+    ],
+    "alias_suffixes": [
+      "Echo",
+      "Vector",
+      "Regent",
+      "Warden",
+      "Shade",
+      "Pulse",
+      "Current",
+      "Crown",
+      "Arc",
+      "Vortex",
+      "Horizon",
+      "Cipher"
+    ],
+    "reward": {
+      "promotion": 15,
+      "training": 20,
+      "xp": 70,
+      "materials": {
+        "components": 4,
+        "alloy": 1
+      },
+      "tokens": {}
+    },
+    "portrait_hint": "One original superhero or supervillain rival with independently assigned anatomy, original geometric costume insignia, dramatic Western comic-book illustration, clear readable face and power motif, not a recognizable existing character",
+    "story_hint": "An independent superhuman rival disputing the ownership of a recovered anomalous memory, motivated by a personal conviction or competing loyalty rather than predetermined alignment."
+  },
+  "crises": {
+    "enabled": true,
+    "max_active": 3,
+    "max_stages": 5,
+    "templates": [
+      {
+        "id": "arcane_anomaly",
+        "name": "Arcane Anomaly",
+        "description": "A mysterious reflection in sanctuary records creates an impossible duplicate of the surrounding world.",
+        "stages": [
+          {
+            "id": "arcane_anomaly_stage_1",
+            "name": "Arcane Anomaly: Investigation",
+            "description": "Investigation: A mysterious reflection in sanctuary records creates an impossible duplicate of the surrounding world.",
+            "scenes": [
+              "mirror_dimension",
+              "underground_base"
+            ],
+            "rank": 1,
+            "level": 1,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 42,
+            "enemy_classes": [
+              "illusionist",
+              "summoner",
+              "voidwalker"
+            ]
+          },
+          {
+            "id": "arcane_anomaly_stage_2",
+            "name": "Arcane Anomaly: Initial Encounter",
+            "description": "Initial Encounter: A mysterious reflection in sanctuary records creates an impossible duplicate of the surrounding world.",
+            "scenes": [
+              "underground_base",
+              "arcane_sanctuary"
+            ],
+            "rank": 1,
+            "level": 1,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 44,
+            "enemy_classes": [
+              "illusionist",
+              "summoner",
+              "voidwalker"
+            ]
+          },
+          {
+            "id": "arcane_anomaly_stage_3",
+            "name": "Arcane Anomaly: Escalation",
+            "description": "Escalation: A mysterious reflection in sanctuary records creates an impossible duplicate of the surrounding world.",
+            "scenes": [
+              "arcane_sanctuary",
+              "mirror_dimension"
+            ],
+            "rank": 2,
+            "level": 3,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 46,
+            "enemy_classes": [
+              "illusionist",
+              "summoner",
+              "voidwalker"
+            ]
+          },
+          {
+            "id": "arcane_anomaly_stage_4",
+            "name": "Arcane Anomaly: Final Confrontation",
+            "description": "Final Confrontation: A mysterious reflection in sanctuary records creates an impossible duplicate of the surrounding world.",
+            "scenes": [
+              "horizon_lab"
+            ],
+            "rank": 2,
+            "level": 6,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48,
+            "boss_ids": [
+              "threat_zone_glass_regent"
+            ],
+            "boss_tier": "street"
+          }
+        ],
+        "reward": {
+          "promotion": 19,
+          "training": 26,
+          "xp": 112,
+          "materials": {
+            "components": 5,
+            "alloy": 1,
+            "cores": 0
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "ascendant_dispute",
+        "name": "Ascendant Dispute",
+        "description": "Independent superhuman groups dispute the ownership of an old civic record.",
+        "stages": [
+          {
+            "id": "ascendant_dispute_stage_1",
+            "name": "Ascendant Dispute: Investigation",
+            "description": "Investigation: Independent superhuman groups dispute the ownership of an old civic record.",
+            "scenes": [
+              "meridian_rooftops",
+              "public_memorial"
+            ],
+            "rank": 1,
+            "level": 7,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 42,
+            "enemy_classes": [
+              "titan",
+              "martial_artist",
+              "shieldbearer"
+            ]
+          },
+          {
+            "id": "ascendant_dispute_stage_2",
+            "name": "Ascendant Dispute: Initial Encounter",
+            "description": "Initial Encounter: Independent superhuman groups dispute the ownership of an old civic record.",
+            "scenes": [
+              "public_memorial",
+              "corporate_tower"
+            ],
+            "rank": 1,
+            "level": 10,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 44,
+            "enemy_classes": [
+              "titan",
+              "martial_artist",
+              "shieldbearer"
+            ]
+          },
+          {
+            "id": "ascendant_dispute_stage_3",
+            "name": "Ascendant Dispute: Escalation",
+            "description": "Escalation: Independent superhuman groups dispute the ownership of an old civic record.",
+            "scenes": [
+              "corporate_tower",
+              "meridian_rooftops"
+            ],
+            "rank": 2,
+            "level": 13,
+            "size": 3,
+            "difficulty": "hard",
+            "round_limit": 46,
+            "enemy_classes": [
+              "titan",
+              "martial_artist",
+              "shieldbearer"
+            ]
+          },
+          {
+            "id": "ascendant_dispute_stage_4",
+            "name": "Ascendant Dispute: Final Confrontation",
+            "description": "Final Confrontation: Independent superhuman groups dispute the ownership of an old civic record.",
+            "scenes": [
+              "industrial_district"
+            ],
+            "rank": 2,
+            "level": 16,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 48,
+            "boss_ids": [
+              "threat_zone_crimson_colossus"
+            ],
+            "boss_tier": "street"
+          }
+        ],
+        "reward": {
+          "promotion": 21,
+          "training": 29,
+          "xp": 132,
+          "materials": {
+            "components": 6,
+            "alloy": 1,
+            "cores": 0
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "chimera_emergency",
+        "name": "Chimera Emergency",
+        "description": "An evolving symbiotic archive becomes unstable inside a sealed fictional research site.",
+        "stages": [
+          {
+            "id": "chimera_emergency_stage_1",
+            "name": "Chimera Emergency: Investigation",
+            "description": "Investigation: An evolving symbiotic archive becomes unstable inside a sealed fictional research site.",
+            "scenes": [
+              "chimera_facility",
+              "horizon_lab"
+            ],
+            "rank": 1,
+            "level": 17,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 42,
+            "enemy_classes": [
+              "biomancer",
+              "regenerator",
+              "shapeshifter"
+            ]
+          },
+          {
+            "id": "chimera_emergency_stage_2",
+            "name": "Chimera Emergency: Initial Encounter",
+            "description": "Initial Encounter: An evolving symbiotic archive becomes unstable inside a sealed fictional research site.",
+            "scenes": [
+              "horizon_lab",
+              "fractured_lab"
+            ],
+            "rank": 1,
+            "level": 20,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 44,
+            "enemy_classes": [
+              "biomancer",
+              "regenerator",
+              "shapeshifter"
+            ]
+          },
+          {
+            "id": "chimera_emergency_stage_3",
+            "name": "Chimera Emergency: Escalation",
+            "description": "Escalation: An evolving symbiotic archive becomes unstable inside a sealed fictional research site.",
+            "scenes": [
+              "fractured_lab",
+              "chimera_facility"
+            ],
+            "rank": 2,
+            "level": 23,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 46,
+            "enemy_classes": [
+              "biomancer",
+              "regenerator",
+              "shapeshifter"
+            ]
+          },
+          {
+            "id": "chimera_emergency_stage_4",
+            "name": "Chimera Emergency: Final Confrontation",
+            "description": "Final Confrontation: An evolving symbiotic archive becomes unstable inside a sealed fictional research site.",
+            "scenes": [
+              "chimera_facility"
+            ],
+            "rank": 2,
+            "level": 26,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48,
+            "boss_ids": [
+              "threat_zone_prime_symbiote"
+            ],
+            "boss_tier": "street"
+          }
+        ],
+        "reward": {
+          "promotion": 23,
+          "training": 31,
+          "xp": 152,
+          "materials": {
+            "components": 7,
+            "alloy": 2,
+            "cores": 0
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "unknown_creature",
+        "name": "Unknown Creature",
+        "description": "An unknown nonhuman organism guards a strange energy record in an abandoned experiment chamber.",
+        "stages": [
+          {
+            "id": "unknown_creature_stage_1",
+            "name": "Unknown Creature: Investigation",
+            "description": "Investigation: An unknown nonhuman organism guards a strange energy record in an abandoned experiment chamber.",
+            "scenes": [
+              "chimera_facility",
+              "horizon_lab"
+            ],
+            "rank": 1,
+            "level": 17,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 42,
+            "enemy_classes": [
+              "shapeshifter",
+              "biomancer",
+              "geokinetic"
+            ]
+          },
+          {
+            "id": "unknown_creature_stage_2",
+            "name": "Unknown Creature: Initial Encounter",
+            "description": "Initial Encounter: An unknown nonhuman organism guards a strange energy record in an abandoned experiment chamber.",
+            "scenes": [
+              "horizon_lab",
+              "alien_world"
+            ],
+            "rank": 1,
+            "level": 20,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 44,
+            "enemy_classes": [
+              "shapeshifter",
+              "biomancer",
+              "geokinetic"
+            ]
+          },
+          {
+            "id": "unknown_creature_stage_3",
+            "name": "Unknown Creature: Escalation",
+            "description": "Escalation: An unknown nonhuman organism guards a strange energy record in an abandoned experiment chamber.",
+            "scenes": [
+              "alien_world",
+              "chimera_facility"
+            ],
+            "rank": 2,
+            "level": 23,
+            "size": 3,
+            "difficulty": "hard",
+            "round_limit": 46,
+            "enemy_classes": [
+              "shapeshifter",
+              "biomancer",
+              "geokinetic"
+            ]
+          },
+          {
+            "id": "unknown_creature_stage_4",
+            "name": "Unknown Creature: Final Confrontation",
+            "description": "Final Confrontation: An unknown nonhuman organism guards a strange energy record in an abandoned experiment chamber.",
+            "scenes": [
+              "chimera_facility"
+            ],
+            "rank": 2,
+            "level": 26,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 48,
+            "boss_ids": [
+              "threat_zone_prime_symbiote"
+            ],
+            "boss_tier": "street"
+          }
+        ],
+        "reward": {
+          "promotion": 23,
+          "training": 31,
+          "xp": 152,
+          "materials": {
+            "components": 7,
+            "alloy": 2,
+            "cores": 0
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "organization_conflict",
+        "name": "Organization Conflict",
+        "description": "Competing organizations dispute an anomalous archive while an independent commission works toward shared custody.",
+        "stages": [
+          {
+            "id": "organization_conflict_stage_1",
+            "name": "Organization Conflict: Investigation",
+            "description": "Investigation: Competing organizations dispute an anomalous archive while an independent commission works toward shared custody.",
+            "scenes": [
+              "public_memorial",
+              "corporate_tower"
+            ],
+            "rank": 2,
+            "level": 27,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 42,
+            "enemy_classes": [
+              "martial_artist",
+              "telepath",
+              "gravity_manipulator"
+            ]
+          },
+          {
+            "id": "organization_conflict_stage_2",
+            "name": "Organization Conflict: Initial Encounter",
+            "description": "Initial Encounter: Competing organizations dispute an anomalous archive while an independent commission works toward shared custody.",
+            "scenes": [
+              "corporate_tower",
+              "operations_center"
+            ],
+            "rank": 2,
+            "level": 30,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 44,
+            "enemy_classes": [
+              "martial_artist",
+              "telepath",
+              "gravity_manipulator"
+            ]
+          },
+          {
+            "id": "organization_conflict_stage_3",
+            "name": "Organization Conflict: Escalation",
+            "description": "Escalation: Competing organizations dispute an anomalous archive while an independent commission works toward shared custody.",
+            "scenes": [
+              "operations_center",
+              "public_memorial"
+            ],
+            "rank": 3,
+            "level": 33,
+            "size": 3,
+            "difficulty": "hard",
+            "round_limit": 46,
+            "enemy_classes": [
+              "martial_artist",
+              "telepath",
+              "gravity_manipulator"
+            ]
+          },
+          {
+            "id": "organization_conflict_stage_4",
+            "name": "Organization Conflict: Final Confrontation",
+            "description": "Final Confrontation: Competing organizations dispute an anomalous archive while an independent commission works toward shared custody.",
+            "scenes": [
+              "ruined_city"
+            ],
+            "rank": 3,
+            "level": 36,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 48,
+            "boss_ids": [
+              "threat_zone_gravity_tyrant"
+            ],
+            "boss_tier": "street"
+          }
+        ],
+        "reward": {
+          "promotion": 25,
+          "training": 34,
+          "xp": 172,
+          "materials": {
+            "components": 8,
+            "alloy": 2,
+            "cores": 0
+          },
+          "tokens": {
+            "elite": 1
+          }
+        }
+      },
+      {
+        "id": "living_machine",
+        "name": "Living Machine Alert",
+        "description": "A colossal autonomous construct interferes with Meridian's public energy network; protect its archive and restore independent oversight.",
+        "stages": [
+          {
+            "id": "living_machine_stage_1",
+            "name": "Living Machine Alert: Investigation",
+            "description": "Investigation: A colossal autonomous construct interferes with Meridian's public energy network; protect its archive and restore independent oversight.",
+            "scenes": [
+              "industrial_district",
+              "abandoned_reactor"
+            ],
+            "rank": 2,
+            "level": 35,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 42,
+            "enemy_classes": [
+              "gadgeteer",
+              "power_armor_specialist",
+              "electromancer"
+            ]
+          },
+          {
+            "id": "living_machine_stage_2",
+            "name": "Living Machine Alert: Initial Encounter",
+            "description": "Initial Encounter: A colossal autonomous construct interferes with Meridian's public energy network; protect its archive and restore independent oversight.",
+            "scenes": [
+              "abandoned_reactor",
+              "rd_lab"
+            ],
+            "rank": 2,
+            "level": 35,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 44,
+            "enemy_classes": [
+              "gadgeteer",
+              "power_armor_specialist",
+              "electromancer"
+            ]
+          },
+          {
+            "id": "living_machine_stage_3",
+            "name": "Living Machine Alert: Escalation",
+            "description": "Escalation: A colossal autonomous construct interferes with Meridian's public energy network; protect its archive and restore independent oversight.",
+            "scenes": [
+              "rd_lab",
+              "industrial_district"
+            ],
+            "rank": 3,
+            "level": 43,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 46,
+            "enemy_classes": [
+              "gadgeteer",
+              "power_armor_specialist",
+              "electromancer"
+            ]
+          },
+          {
+            "id": "living_machine_stage_4",
+            "name": "Living Machine Alert: Final Confrontation",
+            "description": "Final Confrontation: A colossal autonomous construct interferes with Meridian's public energy network; protect its archive and restore independent oversight.",
+            "scenes": [
+              "abandoned_reactor"
+            ],
+            "rank": 3,
+            "level": 46,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48,
+            "boss_ids": [
+              "threat_zone_endless_machine"
+            ],
+            "boss_tier": "street"
+          }
+        ],
+        "reward": {
+          "promotion": 27,
+          "training": 36,
+          "xp": 192,
+          "materials": {
+            "components": 8,
+            "alloy": 2,
+            "cores": 1
+          },
+          "tokens": {
+            "elite": 1
+          }
+        }
+      },
+      {
+        "id": "time_fracture",
+        "name": "Time Fracture",
+        "description": "Conflicting timelines converge on one public record; preserve the witness accounts without collapsing them.",
+        "stages": [
+          {
+            "id": "time_fracture_stage_1",
+            "name": "Time Fracture: Investigation",
+            "description": "Investigation: Conflicting timelines converge on one public record; preserve the witness accounts without collapsing them.",
+            "scenes": [
+              "fractured_lab",
+              "mirror_dimension"
+            ],
+            "rank": 2,
+            "level": 35,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 42,
+            "enemy_classes": [
+              "time_manipulator",
+              "speedster",
+              "illusionist"
+            ]
+          },
+          {
+            "id": "time_fracture_stage_2",
+            "name": "Time Fracture: Initial Encounter",
+            "description": "Initial Encounter: Conflicting timelines converge on one public record; preserve the witness accounts without collapsing them.",
+            "scenes": [
+              "mirror_dimension",
+              "temporal_plaza"
+            ],
+            "rank": 2,
+            "level": 35,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 44,
+            "enemy_classes": [
+              "time_manipulator",
+              "speedster",
+              "illusionist"
+            ]
+          },
+          {
+            "id": "time_fracture_stage_3",
+            "name": "Time Fracture: Escalation",
+            "description": "Escalation: Conflicting timelines converge on one public record; preserve the witness accounts without collapsing them.",
+            "scenes": [
+              "temporal_plaza",
+              "fractured_lab"
+            ],
+            "rank": 3,
+            "level": 47,
+            "size": 3,
+            "difficulty": "hard",
+            "round_limit": 46,
+            "enemy_classes": [
+              "time_manipulator",
+              "speedster",
+              "illusionist"
+            ]
+          },
+          {
+            "id": "time_fracture_stage_4",
+            "name": "Time Fracture: Final Confrontation",
+            "description": "Final Confrontation: Conflicting timelines converge on one public record; preserve the witness accounts without collapsing them.",
+            "scenes": [
+              "mirror_dimension"
+            ],
+            "rank": 3,
+            "level": 50,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 48,
+            "boss_ids": [
+              "threat_zone_doctor_paradox"
+            ],
+            "boss_tier": "street"
+          }
+        ],
+        "reward": {
+          "promotion": 28,
+          "training": 37,
+          "xp": 200,
+          "materials": {
+            "components": 9,
+            "alloy": 3,
+            "cores": 1
+          },
+          "tokens": {
+            "elite": 1
+          }
+        }
+      },
+      {
+        "id": "alien_contact",
+        "name": "Extraterrestrial Contact",
+        "description": "An unexplained alliance signal reaches the orbital station, leading to a dispute over its origin.",
+        "stages": [
+          {
+            "id": "alien_contact_stage_1",
+            "name": "Extraterrestrial Contact: Investigation",
+            "description": "Investigation: An unexplained alliance signal reaches the orbital station, leading to a dispute over its origin.",
+            "scenes": [
+              "astral_gate",
+              "orbital_station"
+            ],
+            "rank": 3,
+            "level": 50,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 42,
+            "enemy_classes": [
+              "energy_projector",
+              "gravity_manipulator",
+              "summoner"
+            ]
+          },
+          {
+            "id": "alien_contact_stage_2",
+            "name": "Extraterrestrial Contact: Initial Encounter",
+            "description": "Initial Encounter: An unexplained alliance signal reaches the orbital station, leading to a dispute over its origin.",
+            "scenes": [
+              "orbital_station",
+              "alien_world"
+            ],
+            "rank": 3,
+            "level": 50,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 44,
+            "enemy_classes": [
+              "energy_projector",
+              "gravity_manipulator",
+              "summoner"
+            ]
+          },
+          {
+            "id": "alien_contact_stage_3",
+            "name": "Extraterrestrial Contact: Escalation",
+            "description": "Escalation: An unexplained alliance signal reaches the orbital station, leading to a dispute over its origin.",
+            "scenes": [
+              "alien_world",
+              "astral_gate"
+            ],
+            "rank": 4,
+            "level": 63,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 46,
+            "enemy_classes": [
+              "energy_projector",
+              "gravity_manipulator",
+              "summoner"
+            ]
+          },
+          {
+            "id": "alien_contact_stage_4",
+            "name": "Extraterrestrial Contact: Final Confrontation",
+            "description": "Final Confrontation: An unexplained alliance signal reaches the orbital station, leading to a dispute over its origin.",
+            "scenes": [
+              "cosmic_observatory"
+            ],
+            "rank": 4,
+            "level": 66,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48,
+            "boss_ids": [
+              "threat_zone_forgotten_star"
+            ],
+            "boss_tier": "street"
+          }
+        ],
+        "reward": {
+          "promotion": 31,
+          "training": 41,
+          "xp": 232,
+          "materials": {
+            "components": 10,
+            "alloy": 3,
+            "cores": 1
+          },
+          "tokens": {
+            "elite": 1
+          }
+        }
+      },
+      {
+        "id": "cosmic_storm",
+        "name": "Cosmic Energy Storm",
+        "description": "A strange stellar phenomenon disrupts the orbital archives and calls for independent responders.",
+        "stages": [
+          {
+            "id": "cosmic_storm_stage_1",
+            "name": "Cosmic Energy Storm: Investigation",
+            "description": "Investigation: A strange stellar phenomenon disrupts the orbital archives and calls for independent responders.",
+            "scenes": [
+              "crimson_wastes",
+              "cosmic_observatory"
+            ],
+            "rank": 3,
+            "level": 50,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 42,
+            "enemy_classes": [
+              "energy_projector",
+              "pyrokinetic",
+              "electromancer"
+            ]
+          },
+          {
+            "id": "cosmic_storm_stage_2",
+            "name": "Cosmic Energy Storm: Initial Encounter",
+            "description": "Initial Encounter: A strange stellar phenomenon disrupts the orbital archives and calls for independent responders.",
+            "scenes": [
+              "cosmic_observatory",
+              "orbital_station"
+            ],
+            "rank": 3,
+            "level": 50,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 44,
+            "enemy_classes": [
+              "energy_projector",
+              "pyrokinetic",
+              "electromancer"
+            ]
+          },
+          {
+            "id": "cosmic_storm_stage_3",
+            "name": "Cosmic Energy Storm: Escalation",
+            "description": "Escalation: A strange stellar phenomenon disrupts the orbital archives and calls for independent responders.",
+            "scenes": [
+              "orbital_station",
+              "crimson_wastes"
+            ],
+            "rank": 4,
+            "level": 63,
+            "size": 3,
+            "difficulty": "hard",
+            "round_limit": 46,
+            "enemy_classes": [
+              "energy_projector",
+              "pyrokinetic",
+              "electromancer"
+            ]
+          },
+          {
+            "id": "cosmic_storm_stage_4",
+            "name": "Cosmic Energy Storm: Final Confrontation",
+            "description": "Final Confrontation: A strange stellar phenomenon disrupts the orbital archives and calls for independent responders.",
+            "scenes": [
+              "cosmic_observatory"
+            ],
+            "rank": 4,
+            "level": 66,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 48,
+            "boss_ids": [
+              "threat_zone_forgotten_star"
+            ],
+            "boss_tier": "street"
+          }
+        ],
+        "reward": {
+          "promotion": 31,
+          "training": 41,
+          "xp": 232,
+          "materials": {
+            "components": 10,
+            "alloy": 3,
+            "cores": 1
+          },
+          "tokens": {
+            "elite": 1
+          }
+        }
+      },
+      {
+        "id": "containment_breach",
+        "name": "Containment Crisis",
+        "description": "Unusual readings disrupt a fictional containment complex; locate the witnesses and preserve their testimony.",
+        "stages": [
+          {
+            "id": "containment_breach_stage_1",
+            "name": "Containment Crisis: Investigation",
+            "description": "Investigation: Unusual readings disrupt a fictional containment complex; locate the witnesses and preserve their testimony.",
+            "scenes": [
+              "omega_blacksite",
+              "orbital_detention"
+            ],
+            "rank": 3,
+            "level": 50,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 42,
+            "enemy_classes": [
+              "shieldbearer",
+              "telepath",
+              "telekinetic"
+            ]
+          },
+          {
+            "id": "containment_breach_stage_2",
+            "name": "Containment Crisis: Initial Encounter",
+            "description": "Initial Encounter: Unusual readings disrupt a fictional containment complex; locate the witnesses and preserve their testimony.",
+            "scenes": [
+              "orbital_detention",
+              "containment_center"
+            ],
+            "rank": 3,
+            "level": 50,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 44,
+            "enemy_classes": [
+              "shieldbearer",
+              "telepath",
+              "telekinetic"
+            ]
+          },
+          {
+            "id": "containment_breach_stage_3",
+            "name": "Containment Crisis: Escalation",
+            "description": "Escalation: Unusual readings disrupt a fictional containment complex; locate the witnesses and preserve their testimony.",
+            "scenes": [
+              "containment_center",
+              "omega_blacksite"
+            ],
+            "rank": 4,
+            "level": 72,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 46,
+            "enemy_classes": [
+              "shieldbearer",
+              "telepath",
+              "telekinetic"
+            ]
+          },
+          {
+            "id": "containment_breach_stage_4",
+            "name": "Containment Crisis: Final Confrontation",
+            "description": "Final Confrontation: Unusual readings disrupt a fictional containment complex; locate the witnesses and preserve their testimony.",
+            "scenes": [
+              "containment_center"
+            ],
+            "rank": 4,
+            "level": 75,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48,
+            "boss_ids": [
+              "threat_zone_hollow_mind"
+            ],
+            "boss_tier": "street"
+          }
+        ],
+        "reward": {
+          "promotion": 33,
+          "training": 43,
+          "xp": 250,
+          "materials": {
+            "components": 11,
+            "alloy": 4,
+            "cores": 1
+          },
+          "tokens": {
+            "elite": 1
+          }
+        }
+      },
+      {
+        "id": "dimensional_rift",
+        "name": "Dimensional Rift",
+        "description": "A dimensional rift causes old records to overlap with unfamiliar worlds.",
+        "stages": [
+          {
+            "id": "dimensional_rift_stage_1",
+            "name": "Dimensional Rift: Investigation",
+            "description": "Investigation: A dimensional rift causes old records to overlap with unfamiliar worlds.",
+            "scenes": [
+              "astral_gate",
+              "mirror_dimension"
+            ],
+            "rank": 3,
+            "level": 50,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 42,
+            "enemy_classes": [
+              "voidwalker",
+              "gravity_manipulator",
+              "telekinetic"
+            ]
+          },
+          {
+            "id": "dimensional_rift_stage_2",
+            "name": "Dimensional Rift: Initial Encounter",
+            "description": "Initial Encounter: A dimensional rift causes old records to overlap with unfamiliar worlds.",
+            "scenes": [
+              "mirror_dimension",
+              "void_frontier"
+            ],
+            "rank": 3,
+            "level": 50,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 44,
+            "enemy_classes": [
+              "voidwalker",
+              "gravity_manipulator",
+              "telekinetic"
+            ]
+          },
+          {
+            "id": "dimensional_rift_stage_3",
+            "name": "Dimensional Rift: Escalation",
+            "description": "Escalation: A dimensional rift causes old records to overlap with unfamiliar worlds.",
+            "scenes": [
+              "void_frontier",
+              "astral_gate"
+            ],
+            "rank": 4,
+            "level": 72,
+            "size": 3,
+            "difficulty": "hard",
+            "round_limit": 46,
+            "enemy_classes": [
+              "voidwalker",
+              "gravity_manipulator",
+              "telekinetic"
+            ]
+          },
+          {
+            "id": "dimensional_rift_stage_4",
+            "name": "Dimensional Rift: Final Confrontation",
+            "description": "Final Confrontation: A dimensional rift causes old records to overlap with unfamiliar worlds.",
+            "scenes": [
+              "astral_gate"
+            ],
+            "rank": 4,
+            "level": 75,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 48,
+            "boss_ids": [
+              "threat_zone_null_architect"
+            ],
+            "boss_tier": "street"
+          }
+        ],
+        "reward": {
+          "promotion": 33,
+          "training": 43,
+          "xp": 250,
+          "materials": {
+            "components": 11,
+            "alloy": 4,
+            "cores": 1
+          },
+          "tokens": {
+            "elite": 1
+          }
+        }
+      },
+      {
+        "id": "machine_consensus",
+        "name": "Machine Consensus",
+        "description": "A fictional machine-mind network claims a single consensus must replace every independent identity.",
+        "stages": [
+          {
+            "id": "machine_consensus_stage_1",
+            "name": "Machine Consensus: Investigation",
+            "description": "Investigation: A fictional machine-mind network claims a single consensus must replace every independent identity.",
+            "scenes": [
+              "simulation_grid",
+              "industrial_district"
+            ],
+            "rank": 4,
+            "level": 75,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 42,
+            "enemy_classes": [
+              "gadgeteer",
+              "electromancer",
+              "power_nullifier"
+            ]
+          },
+          {
+            "id": "machine_consensus_stage_2",
+            "name": "Machine Consensus: Initial Encounter",
+            "description": "Initial Encounter: A fictional machine-mind network claims a single consensus must replace every independent identity.",
+            "scenes": [
+              "industrial_district",
+              "omega_blacksite"
+            ],
+            "rank": 4,
+            "level": 75,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 44,
+            "enemy_classes": [
+              "gadgeteer",
+              "electromancer",
+              "power_nullifier"
+            ]
+          },
+          {
+            "id": "machine_consensus_stage_3",
+            "name": "Machine Consensus: Escalation",
+            "description": "Escalation: A fictional machine-mind network claims a single consensus must replace every independent identity.",
+            "scenes": [
+              "omega_blacksite",
+              "simulation_grid"
+            ],
+            "rank": 5,
+            "level": 93,
+            "size": 3,
+            "difficulty": "hard",
+            "round_limit": 46,
+            "enemy_classes": [
+              "gadgeteer",
+              "electromancer",
+              "power_nullifier"
+            ]
+          },
+          {
+            "id": "machine_consensus_stage_4",
+            "name": "Machine Consensus: Final Confrontation",
+            "description": "Final Confrontation: A fictional machine-mind network claims a single consensus must replace every independent identity.",
+            "scenes": [
+              "omega_blacksite"
+            ],
+            "rank": 5,
+            "level": 96,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 48,
+            "boss_ids": [
+              "threat_zone_omega_dominion"
+            ],
+            "boss_tier": "street"
+          }
+        ],
+        "reward": {
+          "promotion": 37,
+          "training": 49,
+          "xp": 292,
+          "materials": {
+            "components": 13,
+            "alloy": 4,
+            "cores": 2
+          },
+          "tokens": {
+            "elite": 1
+          }
+        }
+      }
+    ]
+  }
+}

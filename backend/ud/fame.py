@@ -16,6 +16,8 @@ def award(state,record,battle,win):
         enemy=battle.get("enemy_params",{});earned+=min(points.get("difficulty_cap",5),max(0,enemy.get("rank",1)-state["rank"])*2)
         earned+=min(points.get("performance_cap",4),int(record.get("damage",0))//max(1,points.get("damage_divisor",500))+int(record.get("healing",0))//max(1,points.get("healing_divisor",350)))
         earned+=min(points.get("kill_cap",2),record.get("kills",0))
+    from .custom_combat_rules import reward_scale
+    earned=reward_scale(battle,earned,"module_resources")
     old=int(state.get("fame",0));state["fame"]=min(cfg.get("maximum",1000000),old+max(0,earned))
     return state["fame"]-old
 def validate(data):

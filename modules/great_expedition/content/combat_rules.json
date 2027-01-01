@@ -1,0 +1,497 @@
+{
+  "basic_type": "physical",
+  "basic_name": "Basic Action",
+  "disarm_types": [
+    "physical",
+    "ballistic"
+  ],
+  "revive_cap": 1,
+  "enforce_ability_classes": true,
+  "effect_aware_ai": true,
+  "attrition": {
+    "start": 10,
+    "damage_per_round": 0.047,
+    "damage_cap": 0.85,
+    "recovery_per_round": 0.075,
+    "recovery_cap": 0.8
+  },
+  "status_combos": [
+    {
+      "id": "great_combo_0",
+      "name": "Shared Assessment",
+      "required_statuses": [
+        "marked"
+      ],
+      "damage_types": [
+        "physical"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.07,
+      "effects": [
+        {
+          "op": "status",
+          "status": "exposed",
+          "duration": 1,
+          "chance": 0.6
+        }
+      ],
+      "consume_statuses": [
+        "marked"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "great_combo_1",
+      "name": "Arcane Concord",
+      "required_statuses": [
+        "spirit_marked"
+      ],
+      "damage_types": [
+        "arcane"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.07,
+      "effects": [
+        {
+          "op": "status",
+          "status": "cursed",
+          "duration": 1,
+          "chance": 0.6
+        }
+      ],
+      "consume_statuses": [
+        "spirit_marked"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "great_combo_2",
+      "name": "Dune Challenge",
+      "required_statuses": [
+        "sandblinded"
+      ],
+      "damage_types": [
+        "sand"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.07,
+      "effects": [
+        {
+          "op": "status",
+          "status": "slowed",
+          "duration": 1,
+          "chance": 0.6
+        }
+      ],
+      "consume_statuses": [
+        "sandblinded"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "great_combo_3",
+      "name": "Thermal Echo",
+      "required_statuses": [
+        "frozen"
+      ],
+      "damage_types": [
+        "fire"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.07,
+      "effects": [
+        {
+          "op": "status",
+          "status": "weakened",
+          "duration": 1,
+          "chance": 0.6
+        }
+      ],
+      "consume_statuses": [
+        "frozen"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "great_combo_4",
+      "name": "Natural Insight",
+      "required_statuses": [
+        "poisoned"
+      ],
+      "damage_types": [
+        "environmental"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.07,
+      "effects": [
+        {
+          "op": "status",
+          "status": "exhausted",
+          "duration": 1,
+          "chance": 0.6
+        }
+      ],
+      "consume_statuses": [
+        "poisoned"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    }
+  ],
+  "max_combo_chain": 2,
+  "forms": [
+    {
+      "id": "ordinary_form",
+      "name": "Ordinary Form",
+      "mods": {
+        "defense": 0.035
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "awakened_guardian",
+      "name": "Awakened Guardian",
+      "mods": {
+        "defense": 0.08,
+        "initiative": -0.02
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "radiant_statue",
+      "name": "Radiant Statue",
+      "mods": {
+        "accuracy": 0.05,
+        "status_accuracy": 0.055
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "spectral_form",
+      "name": "Spectral Form",
+      "mods": {
+        "evasion": 0.09,
+        "defense": -0.025
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "elemental_form",
+      "name": "Elemental Form",
+      "mods": {
+        "initiative": 0.08,
+        "status_resistance": 0.04
+      },
+      "abilities": [],
+      "replace_abilities": false
+    }
+  ],
+  "encounter": {
+    "stability_name": "Expedition Readiness",
+    "initial_stability": 78,
+    "round_delta": 0,
+    "individual_initial": 70,
+    "individual_round_delta": 0,
+    "max_active": 2,
+    "max_layers": 6,
+    "rules": [
+      {
+        "id": "extreme_heat",
+        "name": "Extreme Heat",
+        "description": "Temporary, bounded fictional environmental condition.",
+        "duration": 2,
+        "priority": 45,
+        "conflicts": [],
+        "trigger": {
+          "round": 2,
+          "scene": "egypt"
+        },
+        "mods": {
+          "initiative": -0.035
+        },
+        "resource_regen": {
+          "stamina": -1
+        }
+      },
+      {
+        "id": "freezing_cold",
+        "name": "Freezing Cold",
+        "description": "Temporary, bounded fictional environmental condition.",
+        "duration": 2,
+        "priority": 45,
+        "conflicts": [],
+        "trigger": {
+          "round": 2,
+          "scene": "arctic"
+        },
+        "mods": {
+          "initiative": -0.06
+        }
+      },
+      {
+        "id": "high_altitude",
+        "name": "High Altitude",
+        "description": "Temporary, bounded fictional environmental condition.",
+        "duration": 2,
+        "priority": 50,
+        "conflicts": [],
+        "trigger": {
+          "round": 2,
+          "scene": "himalayas"
+        },
+        "mods": {
+          "evasion": -0.035
+        },
+        "resource_regen": {
+          "stamina": -1
+        }
+      },
+      {
+        "id": "heavy_rain",
+        "name": "Heavy Rain",
+        "description": "Temporary, bounded fictional environmental condition.",
+        "duration": 2,
+        "priority": 45,
+        "conflicts": [],
+        "trigger": {
+          "round": 2,
+          "scene": "amazon_basin"
+        },
+        "mods": {
+          "accuracy": -0.045
+        }
+      },
+      {
+        "id": "sandstorm",
+        "name": "Sandstorm",
+        "description": "Temporary, bounded fictional environmental condition.",
+        "duration": 2,
+        "priority": 50,
+        "conflicts": [],
+        "trigger": {
+          "round": 4,
+          "scene": "central_asian_deserts"
+        },
+        "mods": {
+          "accuracy": -0.07
+        }
+      },
+      {
+        "id": "darkness",
+        "name": "Darkness",
+        "description": "Temporary, bounded fictional environmental condition.",
+        "duration": 2,
+        "priority": 50,
+        "conflicts": [],
+        "trigger": {
+          "round": 3,
+          "scene": "mesopotamia"
+        },
+        "mods": {
+          "status_accuracy": -0.045
+        }
+      },
+      {
+        "id": "spectral_disturbance",
+        "name": "Spectral Disturbance",
+        "description": "Temporary, bounded fictional environmental condition.",
+        "duration": 2,
+        "priority": 55,
+        "conflicts": [],
+        "trigger": {
+          "round": 3,
+          "scene": "atlantic_depths"
+        },
+        "mods": {
+          "status_resistance": -0.04
+        },
+        "resource_regen": {
+          "relic_energy": 1
+        }
+      },
+      {
+        "id": "ancient_aura",
+        "name": "Ancient Aura",
+        "description": "Temporary, bounded fictional environmental condition.",
+        "duration": 2,
+        "priority": 60,
+        "conflicts": [],
+        "trigger": {
+          "phase": 2
+        },
+        "mods": {
+          "status_accuracy": 0.06
+        },
+        "classes": [
+          "relic_channeler",
+          "occult_scholar",
+          "relic_researcher",
+          "ancient_guardian",
+          "medium"
+        ]
+      },
+      {
+        "id": "unstable_terrain",
+        "name": "Unstable Terrain",
+        "description": "Temporary, bounded fictional environmental condition.",
+        "duration": 2,
+        "priority": 55,
+        "conflicts": [],
+        "trigger": {
+          "round": 4,
+          "scene": "andes"
+        },
+        "mods": {
+          "defense": -0.05
+        }
+      },
+      {
+        "id": "tropical_humidity",
+        "name": "Tropical Humidity",
+        "description": "Temporary, bounded fictional environmental condition.",
+        "duration": 2,
+        "priority": 45,
+        "conflicts": [],
+        "trigger": {
+          "round": 2,
+          "scene": "southeast_asia"
+        },
+        "mods": {
+          "initiative": -0.03
+        },
+        "resource_regen": {
+          "stamina": -1
+        }
+      }
+    ]
+  },
+  "operations": {
+    "intel_resource": "knowledge",
+    "influence_resource": "focus",
+    "team_intel_max": 20,
+    "team_intel_start": 0,
+    "team_influence_max": 20,
+    "team_influence_start": 0,
+    "exposure_start": 0,
+    "exposure_thresholds": [
+      {
+        "id": "unknown",
+        "name": "Unknown",
+        "at": 0,
+        "description": "Bounded information state for fictional encounter.",
+        "mods": {},
+        "opponent_intel": 0
+      },
+      {
+        "id": "observed",
+        "name": "Observed",
+        "at": 20,
+        "description": "Bounded information state for fictional encounter.",
+        "mods": {},
+        "opponent_intel": 0
+      },
+      {
+        "id": "suspected",
+        "name": "Suspected",
+        "at": 40,
+        "description": "Bounded information state for fictional encounter.",
+        "mods": {},
+        "opponent_intel": 0
+      },
+      {
+        "id": "identified",
+        "name": "Identified",
+        "at": 60,
+        "description": "Bounded information state for fictional encounter.",
+        "mods": {},
+        "opponent_intel": 0
+      },
+      {
+        "id": "compromised",
+        "name": "Compromised",
+        "at": 80,
+        "description": "Bounded information state for fictional encounter.",
+        "mods": {},
+        "opponent_intel": 0
+      }
+    ],
+    "negotiation": {
+      "enabled": true,
+      "round_limit": 12,
+      "goal": 14
+    }
+  },
+  "team_support": {
+    "morale_resource": "courage",
+    "resolve_resource": "stamina",
+    "focus_resource": "focus",
+    "coordination_max": 20,
+    "coordination_start": 2,
+    "supplies_max": 20,
+    "supplies_start": 8,
+    "psychological_types": [
+      "curse"
+    ],
+    "morale_tiers": [
+      {
+        "id": "strained",
+        "name": "Shaken Courage",
+        "description": "Temporary courage state within a fictional encounter, not a judgment of character.",
+        "at": 0,
+        "initiative": -0.06,
+        "status_resistance": -0.04,
+        "team_support": 0,
+        "focus_regen_delta": -1
+      },
+      {
+        "id": "low",
+        "name": "Low Courage",
+        "description": "Temporary courage state within a fictional encounter, not a judgment of character.",
+        "at": 25,
+        "initiative": -0.025,
+        "status_resistance": -0.02,
+        "team_support": 0,
+        "focus_regen_delta": 0
+      },
+      {
+        "id": "steady",
+        "name": "Steady Courage",
+        "description": "Temporary courage state within a fictional encounter, not a judgment of character.",
+        "at": 45,
+        "initiative": 0,
+        "status_resistance": 0,
+        "team_support": 0,
+        "focus_regen_delta": 0
+      },
+      {
+        "id": "hopeful",
+        "name": "High Courage",
+        "description": "Temporary courage state within a fictional encounter, not a judgment of character.",
+        "at": 65,
+        "initiative": 0.025,
+        "status_resistance": 0.025,
+        "team_support": 0.04,
+        "focus_regen_delta": 0
+      },
+      {
+        "id": "strong",
+        "name": "Exceptional Courage",
+        "description": "Temporary courage state within a fictional encounter, not a judgment of character.",
+        "at": 85,
+        "initiative": 0.05,
+        "status_resistance": 0.05,
+        "team_support": 0.07,
+        "focus_regen_delta": 1
+      }
+    ],
+    "diversity": []
+  }
+}

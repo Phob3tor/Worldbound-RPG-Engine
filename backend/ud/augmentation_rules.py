@@ -42,7 +42,11 @@ def enchant_matches(item,id_,cfg=None):
 def wearer_matches(definition,state):
     if state is None:return True
     from .faction_rules import faction_for
+    from .anatomy import gear_requirement_matches,SELECTORS
     for k,values in definition.get("requirements",{}).items():
+        if k in SELECTORS:
+            if not gear_requirement_matches(state,k,values):return False
+            continue
         if k.startswith("group:"):
             from .groupings import groups_for
             actual=groups_for(state).get(k[6:])

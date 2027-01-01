@@ -1,0 +1,219 @@
+{
+  "enabled": true,
+  "regions": [
+    {
+      "id": "channel_one",
+      "name": "Channel One",
+      "description": "A busy news studio with weather maps, rolling type and analogue cameras."
+    },
+    {
+      "id": "cartoon_dimension",
+      "name": "Cartoon Dimension",
+      "description": "Painted landscapes and living linework stretch beyond impossible cartoon horizons."
+    },
+    {
+      "id": "commercial_city",
+      "name": "Commercial City",
+      "description": "A cheerfully overlit avenue of absurd fictional products and dancing package mascots."
+    },
+    {
+      "id": "midnight_frequency",
+      "name": "Midnight Frequency",
+      "description": "The painted fog and practical miniature sets of a forgotten late-night creature feature."
+    },
+    {
+      "id": "action_boulevard",
+      "name": "Action Boulevard",
+      "description": "Backlot alleys, cardboard skylines and theatrical chases under colourful arc lights."
+    },
+    {
+      "id": "sports_arena",
+      "name": "Sports Arena",
+      "description": "An endless indoor sports broadcast with striped floor markings and a hand-painted crowd."
+    },
+    {
+      "id": "melodrama_county",
+      "name": "Melodrama County",
+      "description": "Pastel parlours, overstuffed sofas and curtains behind which every secret is melodramatic."
+    },
+    {
+      "id": "science_laboratory",
+      "name": "Science Laboratory",
+      "description": "A practical-set television lab with whimsical fictional experiments and acetate diagrams."
+    },
+    {
+      "id": "sunset_frontier",
+      "name": "Sunset Frontier",
+      "description": "A painted desert backlot with false-front shops and golden theatrical lighting."
+    },
+    {
+      "id": "music_district",
+      "name": "Music District",
+      "description": "Neon stage flats, geometric floor lights and overexposed analogue music-video colours."
+    },
+    {
+      "id": "lost_channel",
+      "name": "Lost Channel",
+      "description": "Abandoned miniature sets sit beside blank title cards and dusty never-aired pilot tapes."
+    },
+    {
+      "id": "static_void",
+      "name": "Static Void",
+      "description": "A surreal coast of geometric test patterns, torn scanlines and intermittent fields of colour."
+    }
+  ],
+  "paths": [
+    {
+      "id": "prime_time_showdown",
+      "name": "Prime-Time Showdown",
+      "description": "Rehearse a bounded multi-stage original broadcast. Backlot alleys, cardboard skylines and theatrical chases under colourful arc lights.",
+      "home": "action_boulevard",
+      "scenes": [
+        "action_boulevard",
+        "sports_arena",
+        "sunset_frontier"
+      ],
+      "rank": 1,
+      "level": 5,
+      "size": 2,
+      "phases": 3,
+      "stability": 80,
+      "boss": "boss_the_repeat_double",
+      "rules": [
+        "action_movie"
+      ],
+      "difficulty": "normal",
+      "memento": "Prime-Time Showdown"
+    },
+    {
+      "id": "commercial_marathon",
+      "name": "Commercial Marathon",
+      "description": "Rehearse a bounded multi-stage original broadcast. A cheerfully overlit avenue of absurd fictional products and dancing package mascots.",
+      "home": "commercial_city",
+      "scenes": [
+        "commercial_studio",
+        "commercial_city"
+      ],
+      "rank": 1,
+      "level": 12,
+      "size": 2,
+      "phases": 3,
+      "stability": 76,
+      "boss": "boss_unskippable_commercial",
+      "rules": [
+        "commercial_block"
+      ],
+      "difficulty": "normal",
+      "memento": "Commercial Marathon"
+    },
+    {
+      "id": "cartoon_special",
+      "name": "Saturday Cartoon Special",
+      "description": "Rehearse a bounded multi-stage original broadcast. Painted landscapes and living linework stretch beyond impossible cartoon horizons.",
+      "home": "cartoon_dimension",
+      "scenes": [
+        "cartoon_dimension",
+        "cartoon_animation_studio"
+      ],
+      "rank": 2,
+      "level": 19,
+      "size": 3,
+      "phases": 3,
+      "stability": 72,
+      "boss": "boss_captain_continuity",
+      "rules": [
+        "saturday_morning_cartoons"
+      ],
+      "difficulty": "normal",
+      "memento": "Saturday Cartoon Special"
+    },
+    {
+      "id": "midnight_marathon",
+      "name": "Midnight Movie Marathon",
+      "description": "Rehearse a bounded multi-stage original broadcast. The painted fog and practical miniature sets of a forgotten late-night creature feature.",
+      "home": "midnight_frequency",
+      "scenes": [
+        "horror_film_studio",
+        "midnight_frequency",
+        "lost_channel"
+      ],
+      "rank": 2,
+      "level": 26,
+      "size": 3,
+      "phases": 3,
+      "stability": 68,
+      "boss": "boss_miniature_moon",
+      "rules": [
+        "late_night_horror"
+      ],
+      "difficulty": "normal",
+      "memento": "Midnight Movie Marathon"
+    },
+    {
+      "id": "retro_game_show",
+      "name": "Retro Game Show",
+      "description": "Rehearse a bounded multi-stage original broadcast. A cheerfully overlit avenue of absurd fictional products and dancing package mascots.",
+      "home": "commercial_studio",
+      "scenes": [
+        "commercial_studio",
+        "science_laboratory",
+        "sports_arena"
+      ],
+      "rank": 3,
+      "level": 33,
+      "size": 4,
+      "phases": 4,
+      "stability": 64,
+      "boss": null,
+      "rules": [
+        "commercial_block"
+      ],
+      "difficulty": "hard",
+      "memento": "Retro Game Show"
+    },
+    {
+      "id": "lost_channel_exploration",
+      "name": "Lost Channel Exploration",
+      "description": "Rehearse a bounded multi-stage original broadcast. Abandoned miniature sets sit beside blank title cards and dusty never-aired pilot tapes.",
+      "home": "lost_channel",
+      "scenes": [
+        "lost_channel",
+        "vhs_archive",
+        "editing_room"
+      ],
+      "rank": 3,
+      "level": 40,
+      "size": 4,
+      "phases": 4,
+      "stability": 60,
+      "boss": "boss_the_unfinished_guest",
+      "rules": [
+        "technical_interruption"
+      ],
+      "difficulty": "hard",
+      "memento": "Lost Channel Exploration"
+    },
+    {
+      "id": "frequency_challenge",
+      "name": "Frequency Challenge",
+      "description": "Rehearse a bounded multi-stage original broadcast. A surreal coast of geometric test patterns, torn scanlines and intermittent fields of colour.",
+      "home": "static_void",
+      "scenes": [
+        "static_void",
+        "signal_control_room",
+        "broadcasting_tower"
+      ],
+      "rank": 4,
+      "level": 47,
+      "size": 5,
+      "phases": 4,
+      "stability": 56,
+      "boss": "boss_the_empty_test_card",
+      "rules": [
+        "test_pattern"
+      ],
+      "difficulty": "hard",
+      "memento": "Frequency Challenge"
+    }
+  ]
+}

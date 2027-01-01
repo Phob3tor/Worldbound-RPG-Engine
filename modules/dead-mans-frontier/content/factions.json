@@ -1,0 +1,770 @@
+{
+  "factions": {
+    "humans": {
+      "id": "humans",
+      "name": "Humans",
+      "description": "natural adult human anatomy and diverse realistic facial structures, skin pigmentation and features independent of politics or morality",
+      "theme": "Humans biological or supernatural lineage",
+      "color": "#b8a891",
+      "bonus_stat": "accuracy",
+      "bonus_two": 0.02,
+      "bonus_three": 0.03,
+      "bonus_four": 0.04,
+      "bonus_five": 0.05,
+      "set_id": "faction_humans",
+      "set_name": "Humans Lineage",
+      "name_pool": "humans",
+      "icon_prompt": "Original centered gothic Western lineage emblem of Humans, natural adult human anatomy and diverse realistic facial structures, skin pigmentation and features independent of politics or morality neutral gray, no text, no wounds"
+    },
+    "revenants": {
+      "id": "revenants",
+      "name": "Revenants",
+      "description": "clearly undead returned humanoid with pale desaturated skin, recessed tired eye sockets, visibly unnatural cold still facial anatomy, no graphic injury",
+      "theme": "Revenants biological or supernatural lineage",
+      "color": "#b1bec8",
+      "bonus_stat": "resistance",
+      "bonus_two": 0.02,
+      "bonus_three": 0.03,
+      "bonus_four": 0.04,
+      "bonus_five": 0.05,
+      "set_id": "faction_revenants",
+      "set_name": "Revenants Lineage",
+      "name_pool": "revenants",
+      "icon_prompt": "Original centered gothic Western lineage emblem of Revenants, clearly undead returned humanoid with pale desaturated skin, recessed tired eye sockets, visibly unnatural cold still facial anatomy, no graphic injury neutral gray, no text, no wounds"
+    },
+    "specters": {
+      "id": "specters",
+      "name": "Specters",
+      "description": "visibly partially transparent incorporeal figure formed from pale translucent mist and spectral light; background perceptible through actual body; not living flesh",
+      "theme": "Specters biological or supernatural lineage",
+      "color": "#84bac9",
+      "bonus_stat": "evasion",
+      "bonus_two": 0.02,
+      "bonus_three": 0.03,
+      "bonus_four": 0.04,
+      "bonus_five": 0.05,
+      "set_id": "faction_specters",
+      "set_name": "Specters Lineage",
+      "name_pool": "specters",
+      "icon_prompt": "Original centered gothic Western lineage emblem of Specters, visibly partially transparent incorporeal figure formed from pale translucent mist and spectral light; background perceptible through actual body; not living flesh neutral gray, no text, no wounds"
+    },
+    "vampires": {
+      "id": "vampires",
+      "name": "Vampires",
+      "description": "visibly nocturnal undead humanoid with unusually pale cool skin, distinct small pointed fangs and unnatural luminous eyes; no blood or wounds",
+      "theme": "Vampires biological or supernatural lineage",
+      "color": "#b794a4",
+      "bonus_stat": "crit",
+      "bonus_two": 0.02,
+      "bonus_three": 0.03,
+      "bonus_four": 0.04,
+      "bonus_five": 0.05,
+      "set_id": "faction_vampires",
+      "set_name": "Vampires Lineage",
+      "name_pool": "vampires",
+      "icon_prompt": "Original centered gothic Western lineage emblem of Vampires, visibly nocturnal undead humanoid with unusually pale cool skin, distinct small pointed fangs and unnatural luminous eyes; no blood or wounds neutral gray, no text, no wounds"
+    },
+    "ghouls": {
+      "id": "ghouls",
+      "name": "Ghouls",
+      "description": "visibly transformed undead humanoid anatomy with unusual heavy brow, narrow or elongated jaw, dull green-gray or bone-pale skin and pronounced natural clawlike fingertips; no graphic injury",
+      "theme": "Ghouls biological or supernatural lineage",
+      "color": "#9a9d87",
+      "bonus_stat": "attack",
+      "bonus_two": 0.02,
+      "bonus_three": 0.03,
+      "bonus_four": 0.04,
+      "bonus_five": 0.05,
+      "set_id": "faction_ghouls",
+      "set_name": "Ghouls Lineage",
+      "name_pool": "ghouls",
+      "icon_prompt": "Original centered gothic Western lineage emblem of Ghouls, visibly transformed undead humanoid anatomy with unusual heavy brow, narrow or elongated jaw, dull green-gray or bone-pale skin and pronounced natural clawlike fingertips; no graphic injury neutral gray, no text, no wounds"
+    },
+    "hollowborn": {
+      "id": "hollowborn",
+      "name": "Hollowborn",
+      "description": "unnatural original humanoid with blank luminous or black featureless eyes, elongated proportions and subtly uncanny smooth facial structure",
+      "theme": "Hollowborn biological or supernatural lineage",
+      "color": "#a9a0b2",
+      "bonus_stat": "status_resistance",
+      "bonus_two": 0.02,
+      "bonus_three": 0.03,
+      "bonus_four": 0.04,
+      "bonus_five": 0.05,
+      "set_id": "faction_hollowborn",
+      "set_name": "Hollowborn Lineage",
+      "name_pool": "hollowborn",
+      "icon_prompt": "Original centered gothic Western lineage emblem of Hollowborn, unnatural original humanoid with blank luminous or black featureless eyes, elongated proportions and subtly uncanny smooth facial structure neutral gray, no text, no wounds"
+    },
+    "cursed_ones": {
+      "id": "cursed_ones",
+      "name": "Cursed Ones",
+      "description": "human-derived natural anatomical base visibly marked by original fictional curse patterns; visible unusual skin markings or luminous fissures, never tied to ethnicity or religion",
+      "theme": "Cursed Ones biological or supernatural lineage",
+      "color": "#c6a68c",
+      "bonus_stat": "status_accuracy",
+      "bonus_two": 0.02,
+      "bonus_three": 0.03,
+      "bonus_four": 0.04,
+      "bonus_five": 0.05,
+      "set_id": "faction_cursed_ones",
+      "set_name": "Cursed Ones Lineage",
+      "name_pool": "cursed_ones",
+      "icon_prompt": "Original centered gothic Western lineage emblem of Cursed Ones, human-derived natural anatomical base visibly marked by original fictional curse patterns; visible unusual skin markings or luminous fissures, never tied to ethnicity or religion neutral gray, no text, no wounds"
+    },
+    "nightkin": {
+      "id": "nightkin",
+      "name": "Nightkin",
+      "description": "dark nocturnal humanoid with visible unusual smoky blue or violet skin tones, oversized luminous or reflective eyes and pointed ear contours; actual skin tone not a moral signal",
+      "theme": "Nightkin biological or supernatural lineage",
+      "color": "#978fae",
+      "bonus_stat": "initiative",
+      "bonus_two": 0.02,
+      "bonus_three": 0.03,
+      "bonus_four": 0.04,
+      "bonus_five": 0.05,
+      "set_id": "faction_nightkin",
+      "set_name": "Nightkin Lineage",
+      "name_pool": "nightkin",
+      "icon_prompt": "Original centered gothic Western lineage emblem of Nightkin, dark nocturnal humanoid with visible unusual smoky blue or violet skin tones, oversized luminous or reflective eyes and pointed ear contours; actual skin tone not a moral signal neutral gray, no text, no wounds"
+    },
+    "skinshifters": {
+      "id": "skinshifters",
+      "name": "Skinshifters",
+      "description": "original fictional shape-changing beings, selected morphology visibly transformed with nonhuman contour, fur/scales or unusual structure; unrelated to any real-world culture or folklore",
+      "theme": "Skinshifters biological or supernatural lineage",
+      "color": "#ad9879",
+      "bonus_stat": "evasion",
+      "bonus_two": 0.02,
+      "bonus_three": 0.03,
+      "bonus_four": 0.04,
+      "bonus_five": 0.05,
+      "set_id": "faction_skinshifters",
+      "set_name": "Skinshifters Lineage",
+      "name_pool": "skinshifters",
+      "icon_prompt": "Original centered gothic Western lineage emblem of Skinshifters, original fictional shape-changing beings, selected morphology visibly transformed with nonhuman contour, fur/scales or unusual structure; unrelated to any real-world culture or folklore neutral gray, no text, no wounds"
+    },
+    "ashwalkers": {
+      "id": "ashwalkers",
+      "name": "Ashwalkers",
+      "description": "clearly supernatural ashen skin with non-graphic glowing ember-like decorative fissures and soot-like textured surface, no burns or wounds",
+      "theme": "Ashwalkers biological or supernatural lineage",
+      "color": "#c09970",
+      "bonus_stat": "defense",
+      "bonus_two": 0.02,
+      "bonus_three": 0.03,
+      "bonus_four": 0.04,
+      "bonus_five": 0.05,
+      "set_id": "faction_ashwalkers",
+      "set_name": "Ashwalkers Lineage",
+      "name_pool": "ashwalkers",
+      "icon_prompt": "Original centered gothic Western lineage emblem of Ashwalkers, clearly supernatural ashen skin with non-graphic glowing ember-like decorative fissures and soot-like textured surface, no burns or wounds neutral gray, no text, no wounds"
+    },
+    "bonebound": {
+      "id": "bonebound",
+      "name": "Bonebound",
+      "description": "visibly skeletal or partially skeletal fantasy figure with exposed stylized ivory bone-like shapes and clearly defined skull geometry, no flesh wounds, no gore",
+      "theme": "Bonebound biological or supernatural lineage",
+      "color": "#d1c7b1",
+      "bonus_stat": "resistance",
+      "bonus_two": 0.02,
+      "bonus_three": 0.03,
+      "bonus_four": 0.04,
+      "bonus_five": 0.05,
+      "set_id": "faction_bonebound",
+      "set_name": "Bonebound Lineage",
+      "name_pool": "bonebound",
+      "icon_prompt": "Original centered gothic Western lineage emblem of Bonebound, visibly skeletal or partially skeletal fantasy figure with exposed stylized ivory bone-like shapes and clearly defined skull geometry, no flesh wounds, no gore neutral gray, no text, no wounds"
+    },
+    "riftborn": {
+      "id": "riftborn",
+      "name": "Riftborn",
+      "description": "alien-like supernatural humanoid with visibly foreign original anatomy, unusual faceted eyes, asymmetric contours and subtle refractive distortions; no standard human disguise",
+      "theme": "Riftborn biological or supernatural lineage",
+      "color": "#9aaecb",
+      "bonus_stat": "status_accuracy",
+      "bonus_two": 0.02,
+      "bonus_three": 0.03,
+      "bonus_four": 0.04,
+      "bonus_five": 0.05,
+      "set_id": "faction_riftborn",
+      "set_name": "Riftborn Lineage",
+      "name_pool": "riftborn",
+      "icon_prompt": "Original centered gothic Western lineage emblem of Riftborn, alien-like supernatural humanoid with visibly foreign original anatomy, unusual faceted eyes, asymmetric contours and subtle refractive distortions; no standard human disguise neutral gray, no text, no wounds"
+    }
+  },
+  "sets": {
+    "faction_humans": {
+      "name": "Humans Lineage",
+      "theme": "Humans lineage equipment",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "humans"
+    },
+    "faction_revenants": {
+      "name": "Revenants Lineage",
+      "theme": "Revenants lineage equipment",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "revenants"
+    },
+    "faction_specters": {
+      "name": "Specters Lineage",
+      "theme": "Specters lineage equipment",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "specters"
+    },
+    "faction_vampires": {
+      "name": "Vampires Lineage",
+      "theme": "Vampires lineage equipment",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "vampires"
+    },
+    "faction_ghouls": {
+      "name": "Ghouls Lineage",
+      "theme": "Ghouls lineage equipment",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "ghouls"
+    },
+    "faction_hollowborn": {
+      "name": "Hollowborn Lineage",
+      "theme": "Hollowborn lineage equipment",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "hollowborn"
+    },
+    "faction_cursed_ones": {
+      "name": "Cursed Ones Lineage",
+      "theme": "Cursed Ones lineage equipment",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "cursed_ones"
+    },
+    "faction_nightkin": {
+      "name": "Nightkin Lineage",
+      "theme": "Nightkin lineage equipment",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "nightkin"
+    },
+    "faction_skinshifters": {
+      "name": "Skinshifters Lineage",
+      "theme": "Skinshifters lineage equipment",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "skinshifters"
+    },
+    "faction_ashwalkers": {
+      "name": "Ashwalkers Lineage",
+      "theme": "Ashwalkers lineage equipment",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "ashwalkers"
+    },
+    "faction_bonebound": {
+      "name": "Bonebound Lineage",
+      "theme": "Bonebound lineage equipment",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "bonebound"
+    },
+    "faction_riftborn": {
+      "name": "Riftborn Lineage",
+      "theme": "Riftborn lineage equipment",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "riftborn"
+    }
+  },
+  "tiers": [
+    [
+      0,
+      "Stranger"
+    ],
+    [
+      15,
+      "Contact"
+    ],
+    [
+      50,
+      "Acquaintance"
+    ],
+    [
+      120,
+      "Trusted"
+    ],
+    [
+      250,
+      "Recognized"
+    ],
+    [
+      450,
+      "Legend"
+    ]
+  ],
+  "gear_tiers": [
+    [
+      1,
+      7,
+      1,
+      5
+    ],
+    [
+      2,
+      16,
+      2,
+      20
+    ],
+    [
+      3,
+      28,
+      3,
+      40
+    ],
+    [
+      4,
+      45,
+      4,
+      70
+    ],
+    [
+      5,
+      65,
+      5,
+      100
+    ]
+  ],
+  "contracts": {
+    "daily": {
+      "target": 2,
+      "reputation": 10,
+      "credits": 5
+    },
+    "weekly": {
+      "target": 8,
+      "reputation": 30,
+      "credits": 15
+    }
+  },
+  "assignment": "explicit",
+  "shop_supplies": {
+    "id": "supplies",
+    "name": "Frontier Supply Cache",
+    "tier": 1,
+    "cost": 4,
+    "kind": "materials",
+    "materials": {
+      "frontier_scrap": 5,
+      "provisions": 4,
+      "silver_shards": 2,
+      "ward_tokens": 1
+    }
+  },
+  "label": "Species",
+  "label_plural": "Species",
+  "group_label": "Species",
+  "reputation_dimension": "affiliation",
+  "reputation_factions": {
+    "iron_deputies": {
+      "id": "iron_deputies",
+      "name": "The Iron Deputies",
+      "description": "Federated marshals and settlement guardians maintain a fragile frontier charter, negotiating the place of returned residents. Abstract game training and allegiance: +4% physical resistance, -4% curse resistance.",
+      "theme": "tarnished six-point star inside iron ring",
+      "color": "#b4a57e",
+      "bonus_stat": "defense",
+      "bonus_two": 0.022,
+      "bonus_three": 0.022,
+      "bonus_four": 0.022,
+      "bonus_five": 0.022,
+      "set_id": "power_iron_deputies",
+      "set_name": "The Iron Deputies Issue",
+      "relations": {
+        "silver_covenant": "Maintains a negotiated cooperative relationship.",
+        "wandering_lanterns": "Disagrees over the region’s future and resources."
+      },
+      "icon_prompt": "Original centered frontier allegiance badge: tarnished six-point star inside iron ring, medium gray"
+    },
+    "dustborn": {
+      "id": "dustborn",
+      "name": "The Dustborn",
+      "description": "Independent travelers and outlaw cooperatives barter routes and resources while disputing inherited authority. Abstract game training and allegiance: +4% ballistic resistance, -4% holy resistance.",
+      "theme": "dust-colored crescent over broken road",
+      "color": "#b18060",
+      "bonus_stat": "evasion",
+      "bonus_two": 0.022,
+      "bonus_three": 0.022,
+      "bonus_four": 0.022,
+      "bonus_five": 0.022,
+      "set_id": "power_dustborn",
+      "set_name": "The Dustborn Issue",
+      "relations": {
+        "hollow_church": "Maintains a negotiated cooperative relationship.",
+        "ashen_prospectors": "Disagrees over the region’s future and resources."
+      },
+      "icon_prompt": "Original centered frontier allegiance badge: dust-colored crescent over broken road, medium gray"
+    },
+    "blackrail_company": {
+      "id": "blackrail_company",
+      "name": "Blackrail Company",
+      "description": "A railway enterprise rebuilding abandoned junctions, divided between cautious workers and directors withholding sundown records. Abstract game training and allegiance: +4% blunt resistance, -4% rift resistance.",
+      "theme": "black rail wheel and brass ring",
+      "color": "#8e8f91",
+      "bonus_stat": "accuracy",
+      "bonus_two": 0.022,
+      "bonus_three": 0.022,
+      "bonus_four": 0.022,
+      "bonus_five": 0.022,
+      "set_id": "power_blackrail_company",
+      "set_name": "Blackrail Company Issue",
+      "relations": {
+        "crimson_circle": "Maintains a negotiated cooperative relationship.",
+        "pale_court": "Disagrees over the region’s future and resources."
+      },
+      "icon_prompt": "Original centered frontier allegiance badge: black rail wheel and brass ring, medium gray"
+    },
+    "silver_covenant": {
+      "id": "silver_covenant",
+      "name": "The Silver Covenant",
+      "description": "Professional investigators and hunters document anomalies; their charter forbids judging a being solely by its ancestry. Abstract game training and allegiance: +4% silver resistance, -4% unholy resistance.",
+      "theme": "silver lantern within angular crossroad motif",
+      "color": "#b7c8ca",
+      "bonus_stat": "status_accuracy",
+      "bonus_two": 0.022,
+      "bonus_three": 0.022,
+      "bonus_four": 0.022,
+      "bonus_five": 0.022,
+      "set_id": "power_silver_covenant",
+      "set_name": "The Silver Covenant Issue",
+      "relations": {
+        "undertakers_union": "Maintains a negotiated cooperative relationship.",
+        "forgotten": "Disagrees over the region’s future and resources."
+      },
+      "icon_prompt": "Original centered frontier allegiance badge: silver lantern within angular crossroad motif, medium gray"
+    },
+    "hollow_church": {
+      "id": "hollow_church",
+      "name": "The Hollow Church",
+      "description": "A fictional independent congregational network shelters displaced travelers and researches ghostly events; teachings are original, not a real-world religion. Abstract game training and allegiance: +4% holy resistance, -4% curse resistance.",
+      "theme": "pale open arch with small lantern",
+      "color": "#c5b88a",
+      "bonus_stat": "healing",
+      "bonus_two": 0.022,
+      "bonus_three": 0.022,
+      "bonus_four": 0.022,
+      "bonus_five": 0.022,
+      "set_id": "power_hollow_church",
+      "set_name": "The Hollow Church Issue",
+      "relations": {
+        "wandering_lanterns": "Maintains a negotiated cooperative relationship.",
+        "unbound": "Disagrees over the region’s future and resources."
+      },
+      "icon_prompt": "Original centered frontier allegiance badge: pale open arch with small lantern, medium gray"
+    },
+    "crimson_circle": {
+      "id": "crimson_circle",
+      "name": "The Crimson Circle",
+      "description": "Independent scholars of impossible weather and strange relics pursue competing interpretations of the Black Sundown. Abstract game training and allegiance: +4% curse resistance, -4% holy resistance.",
+      "theme": "red concentric invented geometric lines",
+      "color": "#b56c6a",
+      "bonus_stat": "status_accuracy",
+      "bonus_two": 0.022,
+      "bonus_three": 0.022,
+      "bonus_four": 0.022,
+      "bonus_five": 0.022,
+      "set_id": "power_crimson_circle",
+      "set_name": "The Crimson Circle Issue",
+      "relations": {
+        "ashen_prospectors": "Maintains a negotiated cooperative relationship.",
+        "iron_deputies": "Disagrees over the region’s future and resources."
+      },
+      "icon_prompt": "Original centered frontier allegiance badge: red concentric invented geometric lines, medium gray"
+    },
+    "undertakers_union": {
+      "id": "undertakers_union",
+      "name": "Undertaker's Union",
+      "description": "A local association of record keepers, undertakers and returned citizens safeguards peaceful memorial places. Abstract game training and allegiance: +4% spectral resistance, -4% fire resistance.",
+      "theme": "closed book and ivory arch motif",
+      "color": "#9f9b9d",
+      "bonus_stat": "resistance",
+      "bonus_two": 0.022,
+      "bonus_three": 0.022,
+      "bonus_four": 0.022,
+      "bonus_five": 0.022,
+      "set_id": "power_undertakers_union",
+      "set_name": "Undertaker's Union Issue",
+      "relations": {
+        "pale_court": "Maintains a negotiated cooperative relationship.",
+        "dustborn": "Disagrees over the region’s future and resources."
+      },
+      "icon_prompt": "Original centered frontier allegiance badge: closed book and ivory arch motif, medium gray"
+    },
+    "wandering_lanterns": {
+      "id": "wandering_lanterns",
+      "name": "The Wandering Lanterns",
+      "description": "Traveling physicians, archivists and volunteers share safe lodging and keep the roads open to diverse travelers. Abstract game training and allegiance: +4% toxic resistance, -4% ballistic resistance.",
+      "theme": "warm lantern inside open road loop",
+      "color": "#d6ad76",
+      "bonus_stat": "healing",
+      "bonus_two": 0.022,
+      "bonus_three": 0.022,
+      "bonus_four": 0.022,
+      "bonus_five": 0.022,
+      "set_id": "power_wandering_lanterns",
+      "set_name": "The Wandering Lanterns Issue",
+      "relations": {
+        "forgotten": "Maintains a negotiated cooperative relationship.",
+        "blackrail_company": "Disagrees over the region’s future and resources."
+      },
+      "icon_prompt": "Original centered frontier allegiance badge: warm lantern inside open road loop, medium gray"
+    },
+    "ashen_prospectors": {
+      "id": "ashen_prospectors",
+      "name": "Ashen Prospectors",
+      "description": "Cooperatives in reclaimed mining towns preserve historical records and carefully bargain over resources and old relics. Abstract game training and allegiance: +4% blunt resistance, -4% spectral resistance.",
+      "theme": "ochre hill and abstract silver glint",
+      "color": "#b79067",
+      "bonus_stat": "initiative",
+      "bonus_two": 0.022,
+      "bonus_three": 0.022,
+      "bonus_four": 0.022,
+      "bonus_five": 0.022,
+      "set_id": "power_ashen_prospectors",
+      "set_name": "Ashen Prospectors Issue",
+      "relations": {
+        "unbound": "Maintains a negotiated cooperative relationship.",
+        "silver_covenant": "Disagrees over the region’s future and resources."
+      },
+      "icon_prompt": "Original centered frontier allegiance badge: ochre hill and abstract silver glint, medium gray"
+    },
+    "pale_court": {
+      "id": "pale_court",
+      "name": "The Pale Court",
+      "description": "Night-dwelling communities and mortal guests negotiate mutual hospitality, independence and old obligations. Abstract game training and allegiance: +4% unholy resistance, -4% silver resistance.",
+      "theme": "pale crescent framed by open ornate arch",
+      "color": "#a89ab7",
+      "bonus_stat": "crit",
+      "bonus_two": 0.022,
+      "bonus_three": 0.022,
+      "bonus_four": 0.022,
+      "bonus_five": 0.022,
+      "set_id": "power_pale_court",
+      "set_name": "The Pale Court Issue",
+      "relations": {
+        "iron_deputies": "Maintains a negotiated cooperative relationship.",
+        "hollow_church": "Disagrees over the region’s future and resources."
+      },
+      "icon_prompt": "Original centered frontier allegiance badge: pale crescent framed by open ornate arch, medium gray"
+    },
+    "forgotten": {
+      "id": "forgotten",
+      "name": "The Forgotten",
+      "description": "Returned and living displaced people gather as a loose alliance to preserve names and recover abandoned homes. Abstract game training and allegiance: +4% spectral resistance, -4% holy resistance.",
+      "theme": "misty open circle with small star",
+      "color": "#9aa9bd",
+      "bonus_stat": "status_resistance",
+      "bonus_two": 0.022,
+      "bonus_three": 0.022,
+      "bonus_four": 0.022,
+      "bonus_five": 0.022,
+      "set_id": "power_forgotten",
+      "set_name": "The Forgotten Issue",
+      "relations": {
+        "dustborn": "Maintains a negotiated cooperative relationship.",
+        "crimson_circle": "Disagrees over the region’s future and resources."
+      },
+      "icon_prompt": "Original centered frontier allegiance badge: misty open circle with small star, medium gray"
+    },
+    "unbound": {
+      "id": "unbound",
+      "name": "The Unbound",
+      "description": "A loose compact of independent travelers who refuse permanent allegiance but share safe passage and information. Abstract game training and allegiance: +4% rift resistance, -4% silver resistance.",
+      "theme": "open broken ring and distant star",
+      "color": "#afa9a1",
+      "bonus_stat": "attack",
+      "bonus_two": 0.022,
+      "bonus_three": 0.022,
+      "bonus_four": 0.022,
+      "bonus_five": 0.022,
+      "set_id": "power_unbound",
+      "set_name": "The Unbound Issue",
+      "relations": {
+        "blackrail_company": "Maintains a negotiated cooperative relationship.",
+        "undertakers_union": "Disagrees over the region’s future and resources."
+      },
+      "icon_prompt": "Original centered frontier allegiance badge: open broken ring and distant star, medium gray"
+    }
+  },
+  "weights": {
+    "humans": 37.0,
+    "revenants": 11.0,
+    "specters": 8.0,
+    "vampires": 9.0,
+    "ghouls": 7.000000000000001,
+    "hollowborn": 6.0,
+    "cursed_ones": 7.000000000000001,
+    "nightkin": 6.0,
+    "skinshifters": 4.0,
+    "ashwalkers": 5.5,
+    "bonebound": 4.5,
+    "riftborn": 4.0
+  }
+}

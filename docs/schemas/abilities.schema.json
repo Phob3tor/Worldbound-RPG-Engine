@@ -139,7 +139,10 @@
                 "summon",
                 "resource",
                 "drain_resource",
-                "transfer_resource"
+                "transfer_resource",
+                "mimic",
+                "extra_action",
+                "shapeshift"
               ]
             },
             "power": {
@@ -231,6 +234,86 @@
         "type": "integer",
         "minimum": 0,
         "maximum": 1000000
+      },
+      "ability_type": {
+        "enum": [
+          "standard",
+          "active",
+          "passive",
+          "reaction",
+          "ultimate"
+        ]
+      },
+      "copyable": {
+        "type": "boolean"
+      },
+      "process_effect": {
+        "type": "object",
+        "minProperties": 1,
+        "additionalProperties": false,
+        "properties": {
+          "submit": {
+            "type": "string"
+          },
+          "jurisdiction": {
+            "type": "string"
+          },
+          "expedite": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 2
+          },
+          "delay": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 2
+          },
+          "sign": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 2
+          },
+          "workload_delta": {
+            "type": "integer",
+            "minimum": -20,
+            "maximum": 20
+          },
+          "target_workload_delta": {
+            "type": "integer",
+            "minimum": -20,
+            "maximum": 20
+          },
+          "karma_delta": {
+            "type": "integer",
+            "minimum": -3,
+            "maximum": 3
+          },
+          "target_karma_delta": {
+            "type": "integer",
+            "minimum": -3,
+            "maximum": 3
+          },
+          "approval_delta": {
+            "type": "integer",
+            "minimum": -3,
+            "maximum": 3
+          },
+          "karma_transfer": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 3
+          },
+          "appeal": {
+            "type": "boolean"
+          },
+          "audit": {
+            "type": "boolean"
+          },
+          "karma_balance": {
+            "type": "boolean"
+          }
+        },
+        "description": "Optional bounded process action; semantic references and costs validated by engine."
       }
     }
   }

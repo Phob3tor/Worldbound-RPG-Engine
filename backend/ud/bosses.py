@@ -35,11 +35,13 @@ def available(db,a):
         public["level"]=b["level"]
         public["tiers"]=[]
         for j,(tid,t) in enumerate(TIERS.items()):
+            duel=bool(b.get("duel") or tid in b.get("duel_tiers",[]))
             rank=min(max(ranks()),b["rank"]+t["rank_bonus"])
             level=min(ranks()[rank]["max_level"],b["level"]+t["level_bonus"])
             public["tiers"].append({
                 "id":tid,"label":t["label"],"rank":rank,"level":level,
-                "size":1+t["minions"],"reward":t["reward"]+(i*8),
+                "size":1 if duel else 1+t["minions"],"reward":t["reward"]+(i*8),
+                **({"duel":True} if duel else {}),**({"time_state":b["time_state"]} if b.get("time_state") else {}),
                 "unlocked":unlocked and (j==0 or key(b["id"],TIER_IDS[j-1]) in done),
                 "cleared":key(b["id"],tid) in done,
             })
@@ -73,7 +75,7 @@ def opponents(definition,tier,seed):
         level=tier["level"] if i==0 else max(1,tier["level"]-4)
         level=min(level,ranks()[rank]["max_level"])
         prefix="" if i==0 else "minion_"
-        traits={k:definition[prefix+k] for k in ("faction_id","gender","subtype","form") if definition.get(prefix+k)}
+        traits={k:definition[prefix+k] for k in ("faction_id","gender","subtype","form","groups") if definition.get(prefix+k)}
         base=foundation((int(seed)+7919*(i+1))%2147483648,"custom",{"rank":rank,"archetype":archetype,**traits})
         base["level"]=level
         if not i:base["resistances"].update(definition.get("resistances",{}))
@@ -139,7 +141,7 @@ def attach(s,definition,tier):
 
 def _boss(s,target):
     b=s.get("boss")
-    return b if s.get("mode") in ("boss","raid","campaign","daily_boss") and b and target.get("id")==b.get("boss_unit") else None
+    return b if s.get("mode") in ("boss","raid","campaign","daily_boss","crisis","training") and b and target.get("id")==b.get("boss_unit") else None
 
 def _floor(boss,u):
     phase=boss["phase"]
@@ -173,8 +175,10 @@ def boss_after_damage(s,target):
 def _status(s,u,target,status,turns=2):
     if target["hp"]<=0 or status not in s["statuses"]:return
     stun=status=="stunned" or s["statuses"][status].get("stun") is True
-    guarded=stun and (target.get("stun_guard",0)>0 or any(e["id"]=="stunned" or s["statuses"].get(e["id"],{}).get("stun") for e in target["effects"]))
-    if guarded or any(e["id"]=="temporary_immunity" or s["statuses"].get(e["id"],{}).get("immunity") for e in target["effects"]):
+    from .combat_resources import active_statuses
+    current=active_statuses(s,target)
+    guarded=stun and (target.get("stun_guard",0)>0 or any(e["id"]=="stunned" or s["statuses"].get(e["id"],{}).get("stun") for e in current))
+    if guarded or any(e["id"]=="temporary_immunity" or s["statuses"].get(e["id"],{}).get("immunity") for e in current):
         _event(s,"immune",u["id"],target["id"],status=status)
         return
     existing=next((x for x in target["effects"] if x["id"]==status),None)
@@ -219,7 +223,11 @@ def boss_turn(s,u,damage,heal):
             if room:heal(s,u,u,min(room,round(u["max_hp"]*power)))
         elif op in ("pulse","feedback","strike","pulse_debuff"):
             typ=p.get("damage_type","technology" if op=="feedback" else "psychological" if op=="pulse_debuff" else "explosive")
-            damage(s,u,t,max(1,round(t["max_hp"]*power)),typ)
+            if s.get("custom_game_rules"):
+                from .custom_combat_rules import enemy_factor
+                scaled_power=power*enemy_factor(s,u,"damage")
+            else:scaled_power=power
+            damage(s,u,t,max(1,round(t["max_hp"]*scaled_power)),typ)
         if t["hp"]<=0:continue
         if op in ("drain","feedback"):
             before=t["ap"]

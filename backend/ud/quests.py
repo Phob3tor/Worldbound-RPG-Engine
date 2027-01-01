@@ -38,7 +38,9 @@ LOGIN=RuleList("quests","login_rewards")
 
 def daily_groups():return rule("quests","daily_groups")
 def weekly_groups():return rule("quests","weekly_groups")
-def achievement_defs():return rule("quests","achievements")
+def achievement_defs():
+    from .compendium import milestone_definitions
+    return [*rule("quests","achievements"),*milestone_definitions()]
 def login_rewards():return rule("quests","login_rewards")
 def achievement(id,name,metric,target,label,rewards,category):
     return {**task(id,name,metric,target,label,rewards),"category":category}
@@ -197,6 +199,8 @@ def achievement_metrics(db,a):
             metrics[key]=max(metrics[key],len(set(row.data.get("completed",[]))))
     from .db import Job
     metrics["generated"]=sum(not j.get("test") and not j.get("target") and not j.get("enemy") for j in db.scalars(select(Job.payload).where(Job.owner==a.id,Job.status=="complete")))
+    from .compendium import achievement_metrics as compendium_metrics
+    metrics.update(compendium_metrics(db,a,chars))
     return metrics
 
 def effective_reward(a,plan):
@@ -245,7 +249,7 @@ def view(db,a,ts=None):
         slot=_slot(journal,period,key)
         result[period]={**info,"clock_blocked":slot is None,"tasks":[_view_task(a,x,(slot or blank_slot())["progress"].get(x["metric"],0),x["id"] in (slot or blank_slot())["claimed"],slot is None) for x in rotation(period,key)]}
     metrics=achievement_metrics(db,a)
-    result["achievements"]=[_view_task(a,x,metrics.get(x["metric"],0),x["id"] in journal["achievements_claimed"]) for x in A]
+    result["achievements"]=[_view_task(a,x,metrics.get(x["metric"],0),x["id"] in journal["achievements_claimed"]) for x in achievement_defs()]
     result["login"]=login_view(a,journal,ts)
     from .farm_marks import view as farm_mark_view
     result["marks"]=farm_mark_view(db,a,ts)
@@ -348,7 +352,7 @@ def claim_all(b:ClaimAll|None=None,db=Depends(get_db),a:Account=Depends(account)
             for x in rotation(period,key):
                 if x["id"] not in slot["claimed"] and slot["progress"].get(x["metric"],0)>=x["target"]:
                     picks.append((period,x["id"],x["reward"],slot))
-        for x in A:
+        for x in achievement_defs():
             if x["id"] not in journal["achievements_claimed"] and metrics.get(x["metric"],0)>=x["target"]:
                 picks.append(("achievement",x["id"],x["reward"],None))
         total={"tokens":{},"materials":{},"gear":[],"training":0,"promotion":0,"farm_marks":0}

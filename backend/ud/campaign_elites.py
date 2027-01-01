@@ -17,7 +17,7 @@ def opponents(m):
     seed=sum(ord(c)*97 for c in m["id"])+67
     rows=[]
     for i,e in enumerate(m["encounter"]):
-        b=foundation((seed+7919*i)%2147483648,"custom",{"rank":m["rank"],"archetype":e["archetype"],**{k:e[k] for k in ("faction_id","gender","subtype","form") if e.get(k)}})
+        b=foundation((seed+7919*i)%2147483648,"custom",{"rank":m["rank"],"archetype":e["archetype"],**{k:e[k] for k in ("faction_id","gender","subtype","form","groups") if e.get(k)}})
         b["level"]=e["level"]
         b["resistances"].update(e.get("resistances",{}))
         st=finalize(b,local_bio(b));equip_enemy(st)
@@ -26,7 +26,9 @@ def opponents(m):
     return rows
 
 def portrait_prompt(m,index,row):
-    return image_prompt(row["state"])+" Distinctive outfit: "+m["encounter"][index]["appearance"]+"."
+    e=m["encounter"][index]
+    if e.get("portrait_subject_override") is True:return f"{e['name']}. {e['appearance']}. No text or lettering."
+    return image_prompt(row["state"])+" Distinctive outfit: "+e["appearance"]+"."
 
 def boss_setup(m):
     if not m.get("boss"):return None

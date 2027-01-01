@@ -1,0 +1,2237 @@
+{
+  "default_scene": "neon_hub",
+  "legacy_campaign_anchor": null,
+  "legacy_campaign_expansion": null,
+  "boss_tiers": {
+    "street": {
+      "label": "Local Encounter",
+      "rank_bonus": 0,
+      "level_bonus": 0,
+      "minions": 1,
+      "hp": 1.0,
+      "attack": 1.0,
+      "reward": 28
+    },
+    "elite": {
+      "label": "District Encounter",
+      "rank_bonus": 1,
+      "level_bonus": 15,
+      "minions": 2,
+      "hp": 1.15,
+      "attack": 1.03,
+      "reward": 55
+    },
+    "legendary": {
+      "label": "City Encounter",
+      "rank_bonus": 2,
+      "level_bonus": 35,
+      "minions": 3,
+      "hp": 1.3,
+      "attack": 1.07,
+      "reward": 95
+    }
+  },
+  "raid_modifiers": {
+    "reinforced": {
+      "name": "Protective Context",
+      "description": "Opponents gain 12% defensive strength.",
+      "stat": "defense",
+      "side": "B",
+      "factor": 1.12
+    },
+    "fortified": {
+      "name": "Opening Barrier",
+      "description": "Opponents begin with a 10% protective reserve.",
+      "shield": 0.1,
+      "side": "B"
+    },
+    "fast_enemy": {
+      "name": "Rapid Context",
+      "description": "Opponents gain 15% initiative.",
+      "stat": "initiative",
+      "side": "B",
+      "factor": 1.15
+    },
+    "pressure": {
+      "name": "Charged Context",
+      "description": "Opponents gain 10% abstract action strength.",
+      "stat": "attack",
+      "side": "B",
+      "factor": 1.1
+    },
+    "charged": {
+      "name": "Prepared Network",
+      "description": "Participants begin inspired for two turns.",
+      "status": "inspired",
+      "side": "A"
+    },
+    "drained": {
+      "name": "Dim Context",
+      "description": "Participants lose one opening action point.",
+      "ap": -1,
+      "side": "A"
+    },
+    "supply": {
+      "name": "Network Readiness",
+      "description": "Participants begin with a 10% protective reserve.",
+      "shield": 0.1,
+      "side": "A"
+    },
+    "slow_field": {
+      "name": "Slow Simulation",
+      "description": "Participants lose 10% initiative.",
+      "stat": "initiative",
+      "side": "A",
+      "factor": 0.9
+    },
+    "exposed_enemy": {
+      "name": "Exposed Context",
+      "description": "Opponents begin exposed for two turns.",
+      "status": "exposed",
+      "side": "B"
+    }
+  },
+  "tower": {
+    "total": 40,
+    "set_id": "signal_tower_set",
+    "set_name": "Signal Tower Collection",
+    "bands": [
+      [
+        "Entry Lobby",
+        "Complete five progressively demanding original simulated encounters.",
+        2,
+        6,
+        4,
+        3,
+        "normal",
+        "lower_city"
+      ],
+      [
+        "Glass Corridor",
+        "Complete five progressively demanding original simulated encounters.",
+        3,
+        24,
+        5,
+        4,
+        "normal",
+        "glass_district"
+      ],
+      [
+        "Botanical Gallery",
+        "Complete five progressively demanding original simulated encounters.",
+        4,
+        45,
+        6,
+        4,
+        "hard",
+        "synthetic_gardens"
+      ],
+      [
+        "Signal Floor",
+        "Complete five progressively demanding original simulated encounters.",
+        5,
+        70,
+        6,
+        5,
+        "hard",
+        "signal_district"
+      ],
+      [
+        "Industrial Level",
+        "Complete five progressively demanding original simulated encounters.",
+        6,
+        96,
+        7,
+        5,
+        "hard",
+        "industrial_basin"
+      ],
+      [
+        "Transit Archive",
+        "Complete five progressively demanding original simulated encounters.",
+        6,
+        126,
+        6,
+        5,
+        "expert",
+        "old_metro"
+      ],
+      [
+        "Virtual Horizon",
+        "Complete five progressively demanding original simulated encounters.",
+        6,
+        150,
+        0,
+        5,
+        "expert",
+        "virtual_simulation_room"
+      ],
+      [
+        "Signal Tower",
+        "Complete five progressively demanding original simulated encounters.",
+        6,
+        150,
+        0,
+        5,
+        "expert",
+        "null_zone"
+      ]
+    ],
+    "compositions": [
+      [
+        "street_samurai",
+        "urban_mercenary",
+        "corporate_enforcer",
+        "chrome_brawler",
+        "tactical_marksman",
+        "security_specialist"
+      ],
+      [
+        "bodyguard",
+        "drone_commander",
+        "neural_operative",
+        "signal_hacker",
+        "digital_analyst",
+        "network_guardian"
+      ],
+      [
+        "cyber_intelligence_specialist",
+        "virtual_duelist",
+        "synthetic_controller",
+        "signal_disruptor",
+        "cybernetic_surgeon",
+        "implant_engineer"
+      ],
+      [
+        "biotechnician",
+        "field_medic",
+        "robotics_engineer",
+        "systems_technician",
+        "augmentation_specialist",
+        "drone_engineer"
+      ],
+      [
+        "corporate_negotiator",
+        "information_broker",
+        "urban_nomad",
+        "underground_journalist",
+        "bioadaptation_specialist",
+        "synthetic_philosopher"
+      ]
+    ],
+    "milestone_tokens": {
+      "5": "elite",
+      "10": "rare",
+      "15": "epic",
+      "20": "legendary",
+      "25": "legendary",
+      "30": "mythic",
+      "35": "mythic",
+      "40": "mythic"
+    },
+    "scaling": {
+      "after_floor": 30,
+      "step": 0.035,
+      "round_limit": 55,
+      "late_after": 25,
+      "late_round_limit": 70,
+      "promotion_base": 10,
+      "promotion_per_floor": 2,
+      "milestone_bonus": 20,
+      "milestone_per_floor": 1,
+      "training_bonus": 8,
+      "xp_base": 90,
+      "xp_per_floor": 5,
+      "milestone_xp": 80,
+      "early_gear_count": 1,
+      "late_gear_count": 2,
+      "gear_after_floor": 20
+    }
+  },
+  "bounty": {
+    "set_id": "underground_arena_set",
+    "set_name": "Underground Arena Collection",
+    "tiers": {
+      "street": {
+        "label": "Local Trial",
+        "description": "A bounded fictional arena simulation.",
+        "rank": [
+          2,
+          3
+        ],
+        "level": [
+          10,
+          22
+        ],
+        "size": 1,
+        "difficulty": "normal",
+        "multiplier": 1.06,
+        "round_limit": 50,
+        "promotion": 35,
+        "training": 45,
+        "xp": 180,
+        "gear_count": 1,
+        "token": "standard"
+      },
+      "veteran": {
+        "label": "District Trial",
+        "description": "A bounded fictional arena simulation.",
+        "rank": [
+          4,
+          5
+        ],
+        "level": [
+          35,
+          58
+        ],
+        "size": 4,
+        "difficulty": "hard",
+        "multiplier": 1.1,
+        "round_limit": 60,
+        "promotion": 75,
+        "training": 95,
+        "xp": 340,
+        "gear_count": 2,
+        "token": "elite"
+      },
+      "legendary": {
+        "label": "Neon Trial",
+        "description": "A bounded fictional arena simulation.",
+        "rank": [
+          6,
+          6
+        ],
+        "level": [
+          82,
+          120
+        ],
+        "size": 5,
+        "difficulty": "expert",
+        "multiplier": 1.18,
+        "round_limit": 70,
+        "promotion": 140,
+        "training": 170,
+        "xp": 650,
+        "gear_count": 2,
+        "token": "rare"
+      }
+    },
+    "adjectives": [
+      "Chrome",
+      "Glass",
+      "Silver",
+      "Ivory",
+      "Amber",
+      "Azure",
+      "Green",
+      "Cobalt",
+      "Prism",
+      "Copper"
+    ],
+    "nouns": [
+      "Citizen",
+      "Guest",
+      "Guardian",
+      "Machine",
+      "Echo",
+      "Nomad",
+      "Analyst",
+      "Artisan",
+      "Companion",
+      "Witness"
+    ],
+    "backgrounds": [
+      "lower_city",
+      "neon_market",
+      "chrome_quarter",
+      "glass_district",
+      "synthetic_gardens",
+      "signal_district",
+      "biosector",
+      "old_metro",
+      "industrial_basin",
+      "nomad_perimeter",
+      "entertainment_mile",
+      "null_zone"
+    ],
+    "lead_classes": [
+      "street_samurai",
+      "urban_mercenary",
+      "neural_operative",
+      "implant_engineer",
+      "augmentation_specialist",
+      "urban_nomad"
+    ]
+  },
+  "expeditions": [
+    {
+      "id": "district_lower_city",
+      "name": "Lower City District Operation",
+      "description": "Sunlit concrete terraces, ordinary kitchens and an active community courtyard.",
+      "background": "lower_city",
+      "kind": "district_lower_city",
+      "seconds": 600,
+      "rank": 1,
+      "level": 1,
+      "size": 1,
+      "reward": {
+        "promotion": 3,
+        "training": 5,
+        "materials": {
+          "cyberware_materials": 2,
+          "technical_components": 2
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "district_neon_market",
+      "name": "Neon Market District Operation",
+      "description": "Colourful market stalls sell purely fictional curiosities beneath a twilight canopy.",
+      "background": "neon_market",
+      "kind": "district_neon_market",
+      "seconds": 900,
+      "rank": 1,
+      "level": 8,
+      "size": 1,
+      "reward": {
+        "promotion": 5,
+        "training": 9,
+        "materials": {
+          "technical_components": 2,
+          "research_data": 2
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "district_chrome_quarter",
+      "name": "Chrome Quarter District Operation",
+      "description": "Warm amber workshop windows surround quiet chrome-clad homes.",
+      "background": "chrome_quarter",
+      "kind": "district_chrome_quarter",
+      "seconds": 1200,
+      "rank": 2,
+      "level": 15,
+      "size": 1,
+      "reward": {
+        "promotion": 7,
+        "training": 13,
+        "materials": {
+          "research_data": 2,
+          "biotech_resources": 2
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "district_glass_district",
+      "name": "Glass District District Operation",
+      "description": "Bright towers and planted office plazas reflect a clear midday sky.",
+      "background": "glass_district",
+      "kind": "district_glass_district",
+      "seconds": 1800,
+      "rank": 2,
+      "level": 22,
+      "size": 1,
+      "reward": {
+        "promotion": 9,
+        "training": 17,
+        "materials": {
+          "biotech_resources": 3,
+          "district_marks": 3
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "district_synthetic_gardens",
+      "name": "Synthetic Gardens District Operation",
+      "description": "Artificial streams and botanical conservatories welcome synthetic communities.",
+      "background": "synthetic_gardens",
+      "kind": "district_synthetic_gardens",
+      "seconds": 2400,
+      "rank": 3,
+      "level": 29,
+      "size": 2,
+      "reward": {
+        "promotion": 11,
+        "training": 21,
+        "materials": {
+          "district_marks": 3,
+          "polymer": 3
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "district_signal_district",
+      "name": "Signal District District Operation",
+      "description": "White signal halls and imaginary translucent virtual courtyards alternate with quiet offices.",
+      "background": "signal_district",
+      "kind": "district_signal_district",
+      "seconds": 3600,
+      "rank": 3,
+      "level": 36,
+      "size": 2,
+      "reward": {
+        "promotion": 13,
+        "training": 25,
+        "materials": {
+          "polymer": 3,
+          "ceramic": 3
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "district_biosector",
+      "name": "Biosector District Operation",
+      "description": "Daylit imagined laboratories adjoin greenhouses and bright recovery lounges.",
+      "background": "biosector",
+      "kind": "district_biosector",
+      "seconds": 5400,
+      "rank": 4,
+      "level": 43,
+      "size": 2,
+      "reward": {
+        "promotion": 15,
+        "training": 29,
+        "materials": {
+          "ceramic": 4,
+          "alloy": 4
+        },
+        "tokens": {
+          "standard": 1
+        }
+      }
+    },
+    {
+      "id": "district_old_metro",
+      "name": "Old Metro District Operation",
+      "description": "Old station mosaics and empty platforms glow in restored amber lights.",
+      "background": "old_metro",
+      "kind": "district_old_metro",
+      "seconds": 7200,
+      "rank": 4,
+      "level": 50,
+      "size": 2,
+      "reward": {
+        "promotion": 17,
+        "training": 33,
+        "materials": {
+          "alloy": 4,
+          "optic_glass": 4
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "district_industrial_basin",
+      "name": "Industrial Basin District Operation",
+      "description": "Vast industrial galleries, geometric machinery and bright maintenance lounges.",
+      "background": "industrial_basin",
+      "kind": "district_industrial_basin",
+      "seconds": 10800,
+      "rank": 5,
+      "level": 57,
+      "size": 3,
+      "reward": {
+        "promotion": 19,
+        "training": 37,
+        "materials": {
+          "optic_glass": 4,
+          "energy_cells": 4
+        },
+        "tokens": {
+          "standard": 1
+        }
+      }
+    },
+    {
+      "id": "district_nomad_perimeter",
+      "name": "Nomad Perimeter District Operation",
+      "description": "Open sunny plains and independent caravans gather near a low horizon.",
+      "background": "nomad_perimeter",
+      "kind": "district_nomad_perimeter",
+      "seconds": 14400,
+      "rank": 5,
+      "level": 64,
+      "size": 3,
+      "reward": {
+        "promotion": 21,
+        "training": 41,
+        "materials": {
+          "energy_cells": 5,
+          "smart_fabric": 5
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "district_entertainment_mile",
+      "name": "Entertainment Mile District Operation",
+      "description": "Lavender lounges, open-air concert terraces and colourful evening marquees.",
+      "background": "entertainment_mile",
+      "kind": "district_entertainment_mile",
+      "seconds": 21600,
+      "rank": 6,
+      "level": 71,
+      "size": 3,
+      "reward": {
+        "promotion": 23,
+        "training": 45,
+        "materials": {
+          "smart_fabric": 5,
+          "interface_tokens": 5
+        },
+        "tokens": {
+          "standard": 1
+        }
+      }
+    },
+    {
+      "id": "district_null_zone",
+      "name": "Null Zone District Operation",
+      "description": "A fictional unstable realm of abstract luminous shapes and distant calm refuges.",
+      "background": "null_zone",
+      "kind": "district_null_zone",
+      "seconds": 43200,
+      "rank": 6,
+      "level": 78,
+      "size": 3,
+      "reward": {
+        "promotion": 25,
+        "training": 49,
+        "materials": {
+          "interface_tokens": 5,
+          "cyberware_materials": 5
+        },
+        "tokens": {}
+      }
+    }
+  ],
+  "challenges": {
+    "limited_name": "Cyberware Trials",
+    "limited_description": "Complete a fictional simulation under the stated roster conditions.",
+    "allegiance_name": "Synthetic Challenges",
+    "allegiance_description": "Bring the featured body forms or a diverse team.",
+    "daily": {
+      "rank": 4,
+      "level": 40,
+      "size": 3,
+      "difficulty": "hard",
+      "round_limit": 65,
+      "strong_resistance": 0.52,
+      "weak_resistance": -0.22,
+      "reward": {
+        "promotion": 85,
+        "training": 105,
+        "xp": 350,
+        "gear_count": 2,
+        "tokens": {
+          "elite": 1
+        },
+        "materials": {
+          "research_data": 3,
+          "biotech_resources": 3
+        }
+      }
+    },
+    "weekly": {
+      "limited": {
+        "rank": 3,
+        "level": 28,
+        "size": 3,
+        "difficulty": "hard",
+        "restriction": {
+          "max_rank": 4
+        }
+      },
+      "allegiance": {
+        "rank": 4,
+        "level": 42,
+        "size": 4,
+        "difficulty": "hard",
+        "restriction": {
+          "min_faction": 2
+        }
+      },
+      "round_limit": 70,
+      "reward": {
+        "promotion": 110,
+        "training": 145,
+        "xp": 550,
+        "gear_count": 2,
+        "tokens": {
+          "rare": 1
+        },
+        "materials": {
+          "district_marks": 4,
+          "polymer": 4
+        }
+      },
+      "rotations": {
+        "limited": [
+          {
+            "name": "Cyberware Trials",
+            "description": "No character above four stars.",
+            "restriction": {
+              "max_rank": 4
+            }
+          },
+          {
+            "name": "Implant Research Projects",
+            "description": "Include an Implant Engineer.",
+            "restriction": {
+              "required_classes": [
+                "implant_engineer"
+              ]
+            }
+          },
+          {
+            "name": "Virtual Arena",
+            "description": "Include three distinct body forms.",
+            "restriction": {
+              "min_distinct_factions": 3
+            }
+          }
+        ],
+        "allegiance": [
+          {
+            "name": "Synthetic Challenges",
+            "description": "Use two characters of the featured form.",
+            "restriction": {
+              "min_faction": 2,
+              "featured_faction": true
+            }
+          },
+          {
+            "name": "Body Choice Trial",
+            "description": "Include the featured form and use rank five or less.",
+            "restriction": {
+              "min_faction": 2,
+              "featured_faction": true,
+              "max_rank": 5
+            }
+          },
+          {
+            "name": "Community Simulation",
+            "description": "Use at least three different forms.",
+            "restriction": {
+              "min_distinct_factions": 3
+            }
+          }
+        ]
+      }
+    }
+  },
+  "quests": {
+    "daily_groups": [
+      [
+        {
+          "id": "neon_daily_0_0",
+          "name": "Network Contract: Arena simulations completed",
+          "metric": "arena",
+          "target": 2,
+          "label": "Arena simulations completed",
+          "reward": {
+            "promotion": 3,
+            "training": 8,
+            "materials": {
+              "cyberware_materials": 1,
+              "technical_components": 1
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "neon_daily_0_1",
+          "name": "Network Contract: Abilities used",
+          "metric": "uses",
+          "target": 8,
+          "label": "Abilities used",
+          "reward": {
+            "promotion": 5,
+            "training": 8,
+            "materials": {
+              "technical_components": 2,
+              "research_data": 2
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "neon_daily_0_2",
+          "name": "Network Contract: Equipment acquired",
+          "metric": "loot",
+          "target": 2,
+          "label": "Equipment acquired",
+          "reward": {
+            "promotion": 7,
+            "training": 8,
+            "materials": {
+              "research_data": 3,
+              "biotech_resources": 3
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ],
+      [
+        {
+          "id": "neon_daily_1_0",
+          "name": "Network Contract: City chronicles completed",
+          "metric": "campaign",
+          "target": 1,
+          "label": "City chronicles completed",
+          "reward": {
+            "promotion": 3,
+            "training": 12,
+            "materials": {
+              "technical_components": 2,
+              "research_data": 2
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "neon_daily_1_1",
+          "name": "Network Contract: Difficult simulations completed",
+          "metric": "hard",
+          "target": 1,
+          "label": "Difficult simulations completed",
+          "reward": {
+            "promotion": 5,
+            "training": 12,
+            "materials": {
+              "research_data": 3,
+              "biotech_resources": 3
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "neon_daily_1_2",
+          "name": "Network Contract: Restricted sectors resolved",
+          "metric": "boss",
+          "target": 1,
+          "label": "Restricted sectors resolved",
+          "reward": {
+            "promotion": 7,
+            "training": 12,
+            "materials": {
+              "biotech_resources": 1,
+              "district_marks": 1
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ],
+      [
+        {
+          "id": "neon_daily_2_0",
+          "name": "Network Contract: Encounters completed",
+          "metric": "wins",
+          "target": 5,
+          "label": "Encounters completed",
+          "reward": {
+            "promotion": 3,
+            "training": 16,
+            "materials": {
+              "research_data": 3,
+              "biotech_resources": 3
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "neon_daily_2_1",
+          "name": "Network Contract: Readiness restored",
+          "metric": "healing",
+          "target": 200,
+          "label": "Readiness restored",
+          "reward": {
+            "promotion": 5,
+            "training": 16,
+            "materials": {
+              "biotech_resources": 1,
+              "district_marks": 1
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "neon_daily_2_2",
+          "name": "Network Contract: Endurance trials completed",
+          "metric": "survival",
+          "target": 1,
+          "label": "Endurance trials completed",
+          "reward": {
+            "promotion": 7,
+            "training": 16,
+            "materials": {
+              "district_marks": 2,
+              "polymer": 2
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ]
+    ],
+    "weekly_groups": [
+      [
+        {
+          "id": "neon_weekly_0_0",
+          "name": "Network Contract: Arena simulations completed",
+          "metric": "arena",
+          "target": 6,
+          "label": "Arena simulations completed",
+          "reward": {
+            "promotion": 25,
+            "training": 35,
+            "materials": {
+              "cyberware_materials": 1,
+              "technical_components": 1
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "neon_weekly_0_1",
+          "name": "Network Contract: Corporate operations completed",
+          "metric": "raid",
+          "target": 1,
+          "label": "Corporate operations completed",
+          "reward": {
+            "promotion": 27,
+            "training": 35,
+            "materials": {
+              "technical_components": 2,
+              "research_data": 2
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "neon_weekly_0_2",
+          "name": "Network Contract: Signal floors passed",
+          "metric": "tower",
+          "target": 9,
+          "label": "Signal floors passed",
+          "reward": {
+            "promotion": 29,
+            "training": 35,
+            "materials": {
+              "research_data": 3,
+              "biotech_resources": 3
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        }
+      ],
+      [
+        {
+          "id": "neon_weekly_1_0",
+          "name": "Network Contract: Encounters completed",
+          "metric": "wins",
+          "target": 15,
+          "label": "Encounters completed",
+          "reward": {
+            "promotion": 25,
+            "training": 39,
+            "materials": {
+              "technical_components": 2,
+              "research_data": 2
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "neon_weekly_1_1",
+          "name": "Network Contract: Restricted sectors resolved",
+          "metric": "boss",
+          "target": 3,
+          "label": "Restricted sectors resolved",
+          "reward": {
+            "promotion": 27,
+            "training": 39,
+            "materials": {
+              "research_data": 3,
+              "biotech_resources": 3
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "neon_weekly_1_2",
+          "name": "Network Contract: Abilities used",
+          "metric": "uses",
+          "target": 24,
+          "label": "Abilities used",
+          "reward": {
+            "promotion": 29,
+            "training": 39,
+            "materials": {
+              "biotech_resources": 1,
+              "district_marks": 1
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        }
+      ],
+      [
+        {
+          "id": "neon_weekly_2_0",
+          "name": "Network Contract: City chronicles completed",
+          "metric": "campaign",
+          "target": 3,
+          "label": "City chronicles completed",
+          "reward": {
+            "promotion": 25,
+            "training": 43,
+            "materials": {
+              "research_data": 3,
+              "biotech_resources": 3
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "neon_weekly_2_1",
+          "name": "Network Contract: Readiness restored",
+          "metric": "healing",
+          "target": 600,
+          "label": "Readiness restored",
+          "reward": {
+            "promotion": 27,
+            "training": 43,
+            "materials": {
+              "biotech_resources": 1,
+              "district_marks": 1
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "neon_weekly_2_2",
+          "name": "Network Contract: Simulation impact scored",
+          "metric": "damage",
+          "target": 600,
+          "label": "Simulation impact scored",
+          "reward": {
+            "promotion": 29,
+            "training": 43,
+            "materials": {
+              "district_marks": 2,
+              "polymer": 2
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        }
+      ]
+    ],
+    "achievements": [
+      {
+        "id": "neon_achievement_0",
+        "name": "First Contact",
+        "metric": "roster",
+        "target": 1,
+        "label": "First Contact",
+        "category": "Collection",
+        "reward": {
+          "promotion": 10,
+          "training": 10,
+          "materials": {
+            "cyberware_materials": 1,
+            "technical_components": 1
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 2
+        }
+      },
+      {
+        "id": "neon_achievement_1",
+        "name": "A Growing Network",
+        "metric": "roster",
+        "target": 10,
+        "label": "A Growing Network",
+        "category": "Collection",
+        "reward": {
+          "promotion": 15,
+          "training": 14,
+          "materials": {
+            "technical_components": 2,
+            "research_data": 2
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 2
+        }
+      },
+      {
+        "id": "neon_achievement_2",
+        "name": "Many Specialisations",
+        "metric": "classes",
+        "target": 15,
+        "label": "Many Specialisations",
+        "category": "Collection",
+        "reward": {
+          "promotion": 20,
+          "training": 18,
+          "materials": {
+            "research_data": 3,
+            "biotech_resources": 3
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 2
+        }
+      },
+      {
+        "id": "neon_achievement_3",
+        "name": "Original Citizens",
+        "metric": "generated",
+        "target": 10,
+        "label": "Original Citizens",
+        "category": "Collection",
+        "reward": {
+          "promotion": 25,
+          "training": 22,
+          "materials": {
+            "biotech_resources": 1,
+            "district_marks": 1
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 2
+        }
+      },
+      {
+        "id": "neon_achievement_4",
+        "name": "Every Chronicle",
+        "metric": "campaign_clear",
+        "target": 50,
+        "label": "Every Chronicle",
+        "category": "Collection",
+        "reward": {
+          "promotion": 30,
+          "training": 26,
+          "materials": {
+            "district_marks": 2,
+            "polymer": 2
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        }
+      },
+      {
+        "id": "neon_achievement_5",
+        "name": "Restricted Sector Specialist",
+        "metric": "boss_clear",
+        "target": 8,
+        "label": "Restricted Sector Specialist",
+        "category": "Progression",
+        "reward": {
+          "promotion": 35,
+          "training": 30,
+          "materials": {
+            "polymer": 3,
+            "ceramic": 3
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        }
+      },
+      {
+        "id": "neon_achievement_6",
+        "name": "Operations Veteran",
+        "metric": "raid_clear",
+        "target": 8,
+        "label": "Operations Veteran",
+        "category": "Progression",
+        "reward": {
+          "promotion": 40,
+          "training": 34,
+          "materials": {
+            "ceramic": 1,
+            "alloy": 1
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        }
+      },
+      {
+        "id": "neon_achievement_7",
+        "name": "Signal Tower Veteran",
+        "metric": "tower_floor",
+        "target": 40,
+        "label": "Signal Tower Veteran",
+        "category": "Progression",
+        "reward": {
+          "promotion": 45,
+          "training": 38,
+          "materials": {
+            "alloy": 2,
+            "optic_glass": 2
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        }
+      },
+      {
+        "id": "neon_achievement_8",
+        "name": "District Traveller",
+        "metric": "expedition_claims",
+        "target": 20,
+        "label": "District Traveller",
+        "category": "Progression",
+        "reward": {
+          "promotion": 50,
+          "training": 42,
+          "materials": {
+            "optic_glass": 3,
+            "energy_cells": 3
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 4
+        }
+      },
+      {
+        "id": "neon_achievement_9",
+        "name": "Experienced Contact",
+        "metric": "max_level",
+        "target": 75,
+        "label": "Experienced Contact",
+        "category": "Progression",
+        "reward": {
+          "promotion": 55,
+          "training": 46,
+          "materials": {
+            "energy_cells": 1,
+            "smart_fabric": 1
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 4
+        }
+      },
+      {
+        "id": "neon_achievement_10",
+        "name": "Mythic Contact",
+        "metric": "max_rank",
+        "target": 6,
+        "label": "Mythic Contact",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 60,
+          "training": 50,
+          "materials": {
+            "smart_fabric": 2,
+            "interface_tokens": 2
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 4
+        }
+      },
+      {
+        "id": "neon_achievement_11",
+        "name": "Network Luminary",
+        "metric": "promotions",
+        "target": 15,
+        "label": "Network Luminary",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 65,
+          "training": 54,
+          "materials": {
+            "interface_tokens": 3,
+            "cyberware_materials": 3
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 4
+        }
+      },
+      {
+        "id": "neon_achievement_12",
+        "name": "Personal Mastery",
+        "metric": "talent_max",
+        "target": 3,
+        "label": "Personal Mastery",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 70,
+          "training": 58,
+          "materials": {
+            "cyberware_materials": 1,
+            "technical_components": 1
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 5
+        }
+      },
+      {
+        "id": "neon_achievement_13",
+        "name": "Equipment Specialist",
+        "metric": "gear_upgrade",
+        "target": 10,
+        "label": "Equipment Specialist",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 75,
+          "training": 62,
+          "materials": {
+            "technical_components": 2,
+            "research_data": 2
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 5
+        }
+      },
+      {
+        "id": "neon_achievement_14",
+        "name": "Coordinated Equipment",
+        "metric": "set_pieces",
+        "target": 3,
+        "label": "Coordinated Equipment",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 80,
+          "training": 66,
+          "materials": {
+            "research_data": 3,
+            "biotech_resources": 3
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 5
+        }
+      },
+      {
+        "id": "neon_achievement_15",
+        "name": "Arena Veteran",
+        "metric": "arena",
+        "target": 20,
+        "label": "Arena Veteran",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 85,
+          "training": 70,
+          "materials": {
+            "biotech_resources": 1,
+            "district_marks": 1
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 5
+        }
+      }
+    ],
+    "login_rewards": [
+      {
+        "promotion": 0,
+        "training": 8,
+        "materials": {
+          "cyberware_materials": 1,
+          "technical_components": 1
+        },
+        "tokens": {
+          "standard": 1
+        },
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 2,
+        "training": 10,
+        "materials": {
+          "technical_components": 2,
+          "research_data": 2
+        },
+        "tokens": {},
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 4,
+        "training": 12,
+        "materials": {
+          "research_data": 3,
+          "biotech_resources": 3
+        },
+        "tokens": {
+          "standard": 1
+        },
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 6,
+        "training": 14,
+        "materials": {
+          "biotech_resources": 1,
+          "district_marks": 1
+        },
+        "tokens": {},
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 8,
+        "training": 16,
+        "materials": {
+          "district_marks": 2,
+          "polymer": 2
+        },
+        "tokens": {
+          "standard": 1
+        },
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 10,
+        "training": 18,
+        "materials": {
+          "polymer": 3,
+          "ceramic": 3
+        },
+        "tokens": {},
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 12,
+        "training": 20,
+        "materials": {
+          "ceramic": 1,
+          "alloy": 1
+        },
+        "tokens": {
+          "elite": 1
+        },
+        "gear_specs": [],
+        "farm_marks": 2
+      }
+    ],
+    "rotation_salt": "neon-divide"
+  },
+  "enabled_modes": [
+    "arena",
+    "roster",
+    "sandbox",
+    "training",
+    "campaign",
+    "survival",
+    "scenario",
+    "boss",
+    "raid",
+    "tower",
+    "bounty",
+    "daily_boss",
+    "weekly_challenge"
+  ],
+  "scene_conditions": {},
+  "relationships": {
+    "labels": {
+      "Acquaintances": "Fellow Citizens",
+      "Friends": "Close Friends",
+      "Rivals": "Rival Contacts",
+      "Teammates": "Network Partners"
+    },
+    "contexts": [
+      {
+        "id": "former_colleagues",
+        "name": "Former Corporate Colleagues"
+      },
+      {
+        "id": "street_partners",
+        "name": "Street Partners"
+      },
+      {
+        "id": "trusted_technician",
+        "name": "Trusted Technician"
+      },
+      {
+        "id": "specialist_client",
+        "name": "Implant Specialist and Client"
+      },
+      {
+        "id": "synthetic_companions",
+        "name": "Synthetic Companions"
+      },
+      {
+        "id": "digital_history",
+        "name": "Shared Digital History"
+      },
+      {
+        "id": "ideological_rivals",
+        "name": "Ideological Rivals"
+      },
+      {
+        "id": "longtime_friends",
+        "name": "Longtime Friends"
+      },
+      {
+        "id": "former_squad",
+        "name": "Former Squad Members"
+      },
+      {
+        "id": "organic_synthetic",
+        "name": "Organic and Synthetic Allies"
+      },
+      {
+        "id": "mentor",
+        "name": "Mentor and Apprentice"
+      },
+      {
+        "id": "travel",
+        "name": "Street Partners"
+      },
+      {
+        "id": "friends",
+        "name": "Longtime Friends"
+      },
+      {
+        "id": "rivals",
+        "name": "Ideological Rivals"
+      },
+      {
+        "id": "shared_lore",
+        "name": "Shared Digital History"
+      },
+      {
+        "id": "expedition",
+        "name": "Street Partners"
+      },
+      {
+        "id": "homeland",
+        "name": "Former Corporate Colleagues"
+      },
+      {
+        "id": "old_treaty",
+        "name": "Organic and Synthetic Allies"
+      }
+    ],
+    "bonuses": {
+      "Friends": {
+        "defense": 0.025,
+        "status_resistance": 0.03
+      },
+      "Rivals": {
+        "accuracy": 0.02
+      },
+      "Teammates": {
+        "initiative": 0.02
+      }
+    },
+    "training_routes": [
+      "district_lower_city",
+      "district_signal_district",
+      "district_nomad_perimeter"
+    ]
+  },
+  "time_states": {
+    "enabled": false
+  },
+  "duels": {
+    "enabled": true,
+    "bounty_slots": [],
+    "weekly_slots": []
+  },
+  "nemesis": {
+    "enabled": true,
+    "max_rivals": 8,
+    "max_stage": 5,
+    "background": "training_facility",
+    "rank": 1,
+    "level": 1,
+    "stage_levels": 3,
+    "ally_count": 1,
+    "alias_prefixes": [
+      "Chrome",
+      "Glass",
+      "Silver",
+      "Ivory",
+      "Amber",
+      "Azure",
+      "Green",
+      "Cobalt",
+      "Prism",
+      "Copper"
+    ],
+    "alias_suffixes": [
+      "Citizen",
+      "Guest",
+      "Guardian",
+      "Machine",
+      "Echo",
+      "Nomad",
+      "Analyst",
+      "Artisan",
+      "Companion",
+      "Witness"
+    ],
+    "reward": {
+      "promotion": 15,
+      "training": 20,
+      "xp": 70,
+      "materials": {
+        "cyberware_materials": 3,
+        "technical_components": 3
+      },
+      "tokens": {}
+    },
+    "portrait_hint": "An original fictional future city citizen; preserve explicitly specified anatomical form and materials and actual body modifications. No recognizable real person or schematic.",
+    "story_hint": "A familiar fictional citizen returns in a bounded new simulated encounter. Competition does not define identity."
+  },
+  "crises": {
+    "enabled": true,
+    "max_active": 3,
+    "max_stages": 4,
+    "templates": [
+      {
+        "id": "district_event_lower_city",
+        "name": "Lower City: Community Challenge",
+        "description": "Sunlit concrete terraces, ordinary kitchens and an active community courtyard.",
+        "stages": [
+          {
+            "id": "lower_city_first",
+            "name": "First Simulation",
+            "description": "Sunlit concrete terraces, ordinary kitchens and an active community courtyard.",
+            "scenes": [
+              "lower_city"
+            ],
+            "rank": 1,
+            "level": 2,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "lower_city_return",
+            "name": "Second Simulation",
+            "description": "Sunlit concrete terraces, ordinary kitchens and an active community courtyard.",
+            "scenes": [
+              "lower_city",
+              "neon_market"
+            ],
+            "rank": 1,
+            "level": 5,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 15,
+          "training": 20,
+          "xp": 120,
+          "materials": {
+            "cyberware_materials": 3,
+            "technical_components": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "district_event_neon_market",
+        "name": "Neon Market: Community Challenge",
+        "description": "Colourful market stalls sell purely fictional curiosities beneath a twilight canopy.",
+        "stages": [
+          {
+            "id": "neon_market_first",
+            "name": "First Simulation",
+            "description": "Colourful market stalls sell purely fictional curiosities beneath a twilight canopy.",
+            "scenes": [
+              "neon_market"
+            ],
+            "rank": 1,
+            "level": 6,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "neon_market_return",
+            "name": "Second Simulation",
+            "description": "Colourful market stalls sell purely fictional curiosities beneath a twilight canopy.",
+            "scenes": [
+              "neon_market",
+              "chrome_quarter"
+            ],
+            "rank": 1,
+            "level": 9,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 16,
+          "training": 23,
+          "xp": 135,
+          "materials": {
+            "technical_components": 3,
+            "research_data": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "district_event_chrome_quarter",
+        "name": "Chrome Quarter: Community Challenge",
+        "description": "Warm amber workshop windows surround quiet chrome-clad homes.",
+        "stages": [
+          {
+            "id": "chrome_quarter_first",
+            "name": "First Simulation",
+            "description": "Warm amber workshop windows surround quiet chrome-clad homes.",
+            "scenes": [
+              "chrome_quarter"
+            ],
+            "rank": 1,
+            "level": 10,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "chrome_quarter_return",
+            "name": "Second Simulation",
+            "description": "Warm amber workshop windows surround quiet chrome-clad homes.",
+            "scenes": [
+              "chrome_quarter",
+              "glass_district"
+            ],
+            "rank": 1,
+            "level": 13,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 17,
+          "training": 26,
+          "xp": 150,
+          "materials": {
+            "research_data": 3,
+            "biotech_resources": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "district_event_glass_district",
+        "name": "Glass District: Community Challenge",
+        "description": "Bright towers and planted office plazas reflect a clear midday sky.",
+        "stages": [
+          {
+            "id": "glass_district_first",
+            "name": "First Simulation",
+            "description": "Bright towers and planted office plazas reflect a clear midday sky.",
+            "scenes": [
+              "glass_district"
+            ],
+            "rank": 2,
+            "level": 14,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "glass_district_return",
+            "name": "Second Simulation",
+            "description": "Bright towers and planted office plazas reflect a clear midday sky.",
+            "scenes": [
+              "glass_district",
+              "synthetic_gardens"
+            ],
+            "rank": 2,
+            "level": 17,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 18,
+          "training": 29,
+          "xp": 165,
+          "materials": {
+            "biotech_resources": 3,
+            "district_marks": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "district_event_synthetic_gardens",
+        "name": "Synthetic Gardens: Community Challenge",
+        "description": "Artificial streams and botanical conservatories welcome synthetic communities.",
+        "stages": [
+          {
+            "id": "synthetic_gardens_first",
+            "name": "First Simulation",
+            "description": "Artificial streams and botanical conservatories welcome synthetic communities.",
+            "scenes": [
+              "synthetic_gardens"
+            ],
+            "rank": 2,
+            "level": 18,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "synthetic_gardens_return",
+            "name": "Second Simulation",
+            "description": "Artificial streams and botanical conservatories welcome synthetic communities.",
+            "scenes": [
+              "synthetic_gardens",
+              "signal_district"
+            ],
+            "rank": 2,
+            "level": 21,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 19,
+          "training": 32,
+          "xp": 180,
+          "materials": {
+            "district_marks": 3,
+            "polymer": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "district_event_signal_district",
+        "name": "Signal District: Community Challenge",
+        "description": "White signal halls and imaginary translucent virtual courtyards alternate with quiet offices.",
+        "stages": [
+          {
+            "id": "signal_district_first",
+            "name": "First Simulation",
+            "description": "White signal halls and imaginary translucent virtual courtyards alternate with quiet offices.",
+            "scenes": [
+              "signal_district"
+            ],
+            "rank": 2,
+            "level": 22,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "signal_district_return",
+            "name": "Second Simulation",
+            "description": "White signal halls and imaginary translucent virtual courtyards alternate with quiet offices.",
+            "scenes": [
+              "signal_district",
+              "biosector"
+            ],
+            "rank": 2,
+            "level": 25,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 20,
+          "training": 35,
+          "xp": 195,
+          "materials": {
+            "polymer": 3,
+            "ceramic": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "district_event_biosector",
+        "name": "Biosector: Community Challenge",
+        "description": "Daylit imagined laboratories adjoin greenhouses and bright recovery lounges.",
+        "stages": [
+          {
+            "id": "biosector_first",
+            "name": "First Simulation",
+            "description": "Daylit imagined laboratories adjoin greenhouses and bright recovery lounges.",
+            "scenes": [
+              "biosector"
+            ],
+            "rank": 3,
+            "level": 26,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "biosector_return",
+            "name": "Second Simulation",
+            "description": "Daylit imagined laboratories adjoin greenhouses and bright recovery lounges.",
+            "scenes": [
+              "biosector",
+              "old_metro"
+            ],
+            "rank": 3,
+            "level": 29,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 21,
+          "training": 38,
+          "xp": 210,
+          "materials": {
+            "ceramic": 3,
+            "alloy": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "district_event_old_metro",
+        "name": "Old Metro: Community Challenge",
+        "description": "Old station mosaics and empty platforms glow in restored amber lights.",
+        "stages": [
+          {
+            "id": "old_metro_first",
+            "name": "First Simulation",
+            "description": "Old station mosaics and empty platforms glow in restored amber lights.",
+            "scenes": [
+              "old_metro"
+            ],
+            "rank": 3,
+            "level": 30,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "old_metro_return",
+            "name": "Second Simulation",
+            "description": "Old station mosaics and empty platforms glow in restored amber lights.",
+            "scenes": [
+              "old_metro",
+              "industrial_basin"
+            ],
+            "rank": 3,
+            "level": 33,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 22,
+          "training": 41,
+          "xp": 225,
+          "materials": {
+            "alloy": 3,
+            "optic_glass": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "district_event_industrial_basin",
+        "name": "Industrial Basin: Community Challenge",
+        "description": "Vast industrial galleries, geometric machinery and bright maintenance lounges.",
+        "stages": [
+          {
+            "id": "industrial_basin_first",
+            "name": "First Simulation",
+            "description": "Vast industrial galleries, geometric machinery and bright maintenance lounges.",
+            "scenes": [
+              "industrial_basin"
+            ],
+            "rank": 3,
+            "level": 34,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "industrial_basin_return",
+            "name": "Second Simulation",
+            "description": "Vast industrial galleries, geometric machinery and bright maintenance lounges.",
+            "scenes": [
+              "industrial_basin",
+              "nomad_perimeter"
+            ],
+            "rank": 3,
+            "level": 37,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 23,
+          "training": 44,
+          "xp": 240,
+          "materials": {
+            "optic_glass": 3,
+            "energy_cells": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "district_event_nomad_perimeter",
+        "name": "Nomad Perimeter: Community Challenge",
+        "description": "Open sunny plains and independent caravans gather near a low horizon.",
+        "stages": [
+          {
+            "id": "nomad_perimeter_first",
+            "name": "First Simulation",
+            "description": "Open sunny plains and independent caravans gather near a low horizon.",
+            "scenes": [
+              "nomad_perimeter"
+            ],
+            "rank": 4,
+            "level": 38,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "nomad_perimeter_return",
+            "name": "Second Simulation",
+            "description": "Open sunny plains and independent caravans gather near a low horizon.",
+            "scenes": [
+              "nomad_perimeter",
+              "entertainment_mile"
+            ],
+            "rank": 4,
+            "level": 41,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 24,
+          "training": 47,
+          "xp": 255,
+          "materials": {
+            "energy_cells": 3,
+            "smart_fabric": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "district_event_entertainment_mile",
+        "name": "Entertainment Mile: Community Challenge",
+        "description": "Lavender lounges, open-air concert terraces and colourful evening marquees.",
+        "stages": [
+          {
+            "id": "entertainment_mile_first",
+            "name": "First Simulation",
+            "description": "Lavender lounges, open-air concert terraces and colourful evening marquees.",
+            "scenes": [
+              "entertainment_mile"
+            ],
+            "rank": 4,
+            "level": 42,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "entertainment_mile_return",
+            "name": "Second Simulation",
+            "description": "Lavender lounges, open-air concert terraces and colourful evening marquees.",
+            "scenes": [
+              "entertainment_mile",
+              "null_zone"
+            ],
+            "rank": 4,
+            "level": 45,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 25,
+          "training": 50,
+          "xp": 270,
+          "materials": {
+            "smart_fabric": 3,
+            "interface_tokens": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "district_event_null_zone",
+        "name": "Null Zone: Community Challenge",
+        "description": "A fictional unstable realm of abstract luminous shapes and distant calm refuges.",
+        "stages": [
+          {
+            "id": "null_zone_first",
+            "name": "First Simulation",
+            "description": "A fictional unstable realm of abstract luminous shapes and distant calm refuges.",
+            "scenes": [
+              "null_zone"
+            ],
+            "rank": 4,
+            "level": 46,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "null_zone_return",
+            "name": "Second Simulation",
+            "description": "A fictional unstable realm of abstract luminous shapes and distant calm refuges.",
+            "scenes": [
+              "null_zone",
+              "lower_city"
+            ],
+            "rank": 4,
+            "level": 49,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 26,
+          "training": 53,
+          "xp": 285,
+          "materials": {
+            "interface_tokens": 3,
+            "cyberware_materials": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      }
+    ]
+  }
+}

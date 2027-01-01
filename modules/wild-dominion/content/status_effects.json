@@ -1,0 +1,686 @@
+[
+  {
+    "id": "poisoned",
+    "name": "Toxin Exposure",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.023,
+    "hot": 0,
+    "stack": 2,
+    "damage_type": "venom",
+    "description": "Toxin Exposure: 2.3% max HP venom damage per turn; up to 2 stacks",
+    "icon_prompt": "Toxin Exposure, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "venomous",
+    "name": "Venom Effect",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.07
+    },
+    "dot": 0.017,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "venom",
+    "description": "Venom Effect: initiative -7%; 1.7% max HP venom damage per turn",
+    "icon_prompt": "Venom Effect, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "feared",
+    "name": "Fear",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.13,
+      "accuracy": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "sonic",
+    "description": "Fear: attack -13%; accuracy -8%",
+    "icon_prompt": "Fear, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "exhausted",
+    "name": "Exhaustion",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.14,
+      "attack": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Exhaustion: initiative -14%; attack -8%",
+    "icon_prompt": "Exhaustion, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "disoriented",
+    "name": "Disoriented",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.15,
+      "evasion": -0.05
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Disoriented: accuracy -15%; evasion -5%",
+    "icon_prompt": "Disoriented, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "restrained",
+    "name": "Restrained",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.18,
+      "evasion": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "constriction",
+    "description": "Restrained: initiative -18%; evasion -10%",
+    "icon_prompt": "Restrained, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "off_balance",
+    "name": "Off Balance",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.1,
+      "initiative": -0.13
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "impact",
+    "description": "Off Balance: defense -10%; initiative -13%",
+    "icon_prompt": "Off Balance, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "camouflaged",
+    "name": "Camouflaged",
+    "kind": "positive",
+    "mods": {
+      "evasion": 0.14
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Camouflaged: evasion +14%",
+    "icon_prompt": "Camouflaged, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "hunt_mark",
+    "name": "Hunt Mark",
+    "kind": "negative",
+    "mods": {
+      "damage_taken": 0.09
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Hunt Mark: damage taken +9%",
+    "icon_prompt": "Hunt Mark, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "pack_morale",
+    "name": "Pack Morale",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.08,
+      "initiative": 0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "sonic",
+    "description": "Pack Morale: attack +8%; initiative +8%",
+    "icon_prompt": "Pack Morale, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "guarded",
+    "name": "Guard Stance",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.17
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Guard Stance: defense +17%",
+    "icon_prompt": "Guard Stance, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "alert",
+    "name": "Alert",
+    "kind": "positive",
+    "mods": {
+      "accuracy": 0.12,
+      "status_resistance": 0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Alert: accuracy +12%; status resistance +8%",
+    "icon_prompt": "Alert, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "adrenaline_surge",
+    "name": "Adrenaline Surge",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.16,
+      "defense": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "impact",
+    "description": "Adrenaline Surge: attack +16%; defense -8%",
+    "icon_prompt": "Adrenaline Surge, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "bleeding",
+    "name": "Fatigue Mark",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.018,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Fatigue Mark: 1.8% max HP physical damage per turn",
+    "icon_prompt": "Fatigue Mark, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "exposed",
+    "name": "Exposed",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.13
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Exposed: defense -13%",
+    "icon_prompt": "Exposed, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "slowed",
+    "name": "Slowed",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.18
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Slowed: initiative -18%",
+    "icon_prompt": "Slowed, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "regenerating",
+    "name": "Restoring",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0.027,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Restoring: 2.7% max HP healed per turn",
+    "icon_prompt": "Restoring, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "fortified",
+    "name": "Steady Stance",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.2
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "impact",
+    "description": "Steady Stance: defense +20%",
+    "icon_prompt": "Steady Stance, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "focused",
+    "name": "Keen Focus",
+    "kind": "positive",
+    "mods": {
+      "accuracy": 0.13,
+      "crit": 0.05
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Keen Focus: accuracy +13%; crit +5%",
+    "icon_prompt": "Keen Focus, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "rooted",
+    "name": "Hesitating",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.13,
+      "evasion": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Hesitating: initiative -13%; evasion -10%",
+    "icon_prompt": "Hesitating, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "stunned",
+    "name": "Disoriented Pause",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "impact",
+    "description": "Disoriented Pause: next action lost; stun guard prevents lockout",
+    "icon_prompt": "Disoriented Pause, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text",
+    "stun": true
+  },
+  {
+    "id": "shielded",
+    "name": "Sheltering",
+    "kind": "positive",
+    "mods": {
+      "damage_taken": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Sheltering: damage taken -10%",
+    "icon_prompt": "Sheltering, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "haste",
+    "name": "Quickened",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.18
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Quickened: initiative +18%",
+    "icon_prompt": "Quickened, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "marked",
+    "name": "Attention Mark",
+    "kind": "negative",
+    "mods": {
+      "damage_taken": 0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Attention Mark: damage taken +10%",
+    "icon_prompt": "Attention Mark, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "cloaked",
+    "name": "Concealed",
+    "kind": "positive",
+    "mods": {
+      "evasion": 0.15
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Concealed: evasion +15%",
+    "icon_prompt": "Concealed, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "warded",
+    "name": "Adapted",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.13
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Adapted: status resistance +13%",
+    "icon_prompt": "Adapted, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "weakened",
+    "name": "Weakened",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Weakened: attack -12%",
+    "icon_prompt": "Weakened, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "inspired",
+    "name": "Coordinated",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.08,
+      "accuracy": 0.06
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "sonic",
+    "description": "Coordinated: attack +8%; accuracy +6%",
+    "icon_prompt": "Coordinated, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "empowered",
+    "name": "Energized",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.13
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Energized: attack +13%",
+    "icon_prompt": "Energized, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "enraged",
+    "name": "Agitated",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.16,
+      "defense": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "impact",
+    "description": "Agitated: attack +16%; defense -10%",
+    "icon_prompt": "Agitated, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "blessed",
+    "name": "Composed",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.1,
+      "defense": 0.07
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Composed: status resistance +10%; defense +7%",
+    "icon_prompt": "Composed, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "counterattack",
+    "name": "Reactive Guard",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Reactive Guard: 40% chance to counter an attacker once per action",
+    "icon_prompt": "Reactive Guard, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text",
+    "counter": true
+  },
+  {
+    "id": "last_stand",
+    "name": "Resolve",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.12,
+      "attack": 0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Resolve: defense +12%; attack +8%",
+    "icon_prompt": "Resolve, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "rallying_cry",
+    "name": "Warning Call",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.08,
+      "status_resistance": 0.06
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "sonic",
+    "description": "Warning Call: initiative +8%; status resistance +6%",
+    "icon_prompt": "Warning Call, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "lucky_momentum",
+    "name": "Nimble Momentum",
+    "kind": "positive",
+    "mods": {
+      "crit": 0.07,
+      "evasion": 0.05
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Nimble Momentum: crit +7%; evasion +5%",
+    "icon_prompt": "Nimble Momentum, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "burrowed",
+    "name": "Burrowed",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Burrowed: Temporary combat state.",
+    "icon_prompt": "Burrowed, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "feign_death",
+    "name": "Feigning Stillness",
+    "kind": "positive",
+    "mods": {
+      "evasion": 0.13,
+      "damage_taken": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Feigning Stillness: evasion +13%; damage taken -8%",
+    "icon_prompt": "Feigning Stillness, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "quill_guard",
+    "name": "Quill Guard",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "abrasion",
+    "description": "Quill Guard: defense +12%",
+    "icon_prompt": "Quill Guard, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text",
+    "reflect": 0.08
+  },
+  {
+    "id": "water_ready",
+    "name": "Water Ready",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.09,
+      "evasion": 0.07
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Water Ready: initiative +9%; evasion +7%",
+    "icon_prompt": "Water Ready, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "air_ready",
+    "name": "Air Ready",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.12,
+      "evasion": 0.06
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Air Ready: initiative +12%; evasion +6%",
+    "icon_prompt": "Air Ready, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "thermal_adapted",
+    "name": "Climate Adapted",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Climate Adapted: status resistance +10%; impact resistance +5%; venom resistance +5%",
+    "icon_prompt": "Climate Adapted, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text",
+    "resistance_mods": {
+      "impact": 0.05,
+      "venom": 0.05
+    }
+  },
+  {
+    "id": "dust_blind",
+    "name": "Dust-blinded",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Dust-blinded: accuracy -10%",
+    "icon_prompt": "Dust-blinded, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "chilled",
+    "name": "Chilled",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Chilled: initiative -10%",
+    "icon_prompt": "Chilled, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "low_visibility",
+    "name": "Low Visibility",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Low Visibility: accuracy -8%",
+    "icon_prompt": "Low Visibility, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "wet",
+    "name": "Wet",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.04
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Wet: initiative -4%",
+    "icon_prompt": "Wet, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "temporary_immunity",
+    "name": "Brief Adaptation",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Brief Adaptation: negative statuses temporarily resisted",
+    "icon_prompt": "Brief Adaptation, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text",
+    "immunity": true
+  },
+  {
+    "id": "disarmed",
+    "name": "Unsettled",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.07
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Unsettled: attack -7%",
+    "icon_prompt": "Unsettled, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "silenced",
+    "name": "Distracted",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "sonic",
+    "description": "Distracted: special abilities temporarily disabled; basic attack remains",
+    "icon_prompt": "Distracted, one clear high-contrast color-coded natural wildlife status emblem, exactly centered on neutral medium gray, no text",
+    "silence": true
+  }
+]

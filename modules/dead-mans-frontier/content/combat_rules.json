@@ -1,0 +1,223 @@
+{
+  "basic_type": "physical",
+  "basic_name": "Basic Action",
+  "disarm_types": [
+    "ballistic",
+    "slashing",
+    "piercing",
+    "blunt"
+  ],
+  "revive_cap": 1,
+  "enforce_ability_classes": true,
+  "effect_aware_ai": true,
+  "attrition": {
+    "start": 10,
+    "damage_per_round": 0.047,
+    "damage_cap": 0.85,
+    "recovery_per_round": 0.075,
+    "recovery_cap": 0.8
+  },
+  "status_combos": [
+    {
+      "id": "dm_combo_0",
+      "name": "Blackrail Ambush",
+      "required_statuses": [
+        "marked"
+      ],
+      "damage_types": [
+        "ballistic"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.12,
+      "effects": [
+        {
+          "op": "status",
+          "status": "shaken",
+          "duration": 1,
+          "chance": 0.64
+        }
+      ],
+      "consume_statuses": [
+        "marked"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "dm_combo_1",
+      "name": "Silver Judgment",
+      "required_statuses": [
+        "silvered"
+      ],
+      "damage_types": [
+        "silver"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.12,
+      "effects": [
+        {
+          "op": "status",
+          "status": "exposed",
+          "duration": 1,
+          "chance": 0.64
+        }
+      ],
+      "consume_statuses": [
+        "silvered"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "dm_combo_2",
+      "name": "Lantern Harmony",
+      "required_statuses": [
+        "haunted"
+      ],
+      "damage_types": [
+        "holy"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.1,
+      "effects": [
+        {
+          "op": "status",
+          "status": "resolve_shaken",
+          "duration": 1,
+          "chance": 0.64
+        }
+      ],
+      "consume_statuses": [
+        "haunted"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "dm_combo_3",
+      "name": "Midnight Echo",
+      "required_statuses": [
+        "night_mark"
+      ],
+      "damage_types": [
+        "spectral"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.11,
+      "effects": [
+        {
+          "op": "status",
+          "status": "dread_echo",
+          "duration": 1,
+          "chance": 0.64
+        }
+      ],
+      "consume_statuses": [
+        "night_mark"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "dm_combo_4",
+      "name": "Curse Resonance",
+      "required_statuses": [
+        "cursed"
+      ],
+      "damage_types": [
+        "curse"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.12,
+      "effects": [
+        {
+          "op": "status",
+          "status": "slowed",
+          "duration": 1,
+          "chance": 0.64
+        }
+      ],
+      "consume_statuses": [
+        "cursed"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "dm_combo_5",
+      "name": "Rift Harmony",
+      "required_statuses": [
+        "rift_mark"
+      ],
+      "damage_types": [
+        "rift"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.11,
+      "effects": [
+        {
+          "op": "status",
+          "status": "haunted",
+          "duration": 1,
+          "chance": 0.64
+        }
+      ],
+      "consume_statuses": [
+        "rift_mark"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "dm_combo_6",
+      "name": "Dread Echo",
+      "required_statuses": [
+        "dread_struck"
+      ],
+      "damage_types": [
+        "unholy"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.1,
+      "effects": [
+        {
+          "op": "status",
+          "status": "resolve_shaken",
+          "duration": 1,
+          "chance": 0.64
+        }
+      ],
+      "consume_statuses": [
+        "dread_struck"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "dm_combo_7",
+      "name": "Dust Accord",
+      "required_statuses": [
+        "shaken"
+      ],
+      "damage_types": [
+        "physical"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.11,
+      "effects": [
+        {
+          "op": "status",
+          "status": "marked",
+          "duration": 1,
+          "chance": 0.64
+        }
+      ],
+      "consume_statuses": [
+        "shaken"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    }
+  ],
+  "max_combo_chain": 2
+}

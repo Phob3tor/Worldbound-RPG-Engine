@@ -1,12 +1,14 @@
 """Owner-local JPEG media. File IDs never change when old WebP files migrate."""
 import io
+import hashlib
+from functools import lru_cache
 import logging
 import os
 import re
 import tempfile
 from threading import RLock
 from PIL import Image,ImageOps
-from fastapi import APIRouter,Depends,HTTPException,UploadFile,File
+from fastapi import APIRouter,Depends,HTTPException,UploadFile,File,Request
 from fastapi.responses import FileResponse,Response
 from .db import Media,Account,get_db,uid
 from .auth import account
@@ -195,20 +197,69 @@ async def upload(file:UploadFile=File(...),db=Depends(get_db),a:Account=Depends(
     except Exception as e:raise HTTPException(422,f"Invalid image: {e}")
 
 
+@lru_cache(maxsize=2048)
+def _verified(path,size,mtime):
+    # Cache filesystem verification results, never account data.
+    try:
+        with Image.open(path) as im:im.verify()
+        return True
+    except (OSError,ValueError,SyntaxError,Image.DecompressionBombError):return False
+
+def _serve_owned(path,a,request=None,read_bytes=False):
+    try:
+        st=path.stat()
+        if path.is_symlink() or not _verified(str(path),st.st_size,st.st_mtime_ns):raise HTTPException(404,"Image file damaged")
+    except OSError:raise HTTPException(404,"Image file missing")
+    # Authorization always runs BEFORE a conditional cache response. Distinguish
+    # profiles, worlds, image variants and newly replaced files in the validator.
+    etag='"'+hashlib.sha256(f"{a.id}:{a.module_id}:{path.name}:{st.st_size}:{st.st_mtime_ns}".encode()).hexdigest()+'"'
+    headers={"Cache-Control":"private, no-cache, must-revalidate","Vary":"Cookie, X-UD-Profile","ETag":etag,"X-Content-Type-Options":"nosniff"}
+    if request is not None and any(x.strip() in (etag,"W/"+etag,"*") for x in request.headers.get("if-none-match","").split(",")):
+        return Response(status_code=304,headers=headers)
+    mime={".jpg":"image/jpeg",".png":"image/png",".webp":"image/webp"}.get(path.suffix,"image/jpeg")
+    if read_bytes:return Response(path.read_bytes(),media_type=mime,headers=headers)
+    return FileResponse(path,media_type=mime,headers=headers,stat_result=st)
+
+def _shared_thumbnail(path):
+    if ".thumb." in path.name:return path
+    small=path.with_name(path.stem+".thumb"+path.suffix)
+    # Only generated wb- IDs reach this helper. Never replace an existing
+    # sidecar (including a manual one) or modify the original. Native PNG/WebP
+    # transparency is preserved in the display derivative.
+    with media_lock:
+        if small.is_file():return small
+        if small.is_symlink():return path
+        try:
+            with Image.open(path) as im:
+                thumb=_rgb(im) if path.suffix==".jpg" else ImageOps.exif_transpose(im).convert("RGBA" if "A" in im.getbands() or "transparency" in im.info else "RGB")
+                thumb.thumbnail((320,320),Image.Resampling.LANCZOS)
+                if path.suffix==".jpg":_atomic_jpeg(thumb,small,THUMB_QUALITY)
+                else:
+                    fd,tmp=tempfile.mkstemp(prefix=".thumb-",suffix=".tmp",dir=path.parent);os.close(fd)
+                    try:
+                        fmt="PNG" if path.suffix==".png" else "WEBP"
+                        thumb.save(tmp,fmt,**({"compress_level":6} if fmt=="PNG" else {"quality":THUMB_QUALITY,"method":4}))
+                        with Image.open(tmp) as check:check.verify()
+                        os.replace(tmp,small)
+                    finally:
+                        if os.path.exists(tmp):os.unlink(tmp)
+                small.chmod(0o664)
+            return small
+        except (OSError,ValueError,SyntaxError,Image.DecompressionBombError):
+            return path
+
 @router.get("/{mid}")
-def get_image(mid:str,thumb:bool=False,db=Depends(get_db),a:Account=Depends(account)):
+def get_image(mid:str,thumb:bool=False,db=Depends(get_db),a:Account=Depends(account),request:Request=None):
     from .shared_assets import is_shared_id,shared_path
     if is_shared_id(mid):
         file=shared_path(a.module_id,mid,thumb)
         if not file:raise HTTPException(404,"Image not found in this module")
-        return FileResponse(file,media_type={".jpg":"image/jpeg",".png":"image/png",".webp":"image/webp"}.get(file.suffix,"image/jpeg"),headers={"Cache-Control":"private, max-age=3600"})
+        if thumb:file=_shared_thumbnail(file)
+        return _serve_owned(file,a,request)
     m=db.get(Media,mid)
     if not m or m.owner!=a.id:raise HTTPException(404,"Image not found")
-    headers={"Cache-Control":"private, max-age=3600"}
     with media_lock:
         f=media_path(a.id,m.id,thumb)
         if f is None:raise HTTPException(404,"Image file missing")
-        if f.suffix==".webp":
-            # Keep bytes alive across concurrent successful migration.
-            return Response(f.read_bytes(),media_type="image/webp",headers=headers)
-    return FileResponse(f,media_type={"jpg":"image/jpeg","png":"image/png","webp":"image/webp"}.get(f.suffix.removeprefix("."),"image/jpeg"),headers=headers)
+        # Keep legacy bytes alive across concurrent successful migration.
+        return _serve_owned(f,a,request,read_bytes=f.suffix==".webp")

@@ -1,0 +1,539 @@
+{
+  "factions": {
+    "stoics": {
+      "id": "stoics",
+      "name": "Stoics",
+      "description": "Historically inspired emphasis on virtue, rational judgment and self-control. This fictional academy favors steady composure and resistance.",
+      "theme": "olive branch within a calm concentric ring",
+      "color": "#b8a47f",
+      "bonus_stat": "status_resistance",
+      "bonus_two": 0.018,
+      "bonus_three": 0.025,
+      "bonus_four": 0.034,
+      "bonus_five": 0.042,
+      "set_id": "school_stoics",
+      "set_name": "Stoics Study Set",
+      "name_pool": "hellenic",
+      "icon_prompt": "Centered original classical Greek philosophical circle emblem: olive branch within a calm concentric ring, medium gray, no text",
+      "relations": {
+        "epicureans": "Shares some study methods while retaining distinct views.",
+        "atomists": "Maintains respectful disagreement about shared questions."
+      }
+    },
+    "cynics": {
+      "id": "cynics",
+      "name": "Cynics",
+      "description": "Historically inspired independence from conventional status and material excess. This fictional school favors candid challenges.",
+      "theme": "simple clay cup and open circle",
+      "color": "#bd8578",
+      "bonus_stat": "status_accuracy",
+      "bonus_two": 0.018,
+      "bonus_three": 0.025,
+      "bonus_four": 0.034,
+      "bonus_five": 0.042,
+      "set_id": "school_cynics",
+      "set_name": "Cynics Study Set",
+      "name_pool": "hellenic",
+      "icon_prompt": "Centered original classical Greek philosophical circle emblem: simple clay cup and open circle, medium gray, no text",
+      "relations": {
+        "platonists": "Shares some study methods while retaining distinct views.",
+        "eleatics": "Maintains respectful disagreement about shared questions."
+      }
+    },
+    "skeptics": {
+      "id": "skeptics",
+      "name": "Skeptics",
+      "description": "Historically inspired critical examination and suspension of unsupported judgment. Fictional members favor checks and alternatives.",
+      "theme": "balanced question-shaped abstract spiral",
+      "color": "#83a8a4",
+      "bonus_stat": "accuracy",
+      "bonus_two": 0.018,
+      "bonus_three": 0.025,
+      "bonus_four": 0.034,
+      "bonus_five": 0.042,
+      "set_id": "school_skeptics",
+      "set_name": "Skeptics Study Set",
+      "name_pool": "hellenic",
+      "icon_prompt": "Centered original classical Greek philosophical circle emblem: balanced question-shaped abstract spiral, medium gray, no text",
+      "relations": {
+        "peripatetics": "Shares some study methods while retaining distinct views.",
+        "heracliteans": "Maintains respectful disagreement about shared questions."
+      }
+    },
+    "epicureans": {
+      "id": "epicureans",
+      "name": "Epicureans",
+      "description": "Historically inspired pursuit of tranquility, friendship and considered desires. This fictional circle favors restoration and cooperation.",
+      "theme": "paired olive sprigs in a garden arch",
+      "color": "#91a17e",
+      "bonus_stat": "healing",
+      "bonus_two": 0.018,
+      "bonus_three": 0.025,
+      "bonus_four": 0.034,
+      "bonus_five": 0.042,
+      "set_id": "school_epicureans",
+      "set_name": "Epicureans Study Set",
+      "name_pool": "hellenic",
+      "icon_prompt": "Centered original classical Greek philosophical circle emblem: paired olive sprigs in a garden arch, medium gray, no text",
+      "relations": {
+        "pythagoreans": "Shares some study methods while retaining distinct views.",
+        "cyrenaics": "Maintains respectful disagreement about shared questions."
+      }
+    },
+    "platonists": {
+      "id": "platonists",
+      "name": "Platonists",
+      "description": "Historically inspired interest in knowledge, forms and abstract principles. The fictional academy favors structured arguments.",
+      "theme": "marble geometric arch and abstract ideal shape",
+      "color": "#a8a0b7",
+      "bonus_stat": "status_accuracy",
+      "bonus_two": 0.018,
+      "bonus_three": 0.025,
+      "bonus_four": 0.034,
+      "bonus_five": 0.042,
+      "set_id": "school_platonists",
+      "set_name": "Platonists Study Set",
+      "name_pool": "hellenic",
+      "icon_prompt": "Centered original classical Greek philosophical circle emblem: marble geometric arch and abstract ideal shape, medium gray, no text",
+      "relations": {
+        "atomists": "Shares some study methods while retaining distinct views.",
+        "sophists": "Maintains respectful disagreement about shared questions."
+      }
+    },
+    "peripatetics": {
+      "id": "peripatetics",
+      "name": "Peripatetics",
+      "description": "Historically inspired investigation, classification and logical reasoning. The fictional study circle favors observation.",
+      "theme": "column and small scroll under a walking path motif",
+      "color": "#c2ad92",
+      "bonus_stat": "accuracy",
+      "bonus_two": 0.018,
+      "bonus_three": 0.025,
+      "bonus_four": 0.034,
+      "bonus_five": 0.042,
+      "set_id": "school_peripatetics",
+      "set_name": "Peripatetics Study Set",
+      "name_pool": "hellenic",
+      "icon_prompt": "Centered original classical Greek philosophical circle emblem: column and small scroll under a walking path motif, medium gray, no text",
+      "relations": {
+        "eleatics": "Shares some study methods while retaining distinct views.",
+        "stoics": "Maintains respectful disagreement about shared questions."
+      }
+    },
+    "pythagoreans": {
+      "id": "pythagoreans",
+      "name": "Pythagoreans",
+      "description": "Historically inspired interest in number, harmony and structured relationships. Fictional members value patterns and cooperation.",
+      "theme": "interlocking geometric triangles and bronze circle",
+      "color": "#a9b5b4",
+      "bonus_stat": "initiative",
+      "bonus_two": 0.018,
+      "bonus_three": 0.025,
+      "bonus_four": 0.034,
+      "bonus_five": 0.042,
+      "set_id": "school_pythagoreans",
+      "set_name": "Pythagoreans Study Set",
+      "name_pool": "hellenic",
+      "icon_prompt": "Centered original classical Greek philosophical circle emblem: interlocking geometric triangles and bronze circle, medium gray, no text",
+      "relations": {
+        "heracliteans": "Shares some study methods while retaining distinct views.",
+        "cynics": "Maintains respectful disagreement about shared questions."
+      }
+    },
+    "atomists": {
+      "id": "atomists",
+      "name": "Atomists",
+      "description": "Historically inspired investigation of natural explanations and material composition. Fictional members favor evidence-based discussion.",
+      "theme": "small repeated abstract circles and pottery motif",
+      "color": "#b1a089",
+      "bonus_stat": "status_accuracy",
+      "bonus_two": 0.018,
+      "bonus_three": 0.025,
+      "bonus_four": 0.034,
+      "bonus_five": 0.042,
+      "set_id": "school_atomists",
+      "set_name": "Atomists Study Set",
+      "name_pool": "hellenic",
+      "icon_prompt": "Centered original classical Greek philosophical circle emblem: small repeated abstract circles and pottery motif, medium gray, no text",
+      "relations": {
+        "cyrenaics": "Shares some study methods while retaining distinct views.",
+        "skeptics": "Maintains respectful disagreement about shared questions."
+      }
+    },
+    "eleatics": {
+      "id": "eleatics",
+      "name": "Eleatics",
+      "description": "Historically inspired questions about being and consistency. The fictional academy favors enduring argumentative positions.",
+      "theme": "single unbroken bronze ring",
+      "color": "#cabb9c",
+      "bonus_stat": "defense",
+      "bonus_two": 0.018,
+      "bonus_three": 0.025,
+      "bonus_four": 0.034,
+      "bonus_five": 0.042,
+      "set_id": "school_eleatics",
+      "set_name": "Eleatics Study Set",
+      "name_pool": "hellenic",
+      "icon_prompt": "Centered original classical Greek philosophical circle emblem: single unbroken bronze ring, medium gray, no text",
+      "relations": {
+        "sophists": "Shares some study methods while retaining distinct views.",
+        "epicureans": "Maintains respectful disagreement about shared questions."
+      }
+    },
+    "heracliteans": {
+      "id": "heracliteans",
+      "name": "Heracliteans",
+      "description": "Historically inspired inquiry into change and opposites. Fictional scholars adapt to changing discussion perspectives.",
+      "theme": "two river curves forming a balanced oval",
+      "color": "#be8f72",
+      "bonus_stat": "initiative",
+      "bonus_two": 0.018,
+      "bonus_three": 0.025,
+      "bonus_four": 0.034,
+      "bonus_five": 0.042,
+      "set_id": "school_heracliteans",
+      "set_name": "Heracliteans Study Set",
+      "name_pool": "hellenic",
+      "icon_prompt": "Centered original classical Greek philosophical circle emblem: two river curves forming a balanced oval, medium gray, no text",
+      "relations": {
+        "stoics": "Shares some study methods while retaining distinct views.",
+        "platonists": "Maintains respectful disagreement about shared questions."
+      }
+    },
+    "cyrenaics": {
+      "id": "cyrenaics",
+      "name": "Cyrenaics",
+      "description": "Historically inspired focus on individual present experience. Fictional members value attentive flexible responses.",
+      "theme": "sunlit simple shell and open hand-shaped abstraction",
+      "color": "#bd9da8",
+      "bonus_stat": "evasion",
+      "bonus_two": 0.018,
+      "bonus_three": 0.025,
+      "bonus_four": 0.034,
+      "bonus_five": 0.042,
+      "set_id": "school_cyrenaics",
+      "set_name": "Cyrenaics Study Set",
+      "name_pool": "hellenic",
+      "icon_prompt": "Centered original classical Greek philosophical circle emblem: sunlit simple shell and open hand-shaped abstraction, medium gray, no text",
+      "relations": {
+        "cynics": "Shares some study methods while retaining distinct views.",
+        "peripatetics": "Maintains respectful disagreement about shared questions."
+      }
+    },
+    "sophists": {
+      "id": "sophists",
+      "name": "Sophists",
+      "description": "Historically inspired diverse teaching traditions of public speech and rhetoric. Fictional members pursue audience communication; popularity is distinct from truth.",
+      "theme": "open scroll and stylized forum arch",
+      "color": "#b89966",
+      "bonus_stat": "crit",
+      "bonus_two": 0.018,
+      "bonus_three": 0.025,
+      "bonus_four": 0.034,
+      "bonus_five": 0.042,
+      "set_id": "school_sophists",
+      "set_name": "Sophists Study Set",
+      "name_pool": "hellenic",
+      "icon_prompt": "Centered original classical Greek philosophical circle emblem: open scroll and stylized forum arch, medium gray, no text",
+      "relations": {
+        "skeptics": "Shares some study methods while retaining distinct views.",
+        "pythagoreans": "Maintains respectful disagreement about shared questions."
+      }
+    }
+  },
+  "sets": {
+    "school_stoics": {
+      "name": "Stoics Study Set",
+      "theme": "olive branch within a calm concentric ring",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "stoics"
+    },
+    "school_cynics": {
+      "name": "Cynics Study Set",
+      "theme": "simple clay cup and open circle",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "cynics"
+    },
+    "school_skeptics": {
+      "name": "Skeptics Study Set",
+      "theme": "balanced question-shaped abstract spiral",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "skeptics"
+    },
+    "school_epicureans": {
+      "name": "Epicureans Study Set",
+      "theme": "paired olive sprigs in a garden arch",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "epicureans"
+    },
+    "school_platonists": {
+      "name": "Platonists Study Set",
+      "theme": "marble geometric arch and abstract ideal shape",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "platonists"
+    },
+    "school_peripatetics": {
+      "name": "Peripatetics Study Set",
+      "theme": "column and small scroll under a walking path motif",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "peripatetics"
+    },
+    "school_pythagoreans": {
+      "name": "Pythagoreans Study Set",
+      "theme": "interlocking geometric triangles and bronze circle",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "pythagoreans"
+    },
+    "school_atomists": {
+      "name": "Atomists Study Set",
+      "theme": "small repeated abstract circles and pottery motif",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "atomists"
+    },
+    "school_eleatics": {
+      "name": "Eleatics Study Set",
+      "theme": "single unbroken bronze ring",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "eleatics"
+    },
+    "school_heracliteans": {
+      "name": "Heracliteans Study Set",
+      "theme": "two river curves forming a balanced oval",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "heracliteans"
+    },
+    "school_cyrenaics": {
+      "name": "Cyrenaics Study Set",
+      "theme": "sunlit simple shell and open hand-shaped abstraction",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "cyrenaics"
+    },
+    "school_sophists": {
+      "name": "Sophists Study Set",
+      "theme": "open scroll and stylized forum arch",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "sophists"
+    }
+  },
+  "tiers": [
+    [
+      0,
+      "Visitor"
+    ],
+    [
+      15,
+      "Attendee"
+    ],
+    [
+      50,
+      "Fellow Student"
+    ],
+    [
+      120,
+      "Recognized Scholar"
+    ],
+    [
+      250,
+      "Respected Colleague"
+    ],
+    [
+      450,
+      "Distinguished Thinker"
+    ]
+  ],
+  "gear_tiers": [
+    [
+      1,
+      7,
+      1,
+      5
+    ],
+    [
+      2,
+      16,
+      2,
+      20
+    ],
+    [
+      3,
+      28,
+      3,
+      40
+    ],
+    [
+      4,
+      45,
+      4,
+      70
+    ],
+    [
+      5,
+      65,
+      5,
+      100
+    ]
+  ],
+  "contracts": {
+    "daily": {
+      "target": 2,
+      "reputation": 10,
+      "credits": 5
+    },
+    "weekly": {
+      "target": 8,
+      "reputation": 30,
+      "credits": 15
+    }
+  },
+  "assignment": "explicit",
+  "shop_supplies": {
+    "id": "supplies",
+    "name": "Study Material Bundle",
+    "tier": 1,
+    "cost": 4,
+    "kind": "materials",
+    "materials": {
+      "papyrus_sheets": 5,
+      "wax_tablets": 4,
+      "writing_ink": 2,
+      "olive_branches": 1
+    }
+  },
+  "label": "Philosophical School",
+  "label_plural": "Philosophical Schools",
+  "group_label": "Philosophical School",
+  "weights": {
+    "stoics": 1,
+    "cynics": 1,
+    "skeptics": 1,
+    "epicureans": 1,
+    "platonists": 1,
+    "peripatetics": 1,
+    "pythagoreans": 1,
+    "atomists": 1,
+    "eleatics": 1,
+    "heracliteans": 1,
+    "cyrenaics": 1,
+    "sophists": 1
+  }
+}

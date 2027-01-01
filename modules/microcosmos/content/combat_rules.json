@@ -1,0 +1,193 @@
+{
+  "basic_type": "impact",
+  "basic_name": "Basic Impulse",
+  "disarm_types": [],
+  "revive_cap": 1,
+  "enforce_ability_classes": true,
+  "effect_aware_ai": true,
+  "attrition": {
+    "start": 10,
+    "damage_per_round": 0.047,
+    "damage_cap": 0.85,
+    "recovery_per_round": 0.075,
+    "recovery_cap": 0.8
+  },
+  "status_combos": [
+    {
+      "id": "mc_combo_0",
+      "name": "Signal Harmony",
+      "required_statuses": [
+        "signal_mark"
+      ],
+      "damage_types": [
+        "signal"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.12,
+      "effects": [
+        {
+          "op": "status",
+          "status": "disoriented",
+          "duration": 1,
+          "chance": 0.64
+        }
+      ],
+      "consume_statuses": [
+        "signal_mark"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "mc_combo_1",
+      "name": "Pressure Echo",
+      "required_statuses": [
+        "pressured"
+      ],
+      "damage_types": [
+        "impact"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.11,
+      "effects": [
+        {
+          "op": "status",
+          "status": "slowed",
+          "duration": 1,
+          "chance": 0.64
+        }
+      ],
+      "consume_statuses": [
+        "pressured"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "mc_combo_2",
+      "name": "Facet Resonance",
+      "required_statuses": [
+        "fragmented"
+      ],
+      "damage_types": [
+        "structural"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.13,
+      "effects": [
+        {
+          "op": "status",
+          "status": "exposed",
+          "duration": 1,
+          "chance": 0.64
+        }
+      ],
+      "consume_statuses": [
+        "fragmented"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "mc_combo_3",
+      "name": "Reserve Pulse",
+      "required_statuses": [
+        "drained"
+      ],
+      "damage_types": [
+        "radiant"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.1,
+      "effects": [
+        {
+          "op": "status",
+          "status": "marked",
+          "duration": 1,
+          "chance": 0.64
+        }
+      ],
+      "consume_statuses": [
+        "drained"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "mc_combo_4",
+      "name": "Disruption Echo",
+      "required_statuses": [
+        "disrupted"
+      ],
+      "damage_types": [
+        "disruption"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.12,
+      "effects": [
+        {
+          "op": "status",
+          "status": "slowed",
+          "duration": 1,
+          "chance": 0.64
+        }
+      ],
+      "consume_statuses": [
+        "disrupted"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "mc_combo_5",
+      "name": "Prism Pressure",
+      "required_statuses": [
+        "osmotic_pressure"
+      ],
+      "damage_types": [
+        "pressure"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.11,
+      "effects": [
+        {
+          "op": "status",
+          "status": "pressured",
+          "duration": 1,
+          "chance": 0.64
+        }
+      ],
+      "consume_statuses": [
+        "osmotic_pressure"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "mc_combo_6",
+      "name": "Marked Harmony",
+      "required_statuses": [
+        "marked"
+      ],
+      "damage_types": [
+        "signal"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.1,
+      "effects": [
+        {
+          "op": "status",
+          "status": "signal_echo",
+          "duration": 1,
+          "chance": 0.64
+        }
+      ],
+      "consume_statuses": [
+        "marked"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    }
+  ],
+  "max_combo_chain": 2
+}

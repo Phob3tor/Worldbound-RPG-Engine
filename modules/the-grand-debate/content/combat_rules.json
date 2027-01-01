@@ -1,0 +1,1098 @@
+{
+  "basic_type": "logic",
+  "basic_name": "Considered Statement",
+  "disarm_types": [],
+  "revive_cap": 1,
+  "enforce_ability_classes": true,
+  "effect_aware_ai": true,
+  "attrition": {
+    "start": 10,
+    "damage_per_round": 0.047,
+    "damage_cap": 0.85,
+    "recovery_per_round": 0.075,
+    "recovery_cap": 0.8
+  },
+  "status_combos": [
+    {
+      "id": "debate_combo_0",
+      "name": "Shared Premise",
+      "required_statuses": [
+        "marked"
+      ],
+      "damage_types": [
+        "deduction"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.06,
+      "effects": [
+        {
+          "op": "status",
+          "status": "questioned",
+          "duration": 1,
+          "chance": 0.6
+        }
+      ],
+      "consume_statuses": [
+        "marked"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "debate_combo_1",
+      "name": "Review Concord",
+      "required_statuses": [
+        "questioned"
+      ],
+      "damage_types": [
+        "logic"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.06,
+      "effects": [
+        {
+          "op": "status",
+          "status": "uncertain",
+          "duration": 1,
+          "chance": 0.6
+        }
+      ],
+      "consume_statuses": [
+        "questioned"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "debate_combo_2",
+      "name": "Consistency Inquiry",
+      "required_statuses": [
+        "contradiction"
+      ],
+      "damage_types": [
+        "logic"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.06,
+      "effects": [
+        {
+          "op": "status",
+          "status": "slowed",
+          "duration": 1,
+          "chance": 0.6
+        }
+      ],
+      "consume_statuses": [
+        "contradiction"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "debate_combo_3",
+      "name": "Observation Review",
+      "required_statuses": [
+        "uncertain"
+      ],
+      "damage_types": [
+        "observation"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.06,
+      "effects": [
+        {
+          "op": "status",
+          "status": "questioned",
+          "duration": 1,
+          "chance": 0.6
+        }
+      ],
+      "consume_statuses": [
+        "uncertain"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "debate_combo_4",
+      "name": "Ethical Clarity",
+      "required_statuses": [
+        "exposed"
+      ],
+      "damage_types": [
+        "ethics"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.06,
+      "effects": [
+        {
+          "op": "status",
+          "status": "questioned",
+          "duration": 1,
+          "chance": 0.6
+        }
+      ],
+      "consume_statuses": [
+        "exposed"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    }
+  ],
+  "max_combo_chain": 2,
+  "encounter": {
+    "stability_name": "Discussion Stability",
+    "initial_stability": 78,
+    "round_delta": 0,
+    "individual_initial": 70,
+    "individual_round_delta": 0,
+    "max_active": 2,
+    "max_layers": 6,
+    "rules": [
+      {
+        "id": "focus_forum",
+        "name": "Focused Forum",
+        "description": "Temporary, bounded fictional discussion condition.",
+        "duration": 2,
+        "priority": 45,
+        "conflicts": [],
+        "trigger": {
+          "round": 2
+        },
+        "mods": {
+          "accuracy": 0.04
+        }
+      },
+      {
+        "id": "public_discourse",
+        "name": "Public Discourse",
+        "description": "Temporary, bounded fictional discussion condition.",
+        "duration": 2,
+        "priority": 50,
+        "conflicts": [],
+        "trigger": {
+          "round": 3
+        },
+        "mods": {
+          "initiative": 0.05
+        }
+      },
+      {
+        "id": "quiet_reflection",
+        "name": "Quiet Reflection",
+        "description": "Temporary, bounded fictional discussion condition.",
+        "duration": 2,
+        "priority": 45,
+        "conflicts": [],
+        "trigger": {
+          "round": 4
+        },
+        "mods": {
+          "healing": 0.05
+        },
+        "resource_regen": {
+          "insight": 1
+        }
+      },
+      {
+        "id": "structured_exchange",
+        "name": "Structured Exchange",
+        "description": "Temporary, bounded fictional discussion condition.",
+        "duration": 2,
+        "priority": 55,
+        "conflicts": [],
+        "trigger": {
+          "round": 3
+        },
+        "mods": {
+          "status_resistance": 0.05
+        }
+      },
+      {
+        "id": "open_question",
+        "name": "Open Question",
+        "description": "Temporary, bounded fictional discussion condition.",
+        "duration": 2,
+        "priority": 35,
+        "conflicts": [],
+        "trigger": {
+          "round": 2
+        },
+        "mods": {
+          "status_accuracy": 0.05
+        },
+        "resource_regen": {
+          "evidence": 1
+        }
+      },
+      {
+        "id": "mutual_review",
+        "name": "Mutual Review",
+        "description": "Temporary, bounded fictional discussion condition.",
+        "duration": 2,
+        "priority": 65,
+        "conflicts": [],
+        "trigger": {
+          "phase": 2
+        },
+        "mods": {
+          "status_resistance": 0.05
+        },
+        "clear_statuses": [
+          "questioned",
+          "uncertain"
+        ]
+      },
+      {
+        "id": "proof_session",
+        "name": "Proof Session",
+        "description": "Temporary, bounded fictional discussion condition.",
+        "duration": 2,
+        "priority": 45,
+        "conflicts": [],
+        "trigger": {
+          "round": 5
+        },
+        "mods": {
+          "status_accuracy": 0.05
+        }
+      },
+      {
+        "id": "perspective_shift",
+        "name": "Perspective Shift",
+        "description": "Temporary, bounded fictional discussion condition.",
+        "duration": 2,
+        "priority": 35,
+        "conflicts": [],
+        "trigger": {
+          "round": 6
+        },
+        "mods": {},
+        "resource_regen": {
+          "coherence": 1
+        }
+      }
+    ]
+  },
+  "operations": {
+    "intel_resource": "evidence",
+    "influence_resource": "insight",
+    "team_intel_max": 20,
+    "team_intel_start": 0,
+    "team_influence_max": 20,
+    "team_influence_start": 0,
+    "exposure_start": 0,
+    "exposure_thresholds": [
+      {
+        "id": "unknown",
+        "name": "Quiet Exchange",
+        "at": 0,
+        "description": "Neutral optional public-attention signal, never proof of a position.",
+        "mods": {},
+        "opponent_intel": 0
+      },
+      {
+        "id": "observed",
+        "name": "Attended",
+        "at": 20,
+        "description": "Neutral optional public-attention signal, never proof of a position.",
+        "mods": {},
+        "opponent_intel": 0
+      },
+      {
+        "id": "suspected",
+        "name": "Noted",
+        "at": 40,
+        "description": "Neutral optional public-attention signal, never proof of a position.",
+        "mods": {},
+        "opponent_intel": 0
+      },
+      {
+        "id": "identified",
+        "name": "Discussed",
+        "at": 60,
+        "description": "Neutral optional public-attention signal, never proof of a position.",
+        "mods": {},
+        "opponent_intel": 0
+      },
+      {
+        "id": "compromised",
+        "name": "Public Record",
+        "at": 80,
+        "description": "Neutral optional public-attention signal, never proof of a position.",
+        "mods": {},
+        "opponent_intel": 0
+      }
+    ],
+    "negotiation": {
+      "enabled": true,
+      "round_limit": 10,
+      "goal": 14
+    }
+  },
+  "debate": {
+    "evidence_resource": "evidence",
+    "insight_resource": "insight",
+    "coherence_resource": "coherence",
+    "audience_max": 20,
+    "shared_max": 20,
+    "argument_types": [
+      {
+        "id": "deductive",
+        "name": "Deductive Argument",
+        "description": "A conclusion follows from premises according to a predefined valid form.",
+        "stages": [
+          {
+            "id": "thesis",
+            "name": "Thesis"
+          },
+          {
+            "id": "premise",
+            "name": "Premise"
+          },
+          {
+            "id": "reason",
+            "name": "Reason",
+            "insight_cost": 2
+          },
+          {
+            "id": "evidence",
+            "name": "Evidence",
+            "evidence_cost": 2
+          },
+          {
+            "id": "conclusion",
+            "name": "Conclusion"
+          }
+        ],
+        "coherence_required": 4,
+        "effect": {
+          "impact": 12,
+          "coherence": 2,
+          "insight": 1
+        }
+      },
+      {
+        "id": "inductive",
+        "name": "Inductive Argument",
+        "description": "A conclusion is supported provisionally by suitable observations, not guaranteed.",
+        "stages": [
+          {
+            "id": "thesis",
+            "name": "Thesis"
+          },
+          {
+            "id": "premise",
+            "name": "Premise"
+          },
+          {
+            "id": "reason",
+            "name": "Reason",
+            "insight_cost": 1
+          },
+          {
+            "id": "evidence",
+            "name": "Evidence",
+            "evidence_cost": 2
+          },
+          {
+            "id": "conclusion",
+            "name": "Conclusion"
+          }
+        ],
+        "coherence_required": 2,
+        "effect": {
+          "impact": 10,
+          "coherence": 1,
+          "insight": 2
+        }
+      },
+      {
+        "id": "analogy",
+        "name": "Analogy",
+        "description": "A comparison connects relevant similarities while differences remain reviewable.",
+        "stages": [
+          {
+            "id": "thesis",
+            "name": "Thesis"
+          },
+          {
+            "id": "premise",
+            "name": "Premise"
+          },
+          {
+            "id": "reason",
+            "name": "Reason",
+            "insight_cost": 2
+          },
+          {
+            "id": "evidence",
+            "name": "Evidence",
+            "evidence_cost": 1
+          },
+          {
+            "id": "conclusion",
+            "name": "Conclusion"
+          }
+        ],
+        "coherence_required": 2,
+        "effect": {
+          "impact": 8,
+          "coherence": 1,
+          "insight": 2
+        }
+      },
+      {
+        "id": "thought_experiment",
+        "name": "Thought Experiment",
+        "description": "An authored hypothetical situation helps explore consequences without claiming real-world proof.",
+        "stages": [
+          {
+            "id": "thesis",
+            "name": "Thesis"
+          },
+          {
+            "id": "premise",
+            "name": "Premise"
+          },
+          {
+            "id": "reason",
+            "name": "Reason",
+            "insight_cost": 2
+          },
+          {
+            "id": "evidence",
+            "name": "Evidence",
+            "evidence_cost": 1
+          },
+          {
+            "id": "conclusion",
+            "name": "Conclusion"
+          }
+        ],
+        "coherence_required": 2,
+        "effect": {
+          "impact": 9,
+          "coherence": 2,
+          "insight": 1
+        }
+      },
+      {
+        "id": "counterexample",
+        "name": "Counterexample",
+        "description": "A relevant authored instance tests whether a general statement can hold universally.",
+        "stages": [
+          {
+            "id": "thesis",
+            "name": "Thesis"
+          },
+          {
+            "id": "premise",
+            "name": "Premise"
+          },
+          {
+            "id": "reason",
+            "name": "Reason",
+            "insight_cost": 1
+          },
+          {
+            "id": "evidence",
+            "name": "Evidence",
+            "evidence_cost": 2
+          },
+          {
+            "id": "conclusion",
+            "name": "Conclusion"
+          }
+        ],
+        "coherence_required": 2,
+        "effect": {
+          "impact": 10,
+          "coherence": 1,
+          "insight": 2
+        }
+      },
+      {
+        "id": "definition",
+        "name": "Definition",
+        "description": "Clarifies terms and their scope before drawing a conclusion.",
+        "stages": [
+          {
+            "id": "thesis",
+            "name": "Thesis"
+          },
+          {
+            "id": "premise",
+            "name": "Premise"
+          },
+          {
+            "id": "reason",
+            "name": "Reason",
+            "insight_cost": 1
+          },
+          {
+            "id": "evidence",
+            "name": "Evidence",
+            "evidence_cost": 1
+          },
+          {
+            "id": "conclusion",
+            "name": "Conclusion"
+          }
+        ],
+        "coherence_required": 2,
+        "effect": {
+          "impact": 6,
+          "coherence": 3,
+          "insight": 1
+        }
+      },
+      {
+        "id": "observation",
+        "name": "Observation",
+        "description": "Connects predefined observed information with a qualified statement.",
+        "stages": [
+          {
+            "id": "thesis",
+            "name": "Thesis"
+          },
+          {
+            "id": "premise",
+            "name": "Premise"
+          },
+          {
+            "id": "reason",
+            "name": "Reason",
+            "insight_cost": 1
+          },
+          {
+            "id": "evidence",
+            "name": "Evidence",
+            "evidence_cost": 2
+          },
+          {
+            "id": "conclusion",
+            "name": "Conclusion"
+          }
+        ],
+        "coherence_required": 2,
+        "effect": {
+          "impact": 8,
+          "coherence": 1,
+          "insight": 3
+        }
+      },
+      {
+        "id": "consistency",
+        "name": "Consistency Check",
+        "description": "Tests whether a predefined set of claims can stand together.",
+        "stages": [
+          {
+            "id": "thesis",
+            "name": "Thesis"
+          },
+          {
+            "id": "premise",
+            "name": "Premise"
+          },
+          {
+            "id": "reason",
+            "name": "Reason",
+            "insight_cost": 2
+          },
+          {
+            "id": "evidence",
+            "name": "Evidence",
+            "evidence_cost": 2
+          },
+          {
+            "id": "conclusion",
+            "name": "Conclusion"
+          }
+        ],
+        "coherence_required": 4,
+        "effect": {
+          "impact": 8,
+          "coherence": 3,
+          "insight": 1
+        }
+      },
+      {
+        "id": "hypothetical",
+        "name": "Hypothetical Argument",
+        "description": "Explores an authored conditional inference without asserting its premise is true.",
+        "stages": [
+          {
+            "id": "thesis",
+            "name": "Thesis"
+          },
+          {
+            "id": "premise",
+            "name": "Premise"
+          },
+          {
+            "id": "reason",
+            "name": "Reason",
+            "insight_cost": 2
+          },
+          {
+            "id": "evidence",
+            "name": "Evidence",
+            "evidence_cost": 1
+          },
+          {
+            "id": "conclusion",
+            "name": "Conclusion"
+          }
+        ],
+        "coherence_required": 2,
+        "effect": {
+          "impact": 9,
+          "coherence": 2,
+          "insight": 2
+        }
+      },
+      {
+        "id": "deliberation",
+        "name": "Deliberation",
+        "description": "Compares competing reasons and may accept an open or qualified conclusion.",
+        "stages": [
+          {
+            "id": "thesis",
+            "name": "Thesis"
+          },
+          {
+            "id": "premise",
+            "name": "Premise"
+          },
+          {
+            "id": "reason",
+            "name": "Reason",
+            "insight_cost": 1
+          },
+          {
+            "id": "evidence",
+            "name": "Evidence",
+            "evidence_cost": 1
+          },
+          {
+            "id": "conclusion",
+            "name": "Conclusion"
+          }
+        ],
+        "coherence_required": 2,
+        "effect": {
+          "impact": 6,
+          "coherence": 2,
+          "insight": 3
+        }
+      }
+    ],
+    "fallacies": [
+      {
+        "id": "circular_reasoning",
+        "name": "Circular Reasoning",
+        "description": "The conclusion is presupposed by its own purported support.",
+        "condition": "circular",
+        "status_id": "circular_reasoning"
+      },
+      {
+        "id": "false_dilemma",
+        "name": "False Dilemma",
+        "description": "An argument treats a limited set of options as exhaustive when relevant alternatives remain.",
+        "condition": "false_choice",
+        "status_id": "false_dilemma"
+      },
+      {
+        "id": "hasty_generalization",
+        "name": "Hasty Generalization",
+        "description": "A general conclusion is based on insufficiently representative cases.",
+        "condition": "generalization",
+        "status_id": "hasty_generalization"
+      },
+      {
+        "id": "straw_man",
+        "name": "Straw Man",
+        "description": "A position is misrepresented so that a weaker version is addressed instead.",
+        "condition": "misrepresentation",
+        "status_id": "straw_man"
+      },
+      {
+        "id": "ad_hominem",
+        "name": "Ad Hominem",
+        "description": "A personal characteristic is used as an irrelevant basis for rejecting a claim.",
+        "condition": "personal",
+        "status_id": "ad_hominem"
+      },
+      {
+        "id": "equivocation",
+        "name": "Equivocation",
+        "description": "A term changes meaning within an inference without acknowledging the change.",
+        "condition": "equivocation",
+        "status_id": "equivocation"
+      },
+      {
+        "id": "unsupported_assumption",
+        "name": "Unsupported Assumption",
+        "description": "A relevant premise is assumed without sufficient support.",
+        "condition": "unsupported",
+        "status_id": "unsupported_assumption"
+      },
+      {
+        "id": "irrelevant_conclusion",
+        "name": "Irrelevant Conclusion",
+        "description": "The suggested conclusion does not address the question established by the premises.",
+        "condition": "irrelevant",
+        "status_id": "irrelevant_conclusion"
+      },
+      {
+        "id": "contradictory_premises",
+        "name": "Contradictory Premises",
+        "description": "Premises jointly assert incompatible propositions under the same interpretation.",
+        "condition": "contradiction",
+        "status_id": "contradictory_premises"
+      },
+      {
+        "id": "appeal_to_popularity",
+        "name": "Appeal to Popularity",
+        "description": "Popularity of a proposition is treated as sufficient evidence for its truth.",
+        "condition": "popularity",
+        "status_id": "appeal_to_popularity"
+      },
+      {
+        "id": "confirmation_bias",
+        "name": "Confirmation Bias",
+        "description": "A tendency to prioritize confirming evidence and neglect relevant disconfirming evidence; a bias rather than necessarily a deductive fallacy.",
+        "condition": "confirmation",
+        "status_id": "confirmation_bias"
+      }
+    ],
+    "topics": [
+      {
+        "id": "good_life",
+        "name": "What is a good life?",
+        "description": "An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer.",
+        "argument_types": [
+          "deductive",
+          "analogy",
+          "counterexample",
+          "observation",
+          "hypothetical"
+        ]
+      },
+      {
+        "id": "freedom",
+        "name": "What does freedom mean?",
+        "description": "An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer.",
+        "argument_types": [
+          "inductive",
+          "thought_experiment",
+          "definition",
+          "consistency",
+          "deliberation",
+          "deductive"
+        ]
+      },
+      {
+        "id": "justice",
+        "name": "What is justice?",
+        "description": "An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer.",
+        "argument_types": [
+          "analogy",
+          "counterexample",
+          "observation",
+          "hypothetical",
+          "deductive"
+        ]
+      },
+      {
+        "id": "certainty",
+        "name": "Is certain knowledge possible?",
+        "description": "An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer.",
+        "argument_types": [
+          "thought_experiment",
+          "definition",
+          "consistency",
+          "deliberation",
+          "inductive",
+          "deductive"
+        ]
+      },
+      {
+        "id": "free_will",
+        "name": "Do humans have free will?",
+        "description": "An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer.",
+        "argument_types": [
+          "counterexample",
+          "observation",
+          "hypothetical",
+          "deductive",
+          "analogy"
+        ]
+      },
+      {
+        "id": "friendship",
+        "name": "What makes friendship valuable?",
+        "description": "An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer.",
+        "argument_types": [
+          "definition",
+          "consistency",
+          "deliberation",
+          "inductive",
+          "thought_experiment",
+          "deductive"
+        ]
+      },
+      {
+        "id": "opinion_knowledge",
+        "name": "How do opinion and knowledge differ?",
+        "description": "An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer.",
+        "argument_types": [
+          "observation",
+          "hypothetical",
+          "deductive",
+          "analogy",
+          "counterexample"
+        ]
+      },
+      {
+        "id": "happiness",
+        "name": "What is happiness?",
+        "description": "An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer.",
+        "argument_types": [
+          "consistency",
+          "deliberation",
+          "inductive",
+          "thought_experiment",
+          "definition",
+          "deductive"
+        ]
+      },
+      {
+        "id": "truth",
+        "name": "What is truth?",
+        "description": "An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer.",
+        "argument_types": [
+          "hypothetical",
+          "deductive",
+          "analogy",
+          "counterexample",
+          "observation"
+        ]
+      },
+      {
+        "id": "society",
+        "name": "How should societies be organized?",
+        "description": "An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer.",
+        "argument_types": [
+          "deliberation",
+          "inductive",
+          "thought_experiment",
+          "definition",
+          "consistency",
+          "deductive"
+        ]
+      },
+      {
+        "id": "nature",
+        "name": "What can we know about nature?",
+        "description": "An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer.",
+        "argument_types": [
+          "deductive",
+          "analogy",
+          "counterexample",
+          "observation",
+          "hypothetical"
+        ]
+      },
+      {
+        "id": "emotion",
+        "name": "What role do emotions play?",
+        "description": "An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer.",
+        "argument_types": [
+          "inductive",
+          "thought_experiment",
+          "definition",
+          "consistency",
+          "deliberation",
+          "deductive"
+        ]
+      },
+      {
+        "id": "identity",
+        "name": "What does personal identity mean?",
+        "description": "An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer.",
+        "argument_types": [
+          "analogy",
+          "counterexample",
+          "observation",
+          "hypothetical",
+          "deductive"
+        ]
+      },
+      {
+        "id": "change",
+        "name": "Is change inevitable?",
+        "description": "An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer.",
+        "argument_types": [
+          "thought_experiment",
+          "definition",
+          "consistency",
+          "deliberation",
+          "inductive",
+          "deductive"
+        ]
+      },
+      {
+        "id": "language",
+        "name": "What is the significance of language?",
+        "description": "An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer.",
+        "argument_types": [
+          "counterexample",
+          "observation",
+          "hypothetical",
+          "deductive",
+          "analogy"
+        ]
+      },
+      {
+        "id": "morality",
+        "name": "What makes an action moral?",
+        "description": "An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer.",
+        "argument_types": [
+          "definition",
+          "consistency",
+          "deliberation",
+          "inductive",
+          "thought_experiment",
+          "deductive"
+        ]
+      },
+      {
+        "id": "beauty",
+        "name": "What is beauty?",
+        "description": "An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer.",
+        "argument_types": [
+          "observation",
+          "hypothetical",
+          "deductive",
+          "analogy",
+          "counterexample"
+        ]
+      },
+      {
+        "id": "knowledge_origin",
+        "name": "How does knowledge emerge?",
+        "description": "An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer.",
+        "argument_types": [
+          "consistency",
+          "deliberation",
+          "inductive",
+          "thought_experiment",
+          "definition",
+          "deductive"
+        ]
+      },
+      {
+        "id": "knowledge_limits",
+        "name": "What are the limits of knowledge?",
+        "description": "An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer.",
+        "argument_types": [
+          "hypothetical",
+          "deductive",
+          "analogy",
+          "counterexample",
+          "observation"
+        ]
+      },
+      {
+        "id": "wisdom",
+        "name": "What is wisdom?",
+        "description": "An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer.",
+        "argument_types": [
+          "deliberation",
+          "inductive",
+          "thought_experiment",
+          "definition",
+          "consistency",
+          "deductive"
+        ]
+      }
+    ],
+    "basic_argument": "deductive",
+    "scene_defaults": {
+      "athenian_agora": {
+        "topic": "society"
+      },
+      "olive_grove": {
+        "topic": "friendship"
+      },
+      "marble_academy": {
+        "topic": "wisdom"
+      },
+      "garden_of_tranquility": {
+        "topic": "good_life"
+      },
+      "stoa": {
+        "topic": "freedom"
+      },
+      "harbor_forum": {
+        "topic": "change"
+      },
+      "hall_of_geometry": {
+        "topic": "certainty"
+      },
+      "hill_of_observation": {
+        "topic": "nature"
+      },
+      "silent_library": {
+        "topic": "knowledge_origin"
+      },
+      "amphitheatre": {
+        "topic": "language"
+      },
+      "school_of_questions": {
+        "topic": "opinion_knowledge"
+      },
+      "courtyard_of_ideas": {
+        "topic": "identity"
+      },
+      "temple_steps": {
+        "topic": "justice"
+      },
+      "symposium_hall": {
+        "topic": "wisdom"
+      },
+      "coastal_observatory": {
+        "topic": "nature"
+      },
+      "great_philosophical_forum": {
+        "topic": "wisdom"
+      },
+      "paradox_of_certainty": {
+        "topic": "certainty"
+      },
+      "unanswerable_question": {
+        "topic": "knowledge_limits"
+      },
+      "assembly_of_contradictions": {
+        "topic": "truth"
+      },
+      "infinite_regress": {
+        "topic": "knowledge_origin"
+      },
+      "labyrinth_of_premises": {
+        "topic": "opinion_knowledge"
+      },
+      "symposium_twelve_schools": {
+        "topic": "friendship"
+      },
+      "great_examination": {
+        "topic": "certainty"
+      },
+      "limits_of_knowledge": {
+        "topic": "knowledge_limits"
+      }
+    }
+  }
+}

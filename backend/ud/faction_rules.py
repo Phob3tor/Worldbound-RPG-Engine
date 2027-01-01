@@ -42,13 +42,33 @@ def faction_fields(state):
         out.update(group_fields(state))
     return out
 
+def reputation_factions(config=None):
+    """The existing economy can follow an optional independent grouping axis.
+
+    Primary faction IDs remain the ancestry/compatibility contract; no save
+    conversion is necessary for modules that do not opt in.
+    """
+    config=read("factions") if config is None else config
+    return config.get("reputation_factions",config["factions"])
+
+def reputation_for(state):
+    config=read("factions")
+    axis=config.get("reputation_dimension")
+    if not axis:return faction_for(state,config)
+    from .groupings import groups_for
+    return groups_for(state).get(axis)
+
+def reputation_icon(id):
+    axis=read("factions").get("reputation_dimension")
+    return "group:"+axis+":"+id if axis else "faction:"+id
+
 def tier_for(rep):
     index=max(i for i,(threshold,_) in enumerate(TIERS) if rep>=threshold)
     return {"index":index,"name":TIERS[index][1],"threshold":TIERS[index][0],
             "next_threshold":TIERS[index+1][0] if index+1<len(TIERS) else None}
 
 def shop_offers(faction_id):
-    f=FACTIONS[faction_id]
+    f=reputation_factions()[faction_id]
     result=[dict(read("factions")["shop_supplies"])]
     from .gear_rules import SLOTS
     for tier,cost,rank,level in GEAR_TIERS:

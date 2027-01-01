@@ -63,12 +63,18 @@ def offers(day,progression):
             raw[key]=_token_offer(token,bundle["amount"])
     return [{"id":day+":"+slot,"slot":slot,"stock":STOCK[slot],**data} for slot,data in raw.items()]
 
+def discounted_offer(a,o):
+    from .frontier_systems import market_discount
+    discount=market_discount(a)
+    return {**o,"cost":{k:v-max(0,int(v*discount)) for k,v in o["cost"].items()}} if discount else o
+
 def catalog(db,a,day=None):
     day=day or day_key()
     _,state=stock_state(db,a.id,day)
     wallet={"promotion":a.points,"training":a.training,"tokens":token_balances(a),"materials":materials_balance(db,a.id)}
     data=[]
     for o in offers(day,is_progression(a)):
+        o=discounted_offer(a,o)
         remaining=STOCK[o["slot"]]-state["purchases"].get(o["slot"],0)
         affordable=all(wallet.get(k,0)>=v for k,v in o["cost"].items())
         if o["kind"]=="token":
@@ -95,7 +101,7 @@ def buy(b:Purchase,db=Depends(get_db),a:Account=Depends(account)):
         rows,state=stock_state(db,a.id,day)
         slot=offer["slot"]
         if state["purchases"].get(slot,0)>=STOCK[slot]:raise HTTPException(409,"This market offer is sold out.")
-        cost=offer["cost"]
+        cost=discounted_offer(a,offer)["cost"]
         if a.points<cost["promotion"] or a.training<cost["training"]:
             raise HTTPException(409,"Not enough earned promotion or training points.")
         reward={}
@@ -113,6 +119,8 @@ def buy(b:Purchase,db=Depends(get_db),a:Account=Depends(account)):
             item.update({"id":item_id,"source":{"mode":"market","market_day":day,"market_slot":slot,
                                                 "rank":item["rank"],"level":item["level"]}})
             db.add(Entry(id=item_id,owner=a.id,kind="gear",name=item["name"],data=item))
+            from .frontier_systems import record_relic
+            record_relic(a,item)
             reward={"gear":item}
         a.points-=cost["promotion"];a.training-=cost["training"]
         state["purchases"][slot]=state["purchases"].get(slot,0)+1

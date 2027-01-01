@@ -4,6 +4,7 @@ import React,{useEffect,useRef,useState} from 'react';
 import {CalendarDays,CalendarRange,Check,ClipboardList,Gift,Package,RefreshCw,Target,Trophy} from 'lucide-react';
 import {api} from './api';
 import {tokenName} from './GameMode';
+import {getModule} from './moduleConfig';
 import {t as tr} from './i18n';
 import {Ticket} from 'lucide-react';
 import {FarmMarkBalance,FarmMarks} from './Farming';
@@ -23,7 +24,7 @@ function Rewards({r}:{r:Reward}){
   {!!r.farm_marks&&<span className="contract-reward"><AssetIcon assetKey="currency:farm_marks" fallback={<Ticket size={20}/>} size={24}/> {r.farm_marks} × {tr('Auto-farm marks')}</span>}
   {r.training>0&&<span className="contract-reward"><AssetIcon assetKey='currency:training' fallback='⚡' size={20}/> {fmt(r.training)} {tr("TP")}</span>}
   {r.promotion>0&&<span className="contract-reward"><AssetIcon assetKey='currency:promotion' fallback='◆' size={20}/> {fmt(r.promotion)} {tr("PP")}</span>}
-  {Object.entries(r.tokens||{}).filter(([,n])=>n>0).map(([k,n])=><span className="contract-reward token" key={k}><AssetIcon assetKey={'token:'+k} size={22}/>{n} × {tokenName(k)} {tr('tokens')}</span>)}
+  {Object.entries(r.tokens||{}).filter(([,n])=>n>0).map(([k,n])=><span className="contract-reward token" key={k}><AssetIcon assetKey={'token:'+k} size={22}/>{n} × {tokenName(k)}{getModule()?.id!=='neon_divide'?' '+tr('tokens'):''}</span>)}
   {Object.entries(r.materials||{}).filter(([,n])=>n>0).map(([k,n])=><span className="contract-reward" key={k}><AssetIcon assetKey={'material:'+k} size={22}/>{n} {tr(k)}</span>)}
   {r.gear_specs?.map((spec,i)=><span className="contract-reward gear" key={i}><Package size={13}/> {tr('Random gear')} · {tr('Drop rank')} {spec.rank} · Lv {spec.level}</span>)}
   {r.gear?.map(g=><span className="contract-reward gear" key={g.id}><AssetIcon assetKey={'gear:'+g.id} mediaId={g.image} fallback={<Package size={13}/>} size={22}/> {g.name} · {'★'.repeat(g.rarity)}</span>)}
@@ -40,7 +41,7 @@ function TaskCard({x,busy,claim}:{x:Task,busy:boolean,claim:()=>void}){
    <button className={x.claimable?'':'secondary'} disabled={busy||!x.claimable} onClick={claim}>{tr(x.claimed?'Reward claimed':x.claimable?'Claim reward':'In progress')}</button>
  </article>
 }
-export function ContractsPage({refresh}:{refresh:()=>void}){
+export function ContractsPage({refresh,initialAchievement}:{refresh:()=>void,initialAchievement?:string}){
  const assets=useAssetMap();
  const [data,D]=useState<ContractData|null>(null),[err,E]=useState(''),[busy,B]=useState(false),[notice,N]=useState<{name:string,reward:Reward}|null>(null),[category,C]=useState(''),[filter,F]=useState('all'),[query,Q]=useState('');
  const seq=useRef(0),working=useRef(false);
@@ -51,6 +52,7 @@ export function ContractsPage({refresh}:{refresh:()=>void}){
    working.current=true;B(true);E('');N(null);
    try{const r=await api(path,'POST',body);N({name,reward:r.reward});await load();refresh()}catch(e:any){E(e.message);await load()}finally{working.current=false;B(false)}
  }
+ const requested=useRef('');useEffect(()=>{if(!data||!initialAchievement||requested.current===initialAchievement)return;requested.current=initialAchievement;const ach=data.achievements.find(x=>x.id===initialAchievement);if(ach){F('all');C('');Q(tr(ach.name))}setTimeout(()=>Array.from(document.querySelectorAll<HTMLElement>('[data-contract-id]')).find(el=>el.dataset.contractId===initialAchievement)?.scrollIntoView({block:'center',behavior:'smooth'}),90)},[data,initialAchievement]);
  if(!data)return <div className="panel"><h2><ClipboardList size={23}/> {tr('Contracts & achievements')}</h2>{err?<p className="error">{err}</p>:<p>{tr('Loading…')}</p>}<button className="secondary" onClick={load}>{tr('Refresh')}</button></div>;
  const login=data.login;
  const ready=data.achievements.filter(x=>x.claimable).length;

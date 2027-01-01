@@ -1,0 +1,275 @@
+{
+  "max_per_team": 3,
+  "max_per_owner": 1,
+  "max_total_per_team": 8,
+  "max_total_per_owner": 2,
+  "lifetime": "rounds",
+  "templates": [
+    {
+      "id": "carnival_reflection",
+      "name": "Mirror Reflection",
+      "description": "A tiny translucent silver reflection with a clearly glass-like body.",
+      "portrait_hint": "A tiny translucent silver reflection with a clearly glass-like body.",
+      "animation": "illusion",
+      "archetype": "mirror_illusionist",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.25,
+        "attack": 0.3,
+        "defense": 0.52,
+        "initiative": 0.84
+      },
+      "damage_type": "illusion",
+      "basic_action": "shield",
+      "basic_power": 0.08,
+      "abilities": [],
+      "ai_priority": "balanced",
+      "skills": [
+        {
+          "id": "summon_skill_carnival_reflection",
+          "name": "Mirror Reflection Act",
+          "description": "A bounded temporary stage performance.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "illusion",
+          "effects": [
+            {
+              "op": "shield",
+              "power": 0.08
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "carnival_marionette",
+      "name": "Stringbound Marionette",
+      "description": "A small articulated wooden marionette with visible strings.",
+      "portrait_hint": "A small articulated wooden marionette with visible strings.",
+      "animation": "illusion",
+      "archetype": "puppeteer",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.25,
+        "attack": 0.3,
+        "defense": 0.52,
+        "initiative": 0.84
+      },
+      "damage_type": "illusion",
+      "basic_action": "damage",
+      "basic_power": 0.45,
+      "abilities": [],
+      "ai_priority": "balanced",
+      "skills": [
+        {
+          "id": "summon_skill_carnival_marionette",
+          "name": "Stringbound Marionette Act",
+          "description": "A bounded temporary stage performance.",
+          "target": "enemy",
+          "category": "direct",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "illusion",
+          "effects": [
+            {
+              "op": "damage",
+              "power": 0.45,
+              "type": "illusion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "carnival_clockwork",
+      "name": "Clockwork Assistant",
+      "description": "A miniature brass automaton with an ornate clockwork shell.",
+      "portrait_hint": "A miniature brass automaton with an ornate clockwork shell.",
+      "animation": "mechanical",
+      "archetype": "clockwork_artisan",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.25,
+        "attack": 0.3,
+        "defense": 0.52,
+        "initiative": 0.84
+      },
+      "damage_type": "mechanical",
+      "basic_action": "heal",
+      "basic_power": 0.08,
+      "abilities": [],
+      "ai_priority": "balanced",
+      "skills": [
+        {
+          "id": "summon_skill_carnival_clockwork",
+          "name": "Clockwork Assistant Act",
+          "description": "A bounded temporary stage performance.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "mechanical",
+          "effects": [
+            {
+              "op": "heal",
+              "power": 0.08
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "carnival_shadow",
+      "name": "Shadow Double",
+      "description": "A small living silhouette, unmistakably a shadow rather than a human.",
+      "portrait_hint": "A small living silhouette, unmistakably a shadow rather than a human.",
+      "animation": "shadow",
+      "archetype": "shadow_performer",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.25,
+        "attack": 0.3,
+        "defense": 0.52,
+        "initiative": 0.84
+      },
+      "damage_type": "shadow",
+      "basic_action": "damage",
+      "basic_power": 0.45,
+      "abilities": [],
+      "ai_priority": "balanced",
+      "skills": [
+        {
+          "id": "summon_skill_carnival_shadow",
+          "name": "Shadow Double Act",
+          "description": "A bounded temporary stage performance.",
+          "target": "enemy",
+          "category": "direct",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "shadow",
+          "effects": [
+            {
+              "op": "damage",
+              "power": 0.45,
+              "type": "shadow"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "carnival_mask",
+      "name": "Living Mask",
+      "description": "A floating miniature Venetian mask with no human body.",
+      "portrait_hint": "A floating miniature Venetian mask with no human body.",
+      "animation": "arcane",
+      "archetype": "marionette_performer",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.25,
+        "attack": 0.3,
+        "defense": 0.52,
+        "initiative": 0.84
+      },
+      "damage_type": "arcane",
+      "basic_action": "shield",
+      "basic_power": 0.08,
+      "abilities": [],
+      "ai_priority": "balanced",
+      "skills": [
+        {
+          "id": "summon_skill_carnival_mask",
+          "name": "Living Mask Act",
+          "description": "A bounded temporary stage performance.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "arcane",
+          "effects": [
+            {
+              "op": "shield",
+              "power": 0.08
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "carnival_lantern",
+      "name": "Lantern Spirit",
+      "description": "A small translucent candlelit spirit hovering over the stage.",
+      "portrait_hint": "A small translucent candlelit spirit hovering over the stage.",
+      "animation": "spectral",
+      "archetype": "spirit_medium",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.25,
+        "attack": 0.3,
+        "defense": 0.52,
+        "initiative": 0.84
+      },
+      "damage_type": "spectral",
+      "basic_action": "heal",
+      "basic_power": 0.08,
+      "abilities": [],
+      "ai_priority": "balanced",
+      "skills": [
+        {
+          "id": "summon_skill_carnival_lantern",
+          "name": "Lantern Spirit Act",
+          "description": "A bounded temporary stage performance.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "spectral",
+          "effects": [
+            {
+              "op": "heal",
+              "power": 0.08
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

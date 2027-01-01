@@ -57,8 +57,14 @@ def _validate_world(data):
     sets=data["gear_rules"]["sets"];caps={x["rank"]:x["max_level"] for x in data["rarity"]}
     scenes=data["prompts"]["catalog"]["scenes"]
     def scene(k,label):need(k in scenes,label+" references unknown scene: "+str(k))
-    def clazz(k,f,label,subtype=None,form=None):
+    def clazz(k,f,label,subtype=None,form=None,groups=None):
         need(k in classes,label+" references unknown class: "+str(k))
+        if groups is not None:
+            from .groupings import definitions as group_defs
+            ds={x["id"]:x for x in group_defs(data)}
+            need(isinstance(groups,dict) and set(groups)<=set(ds),label+" unknown authored group")
+            need("faction" not in groups or groups["faction"]==f,label+" inconsistent primary group")
+            for dim,val in groups.items():need(any(m["id"]==val and (not m.get("classes") or k in m["classes"]) for m in ds[dim]["members"]),label+" invalid authored group member/class")
         if f is not None:
             need(f in factions,label+" references unknown faction: "+str(f))
             if f in species:
@@ -69,7 +75,7 @@ def _validate_world(data):
                 need(bool(candidates),label+" unknown subgroup form")
                 if data.get("compatibility",{}).get("rules"):
                     from .compatibility import candidates as allowed_classes
-                    need(any(k in allowed_classes(f,t["id"],data=data) for t in candidates),label+" incompatible authored subtype/class")
+                    need(any(k in allowed_classes(f,t["id"],data=data,groups=groups) for t in candidates),label+" incompatible authored subtype/class")
             else:need(subtype is None and form is None,label+" subtype/form requires a species")
         else:need(subtype is None and form is None,label+" subtype/form requires a faction")
     def gear_set(k,label):
@@ -97,8 +103,8 @@ def _validate_world(data):
                     for f in [owner["faction_id"]] if owner.get("faction_id") else list(factions):
                         profile=species.get(f,{})
                         for sub in [owner["subtype"]] if owner.get("subtype") else ([t["id"] for t in profile.get("subtypes",[])] or [None]):
-                            if cl not in candidates(f,sub,data=data):continue
-                            identities.append({"faction":f,"group:faction":f,"species":profile.get("species"),"subtype":sub,"class":cl})
+                            if cl not in candidates(f,sub,data=data,groups=owner.get("groups")):continue
+                            identities.append({"faction":f,"group:faction":f,"species":profile.get("species"),"subtype":sub,"class":cl,**{"group:"+k:v for k,v in owner.get("groups",{}).items()}})
                     need(bool(identities) and all(evaluate(facts,"summon",x["summon"],cfg) for facts in identities),label+" boss not compatible with summon "+x["summon"])
             if op=="resource_drain":need(x.get("resource") in resource_ids,label+" unknown phase resource")
             if op in ("debuff","pulse_debuff"):need(x.get("status") in status,label+" unknown phase status")
@@ -151,7 +157,8 @@ def _validate_world(data):
                 number(m.get("round_limit"),1,100,mid+" round limit",True)
                 for e in m["encounter"]:
                     nonempty(e["name"],mid+" enemy name");nonempty(e["appearance"],mid+" enemy appearance")
-                    clazz(e["archetype"],e.get("faction_id"),mid,e.get("subtype"),e.get("form"))
+                    if "portrait_subject_override" in e:need(type(e["portrait_subject_override"]) is bool,mid+" invalid portrait subject override")
+                    clazz(e["archetype"],e.get("faction_id"),mid,e.get("subtype"),e.get("form"),e.get("groups"))
                     if "gender" in e:need(e["gender"] in ("female","male","nonbinary"),mid+" unknown authored gender")
                     number(e["level"],1,caps[m["rank"]],mid+" enemy level",True)
                     need(set(e.get("resistances",{}))<=damage,mid+" unknown enemy resistance type")
@@ -165,9 +172,12 @@ def _validate_world(data):
 
     boss_defs=objects(data["bosses"],"bosses")
     for bid,b in boss_defs.items():
-        scene(b["background"],bid);clazz(b["archetype"],b.get("faction_id"),bid,b.get("subtype"),b.get("form"));clazz(b["minion_archetype"],b.get("minion_faction_id"),bid,b.get("minion_subtype"),b.get("minion_form"))
+        scene(b["background"],bid);clazz(b["archetype"],b.get("faction_id"),bid,b.get("subtype"),b.get("form"),b.get("groups"));clazz(b["minion_archetype"],b.get("minion_faction_id"),bid,b.get("minion_subtype"),b.get("minion_form"),b.get("minion_groups"))
         number(b["rank"],1,rank_cap,bid+" rank",True);number(b["level"],1,caps[b["rank"]],bid+" level",True)
         gear_set(b["set_id"],bid);nonempty(b["set_name"],bid+" set name")
+        if "portrait_subject_override" in b:
+            need(type(b["portrait_subject_override"]) is bool,bid+" invalid portrait subject override")
+            if b["portrait_subject_override"]:nonempty(b.get("portrait_hint"),bid+" explicit creature appearance required")
         need(set(b.get("resistances",{}))<=damage,bid+" unknown boss resistance type")
         for v in b.get("resistances",{}).values():number(v,-.75,.85,bid+" boss resistance")
         phases(b,bid,b)

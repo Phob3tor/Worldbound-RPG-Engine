@@ -1,0 +1,1027 @@
+{
+  "enabled": true,
+  "process_routes": true,
+  "modes": [
+    {
+      "id": "administrative_duel",
+      "name": "Administrative Duel"
+    },
+    {
+      "id": "great_audit",
+      "name": "The Great Audit"
+    },
+    {
+      "id": "deadline_crisis",
+      "name": "Deadline Crisis"
+    },
+    {
+      "id": "interdepartmental_war",
+      "name": "Interdepartmental War"
+    },
+    {
+      "id": "endless_queue",
+      "name": "Endless Queue"
+    },
+    {
+      "id": "complaint_avalanche",
+      "name": "The Complaint Avalanche"
+    }
+  ],
+  "locations": [
+    {
+      "id": "grand_reception",
+      "name": "Grand Reception",
+      "description": "A distinct office district in the fictional administration of eternity."
+    },
+    {
+      "id": "audit_chambers",
+      "name": "Audit Chambers",
+      "description": "A distinct office district in the fictional administration of eternity."
+    },
+    {
+      "id": "reincarnation_terminal",
+      "name": "Reincarnation Terminal",
+      "description": "A distinct office district in the fictional administration of eternity."
+    },
+    {
+      "id": "boardroom_of_eternity",
+      "name": "Boardroom Of Eternity",
+      "description": "A distinct office district in the fictional administration of eternity."
+    },
+    {
+      "id": "hall_of_endless_signatures",
+      "name": "Hall Of Endless Signatures",
+      "description": "A distinct office district in the fictional administration of eternity."
+    },
+    {
+      "id": "complaint_labyrinth",
+      "name": "Complaint Labyrinth",
+      "description": "A distinct office district in the fictional administration of eternity."
+    },
+    {
+      "id": "infinite_archive",
+      "name": "Infinite Archive",
+      "description": "A distinct office district in the fictional administration of eternity."
+    },
+    {
+      "id": "miracle_factory",
+      "name": "Miracle Factory",
+      "description": "A distinct office district in the fictional administration of eternity."
+    },
+    {
+      "id": "union_hall",
+      "name": "Union Hall",
+      "description": "A distinct office district in the fictional administration of eternity."
+    },
+    {
+      "id": "overflowing_inbox",
+      "name": "Overflowing Inbox",
+      "description": "A distinct office district in the fictional administration of eternity."
+    },
+    {
+      "id": "department_404",
+      "name": "Department 404",
+      "description": "A distinct office district in the fictional administration of eternity."
+    },
+    {
+      "id": "celestial_headquarters",
+      "name": "Celestial Headquarters",
+      "description": "A distinct office district in the fictional administration of eternity."
+    },
+    {
+      "id": "eternal_break_room",
+      "name": "Eternal Break Room",
+      "description": "A distinct office district in the fictional administration of eternity."
+    }
+  ],
+  "operations": [
+    {
+      "id": "duel_first_stamp",
+      "name": "The Disputed Stamp",
+      "mode": "administrative_duel",
+      "scene": "grand_reception",
+      "rank": 1,
+      "level": 1,
+      "size": 1,
+      "description": "One employee competes against another over a misfiled stamp. Victory by application approval, not HP.",
+      "stages": [
+        {
+          "type": "briefing",
+          "name": "Opening statement",
+          "description": "Select an abstract administrative strategy.",
+          "scene": "grand_reception",
+          "choices": [
+            {
+              "id": "sort",
+              "name": "Sort the pending case files",
+              "description": "Reduce the administrative workload carried into the next phase.",
+              "focus": "exposure"
+            },
+            {
+              "id": "approve",
+              "name": "Authorize a preliminary filing",
+              "description": "Accumulate internal approval and cooperative influence.",
+              "focus": "influence"
+            },
+            {
+              "id": "rest",
+              "name": "Declare a statutory coffee break",
+              "description": "Balance karma toward neutral and retain a guard credit.",
+              "focus": "protection"
+            },
+            {
+              "id": "review",
+              "name": "Cross-check the regulations",
+              "description": "Review documents for a modest approval reserve.",
+              "focus": "intel"
+            }
+          ]
+        },
+        {
+          "type": "negotiation",
+          "name": "Formal hearing",
+          "scene": "grand_reception",
+          "description": "Have two applications executed before the adjudication limit.",
+          "objectives": [
+            {
+              "id": "duel_forms",
+              "kind": "applications_executed",
+              "target": 2,
+              "name": "Execute two applications"
+            }
+          ],
+          "logic": "all",
+          "allow_defeat": false,
+          "round_limit": 12,
+          "size": 1
+        },
+        {
+          "type": "debriefing",
+          "name": "Sign the completion certificate",
+          "description": "Record the outcome and file the final decision.",
+          "scene": "grand_reception",
+          "choices": [
+            {
+              "id": "sort",
+              "name": "Sort the pending case files",
+              "description": "Reduce the administrative workload carried into the next phase.",
+              "focus": "exposure"
+            },
+            {
+              "id": "approve",
+              "name": "Authorize a preliminary filing",
+              "description": "Accumulate internal approval and cooperative influence.",
+              "focus": "influence"
+            },
+            {
+              "id": "rest",
+              "name": "Declare a statutory coffee break",
+              "description": "Balance karma toward neutral and retain a guard credit.",
+              "focus": "protection"
+            },
+            {
+              "id": "review",
+              "name": "Cross-check the regulations",
+              "description": "Review documents for a modest approval reserve.",
+              "focus": "intel"
+            }
+          ]
+        }
+      ],
+      "reward": {
+        "promotion": 11,
+        "training": 20
+      },
+      "team_max": 1
+    },
+    {
+      "id": "great_audit",
+      "name": "The Great Audit: Three Conflicting Criteria",
+      "mode": "great_audit",
+      "scene": "audit_chambers",
+      "rank": 2,
+      "level": 3,
+      "size": 3,
+      "description": "Pass announced criteria that change between successive audit encounters.",
+      "stages": [
+        {
+          "type": "briefing",
+          "name": "Opening statement",
+          "description": "Select an abstract administrative strategy.",
+          "scene": "audit_chambers",
+          "choices": [
+            {
+              "id": "sort",
+              "name": "Sort the pending case files",
+              "description": "Reduce the administrative workload carried into the next phase.",
+              "focus": "exposure"
+            },
+            {
+              "id": "approve",
+              "name": "Authorize a preliminary filing",
+              "description": "Accumulate internal approval and cooperative influence.",
+              "focus": "influence"
+            },
+            {
+              "id": "rest",
+              "name": "Declare a statutory coffee break",
+              "description": "Balance karma toward neutral and retain a guard credit.",
+              "focus": "protection"
+            },
+            {
+              "id": "review",
+              "name": "Cross-check the regulations",
+              "description": "Review documents for a modest approval reserve.",
+              "focus": "intel"
+            }
+          ]
+        },
+        {
+          "type": "preparation",
+          "name": "Prepare the department",
+          "description": "Build a bounded resource reserve for the hearing.",
+          "scene": "infinite_archive",
+          "choices": [
+            {
+              "id": "sort",
+              "name": "Sort the pending case files",
+              "description": "Reduce the administrative workload carried into the next phase.",
+              "focus": "exposure"
+            },
+            {
+              "id": "approve",
+              "name": "Authorize a preliminary filing",
+              "description": "Accumulate internal approval and cooperative influence.",
+              "focus": "influence"
+            },
+            {
+              "id": "rest",
+              "name": "Declare a statutory coffee break",
+              "description": "Balance karma toward neutral and retain a guard credit.",
+              "focus": "protection"
+            },
+            {
+              "id": "review",
+              "name": "Cross-check the regulations",
+              "description": "Review documents for a modest approval reserve.",
+              "focus": "intel"
+            }
+          ]
+        },
+        {
+          "type": "tactical",
+          "name": "First criterion: paperwork",
+          "scene": "audit_chambers",
+          "description": "Complete a reviewable application.",
+          "objectives": [
+            {
+              "id": "criteria_forms",
+              "kind": "applications_executed",
+              "target": 1,
+              "name": "Execute an application"
+            }
+          ],
+          "logic": "all",
+          "allow_defeat": false,
+          "round_limit": 16,
+          "rules": [
+            "audit_window"
+          ]
+        },
+        {
+          "type": "analysis",
+          "name": "New criterion published",
+          "description": "Adapt to the newly announced workload threshold.",
+          "scene": "infinite_archive",
+          "choices": [
+            {
+              "id": "sort",
+              "name": "Sort the pending case files",
+              "description": "Reduce the administrative workload carried into the next phase.",
+              "focus": "exposure"
+            },
+            {
+              "id": "approve",
+              "name": "Authorize a preliminary filing",
+              "description": "Accumulate internal approval and cooperative influence.",
+              "focus": "influence"
+            },
+            {
+              "id": "rest",
+              "name": "Declare a statutory coffee break",
+              "description": "Balance karma toward neutral and retain a guard credit.",
+              "focus": "protection"
+            },
+            {
+              "id": "review",
+              "name": "Cross-check the regulations",
+              "description": "Review documents for a modest approval reserve.",
+              "focus": "intel"
+            }
+          ]
+        },
+        {
+          "type": "tactical",
+          "name": "Second criterion: workload",
+          "scene": "audit_chambers",
+          "description": "Maintain a manageable workload across completed rounds.",
+          "objectives": [
+            {
+              "id": "criteria_work",
+              "kind": "workload_at_most",
+              "target": 65,
+              "name": "Keep workload at 65 or below",
+              "rounds": 3
+            }
+          ],
+          "logic": "all",
+          "allow_defeat": false,
+          "round_limit": 15,
+          "process_setup": {
+            "workload": 65,
+            "karma": 0,
+            "approval": 20
+          },
+          "rules": [
+            "signature_required"
+          ]
+        },
+        {
+          "type": "tactical",
+          "name": "Final criterion: karma",
+          "scene": "audit_chambers",
+          "description": "Maintain balanced karma while the last review completes.",
+          "objectives": [
+            {
+              "id": "criteria_karma",
+              "kind": "karma_balanced",
+              "target": 4,
+              "name": "Keep average absolute karma at 4 or below",
+              "rounds": 3
+            }
+          ],
+          "logic": "all",
+          "allow_defeat": false,
+          "round_limit": 16,
+          "rules": [
+            "office_hours"
+          ]
+        },
+        {
+          "type": "debriefing",
+          "name": "Sign the completion certificate",
+          "description": "Record the outcome and file the final decision.",
+          "scene": "audit_chambers",
+          "choices": [
+            {
+              "id": "sort",
+              "name": "Sort the pending case files",
+              "description": "Reduce the administrative workload carried into the next phase.",
+              "focus": "exposure"
+            },
+            {
+              "id": "approve",
+              "name": "Authorize a preliminary filing",
+              "description": "Accumulate internal approval and cooperative influence.",
+              "focus": "influence"
+            },
+            {
+              "id": "rest",
+              "name": "Declare a statutory coffee break",
+              "description": "Balance karma toward neutral and retain a guard credit.",
+              "focus": "protection"
+            },
+            {
+              "id": "review",
+              "name": "Cross-check the regulations",
+              "description": "Review documents for a modest approval reserve.",
+              "focus": "intel"
+            }
+          ]
+        }
+      ],
+      "reward": {
+        "promotion": 14,
+        "training": 26
+      },
+      "team_max": 5
+    },
+    {
+      "id": "deadline_first",
+      "name": "Deadline Crisis: Eternal Due Date",
+      "mode": "deadline_crisis",
+      "scene": "reincarnation_terminal",
+      "rank": 2,
+      "level": 2,
+      "size": 2,
+      "description": "Process required applications in a strict round limit. Conventional defeat of opponents is not sufficient.",
+      "stages": [
+        {
+          "type": "preparation",
+          "name": "Prepare the department",
+          "description": "Build a bounded resource reserve for the hearing.",
+          "scene": "reincarnation_terminal",
+          "choices": [
+            {
+              "id": "sort",
+              "name": "Sort the pending case files",
+              "description": "Reduce the administrative workload carried into the next phase.",
+              "focus": "exposure"
+            },
+            {
+              "id": "approve",
+              "name": "Authorize a preliminary filing",
+              "description": "Accumulate internal approval and cooperative influence.",
+              "focus": "influence"
+            },
+            {
+              "id": "rest",
+              "name": "Declare a statutory coffee break",
+              "description": "Balance karma toward neutral and retain a guard credit.",
+              "focus": "protection"
+            },
+            {
+              "id": "review",
+              "name": "Cross-check the regulations",
+              "description": "Review documents for a modest approval reserve.",
+              "focus": "intel"
+            }
+          ]
+        },
+        {
+          "type": "tactical",
+          "name": "Six-round filing deadline",
+          "scene": "reincarnation_terminal",
+          "description": "Process two applications before the clock runs out.",
+          "objectives": [
+            {
+              "id": "deadline_forms",
+              "kind": "applications_executed",
+              "target": 2,
+              "name": "Execute two applications"
+            }
+          ],
+          "logic": "all",
+          "allow_defeat": false,
+          "round_limit": 6,
+          "rules": [
+            "expedited_queue"
+          ]
+        },
+        {
+          "type": "debriefing",
+          "name": "Sign the completion certificate",
+          "description": "Record the outcome and file the final decision.",
+          "scene": "reincarnation_terminal",
+          "choices": [
+            {
+              "id": "sort",
+              "name": "Sort the pending case files",
+              "description": "Reduce the administrative workload carried into the next phase.",
+              "focus": "exposure"
+            },
+            {
+              "id": "approve",
+              "name": "Authorize a preliminary filing",
+              "description": "Accumulate internal approval and cooperative influence.",
+              "focus": "influence"
+            },
+            {
+              "id": "rest",
+              "name": "Declare a statutory coffee break",
+              "description": "Balance karma toward neutral and retain a guard credit.",
+              "focus": "protection"
+            },
+            {
+              "id": "review",
+              "name": "Cross-check the regulations",
+              "description": "Review documents for a modest approval reserve.",
+              "focus": "intel"
+            }
+          ]
+        }
+      ],
+      "reward": {
+        "promotion": 14,
+        "training": 26
+      },
+      "team_max": 5
+    },
+    {
+      "id": "war_boardroom",
+      "name": "Interdepartmental War: Chair Allocation",
+      "mode": "interdepartmental_war",
+      "scene": "boardroom_of_eternity",
+      "rank": 2,
+      "level": 4,
+      "size": 3,
+      "description": "A tactical confrontation over territorial responsibility; ordinary department allegiances and teamwork bonuses apply.",
+      "stages": [
+        {
+          "type": "briefing",
+          "name": "Opening statement",
+          "description": "Select an abstract administrative strategy.",
+          "scene": "boardroom_of_eternity",
+          "choices": [
+            {
+              "id": "sort",
+              "name": "Sort the pending case files",
+              "description": "Reduce the administrative workload carried into the next phase.",
+              "focus": "exposure"
+            },
+            {
+              "id": "approve",
+              "name": "Authorize a preliminary filing",
+              "description": "Accumulate internal approval and cooperative influence.",
+              "focus": "influence"
+            },
+            {
+              "id": "rest",
+              "name": "Declare a statutory coffee break",
+              "description": "Balance karma toward neutral and retain a guard credit.",
+              "focus": "protection"
+            },
+            {
+              "id": "review",
+              "name": "Cross-check the regulations",
+              "description": "Review documents for a modest approval reserve.",
+              "focus": "intel"
+            }
+          ]
+        },
+        {
+          "type": "tactical",
+          "name": "Jurisdiction contest",
+          "scene": "boardroom_of_eternity",
+          "description": "Win the boardroom contest using lawful department and team synergies.",
+          "objectives": [],
+          "logic": "all",
+          "allow_defeat": true,
+          "round_limit": 40,
+          "rules": [
+            "jurisdiction_shift"
+          ]
+        },
+        {
+          "type": "social",
+          "name": "Interdepartmental mediator",
+          "description": "Agree on a resource-neutral procedural adjustment.",
+          "scene": "union_hall",
+          "choices": [
+            {
+              "id": "sort",
+              "name": "Sort the pending case files",
+              "description": "Reduce the administrative workload carried into the next phase.",
+              "focus": "exposure"
+            },
+            {
+              "id": "approve",
+              "name": "Authorize a preliminary filing",
+              "description": "Accumulate internal approval and cooperative influence.",
+              "focus": "influence"
+            },
+            {
+              "id": "rest",
+              "name": "Declare a statutory coffee break",
+              "description": "Balance karma toward neutral and retain a guard credit.",
+              "focus": "protection"
+            },
+            {
+              "id": "review",
+              "name": "Cross-check the regulations",
+              "description": "Review documents for a modest approval reserve.",
+              "focus": "intel"
+            }
+          ]
+        },
+        {
+          "type": "tactical",
+          "name": "Ratification of responsibilities",
+          "scene": "union_hall",
+          "description": "Win the final team encounter.",
+          "objectives": [],
+          "logic": "all",
+          "allow_defeat": true,
+          "round_limit": 40
+        },
+        {
+          "type": "debriefing",
+          "name": "Sign the completion certificate",
+          "description": "Record the outcome and file the final decision.",
+          "scene": "boardroom_of_eternity",
+          "choices": [
+            {
+              "id": "sort",
+              "name": "Sort the pending case files",
+              "description": "Reduce the administrative workload carried into the next phase.",
+              "focus": "exposure"
+            },
+            {
+              "id": "approve",
+              "name": "Authorize a preliminary filing",
+              "description": "Accumulate internal approval and cooperative influence.",
+              "focus": "influence"
+            },
+            {
+              "id": "rest",
+              "name": "Declare a statutory coffee break",
+              "description": "Balance karma toward neutral and retain a guard credit.",
+              "focus": "protection"
+            },
+            {
+              "id": "review",
+              "name": "Cross-check the regulations",
+              "description": "Review documents for a modest approval reserve.",
+              "focus": "intel"
+            }
+          ]
+        }
+      ],
+      "reward": {
+        "promotion": 14,
+        "training": 26
+      },
+      "team_max": 5
+    },
+    {
+      "id": "queue_eternity",
+      "name": "Endless Queue: Counter Without End",
+      "mode": "endless_queue",
+      "scene": "hall_of_endless_signatures",
+      "rank": 3,
+      "level": 5,
+      "size": 3,
+      "description": "A bounded five-wave endgame route. Subsequent completed runs raise enemy level up to 20 levels until their rank cap. Workload rises in successive waves.",
+      "stages": [
+        {
+          "type": "preparation",
+          "name": "Prepare the department",
+          "description": "Build a bounded resource reserve for the hearing.",
+          "scene": "hall_of_endless_signatures",
+          "choices": [
+            {
+              "id": "sort",
+              "name": "Sort the pending case files",
+              "description": "Reduce the administrative workload carried into the next phase.",
+              "focus": "exposure"
+            },
+            {
+              "id": "approve",
+              "name": "Authorize a preliminary filing",
+              "description": "Accumulate internal approval and cooperative influence.",
+              "focus": "influence"
+            },
+            {
+              "id": "rest",
+              "name": "Declare a statutory coffee break",
+              "description": "Balance karma toward neutral and retain a guard credit.",
+              "focus": "protection"
+            },
+            {
+              "id": "review",
+              "name": "Cross-check the regulations",
+              "description": "Review documents for a modest approval reserve.",
+              "focus": "intel"
+            }
+          ]
+        },
+        {
+          "type": "tactical",
+          "name": "Queue wave 1",
+          "scene": "hall_of_endless_signatures",
+          "description": "Escalating fictional queue: finish the assigned criterion or defeat the opposing team.",
+          "objectives": [
+            {
+              "id": "wave_review",
+              "kind": "applications_executed",
+              "target": 1,
+              "name": "Execute applications"
+            }
+          ],
+          "logic": "all",
+          "allow_defeat": true,
+          "round_limit": 35,
+          "level": 5,
+          "process_setup": {
+            "workload": 30,
+            "karma": 0,
+            "approval": 20
+          },
+          "rules": [
+            "office_hours"
+          ]
+        },
+        {
+          "type": "tactical",
+          "name": "Queue wave 2",
+          "scene": "hall_of_endless_signatures",
+          "description": "Escalating fictional queue: finish the assigned criterion or defeat the opposing team.",
+          "objectives": [
+            {
+              "id": "wave_review",
+              "kind": "applications_executed",
+              "target": 2,
+              "name": "Execute applications"
+            }
+          ],
+          "logic": "all",
+          "allow_defeat": true,
+          "round_limit": 35,
+          "level": 7,
+          "process_setup": {
+            "workload": 42,
+            "karma": 0,
+            "approval": 20
+          },
+          "rules": [
+            "lunch_break"
+          ]
+        },
+        {
+          "type": "tactical",
+          "name": "Queue wave 3",
+          "scene": "hall_of_endless_signatures",
+          "description": "Escalating fictional queue: finish the assigned criterion or defeat the opposing team.",
+          "objectives": [
+            {
+              "id": "wave_review",
+              "kind": "applications_executed",
+              "target": 3,
+              "name": "Execute applications"
+            }
+          ],
+          "logic": "all",
+          "allow_defeat": true,
+          "round_limit": 35,
+          "level": 9,
+          "process_setup": {
+            "workload": 54,
+            "karma": 0,
+            "approval": 20
+          },
+          "rules": [
+            "union_meeting"
+          ]
+        },
+        {
+          "type": "tactical",
+          "name": "Queue wave 4",
+          "scene": "hall_of_endless_signatures",
+          "description": "Escalating fictional queue: finish the assigned criterion or defeat the opposing team.",
+          "objectives": [
+            {
+              "id": "wave_review",
+              "kind": "applications_executed",
+              "target": 4,
+              "name": "Execute applications"
+            }
+          ],
+          "logic": "all",
+          "allow_defeat": true,
+          "round_limit": 35,
+          "level": 11,
+          "process_setup": {
+            "workload": 66,
+            "karma": 0,
+            "approval": 20
+          },
+          "rules": [
+            "jurisdiction_shift"
+          ]
+        },
+        {
+          "type": "tactical",
+          "name": "Queue wave 5",
+          "scene": "hall_of_endless_signatures",
+          "description": "Escalating fictional queue: finish the assigned criterion or defeat the opposing team.",
+          "objectives": [
+            {
+              "id": "wave_review",
+              "kind": "applications_executed",
+              "target": 5,
+              "name": "Execute applications"
+            }
+          ],
+          "logic": "all",
+          "allow_defeat": true,
+          "round_limit": 35,
+          "level": 13,
+          "process_setup": {
+            "workload": 78,
+            "karma": 0,
+            "approval": 20
+          },
+          "rules": [
+            "system_unavailable"
+          ]
+        },
+        {
+          "type": "debriefing",
+          "name": "Sign the completion certificate",
+          "description": "Record the outcome and file the final decision.",
+          "scene": "hall_of_endless_signatures",
+          "choices": [
+            {
+              "id": "sort",
+              "name": "Sort the pending case files",
+              "description": "Reduce the administrative workload carried into the next phase.",
+              "focus": "exposure"
+            },
+            {
+              "id": "approve",
+              "name": "Authorize a preliminary filing",
+              "description": "Accumulate internal approval and cooperative influence.",
+              "focus": "influence"
+            },
+            {
+              "id": "rest",
+              "name": "Declare a statutory coffee break",
+              "description": "Balance karma toward neutral and retain a guard credit.",
+              "focus": "protection"
+            },
+            {
+              "id": "review",
+              "name": "Cross-check the regulations",
+              "description": "Review documents for a modest approval reserve.",
+              "focus": "intel"
+            }
+          ]
+        }
+      ],
+      "reward": {
+        "promotion": 17,
+        "training": 32
+      },
+      "team_max": 5,
+      "escalation": 2,
+      "process_initial": {
+        "workload": 30,
+        "karma": 0,
+        "approval": 2
+      }
+    },
+    {
+      "id": "complaints_avalanching",
+      "name": "The Complaint Avalanche: Simultaneous Appeals",
+      "mode": "complaint_avalanche",
+      "scene": "complaint_labyrinth",
+      "rank": 2,
+      "level": 3,
+      "size": 3,
+      "description": "Start with a heavy Paperwork burden and reduce the accumulating queue while resolving the appeal.",
+      "stages": [
+        {
+          "type": "briefing",
+          "name": "Opening statement",
+          "description": "Select an abstract administrative strategy.",
+          "scene": "complaint_labyrinth",
+          "choices": [
+            {
+              "id": "sort",
+              "name": "Sort the pending case files",
+              "description": "Reduce the administrative workload carried into the next phase.",
+              "focus": "exposure"
+            },
+            {
+              "id": "approve",
+              "name": "Authorize a preliminary filing",
+              "description": "Accumulate internal approval and cooperative influence.",
+              "focus": "influence"
+            },
+            {
+              "id": "rest",
+              "name": "Declare a statutory coffee break",
+              "description": "Balance karma toward neutral and retain a guard credit.",
+              "focus": "protection"
+            },
+            {
+              "id": "review",
+              "name": "Cross-check the regulations",
+              "description": "Review documents for a modest approval reserve.",
+              "focus": "intel"
+            }
+          ]
+        },
+        {
+          "type": "tactical",
+          "name": "Overflowing inbox",
+          "scene": "overflowing_inbox",
+          "description": "Reduce initial Paperwork under 65 while maintaining the team.",
+          "objectives": [
+            {
+              "id": "complaint_load",
+              "kind": "workload_at_most",
+              "target": 65,
+              "name": "Reduce paperwork below 65",
+              "rounds": 3
+            }
+          ],
+          "logic": "all",
+          "allow_defeat": false,
+          "round_limit": 15,
+          "process_setup": {
+            "workload": 90,
+            "karma": 0,
+            "approval": 20
+          }
+        },
+        {
+          "type": "social",
+          "name": "Office mediation",
+          "description": "Reconcile the remaining requests.",
+          "scene": "complaint_labyrinth",
+          "choices": [
+            {
+              "id": "sort",
+              "name": "Sort the pending case files",
+              "description": "Reduce the administrative workload carried into the next phase.",
+              "focus": "exposure"
+            },
+            {
+              "id": "approve",
+              "name": "Authorize a preliminary filing",
+              "description": "Accumulate internal approval and cooperative influence.",
+              "focus": "influence"
+            },
+            {
+              "id": "rest",
+              "name": "Declare a statutory coffee break",
+              "description": "Balance karma toward neutral and retain a guard credit.",
+              "focus": "protection"
+            },
+            {
+              "id": "review",
+              "name": "Cross-check the regulations",
+              "description": "Review documents for a modest approval reserve.",
+              "focus": "intel"
+            }
+          ]
+        },
+        {
+          "type": "negotiation",
+          "name": "Appeal hearing",
+          "scene": "complaint_labyrinth",
+          "description": "Resolve the appeal and close a submitted application.",
+          "objectives": [
+            {
+              "id": "complaint_appeal",
+              "kind": "applications_executed",
+              "target": 1,
+              "name": "Execute an application"
+            }
+          ],
+          "logic": "all",
+          "allow_defeat": false,
+          "round_limit": 12,
+          "process_setup": {
+            "workload": 70,
+            "karma": 0,
+            "approval": 20
+          }
+        },
+        {
+          "type": "debriefing",
+          "name": "Sign the completion certificate",
+          "description": "Record the outcome and file the final decision.",
+          "scene": "complaint_labyrinth",
+          "choices": [
+            {
+              "id": "sort",
+              "name": "Sort the pending case files",
+              "description": "Reduce the administrative workload carried into the next phase.",
+              "focus": "exposure"
+            },
+            {
+              "id": "approve",
+              "name": "Authorize a preliminary filing",
+              "description": "Accumulate internal approval and cooperative influence.",
+              "focus": "influence"
+            },
+            {
+              "id": "rest",
+              "name": "Declare a statutory coffee break",
+              "description": "Balance karma toward neutral and retain a guard credit.",
+              "focus": "protection"
+            },
+            {
+              "id": "review",
+              "name": "Cross-check the regulations",
+              "description": "Review documents for a modest approval reserve.",
+              "focus": "intel"
+            }
+          ]
+        }
+      ],
+      "reward": {
+        "promotion": 14,
+        "training": 26
+      },
+      "team_max": 5,
+      "process_initial": {
+        "workload": 90,
+        "karma": 0,
+        "approval": 2
+      }
+    }
+  ]
+}

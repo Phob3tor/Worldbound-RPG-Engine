@@ -1,0 +1,65 @@
+import {execFileSync} from 'node:child_process';
+import {chromium} from '../.browsers/node_modules/playwright-core/index.mjs';
+import serverChromium from '../.browsers/node_modules/@sparticuz/chromium/build/index.js';
+import assert from 'node:assert/strict';
+const url=process.env.WB_BROADCAST_URL??'http://127.0.0.1:18138';
+const browser=await chromium.launch({executablePath:process.env.CHROMIUM||await serverChromium.executablePath(),args:['--no-sandbox','--disable-dev-shm-usage','--disable-gpu']});
+const page=await browser.newPage({viewport:{width:1480,height:1000}});page.setDefaultTimeout(90000);const errors=[];page.on('pageerror',e=>{errors.push(e.message);console.error('PAGE ERROR',e)});page.on('dialog',d=>d.accept());page.on('console',m=>{if(m.type()==='error')console.error('CONSOLE',m.text())});page.on('requestfailed',r=>console.error('FAILED REQUEST',r.url(),r.failure()));
+const api=(path,method='GET',body)=>page.evaluate(async({path,method,body})=>{const h={};if(body!==undefined)h['Content-Type']='application/json';let me=await(await fetch('/api/auth/me')).json();if(me.id)h['X-UD-Profile']=me.id;const r=await fetch('/api'+path,{method,headers:h,body:body===undefined?undefined:JSON.stringify(body)});return {status:r.status,body:await r.json()}},{path,method,body});
+const ok=async(...args)=>{const r=await api(...args);assert.ok(r.status<400,JSON.stringify(r).slice(0,1000));return r.body};
+const nav=label=>page.locator('nav').getByRole('button',{name:label,exact:true}).first().click();
+const waitFor=async(fn,test,timeout=90000)=>{let r;for(const end=Date.now()+timeout;Date.now()<end;){r=await fn();if(test(r))return r;await page.waitForTimeout(300)}throw Error('Timed out: '+JSON.stringify(r).slice(0,600))};
+try{
+ await page.goto(url,{waitUntil:'domcontentloaded'});
+ await page.getByLabel('Username',{exact:true}).waitFor();console.log('Login UI loaded');
+ const reg=await ok('/auth/register','POST',{username:'production-'+Date.now(),password:'test-password-123',module_id:'last_broadcast',game_mode:'sandbox',language:'en'});
+ await page.reload({waitUntil:'domcontentloaded'});
+ await page.locator('nav').waitFor();console.log('Profile UI loaded');
+ const members=[];
+ for(const [i,cl] of ['news_anchor','broadcast_technician','weather_presenter','field_reporter'].entries())members.push(await ok('/characters','POST',{seed:11780+i,overrides:{rank:5,archetype:cl}}));
+ await nav('Television Productions');
+ await page.getByTestId('broadcast-production-page').waitFor();
+ assert.equal(await page.locator('.broadcast-channel').count(),12);
+ for(const ch of members) await page.locator('.team-picker .character-card').filter({hasText:ch.name}).click();
+ await page.locator('.broadcast-crew input').nth(1).check();
+ await page.getByLabel('Programme slot').selectOption('morning');
+ await page.getByRole('button',{name:/^(Recommend production materials|Recommend supplies)$/}).click();
+ await page.getByLabel(/^(Programme preset name|Preparation preset name)$/).fill('Morning transmission');
+ await page.getByRole('button',{name:'Save production preset',exact:true}).click();
+ const saved=await waitFor(()=>ok('/journeys'),x=>x.presets.length===1);
+ assert.equal(saved.presets[0].production.slot,'morning');
+ assert.deepEqual(saved.presets[0].production.technical,[1]);
+ await page.getByRole('button',{name:'Start production',exact:true}).click();
+ await page.getByTestId('broadcast-event').waitFor();
+ let j=(await ok('/journeys')).active[0];assert.equal(j.stage,0);
+ const choose=async()=>{const r=j.revision;let e=j.event.choices;let c=e.find(x=>x.available&&x.id.startsWith('showcase_'))||e.find(x=>x.available&&x.id.startsWith('specialist_'))||e.find(x=>x.safe);await page.getByTestId('broadcast-choice-'+c.id).click();j=await waitFor(()=>ok('/journeys/'+j.id),x=>x.revision>r)};
+ await choose();assert.equal(j.stage,1);
+ await page.reload({waitUntil:'domcontentloaded'});await nav('Television Productions');
+ await page.locator('.broadcast-receipt').filter({hasText:'Resume production'}).first().click();
+ await page.getByTestId('broadcast-event').waitFor();
+ for(let attempt=0;attempt<5;attempt++){
+   while(j.status==='active')await choose();
+   await page.getByTestId('broadcast-receipt').waitFor();
+   if(j.status==='complete')break;
+   // retry in actual UI using the retained schedule preset.
+   await page.getByRole('button',{name:'Return to programme plan',exact:true}).click();
+   await page.getByRole('button',{name:/Morning transmission/}).click();
+   await page.getByRole('button',{name:'Start production',exact:true}).click();
+   j=await waitFor(()=>ok('/journeys'),x=>x.active.length===1).then(x=>x.active[0]);
+   await page.getByTestId('broadcast-event').waitFor();
+ }
+ assert.equal(j.status,'complete');assert.equal(j.history.length,9);assert(j.reward.artifact.id);
+ assert.equal(await page.locator('[data-testid="broadcast-ratings"] progress').count(),6);
+ await nav('VHS Archive');await page.locator('.museum-artifact').first().click();
+ await page.getByRole('heading',{name:'Unidentified recording',exact:true}).waitFor();
+ execFileSync('.venv/bin/python',['-c',"import sys;from ud.db import Session,Account;from ud.content import module_scope;from ud.gear import _change_materials;db=Session();ctx=module_scope('last_broadcast');ctx.__enter__();_change_materials(db,db.get(Account,sys.argv[1]),{'tape_reels':20,'archive_tokens':20,'film_stock':20});db.commit();db.close();ctx.__exit__(None,None,None)",reg.id]);
+ await page.getByRole('button',{name:/Analyze and research/}).click();
+ await waitFor(()=>ok('/museum'),r=>r.artifacts[0].research>0);
+ await nav('Production Journal');await page.locator('.museum-event').first().waitFor();
+ await page.setViewportSize({width:390,height:844});await page.waitForTimeout(300);
+ let w=await page.evaluate(()=>({w:innerWidth,s:document.documentElement.scrollWidth}));assert.ok(w.s<=w.w+3,JSON.stringify(w));
+ await nav('Television Productions');await page.getByTestId('broadcast-production-page').waitFor();await page.waitForTimeout(300);
+ w=await page.evaluate(()=>({w:innerWidth,s:document.documentElement.scrollWidth}));assert.ok(w.s<=w.w+3,JSON.stringify(w));
+ assert.deepEqual(errors,[]);
+ console.log('PASS real Chromium: programme plan and production preset, technical crew, 9-stage responsive production, ratings, VHS archive research, production journal, persisted reload.');
+}catch(e){console.error('BODY', (await page.locator('body').innerText()).slice(0,3500));throw e}finally{await browser.close()}

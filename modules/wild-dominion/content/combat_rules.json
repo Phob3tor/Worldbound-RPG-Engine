@@ -1,0 +1,193 @@
+{
+  "basic_type": "physical",
+  "basic_name": "Natural Action",
+  "disarm_types": [],
+  "revive_cap": 1,
+  "enforce_ability_classes": true,
+  "effect_aware_ai": true,
+  "attrition": {
+    "start": 10,
+    "damage_per_round": 0.047,
+    "damage_cap": 0.85,
+    "recovery_per_round": 0.075,
+    "recovery_cap": 0.8
+  },
+  "status_combos": [
+    {
+      "id": "wd_combo_0",
+      "name": "Silent Hunters",
+      "required_statuses": [
+        "hunt_mark"
+      ],
+      "damage_types": [
+        "physical"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.13,
+      "effects": [
+        {
+          "op": "status",
+          "status": "exposed",
+          "duration": 1,
+          "chance": 0.65
+        }
+      ],
+      "consume_statuses": [
+        "hunt_mark"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "wd_combo_1",
+      "name": "Pack Rhythm",
+      "required_statuses": [
+        "marked"
+      ],
+      "damage_types": [
+        "sonic"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.12,
+      "effects": [
+        {
+          "op": "status",
+          "status": "disoriented",
+          "duration": 1,
+          "chance": 0.65
+        }
+      ],
+      "consume_statuses": [
+        "marked"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "wd_combo_2",
+      "name": "Unsteady Ground",
+      "required_statuses": [
+        "off_balance"
+      ],
+      "damage_types": [
+        "impact"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.13,
+      "effects": [
+        {
+          "op": "status",
+          "status": "slowed",
+          "duration": 1,
+          "chance": 0.65
+        }
+      ],
+      "consume_statuses": [
+        "off_balance"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "wd_combo_3",
+      "name": "Venomous Coalition",
+      "required_statuses": [
+        "poisoned"
+      ],
+      "damage_types": [
+        "venom"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.11,
+      "effects": [
+        {
+          "op": "status",
+          "status": "exhausted",
+          "duration": 1,
+          "chance": 0.65
+        }
+      ],
+      "consume_statuses": [
+        "poisoned"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "wd_combo_4",
+      "name": "Coordinated Pursuit",
+      "required_statuses": [
+        "exhausted"
+      ],
+      "damage_types": [
+        "physical"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.12,
+      "effects": [
+        {
+          "op": "status",
+          "status": "marked",
+          "duration": 1,
+          "chance": 0.65
+        }
+      ],
+      "consume_statuses": [
+        "exhausted"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "wd_combo_5",
+      "name": "Coiling Response",
+      "required_statuses": [
+        "restrained"
+      ],
+      "damage_types": [
+        "constriction"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.1,
+      "effects": [
+        {
+          "op": "status",
+          "status": "slowed",
+          "duration": 1,
+          "chance": 0.65
+        }
+      ],
+      "consume_statuses": [
+        "restrained"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "wd_combo_6",
+      "name": "Marked Opportunity",
+      "required_statuses": [
+        "exposed"
+      ],
+      "damage_types": [
+        "piercing"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.12,
+      "effects": [
+        {
+          "op": "status",
+          "status": "hunt_mark",
+          "duration": 1,
+          "chance": 0.65
+        }
+      ],
+      "consume_statuses": [
+        "exposed"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    }
+  ],
+  "max_combo_chain": 2
+}

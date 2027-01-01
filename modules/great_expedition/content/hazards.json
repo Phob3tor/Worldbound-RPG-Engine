@@ -1,0 +1,234 @@
+{
+  "definitions": {
+    "extreme_heat": {
+      "name": "Extreme Heat",
+      "description": "Fictional heat increases resource pressure.",
+      "countermeasures": "Pre-encounter RPG resistance, compatible equipment and selected class/species protection reduce exposure. All effects are temporary and symmetric game modifiers, not real survival instructions.",
+      "status": "dehydrated",
+      "duration": 2,
+      "interval": 4,
+      "resistance_type": "environmental",
+      "class_protection": {
+        "wilderness_guide": 0.24,
+        "expedition_medic": 0.24
+      },
+      "species_protection": {
+        "sandborn": 0.24
+      },
+      "resource_penalty": 1,
+      "damage_modifiers": {
+        "fire": 0.06
+      }
+    },
+    "freezing_cold": {
+      "name": "Freezing Cold",
+      "description": "Fictional cold briefly slows the expedition.",
+      "countermeasures": "Pre-encounter RPG resistance, compatible equipment and selected class/species protection reduce exposure. All effects are temporary and symmetric game modifiers, not real survival instructions.",
+      "status": "exhausted",
+      "duration": 2,
+      "interval": 4,
+      "resistance_type": "frost",
+      "class_protection": {
+        "mountaineer": 0.24,
+        "expedition_medic": 0.24
+      },
+      "species_protection": {
+        "elemental_guardians": 0.24,
+        "stone_guardians": 0.24
+      },
+      "resource_penalty": 1,
+      "damage_modifiers": {
+        "frost": 0.08
+      }
+    },
+    "high_altitude": {
+      "name": "High Altitude",
+      "description": "The abstract altitude condition strains endurance.",
+      "countermeasures": "Pre-encounter RPG resistance, compatible equipment and selected class/species protection reduce exposure. All effects are temporary and symmetric game modifiers, not real survival instructions.",
+      "status": "exhausted",
+      "duration": 2,
+      "interval": 4,
+      "resistance_type": "environmental",
+      "class_protection": {
+        "mountaineer": 0.24,
+        "wilderness_guide": 0.24
+      },
+      "species_protection": {
+        "spectral_ancients": 0.24
+      },
+      "resource_penalty": 1,
+      "damage_modifiers": {
+        "environmental": 0.05
+      }
+    },
+    "heavy_rain": {
+      "name": "Heavy Rain",
+      "description": "The imagined rain briefly reduces precision.",
+      "countermeasures": "Pre-encounter RPG resistance, compatible equipment and selected class/species protection reduce exposure. All effects are temporary and symmetric game modifiers, not real survival instructions.",
+      "status": "disoriented",
+      "duration": 2,
+      "interval": 4,
+      "resistance_type": "environmental",
+      "class_protection": {
+        "naturalist": 0.24,
+        "navigator": 0.24
+      },
+      "species_protection": {
+        "living_statues": 0.24
+      },
+      "resource_penalty": 0,
+      "damage_modifiers": {
+        "fire": -0.08
+      }
+    },
+    "sandstorm": {
+      "name": "Sandstorm",
+      "description": "The fictional sandstorm briefly reduces visibility.",
+      "countermeasures": "Pre-encounter RPG resistance, compatible equipment and selected class/species protection reduce exposure. All effects are temporary and symmetric game modifiers, not real survival instructions.",
+      "status": "sandblinded",
+      "duration": 2,
+      "interval": 4,
+      "resistance_type": "sand",
+      "class_protection": {
+        "wilderness_guide": 0.24,
+        "cartographer": 0.24
+      },
+      "species_protection": {
+        "sandborn": 0.24,
+        "stone_guardians": 0.24
+      },
+      "resource_penalty": 0,
+      "damage_modifiers": {
+        "sand": 0.08
+      }
+    },
+    "darkness": {
+      "name": "Darkness",
+      "description": "The imagined darkness briefly reduces perception.",
+      "countermeasures": "Pre-encounter RPG resistance, compatible equipment and selected class/species protection reduce exposure. All effects are temporary and symmetric game modifiers, not real survival instructions.",
+      "status": "sandblinded",
+      "duration": 2,
+      "interval": 4,
+      "resistance_type": "environmental",
+      "class_protection": {
+        "explorer": 0.24,
+        "photographer": 0.24
+      },
+      "species_protection": {
+        "spectral_ancients": 0.24,
+        "serpent_kin": 0.24
+      },
+      "resource_penalty": 0,
+      "damage_modifiers": {
+        "spectral": 0.06
+      }
+    },
+    "spectral_disturbance": {
+      "name": "Spectral Disturbance",
+      "description": "An imaginary reflection causes temporary uncertainty.",
+      "countermeasures": "Pre-encounter RPG resistance, compatible equipment and selected class/species protection reduce exposure. All effects are temporary and symmetric game modifiers, not real survival instructions.",
+      "status": "spirit_marked",
+      "duration": 2,
+      "interval": 4,
+      "resistance_type": "spectral",
+      "class_protection": {
+        "medium": 0.24,
+        "occult_scholar": 0.24
+      },
+      "species_protection": {
+        "spectral_ancients": 0.24,
+        "revenants": 0.24
+      },
+      "resource_penalty": 1,
+      "damage_modifiers": {
+        "spectral": 0.08
+      }
+    },
+    "ancient_aura": {
+      "name": "Ancient Aura",
+      "description": "The fantastic prism aura changes supernatural resource pressure.",
+      "countermeasures": "Pre-encounter RPG resistance, compatible equipment and selected class/species protection reduce exposure. All effects are temporary and symmetric game modifiers, not real survival instructions.",
+      "status": "cursed",
+      "duration": 2,
+      "interval": 4,
+      "resistance_type": "arcane",
+      "class_protection": {
+        "relic_channeler": 0.24,
+        "cursebreaker": 0.24
+      },
+      "species_protection": {
+        "immortals": 0.24,
+        "cursed_ones": 0.24
+      },
+      "resource_penalty": 0,
+      "damage_modifiers": {
+        "arcane": 0.08
+      }
+    },
+    "unstable_terrain": {
+      "name": "Unstable Terrain",
+      "description": "The fantastic chamber briefly changes defensive readiness.",
+      "countermeasures": "Pre-encounter RPG resistance, compatible equipment and selected class/species protection reduce exposure. All effects are temporary and symmetric game modifiers, not real survival instructions.",
+      "status": "weakened",
+      "duration": 2,
+      "interval": 4,
+      "resistance_type": "environmental",
+      "class_protection": {
+        "wilderness_guide": 0.24,
+        "mountaineer": 0.24
+      },
+      "species_protection": {
+        "stone_guardians": 0.24
+      },
+      "resource_penalty": 0,
+      "damage_modifiers": {
+        "environmental": 0.08
+      }
+    },
+    "tropical_humidity": {
+      "name": "Tropical Humidity",
+      "description": "The fictional atmosphere briefly strains supplies and stamina ratings.",
+      "countermeasures": "Pre-encounter RPG resistance, compatible equipment and selected class/species protection reduce exposure. All effects are temporary and symmetric game modifiers, not real survival instructions.",
+      "status": "exhausted",
+      "duration": 2,
+      "interval": 4,
+      "resistance_type": "environmental",
+      "class_protection": {
+        "naturalist": 0.24,
+        "quartermaster": 0.24
+      },
+      "species_protection": {
+        "elemental_guardians": 0.24
+      },
+      "resource_penalty": 1,
+      "damage_modifiers": {
+        "environmental": 0.05
+      }
+    }
+  },
+  "scenes": {
+    "egypt": "sandstorm",
+    "mesopotamia": "extreme_heat",
+    "amazon_basin": "tropical_humidity",
+    "andes": "high_altitude",
+    "himalayas": "high_altitude",
+    "central_asian_deserts": "extreme_heat",
+    "mediterranean": "heavy_rain",
+    "southeast_asia": "tropical_humidity",
+    "arctic": "freezing_cold",
+    "antarctica": "freezing_cold",
+    "atlantic_depths": "spectral_disturbance",
+    "unknown_territories": "ancient_aura",
+    "desert_camp": "extreme_heat",
+    "temple_hall": "ancient_aura",
+    "forgotten_library": "darkness",
+    "rainforest": "heavy_rain",
+    "mountain_expedition": "high_altitude",
+    "volcanic_island": "unstable_terrain",
+    "frozen_cave": "freezing_cold",
+    "sunken_ruins": "spectral_disturbance",
+    "burial_chamber": "darkness",
+    "observatory": "spectral_disturbance",
+    "ancient_complex": "ancient_aura"
+  }
+}

@@ -1,0 +1,1289 @@
+[
+  {
+    "id": "challenge_paradox_of_certainty",
+    "name": "The Certainty Examiner",
+    "description": "A fictional examiner introduces a prepared counterexample and tests the circle’s ability to hold and revise arguments.",
+    "background": "paradox_of_certainty",
+    "color": "#ac927a",
+    "faction_id": "skeptics",
+    "archetype": "skeptic",
+    "gender": "female",
+    "groups": {
+      "origin_region": "athens",
+      "professional_background": "teacher",
+      "specialization": "ethical_reasoning"
+    },
+    "minion_faction_id": "atomists",
+    "minion_archetype": "mediator",
+    "minion_gender": "male",
+    "minion_groups": {
+      "origin_region": "corinth",
+      "professional_background": "mathematician",
+      "specialization": "nature_study"
+    },
+    "rank": 2,
+    "level": 6,
+    "hp_factor": 1.45,
+    "attack_factor": 0.9,
+    "portrait_hint": "The Certainty Examiner; A fictional examiner introduces a prepared counterexample and tests the circle’s ability to hold and revise arguments.; Skeptic; Skeptics; Athens; Teacher; Ethical reasoning; original adult fictional philosopher in an imagined Greek antiquity, peaceful scholarly posture, classical garments and writing objects, varied natural facial features and ages, traditional richly textured oil painting inspired by Renaissance compositions of antiquity; no weapons, no violence, no depiction of a known historical person or reproduction of a famous painting",
+    "set_id": "challenge_paradox_of_certainty_set",
+    "set_name": "Certainty Examiner Study Set",
+    "resistances": {
+      "deduction": 0.13,
+      "logic": -0.08
+    },
+    "phases": [
+      {
+        "name": "Check the Support",
+        "description": "One temporary positive effect on each active opposing participant is neutralised; no learned skill or property is lost.",
+        "telegraph": "One temporary positive effect on each active opposing participant is neutralised; no learned skill or property is lost.",
+        "threshold": 1,
+        "mechanic": "purge",
+        "power": 1,
+        "defense": 1.09,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "theme": "deduction"
+      },
+      {
+        "name": "Evidence Review",
+        "description": "A small amount of Evidence is consumed; preserve enough for later reasoning.",
+        "telegraph": "A small amount of Evidence is consumed; preserve enough for later reasoning.",
+        "threshold": 0.62,
+        "mechanic": "resource_drain",
+        "power": 2,
+        "defense": 1.04,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "theme": "deduction",
+        "resource": "evidence"
+      },
+      {
+        "name": "Focused Question",
+        "description": "A precise defined argument has an impact on the current highest-Resolve opposing speaker. Their dignity is unchanged.",
+        "telegraph": "A precise defined argument has an impact on the current highest-Resolve opposing speaker. Their dignity is unchanged.",
+        "threshold": 0.28,
+        "mechanic": "strike",
+        "power": 0.07,
+        "defense": 0.98,
+        "attack": 1.07,
+        "initiative": 1.04,
+        "theme": "deduction",
+        "damage_type": "deduction"
+      }
+    ]
+  },
+  {
+    "id": "challenge_unanswerable_question",
+    "name": "The Patient Questioner",
+    "description": "A courteous questioner accepts unresolved observations while testing whether the team can recognise its limits.",
+    "background": "unanswerable_question",
+    "color": "#83967e",
+    "faction_id": "cynics",
+    "archetype": "questioner",
+    "gender": "male",
+    "groups": {
+      "origin_region": "sparta",
+      "professional_background": "traveler",
+      "specialization": "formal_logic"
+    },
+    "minion_faction_id": "eleatics",
+    "minion_archetype": "ethicist",
+    "minion_gender": "female",
+    "minion_groups": {
+      "origin_region": "thebes",
+      "professional_background": "artisan",
+      "specialization": "number_theory"
+    },
+    "rank": 2,
+    "level": 11,
+    "hp_factor": 1.51,
+    "attack_factor": 0.93,
+    "portrait_hint": "The Patient Questioner; A courteous questioner accepts unresolved observations while testing whether the team can recognise its limits.; Questioner; Cynics; Sparta; Traveler; Formal logic; original adult fictional philosopher in an imagined Greek antiquity, peaceful scholarly posture, classical garments and writing objects, varied natural facial features and ages, traditional richly textured oil painting inspired by Renaissance compositions of antiquity; no weapons, no violence, no depiction of a known historical person or reproduction of a famous painting",
+    "set_id": "challenge_unanswerable_question_set",
+    "set_name": "Patient Questioner Study Set",
+    "resistances": {
+      "reflection": 0.13,
+      "logic": -0.08
+    },
+    "phases": [
+      {
+        "name": "A Request to Reconsider",
+        "description": "A defined argument condition slows the exchange without denying the next opportunity to participate.",
+        "telegraph": "A defined argument condition slows the exchange without denying the next opportunity to participate.",
+        "threshold": 1,
+        "mechanic": "debuff",
+        "power": 1,
+        "defense": 1.09,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "theme": "reflection",
+        "status": "weakened"
+      },
+      {
+        "name": "Calm Reflection",
+        "description": "A small amount of composure is restored. The exchange remains finite.",
+        "telegraph": "A small amount of composure is restored. The exchange remains finite.",
+        "threshold": 0.62,
+        "mechanic": "repair",
+        "power": 0.05,
+        "defense": 1.04,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "theme": "reflection"
+      },
+      {
+        "name": "Check the Support",
+        "description": "One temporary positive effect on each active opposing participant is neutralised; no learned skill or property is lost.",
+        "telegraph": "One temporary positive effect on each active opposing participant is neutralised; no learned skill or property is lost.",
+        "threshold": 0.28,
+        "mechanic": "purge",
+        "power": 1,
+        "defense": 0.98,
+        "attack": 1.07,
+        "initiative": 1.04,
+        "theme": "reflection"
+      }
+    ]
+  },
+  {
+    "id": "challenge_assembly_of_contradictions",
+    "name": "The Assembly Moderator",
+    "description": "A mediator reviews competing positions, gives time for reflection and measures the fictional exchange.",
+    "background": "assembly_of_contradictions",
+    "color": "#ae9074",
+    "faction_id": "stoics",
+    "archetype": "mediator",
+    "gender": "male",
+    "groups": {
+      "origin_region": "corinth",
+      "professional_background": "mathematician",
+      "specialization": "nature_study"
+    },
+    "minion_faction_id": "heracliteans",
+    "minion_archetype": "historian",
+    "minion_gender": "nonbinary",
+    "minion_groups": {
+      "origin_region": "miletus",
+      "professional_background": "poet",
+      "specialization": "geometry"
+    },
+    "rank": 2,
+    "level": 16,
+    "hp_factor": 1.57,
+    "attack_factor": 0.95,
+    "portrait_hint": "The Assembly Moderator; A mediator reviews competing positions, gives time for reflection and measures the fictional exchange.; Mediator; Stoics; Corinth; Mathematician; Study of nature; original adult fictional philosopher in an imagined Greek antiquity, peaceful scholarly posture, classical garments and writing objects, varied natural facial features and ages, traditional richly textured oil painting inspired by Renaissance compositions of antiquity; no weapons, no violence, no depiction of a known historical person or reproduction of a famous painting",
+    "set_id": "challenge_assembly_of_contradictions_set",
+    "set_name": "Assembly Moderator Study Set",
+    "resistances": {
+      "ethics": 0.13,
+      "logic": -0.08
+    },
+    "phases": [
+      {
+        "name": "Careful Qualification",
+        "description": "A bounded temporary Resolve reserve supports the speaker. Acknowledge the qualification.",
+        "telegraph": "A bounded temporary Resolve reserve supports the speaker. Acknowledge the qualification.",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.09,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "theme": "ethics",
+        "entry_shield": 0.06
+      },
+      {
+        "name": "Evidence Review",
+        "description": "A small amount of Evidence is consumed; preserve enough for later reasoning.",
+        "telegraph": "A small amount of Evidence is consumed; preserve enough for later reasoning.",
+        "threshold": 0.62,
+        "mechanic": "resource_drain",
+        "power": 2,
+        "defense": 1.04,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "theme": "ethics",
+        "resource": "evidence"
+      },
+      {
+        "name": "Collective Question",
+        "description": "A bounded public question reaches the active opposing participants.",
+        "telegraph": "A bounded public question reaches the active opposing participants.",
+        "threshold": 0.28,
+        "mechanic": "pulse",
+        "power": 0.07,
+        "defense": 0.98,
+        "attack": 1.07,
+        "initiative": 1.04,
+        "theme": "ethics",
+        "damage_type": "ethics"
+      }
+    ]
+  },
+  {
+    "id": "challenge_infinite_regress",
+    "name": "The Examiner of Further Reasons",
+    "description": "A bounded sequence of requests for reasons tests internal consistency without asking participants to solve an infinite real problem.",
+    "background": "infinite_regress",
+    "color": "#a39b85",
+    "faction_id": "eleatics",
+    "archetype": "logician",
+    "gender": "female",
+    "groups": {
+      "origin_region": "thebes",
+      "professional_background": "artisan",
+      "specialization": "number_theory"
+    },
+    "minion_faction_id": "cyrenaics",
+    "minion_archetype": "geometer",
+    "minion_gender": "female",
+    "minion_groups": {
+      "origin_region": "ephesus",
+      "professional_background": "physician",
+      "specialization": "public_affairs"
+    },
+    "rank": 3,
+    "level": 21,
+    "hp_factor": 1.63,
+    "attack_factor": 0.98,
+    "portrait_hint": "The Examiner of Further Reasons; A bounded sequence of requests for reasons tests internal consistency without asking participants to solve an infinite real problem.; Logician; Eleatics; Thebes; Artisan; Number patterns; original adult fictional philosopher in an imagined Greek antiquity, peaceful scholarly posture, classical garments and writing objects, varied natural facial features and ages, traditional richly textured oil painting inspired by Renaissance compositions of antiquity; no weapons, no violence, no depiction of a known historical person or reproduction of a famous painting",
+    "set_id": "challenge_infinite_regress_set",
+    "set_name": "Examiner of Further Reasons Study Set",
+    "resistances": {
+      "logic": 0.13,
+      "reflection": -0.08
+    },
+    "phases": [
+      {
+        "name": "A Moment to Think",
+        "description": "A bounded action point delay leaves alternative actions available.",
+        "telegraph": "A bounded action point delay leaves alternative actions available.",
+        "threshold": 1,
+        "mechanic": "drain",
+        "power": 1,
+        "defense": 1.09,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "theme": "logic"
+      },
+      {
+        "name": "Careful Qualification",
+        "description": "A bounded temporary Resolve reserve supports the speaker. Acknowledge the qualification.",
+        "telegraph": "A bounded temporary Resolve reserve supports the speaker. Acknowledge the qualification.",
+        "threshold": 0.62,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.04,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "theme": "logic",
+        "entry_shield": 0.06
+      },
+      {
+        "name": "Focused Question",
+        "description": "A precise defined argument has an impact on the current highest-Resolve opposing speaker. Their dignity is unchanged.",
+        "telegraph": "A precise defined argument has an impact on the current highest-Resolve opposing speaker. Their dignity is unchanged.",
+        "threshold": 0.28,
+        "mechanic": "strike",
+        "power": 0.07,
+        "defense": 0.98,
+        "attack": 1.07,
+        "initiative": 1.04,
+        "theme": "logic",
+        "damage_type": "logic"
+      }
+    ]
+  },
+  {
+    "id": "challenge_labyrinth_of_premises",
+    "name": "The Path of Premises Tutor",
+    "description": "A teacher offers a sequence of defined premises and challenges the circle to explain their relations.",
+    "background": "labyrinth_of_premises",
+    "color": "#8d9d78",
+    "faction_id": "platonists",
+    "archetype": "dialectician",
+    "gender": "nonbinary",
+    "groups": {
+      "origin_region": "miletus",
+      "professional_background": "poet",
+      "specialization": "geometry"
+    },
+    "minion_faction_id": "sophists",
+    "minion_archetype": "empirical_observer",
+    "minion_gender": "male",
+    "minion_groups": {
+      "origin_region": "samos",
+      "professional_background": "merchant",
+      "specialization": "rhetorical_form"
+    },
+    "rank": 3,
+    "level": 26,
+    "hp_factor": 1.45,
+    "attack_factor": 0.9,
+    "portrait_hint": "The Path of Premises Tutor; A teacher offers a sequence of defined premises and challenges the circle to explain their relations.; Dialectician; Platonists; Miletus; Poet; Geometry; original adult fictional philosopher in an imagined Greek antiquity, peaceful scholarly posture, classical garments and writing objects, varied natural facial features and ages, traditional richly textured oil painting inspired by Renaissance compositions of antiquity; no weapons, no violence, no depiction of a known historical person or reproduction of a famous painting",
+    "set_id": "challenge_labyrinth_of_premises_set",
+    "set_name": "Path of Premises Tutor Study Set",
+    "resistances": {
+      "analogy": 0.13,
+      "logic": -0.08
+    },
+    "phases": [
+      {
+        "name": "Calm Reflection",
+        "description": "A small amount of composure is restored. The exchange remains finite.",
+        "telegraph": "A small amount of composure is restored. The exchange remains finite.",
+        "threshold": 1,
+        "mechanic": "repair",
+        "power": 0.05,
+        "defense": 1.09,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "theme": "analogy"
+      },
+      {
+        "name": "Review the Assumptions",
+        "description": "A bounded argument impact and temporary reflection condition affect the exchange.",
+        "telegraph": "A bounded argument impact and temporary reflection condition affect the exchange.",
+        "threshold": 0.62,
+        "mechanic": "pulse_debuff",
+        "power": 0.07,
+        "defense": 1.04,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "theme": "analogy",
+        "damage_type": "analogy",
+        "status": "contradiction"
+      },
+      {
+        "name": "Evidence Review",
+        "description": "A small amount of Evidence is consumed; preserve enough for later reasoning.",
+        "telegraph": "A small amount of Evidence is consumed; preserve enough for later reasoning.",
+        "threshold": 0.28,
+        "mechanic": "resource_drain",
+        "power": 2,
+        "defense": 0.98,
+        "attack": 1.07,
+        "initiative": 1.04,
+        "theme": "analogy",
+        "resource": "evidence"
+      }
+    ]
+  },
+  {
+    "id": "challenge_symposium_twelve_schools",
+    "name": "The Symposium Facilitator",
+    "description": "A facilitator preserves room for different viewpoints and challenges the team to work through a shared structure.",
+    "background": "symposium_twelve_schools",
+    "color": "#b49b84",
+    "faction_id": "epicureans",
+    "archetype": "interdisciplinary_scholar",
+    "gender": "female",
+    "groups": {
+      "origin_region": "ephesus",
+      "professional_background": "physician",
+      "specialization": "public_affairs"
+    },
+    "minion_faction_id": "stoics",
+    "minion_archetype": "archivist",
+    "minion_gender": "male",
+    "minion_groups": {
+      "origin_region": "rhodes",
+      "professional_background": "historian",
+      "specialization": "knowledge_study"
+    },
+    "rank": 3,
+    "level": 31,
+    "hp_factor": 1.51,
+    "attack_factor": 0.93,
+    "portrait_hint": "The Symposium Facilitator; A facilitator preserves room for different viewpoints and challenges the team to work through a shared structure.; Interdisciplinary Scholar; Epicureans; Ephesus; Physician; Public affairs; original adult fictional philosopher in an imagined Greek antiquity, peaceful scholarly posture, classical garments and writing objects, varied natural facial features and ages, traditional richly textured oil painting inspired by Renaissance compositions of antiquity; no weapons, no violence, no depiction of a known historical person or reproduction of a famous painting",
+    "set_id": "challenge_symposium_twelve_schools_set",
+    "set_name": "Symposium Facilitator Study Set",
+    "resistances": {
+      "rhetoric": 0.13,
+      "logic": -0.08
+    },
+    "phases": [
+      {
+        "name": "Careful Qualification",
+        "description": "A bounded temporary Resolve reserve supports the speaker. Acknowledge the qualification.",
+        "telegraph": "A bounded temporary Resolve reserve supports the speaker. Acknowledge the qualification.",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.09,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "theme": "rhetoric",
+        "entry_shield": 0.06
+      },
+      {
+        "name": "Calm Reflection",
+        "description": "A small amount of composure is restored. The exchange remains finite.",
+        "telegraph": "A small amount of composure is restored. The exchange remains finite.",
+        "threshold": 0.62,
+        "mechanic": "repair",
+        "power": 0.05,
+        "defense": 1.04,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "theme": "rhetoric"
+      },
+      {
+        "name": "A Request to Reconsider",
+        "description": "A defined argument condition slows the exchange without denying the next opportunity to participate.",
+        "telegraph": "A defined argument condition slows the exchange without denying the next opportunity to participate.",
+        "threshold": 0.28,
+        "mechanic": "debuff",
+        "power": 1,
+        "defense": 0.98,
+        "attack": 1.07,
+        "initiative": 1.04,
+        "theme": "rhetoric",
+        "status": "reconsidering"
+      }
+    ]
+  },
+  {
+    "id": "challenge_great_examination",
+    "name": "The Marble Academy Examiner",
+    "description": "An original examiner offers a sequence of authored abstract examples whose internal rules remain visible.",
+    "background": "great_examination",
+    "color": "#c4b397",
+    "faction_id": "peripatetics",
+    "archetype": "systematic_thinker",
+    "gender": "male",
+    "groups": {
+      "origin_region": "samos",
+      "professional_background": "merchant",
+      "specialization": "rhetorical_form"
+    },
+    "minion_faction_id": "cynics",
+    "minion_archetype": "rhetorician",
+    "minion_gender": "female",
+    "minion_groups": {
+      "origin_region": "thessaly",
+      "professional_background": "astronomer",
+      "specialization": "literary_study"
+    },
+    "rank": 4,
+    "level": 36,
+    "hp_factor": 1.57,
+    "attack_factor": 0.95,
+    "portrait_hint": "The Marble Academy Examiner; An original examiner offers a sequence of authored abstract examples whose internal rules remain visible.; Systematic Thinker; Peripatetics; Samos; Merchant; Rhetorical form; original adult fictional philosopher in an imagined Greek antiquity, peaceful scholarly posture, classical garments and writing objects, varied natural facial features and ages, traditional richly textured oil painting inspired by Renaissance compositions of antiquity; no weapons, no violence, no depiction of a known historical person or reproduction of a famous painting",
+    "set_id": "challenge_great_examination_set",
+    "set_name": "Marble Academy Examiner Study Set",
+    "resistances": {
+      "logic": 0.13,
+      "reflection": -0.08
+    },
+    "phases": [
+      {
+        "name": "Evidence Review",
+        "description": "A small amount of Evidence is consumed; preserve enough for later reasoning.",
+        "telegraph": "A small amount of Evidence is consumed; preserve enough for later reasoning.",
+        "threshold": 1,
+        "mechanic": "resource_drain",
+        "power": 2,
+        "defense": 1.09,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "theme": "logic",
+        "resource": "evidence"
+      },
+      {
+        "name": "Check the Support",
+        "description": "One temporary positive effect on each active opposing participant is neutralised; no learned skill or property is lost.",
+        "telegraph": "One temporary positive effect on each active opposing participant is neutralised; no learned skill or property is lost.",
+        "threshold": 0.62,
+        "mechanic": "purge",
+        "power": 1,
+        "defense": 1.04,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "theme": "logic"
+      },
+      {
+        "name": "Collective Question",
+        "description": "A bounded public question reaches the active opposing participants.",
+        "telegraph": "A bounded public question reaches the active opposing participants.",
+        "threshold": 0.28,
+        "mechanic": "pulse",
+        "power": 0.07,
+        "defense": 0.98,
+        "attack": 1.07,
+        "initiative": 1.04,
+        "theme": "logic",
+        "damage_type": "logic"
+      }
+    ]
+  },
+  {
+    "id": "challenge_limits_of_knowledge",
+    "name": "The Keeper of Unsettled Questions",
+    "description": "A scholar asks which part of the defined example remains unsupported. Admitting the limit is compatible with success.",
+    "background": "limits_of_knowledge",
+    "color": "#849c9d",
+    "faction_id": "skeptics",
+    "archetype": "epistemologist",
+    "gender": "male",
+    "groups": {
+      "origin_region": "rhodes",
+      "professional_background": "historian",
+      "specialization": "knowledge_study"
+    },
+    "minion_faction_id": "skeptics",
+    "minion_archetype": "questioner",
+    "minion_gender": "nonbinary",
+    "minion_groups": {
+      "origin_region": "macedon",
+      "professional_background": "geometer",
+      "specialization": "history"
+    },
+    "rank": 4,
+    "level": 41,
+    "hp_factor": 1.63,
+    "attack_factor": 0.98,
+    "portrait_hint": "The Keeper of Unsettled Questions; A scholar asks which part of the defined example remains unsupported. Admitting the limit is compatible with success.; Epistemologist; Skeptics; Rhodes; Historian; Study of knowledge; original adult fictional philosopher in an imagined Greek antiquity, peaceful scholarly posture, classical garments and writing objects, varied natural facial features and ages, traditional richly textured oil painting inspired by Renaissance compositions of antiquity; no weapons, no violence, no depiction of a known historical person or reproduction of a famous painting",
+    "set_id": "challenge_limits_of_knowledge_set",
+    "set_name": "Keeper of Unsettled Questions Study Set",
+    "resistances": {
+      "observation": 0.13,
+      "logic": -0.08
+    },
+    "phases": [
+      {
+        "name": "Check the Support",
+        "description": "One temporary positive effect on each active opposing participant is neutralised; no learned skill or property is lost.",
+        "telegraph": "One temporary positive effect on each active opposing participant is neutralised; no learned skill or property is lost.",
+        "threshold": 1,
+        "mechanic": "purge",
+        "power": 1,
+        "defense": 1.09,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "theme": "observation"
+      },
+      {
+        "name": "Thoughtful Reply",
+        "description": "A defined response changes opposing Resolve and removes one action point temporarily.",
+        "telegraph": "A defined response changes opposing Resolve and removes one action point temporarily.",
+        "threshold": 0.62,
+        "mechanic": "feedback",
+        "power": 0.07,
+        "defense": 1.04,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "theme": "observation",
+        "damage_type": "observation"
+      },
+      {
+        "name": "Calm Reflection",
+        "description": "A small amount of composure is restored. The exchange remains finite.",
+        "telegraph": "A small amount of composure is restored. The exchange remains finite.",
+        "threshold": 0.28,
+        "mechanic": "repair",
+        "power": 0.05,
+        "defense": 0.98,
+        "attack": 1.07,
+        "initiative": 1.04,
+        "theme": "observation"
+      }
+    ]
+  },
+  {
+    "id": "boss_first_principles",
+    "name": "Thaleia Meles, the First Principles Tutor",
+    "description": "Thaleia tests whether the circle can distinguish a stated premise, an inference and a conclusion in a predefined game structure.",
+    "background": "marble_academy",
+    "color": "#c2ad8d",
+    "faction_id": "stoics",
+    "archetype": "teacher",
+    "gender": "female",
+    "groups": {
+      "origin_region": "corinth",
+      "professional_background": "astronomer",
+      "specialization": "literary_study"
+    },
+    "minion_faction_id": "epicureans",
+    "minion_archetype": "metaphysician",
+    "minion_gender": "female",
+    "minion_groups": {
+      "origin_region": "crete",
+      "professional_background": "legal_scholar",
+      "specialization": "astronomy"
+    },
+    "rank": 4,
+    "level": 46,
+    "hp_factor": 1.77,
+    "attack_factor": 0.9,
+    "portrait_hint": "Thaleia Meles, the First Principles Tutor; Thaleia tests whether the circle can distinguish a stated premise, an inference and a conclusion in a predefined game structure.; Teacher; Stoics; Corinth; Astronomer; Literary inquiry; original adult fictional philosopher in an imagined Greek antiquity, peaceful scholarly posture, classical garments and writing objects, varied natural facial features and ages, traditional richly textured oil painting inspired by Renaissance compositions of antiquity; no weapons, no violence, no depiction of a known historical person or reproduction of a famous painting",
+    "set_id": "boss_first_principles_set",
+    "set_name": "Thaleia Meles Study Set",
+    "resistances": {
+      "deduction": 0.13,
+      "logic": -0.08
+    },
+    "phases": [
+      {
+        "name": "Define the Question",
+        "description": "A bounded temporary Resolve reserve supports the speaker. Acknowledge the qualification.",
+        "telegraph": "A bounded temporary Resolve reserve supports the speaker. Acknowledge the qualification.",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.09,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "theme": "deduction",
+        "entry_shield": 0.06
+      },
+      {
+        "name": "Question the Assumption",
+        "description": "A defined argument condition slows the exchange without denying the next opportunity to participate.",
+        "telegraph": "A defined argument condition slows the exchange without denying the next opportunity to participate.",
+        "threshold": 0.72,
+        "mechanic": "debuff",
+        "power": 1,
+        "defense": 1.04,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "theme": "deduction",
+        "status": "questioned"
+      },
+      {
+        "name": "Reconsider the Support",
+        "description": "One temporary positive effect on each active opposing participant is neutralised; no learned skill or property is lost.",
+        "telegraph": "One temporary positive effect on each active opposing participant is neutralised; no learned skill or property is lost.",
+        "threshold": 0.44,
+        "mechanic": "purge",
+        "power": 1,
+        "defense": 0.98,
+        "attack": 1.07,
+        "initiative": 1.04,
+        "theme": "deduction"
+      },
+      {
+        "name": "Conclude the Example",
+        "description": "A precise defined argument has an impact on the current highest-Resolve opposing speaker. Their dignity is unchanged.",
+        "telegraph": "A precise defined argument has an impact on the current highest-Resolve opposing speaker. Their dignity is unchanged.",
+        "threshold": 0.22,
+        "mechanic": "strike",
+        "power": 0.07,
+        "defense": 0.93,
+        "attack": 1.11,
+        "initiative": 1.06,
+        "theme": "deduction",
+        "damage_type": "deduction"
+      }
+    ]
+  },
+  {
+    "id": "boss_patient_doubter",
+    "name": "Menon Aster, the Patient Doubter",
+    "description": "A respectful rival alternates between reviewing temporary advantages, posing questions, and inviting reconsideration.",
+    "background": "school_of_questions",
+    "color": "#8a987e",
+    "faction_id": "skeptics",
+    "archetype": "skeptic",
+    "gender": "male",
+    "groups": {
+      "origin_region": "athens",
+      "professional_background": "geometer",
+      "specialization": "history"
+    },
+    "minion_faction_id": "platonists",
+    "minion_archetype": "legal_thinker",
+    "minion_gender": "male",
+    "minion_groups": {
+      "origin_region": "cyrene",
+      "professional_background": "artist",
+      "specialization": "mediation"
+    },
+    "rank": 5,
+    "level": 51,
+    "hp_factor": 1.83,
+    "attack_factor": 0.93,
+    "portrait_hint": "Menon Aster, the Patient Doubter; A respectful rival alternates between reviewing temporary advantages, posing questions, and inviting reconsideration.; Skeptic; Skeptics; Athens; Geometer; Historical inquiry; original adult fictional philosopher in an imagined Greek antiquity, peaceful scholarly posture, classical garments and writing objects, varied natural facial features and ages, traditional richly textured oil painting inspired by Renaissance compositions of antiquity; no weapons, no violence, no depiction of a known historical person or reproduction of a famous painting",
+    "set_id": "boss_patient_doubter_set",
+    "set_name": "Menon Aster Study Set",
+    "resistances": {
+      "reflection": 0.13,
+      "logic": -0.08
+    },
+    "phases": [
+      {
+        "name": "Suspend Judgment",
+        "description": "One temporary positive effect on each active opposing participant is neutralised; no learned skill or property is lost.",
+        "telegraph": "One temporary positive effect on each active opposing participant is neutralised; no learned skill or property is lost.",
+        "threshold": 1,
+        "mechanic": "purge",
+        "power": 1,
+        "defense": 1.09,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "theme": "reflection"
+      },
+      {
+        "name": "Test the Evidence",
+        "description": "A small amount of Evidence is consumed; preserve enough for later reasoning.",
+        "telegraph": "A small amount of Evidence is consumed; preserve enough for later reasoning.",
+        "threshold": 0.72,
+        "mechanic": "resource_drain",
+        "power": 2,
+        "defense": 1.04,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "theme": "reflection",
+        "resource": "evidence"
+      },
+      {
+        "name": "Invite a Correction",
+        "description": "A defined argument condition slows the exchange without denying the next opportunity to participate.",
+        "telegraph": "A defined argument condition slows the exchange without denying the next opportunity to participate.",
+        "threshold": 0.44,
+        "mechanic": "debuff",
+        "power": 1,
+        "defense": 0.98,
+        "attack": 1.07,
+        "initiative": 1.04,
+        "theme": "reflection",
+        "status": "weakened"
+      },
+      {
+        "name": "Acknowledge the Reply",
+        "description": "A defined response changes opposing Resolve and removes one action point temporarily.",
+        "telegraph": "A defined response changes opposing Resolve and removes one action point temporarily.",
+        "threshold": 0.22,
+        "mechanic": "feedback",
+        "power": 0.07,
+        "defense": 0.93,
+        "attack": 1.11,
+        "initiative": 1.06,
+        "theme": "reflection",
+        "damage_type": "reflection"
+      }
+    ]
+  },
+  {
+    "id": "boss_public_orator",
+    "name": "Kallista Neris, the Public Orator",
+    "description": "Kallista asks the circle to separate audience recognition from coherence in a formal, friendly public debate.",
+    "background": "amphitheatre",
+    "color": "#b49a7d",
+    "faction_id": "sophists",
+    "archetype": "rhetorician",
+    "gender": "female",
+    "groups": {
+      "origin_region": "rhodes",
+      "professional_background": "legal_scholar",
+      "specialization": "astronomy"
+    },
+    "minion_faction_id": "peripatetics",
+    "minion_archetype": "interdisciplinary_scholar",
+    "minion_gender": "male",
+    "minion_groups": {
+      "origin_region": "syracuse",
+      "professional_background": "musician",
+      "specialization": "teaching"
+    },
+    "rank": 5,
+    "level": 56,
+    "hp_factor": 1.89,
+    "attack_factor": 0.95,
+    "portrait_hint": "Kallista Neris, the Public Orator; Kallista asks the circle to separate audience recognition from coherence in a formal, friendly public debate.; Rhetorician; Sophists; Rhodes; Legal Scholar; Observation of the sky; original adult fictional philosopher in an imagined Greek antiquity, peaceful scholarly posture, classical garments and writing objects, varied natural facial features and ages, traditional richly textured oil painting inspired by Renaissance compositions of antiquity; no weapons, no violence, no depiction of a known historical person or reproduction of a famous painting",
+    "set_id": "boss_public_orator_set",
+    "set_name": "Kallista Neris Study Set",
+    "resistances": {
+      "rhetoric": 0.13,
+      "logic": -0.08
+    },
+    "phases": [
+      {
+        "name": "The Public Introduction",
+        "description": "A bounded public question reaches the active opposing participants.",
+        "telegraph": "A bounded public question reaches the active opposing participants.",
+        "threshold": 1,
+        "mechanic": "pulse",
+        "power": 0.07,
+        "defense": 1.09,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "theme": "rhetoric",
+        "damage_type": "rhetoric"
+      },
+      {
+        "name": "Patient Qualification",
+        "description": "A bounded temporary Resolve reserve supports the speaker. Acknowledge the qualification.",
+        "telegraph": "A bounded temporary Resolve reserve supports the speaker. Acknowledge the qualification.",
+        "threshold": 0.72,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.04,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "theme": "rhetoric",
+        "entry_shield": 0.06
+      },
+      {
+        "name": "A Pause for the Audience",
+        "description": "A bounded action point delay leaves alternative actions available.",
+        "telegraph": "A bounded action point delay leaves alternative actions available.",
+        "threshold": 0.44,
+        "mechanic": "drain",
+        "power": 1,
+        "defense": 0.98,
+        "attack": 1.07,
+        "initiative": 1.04,
+        "theme": "rhetoric"
+      },
+      {
+        "name": "Reflect on the Speech",
+        "description": "A small amount of composure is restored. The exchange remains finite.",
+        "telegraph": "A small amount of composure is restored. The exchange remains finite.",
+        "threshold": 0.22,
+        "mechanic": "repair",
+        "power": 0.05,
+        "defense": 0.93,
+        "attack": 1.11,
+        "initiative": 1.06,
+        "theme": "rhetoric"
+      }
+    ]
+  },
+  {
+    "id": "boss_geometry",
+    "name": "Lysa of the Marble Academy",
+    "description": "An original examiner presents bounded geometric-pattern arguments, with clearly announced stages.",
+    "background": "hall_of_geometry",
+    "color": "#c0a184",
+    "faction_id": "pythagoreans",
+    "archetype": "geometer",
+    "gender": "female",
+    "groups": {
+      "origin_region": "athens",
+      "professional_background": "artist",
+      "specialization": "mediation"
+    },
+    "minion_faction_id": "pythagoreans",
+    "minion_archetype": "astronomer",
+    "minion_gender": "female",
+    "minion_groups": {
+      "origin_region": "magna_graecia",
+      "professional_background": "natural_observer",
+      "specialization": "metaphysical_inquiry"
+    },
+    "rank": 5,
+    "level": 61,
+    "hp_factor": 1.95,
+    "attack_factor": 0.98,
+    "portrait_hint": "Lysa of the Marble Academy; An original examiner presents bounded geometric-pattern arguments, with clearly announced stages.; Geometer; Pythagoreans; Athens; Artist; Mediation; original adult fictional philosopher in an imagined Greek antiquity, peaceful scholarly posture, classical garments and writing objects, varied natural facial features and ages, traditional richly textured oil painting inspired by Renaissance compositions of antiquity; no weapons, no violence, no depiction of a known historical person or reproduction of a famous painting",
+    "set_id": "boss_geometry_set",
+    "set_name": "Lysa of the Marble Academy Study Set",
+    "resistances": {
+      "logic": 0.13,
+      "reflection": -0.08
+    },
+    "phases": [
+      {
+        "name": "Construct the Pattern",
+        "description": "A bounded temporary Resolve reserve supports the speaker. Acknowledge the qualification.",
+        "telegraph": "A bounded temporary Resolve reserve supports the speaker. Acknowledge the qualification.",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.09,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "theme": "logic",
+        "entry_shield": 0.06
+      },
+      {
+        "name": "Check the Given Values",
+        "description": "A small amount of Evidence is consumed; preserve enough for later reasoning.",
+        "telegraph": "A small amount of Evidence is consumed; preserve enough for later reasoning.",
+        "threshold": 0.72,
+        "mechanic": "resource_drain",
+        "power": 2,
+        "defense": 1.04,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "theme": "logic",
+        "resource": "evidence"
+      },
+      {
+        "name": "Revisit the Diagram",
+        "description": "A small amount of composure is restored. The exchange remains finite.",
+        "telegraph": "A small amount of composure is restored. The exchange remains finite.",
+        "threshold": 0.44,
+        "mechanic": "repair",
+        "power": 0.05,
+        "defense": 0.98,
+        "attack": 1.07,
+        "initiative": 1.04,
+        "theme": "logic"
+      },
+      {
+        "name": "State the Result",
+        "description": "A bounded public question reaches the active opposing participants.",
+        "telegraph": "A bounded public question reaches the active opposing participants.",
+        "threshold": 0.22,
+        "mechanic": "pulse",
+        "power": 0.07,
+        "defense": 0.93,
+        "attack": 1.11,
+        "initiative": 1.06,
+        "theme": "logic",
+        "damage_type": "logic"
+      }
+    ]
+  },
+  {
+    "id": "boss_justice",
+    "name": "Mnesis the Assembly Mediator",
+    "description": "An independent mediator introduces competing fictional civic proposals and maintains fair opportunities for response.",
+    "background": "temple_steps",
+    "color": "#c2ad99",
+    "faction_id": "peripatetics",
+    "archetype": "political_philosopher",
+    "gender": "female",
+    "groups": {
+      "origin_region": "thebes",
+      "professional_background": "musician",
+      "specialization": "teaching"
+    },
+    "minion_faction_id": "atomists",
+    "minion_archetype": "dialectician",
+    "minion_gender": "nonbinary",
+    "minion_groups": {
+      "origin_region": "athens",
+      "professional_background": "free_thinker",
+      "specialization": "ethical_reasoning"
+    },
+    "rank": 6,
+    "level": 66,
+    "hp_factor": 1.77,
+    "attack_factor": 0.9,
+    "portrait_hint": "Mnesis the Assembly Mediator; An independent mediator introduces competing fictional civic proposals and maintains fair opportunities for response.; Political Philosopher; Peripatetics; Thebes; Musician; Teaching methods; original adult fictional philosopher in an imagined Greek antiquity, peaceful scholarly posture, classical garments and writing objects, varied natural facial features and ages, traditional richly textured oil painting inspired by Renaissance compositions of antiquity; no weapons, no violence, no depiction of a known historical person or reproduction of a famous painting",
+    "set_id": "boss_justice_set",
+    "set_name": "Mnesis the Assembly Mediator Study Set",
+    "resistances": {
+      "ethics": 0.13,
+      "logic": -0.08
+    },
+    "phases": [
+      {
+        "name": "Offer a Civic Proposal",
+        "description": "A defined argument condition slows the exchange without denying the next opportunity to participate.",
+        "telegraph": "A defined argument condition slows the exchange without denying the next opportunity to participate.",
+        "threshold": 1,
+        "mechanic": "debuff",
+        "power": 1,
+        "defense": 1.09,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "theme": "ethics",
+        "status": "contradiction"
+      },
+      {
+        "name": "Distinguish the Cases",
+        "description": "One temporary positive effect on each active opposing participant is neutralised; no learned skill or property is lost.",
+        "telegraph": "One temporary positive effect on each active opposing participant is neutralised; no learned skill or property is lost.",
+        "threshold": 0.72,
+        "mechanic": "purge",
+        "power": 1,
+        "defense": 1.04,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "theme": "ethics"
+      },
+      {
+        "name": "Restore Composure",
+        "description": "A small amount of composure is restored. The exchange remains finite.",
+        "telegraph": "A small amount of composure is restored. The exchange remains finite.",
+        "threshold": 0.44,
+        "mechanic": "repair",
+        "power": 0.05,
+        "defense": 0.98,
+        "attack": 1.07,
+        "initiative": 1.04,
+        "theme": "ethics"
+      },
+      {
+        "name": "Examine the Common Evidence",
+        "description": "A small amount of Evidence is consumed; preserve enough for later reasoning.",
+        "telegraph": "A small amount of Evidence is consumed; preserve enough for later reasoning.",
+        "threshold": 0.22,
+        "mechanic": "resource_drain",
+        "power": 2,
+        "defense": 0.93,
+        "attack": 1.11,
+        "initiative": 1.06,
+        "theme": "ethics",
+        "resource": "evidence"
+      }
+    ]
+  },
+  {
+    "id": "boss_good_life",
+    "name": "Philon the Garden Tutor",
+    "description": "A reflective teacher encourages patience and asks participants to support one another through difficult examples.",
+    "background": "garden_of_tranquility",
+    "color": "#879b7a",
+    "faction_id": "epicureans",
+    "archetype": "contemplative",
+    "gender": "male",
+    "groups": {
+      "origin_region": "samos",
+      "professional_background": "natural_observer",
+      "specialization": "metaphysical_inquiry"
+    },
+    "minion_faction_id": "eleatics",
+    "minion_archetype": "orator",
+    "minion_gender": "female",
+    "minion_groups": {
+      "origin_region": "sparta",
+      "professional_background": "former_soldier",
+      "specialization": "formal_logic"
+    },
+    "rank": 6,
+    "level": 71,
+    "hp_factor": 1.83,
+    "attack_factor": 0.93,
+    "portrait_hint": "Philon the Garden Tutor; A reflective teacher encourages patience and asks participants to support one another through difficult examples.; Contemplative; Epicureans; Samos; Natural Observer; Metaphysical inquiry; original adult fictional philosopher in an imagined Greek antiquity, peaceful scholarly posture, classical garments and writing objects, varied natural facial features and ages, traditional richly textured oil painting inspired by Renaissance compositions of antiquity; no weapons, no violence, no depiction of a known historical person or reproduction of a famous painting",
+    "set_id": "boss_good_life_set",
+    "set_name": "Philon the Garden Tutor Study Set",
+    "resistances": {
+      "induction": 0.13,
+      "logic": -0.08
+    },
+    "phases": [
+      {
+        "name": "Quiet Reflection",
+        "description": "A small amount of composure is restored. The exchange remains finite.",
+        "telegraph": "A small amount of composure is restored. The exchange remains finite.",
+        "threshold": 1,
+        "mechanic": "repair",
+        "power": 0.05,
+        "defense": 1.09,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "theme": "induction"
+      },
+      {
+        "name": "Protect the Deliberation",
+        "description": "A bounded temporary Resolve reserve supports the speaker. Acknowledge the qualification.",
+        "telegraph": "A bounded temporary Resolve reserve supports the speaker. Acknowledge the qualification.",
+        "threshold": 0.72,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.04,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "theme": "induction",
+        "entry_shield": 0.06
+      },
+      {
+        "name": "Give a Moment to Think",
+        "description": "A bounded action point delay leaves alternative actions available.",
+        "telegraph": "A bounded action point delay leaves alternative actions available.",
+        "threshold": 0.44,
+        "mechanic": "drain",
+        "power": 1,
+        "defense": 0.98,
+        "attack": 1.07,
+        "initiative": 1.04,
+        "theme": "induction"
+      },
+      {
+        "name": "Compare the Alternatives",
+        "description": "A bounded argument impact and temporary reflection condition affect the exchange.",
+        "telegraph": "A bounded argument impact and temporary reflection condition affect the exchange.",
+        "threshold": 0.22,
+        "mechanic": "pulse_debuff",
+        "power": 0.07,
+        "defense": 0.93,
+        "attack": 1.11,
+        "initiative": 1.06,
+        "theme": "induction",
+        "damage_type": "induction",
+        "status": "reconsidering"
+      }
+    ]
+  },
+  {
+    "id": "boss_synoptic_scholar",
+    "name": "Diodoros Soter, the Synoptic Scholar",
+    "description": "Diodoros compares different authored types of evidence and invites participants to record what remains unresolved.",
+    "background": "symposium_hall",
+    "color": "#a78b7a",
+    "faction_id": "atomists",
+    "archetype": "interdisciplinary_scholar",
+    "gender": "male",
+    "groups": {
+      "origin_region": "miletus",
+      "professional_background": "free_thinker",
+      "specialization": "ethical_reasoning"
+    },
+    "minion_faction_id": "heracliteans",
+    "minion_archetype": "contemplative",
+    "minion_gender": "male",
+    "minion_groups": {
+      "origin_region": "corinth",
+      "professional_background": "playwright",
+      "specialization": "nature_study"
+    },
+    "rank": 6,
+    "level": 76,
+    "hp_factor": 1.89,
+    "attack_factor": 0.95,
+    "portrait_hint": "Diodoros Soter, the Synoptic Scholar; Diodoros compares different authored types of evidence and invites participants to record what remains unresolved.; Interdisciplinary Scholar; Atomists; Miletus; Free Thinker; Ethical reasoning; original adult fictional philosopher in an imagined Greek antiquity, peaceful scholarly posture, classical garments and writing objects, varied natural facial features and ages, traditional richly textured oil painting inspired by Renaissance compositions of antiquity; no weapons, no violence, no depiction of a known historical person or reproduction of a famous painting",
+    "set_id": "boss_synoptic_scholar_set",
+    "set_name": "Diodoros Soter Study Set",
+    "resistances": {
+      "observation": 0.13,
+      "logic": -0.08
+    },
+    "phases": [
+      {
+        "name": "Compare the Observations",
+        "description": "A small amount of Evidence is consumed; preserve enough for later reasoning.",
+        "telegraph": "A small amount of Evidence is consumed; preserve enough for later reasoning.",
+        "threshold": 1,
+        "mechanic": "resource_drain",
+        "power": 2,
+        "defense": 1.09,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "theme": "observation",
+        "resource": "evidence"
+      },
+      {
+        "name": "Check the Assumptions",
+        "description": "A bounded argument impact and temporary reflection condition affect the exchange.",
+        "telegraph": "A bounded argument impact and temporary reflection condition affect the exchange.",
+        "threshold": 0.72,
+        "mechanic": "pulse_debuff",
+        "power": 0.07,
+        "defense": 1.04,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "theme": "observation",
+        "damage_type": "observation",
+        "status": "exposed"
+      },
+      {
+        "name": "Acknowledge the Correction",
+        "description": "One temporary positive effect on each active opposing participant is neutralised; no learned skill or property is lost.",
+        "telegraph": "One temporary positive effect on each active opposing participant is neutralised; no learned skill or property is lost.",
+        "threshold": 0.44,
+        "mechanic": "purge",
+        "power": 1,
+        "defense": 0.98,
+        "attack": 1.07,
+        "initiative": 1.04,
+        "theme": "observation"
+      },
+      {
+        "name": "Publish the Example",
+        "description": "A precise defined argument has an impact on the current highest-Resolve opposing speaker. Their dignity is unchanged.",
+        "telegraph": "A precise defined argument has an impact on the current highest-Resolve opposing speaker. Their dignity is unchanged.",
+        "threshold": 0.22,
+        "mechanic": "strike",
+        "power": 0.07,
+        "defense": 0.93,
+        "attack": 1.11,
+        "initiative": 1.06,
+        "theme": "observation",
+        "damage_type": "observation"
+      }
+    ]
+  },
+  {
+    "id": "boss_grand_symposium",
+    "name": "The Great Symposium Moderator",
+    "description": "A fictional moderator leads the final sequence of defined argument structures, acknowledges corrections and records shared points without declaring any doctrine universally true.",
+    "background": "great_philosophical_forum",
+    "color": "#b69e85",
+    "faction_id": "heracliteans",
+    "archetype": "dialectician",
+    "gender": "male",
+    "groups": {
+      "origin_region": "athens",
+      "professional_background": "former_soldier",
+      "specialization": "formal_logic"
+    },
+    "minion_faction_id": "cyrenaics",
+    "minion_archetype": "teacher",
+    "minion_gender": "male",
+    "minion_groups": {
+      "origin_region": "thebes",
+      "professional_background": "librarian",
+      "specialization": "number_theory"
+    },
+    "rank": 6,
+    "level": 81,
+    "hp_factor": 1.95,
+    "attack_factor": 0.98,
+    "portrait_hint": "The Great Symposium Moderator; A fictional moderator leads the final sequence of defined argument structures, acknowledges corrections and records shared points without declaring any doctrine universally true.; Dialectician; Heracliteans; Athens; Former Soldier; Formal logic; original adult fictional philosopher in an imagined Greek antiquity, peaceful scholarly posture, classical garments and writing objects, varied natural facial features and ages, traditional richly textured oil painting inspired by Renaissance compositions of antiquity; no weapons, no violence, no depiction of a known historical person or reproduction of a famous painting",
+    "set_id": "boss_grand_symposium_set",
+    "set_name": "Great Symposium Moderator Study Set",
+    "resistances": {
+      "analogy": 0.13,
+      "logic": -0.08
+    },
+    "phases": [
+      {
+        "name": "Review the Prior Accounts",
+        "description": "One temporary positive effect on each active opposing participant is neutralised; no learned skill or property is lost.",
+        "telegraph": "One temporary positive effect on each active opposing participant is neutralised; no learned skill or property is lost.",
+        "threshold": 1,
+        "mechanic": "purge",
+        "power": 1,
+        "defense": 1.09,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "theme": "analogy"
+      },
+      {
+        "name": "Leave Time for Reflection",
+        "description": "A bounded action point delay leaves alternative actions available.",
+        "telegraph": "A bounded action point delay leaves alternative actions available.",
+        "threshold": 0.72,
+        "mechanic": "drain",
+        "power": 1,
+        "defense": 1.04,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "theme": "analogy"
+      },
+      {
+        "name": "Keep Room for Dissent",
+        "description": "A bounded temporary Resolve reserve supports the speaker. Acknowledge the qualification.",
+        "telegraph": "A bounded temporary Resolve reserve supports the speaker. Acknowledge the qualification.",
+        "threshold": 0.44,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 0.98,
+        "attack": 1.07,
+        "initiative": 1.04,
+        "theme": "analogy",
+        "entry_shield": 0.06
+      },
+      {
+        "name": "Record the Shared Conclusions",
+        "description": "A bounded argument impact and temporary reflection condition affect the exchange.",
+        "telegraph": "A bounded argument impact and temporary reflection condition affect the exchange.",
+        "threshold": 0.22,
+        "mechanic": "pulse_debuff",
+        "power": 0.07,
+        "defense": 0.93,
+        "attack": 1.11,
+        "initiative": 1.06,
+        "theme": "analogy",
+        "damage_type": "analogy",
+        "status": "marked"
+      }
+    ]
+  }
+]

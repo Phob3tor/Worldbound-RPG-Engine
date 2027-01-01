@@ -1,0 +1,1160 @@
+{
+  "basic_type": "physical",
+  "basic_name": "Fallback Move",
+  "disarm_types": [
+    "physical",
+    "kinetic",
+    "ballistic"
+  ],
+  "revive_cap": 1,
+  "enforce_ability_classes": true,
+  "effect_aware_ai": true,
+  "attrition": {
+    "start": 9,
+    "damage_per_round": 0.05,
+    "damage_cap": 0.85,
+    "recovery_per_round": 0.08,
+    "recovery_cap": 0.8
+  },
+  "max_combo_chain": 2,
+  "status_combos": [
+    {
+      "id": "neon_combo_0",
+      "name": "Abstract Signal Cue",
+      "required_statuses": [
+        "system_glitch"
+      ],
+      "damage_types": [
+        "digital"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.07,
+      "effects": [
+        {
+          "op": "status",
+          "status": "signal_disrupted",
+          "duration": 1,
+          "chance": 0.65
+        }
+      ],
+      "consume_statuses": [
+        "system_glitch"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "neon_combo_1",
+      "name": "Coordinated Cue",
+      "required_statuses": [
+        "marked"
+      ],
+      "damage_types": [
+        "physical"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.07,
+      "effects": [
+        {
+          "op": "status",
+          "status": "exposed",
+          "duration": 1,
+          "chance": 0.65
+        }
+      ],
+      "consume_statuses": [
+        "marked"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "neon_combo_2",
+      "name": "Rhythm Shift",
+      "required_statuses": [
+        "slowed"
+      ],
+      "damage_types": [
+        "kinetic"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.07,
+      "effects": [
+        {
+          "op": "status",
+          "status": "weakened",
+          "duration": 1,
+          "chance": 0.65
+        }
+      ],
+      "consume_statuses": [
+        "slowed"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "neon_combo_3",
+      "name": "Energy Echo",
+      "required_statuses": [
+        "electrified"
+      ],
+      "damage_types": [
+        "energy"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.07,
+      "effects": [
+        {
+          "op": "status",
+          "status": "power_drain",
+          "duration": 1,
+          "chance": 0.65
+        }
+      ],
+      "consume_statuses": [
+        "electrified"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "neon_combo_4",
+      "name": "Virtual Echo",
+      "required_statuses": [
+        "neural_fatigue"
+      ],
+      "damage_types": [
+        "digital"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.07,
+      "effects": [
+        {
+          "op": "status",
+          "status": "system_glitch",
+          "duration": 1,
+          "chance": 0.65
+        }
+      ],
+      "consume_statuses": [
+        "neural_fatigue"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "neon_combo_5",
+      "name": "Chroma Cue",
+      "required_statuses": [
+        "thermal_stress"
+      ],
+      "damage_types": [
+        "thermal"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.07,
+      "effects": [
+        {
+          "op": "status",
+          "status": "exposed",
+          "duration": 1,
+          "chance": 0.65
+        }
+      ],
+      "consume_statuses": [
+        "thermal_stress"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    }
+  ],
+  "forms": [
+    {
+      "id": "ordinary_form",
+      "name": "Original Form",
+      "mods": {
+        "defense": 0.035
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "alternate_form",
+      "name": "Alternate Presentation",
+      "mods": {
+        "status_resistance": 0.055,
+        "evasion": 0.045
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "phantom_form",
+      "name": "Phantom Projection",
+      "mods": {
+        "evasion": 0.085,
+        "attack": 0.025
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "guard_form",
+      "name": "Guarded Projection",
+      "mods": {
+        "defense": 0.1,
+        "initiative": -0.035
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "adaptive_form",
+      "name": "Adaptive Aura",
+      "mods": {
+        "healing": 0.08,
+        "evasion": 0.04
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "focused_form",
+      "name": "Focused Projection",
+      "mods": {
+        "accuracy": 0.075,
+        "defense": 0.025
+      },
+      "abilities": [],
+      "replace_abilities": false
+    }
+  ],
+  "encounter": {
+    "stability_name": "Zone Stability",
+    "initial_stability": 80,
+    "individual_initial": 75,
+    "round_delta": -1,
+    "individual_round_delta": -1,
+    "stability_affinity": {
+      "street_samurai": "stable",
+      "urban_mercenary": "stable",
+      "corporate_enforcer": "stable",
+      "chrome_brawler": "stable",
+      "tactical_marksman": "stable",
+      "security_specialist": "stable",
+      "bodyguard": "stable",
+      "drone_commander": "stable",
+      "neural_operative": "stable",
+      "signal_hacker": "stable",
+      "digital_analyst": "stable",
+      "network_guardian": "stable",
+      "cyber_intelligence_specialist": "stable",
+      "virtual_duelist": "stable",
+      "synthetic_controller": "stable",
+      "signal_disruptor": "stable",
+      "cybernetic_surgeon": "stable",
+      "implant_engineer": "stable",
+      "biotechnician": "stable",
+      "field_medic": "stable",
+      "robotics_engineer": "stable",
+      "systems_technician": "stable",
+      "augmentation_specialist": "stable",
+      "drone_engineer": "stable",
+      "corporate_negotiator": "stable",
+      "information_broker": "stable",
+      "urban_nomad": "stable",
+      "underground_journalist": "stable",
+      "bioadaptation_specialist": "stable",
+      "synthetic_philosopher": "stable"
+    },
+    "max_active": 2,
+    "max_layers": 6,
+    "rules": [
+      {
+        "id": "neon_crossroads",
+        "name": "Neon Crossroads",
+        "description": "A clear abstract zone improves precision.",
+        "duration": 3,
+        "priority": 60,
+        "conflicts": [
+          "virtual_arena",
+          "heat_haze",
+          "cooling_interval",
+          "charge_window",
+          "ghost_layer",
+          "organic_refuge",
+          "integrity_field",
+          "power_flicker",
+          "quiet_exchange",
+          "neural_rest",
+          "chroma_finale",
+          "virtual_arena_specialty",
+          "heat_haze_specialty",
+          "cooling_interval_specialty",
+          "charge_window_specialty",
+          "ghost_layer_specialty",
+          "organic_refuge_specialty",
+          "integrity_field_specialty",
+          "power_flicker_specialty",
+          "quiet_exchange_specialty",
+          "neural_rest_specialty",
+          "chroma_finale_specialty"
+        ],
+        "mods": {
+          "accuracy": 0.04
+        }
+      },
+      {
+        "id": "neon_crossroads_specialty",
+        "name": "Neon Crossroads · Discipline",
+        "description": "Compatible specialists receive a small additional bonus.",
+        "duration": 3,
+        "priority": 50,
+        "classes": [
+          "street_samurai",
+          "urban_mercenary",
+          "corporate_enforcer",
+          "chrome_brawler",
+          "tactical_marksman",
+          "security_specialist",
+          "bodyguard",
+          "drone_commander"
+        ],
+        "conflicts": [
+          "virtual_arena_specialty",
+          "heat_haze_specialty",
+          "cooling_interval_specialty",
+          "charge_window_specialty",
+          "ghost_layer_specialty",
+          "organic_refuge_specialty",
+          "integrity_field_specialty",
+          "power_flicker_specialty",
+          "quiet_exchange_specialty",
+          "neural_rest_specialty",
+          "chroma_finale_specialty"
+        ],
+        "mods": {
+          "accuracy": 0.04
+        }
+      },
+      {
+        "id": "virtual_arena",
+        "name": "Virtual Arena",
+        "description": "Simulated patterns reward controlled digital effects.",
+        "duration": 3,
+        "priority": 60,
+        "conflicts": [
+          "neon_crossroads",
+          "heat_haze",
+          "cooling_interval",
+          "charge_window",
+          "ghost_layer",
+          "organic_refuge",
+          "integrity_field",
+          "power_flicker",
+          "quiet_exchange",
+          "neural_rest",
+          "chroma_finale",
+          "neon_crossroads_specialty",
+          "heat_haze_specialty",
+          "cooling_interval_specialty",
+          "charge_window_specialty",
+          "ghost_layer_specialty",
+          "organic_refuge_specialty",
+          "integrity_field_specialty",
+          "power_flicker_specialty",
+          "quiet_exchange_specialty",
+          "neural_rest_specialty",
+          "chroma_finale_specialty"
+        ],
+        "mods": {
+          "status_accuracy": 0.065
+        }
+      },
+      {
+        "id": "virtual_arena_specialty",
+        "name": "Virtual Arena · Discipline",
+        "description": "Compatible specialists receive a small additional bonus.",
+        "duration": 3,
+        "priority": 50,
+        "classes": [
+          "neural_operative",
+          "signal_hacker",
+          "digital_analyst",
+          "network_guardian",
+          "cyber_intelligence_specialist",
+          "virtual_duelist",
+          "synthetic_controller",
+          "signal_disruptor"
+        ],
+        "conflicts": [
+          "neon_crossroads_specialty",
+          "heat_haze_specialty",
+          "cooling_interval_specialty",
+          "charge_window_specialty",
+          "ghost_layer_specialty",
+          "organic_refuge_specialty",
+          "integrity_field_specialty",
+          "power_flicker_specialty",
+          "quiet_exchange_specialty",
+          "neural_rest_specialty",
+          "chroma_finale_specialty"
+        ],
+        "mods": {
+          "accuracy": 0.04
+        }
+      },
+      {
+        "id": "heat_haze",
+        "name": "Heat Haze",
+        "description": "A fictional heat haze reduces thermal recovery.",
+        "duration": 3,
+        "priority": 60,
+        "conflicts": [
+          "neon_crossroads",
+          "virtual_arena",
+          "cooling_interval",
+          "charge_window",
+          "ghost_layer",
+          "organic_refuge",
+          "integrity_field",
+          "power_flicker",
+          "quiet_exchange",
+          "neural_rest",
+          "chroma_finale",
+          "neon_crossroads_specialty",
+          "virtual_arena_specialty",
+          "cooling_interval_specialty",
+          "charge_window_specialty",
+          "ghost_layer_specialty",
+          "organic_refuge_specialty",
+          "integrity_field_specialty",
+          "power_flicker_specialty",
+          "quiet_exchange_specialty",
+          "neural_rest_specialty",
+          "chroma_finale_specialty"
+        ],
+        "mods": {
+          "initiative": -0.04
+        },
+        "resource_regen": {
+          "heat_headroom": -1
+        }
+      },
+      {
+        "id": "heat_haze_specialty",
+        "name": "Heat Haze · Discipline",
+        "description": "Compatible specialists receive a small additional bonus.",
+        "duration": 3,
+        "priority": 50,
+        "classes": [
+          "cybernetic_surgeon",
+          "implant_engineer",
+          "biotechnician",
+          "field_medic",
+          "robotics_engineer",
+          "systems_technician",
+          "augmentation_specialist",
+          "drone_engineer"
+        ],
+        "conflicts": [
+          "neon_crossroads_specialty",
+          "virtual_arena_specialty",
+          "cooling_interval_specialty",
+          "charge_window_specialty",
+          "ghost_layer_specialty",
+          "organic_refuge_specialty",
+          "integrity_field_specialty",
+          "power_flicker_specialty",
+          "quiet_exchange_specialty",
+          "neural_rest_specialty",
+          "chroma_finale_specialty"
+        ],
+        "mods": {
+          "status_resistance": 0.04
+        }
+      },
+      {
+        "id": "cooling_interval",
+        "name": "Cooling Interval",
+        "description": "A quiet cooling interval restores thermal capacity.",
+        "duration": 3,
+        "priority": 60,
+        "conflicts": [
+          "neon_crossroads",
+          "virtual_arena",
+          "heat_haze",
+          "charge_window",
+          "ghost_layer",
+          "organic_refuge",
+          "integrity_field",
+          "power_flicker",
+          "quiet_exchange",
+          "neural_rest",
+          "chroma_finale",
+          "neon_crossroads_specialty",
+          "virtual_arena_specialty",
+          "heat_haze_specialty",
+          "charge_window_specialty",
+          "ghost_layer_specialty",
+          "organic_refuge_specialty",
+          "integrity_field_specialty",
+          "power_flicker_specialty",
+          "quiet_exchange_specialty",
+          "neural_rest_specialty",
+          "chroma_finale_specialty"
+        ],
+        "mods": {
+          "defense": 0.04
+        },
+        "resource_regen": {
+          "heat_headroom": 2
+        },
+        "clear_statuses": [
+          "thermal_stress"
+        ]
+      },
+      {
+        "id": "cooling_interval_specialty",
+        "name": "Cooling Interval · Discipline",
+        "description": "Compatible specialists receive a small additional bonus.",
+        "duration": 3,
+        "priority": 50,
+        "classes": [
+          "cybernetic_surgeon",
+          "implant_engineer",
+          "biotechnician",
+          "field_medic",
+          "robotics_engineer",
+          "systems_technician",
+          "augmentation_specialist",
+          "drone_engineer"
+        ],
+        "conflicts": [
+          "neon_crossroads_specialty",
+          "virtual_arena_specialty",
+          "heat_haze_specialty",
+          "charge_window_specialty",
+          "ghost_layer_specialty",
+          "organic_refuge_specialty",
+          "integrity_field_specialty",
+          "power_flicker_specialty",
+          "quiet_exchange_specialty",
+          "neural_rest_specialty",
+          "chroma_finale_specialty"
+        ],
+        "mods": {
+          "status_resistance": 0.04
+        }
+      },
+      {
+        "id": "charge_window",
+        "name": "Charge Window",
+        "description": "Available fictional energy improves recovery.",
+        "duration": 3,
+        "priority": 60,
+        "conflicts": [
+          "neon_crossroads",
+          "virtual_arena",
+          "heat_haze",
+          "cooling_interval",
+          "ghost_layer",
+          "organic_refuge",
+          "integrity_field",
+          "power_flicker",
+          "quiet_exchange",
+          "neural_rest",
+          "chroma_finale",
+          "neon_crossroads_specialty",
+          "virtual_arena_specialty",
+          "heat_haze_specialty",
+          "cooling_interval_specialty",
+          "ghost_layer_specialty",
+          "organic_refuge_specialty",
+          "integrity_field_specialty",
+          "power_flicker_specialty",
+          "quiet_exchange_specialty",
+          "neural_rest_specialty",
+          "chroma_finale_specialty"
+        ],
+        "mods": {
+          "status_resistance": 0.04
+        },
+        "resource_regen": {
+          "power_supply": 1
+        }
+      },
+      {
+        "id": "charge_window_specialty",
+        "name": "Charge Window · Discipline",
+        "description": "Compatible specialists receive a small additional bonus.",
+        "duration": 3,
+        "priority": 50,
+        "classes": [
+          "chrome_brawler",
+          "tactical_marksman",
+          "security_specialist",
+          "bodyguard",
+          "drone_commander",
+          "cybernetic_surgeon",
+          "implant_engineer",
+          "biotechnician",
+          "field_medic",
+          "robotics_engineer",
+          "systems_technician",
+          "augmentation_specialist",
+          "drone_engineer"
+        ],
+        "conflicts": [
+          "neon_crossroads_specialty",
+          "virtual_arena_specialty",
+          "heat_haze_specialty",
+          "cooling_interval_specialty",
+          "ghost_layer_specialty",
+          "organic_refuge_specialty",
+          "integrity_field_specialty",
+          "power_flicker_specialty",
+          "quiet_exchange_specialty",
+          "neural_rest_specialty",
+          "chroma_finale_specialty"
+        ],
+        "mods": {
+          "status_resistance": 0.04
+        }
+      },
+      {
+        "id": "ghost_layer",
+        "name": "Ghost Layer",
+        "description": "An abstract visual distortion shifts perception.",
+        "duration": 3,
+        "priority": 60,
+        "conflicts": [
+          "neon_crossroads",
+          "virtual_arena",
+          "heat_haze",
+          "cooling_interval",
+          "charge_window",
+          "organic_refuge",
+          "integrity_field",
+          "power_flicker",
+          "quiet_exchange",
+          "neural_rest",
+          "chroma_finale",
+          "neon_crossroads_specialty",
+          "virtual_arena_specialty",
+          "heat_haze_specialty",
+          "cooling_interval_specialty",
+          "charge_window_specialty",
+          "organic_refuge_specialty",
+          "integrity_field_specialty",
+          "power_flicker_specialty",
+          "quiet_exchange_specialty",
+          "neural_rest_specialty",
+          "chroma_finale_specialty"
+        ],
+        "mods": {
+          "evasion": 0.055
+        }
+      },
+      {
+        "id": "ghost_layer_specialty",
+        "name": "Ghost Layer · Discipline",
+        "description": "Compatible specialists receive a small additional bonus.",
+        "duration": 3,
+        "priority": 50,
+        "classes": [
+          "neural_operative",
+          "signal_hacker",
+          "digital_analyst",
+          "network_guardian",
+          "cyber_intelligence_specialist",
+          "virtual_duelist",
+          "synthetic_controller",
+          "signal_disruptor"
+        ],
+        "conflicts": [
+          "neon_crossroads_specialty",
+          "virtual_arena_specialty",
+          "heat_haze_specialty",
+          "cooling_interval_specialty",
+          "charge_window_specialty",
+          "organic_refuge_specialty",
+          "integrity_field_specialty",
+          "power_flicker_specialty",
+          "quiet_exchange_specialty",
+          "neural_rest_specialty",
+          "chroma_finale_specialty"
+        ],
+        "mods": {
+          "status_resistance": 0.04
+        }
+      },
+      {
+        "id": "organic_refuge",
+        "name": "Organic Refuge",
+        "description": "A resting zone favors biological recovery equally for both teams.",
+        "duration": 3,
+        "priority": 60,
+        "conflicts": [
+          "neon_crossroads",
+          "virtual_arena",
+          "heat_haze",
+          "cooling_interval",
+          "charge_window",
+          "ghost_layer",
+          "integrity_field",
+          "power_flicker",
+          "quiet_exchange",
+          "neural_rest",
+          "chroma_finale",
+          "neon_crossroads_specialty",
+          "virtual_arena_specialty",
+          "heat_haze_specialty",
+          "cooling_interval_specialty",
+          "charge_window_specialty",
+          "ghost_layer_specialty",
+          "integrity_field_specialty",
+          "power_flicker_specialty",
+          "quiet_exchange_specialty",
+          "neural_rest_specialty",
+          "chroma_finale_specialty"
+        ],
+        "mods": {
+          "healing": 0.09
+        },
+        "resource_regen": {
+          "adaptation": 1
+        }
+      },
+      {
+        "id": "organic_refuge_specialty",
+        "name": "Organic Refuge · Discipline",
+        "description": "Compatible specialists receive a small additional bonus.",
+        "duration": 3,
+        "priority": 50,
+        "classes": [
+          "biotechnician",
+          "field_medic",
+          "corporate_negotiator",
+          "information_broker",
+          "urban_nomad",
+          "underground_journalist",
+          "bioadaptation_specialist",
+          "synthetic_philosopher"
+        ],
+        "conflicts": [
+          "neon_crossroads_specialty",
+          "virtual_arena_specialty",
+          "heat_haze_specialty",
+          "cooling_interval_specialty",
+          "charge_window_specialty",
+          "ghost_layer_specialty",
+          "integrity_field_specialty",
+          "power_flicker_specialty",
+          "quiet_exchange_specialty",
+          "neural_rest_specialty",
+          "chroma_finale_specialty"
+        ],
+        "mods": {
+          "status_resistance": 0.04
+        }
+      },
+      {
+        "id": "integrity_field",
+        "name": "Integrity Field",
+        "description": "The fictional integrity field restores digital stability.",
+        "duration": 3,
+        "priority": 60,
+        "conflicts": [
+          "neon_crossroads",
+          "virtual_arena",
+          "heat_haze",
+          "cooling_interval",
+          "charge_window",
+          "ghost_layer",
+          "organic_refuge",
+          "power_flicker",
+          "quiet_exchange",
+          "neural_rest",
+          "chroma_finale",
+          "neon_crossroads_specialty",
+          "virtual_arena_specialty",
+          "heat_haze_specialty",
+          "cooling_interval_specialty",
+          "charge_window_specialty",
+          "ghost_layer_specialty",
+          "organic_refuge_specialty",
+          "power_flicker_specialty",
+          "quiet_exchange_specialty",
+          "neural_rest_specialty",
+          "chroma_finale_specialty"
+        ],
+        "mods": {
+          "status_resistance": 0.065
+        },
+        "resource_regen": {
+          "digital_integrity": 1
+        }
+      },
+      {
+        "id": "integrity_field_specialty",
+        "name": "Integrity Field · Discipline",
+        "description": "Compatible specialists receive a small additional bonus.",
+        "duration": 3,
+        "priority": 50,
+        "classes": [
+          "neural_operative",
+          "signal_hacker",
+          "digital_analyst",
+          "network_guardian",
+          "cyber_intelligence_specialist",
+          "virtual_duelist",
+          "synthetic_controller",
+          "signal_disruptor",
+          "synthetic_philosopher"
+        ],
+        "conflicts": [
+          "neon_crossroads_specialty",
+          "virtual_arena_specialty",
+          "heat_haze_specialty",
+          "cooling_interval_specialty",
+          "charge_window_specialty",
+          "ghost_layer_specialty",
+          "organic_refuge_specialty",
+          "power_flicker_specialty",
+          "quiet_exchange_specialty",
+          "neural_rest_specialty",
+          "chroma_finale_specialty"
+        ],
+        "mods": {
+          "status_resistance": 0.04
+        }
+      },
+      {
+        "id": "power_flicker",
+        "name": "Power Flicker",
+        "description": "A fluctuating fictional field strains available energy.",
+        "duration": 3,
+        "priority": 60,
+        "conflicts": [
+          "neon_crossroads",
+          "virtual_arena",
+          "heat_haze",
+          "cooling_interval",
+          "charge_window",
+          "ghost_layer",
+          "organic_refuge",
+          "integrity_field",
+          "quiet_exchange",
+          "neural_rest",
+          "chroma_finale",
+          "neon_crossroads_specialty",
+          "virtual_arena_specialty",
+          "heat_haze_specialty",
+          "cooling_interval_specialty",
+          "charge_window_specialty",
+          "ghost_layer_specialty",
+          "organic_refuge_specialty",
+          "integrity_field_specialty",
+          "quiet_exchange_specialty",
+          "neural_rest_specialty",
+          "chroma_finale_specialty"
+        ],
+        "mods": {
+          "accuracy": -0.04
+        },
+        "resource_regen": {
+          "power_supply": -1
+        }
+      },
+      {
+        "id": "power_flicker_specialty",
+        "name": "Power Flicker · Discipline",
+        "description": "Compatible specialists receive a small additional bonus.",
+        "duration": 3,
+        "priority": 50,
+        "classes": [
+          "cybernetic_surgeon",
+          "implant_engineer",
+          "biotechnician",
+          "field_medic",
+          "robotics_engineer",
+          "systems_technician",
+          "augmentation_specialist",
+          "drone_engineer"
+        ],
+        "conflicts": [
+          "neon_crossroads_specialty",
+          "virtual_arena_specialty",
+          "heat_haze_specialty",
+          "cooling_interval_specialty",
+          "charge_window_specialty",
+          "ghost_layer_specialty",
+          "organic_refuge_specialty",
+          "integrity_field_specialty",
+          "quiet_exchange_specialty",
+          "neural_rest_specialty",
+          "chroma_finale_specialty"
+        ],
+        "mods": {
+          "status_resistance": 0.04
+        }
+      },
+      {
+        "id": "quiet_exchange",
+        "name": "Quiet Exchange",
+        "description": "A moment of coordination rewards supportive actions.",
+        "duration": 3,
+        "priority": 60,
+        "conflicts": [
+          "neon_crossroads",
+          "virtual_arena",
+          "heat_haze",
+          "cooling_interval",
+          "charge_window",
+          "ghost_layer",
+          "organic_refuge",
+          "integrity_field",
+          "power_flicker",
+          "neural_rest",
+          "chroma_finale",
+          "neon_crossroads_specialty",
+          "virtual_arena_specialty",
+          "heat_haze_specialty",
+          "cooling_interval_specialty",
+          "charge_window_specialty",
+          "ghost_layer_specialty",
+          "organic_refuge_specialty",
+          "integrity_field_specialty",
+          "power_flicker_specialty",
+          "neural_rest_specialty",
+          "chroma_finale_specialty"
+        ],
+        "mods": {
+          "healing": 0.045,
+          "status_accuracy": 0.04
+        }
+      },
+      {
+        "id": "quiet_exchange_specialty",
+        "name": "Quiet Exchange · Discipline",
+        "description": "Compatible specialists receive a small additional bonus.",
+        "duration": 3,
+        "priority": 50,
+        "classes": [
+          "corporate_negotiator",
+          "information_broker",
+          "urban_nomad",
+          "underground_journalist",
+          "bioadaptation_specialist",
+          "synthetic_philosopher"
+        ],
+        "conflicts": [
+          "neon_crossroads_specialty",
+          "virtual_arena_specialty",
+          "heat_haze_specialty",
+          "cooling_interval_specialty",
+          "charge_window_specialty",
+          "ghost_layer_specialty",
+          "organic_refuge_specialty",
+          "integrity_field_specialty",
+          "power_flicker_specialty",
+          "neural_rest_specialty",
+          "chroma_finale_specialty"
+        ],
+        "mods": {
+          "accuracy": 0.04
+        }
+      },
+      {
+        "id": "neural_rest",
+        "name": "Neural Rest",
+        "description": "The temporary rest period restores concentration.",
+        "duration": 3,
+        "priority": 60,
+        "conflicts": [
+          "neon_crossroads",
+          "virtual_arena",
+          "heat_haze",
+          "cooling_interval",
+          "charge_window",
+          "ghost_layer",
+          "organic_refuge",
+          "integrity_field",
+          "power_flicker",
+          "quiet_exchange",
+          "chroma_finale",
+          "neon_crossroads_specialty",
+          "virtual_arena_specialty",
+          "heat_haze_specialty",
+          "cooling_interval_specialty",
+          "charge_window_specialty",
+          "ghost_layer_specialty",
+          "organic_refuge_specialty",
+          "integrity_field_specialty",
+          "power_flicker_specialty",
+          "quiet_exchange_specialty",
+          "chroma_finale_specialty"
+        ],
+        "mods": {
+          "defense": 0.045
+        },
+        "resource_regen": {
+          "neural_headroom": 1,
+          "focus": 1
+        },
+        "clear_statuses": [
+          "neural_fatigue"
+        ]
+      },
+      {
+        "id": "neural_rest_specialty",
+        "name": "Neural Rest · Discipline",
+        "description": "Compatible specialists receive a small additional bonus.",
+        "duration": 3,
+        "priority": 50,
+        "classes": [
+          "neural_operative",
+          "signal_hacker",
+          "digital_analyst",
+          "network_guardian",
+          "cyber_intelligence_specialist",
+          "virtual_duelist",
+          "synthetic_controller",
+          "signal_disruptor"
+        ],
+        "conflicts": [
+          "neon_crossroads_specialty",
+          "virtual_arena_specialty",
+          "heat_haze_specialty",
+          "cooling_interval_specialty",
+          "charge_window_specialty",
+          "ghost_layer_specialty",
+          "organic_refuge_specialty",
+          "integrity_field_specialty",
+          "power_flicker_specialty",
+          "quiet_exchange_specialty",
+          "chroma_finale_specialty"
+        ],
+        "mods": {
+          "status_resistance": 0.04
+        }
+      },
+      {
+        "id": "chroma_finale",
+        "name": "Chroma Finale",
+        "description": "The concluding fictional phase rewards committed actions.",
+        "duration": 3,
+        "priority": 60,
+        "conflicts": [
+          "neon_crossroads",
+          "virtual_arena",
+          "heat_haze",
+          "cooling_interval",
+          "charge_window",
+          "ghost_layer",
+          "organic_refuge",
+          "integrity_field",
+          "power_flicker",
+          "quiet_exchange",
+          "neural_rest",
+          "neon_crossroads_specialty",
+          "virtual_arena_specialty",
+          "heat_haze_specialty",
+          "cooling_interval_specialty",
+          "charge_window_specialty",
+          "ghost_layer_specialty",
+          "organic_refuge_specialty",
+          "integrity_field_specialty",
+          "power_flicker_specialty",
+          "quiet_exchange_specialty",
+          "neural_rest_specialty"
+        ],
+        "mods": {
+          "attack": 0.07
+        }
+      },
+      {
+        "id": "chroma_finale_specialty",
+        "name": "Chroma Finale · Discipline",
+        "description": "Compatible specialists receive a small additional bonus.",
+        "duration": 3,
+        "priority": 50,
+        "classes": [
+          "street_samurai",
+          "urban_mercenary",
+          "corporate_enforcer",
+          "chrome_brawler",
+          "tactical_marksman",
+          "security_specialist",
+          "bodyguard",
+          "drone_commander",
+          "virtual_duelist",
+          "urban_nomad"
+        ],
+        "conflicts": [
+          "neon_crossroads_specialty",
+          "virtual_arena_specialty",
+          "heat_haze_specialty",
+          "cooling_interval_specialty",
+          "charge_window_specialty",
+          "ghost_layer_specialty",
+          "organic_refuge_specialty",
+          "integrity_field_specialty",
+          "power_flicker_specialty",
+          "quiet_exchange_specialty",
+          "neural_rest_specialty"
+        ],
+        "mods": {
+          "status_resistance": 0.04
+        }
+      }
+    ],
+    "replace_active_on_layer": true,
+    "default_scene": "neon_hub"
+  },
+  "operations": {
+    "opt_in": true,
+    "intel_resource": "focus",
+    "influence_resource": "neural_headroom",
+    "team_intel_max": 20,
+    "team_intel_start": 0,
+    "team_influence_max": 20,
+    "team_influence_start": 0,
+    "exposure_start": 0,
+    "exposure_thresholds": [
+      {
+        "id": "low_profile",
+        "name": "Low Profile",
+        "at": 0,
+        "description": "Temporary abstract civic attention during a fictional encounter.",
+        "mods": {},
+        "opponent_intel": 0
+      },
+      {
+        "id": "observed",
+        "name": "Observed",
+        "at": 35,
+        "description": "Temporary abstract civic attention during a fictional encounter.",
+        "mods": {},
+        "opponent_intel": 0
+      },
+      {
+        "id": "public_attention",
+        "name": "Public Attention",
+        "at": 70,
+        "description": "Temporary abstract civic attention during a fictional encounter.",
+        "mods": {
+          "evasion": -0.025
+        },
+        "opponent_intel": 0
+      }
+    ],
+    "negotiation": {
+      "enabled": true,
+      "round_limit": 12,
+      "goal": 14
+    }
+  }
+}

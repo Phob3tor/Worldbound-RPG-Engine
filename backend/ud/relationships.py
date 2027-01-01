@@ -14,7 +14,7 @@ from .gear_rules import gear_lock
 from .content import read
 
 KIND="relationship"
-TRACKED_MODES={"arena","campaign","survival","boss","raid"}
+TRACKED_MODES={"arena","campaign","survival","boss","raid","operation","work_order","publication","regional_support","expedition_journey","broadcast_production","carnival_performance","carnival_tour"}
 CAP=1_000_000
 HISTORY_MAX=25
 AFFINITY_MINIMUM=15
@@ -87,7 +87,7 @@ def validate_relation(data,allowed_ids=None):
         if not isinstance(e,dict):raise ValueError("Invalid relationship event")
         if e.get("mode")=="expedition":
             if e.get("outcome")!="training" or not training:raise ValueError("Invalid training relationship event")
-        elif e.get("outcome") not in ("win","loss","draw") or e.get("mode") not in TRACKED_MODES|{"tower","bounty","daily_boss","weekly_challenge"}:
+        elif e.get("outcome") not in ("win","loss","draw") or e.get("mode") not in TRACKED_MODES|{"tower","bounty","daily_boss","weekly_challenge"} or (e.get("mode")=="operation" and not read("operations",{}).get("enabled")) or (e.get("mode")=="work_order" and not read("department_bureau",{}).get("enabled")) or (e.get("mode")=="publication" and not read("scholarly_academy",{}).get("enabled")) or (e.get("mode")=="regional_support" and not read("regional_campaign",{}).get("enabled")) or (e.get("mode")=="expedition_journey" and not read("expedition_journeys",{}).get("enabled")):
             raise ValueError("Invalid relationship event")
         if type(e.get("affinity")) is not int or not -100<=e["affinity"]<=100:
             raise ValueError("Invalid relationship event affinity")
@@ -132,8 +132,14 @@ def relations_for(db,owner,ids):
     ids=sorted(set(x for x in ids if isinstance(x,str)))
     if len(ids)<2:return []
     keys=[pair_key(a,b) for a,b in combinations(ids,2)]
-    return [{"members":r.data["members"],"affinity":r.data["affinity"],"together":r.data["together"]} for r in
+    out=[{"members":r.data["members"],"affinity":r.data["affinity"],"together":r.data["together"]} for r in
             db.scalars(select(Entry).where(Entry.owner==owner,Entry.kind==KIND,Entry.name.in_(keys)).order_by(Entry.name))]
+    from .development import colony_pairs
+    for pair,bonus in colony_pairs(db,owner,ids).items():
+        match=next((x for x in out if tuple(x["members"])==pair),None)
+        if match is None:match={"members":list(pair),"affinity":0,"together":0};out.append(match)
+        match["colony_bonus"]=bonus
+    return out
 
 def relationship_power(typ):
     defaults={"Friends":{"defense":.03,"initiative":.02},"Rivals":{"attack":.03}}
@@ -152,6 +158,17 @@ def resolve_relationships(units,pairs):
         seen.add(key)
         typ=relationship_type(pair)
         power=relationship_power(typ)
+        label=relationship_label(pair)
+        from . import development
+        level=0
+        if development.enabled("symbiosis"):
+            rule=development.symbiosis_rule(members[ids[0]],members[ids[1]])
+            level=development.symbiosis_level(rule,pair.get("together",0))
+            power={k:v*level/rule["max_level"] for k,v in rule["bonuses"].items()} if rule else {}
+            if rule and level:typ="Symbiosis";label=rule["name"]
+        if development.enabled("colonies") and pair.get("colony_bonus"):
+            power={k:power.get(k,0)+pair["colony_bonus"].get(k,0) for k in set(power)|set(pair["colony_bonus"])}
+            if not level:typ="Colony";label="Colony"
         actual={}
         for cid in ids:
             uid=members[cid]["id"];actual[uid]={}
@@ -160,7 +177,7 @@ def resolve_relationships(units,pairs):
                 if add:
                     mods[uid][stat]=round(mods[uid].get(stat,0)+add,6);actual[uid][stat]=add
         active.append({"members":[members[id]["id"] for id in ids],"names":[members[id].get("name","") for id in ids],
-                       "type":typ,"type_label":relationship_label(pair),"affinity":pair["affinity"],"together":pair["together"],"bonus":actual})
+                       "type":typ,"type_label":label,"affinity":pair["affinity"],"together":pair["together"],"bonus":actual})
     return {"pairs":active,"modifiers":mods}
 
 def attach_relationships(team,units,pairs):
@@ -180,6 +197,13 @@ def record_battle(db,a,s,battle_id,first_clear=False):
     row's completed state is the primary idempotency guard.
     """
     mode=s.get("mode")
+    if mode=="broadcast_production" and not read("broadcast_identity",{}).get("enabled"):return []
+    if mode in ("carnival_performance","carnival_tour") and not read("carnival_identity",{}).get("enabled"):return []
+    if mode=="regional_support" and not read("regional_campaign",{}).get("enabled"):return []
+    if mode=="expedition_journey" and not read("expedition_journeys",{}).get("enabled"):return []
+    if mode=="publication" and not read("scholarly_academy",{}).get("enabled"):return []
+    if mode=="work_order" and not read("department_bureau",{}).get("enabled"):return []
+    if mode=="operation" and not read("operations",{}).get("enabled"):return []
     if s.get("status")!="complete" or (mode not in TRACKED_MODES and not (mode in ("tower","bounty","daily_boss","weekly_challenge") and first_clear)):return []
     if mode in ("raid","survival") and s.get("winner")=="A" and s.get("wave",1)<s.get("waves",1):return []
     if mode in ("tower","bounty","daily_boss","weekly_challenge") and not first_clear:return []
@@ -196,7 +220,9 @@ def record_battle(db,a,s,battle_id,first_clear=False):
         if d.get("together",0)>=CAP:continue
         before=relationship_type(d);old_affinity=d["affinity"];d["together"]+=1
         d[{"win":"wins","loss":"losses","draw":"draws"}[outcome]]+=1
-        delta={"win":5,"loss":-4,"draw":1}[outcome]
+        from .custom_combat_rules import progression_config
+        policy=progression_config(s)
+        delta=(policy["relationship_points"] if policy and policy["relationship_points"] is not None else {"win":5,"loss":-4,"draw":1})[outcome]
         d["affinity"]=max(-100,min(100,d["affinity"]+delta));typ=relationship_type(d)
         rounds=s.get("raid",{}).get("total_rounds",s.get("round",0))
         d["history"]=[*d.get("history",[]),{"battle":battle_id,"mode":mode,"outcome":outcome,"affinity":d["affinity"],
@@ -208,6 +234,8 @@ def record_battle(db,a,s,battle_id,first_clear=False):
         changes.append({"members":[x,y],"names":[characters[x].name,characters[y].name],"affinity":d["affinity"],
                         "delta":d["affinity"]-old_affinity,
                         "type":typ,"type_label":relationship_label(d),"previous_type":before,"together":d["together"]})
+    from .development import record_colonies
+    record_colonies(db,a.id,characters,battle_id)
     return changes
 
 def record_training_journey(db,a,row):

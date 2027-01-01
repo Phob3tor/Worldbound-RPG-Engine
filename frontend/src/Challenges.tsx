@@ -40,7 +40,7 @@ export function ChallengesPage({refresh}:{refresh:()=>void}){
     {selected.cleared||active?.cleared?<p className="muted">{tr("Practice replay: no points, XP, gear or tokens.")}</p>:<DailyReward reward={selected.reward} setName={selected.set_name}/>}
     {current&&current.period!==selected.period&&<p className="muted">{tr("This challenge has rotated; refresh challenges")}</p>}
    </section>
-   <BattlePage key={selected.id} defaultMode={selected.mode} challengeId={selected.id} refresh={onRefresh}/>
+   <BattlePage key={selected.id} defaultMode={selected.mode} challengeId={selected.id} authoredDuel={!!(selected as any).duel} refresh={onRefresh}/>
   </div>
  }
  return <div className="grid daily-screen">

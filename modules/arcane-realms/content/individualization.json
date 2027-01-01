@@ -1,0 +1,127 @@
+{
+  "traits_enabled": true,
+  "potential_enabled": true,
+  "traits": [
+    {
+      "id": "ar_arcane_attunement",
+      "name": "Arcane Attunement",
+      "name_de": "Arkane Einstimmung",
+      "description": "Recognizes the rhythm of magical energies.",
+      "description_de": "Erkennt den Rhythmus magischer Energien.",
+      "kind": "positive",
+      "effects": {
+        "status_accuracy": 0.025,
+        "resource_regen": 0.07
+      },
+      "weight": 1,
+      "classes": [
+        "mage",
+        "sorcerer",
+        "warlock",
+        "runemaster",
+        "spellblade"
+      ]
+    },
+    {
+      "id": "ar_rune_reader",
+      "name": "Rune Reader",
+      "name_de": "Runenleser",
+      "description": "Notices obscure patterns on expeditions.",
+      "description_de": "Erkennt verborgene Muster auf Expeditionen.",
+      "kind": "positive",
+      "effects": {
+        "expedition_reward": 0.07,
+        "accuracy": 0.01
+      },
+      "weight": 1
+    },
+    {
+      "id": "ar_wild_blessing",
+      "name": "Wild Blessing",
+      "name_de": "Segen der Wildnis",
+      "description": "Familiar with the pulse of untamed places.",
+      "description_de": "Vertraut mit dem Puls ungezähmter Orte.",
+      "kind": "positive",
+      "effects": {
+        "evasion": 0.025,
+        "low_hp_healing": 0.04
+      },
+      "weight": 1,
+      "classes": [
+        "druid",
+        "ranger",
+        "shaman"
+      ]
+    },
+    {
+      "id": "ar_binding_scar",
+      "name": "Binding Scar",
+      "name_de": "Bannnarbe",
+      "description": "A past binding gives resilience at a cost.",
+      "description_de": "Ein früherer Bann stärkt die Widerstandskraft, hat aber einen Preis.",
+      "kind": "mixed",
+      "effects": {
+        "status_resistance": 0.04,
+        "resource_regen": -0.12
+      },
+      "weight": 1
+    },
+    {
+      "id": "ar_brittle_runes",
+      "name": "Brittle Runes",
+      "name_de": "Brüchige Runen",
+      "description": "Damaged runes destabilize its structure.",
+      "description_de": "Beschädigte Runen destabilisieren seine Struktur.",
+      "kind": "negative",
+      "effects": {
+        "hp": -0.04,
+        "resistance": -0.02
+      },
+      "weight": 1,
+      "species": [
+        "construct"
+      ]
+    },
+    {
+      "id": "ar_fey_whim",
+      "name": "Fey Whim",
+      "name_de": "Feenlaune",
+      "description": "Unpredictable energy speeds action but distracts.",
+      "description_de": "Wechselhafte Energie beschleunigt Aktionen, lenkt jedoch ab.",
+      "kind": "mixed",
+      "effects": {
+        "initiative": 0.05,
+        "accuracy": -0.025
+      },
+      "weight": 1,
+      "species": [
+        "fae"
+      ]
+    },
+    {
+      "id": "ar_oathkeeper",
+      "name": "Oathkeeper",
+      "name_de": "Eidwahrer",
+      "description": "Draws strength from commitments to companions.",
+      "description_de": "Schöpft Kraft aus den Verpflichtungen gegenüber Gefährten.",
+      "kind": "positive",
+      "effects": {
+        "team_synergy": 0.04,
+        "defense": 0.025
+      },
+      "weight": 1
+    },
+    {
+      "id": "ar_spell_fatigue",
+      "name": "Spell Fatigue",
+      "name_de": "Zaubermüdigkeit",
+      "description": "Magical strain slows recovery.",
+      "description_de": "Magische Anstrengung verlangsamt die Erholung.",
+      "kind": "negative",
+      "effects": {
+        "resource_regen": -0.12
+      },
+      "weight": 1
+    }
+  ]
+}

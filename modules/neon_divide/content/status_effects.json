@@ -1,0 +1,622 @@
+[
+  {
+    "id": "stunned",
+    "name": "Stunned",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "kinetic",
+    "description": "Stunned: Skips one turn; repeated stun has built-in guard",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Stunned, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos.",
+    "stun": true
+  },
+  {
+    "id": "silenced",
+    "name": "Silenced",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "digital",
+    "description": "Silenced: Blocks special actions",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Silenced, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos.",
+    "silence": true
+  },
+  {
+    "id": "weakened",
+    "name": "Weakened",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Weakened: attack -12%",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Weakened, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+  },
+  {
+    "id": "exposed",
+    "name": "Exposed",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "energy",
+    "description": "Exposed: defense -12%",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Exposed, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+  },
+  {
+    "id": "marked",
+    "name": "Marked",
+    "kind": "negative",
+    "mods": {
+      "damage_taken": 0.09
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "digital",
+    "description": "Marked: damage taken +9%",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Marked, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+  },
+  {
+    "id": "slowed",
+    "name": "Slowed",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "kinetic",
+    "description": "Slowed: initiative -12%",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Slowed, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+  },
+  {
+    "id": "guarded",
+    "name": "Guarded",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.13
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Guarded: defense +13%",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Guarded, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+  },
+  {
+    "id": "inspired",
+    "name": "Inspired",
+    "kind": "positive",
+    "mods": {
+      "accuracy": 0.04,
+      "status_resistance": 0.07
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "energy",
+    "description": "Inspired: accuracy +4%; status resistance +7%",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Inspired, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+  },
+  {
+    "id": "protected",
+    "name": "Protected",
+    "kind": "positive",
+    "mods": {
+      "damage_taken": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "energy",
+    "description": "Protected: damage taken -10%",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Protected, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+  },
+  {
+    "id": "focused",
+    "name": "Focused",
+    "kind": "positive",
+    "mods": {
+      "accuracy": 0.09,
+      "crit": 0.04
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "digital",
+    "description": "Focused: accuracy +9%; crit +4%",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Focused, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+  },
+  {
+    "id": "haste",
+    "name": "Accelerated",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "kinetic",
+    "description": "Accelerated: initiative +12%",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Accelerated, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+  },
+  {
+    "id": "counterattack",
+    "name": "Reaction Guard",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Reaction Guard: Allows a bounded counter action",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Reaction Guard, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos.",
+    "counter": true
+  },
+  {
+    "id": "temporary_immunity",
+    "name": "Continuity Ward",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "energy",
+    "description": "Continuity Ward: Blocks negative status application",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Continuity Ward, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos.",
+    "immunity": true
+  },
+  {
+    "id": "overheated",
+    "name": "Overheated",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.1,
+      "accuracy": -0.09
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "thermal",
+    "description": "Overheated: initiative -10%; accuracy -9%; Suppresses complex fictional electronic/implant actions; Active only while Thermal Headroom is 0–2",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Overheated, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos.",
+    "suppress_tags": [
+      "implant_active",
+      "neon_overclock"
+    ],
+    "resource_condition": {
+      "resource": "heat_headroom",
+      "min": 0,
+      "max": 2
+    }
+  },
+  {
+    "id": "system_glitch",
+    "name": "System Glitch",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.08,
+      "status_accuracy": -0.06
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "digital",
+    "description": "System Glitch: accuracy -8%; status accuracy -6%",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for System Glitch, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+  },
+  {
+    "id": "neural_overload",
+    "name": "Neural Overload",
+    "kind": "negative",
+    "mods": {
+      "status_accuracy": -0.12,
+      "initiative": -0.07
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "digital",
+    "description": "Neural Overload: status accuracy -12%; initiative -7%; Suppresses complex fictional electronic/implant actions; Active only while Neural Headroom is 0–2",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Neural Overload, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos.",
+    "suppress_tags": [
+      "neon_complex"
+    ],
+    "resource_condition": {
+      "resource": "neural_headroom",
+      "min": 0,
+      "max": 2
+    }
+  },
+  {
+    "id": "signal_disrupted",
+    "name": "Signal Disrupted",
+    "kind": "negative",
+    "mods": {
+      "status_resistance": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "digital",
+    "description": "Signal Disrupted: status resistance -12%",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Signal Disrupted, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+  },
+  {
+    "id": "temporarily_disabled",
+    "name": "Temporarily Disabled",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.08,
+      "accuracy": -0.05
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "digital",
+    "description": "Temporarily Disabled: attack -8%; accuracy -5%; Suppresses complex fictional electronic/implant actions",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Temporarily Disabled, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos.",
+    "suppress_tags": [
+      "implant_active"
+    ]
+  },
+  {
+    "id": "shielded",
+    "name": "Shielded",
+    "kind": "positive",
+    "mods": {
+      "damage_taken": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "energy",
+    "description": "Shielded: damage taken -10%",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Shielded, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+  },
+  {
+    "id": "reinforced",
+    "name": "Reinforced",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "kinetic",
+    "description": "Reinforced: defense +12%",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Reinforced, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+  },
+  {
+    "id": "overclocked",
+    "name": "Overclocked",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.12,
+      "accuracy": 0.06
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "electrical",
+    "description": "Overclocked: initiative +12%; accuracy +6%",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Overclocked, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos.",
+    "resource_upkeep": {
+      "resource": "heat_headroom",
+      "amount": 1,
+      "timing": "round"
+    }
+  },
+  {
+    "id": "regenerating",
+    "name": "Regenerating",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0.026,
+    "stack": 1,
+    "damage_type": "biological",
+    "description": "Regenerating: 2.6% maximum HP restored per turn",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Regenerating, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+  },
+  {
+    "id": "rebooting",
+    "name": "Rebooting",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.08
+    },
+    "dot": 0,
+    "hot": 0.018,
+    "stack": 1,
+    "damage_type": "digital",
+    "description": "Rebooting: status resistance +8%; 1.8% maximum HP restored per turn",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Rebooting, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+  },
+  {
+    "id": "electrified",
+    "name": "Electrified",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.016,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "electrical",
+    "description": "Electrified: 1.6% maximum HP lost per turn",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Electrified, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+  },
+  {
+    "id": "power_drain",
+    "name": "Power Drain",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.09
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "energy",
+    "description": "Power Drain: attack -9%",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Power Drain, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+  },
+  {
+    "id": "system_optimized",
+    "name": "System Optimized",
+    "kind": "positive",
+    "mods": {
+      "accuracy": 0.06,
+      "status_accuracy": 0.05
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "digital",
+    "description": "System Optimized: accuracy +6%; status accuracy +5%",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for System Optimized, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+  },
+  {
+    "id": "bioadapted",
+    "name": "Bioadapted",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.1
+    },
+    "dot": 0,
+    "hot": 0.015,
+    "stack": 1,
+    "damage_type": "biological",
+    "description": "Bioadapted: status resistance +10%; 1.5% maximum HP restored per turn",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Bioadapted, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+  },
+  {
+    "id": "synthetic_repair",
+    "name": "Synthetic Repair",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.06
+    },
+    "dot": 0,
+    "hot": 0.022,
+    "stack": 1,
+    "damage_type": "electrical",
+    "description": "Synthetic Repair: defense +6%; 2.2% maximum HP restored per turn",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Synthetic Repair, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+  },
+  {
+    "id": "hidden",
+    "name": "Phantom Veil",
+    "kind": "positive",
+    "mods": {
+      "evasion": 0.11
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "digital",
+    "description": "Phantom Veil: evasion +11%",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Phantom Veil, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+  },
+  {
+    "id": "bleeding",
+    "name": "Vital Strain",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.013,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Vital Strain: 1.3% maximum HP lost per turn",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Vital Strain, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+  },
+  {
+    "id": "poisoned",
+    "name": "Chemical Stress",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.014,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "chemical",
+    "description": "Chemical Stress: 1.4% maximum HP lost per turn",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Chemical Stress, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+  },
+  {
+    "id": "burning",
+    "name": "Thermal Stress",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.014,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "thermal",
+    "description": "Thermal Stress: 1.4% maximum HP lost per turn",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Thermal Stress, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+  },
+  {
+    "id": "disarmed",
+    "name": "Action Interrupted",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Action Interrupted: Blocks selected abstract physical actions",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Action Interrupted, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos.",
+    "disarm": true
+  },
+  {
+    "id": "warded",
+    "name": "Warded",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "energy",
+    "description": "Warded: status resistance +12%",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Warded, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+  },
+  {
+    "id": "fortified",
+    "name": "Fortified",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.13
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "kinetic",
+    "description": "Fortified: defense +13%",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Fortified, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+  },
+  {
+    "id": "coordinated",
+    "name": "Coordinated",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.08,
+      "evasion": 0.03
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "digital",
+    "description": "Coordinated: initiative +8%; evasion +3%",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Coordinated, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+  },
+  {
+    "id": "low_integrity",
+    "name": "Low Integrity",
+    "kind": "negative",
+    "mods": {
+      "status_accuracy": -0.1,
+      "defense": -0.04
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "digital",
+    "description": "Low Integrity: status accuracy -10%; defense -4%; Active only while Digital Integrity is 0–2",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Low Integrity, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos.",
+    "resource_condition": {
+      "resource": "digital_integrity",
+      "min": 0,
+      "max": 2
+    }
+  },
+  {
+    "id": "high_integrity",
+    "name": "High Integrity",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "digital",
+    "description": "High Integrity: status resistance +8%; Active only while Digital Integrity is 8–20",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for High Integrity, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos.",
+    "resource_condition": {
+      "resource": "digital_integrity",
+      "min": 8
+    }
+  },
+  {
+    "id": "thermal_stress",
+    "name": "Residual Heat",
+    "kind": "negative",
+    "mods": {
+      "healing": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "thermal",
+    "description": "Residual Heat: healing -8%",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Residual Heat, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+  },
+  {
+    "id": "neural_fatigue",
+    "name": "Neural Fatigue",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.08,
+      "initiative": -0.04
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "digital",
+    "description": "Neural Fatigue: accuracy -8%; initiative -4%",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Neural Fatigue, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+  },
+  {
+    "id": "phantom_decoy",
+    "name": "Phantom Decoy",
+    "kind": "positive",
+    "mods": {
+      "evasion": 0.08,
+      "damage_taken": -0.04
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "energy",
+    "description": "Phantom Decoy: evasion +8%; damage taken -4%",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Phantom Decoy, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+  },
+  {
+    "id": "energy_surge",
+    "name": "Energy Surge",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.1,
+      "crit": 0.035
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "energy",
+    "description": "Energy Surge: attack +10%; crit +4%",
+    "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Energy Surge, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+  }
+]

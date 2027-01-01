@@ -36,7 +36,7 @@ def item_payload(gear):
     rules=read("gear_rules",{});c=rules.get("categories",{}).get(category,{})
     rarities=rules.get("rarities",[]);rank=gear.get("rarity")
     rarity=rarities[rank-1] if type(rank) is int and 1<=rank<=len(rarities) else RARITY.get(rank,"rare")
-    return {
+    result={
         "name":str(gear.get("name","Mystery item"))[:160],
         "slot":str(gear.get("slot","accessory"))[:60],
         "visual":str(gear.get("visual") or gear.get("slot","accessory"))[:400],
@@ -45,10 +45,21 @@ def item_payload(gear):
         "category":str(c.get("name") or gear.get("category_name") or category or gear.get("slot","accessory"))[:100],
         "category_prompt":str(c.get("prompt",""))[:700],
     }
+    from .personal_background import config as background_config
+    if background_config() and (gear.get("slot")=="personal_keepsake" or category=="personal_keepsake"):
+        result["keepsake_context"]="Optional short fictional memory of ordinary personal meaning (family, friendship, craft, hope, a letter or keepsake), not a verified historical event, magical effect, actual owner biography or tactical instrument. Preserve item facts and never invent a tragedy or gameplay effect."
+    return result
 
 
 def art_prompt(gear):
-    return render("item_portrait",**item_payload(gear))
+    from .asset_prompt_quality import enabled,item_values,final_text
+    values=item_payload(gear)
+    if enabled() and isinstance(gear.get("visual"),str):
+        # Portable gear visual facts can be longer than the old text-only
+        # biography summary. Preserve the full bounded visual specification
+        # for the image path so the selected set/material is not cut off.
+        values["visual"]=gear["visual"][:1000]
+    return final_text(render("item_portrait",**item_values(values)))
 
 
 def text_prompt(gear, language):
@@ -205,6 +216,8 @@ async def _execute_gear(id):
             pid_key=stage+"_prompt_id"
             attempts=llm.retry_count(s) if stage=="bio" else 1
             if stage=="bio":
+                from .generation_timing import begin_phase
+                begin_phase("text",s)
                 cl=_client(s);cl.timeout=llm.timeout(s)
             else:
                 from .art_direction import image_settings
@@ -281,7 +294,8 @@ async def _execute_gear(id):
                             return
                         if attempt==attempts-1:
                             if llm.fallback_enabled(s):
-                                info=item_payload(gear);desc=gear.get("description") or f"{info['name']} — {info['visual']}. A fictional {info['category']} from this game world."
+                                from .narrative_text import fallback_description
+                                info=item_payload(gear);desc=fallback_description(s.get("bio_language","en"),info["name"])
                                 _update(id,{"bio_fallback":"local template"})
                             else:raise
                         else:continue

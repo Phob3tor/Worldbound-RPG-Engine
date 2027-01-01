@@ -1,0 +1,1286 @@
+{
+  "basic_type": "physical",
+  "basic_name": "Stand-in Action",
+  "disarm_types": [
+    "physical",
+    "kinetic"
+  ],
+  "revive_cap": 1,
+  "enforce_ability_classes": true,
+  "effect_aware_ai": true,
+  "attrition": {
+    "start": 9,
+    "damage_per_round": 0.05,
+    "damage_cap": 0.85,
+    "recovery_per_round": 0.08,
+    "recovery_cap": 0.8
+  },
+  "max_combo_chain": 2,
+  "status_combos": [
+    {
+      "id": "broadcast_combo_0",
+      "name": "Signal Alignment",
+      "required_statuses": [
+        "static_interference"
+      ],
+      "damage_types": [
+        "signal"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.07,
+      "effects": [
+        {
+          "op": "status",
+          "status": "out_of_sync",
+          "duration": 1,
+          "chance": 0.65
+        }
+      ],
+      "consume_statuses": [
+        "static_interference"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "broadcast_combo_1",
+      "name": "Camera Cue",
+      "required_statuses": [
+        "marked"
+      ],
+      "damage_types": [
+        "dramatic"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.07,
+      "effects": [
+        {
+          "op": "status",
+          "status": "overexposed",
+          "duration": 1,
+          "chance": 0.65
+        }
+      ],
+      "consume_statuses": [
+        "marked"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "broadcast_combo_2",
+      "name": "Cel Crossover",
+      "required_statuses": [
+        "overexposed"
+      ],
+      "damage_types": [
+        "cartoon"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.07,
+      "effects": [
+        {
+          "op": "status",
+          "status": "distorted",
+          "duration": 1,
+          "chance": 0.65
+        }
+      ],
+      "consume_statuses": [
+        "overexposed"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "broadcast_combo_3",
+      "name": "Momentum Cut",
+      "required_statuses": [
+        "slowed"
+      ],
+      "damage_types": [
+        "kinetic"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.07,
+      "effects": [
+        {
+          "op": "status",
+          "status": "exposed",
+          "duration": 1,
+          "chance": 0.65
+        }
+      ],
+      "consume_statuses": [
+        "slowed"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "broadcast_combo_4",
+      "name": "Midnight Crossover",
+      "required_statuses": [
+        "genre_shifted"
+      ],
+      "damage_types": [
+        "spectral"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.07,
+      "effects": [
+        {
+          "op": "status",
+          "status": "glitched",
+          "duration": 1,
+          "chance": 0.65
+        }
+      ],
+      "consume_statuses": [
+        "genre_shifted"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "broadcast_combo_5",
+      "name": "Relay Restoration",
+      "required_statuses": [
+        "signal_loss"
+      ],
+      "damage_types": [
+        "electrical"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.07,
+      "effects": [
+        {
+          "op": "status",
+          "status": "interrupted",
+          "duration": 1,
+          "chance": 0.65
+        }
+      ],
+      "consume_statuses": [
+        "signal_loss"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    }
+  ],
+  "forms": [
+    {
+      "id": "cel_switch",
+      "name": "Cel Animation Switch",
+      "mods": {
+        "evasion": 0.085,
+        "attack": 0.025
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "drama_switch",
+      "name": "Daytime Drama Switch",
+      "mods": {
+        "status_accuracy": 0.075,
+        "defense": 0.025
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "cartoon_monster_switch",
+      "name": "Cartoon Monster Switch",
+      "mods": {
+        "initiative": 0.065,
+        "evasion": 0.045
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "static_switch",
+      "name": "Interference Switch",
+      "mods": {
+        "status_resistance": 0.09,
+        "initiative": 0.045,
+        "defense": -0.025
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "stop_motion_switch",
+      "name": "Stop-Motion Switch",
+      "mods": {
+        "defense": 0.1,
+        "initiative": -0.045
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "live_action_switch",
+      "name": "Live Action Switch",
+      "mods": {
+        "accuracy": 0.075,
+        "defense": 0.035
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "puppet_switch",
+      "name": "Puppet Show Switch",
+      "mods": {
+        "healing": 0.08,
+        "evasion": 0.045
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "ordinary_form",
+      "name": "Original Format",
+      "mods": {
+        "defense": 0.035
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "guest_form",
+      "name": "Guest Format",
+      "mods": {
+        "status_resistance": 0.065,
+        "evasion": 0.035
+      },
+      "abilities": [],
+      "replace_abilities": false
+    }
+  ],
+  "encounter": {
+    "stability_name": "Signal Stability",
+    "initial_stability": 80,
+    "individual_initial": 75,
+    "individual_initial_by_class": {
+      "static_weaver": 42,
+      "signal_manipulator": 55
+    },
+    "round_delta": -1,
+    "individual_round_delta": -1,
+    "stability_affinity": {
+      "news_anchor": "stable",
+      "field_reporter": "stable",
+      "weather_presenter": "stable",
+      "talk_show_host": "stable",
+      "investigative_journalist": "stable",
+      "cartoon_hero": "stable",
+      "cartoon_villain": "stable",
+      "animated_trickster": "stable",
+      "cartoon_inventor": "stable",
+      "cartoon_sidekick": "stable",
+      "creature_performer": "stable",
+      "horror_protagonist": "stable",
+      "midnight_monster": "stable",
+      "spectral_performer": "stable",
+      "practical_effects_specialist": "stable",
+      "commercial_presenter": "stable",
+      "product_mascot": "stable",
+      "infomercial_host": "stable",
+      "game_show_host": "stable",
+      "comedy_performer": "stable",
+      "action_hero": "stable",
+      "stunt_performer": "stable",
+      "sports_champion": "stable",
+      "fitness_instructor": "stable",
+      "music_performer": "stable",
+      "television_scientist": "stable",
+      "documentary_presenter": "stable",
+      "broadcast_technician": "stable",
+      "signal_manipulator": "unstable",
+      "static_weaver": "unstable"
+    },
+    "group_stability_affinity": {
+      "network": {
+        "static_entities": "unstable"
+      }
+    },
+    "max_active": 2,
+    "max_layers": 6,
+    "rules": [
+      {
+        "id": "morning_news",
+        "name": "Morning News",
+        "description": "Analytical coordination improves accuracy during the morning segment.",
+        "duration": 4,
+        "priority": 60,
+        "conflicts": [
+          "saturday_morning_cartoons",
+          "commercial_block",
+          "action_movie",
+          "late_night_horror",
+          "sports_broadcast",
+          "science_documentary",
+          "daytime_drama",
+          "music_special",
+          "emergency_broadcast",
+          "technical_interruption",
+          "test_pattern",
+          "saturday_morning_cartoons_specialty",
+          "commercial_block_specialty",
+          "action_movie_specialty",
+          "late_night_horror_specialty",
+          "sports_broadcast_specialty",
+          "science_documentary_specialty",
+          "daytime_drama_specialty",
+          "music_special_specialty",
+          "emergency_broadcast_specialty",
+          "technical_interruption_specialty",
+          "test_pattern_specialty"
+        ],
+        "mods": {
+          "accuracy": 0.045,
+          "status_accuracy": 0.04
+        }
+      },
+      {
+        "id": "morning_news_specialty",
+        "name": "Morning News · Genre Expertise",
+        "description": "Characters trained for this format receive a small additional bonus.",
+        "duration": 4,
+        "priority": 50,
+        "classes": [
+          "news_anchor",
+          "field_reporter",
+          "weather_presenter",
+          "investigative_journalist"
+        ],
+        "conflicts": [
+          "saturday_morning_cartoons_specialty",
+          "commercial_block_specialty",
+          "action_movie_specialty",
+          "late_night_horror_specialty",
+          "sports_broadcast_specialty",
+          "science_documentary_specialty",
+          "daytime_drama_specialty",
+          "music_special_specialty",
+          "emergency_broadcast_specialty",
+          "technical_interruption_specialty",
+          "test_pattern_specialty"
+        ],
+        "mods": {
+          "accuracy": 0.04
+        }
+      },
+      {
+        "id": "saturday_morning_cartoons",
+        "name": "Saturday Morning Cartoons",
+        "description": "Drawn sequences benefit from a small agility advantage.",
+        "duration": 4,
+        "priority": 60,
+        "conflicts": [
+          "morning_news",
+          "commercial_block",
+          "action_movie",
+          "late_night_horror",
+          "sports_broadcast",
+          "science_documentary",
+          "daytime_drama",
+          "music_special",
+          "emergency_broadcast",
+          "technical_interruption",
+          "test_pattern",
+          "morning_news_specialty",
+          "commercial_block_specialty",
+          "action_movie_specialty",
+          "late_night_horror_specialty",
+          "sports_broadcast_specialty",
+          "science_documentary_specialty",
+          "daytime_drama_specialty",
+          "music_special_specialty",
+          "emergency_broadcast_specialty",
+          "technical_interruption_specialty",
+          "test_pattern_specialty"
+        ],
+        "mods": {
+          "evasion": 0.055,
+          "initiative": 0.04
+        }
+      },
+      {
+        "id": "saturday_morning_cartoons_specialty",
+        "name": "Saturday Morning Cartoons · Genre Expertise",
+        "description": "Characters trained for this format receive a small additional bonus.",
+        "duration": 4,
+        "priority": 50,
+        "classes": [
+          "cartoon_hero",
+          "cartoon_villain",
+          "animated_trickster",
+          "cartoon_inventor",
+          "cartoon_sidekick"
+        ],
+        "conflicts": [
+          "morning_news_specialty",
+          "commercial_block_specialty",
+          "action_movie_specialty",
+          "late_night_horror_specialty",
+          "sports_broadcast_specialty",
+          "science_documentary_specialty",
+          "daytime_drama_specialty",
+          "music_special_specialty",
+          "emergency_broadcast_specialty",
+          "technical_interruption_specialty",
+          "test_pattern_specialty"
+        ],
+        "mods": {
+          "attack": 0.04
+        }
+      },
+      {
+        "id": "commercial_block",
+        "name": "Commercial Block",
+        "description": "Fake commercial interlude: recovery and defensive actions improve; muted effects are suspended.",
+        "duration": 2,
+        "priority": 80,
+        "conflicts": [
+          "morning_news",
+          "saturday_morning_cartoons",
+          "action_movie",
+          "late_night_horror",
+          "sports_broadcast",
+          "science_documentary",
+          "daytime_drama",
+          "music_special",
+          "emergency_broadcast",
+          "technical_interruption",
+          "test_pattern",
+          "morning_news_specialty",
+          "saturday_morning_cartoons_specialty",
+          "action_movie_specialty",
+          "late_night_horror_specialty",
+          "sports_broadcast_specialty",
+          "science_documentary_specialty",
+          "daytime_drama_specialty",
+          "music_special_specialty",
+          "emergency_broadcast_specialty",
+          "technical_interruption_specialty",
+          "test_pattern_specialty"
+        ],
+        "mods": {
+          "healing": 0.12,
+          "defense": 0.065
+        },
+        "resource_regen": {
+          "focus": 1,
+          "signal_strength": 1,
+          "broadcast_energy": 1
+        },
+        "clear_statuses": [
+          "audience_fatigue"
+        ],
+        "blocked_statuses": [
+          "silenced",
+          "off_air"
+        ]
+      },
+      {
+        "id": "commercial_block_specialty",
+        "name": "Commercial Block · Genre Expertise",
+        "description": "Characters trained for this format receive a small additional bonus.",
+        "duration": 2,
+        "priority": 50,
+        "classes": [
+          "commercial_presenter",
+          "product_mascot",
+          "infomercial_host",
+          "game_show_host"
+        ],
+        "conflicts": [
+          "morning_news_specialty",
+          "saturday_morning_cartoons_specialty",
+          "action_movie_specialty",
+          "late_night_horror_specialty",
+          "sports_broadcast_specialty",
+          "science_documentary_specialty",
+          "daytime_drama_specialty",
+          "music_special_specialty",
+          "emergency_broadcast_specialty",
+          "technical_interruption_specialty",
+          "test_pattern_specialty"
+        ],
+        "mods": {
+          "status_resistance": 0.045
+        }
+      },
+      {
+        "id": "action_movie",
+        "name": "Action Movie",
+        "description": "The action-film format increases offensive performance.",
+        "duration": 4,
+        "priority": 60,
+        "conflicts": [
+          "morning_news",
+          "saturday_morning_cartoons",
+          "commercial_block",
+          "late_night_horror",
+          "sports_broadcast",
+          "science_documentary",
+          "daytime_drama",
+          "music_special",
+          "emergency_broadcast",
+          "technical_interruption",
+          "test_pattern",
+          "morning_news_specialty",
+          "saturday_morning_cartoons_specialty",
+          "commercial_block_specialty",
+          "late_night_horror_specialty",
+          "sports_broadcast_specialty",
+          "science_documentary_specialty",
+          "daytime_drama_specialty",
+          "music_special_specialty",
+          "emergency_broadcast_specialty",
+          "technical_interruption_specialty",
+          "test_pattern_specialty"
+        ],
+        "mods": {
+          "attack": 0.095
+        }
+      },
+      {
+        "id": "action_movie_specialty",
+        "name": "Action Movie · Genre Expertise",
+        "description": "Characters trained for this format receive a small additional bonus.",
+        "duration": 4,
+        "priority": 50,
+        "classes": [
+          "cartoon_hero",
+          "action_hero",
+          "stunt_performer",
+          "sports_champion",
+          "horror_protagonist"
+        ],
+        "conflicts": [
+          "morning_news_specialty",
+          "saturday_morning_cartoons_specialty",
+          "commercial_block_specialty",
+          "late_night_horror_specialty",
+          "sports_broadcast_specialty",
+          "science_documentary_specialty",
+          "daytime_drama_specialty",
+          "music_special_specialty",
+          "emergency_broadcast_specialty",
+          "technical_interruption_specialty",
+          "test_pattern_specialty"
+        ],
+        "mods": {
+          "attack": 0.04
+        }
+      },
+      {
+        "id": "late_night_horror",
+        "name": "Late-Night Horror",
+        "description": "Dark fictional sequences favor disruptive status effects.",
+        "duration": 4,
+        "priority": 60,
+        "conflicts": [
+          "morning_news",
+          "saturday_morning_cartoons",
+          "commercial_block",
+          "action_movie",
+          "sports_broadcast",
+          "science_documentary",
+          "daytime_drama",
+          "music_special",
+          "emergency_broadcast",
+          "technical_interruption",
+          "test_pattern",
+          "morning_news_specialty",
+          "saturday_morning_cartoons_specialty",
+          "commercial_block_specialty",
+          "action_movie_specialty",
+          "sports_broadcast_specialty",
+          "science_documentary_specialty",
+          "daytime_drama_specialty",
+          "music_special_specialty",
+          "emergency_broadcast_specialty",
+          "technical_interruption_specialty",
+          "test_pattern_specialty"
+        ],
+        "mods": {
+          "status_accuracy": 0.075
+        }
+      },
+      {
+        "id": "late_night_horror_specialty",
+        "name": "Late-Night Horror · Genre Expertise",
+        "description": "Characters trained for this format receive a small additional bonus.",
+        "duration": 4,
+        "priority": 50,
+        "classes": [
+          "creature_performer",
+          "horror_protagonist",
+          "midnight_monster",
+          "spectral_performer",
+          "practical_effects_specialist"
+        ],
+        "conflicts": [
+          "morning_news_specialty",
+          "saturday_morning_cartoons_specialty",
+          "commercial_block_specialty",
+          "action_movie_specialty",
+          "sports_broadcast_specialty",
+          "science_documentary_specialty",
+          "daytime_drama_specialty",
+          "music_special_specialty",
+          "emergency_broadcast_specialty",
+          "technical_interruption_specialty",
+          "test_pattern_specialty"
+        ],
+        "mods": {
+          "attack": 0.04
+        }
+      },
+      {
+        "id": "sports_broadcast",
+        "name": "Sports Broadcast",
+        "description": "Fast-paced fictional sports coverage increases tempo.",
+        "duration": 4,
+        "priority": 60,
+        "conflicts": [
+          "morning_news",
+          "saturday_morning_cartoons",
+          "commercial_block",
+          "action_movie",
+          "late_night_horror",
+          "science_documentary",
+          "daytime_drama",
+          "music_special",
+          "emergency_broadcast",
+          "technical_interruption",
+          "test_pattern",
+          "morning_news_specialty",
+          "saturday_morning_cartoons_specialty",
+          "commercial_block_specialty",
+          "action_movie_specialty",
+          "late_night_horror_specialty",
+          "science_documentary_specialty",
+          "daytime_drama_specialty",
+          "music_special_specialty",
+          "emergency_broadcast_specialty",
+          "technical_interruption_specialty",
+          "test_pattern_specialty"
+        ],
+        "mods": {
+          "initiative": 0.085
+        }
+      },
+      {
+        "id": "sports_broadcast_specialty",
+        "name": "Sports Broadcast · Genre Expertise",
+        "description": "Characters trained for this format receive a small additional bonus.",
+        "duration": 4,
+        "priority": 50,
+        "classes": [
+          "sports_champion",
+          "fitness_instructor",
+          "stunt_performer"
+        ],
+        "conflicts": [
+          "morning_news_specialty",
+          "saturday_morning_cartoons_specialty",
+          "commercial_block_specialty",
+          "action_movie_specialty",
+          "late_night_horror_specialty",
+          "science_documentary_specialty",
+          "daytime_drama_specialty",
+          "music_special_specialty",
+          "emergency_broadcast_specialty",
+          "technical_interruption_specialty",
+          "test_pattern_specialty"
+        ],
+        "mods": {
+          "attack": 0.04
+        }
+      },
+      {
+        "id": "science_documentary",
+        "name": "Science Documentary",
+        "description": "Technical demonstrations make controlled actions more precise.",
+        "duration": 4,
+        "priority": 60,
+        "conflicts": [
+          "morning_news",
+          "saturday_morning_cartoons",
+          "commercial_block",
+          "action_movie",
+          "late_night_horror",
+          "sports_broadcast",
+          "daytime_drama",
+          "music_special",
+          "emergency_broadcast",
+          "technical_interruption",
+          "test_pattern",
+          "morning_news_specialty",
+          "saturday_morning_cartoons_specialty",
+          "commercial_block_specialty",
+          "action_movie_specialty",
+          "late_night_horror_specialty",
+          "sports_broadcast_specialty",
+          "daytime_drama_specialty",
+          "music_special_specialty",
+          "emergency_broadcast_specialty",
+          "technical_interruption_specialty",
+          "test_pattern_specialty"
+        ],
+        "mods": {
+          "accuracy": 0.075,
+          "status_resistance": 0.045
+        }
+      },
+      {
+        "id": "science_documentary_specialty",
+        "name": "Science Documentary · Genre Expertise",
+        "description": "Characters trained for this format receive a small additional bonus.",
+        "duration": 4,
+        "priority": 50,
+        "classes": [
+          "television_scientist",
+          "documentary_presenter",
+          "broadcast_technician"
+        ],
+        "conflicts": [
+          "morning_news_specialty",
+          "saturday_morning_cartoons_specialty",
+          "commercial_block_specialty",
+          "action_movie_specialty",
+          "late_night_horror_specialty",
+          "sports_broadcast_specialty",
+          "daytime_drama_specialty",
+          "music_special_specialty",
+          "emergency_broadcast_specialty",
+          "technical_interruption_specialty",
+          "test_pattern_specialty"
+        ],
+        "mods": {
+          "accuracy": 0.04
+        }
+      },
+      {
+        "id": "daytime_drama",
+        "name": "Daytime Drama",
+        "description": "Dramatic pacing supports team coordination and recovery.",
+        "duration": 4,
+        "priority": 60,
+        "conflicts": [
+          "morning_news",
+          "saturday_morning_cartoons",
+          "commercial_block",
+          "action_movie",
+          "late_night_horror",
+          "sports_broadcast",
+          "science_documentary",
+          "music_special",
+          "emergency_broadcast",
+          "technical_interruption",
+          "test_pattern",
+          "morning_news_specialty",
+          "saturday_morning_cartoons_specialty",
+          "commercial_block_specialty",
+          "action_movie_specialty",
+          "late_night_horror_specialty",
+          "sports_broadcast_specialty",
+          "science_documentary_specialty",
+          "music_special_specialty",
+          "emergency_broadcast_specialty",
+          "technical_interruption_specialty",
+          "test_pattern_specialty"
+        ],
+        "mods": {
+          "healing": 0.07,
+          "status_accuracy": 0.04
+        }
+      },
+      {
+        "id": "daytime_drama_specialty",
+        "name": "Daytime Drama · Genre Expertise",
+        "description": "Characters trained for this format receive a small additional bonus.",
+        "duration": 4,
+        "priority": 50,
+        "classes": [
+          "talk_show_host",
+          "comedy_performer",
+          "commercial_presenter",
+          "game_show_host"
+        ],
+        "conflicts": [
+          "morning_news_specialty",
+          "saturday_morning_cartoons_specialty",
+          "commercial_block_specialty",
+          "action_movie_specialty",
+          "late_night_horror_specialty",
+          "sports_broadcast_specialty",
+          "science_documentary_specialty",
+          "music_special_specialty",
+          "emergency_broadcast_specialty",
+          "technical_interruption_specialty",
+          "test_pattern_specialty"
+        ],
+        "mods": {
+          "accuracy": 0.04
+        }
+      },
+      {
+        "id": "music_special",
+        "name": "Music Special",
+        "description": "The shared performance cue improves reaction speed.",
+        "duration": 4,
+        "priority": 60,
+        "conflicts": [
+          "morning_news",
+          "saturday_morning_cartoons",
+          "commercial_block",
+          "action_movie",
+          "late_night_horror",
+          "sports_broadcast",
+          "science_documentary",
+          "daytime_drama",
+          "emergency_broadcast",
+          "technical_interruption",
+          "test_pattern",
+          "morning_news_specialty",
+          "saturday_morning_cartoons_specialty",
+          "commercial_block_specialty",
+          "action_movie_specialty",
+          "late_night_horror_specialty",
+          "sports_broadcast_specialty",
+          "science_documentary_specialty",
+          "daytime_drama_specialty",
+          "emergency_broadcast_specialty",
+          "technical_interruption_specialty",
+          "test_pattern_specialty"
+        ],
+        "mods": {
+          "initiative": 0.05,
+          "evasion": 0.025
+        }
+      },
+      {
+        "id": "music_special_specialty",
+        "name": "Music Special · Genre Expertise",
+        "description": "Characters trained for this format receive a small additional bonus.",
+        "duration": 4,
+        "priority": 50,
+        "classes": [
+          "music_performer",
+          "comedy_performer",
+          "talk_show_host",
+          "cartoon_sidekick"
+        ],
+        "conflicts": [
+          "morning_news_specialty",
+          "saturday_morning_cartoons_specialty",
+          "commercial_block_specialty",
+          "action_movie_specialty",
+          "late_night_horror_specialty",
+          "sports_broadcast_specialty",
+          "science_documentary_specialty",
+          "daytime_drama_specialty",
+          "emergency_broadcast_specialty",
+          "technical_interruption_specialty",
+          "test_pattern_specialty"
+        ],
+        "mods": {
+          "accuracy": 0.04
+        }
+      },
+      {
+        "id": "emergency_broadcast",
+        "name": "Emergency Broadcast",
+        "description": "A brief stable transmission recovers signal strength.",
+        "duration": 4,
+        "priority": 75,
+        "conflicts": [
+          "morning_news",
+          "saturday_morning_cartoons",
+          "commercial_block",
+          "action_movie",
+          "late_night_horror",
+          "sports_broadcast",
+          "science_documentary",
+          "daytime_drama",
+          "music_special",
+          "technical_interruption",
+          "test_pattern",
+          "morning_news_specialty",
+          "saturday_morning_cartoons_specialty",
+          "commercial_block_specialty",
+          "action_movie_specialty",
+          "late_night_horror_specialty",
+          "sports_broadcast_specialty",
+          "science_documentary_specialty",
+          "daytime_drama_specialty",
+          "music_special_specialty",
+          "technical_interruption_specialty",
+          "test_pattern_specialty"
+        ],
+        "mods": {
+          "status_resistance": 0.07
+        },
+        "resource_regen": {
+          "signal_strength": 2,
+          "interference": -1
+        },
+        "clear_statuses": [
+          "low_signal"
+        ]
+      },
+      {
+        "id": "emergency_broadcast_specialty",
+        "name": "Emergency Broadcast · Genre Expertise",
+        "description": "Characters trained for this format receive a small additional bonus.",
+        "duration": 4,
+        "priority": 50,
+        "classes": [
+          "television_scientist",
+          "documentary_presenter",
+          "broadcast_technician",
+          "signal_manipulator",
+          "news_anchor",
+          "field_reporter",
+          "weather_presenter"
+        ],
+        "conflicts": [
+          "morning_news_specialty",
+          "saturday_morning_cartoons_specialty",
+          "commercial_block_specialty",
+          "action_movie_specialty",
+          "late_night_horror_specialty",
+          "sports_broadcast_specialty",
+          "science_documentary_specialty",
+          "daytime_drama_specialty",
+          "music_special_specialty",
+          "technical_interruption_specialty",
+          "test_pattern_specialty"
+        ],
+        "mods": {
+          "accuracy": 0.04
+        }
+      },
+      {
+        "id": "technical_interruption",
+        "name": "Technical Interruption",
+        "description": "The signal becomes irregular and interference increases.",
+        "duration": 4,
+        "priority": 60,
+        "conflicts": [
+          "morning_news",
+          "saturday_morning_cartoons",
+          "commercial_block",
+          "action_movie",
+          "late_night_horror",
+          "sports_broadcast",
+          "science_documentary",
+          "daytime_drama",
+          "music_special",
+          "emergency_broadcast",
+          "test_pattern",
+          "morning_news_specialty",
+          "saturday_morning_cartoons_specialty",
+          "commercial_block_specialty",
+          "action_movie_specialty",
+          "late_night_horror_specialty",
+          "sports_broadcast_specialty",
+          "science_documentary_specialty",
+          "daytime_drama_specialty",
+          "music_special_specialty",
+          "emergency_broadcast_specialty",
+          "test_pattern_specialty"
+        ],
+        "mods": {
+          "accuracy": -0.045
+        },
+        "resource_regen": {
+          "signal_strength": -1,
+          "interference": 1
+        }
+      },
+      {
+        "id": "technical_interruption_specialty",
+        "name": "Technical Interruption · Genre Expertise",
+        "description": "Characters trained for this format receive a small additional bonus.",
+        "duration": 4,
+        "priority": 50,
+        "classes": [
+          "broadcast_technician",
+          "signal_manipulator",
+          "static_weaver"
+        ],
+        "conflicts": [
+          "morning_news_specialty",
+          "saturday_morning_cartoons_specialty",
+          "commercial_block_specialty",
+          "action_movie_specialty",
+          "late_night_horror_specialty",
+          "sports_broadcast_specialty",
+          "science_documentary_specialty",
+          "daytime_drama_specialty",
+          "music_special_specialty",
+          "emergency_broadcast_specialty",
+          "test_pattern_specialty"
+        ],
+        "mods": {
+          "status_resistance": 0.045
+        }
+      },
+      {
+        "id": "test_pattern",
+        "name": "Test Pattern",
+        "description": "The pattern favors consistent actions, and the next programme starts after a known interval.",
+        "duration": 4,
+        "priority": 60,
+        "conflicts": [
+          "morning_news",
+          "saturday_morning_cartoons",
+          "commercial_block",
+          "action_movie",
+          "late_night_horror",
+          "sports_broadcast",
+          "science_documentary",
+          "daytime_drama",
+          "music_special",
+          "emergency_broadcast",
+          "technical_interruption",
+          "morning_news_specialty",
+          "saturday_morning_cartoons_specialty",
+          "commercial_block_specialty",
+          "action_movie_specialty",
+          "late_night_horror_specialty",
+          "sports_broadcast_specialty",
+          "science_documentary_specialty",
+          "daytime_drama_specialty",
+          "music_special_specialty",
+          "emergency_broadcast_specialty",
+          "technical_interruption_specialty"
+        ],
+        "mods": {
+          "defense": 0.045,
+          "status_accuracy": 0.025
+        }
+      },
+      {
+        "id": "test_pattern_specialty",
+        "name": "Test Pattern · Genre Expertise",
+        "description": "Characters trained for this format receive a small additional bonus.",
+        "duration": 4,
+        "priority": 50,
+        "classes": [
+          "static_weaver",
+          "signal_manipulator",
+          "broadcast_technician",
+          "cartoon_inventor"
+        ],
+        "conflicts": [
+          "morning_news_specialty",
+          "saturday_morning_cartoons_specialty",
+          "commercial_block_specialty",
+          "action_movie_specialty",
+          "late_night_horror_specialty",
+          "sports_broadcast_specialty",
+          "science_documentary_specialty",
+          "daytime_drama_specialty",
+          "music_special_specialty",
+          "emergency_broadcast_specialty",
+          "technical_interruption_specialty"
+        ],
+        "mods": {
+          "status_resistance": 0.045
+        }
+      }
+    ],
+    "replace_active_on_layer": true,
+    "default_scene": "broadcast_station",
+    "signal_resource": "signal_strength",
+    "audience": {
+      "resource": "audience_rating",
+      "profiles": [
+        {
+          "id": "action_fans",
+          "name": "Action Fans",
+          "ops": [
+            "damage",
+            "extra_action"
+          ],
+          "classes": [
+            "action_hero",
+            "stunt_performer",
+            "cartoon_hero"
+          ]
+        },
+        {
+          "id": "horror_enthusiasts",
+          "name": "Horror Enthusiasts",
+          "ops": [
+            "status",
+            "summon"
+          ],
+          "classes": [
+            "midnight_monster",
+            "spectral_performer",
+            "creature_performer"
+          ]
+        },
+        {
+          "id": "cartoon_fans",
+          "name": "Cartoon Fans",
+          "ops": [
+            "shapeshift",
+            "mimic",
+            "summon"
+          ],
+          "classes": [
+            "cartoon_hero",
+            "cartoon_villain",
+            "animated_trickster",
+            "cartoon_inventor",
+            "cartoon_sidekick"
+          ]
+        },
+        {
+          "id": "documentary_viewers",
+          "name": "Documentary Viewers",
+          "ops": [
+            "cleanse",
+            "resource",
+            "drain_resource"
+          ],
+          "classes": [
+            "documentary_presenter",
+            "television_scientist",
+            "field_reporter",
+            "investigative_journalist"
+          ]
+        },
+        {
+          "id": "sports_audience",
+          "name": "Sports Audience",
+          "ops": [
+            "damage",
+            "shield"
+          ],
+          "classes": [
+            "sports_champion",
+            "fitness_instructor",
+            "stunt_performer"
+          ]
+        },
+        {
+          "id": "comedy_audience",
+          "name": "Comedy Audience",
+          "ops": [
+            "heal",
+            "mimic",
+            "status"
+          ],
+          "classes": [
+            "comedy_performer",
+            "talk_show_host",
+            "animated_trickster"
+          ]
+        },
+        {
+          "id": "late_night_viewers",
+          "name": "Late-Night Viewers",
+          "ops": [
+            "dispel",
+            "status",
+            "summon"
+          ],
+          "classes": [
+            "talk_show_host",
+            "music_performer",
+            "spectral_performer",
+            "signal_manipulator",
+            "static_weaver"
+          ]
+        },
+        {
+          "id": "commercial_enthusiasts",
+          "name": "Commercial Enthusiasts",
+          "ops": [
+            "heal",
+            "resource",
+            "shield"
+          ],
+          "classes": [
+            "commercial_presenter",
+            "product_mascot",
+            "infomercial_host",
+            "game_show_host"
+          ]
+        }
+      ],
+      "rule_profiles": {
+        "morning_news": "documentary_viewers",
+        "saturday_morning_cartoons": "cartoon_fans",
+        "commercial_block": "commercial_enthusiasts",
+        "action_movie": "action_fans",
+        "late_night_horror": "horror_enthusiasts",
+        "sports_broadcast": "sports_audience",
+        "science_documentary": "documentary_viewers",
+        "daytime_drama": "comedy_audience",
+        "music_special": "late_night_viewers",
+        "emergency_broadcast": "documentary_viewers",
+        "technical_interruption": "late_night_viewers",
+        "test_pattern": "cartoon_fans"
+      },
+      "default_profile": "documentary_viewers"
+    }
+  },
+  "operations": {
+    "opt_in": true,
+    "intel_resource": "focus",
+    "influence_resource": "audience_rating",
+    "rating_resource": "audience_rating",
+    "team_intel_max": 20,
+    "team_intel_start": 0,
+    "team_influence_max": 20,
+    "team_influence_start": 0,
+    "exposure_start": 0,
+    "exposure_thresholds": [
+      {
+        "id": "off_camera",
+        "name": "Off Camera",
+        "at": 0,
+        "description": "A temporary exposure level for the fictional programme.",
+        "mods": {},
+        "opponent_intel": 0
+      },
+      {
+        "id": "observed",
+        "name": "Being Watched",
+        "at": 35,
+        "description": "A temporary exposure level for the fictional programme.",
+        "mods": {},
+        "opponent_intel": 0
+      },
+      {
+        "id": "overexposed",
+        "name": "Overexposed",
+        "at": 70,
+        "description": "A temporary exposure level for the fictional programme.",
+        "mods": {
+          "evasion": -0.025
+        },
+        "opponent_intel": 0
+      }
+    ],
+    "negotiation": {
+      "enabled": true,
+      "round_limit": 12,
+      "goal": 14
+    }
+  }
+}

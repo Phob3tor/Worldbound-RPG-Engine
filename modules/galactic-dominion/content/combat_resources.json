@@ -1,0 +1,162 @@
+{
+  "definitions": [
+    {
+      "id": "stamina",
+      "name": "Stamina",
+      "color": "#92df9a",
+      "max": 10,
+      "start": 7,
+      "regen": 2,
+      "action_gain": 0,
+      "description": "Physical effort budget replenished at the start of turns.",
+      "icon_prompt": "A single bold sci-fi resource emblem: Stamina, #92df9a luminous ring, centered neutral gray"
+    },
+    {
+      "id": "energy",
+      "name": "Energy",
+      "color": "#50e5ff",
+      "max": 10,
+      "start": 6,
+      "regen": 2,
+      "action_gain": 0,
+      "description": "Portable power reserves fuel energy systems and interference abilities.",
+      "icon_prompt": "A single bold sci-fi resource emblem: Energy, #50e5ff luminous ring, centered neutral gray"
+    },
+    {
+      "id": "ammunition",
+      "name": "Ammunition",
+      "color": "#ffc96f",
+      "max": 10,
+      "start": 7,
+      "regen": 1,
+      "action_gain": 0,
+      "description": "Abstract ammunition reserve; tactical resupply abilities restore it.",
+      "icon_prompt": "A single bold sci-fi resource emblem: Ammunition, #ffc96f luminous ring, centered neutral gray"
+    },
+    {
+      "id": "heat",
+      "name": "Heat headroom",
+      "color": "#ff8649",
+      "max": 8,
+      "start": 8,
+      "regen": 1,
+      "action_gain": 0,
+      "description": "Remaining safe thermal headroom. High-output moves consume headroom (raise heat); cooling restores it. Zero headroom blocks heat-intensive attacks.",
+      "icon_prompt": "A single bold sci-fi resource emblem: Heat headroom, #ff8649 luminous ring, centered neutral gray"
+    },
+    {
+      "id": "psionic_charge",
+      "name": "Psionic Charge",
+      "color": "#ad79ff",
+      "max": 10,
+      "start": 4,
+      "regen": 1,
+      "action_gain": 1,
+      "description": "Mental focus accumulates gradually and through special actions.",
+      "icon_prompt": "A single bold sci-fi resource emblem: Psionic Charge, #ad79ff luminous ring, centered neutral gray"
+    },
+    {
+      "id": "nanite_capacity",
+      "name": "Nanite Capacity",
+      "color": "#69f4cb",
+      "max": 10,
+      "start": 7,
+      "regen": 2,
+      "action_gain": 0,
+      "description": "Finite biomedical nanite capacity for healing and repairing.",
+      "icon_prompt": "A single bold sci-fi resource emblem: Nanite Capacity, #69f4cb luminous ring, centered neutral gray"
+    },
+    {
+      "id": "tactical_focus",
+      "name": "Tactical Focus",
+      "color": "#ffe47d",
+      "max": 10,
+      "start": 5,
+      "regen": 1,
+      "action_gain": 1,
+      "description": "Battlefield attention builds through turns and successful planning.",
+      "icon_prompt": "A single bold sci-fi resource emblem: Tactical Focus, #ffe47d luminous ring, centered neutral gray"
+    },
+    {
+      "id": "reactor_power",
+      "name": "Reactor Power",
+      "color": "#59b8ff",
+      "max": 12,
+      "start": 7,
+      "regen": 2,
+      "action_gain": 0,
+      "description": "Power supplied by an individual reactor for shields, drones and armor.",
+      "icon_prompt": "A single bold sci-fi resource emblem: Reactor Power, #59b8ff luminous ring, centered neutral gray"
+    }
+  ],
+  "classes": {
+    "vanguard": [
+      "stamina"
+    ],
+    "shock_trooper": [
+      "ammunition",
+      "heat"
+    ],
+    "marksman": [
+      "ammunition"
+    ],
+    "heavy_gunner": [
+      "ammunition",
+      "heat"
+    ],
+    "infiltrator": [
+      "tactical_focus"
+    ],
+    "cyber_operative": [
+      "energy"
+    ],
+    "combat_medic": [
+      "nanite_capacity"
+    ],
+    "engineer": [
+      "reactor_power"
+    ],
+    "mechanized_specialist": [
+      "reactor_power",
+      "heat"
+    ],
+    "bounty_hunter": [
+      "tactical_focus"
+    ],
+    "saboteur": [
+      "energy"
+    ],
+    "field_commander": [
+      "tactical_focus"
+    ],
+    "psionic_adept": [
+      "psionic_charge"
+    ],
+    "biotech_specialist": [
+      "nanite_capacity"
+    ],
+    "drone_controller": [
+      "reactor_power"
+    ],
+    "void_walker": [
+      "psionic_charge"
+    ],
+    "energy_specialist": [
+      "energy",
+      "heat"
+    ],
+    "nanite_surgeon": [
+      "nanite_capacity"
+    ],
+    "duelist": [
+      "stamina"
+    ],
+    "explorer": [
+      "tactical_focus"
+    ]
+  },
+  "groups": {
+    "faction": {}
+  },
+  "default": []
+}

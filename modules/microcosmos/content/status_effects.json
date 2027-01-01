@@ -1,0 +1,706 @@
+[
+  {
+    "id": "drained",
+    "name": "Drained",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.09,
+      "initiative": -0.07
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "signal",
+    "description": "Drained: attack -9%; initiative -7%",
+    "icon_prompt": "Drained, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "unstable",
+    "name": "Unstable",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.1
+    },
+    "dot": 0.012,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "structural",
+    "description": "Unstable: defense -10%; 1.2% max HP structural damage per turn",
+    "icon_prompt": "Unstable, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "disrupted",
+    "name": "Disrupted",
+    "kind": "negative",
+    "mods": {
+      "status_accuracy": -0.12,
+      "accuracy": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "disruption",
+    "description": "Disrupted: status accuracy -12%; accuracy -8%",
+    "icon_prompt": "Disrupted, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "pressured",
+    "name": "Pressured",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.1,
+      "initiative": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "pressure",
+    "description": "Pressured: defense -10%; initiative -8%",
+    "icon_prompt": "Pressured, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "shielded",
+    "name": "Shielded",
+    "kind": "positive",
+    "mods": {
+      "damage_taken": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "structural",
+    "description": "Shielded: damage taken -10%",
+    "icon_prompt": "Shielded, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "adapted",
+    "name": "Adapted",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "osmotic",
+    "description": "Adapted: status resistance +10%; osmotic resistance +8%; thermal resistance +8%",
+    "icon_prompt": "Adapted, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text",
+    "resistance_mods": {
+      "osmotic": 0.08,
+      "thermal": 0.08
+    }
+  },
+  {
+    "id": "restoring",
+    "name": "Restoring",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0.027,
+    "stack": 1,
+    "damage_type": "radiant",
+    "description": "Restoring: 2.7% max HP healed per turn",
+    "icon_prompt": "Restoring, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "condensed",
+    "name": "Condensed",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.16
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "structural",
+    "description": "Condensed: defense +16%",
+    "icon_prompt": "Condensed, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "charged",
+    "name": "Charged",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.1,
+      "accuracy": 0.06
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "radiant",
+    "description": "Charged: attack +10%; accuracy +6%; active while abstract cellular_energy ≥ 2",
+    "icon_prompt": "Charged, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text",
+    "resource_condition": {
+      "resource": "cellular_energy",
+      "min": 2
+    }
+  },
+  {
+    "id": "linked",
+    "name": "Linked",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.1,
+      "defense": 0.06
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "signal",
+    "description": "Linked: status resistance +10%; defense +6%",
+    "icon_prompt": "Linked, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "dormant",
+    "name": "Dormant",
+    "kind": "positive",
+    "mods": {
+      "damage_taken": -0.13,
+      "attack": -0.08,
+      "initiative": -0.05
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "structural",
+    "description": "Dormant: damage taken -13%; attack -8%; initiative -5%",
+    "icon_prompt": "Dormant, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "signal_mark",
+    "name": "Signal Mark",
+    "kind": "negative",
+    "mods": {
+      "damage_taken": 0.09
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "signal",
+    "description": "Signal Mark: damage taken +9%",
+    "icon_prompt": "Signal Mark, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "fragmented",
+    "name": "Fragmented",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.1
+    },
+    "dot": 0.015,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "structural",
+    "description": "Fragmented: defense -10%; 1.5% max HP structural damage per turn",
+    "icon_prompt": "Fragmented, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "disoriented",
+    "name": "Disoriented",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.12,
+      "evasion": -0.05
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "signal",
+    "description": "Disoriented: accuracy -12%; evasion -5%",
+    "icon_prompt": "Disoriented, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "exposed",
+    "name": "Exposed",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.13
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "abrasion",
+    "description": "Exposed: defense -13%",
+    "icon_prompt": "Exposed, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "slowed",
+    "name": "Slowed",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.14
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "pressure",
+    "description": "Slowed: initiative -14%",
+    "icon_prompt": "Slowed, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "regenerating",
+    "name": "Regenerating",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0.025,
+    "stack": 1,
+    "damage_type": "radiant",
+    "description": "Regenerating: 2.5% max HP healed per turn",
+    "icon_prompt": "Regenerating, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "fortified",
+    "name": "Fortified",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.17
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "structural",
+    "description": "Fortified: defense +17%",
+    "icon_prompt": "Fortified, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "focused",
+    "name": "Focused",
+    "kind": "positive",
+    "mods": {
+      "accuracy": 0.12,
+      "crit": 0.05
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "signal",
+    "description": "Focused: accuracy +12%; crit +5%",
+    "icon_prompt": "Focused, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "rooted",
+    "name": "Anchored",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.13,
+      "evasion": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "pressure",
+    "description": "Anchored: initiative -13%; evasion -10%",
+    "icon_prompt": "Anchored, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "stunned",
+    "name": "Pause",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "pressure",
+    "description": "Pause: next action lost; stun guard prevents lockout",
+    "icon_prompt": "Pause, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text",
+    "stun": true
+  },
+  {
+    "id": "guarded",
+    "name": "Guarded",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.16
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "structural",
+    "description": "Guarded: defense +16%",
+    "icon_prompt": "Guarded, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "haste",
+    "name": "Quickened",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.16
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "signal",
+    "description": "Quickened: initiative +16%",
+    "icon_prompt": "Quickened, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "marked",
+    "name": "Marked",
+    "kind": "negative",
+    "mods": {
+      "damage_taken": 0.09
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "signal",
+    "description": "Marked: damage taken +9%",
+    "icon_prompt": "Marked, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "cloaked",
+    "name": "Concealed",
+    "kind": "positive",
+    "mods": {
+      "evasion": 0.14
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "signal",
+    "description": "Concealed: evasion +14%",
+    "icon_prompt": "Concealed, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "warded",
+    "name": "Warded",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "structural",
+    "description": "Warded: status resistance +12%",
+    "icon_prompt": "Warded, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "weakened",
+    "name": "Weakened",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "impact",
+    "description": "Weakened: attack -12%",
+    "icon_prompt": "Weakened, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "inspired",
+    "name": "Coordinated",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.07,
+      "accuracy": 0.05
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "signal",
+    "description": "Coordinated: attack +7%; accuracy +5%",
+    "icon_prompt": "Coordinated, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "empowered",
+    "name": "Empowered",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "radiant",
+    "description": "Empowered: attack +12%",
+    "icon_prompt": "Empowered, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "enraged",
+    "name": "Overextended",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.14,
+      "defense": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "impact",
+    "description": "Overextended: attack +14%; defense -8%",
+    "icon_prompt": "Overextended, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "blessed",
+    "name": "Stable",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.1,
+      "defense": 0.07
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "structural",
+    "description": "Stable: status resistance +10%; defense +7%",
+    "icon_prompt": "Stable, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "counterattack",
+    "name": "Reactive Guard",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "impact",
+    "description": "Reactive Guard: 40% chance to counter an attacker once per action",
+    "icon_prompt": "Reactive Guard, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text",
+    "counter": true
+  },
+  {
+    "id": "last_stand",
+    "name": "Resolve",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.12,
+      "attack": 0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "structural",
+    "description": "Resolve: defense +12%; attack +8%",
+    "icon_prompt": "Resolve, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "rallying_cry",
+    "name": "Shared Signal",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.08,
+      "status_resistance": 0.06
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "signal",
+    "description": "Shared Signal: initiative +8%; status resistance +6%",
+    "icon_prompt": "Shared Signal, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "lucky_momentum",
+    "name": "Flow Momentum",
+    "kind": "positive",
+    "mods": {
+      "crit": 0.06,
+      "evasion": 0.05
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "signal",
+    "description": "Flow Momentum: crit +6%; evasion +5%",
+    "icon_prompt": "Flow Momentum, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "temporary_immunity",
+    "name": "Brief Adaptation",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "structural",
+    "description": "Brief Adaptation: negative statuses temporarily resisted",
+    "icon_prompt": "Brief Adaptation, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text",
+    "immunity": true
+  },
+  {
+    "id": "silenced",
+    "name": "Interrupted",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "signal",
+    "description": "Interrupted: special abilities temporarily disabled; basic attack remains",
+    "icon_prompt": "Interrupted, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text",
+    "silence": true
+  },
+  {
+    "id": "disarmed",
+    "name": "Unsettled",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.07
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "pressure",
+    "description": "Unsettled: attack -7%",
+    "icon_prompt": "Unsettled, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "thermal_drift",
+    "name": "Thermal Drift",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.07
+    },
+    "dot": 0.01,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "thermal",
+    "description": "Thermal Drift: initiative -7%; 1.0% max HP thermal damage per turn",
+    "icon_prompt": "Thermal Drift, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "osmotic_pressure",
+    "name": "Osmotic Pressure",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.09
+    },
+    "dot": 0.01,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "osmotic",
+    "description": "Osmotic Pressure: defense -9%; 1.0% max HP osmotic damage per turn",
+    "icon_prompt": "Osmotic Pressure, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "energy_screen",
+    "name": "Energy Screen",
+    "kind": "positive",
+    "mods": {
+      "damage_taken": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "structural",
+    "description": "Energy Screen: damage taken -12%; bounded game upkeep 1 cellular_energy per turn",
+    "icon_prompt": "Energy Screen, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text",
+    "resource_upkeep": {
+      "resource": "cellular_energy",
+      "amount": 1,
+      "timing": "turn"
+    }
+  },
+  {
+    "id": "integrity_screen",
+    "name": "Integrity Screen",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.15
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "structural",
+    "description": "Integrity Screen: defense +15%; bounded game upkeep 1 structural_integrity per round",
+    "icon_prompt": "Integrity Screen, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text",
+    "resource_upkeep": {
+      "resource": "structural_integrity",
+      "amount": 1,
+      "timing": "round"
+    }
+  },
+  {
+    "id": "nutrient_focus",
+    "name": "Reserve Focus",
+    "kind": "positive",
+    "mods": {
+      "status_accuracy": 0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "radiant",
+    "description": "Reserve Focus: status accuracy +10%; active while abstract nutrients ≥ 3",
+    "icon_prompt": "Reserve Focus, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text",
+    "resource_condition": {
+      "resource": "nutrients",
+      "min": 3
+    }
+  },
+  {
+    "id": "prism_ready",
+    "name": "Prism Ready",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.1,
+      "evasion": 0.05
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "signal",
+    "description": "Prism Ready: initiative +10%; evasion +5%",
+    "icon_prompt": "Prism Ready, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "linked_guard",
+    "name": "Linked Guard",
+    "kind": "positive",
+    "mods": {
+      "damage_taken": -0.09,
+      "status_resistance": 0.07
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "signal",
+    "description": "Linked Guard: damage taken -9%; status resistance +7%",
+    "icon_prompt": "Linked Guard, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "envelope_ready",
+    "name": "Envelope Ready",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.13
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "structural",
+    "description": "Envelope Ready: defense +13%",
+    "icon_prompt": "Envelope Ready, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "balanced_rest",
+    "name": "Balanced Rest",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.08
+    },
+    "dot": 0,
+    "hot": 0.015,
+    "stack": 1,
+    "damage_type": "radiant",
+    "description": "Balanced Rest: status resistance +8%; 1.5% max HP healed per turn",
+    "icon_prompt": "Balanced Rest, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "signal_echo",
+    "name": "Signal Echo",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "signal",
+    "description": "Signal Echo: accuracy -10%",
+    "icon_prompt": "Signal Echo, one clear high-contrast color-coded abstract microscopic art status emblem, exactly centered on neutral medium gray, no text"
+  }
+]

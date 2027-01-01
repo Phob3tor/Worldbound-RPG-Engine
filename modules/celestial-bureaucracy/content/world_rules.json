@@ -1,0 +1,2565 @@
+{
+  "default_scene": "grand_reception",
+  "legacy_campaign_anchor": null,
+  "legacy_campaign_expansion": null,
+  "boss_tiers": {
+    "street": {
+      "label": "Routine Incident",
+      "rank_bonus": 0,
+      "level_bonus": 0,
+      "minions": 1,
+      "hp": 1.0,
+      "attack": 1.0,
+      "reward": 28
+    },
+    "elite": {
+      "label": "Special Incident",
+      "rank_bonus": 1,
+      "level_bonus": 15,
+      "minions": 2,
+      "hp": 1.15,
+      "attack": 1.03,
+      "reward": 55
+    },
+    "legendary": {
+      "label": "Critical Incident",
+      "rank_bonus": 2,
+      "level_bonus": 35,
+      "minions": 3,
+      "hp": 1.3,
+      "attack": 1.07,
+      "reward": 95
+    }
+  },
+  "raid_modifiers": {
+    "reinforced": {
+      "name": "Stamped Protection",
+      "description": "Opponents begin with 12% additional defense.",
+      "stat": "defense",
+      "side": "B",
+      "factor": 1.12
+    },
+    "fortified": {
+      "name": "Protective Annex",
+      "description": "Opponents start with a 10% HP barrier.",
+      "shield": 0.1,
+      "side": "B"
+    },
+    "fast_enemy": {
+      "name": "Priority Application",
+      "description": "Opponents gain 15% initiative.",
+      "stat": "initiative",
+      "side": "B",
+      "factor": 1.15
+    },
+    "pressure": {
+      "name": "Administrative Pressure",
+      "description": "Opponents gain 10% attack.",
+      "stat": "attack",
+      "side": "B",
+      "factor": 1.1
+    },
+    "charged": {
+      "name": "Approved Agenda",
+      "description": "Challengers begin inspired for two turns.",
+      "status": "inspired",
+      "side": "A"
+    },
+    "drained": {
+      "name": "Mandatory Meeting",
+      "description": "Challengers lose 1 opening action point.",
+      "ap": -1,
+      "side": "A"
+    },
+    "supply": {
+      "name": "Emergency Paper Reserve",
+      "description": "Challengers start with a 10% HP barrier.",
+      "shield": 0.1,
+      "side": "A"
+    },
+    "slow_field": {
+      "name": "Please Take a Number",
+      "description": "Challengers lose 10% initiative.",
+      "stat": "initiative",
+      "side": "A",
+      "factor": 0.9
+    },
+    "exposed_enemy": {
+      "name": "Audit Finding",
+      "description": "Opponents begin exposed for two turns.",
+      "status": "exposed",
+      "side": "B"
+    }
+  },
+  "tower": {
+    "total": 40,
+    "set_id": "infinite_inbox_set",
+    "set_name": "Infinite Inbox Supplies",
+    "bands": [
+      [
+        "The First In-Tray",
+        "The first five folders contain surprisingly straightforward forms.",
+        2,
+        6,
+        4,
+        3,
+        "normal",
+        "grand_reception"
+      ],
+      [
+        "The Overflowing Folder",
+        "The next five incidents combine missing signatures and unnecessary duplicates.",
+        3,
+        24,
+        5,
+        4,
+        "normal",
+        "overflowing_inbox"
+      ],
+      [
+        "The Archive Index",
+        "Manage shifting procedural conditions and increasingly difficult teams.",
+        4,
+        45,
+        6,
+        4,
+        "hard",
+        "infinite_archive"
+      ],
+      [
+        "The Budget Ledger",
+        "Balance abstract resources under heavier procedural pressure.",
+        5,
+        70,
+        6,
+        5,
+        "hard",
+        "infernal_revenue_tower"
+      ],
+      [
+        "The Approval Factory",
+        "Coordinate specialists through repeated but bounded approval challenges.",
+        6,
+        96,
+        7,
+        5,
+        "hard",
+        "miracle_factory"
+      ],
+      [
+        "The Committee Agenda",
+        "Adapt to increasingly complex departmental compositions.",
+        6,
+        126,
+        6,
+        5,
+        "expert",
+        "boardroom_of_eternity"
+      ],
+      [
+        "Department 404",
+        "Respond to rival rules without ignoring the actual objective.",
+        6,
+        150,
+        0,
+        5,
+        "expert",
+        "department_404"
+      ],
+      [
+        "The Final Inbox",
+        "Complete a finite final series of forty procedural trials; no real waiting required.",
+        6,
+        150,
+        0,
+        5,
+        "expert",
+        "restricted_basement"
+      ]
+    ],
+    "compositions": [
+      [
+        "clerk",
+        "senior_bureaucrat",
+        "union_representative",
+        "miracle_administrator",
+        "filing_assistant"
+      ],
+      [
+        "auditor",
+        "compliance_officer",
+        "regulatory_inspector",
+        "quality_assurance_officer",
+        "investigator"
+      ],
+      [
+        "tax_collector",
+        "debt_collector",
+        "documentation_engineer",
+        "office_technician",
+        "stamp_master"
+      ],
+      [
+        "reaper",
+        "soul_registrar",
+        "reincarnation_officer",
+        "bureaucratic_summoner",
+        "archive_keeper"
+      ],
+      [
+        "department_director",
+        "executive_assistant",
+        "appeals_specialist",
+        "complaint_handler",
+        "forms_specialist",
+        "legal_advisor",
+        "office_mediator",
+        "process_optimizer",
+        "ombudsperson",
+        "underpaid_intern"
+      ]
+    ],
+    "milestone_tokens": {
+      "5": "elite",
+      "10": "rare",
+      "15": "epic",
+      "20": "legendary",
+      "25": "legendary",
+      "30": "mythic",
+      "35": "mythic",
+      "40": "mythic"
+    },
+    "scaling": {
+      "after_floor": 30,
+      "step": 0.035,
+      "round_limit": 55,
+      "late_after": 25,
+      "late_round_limit": 70,
+      "promotion_base": 10,
+      "promotion_per_floor": 2,
+      "milestone_bonus": 20,
+      "milestone_per_floor": 1,
+      "training_bonus": 8,
+      "xp_base": 90,
+      "xp_per_floor": 5,
+      "milestone_xp": 80,
+      "early_gear_count": 1,
+      "late_gear_count": 2,
+      "gear_after_floor": 20
+    }
+  },
+  "bounty": {
+    "set_id": "celestial_bounty_set",
+    "set_name": "Independent Office Supplies",
+    "tiers": {
+      "street": {
+        "label": "Routine Review",
+        "description": "Answer a voluntary, abstract RPG review from an independent fictional official and earn bounded office supplies.",
+        "rank": [
+          2,
+          3
+        ],
+        "level": [
+          10,
+          22
+        ],
+        "size": 1,
+        "difficulty": "normal",
+        "multiplier": 1.06,
+        "round_limit": 50,
+        "promotion": 35,
+        "training": 45,
+        "xp": 180,
+        "gear_count": 1,
+        "token": "standard"
+      },
+      "veteran": {
+        "label": "Special Review",
+        "description": "Answer a voluntary, abstract RPG review from an independent fictional official and earn bounded office supplies.",
+        "rank": [
+          4,
+          5
+        ],
+        "level": [
+          35,
+          58
+        ],
+        "size": 4,
+        "difficulty": "hard",
+        "multiplier": 1.1,
+        "round_limit": 60,
+        "promotion": 75,
+        "training": 95,
+        "xp": 340,
+        "gear_count": 2,
+        "token": "elite"
+      },
+      "legendary": {
+        "label": "Critical Review",
+        "description": "Answer a voluntary, abstract RPG review from an independent fictional official and earn bounded office supplies.",
+        "rank": [
+          6,
+          6
+        ],
+        "level": [
+          82,
+          120
+        ],
+        "size": 5,
+        "difficulty": "expert",
+        "multiplier": 1.18,
+        "round_limit": 70,
+        "promotion": 140,
+        "training": 170,
+        "xp": 650,
+        "gear_count": 2,
+        "token": "rare"
+      }
+    },
+    "adjectives": [
+      "Acting",
+      "Pending",
+      "Provisional",
+      "Revised",
+      "Overqualified",
+      "Stamped",
+      "Eternal",
+      "Missing",
+      "Overdue",
+      "Deputy",
+      "Administrative",
+      "Uncredited"
+    ],
+    "nouns": [
+      "Clerk",
+      "Auditor",
+      "Application",
+      "Secretary",
+      "Supervisor",
+      "Seal",
+      "Index",
+      "File",
+      "Form",
+      "Registration",
+      "Chair",
+      "Coordinator"
+    ],
+    "backgrounds": [
+      "grand_reception",
+      "celestial_headquarters",
+      "infernal_revenue_tower",
+      "infinite_archive",
+      "reincarnation_terminal",
+      "miracle_factory",
+      "department_404",
+      "complaint_labyrinth",
+      "boardroom_of_eternity",
+      "unfinished_business_wing",
+      "union_hall",
+      "lost_and_found",
+      "destiny_processing_center",
+      "audit_chambers",
+      "eternal_break_room",
+      "restricted_basement"
+    ],
+    "lead_classes": [
+      "clerk",
+      "auditor",
+      "reaper",
+      "office_mediator",
+      "stamp_master",
+      "underpaid_intern"
+    ]
+  },
+  "expeditions": [
+    {
+      "id": "reception_round",
+      "name": "Reception Rotation",
+      "description": "Help the reception staff count the queue without counting it twice.",
+      "background": "grand_reception",
+      "kind": "reception_round",
+      "seconds": 600,
+      "rank": 1,
+      "level": 1,
+      "size": 1,
+      "reward": {
+        "promotion": 3,
+        "training": 5,
+        "materials": {
+          "parchment_sheets": 2,
+          "celestial_ink": 2
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "breakroom_visit",
+      "name": "Coffee Requisition",
+      "description": "Obtain a harmless coffee token and a fictional receipt for the receipt.",
+      "background": "eternal_break_room",
+      "kind": "breakroom_visit",
+      "seconds": 900,
+      "rank": 1,
+      "level": 8,
+      "size": 1,
+      "reward": {
+        "promotion": 5,
+        "training": 9,
+        "materials": {
+          "celestial_ink": 2,
+          "rubber_seals": 2
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "archive_assignment",
+      "name": "Archive Index Review",
+      "description": "Find the shelf label containing the instructions for finding shelf labels.",
+      "background": "infinite_archive",
+      "kind": "archive_assignment",
+      "seconds": 1200,
+      "rank": 2,
+      "level": 15,
+      "size": 1,
+      "reward": {
+        "promotion": 7,
+        "training": 13,
+        "materials": {
+          "rubber_seals": 2,
+          "brass_clips": 2
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "complaint_round",
+      "name": "Complaint Window Tour",
+      "description": "Deliver completed fictional complaint copies to the designated counter.",
+      "background": "complaint_labyrinth",
+      "kind": "complaint_round",
+      "seconds": 1800,
+      "rank": 2,
+      "level": 22,
+      "size": 1,
+      "reward": {
+        "promotion": 9,
+        "training": 17,
+        "materials": {
+          "brass_clips": 3,
+          "approval_slips": 3
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "missing_inventory",
+      "name": "Missing Inventory Review",
+      "description": "Return an imaginary inventory fragment to the found inventory list.",
+      "background": "lost_and_found",
+      "kind": "missing_inventory",
+      "seconds": 2400,
+      "rank": 3,
+      "level": 29,
+      "size": 2,
+      "reward": {
+        "promotion": 11,
+        "training": 21,
+        "materials": {
+          "approval_slips": 3,
+          "archive_threads": 3
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "miracle_exchange",
+      "name": "Miracle Supply Exchange",
+      "description": "Collect bounded approved materials for ordinary fictional support.",
+      "background": "miracle_factory",
+      "kind": "miracle_exchange",
+      "seconds": 3600,
+      "rank": 3,
+      "level": 36,
+      "size": 2,
+      "reward": {
+        "promotion": 13,
+        "training": 25,
+        "materials": {
+          "archive_threads": 3,
+          "coffee_tokens": 3
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "union_round",
+      "name": "Union Hall Visit",
+      "description": "Attend a working-conditions discussion and bring back a clear agenda.",
+      "background": "union_hall",
+      "kind": "union_round",
+      "seconds": 5400,
+      "rank": 4,
+      "level": 43,
+      "size": 2,
+      "reward": {
+        "promotion": 15,
+        "training": 29,
+        "materials": {
+          "coffee_tokens": 4,
+          "ledger_fragments": 4
+        },
+        "tokens": {
+          "standard": 1
+        }
+      }
+    },
+    {
+      "id": "terminal_assignment",
+      "name": "Terminal Coordination",
+      "description": "Verify a fictional departure timetable with its registrar.",
+      "background": "reincarnation_terminal",
+      "kind": "terminal_assignment",
+      "seconds": 7200,
+      "rank": 4,
+      "level": 50,
+      "size": 2,
+      "reward": {
+        "promotion": 17,
+        "training": 33,
+        "materials": {
+          "ledger_fragments": 4,
+          "union_marks": 4
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "destiny_review",
+      "name": "Destiny Review",
+      "description": "Help compare two abstract future schedule entries without making real-world predictions.",
+      "background": "destiny_processing_center",
+      "kind": "destiny_review",
+      "seconds": 10800,
+      "rank": 5,
+      "level": 57,
+      "size": 3,
+      "reward": {
+        "promotion": 19,
+        "training": 37,
+        "materials": {
+          "union_marks": 4,
+          "compliance_badges": 4
+        },
+        "tokens": {
+          "standard": 1
+        }
+      }
+    },
+    {
+      "id": "audit_round",
+      "name": "Independent Audit Visit",
+      "description": "Provide a harmless sample office record for a finite independent review.",
+      "background": "audit_chambers",
+      "kind": "audit_round",
+      "seconds": 14400,
+      "rank": 5,
+      "level": 64,
+      "size": 3,
+      "reward": {
+        "promotion": 21,
+        "training": 41,
+        "materials": {
+          "compliance_badges": 5,
+          "miracle_dust": 5
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "department_404_visit",
+      "name": "Department 404 Accommodation",
+      "description": "Attend the office that officially has no address and return a named certificate of attendance.",
+      "background": "department_404",
+      "kind": "department_404_visit",
+      "seconds": 21600,
+      "rank": 6,
+      "level": 71,
+      "size": 3,
+      "reward": {
+        "promotion": 23,
+        "training": 45,
+        "materials": {
+          "miracle_dust": 5,
+          "eternal_credentials": 5
+        },
+        "tokens": {
+          "standard": 1
+        }
+      }
+    },
+    {
+      "id": "board_visit",
+      "name": "Boardroom Business Trip",
+      "description": "Return the fictional minutes to the chair that was absent while voting.",
+      "background": "boardroom_of_eternity",
+      "kind": "board_visit",
+      "seconds": 43200,
+      "rank": 6,
+      "level": 78,
+      "size": 3,
+      "reward": {
+        "promotion": 25,
+        "training": 49,
+        "materials": {
+          "eternal_credentials": 5,
+          "parchment_sheets": 5
+        },
+        "tokens": {}
+      }
+    }
+  ],
+  "challenges": {
+    "limited_name": "Ordinary Staff Review",
+    "limited_description": "Complete a bounded trial with the featured limitations.",
+    "allegiance_name": "Shared Personnel Review",
+    "allegiance_description": "Include at least two individuals from the featured existence form.",
+    "daily": {
+      "rank": 4,
+      "level": 40,
+      "size": 3,
+      "difficulty": "hard",
+      "round_limit": 65,
+      "strong_resistance": 0.52,
+      "weak_resistance": -0.22,
+      "reward": {
+        "promotion": 85,
+        "training": 105,
+        "xp": 350,
+        "gear_count": 2,
+        "tokens": {
+          "elite": 1
+        },
+        "materials": {
+          "rubber_seals": 3,
+          "brass_clips": 3
+        }
+      }
+    },
+    "weekly": {
+      "limited": {
+        "rank": 3,
+        "level": 28,
+        "size": 3,
+        "difficulty": "hard",
+        "restriction": {
+          "max_rank": 4
+        }
+      },
+      "allegiance": {
+        "rank": 4,
+        "level": 42,
+        "size": 4,
+        "difficulty": "hard",
+        "restriction": {
+          "min_faction": 2
+        }
+      },
+      "round_limit": 70,
+      "reward": {
+        "promotion": 110,
+        "training": 145,
+        "xp": 550,
+        "gear_count": 2,
+        "tokens": {
+          "rare": 1
+        },
+        "materials": {
+          "approval_slips": 4,
+          "archive_threads": 4
+        }
+      },
+      "rotations": {
+        "limited": [
+          {
+            "name": "Junior Staff Review",
+            "description": "Win with characters of no more than four stars.",
+            "restriction": {
+              "max_rank": 4
+            }
+          },
+          {
+            "name": "Without a Director",
+            "description": "Win without Department Directors.",
+            "restriction": {
+              "excluded_classes": [
+                "department_director"
+              ]
+            }
+          },
+          {
+            "name": "A Representative Office",
+            "description": "Use three different existence forms.",
+            "restriction": {
+              "min_distinct_factions": 3
+            }
+          }
+        ],
+        "allegiance": [
+          {
+            "name": "Shared Personnel",
+            "description": "Include at least two members of the featured existence form.",
+            "restriction": {
+              "min_faction": 2,
+              "featured_faction": true
+            }
+          },
+          {
+            "name": "Bounded Office Trial",
+            "description": "Include the featured form and use rank five or less.",
+            "restriction": {
+              "min_faction": 2,
+              "featured_faction": true,
+              "max_rank": 5
+            }
+          },
+          {
+            "name": "Mixed Department Office",
+            "description": "Use at least three different existence forms.",
+            "restriction": {
+              "min_distinct_factions": 3
+            }
+          }
+        ]
+      }
+    }
+  },
+  "quests": {
+    "daily_groups": [
+      [
+        {
+          "id": "daily_0_0",
+          "name": "Work Order: Procedural reviews completed",
+          "metric": "wins",
+          "target": 2,
+          "label": "Procedural reviews completed",
+          "reward": {
+            "promotion": 3,
+            "training": 8,
+            "materials": {
+              "parchment_sheets": 1,
+              "celestial_ink": 1
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "daily_0_1",
+          "name": "Work Order: Interdepartmental Disputes won",
+          "metric": "arena",
+          "target": 2,
+          "label": "Interdepartmental Disputes won",
+          "reward": {
+            "promotion": 5,
+            "training": 8,
+            "materials": {
+              "celestial_ink": 2,
+              "rubber_seals": 2
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "daily_0_2",
+          "name": "Work Order: Administrative Crisis victories",
+          "metric": "campaign",
+          "target": 1,
+          "label": "Administrative Crisis victories",
+          "reward": {
+            "promotion": 7,
+            "training": 8,
+            "materials": {
+              "rubber_seals": 3,
+              "brass_clips": 3
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ],
+      [
+        {
+          "id": "daily_1_0",
+          "name": "Work Order: Opponents in abstract reviews defeated",
+          "metric": "kills",
+          "target": 4,
+          "label": "Opponents in abstract reviews defeated",
+          "reward": {
+            "promotion": 3,
+            "training": 12,
+            "materials": {
+              "celestial_ink": 2,
+              "rubber_seals": 2
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "daily_1_1",
+          "name": "Work Order: Abstract review damage",
+          "metric": "damage",
+          "target": 700,
+          "label": "Abstract review damage",
+          "reward": {
+            "promotion": 5,
+            "training": 12,
+            "materials": {
+              "rubber_seals": 3,
+              "brass_clips": 3
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "daily_1_2",
+          "name": "Work Order: Colleague recovery provided",
+          "metric": "healing",
+          "target": 250,
+          "label": "Colleague recovery provided",
+          "reward": {
+            "promotion": 7,
+            "training": 12,
+            "materials": {
+              "brass_clips": 1,
+              "approval_slips": 1
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ],
+      [
+        {
+          "id": "daily_2_0",
+          "name": "Work Order: Administrative abilities activated",
+          "metric": "uses",
+          "target": 7,
+          "label": "Administrative abilities activated",
+          "reward": {
+            "promotion": 3,
+            "training": 16,
+            "materials": {
+              "rubber_seals": 3,
+              "brass_clips": 3
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "daily_2_1",
+          "name": "Work Order: Approved supplies obtained",
+          "metric": "loot",
+          "target": 2,
+          "label": "Approved supplies obtained",
+          "reward": {
+            "promotion": 5,
+            "training": 16,
+            "materials": {
+              "brass_clips": 1,
+              "approval_slips": 1
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "daily_2_2",
+          "name": "Work Order: Difficult reviews completed",
+          "metric": "hard",
+          "target": 1,
+          "label": "Difficult reviews completed",
+          "reward": {
+            "promotion": 7,
+            "training": 16,
+            "materials": {
+              "approval_slips": 2,
+              "archive_threads": 2
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ]
+    ],
+    "weekly_groups": [
+      [
+        {
+          "id": "weekly_0_0",
+          "name": "Weekly Work Order: Weekly reviews completed",
+          "metric": "wins",
+          "target": 12,
+          "label": "Weekly reviews completed",
+          "reward": {
+            "promotion": 25,
+            "training": 35,
+            "materials": {
+              "parchment_sheets": 1,
+              "celestial_ink": 1
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "weekly_0_1",
+          "name": "Weekly Work Order: Administrative records confirmed",
+          "metric": "campaign",
+          "target": 5,
+          "label": "Administrative records confirmed",
+          "reward": {
+            "promotion": 27,
+            "training": 35,
+            "materials": {
+              "celestial_ink": 2,
+              "rubber_seals": 2
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "weekly_0_2",
+          "name": "Weekly Work Order: Unique Administrative Incidents completed",
+          "metric": "boss",
+          "target": 2,
+          "label": "Unique Administrative Incidents completed",
+          "reward": {
+            "promotion": 29,
+            "training": 35,
+            "materials": {
+              "rubber_seals": 3,
+              "brass_clips": 3
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        }
+      ],
+      [
+        {
+          "id": "weekly_1_0",
+          "name": "Weekly Work Order: Interdepartmental Disputes won",
+          "metric": "arena",
+          "target": 8,
+          "label": "Interdepartmental Disputes won",
+          "reward": {
+            "promotion": 25,
+            "training": 39,
+            "materials": {
+              "celestial_ink": 2,
+              "rubber_seals": 2
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "weekly_1_1",
+          "name": "Weekly Work Order: Critical Audits completed",
+          "metric": "raid",
+          "target": 1,
+          "label": "Critical Audits completed",
+          "reward": {
+            "promotion": 27,
+            "training": 39,
+            "materials": {
+              "rubber_seals": 3,
+              "brass_clips": 3
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "weekly_1_2",
+          "name": "Weekly Work Order: Recurring queues completed",
+          "metric": "survival",
+          "target": 3,
+          "label": "Recurring queues completed",
+          "reward": {
+            "promotion": 29,
+            "training": 39,
+            "materials": {
+              "brass_clips": 1,
+              "approval_slips": 1
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        }
+      ],
+      [
+        {
+          "id": "weekly_2_0",
+          "name": "Weekly Work Order: Infinite Inbox victories",
+          "metric": "tower",
+          "target": 3,
+          "label": "Infinite Inbox victories",
+          "reward": {
+            "promotion": 25,
+            "training": 43,
+            "materials": {
+              "rubber_seals": 3,
+              "brass_clips": 3
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "weekly_2_1",
+          "name": "Weekly Work Order: Opponents in abstract reviews defeated",
+          "metric": "kills",
+          "target": 35,
+          "label": "Opponents in abstract reviews defeated",
+          "reward": {
+            "promotion": 27,
+            "training": 43,
+            "materials": {
+              "brass_clips": 1,
+              "approval_slips": 1
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "weekly_2_2",
+          "name": "Weekly Work Order: Professional abilities activated",
+          "metric": "uses",
+          "target": 45,
+          "label": "Professional abilities activated",
+          "reward": {
+            "promotion": 29,
+            "training": 43,
+            "materials": {
+              "approval_slips": 2,
+              "archive_threads": 2
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        }
+      ]
+    ],
+    "achievements": [
+      {
+        "id": "celestial_achievement_0",
+        "name": "Your First Employee",
+        "metric": "roster",
+        "target": 1,
+        "label": "Roster",
+        "category": "Collection",
+        "reward": {
+          "promotion": 10,
+          "training": 10,
+          "materials": {
+            "parchment_sheets": 1,
+            "celestial_ink": 1
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 2
+        }
+      },
+      {
+        "id": "celestial_achievement_1",
+        "name": "A Proper Department",
+        "metric": "roster",
+        "target": 10,
+        "label": "Roster",
+        "category": "Collection",
+        "reward": {
+          "promotion": 15,
+          "training": 14,
+          "materials": {
+            "celestial_ink": 2,
+            "rubber_seals": 2
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 2
+        }
+      },
+      {
+        "id": "celestial_achievement_2",
+        "name": "Something for Every Function",
+        "metric": "classes",
+        "target": 12,
+        "label": "Classes",
+        "category": "Collection",
+        "reward": {
+          "promotion": 20,
+          "training": 18,
+          "materials": {
+            "rubber_seals": 3,
+            "brass_clips": 3
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 2
+        }
+      },
+      {
+        "id": "celestial_achievement_3",
+        "name": "A Dossier with All Attachments",
+        "metric": "generated",
+        "target": 10,
+        "label": "Generated",
+        "category": "Collection",
+        "reward": {
+          "promotion": 25,
+          "training": 22,
+          "materials": {
+            "brass_clips": 1,
+            "approval_slips": 1
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 2
+        }
+      },
+      {
+        "id": "celestial_achievement_4",
+        "name": "Application Approved, Finally",
+        "metric": "campaign_clear",
+        "target": 50,
+        "label": "Campaign clear",
+        "category": "Collection",
+        "reward": {
+          "promotion": 30,
+          "training": 26,
+          "materials": {
+            "approval_slips": 2,
+            "archive_threads": 2
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        }
+      },
+      {
+        "id": "celestial_achievement_5",
+        "name": "A Hundred Successful Reviews",
+        "metric": "wins",
+        "target": 100,
+        "label": "Wins",
+        "category": "Progression",
+        "reward": {
+          "promotion": 35,
+          "training": 30,
+          "materials": {
+            "archive_threads": 3,
+            "coffee_tokens": 3
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        }
+      },
+      {
+        "id": "celestial_achievement_6",
+        "name": "Outstanding Incident Service",
+        "metric": "boss_clear",
+        "target": 8,
+        "label": "Boss clear",
+        "category": "Progression",
+        "reward": {
+          "promotion": 40,
+          "training": 34,
+          "materials": {
+            "coffee_tokens": 1,
+            "ledger_fragments": 1
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        }
+      },
+      {
+        "id": "celestial_achievement_7",
+        "name": "The Critical Audit File",
+        "metric": "raid_clear",
+        "target": 8,
+        "label": "Raid clear",
+        "category": "Progression",
+        "reward": {
+          "promotion": 45,
+          "training": 38,
+          "materials": {
+            "ledger_fragments": 2,
+            "union_marks": 2
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        }
+      },
+      {
+        "id": "celestial_achievement_8",
+        "name": "The Inbox Is Empty (For Now)",
+        "metric": "tower_floor",
+        "target": 40,
+        "label": "Tower floor",
+        "category": "Progression",
+        "reward": {
+          "promotion": 50,
+          "training": 42,
+          "materials": {
+            "union_marks": 3,
+            "compliance_badges": 3
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 4
+        }
+      },
+      {
+        "id": "celestial_achievement_9",
+        "name": "Official Business Traveller",
+        "metric": "expedition_claims",
+        "target": 20,
+        "label": "Expedition claims",
+        "category": "Progression",
+        "reward": {
+          "promotion": 55,
+          "training": 46,
+          "materials": {
+            "compliance_badges": 1,
+            "miracle_dust": 1
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 4
+        }
+      },
+      {
+        "id": "celestial_achievement_10",
+        "name": "Excel at Existing",
+        "metric": "max_level",
+        "target": 75,
+        "label": "Max level",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 60,
+          "training": 50,
+          "materials": {
+            "miracle_dust": 2,
+            "eternal_credentials": 2
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 4
+        }
+      },
+      {
+        "id": "celestial_achievement_11",
+        "name": "Exceptional Intern",
+        "metric": "max_rank",
+        "target": 6,
+        "label": "Max rank",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 65,
+          "training": 54,
+          "materials": {
+            "eternal_credentials": 3,
+            "parchment_sheets": 3
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 4
+        }
+      },
+      {
+        "id": "celestial_achievement_12",
+        "name": "Promoted Before Retirement",
+        "metric": "promotions",
+        "target": 15,
+        "label": "Promotions",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 70,
+          "training": 58,
+          "materials": {
+            "parchment_sheets": 1,
+            "celestial_ink": 1
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 5
+        }
+      },
+      {
+        "id": "celestial_achievement_13",
+        "name": "Professional Qualification",
+        "metric": "talent_max",
+        "target": 3,
+        "label": "Talent max",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 75,
+          "training": 62,
+          "materials": {
+            "celestial_ink": 2,
+            "rubber_seals": 2
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 5
+        }
+      },
+      {
+        "id": "celestial_achievement_14",
+        "name": "The Stapler Works",
+        "metric": "gear_upgrade",
+        "target": 10,
+        "label": "Gear upgrade",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 80,
+          "training": 66,
+          "materials": {
+            "rubber_seals": 3,
+            "brass_clips": 3
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 5
+        }
+      },
+      {
+        "id": "celestial_achievement_15",
+        "name": "All Supplies Present",
+        "metric": "set_pieces",
+        "target": 3,
+        "label": "Set pieces",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 85,
+          "training": 70,
+          "materials": {
+            "brass_clips": 1,
+            "approval_slips": 1
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 5
+        }
+      }
+    ],
+    "login_rewards": [
+      {
+        "promotion": 0,
+        "training": 8,
+        "materials": {
+          "parchment_sheets": 1,
+          "celestial_ink": 1
+        },
+        "tokens": {
+          "standard": 1
+        },
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 2,
+        "training": 10,
+        "materials": {
+          "celestial_ink": 2,
+          "rubber_seals": 2
+        },
+        "tokens": {},
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 4,
+        "training": 12,
+        "materials": {
+          "rubber_seals": 3,
+          "brass_clips": 3
+        },
+        "tokens": {
+          "standard": 1
+        },
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 6,
+        "training": 14,
+        "materials": {
+          "brass_clips": 1,
+          "approval_slips": 1
+        },
+        "tokens": {},
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 8,
+        "training": 16,
+        "materials": {
+          "approval_slips": 2,
+          "archive_threads": 2
+        },
+        "tokens": {
+          "standard": 1
+        },
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 10,
+        "training": 18,
+        "materials": {
+          "archive_threads": 3,
+          "coffee_tokens": 3
+        },
+        "tokens": {},
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 12,
+        "training": 20,
+        "materials": {
+          "coffee_tokens": 1,
+          "ledger_fragments": 1
+        },
+        "tokens": {
+          "elite": 1
+        },
+        "gear_specs": [],
+        "farm_marks": 2
+      }
+    ],
+    "rotation_salt": "celestial-bureaucracy-pending-approval"
+  },
+  "enabled_modes": [
+    "arena",
+    "roster",
+    "sandbox",
+    "training",
+    "campaign",
+    "survival",
+    "scenario",
+    "boss",
+    "raid",
+    "tower",
+    "bounty",
+    "daily_boss",
+    "weekly_challenge"
+  ],
+  "scene_conditions": {},
+  "relationships": {
+    "labels": {
+      "Acquaintances": "Former Colleagues",
+      "Friends": "Trusted Coworkers",
+      "Rivals": "Workplace Rivals",
+      "Teammates": "Shared Department"
+    },
+    "contexts": [
+      {
+        "id": "office_friends",
+        "name": "Office Friends"
+      },
+      {
+        "id": "former_colleagues",
+        "name": "Former Colleagues"
+      },
+      {
+        "id": "trusted_coworkers",
+        "name": "Trusted Coworkers"
+      },
+      {
+        "id": "shared_department",
+        "name": "Shared Department"
+      },
+      {
+        "id": "workplace_rivals",
+        "name": "Workplace Rivals"
+      },
+      {
+        "id": "mentor_trainee",
+        "name": "Mentor and Trainee"
+      },
+      {
+        "id": "union_members",
+        "name": "Union Members"
+      },
+      {
+        "id": "former_supervisor",
+        "name": "Former Supervisor"
+      },
+      {
+        "id": "professional_respect",
+        "name": "Professional Respect"
+      },
+      {
+        "id": "coffee_break_companions",
+        "name": "Coffee Break Companions"
+      },
+      {
+        "id": "mutual_complaint_survivors",
+        "name": "Mutual Complaint Survivors"
+      },
+      {
+        "id": "travel",
+        "name": "Official Business Trip Colleagues"
+      }
+    ],
+    "bonuses": {
+      "Friends": {
+        "defense": 0.025,
+        "status_resistance": 0.03
+      },
+      "Rivals": {
+        "attack": 0.03
+      },
+      "Teammates": {
+        "initiative": 0.02
+      }
+    },
+    "training_routes": [
+      "breakroom_visit",
+      "union_round"
+    ]
+  },
+  "time_states": {
+    "enabled": true,
+    "states": [
+      {
+        "id": "opening_hours",
+        "name": "Opening Hours",
+        "mods": {
+          "accuracy": 0.015
+        },
+        "resource_regen": {
+          "focus": 1
+        }
+      },
+      {
+        "id": "review_period",
+        "name": "Review Period",
+        "mods": {
+          "status_accuracy": 0.025
+        },
+        "resource_regen": {
+          "approval": 1
+        }
+      },
+      {
+        "id": "lunch_break",
+        "name": "Lunch Break",
+        "mods": {
+          "initiative": -0.015
+        },
+        "resource_regen": {
+          "stamina": 1
+        }
+      },
+      {
+        "id": "closing_hours",
+        "name": "Closing Hours",
+        "mods": {
+          "status_resistance": -0.025
+        },
+        "resource_regen": {
+          "focus": 1
+        }
+      },
+      {
+        "id": "deadline_crisis",
+        "name": "Deadline Crisis",
+        "mods": {
+          "initiative": -0.02
+        }
+      },
+      {
+        "id": "board_session",
+        "name": "Board Session",
+        "mods": {
+          "status_accuracy": 0.025
+        },
+        "resource_regen": {
+          "approval": 1
+        }
+      }
+    ],
+    "scene_states": {
+      "grand_reception": [
+        "opening_hours",
+        "review_period"
+      ],
+      "celestial_headquarters": [
+        "opening_hours",
+        "review_period"
+      ],
+      "infernal_revenue_tower": [
+        "opening_hours",
+        "review_period"
+      ],
+      "infinite_archive": [
+        "opening_hours",
+        "review_period"
+      ],
+      "reincarnation_terminal": [
+        "opening_hours",
+        "review_period"
+      ],
+      "miracle_factory": [
+        "opening_hours",
+        "review_period"
+      ],
+      "department_404": [
+        "review_period",
+        "closing_hours"
+      ],
+      "complaint_labyrinth": [
+        "review_period",
+        "closing_hours"
+      ],
+      "boardroom_of_eternity": [
+        "review_period",
+        "closing_hours"
+      ],
+      "unfinished_business_wing": [
+        "review_period",
+        "closing_hours"
+      ],
+      "union_hall": [
+        "review_period",
+        "closing_hours"
+      ],
+      "lost_and_found": [
+        "review_period",
+        "closing_hours"
+      ],
+      "destiny_processing_center": [
+        "review_period",
+        "closing_hours"
+      ],
+      "audit_chambers": [
+        "deadline_crisis",
+        "board_session"
+      ],
+      "eternal_break_room": [
+        "deadline_crisis",
+        "board_session"
+      ],
+      "restricted_basement": [
+        "deadline_crisis",
+        "board_session"
+      ],
+      "basement_of_unfiled_applications": [
+        "deadline_crisis",
+        "board_session"
+      ],
+      "forbidden_archive": [
+        "deadline_crisis",
+        "board_session"
+      ],
+      "elevator_without_buttons": [
+        "deadline_crisis",
+        "board_session"
+      ],
+      "printer_maintenance_sector": [
+        "deadline_crisis",
+        "board_session"
+      ],
+      "expired_credentials_office": [
+        "deadline_crisis",
+        "board_session"
+      ],
+      "hall_of_endless_signatures": [
+        "deadline_crisis",
+        "board_session"
+      ],
+      "abandoned_complaint_department": [
+        "deadline_crisis",
+        "board_session"
+      ],
+      "overflowing_inbox": [
+        "deadline_crisis",
+        "board_session"
+      ]
+    }
+  },
+  "duels": {
+    "enabled": true,
+    "bounty_slots": [],
+    "weekly_slots": []
+  },
+  "nemesis": {
+    "enabled": true,
+    "max_rivals": 8,
+    "max_stage": 5,
+    "background": "grand_reception",
+    "rank": 1,
+    "level": 1,
+    "stage_levels": 3,
+    "ally_count": 1,
+    "alias_prefixes": [
+      "Acting",
+      "Pending",
+      "Provisional",
+      "Revised",
+      "Overqualified",
+      "Stamped",
+      "Eternal",
+      "Missing",
+      "Overdue",
+      "Deputy",
+      "Administrative",
+      "Uncredited"
+    ],
+    "alias_suffixes": [
+      "Clerk",
+      "Auditor",
+      "Application",
+      "Secretary",
+      "Supervisor",
+      "Seal",
+      "Index",
+      "File",
+      "Form",
+      "Registration",
+      "Chair",
+      "Coordinator"
+    ],
+    "reward": {
+      "promotion": 15,
+      "training": 20,
+      "xp": 70,
+      "materials": {
+        "parchment_sheets": 3,
+        "celestial_ink": 3
+      },
+      "tokens": {}
+    },
+    "portrait_hint": "Retain the original fictional being’s visible nonhuman morphology where appropriate and individual identity, unchanged. Administrative fantasy office styles and official attire where anatomy permits.",
+    "story_hint": "A familiar rival returns with a revised work order, not a permanent grievance. Fictional employee disputes never erase progress or possessions."
+  },
+  "crises": {
+    "enabled": true,
+    "max_active": 3,
+    "max_stages": 4,
+    "templates": [
+      {
+        "id": "crisis_grand_reception",
+        "name": "The Grand Reception: Urgent Work Order",
+        "description": "An impossible marble lobby with a queue extending past the horizon. Ticket 0000 is marked “already called”.",
+        "stages": [
+          {
+            "id": "grand_reception_notice",
+            "name": "First Notice",
+            "description": "Hear an incompatible fictional account of this work order.",
+            "scenes": [
+              "grand_reception"
+            ],
+            "rank": 1,
+            "level": 2,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "grand_reception_review",
+            "name": "Joint Review",
+            "description": "Complete an abstract review while preserving the original parties’ rights to an opinion.",
+            "scenes": [
+              "grand_reception",
+              "celestial_headquarters"
+            ],
+            "rank": 1,
+            "level": 5,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 15,
+          "training": 20,
+          "xp": 120,
+          "materials": {
+            "parchment_sheets": 3,
+            "celestial_ink": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_celestial_headquarters",
+        "name": "Celestial Headquarters: Urgent Work Order",
+        "description": "A magnificent administrative complex where the visitor badge takes longer to obtain than eternity itself.",
+        "stages": [
+          {
+            "id": "celestial_headquarters_notice",
+            "name": "First Notice",
+            "description": "Hear an incompatible fictional account of this work order.",
+            "scenes": [
+              "celestial_headquarters"
+            ],
+            "rank": 1,
+            "level": 5,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "celestial_headquarters_review",
+            "name": "Joint Review",
+            "description": "Complete an abstract review while preserving the original parties’ rights to an opinion.",
+            "scenes": [
+              "celestial_headquarters",
+              "infernal_revenue_tower"
+            ],
+            "rank": 1,
+            "level": 8,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 16,
+          "training": 23,
+          "xp": 132,
+          "materials": {
+            "celestial_ink": 3,
+            "rubber_seals": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_infernal_revenue_tower",
+        "name": "Infernal Revenue Tower: Urgent Work Order",
+        "description": "A towering fictional tax office with glowing ledgers. The calculators are unionized and have a better dental plan than their operators.",
+        "stages": [
+          {
+            "id": "infernal_revenue_tower_notice",
+            "name": "First Notice",
+            "description": "Hear an incompatible fictional account of this work order.",
+            "scenes": [
+              "infernal_revenue_tower"
+            ],
+            "rank": 1,
+            "level": 8,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "infernal_revenue_tower_review",
+            "name": "Joint Review",
+            "description": "Complete an abstract review while preserving the original parties’ rights to an opinion.",
+            "scenes": [
+              "infernal_revenue_tower",
+              "infinite_archive"
+            ],
+            "rank": 1,
+            "level": 11,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 17,
+          "training": 26,
+          "xp": 144,
+          "materials": {
+            "rubber_seals": 3,
+            "brass_clips": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_infinite_archive",
+        "name": "The Infinite Archive: Urgent Work Order",
+        "description": "Shelves recede into an impossible distance; the archive has a map of itself stored somewhere in the archive.",
+        "stages": [
+          {
+            "id": "infinite_archive_notice",
+            "name": "First Notice",
+            "description": "Hear an incompatible fictional account of this work order.",
+            "scenes": [
+              "infinite_archive"
+            ],
+            "rank": 1,
+            "level": 11,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "infinite_archive_review",
+            "name": "Joint Review",
+            "description": "Complete an abstract review while preserving the original parties’ rights to an opinion.",
+            "scenes": [
+              "infinite_archive",
+              "reincarnation_terminal"
+            ],
+            "rank": 1,
+            "level": 14,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 18,
+          "training": 29,
+          "xp": 156,
+          "materials": {
+            "brass_clips": 3,
+            "approval_slips": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_reincarnation_terminal",
+        "name": "Reincarnation Terminal: Urgent Work Order",
+        "description": "A fantastic station where new fictional lives depart from numbered platforms. Departures are provisional until platform numbers are approved.",
+        "stages": [
+          {
+            "id": "reincarnation_terminal_notice",
+            "name": "First Notice",
+            "description": "Hear an incompatible fictional account of this work order.",
+            "scenes": [
+              "reincarnation_terminal"
+            ],
+            "rank": 2,
+            "level": 14,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "reincarnation_terminal_review",
+            "name": "Joint Review",
+            "description": "Complete an abstract review while preserving the original parties’ rights to an opinion.",
+            "scenes": [
+              "reincarnation_terminal",
+              "miracle_factory"
+            ],
+            "rank": 2,
+            "level": 17,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 19,
+          "training": 32,
+          "xp": 168,
+          "materials": {
+            "approval_slips": 3,
+            "archive_threads": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_miracle_factory",
+        "name": "The Miracle Factory: Urgent Work Order",
+        "description": "An ornate assembly hall for officially approved imaginary miracles. The coffee machine is the factory’s only spontaneous miracle.",
+        "stages": [
+          {
+            "id": "miracle_factory_notice",
+            "name": "First Notice",
+            "description": "Hear an incompatible fictional account of this work order.",
+            "scenes": [
+              "miracle_factory"
+            ],
+            "rank": 2,
+            "level": 17,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "miracle_factory_review",
+            "name": "Joint Review",
+            "description": "Complete an abstract review while preserving the original parties’ rights to an opinion.",
+            "scenes": [
+              "miracle_factory",
+              "department_404"
+            ],
+            "rank": 2,
+            "level": 20,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 20,
+          "training": 35,
+          "xp": 180,
+          "materials": {
+            "archive_threads": 3,
+            "coffee_tokens": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_department_404",
+        "name": "Department 404: Urgent Work Order",
+        "description": "An office with a perfectly functioning reception desk whose address and existence are continuously disputed.",
+        "stages": [
+          {
+            "id": "department_404_notice",
+            "name": "First Notice",
+            "description": "Hear an incompatible fictional account of this work order.",
+            "scenes": [
+              "department_404"
+            ],
+            "rank": 2,
+            "level": 20,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "department_404_review",
+            "name": "Joint Review",
+            "description": "Complete an abstract review while preserving the original parties’ rights to an opinion.",
+            "scenes": [
+              "department_404",
+              "complaint_labyrinth"
+            ],
+            "rank": 2,
+            "level": 23,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 21,
+          "training": 38,
+          "xp": 192,
+          "materials": {
+            "coffee_tokens": 3,
+            "ledger_fragments": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_complaint_labyrinth",
+        "name": "The Complaint Labyrinth: Urgent Work Order",
+        "description": "A maze of windows marked Other Counter. Every map refers visitors to the complaint office about maps.",
+        "stages": [
+          {
+            "id": "complaint_labyrinth_notice",
+            "name": "First Notice",
+            "description": "Hear an incompatible fictional account of this work order.",
+            "scenes": [
+              "complaint_labyrinth"
+            ],
+            "rank": 2,
+            "level": 23,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "complaint_labyrinth_review",
+            "name": "Joint Review",
+            "description": "Complete an abstract review while preserving the original parties’ rights to an opinion.",
+            "scenes": [
+              "complaint_labyrinth",
+              "boardroom_of_eternity"
+            ],
+            "rank": 2,
+            "level": 26,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 22,
+          "training": 41,
+          "xp": 204,
+          "materials": {
+            "ledger_fragments": 3,
+            "union_marks": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_boardroom_of_eternity",
+        "name": "The Boardroom of Eternity: Urgent Work Order",
+        "description": "A sumptuous chamber with twelve exceptional chairs and one chair for the minutes, which has acquired voting rights.",
+        "stages": [
+          {
+            "id": "boardroom_of_eternity_notice",
+            "name": "First Notice",
+            "description": "Hear an incompatible fictional account of this work order.",
+            "scenes": [
+              "boardroom_of_eternity"
+            ],
+            "rank": 3,
+            "level": 26,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "boardroom_of_eternity_review",
+            "name": "Joint Review",
+            "description": "Complete an abstract review while preserving the original parties’ rights to an opinion.",
+            "scenes": [
+              "boardroom_of_eternity",
+              "unfinished_business_wing"
+            ],
+            "rank": 3,
+            "level": 29,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 23,
+          "training": 44,
+          "xp": 216,
+          "materials": {
+            "union_marks": 3,
+            "compliance_badges": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_unfinished_business_wing",
+        "name": "The Unfinished Business Wing: Urgent Work Order",
+        "description": "Ghosts try to finish their earthly unfinished business while the office refuses to classify what \"finished\" means.",
+        "stages": [
+          {
+            "id": "unfinished_business_wing_notice",
+            "name": "First Notice",
+            "description": "Hear an incompatible fictional account of this work order.",
+            "scenes": [
+              "unfinished_business_wing"
+            ],
+            "rank": 3,
+            "level": 29,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "unfinished_business_wing_review",
+            "name": "Joint Review",
+            "description": "Complete an abstract review while preserving the original parties’ rights to an opinion.",
+            "scenes": [
+              "unfinished_business_wing",
+              "union_hall"
+            ],
+            "rank": 3,
+            "level": 32,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 24,
+          "training": 47,
+          "xp": 228,
+          "materials": {
+            "compliance_badges": 3,
+            "miracle_dust": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_union_hall",
+        "name": "The Union Hall: Urgent Work Order",
+        "description": "A warm meeting hall of ordinary and extraordinary employees who want predictable hours, decent equipment and permanent chairs.",
+        "stages": [
+          {
+            "id": "union_hall_notice",
+            "name": "First Notice",
+            "description": "Hear an incompatible fictional account of this work order.",
+            "scenes": [
+              "union_hall"
+            ],
+            "rank": 3,
+            "level": 32,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "union_hall_review",
+            "name": "Joint Review",
+            "description": "Complete an abstract review while preserving the original parties’ rights to an opinion.",
+            "scenes": [
+              "union_hall",
+              "lost_and_found"
+            ],
+            "rank": 3,
+            "level": 35,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 25,
+          "training": 50,
+          "xp": 240,
+          "materials": {
+            "miracle_dust": 3,
+            "eternal_credentials": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_lost_and_found",
+        "name": "The Lost and Found: Urgent Work Order",
+        "description": "A warehouse of lost souls, missing keys and single socks. A sign reads \"Found: one unidentified inventory list.\"",
+        "stages": [
+          {
+            "id": "lost_and_found_notice",
+            "name": "First Notice",
+            "description": "Hear an incompatible fictional account of this work order.",
+            "scenes": [
+              "lost_and_found"
+            ],
+            "rank": 3,
+            "level": 35,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "lost_and_found_review",
+            "name": "Joint Review",
+            "description": "Complete an abstract review while preserving the original parties’ rights to an opinion.",
+            "scenes": [
+              "lost_and_found",
+              "destiny_processing_center"
+            ],
+            "rank": 3,
+            "level": 38,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 26,
+          "training": 53,
+          "xp": 252,
+          "materials": {
+            "eternal_credentials": 3,
+            "parchment_sheets": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_destiny_processing_center",
+        "name": "The Destiny Processing Center: Urgent Work Order",
+        "description": "Punched cards and luminous threads represent fictional possible futures. The timetable lists \"unexpected event\" twice, for efficiency.",
+        "stages": [
+          {
+            "id": "destiny_processing_center_notice",
+            "name": "First Notice",
+            "description": "Hear an incompatible fictional account of this work order.",
+            "scenes": [
+              "destiny_processing_center"
+            ],
+            "rank": 4,
+            "level": 38,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "destiny_processing_center_review",
+            "name": "Joint Review",
+            "description": "Complete an abstract review while preserving the original parties’ rights to an opinion.",
+            "scenes": [
+              "destiny_processing_center",
+              "audit_chambers"
+            ],
+            "rank": 4,
+            "level": 41,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 27,
+          "training": 56,
+          "xp": 264,
+          "materials": {
+            "parchment_sheets": 3,
+            "celestial_ink": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_audit_chambers",
+        "name": "The Audit Chambers: Urgent Work Order",
+        "description": "Neat desks, movable measuring scales and polite quiet. Nothing is more alarming than an auditor saying \"Interesting\".",
+        "stages": [
+          {
+            "id": "audit_chambers_notice",
+            "name": "First Notice",
+            "description": "Hear an incompatible fictional account of this work order.",
+            "scenes": [
+              "audit_chambers"
+            ],
+            "rank": 4,
+            "level": 41,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "audit_chambers_review",
+            "name": "Joint Review",
+            "description": "Complete an abstract review while preserving the original parties’ rights to an opinion.",
+            "scenes": [
+              "audit_chambers",
+              "eternal_break_room"
+            ],
+            "rank": 4,
+            "level": 44,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 28,
+          "training": 59,
+          "xp": 276,
+          "materials": {
+            "celestial_ink": 3,
+            "rubber_seals": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_eternal_break_room",
+        "name": "The Eternal Break Room: Urgent Work Order",
+        "description": "A homely office lounge with an infinite supply of yesterday’s coffee and an unread kettle maintenance notice.",
+        "stages": [
+          {
+            "id": "eternal_break_room_notice",
+            "name": "First Notice",
+            "description": "Hear an incompatible fictional account of this work order.",
+            "scenes": [
+              "eternal_break_room"
+            ],
+            "rank": 4,
+            "level": 44,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "eternal_break_room_review",
+            "name": "Joint Review",
+            "description": "Complete an abstract review while preserving the original parties’ rights to an opinion.",
+            "scenes": [
+              "eternal_break_room",
+              "restricted_basement"
+            ],
+            "rank": 4,
+            "level": 47,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 29,
+          "training": 62,
+          "xp": 288,
+          "materials": {
+            "rubber_seals": 3,
+            "brass_clips": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_restricted_basement",
+        "name": "The Restricted Basement: Urgent Work Order",
+        "description": "Locked filing cabinets contain rules that were repealed, reinstated by mistake and finally labelled decorative.",
+        "stages": [
+          {
+            "id": "restricted_basement_notice",
+            "name": "First Notice",
+            "description": "Hear an incompatible fictional account of this work order.",
+            "scenes": [
+              "restricted_basement"
+            ],
+            "rank": 4,
+            "level": 47,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "restricted_basement_review",
+            "name": "Joint Review",
+            "description": "Complete an abstract review while preserving the original parties’ rights to an opinion.",
+            "scenes": [
+              "restricted_basement",
+              "grand_reception"
+            ],
+            "rank": 4,
+            "level": 50,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 30,
+          "training": 65,
+          "xp": 300,
+          "materials": {
+            "brass_clips": 3,
+            "approval_slips": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      }
+    ]
+  }
+}

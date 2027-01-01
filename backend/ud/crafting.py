@@ -130,10 +130,13 @@ def _preview(db,a,b):
     blockers=_criteria(db,a,recipe,b.character)
     if len(_active_jobs(db,a))>=config().get("max_queue",MAX_QUEUE):blockers.append("Crafting queue is full")
     can=not blockers and not missing["training"] and not missing["promotion"] and not missing["materials"]
-    duration=int(recipe.get("duration",0))*b.batch
+    from .settlement import effect,duration_with_discount
+    settlement_discount=effect(db,a,"craft_duration")
+    base_duration=int(recipe.get("duration",0))*b.batch
+    duration=duration_with_discount(base_duration,settlement_discount) if settlement_discount else base_duration
     result={**recipe["result"],"amount":recipe["result"].get("amount",1)*b.batch}
-    token=_digest({"recipe":recipe,"batch":b.batch,"character":b.character,"balance":balances,"blockers":blockers,"cost":cost})
-    return {"recipe":recipe,"cost":cost,"missing":missing,"blockers":blockers,"can_craft":can,"duration":duration,"result":result,"preview_token":token}
+    token=_digest({"recipe":recipe,"batch":b.batch,"character":b.character,"balance":balances,"blockers":blockers,"cost":cost,**({"settlement_discount":settlement_discount} if settlement_discount else {})})
+    return {"recipe":recipe,"cost":cost,"missing":missing,"blockers":blockers,"can_craft":can,"duration":duration,"result":result,"preview_token":token,**({"settlement_discount":settlement_discount} if settlement_discount else {})}
 
 @router.get("")
 def catalog(db=Depends(get_db),a:Account=Depends(account)):
@@ -160,7 +163,7 @@ def start(b:CraftStart,db=Depends(get_db),a:Account=Depends(account)):
         charge(db,a,p["cost"])
         t=now();d={"recipe_id":b.recipe,"recipe_name":p["recipe"]["name"],"recipe_hash":_digest(p["recipe"]),
            "batch":b.batch,"character":b.character,"status":"queued","seed":secrets.randbelow(2**31),
-           "created_at":t,"due_at":t+p["duration"],"cost":p["cost"],"sandbox":not is_progression(a),"result":None}
+           "created_at":t,"due_at":t+p["duration"],**({"settlement_discount":p["settlement_discount"]} if p.get("settlement_discount") else {}),"cost":p["cost"],"sandbox":not is_progression(a),"result":None}
         row=Entry(owner=a.id,kind=JOB_KIND,name=p["recipe"]["name"],data=d);db.add(row);db.commit()
         return _job_view(row)
 
@@ -195,6 +198,8 @@ def _result_add(db,a,recipe,job):
             id_=uid()
             item.update(id=id_,source={"mode":"crafting","recipe_id":recipe["id"]},craft_source={"recipe":recipe["id"],"sandbox":job["sandbox"]})
             db.add(Entry(id=id_,owner=a.id,kind="gear",name=item["name"],data=item));result["gear"].append(id_)
+            from .frontier_systems import record_relic
+            record_relic(a,item)
     else:raise HTTPException(422,"Unsupported crafting output")
     return result
 
@@ -253,7 +258,11 @@ def validate_job(data):
     import math
     for k in ("created_at","due_at"):
         if type(d.get(k)) not in (int,float) or not math.isfinite(d[k]) or d[k]<0:raise ValueError("Invalid crafting time")
-    if abs(d["due_at"]-d["created_at"]-recipe.get("duration",0)*d["batch"])>.001:raise ValueError("Invalid crafting duration")
+    from .settlement import validate_discount,duration_with_discount
+    discount=validate_discount("craft_duration",d.get("settlement_discount",0))
+    base_duration=recipe.get("duration",0)*d["batch"]
+    duration=duration_with_discount(base_duration,discount) if discount else base_duration
+    if abs(d["due_at"]-d["created_at"]-duration)>.001:raise ValueError("Invalid crafting duration")
     canonical=_cost(recipe["cost"],d["batch"]) if not d["sandbox"] else _cost({})
     if d.get("cost")!=canonical:raise ValueError("Invalid reserved crafting cost")
     result=d.get("result")
@@ -268,7 +277,7 @@ def validate_job(data):
             value=result[field]
             if result["gear"] or result["catalog" if field=="materials" else "materials"] or not isinstance(value,dict) or set(value)!={id_} or type(value[id_]) is not int or not 0<=value[id_]<=quantity:raise ValueError("Invalid crafted output")
     elif result is not None:raise ValueError("Uncollected craft result")
-    canonical_fields=("recipe_id","recipe_name","recipe_hash","batch","character","status","seed","created_at","due_at","cost","sandbox","result","closed_at")
+    canonical_fields=("recipe_id","recipe_name","recipe_hash","batch","character","status","seed","created_at","due_at","settlement_discount","cost","sandbox","result","closed_at")
     d={k:d[k] for k in canonical_fields if k in d};d["recipe_name"]=recipe["name"]
     return d
 
@@ -289,9 +298,17 @@ def reward_battle_materials(db,a,row,s,rewards):
         rule=max(rows,key=lambda x:x["min_rank"])
         rng=random.Random(int.from_bytes(hashlib.sha256(f"craft-materials:{a.id}:{row.id}".encode()).digest()[:8],"big"))
         for _ in range(rule.get("rolls",1)):
-            if rng.random()>=rule.get("chance",1):continue
+            chance=rule.get("chance",1)
+            if s.get("custom_game_rules"):
+                from .custom_combat_rules import optional_chance
+                chance=optional_chance(s,"material_chance",round(chance*10000))/10000
+            if rng.random()>=chance:continue
             material=rng.choices(list(rule["weights"]),list(rule["weights"].values()))[0]
             delta[material]+=rng.randint(*rule["amount"])
+    if s.get("custom_game_rules"):
+        from .custom_combat_rules import reward_scale
+        delta=Counter({k:reward_scale(s,v,"material_amount") for k,v in delta.items() if v})
+        delta=+delta
     if not delta:return {}
     from .gear import _change_materials
     return {k:v for k,v in _change_materials(db,a,delta).items() if v}

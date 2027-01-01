@@ -1,0 +1,643 @@
+[
+  {
+    "id": "burning",
+    "name": "Burning",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.036,
+    "hot": 0,
+    "stack": 2,
+    "damage_type": "fire",
+    "description": "Burning: 3.6% max HP fire damage per turn; up to 2 stacks",
+    "icon_prompt": "Burning, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "frozen",
+    "name": "Cold Shock",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.23,
+      "evasion": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "water",
+    "description": "Cold Shock: initiative -23%; evasion -10%",
+    "icon_prompt": "Cold Shock, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "shocked",
+    "name": "Lightning Shock",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.15
+    },
+    "dot": 0.02,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "lightning",
+    "description": "Lightning Shock: accuracy -15%; 2.0% max HP lightning damage per turn",
+    "icon_prompt": "Lightning Shock, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "poisoned",
+    "name": "Poisoned",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.029,
+    "hot": 0,
+    "stack": 2,
+    "damage_type": "poison",
+    "description": "Poisoned: 2.9% max HP poison damage per turn; up to 2 stacks",
+    "icon_prompt": "Poisoned, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "bleeding",
+    "name": "Bleeding",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.026,
+    "hot": 0,
+    "stack": 2,
+    "damage_type": "slashing",
+    "description": "Bleeding: 2.6% max HP slashing damage per turn; up to 2 stacks",
+    "icon_prompt": "Bleeding, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "silenced",
+    "name": "Silenced",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "curse",
+    "description": "Silenced: special abilities temporarily disabled; basic attack remains",
+    "icon_prompt": "Silenced, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text",
+    "silence": true
+  },
+  {
+    "id": "rooted",
+    "name": "Entangled",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.2,
+      "evasion": -0.14
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "water",
+    "description": "Entangled: initiative -20%; evasion -14%",
+    "icon_prompt": "Entangled, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "feared",
+    "name": "Terrified",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.15,
+      "accuracy": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "curse",
+    "description": "Terrified: attack -15%; accuracy -10%",
+    "icon_prompt": "Terrified, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "blinded",
+    "name": "Spray Blindness",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.23
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "water",
+    "description": "Spray Blindness: accuracy -23%",
+    "icon_prompt": "Spray Blindness, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "weakened",
+    "name": "Weakened",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.18
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "blunt",
+    "description": "Weakened: attack -18%",
+    "icon_prompt": "Weakened, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "regenerating",
+    "name": "Restoring",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0.036,
+    "stack": 1,
+    "damage_type": "water",
+    "description": "Restoring: 3.6% max HP healed per turn",
+    "icon_prompt": "Restoring, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "shielded",
+    "name": "Sheltered",
+    "kind": "positive",
+    "mods": {
+      "damage_taken": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "blunt",
+    "description": "Sheltered: damage taken -12%",
+    "icon_prompt": "Sheltered, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "inspired",
+    "name": "Inspired",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.1,
+      "accuracy": 0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "slashing",
+    "description": "Inspired: attack +10%; accuracy +8%",
+    "icon_prompt": "Inspired, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "empowered",
+    "name": "Emboldened",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.18
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "slashing",
+    "description": "Emboldened: attack +18%",
+    "icon_prompt": "Emboldened, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "enraged",
+    "name": "Crimson Fury",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.22,
+      "defense": -0.15
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "slashing",
+    "description": "Crimson Fury: attack +22%; defense -15%",
+    "icon_prompt": "Crimson Fury, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "blessed",
+    "name": "Fair Wind",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.14,
+      "defense": 0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "water",
+    "description": "Fair Wind: status resistance +14%; defense +10%",
+    "icon_prompt": "Fair Wind, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "corrupted",
+    "name": "Rotting Oath",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.12
+    },
+    "dot": 0.022,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "curse",
+    "description": "Rotting Oath: defense -12%; 2.2% max HP curse damage per turn",
+    "icon_prompt": "Rotting Oath, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "mana_drain",
+    "name": "Spirit Drain",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.1,
+      "status_accuracy": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "spectral",
+    "description": "Spirit Drain: attack -10%; status accuracy -12%",
+    "icon_prompt": "Spirit Drain, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "spell_vulnerability",
+    "name": "Hex Vulnerability",
+    "kind": "negative",
+    "mods": {
+      "damage_taken": 0.18
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "curse",
+    "description": "Hex Vulnerability: damage taken +18%",
+    "icon_prompt": "Hex Vulnerability, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "stunned",
+    "name": "Stunned",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "blunt",
+    "description": "Stunned: next action lost; stun guard prevents lockout",
+    "icon_prompt": "Stunned, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text",
+    "stun": true
+  },
+  {
+    "id": "exposed",
+    "name": "Exposed",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.2
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "piercing",
+    "description": "Exposed: defense -20%",
+    "icon_prompt": "Exposed, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "slowed",
+    "name": "Slowed",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.22
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "water",
+    "description": "Slowed: initiative -22%",
+    "icon_prompt": "Slowed, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "temporary_immunity",
+    "name": "Sea Charm",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "curse",
+    "description": "Sea Charm: negative statuses temporarily resisted",
+    "icon_prompt": "Sea Charm, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text",
+    "immunity": true
+  },
+  {
+    "id": "counterattack",
+    "name": "Riposte",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "slashing",
+    "description": "Riposte: 40% chance to counter an attacker once per action",
+    "icon_prompt": "Riposte, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text",
+    "counter": true
+  },
+  {
+    "id": "guarded",
+    "name": "Guarded",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.18
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "blunt",
+    "description": "Guarded: defense +18%",
+    "icon_prompt": "Guarded, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "haste",
+    "name": "Quick Steps",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.22
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "slashing",
+    "description": "Quick Steps: initiative +22%",
+    "icon_prompt": "Quick Steps, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "focused",
+    "name": "Steady Aim",
+    "kind": "positive",
+    "mods": {
+      "accuracy": 0.16,
+      "crit": 0.07
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "ballistic",
+    "description": "Steady Aim: accuracy +16%; crit +7%",
+    "icon_prompt": "Steady Aim, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "marked",
+    "name": "Marked",
+    "kind": "negative",
+    "mods": {
+      "damage_taken": 0.15
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "ballistic",
+    "description": "Marked: damage taken +15%",
+    "icon_prompt": "Marked, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "warded",
+    "name": "Warded",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.18
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "curse",
+    "description": "Warded: status resistance +18%",
+    "icon_prompt": "Warded, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "fortified",
+    "name": "Fortified",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.23
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "blunt",
+    "description": "Fortified: defense +23%",
+    "icon_prompt": "Fortified, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "disarmed",
+    "name": "Disarmed",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "piercing",
+    "description": "Disarmed: blocks attacks using disarm-sensitive damage types, not every action",
+    "icon_prompt": "Disarmed, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text",
+    "disarm": true
+  },
+  {
+    "id": "drenched",
+    "name": "Drenched",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.1,
+      "evasion": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "water",
+    "description": "Drenched: initiative -10%; evasion -8%; fire resistance +15%; lightning resistance -15%",
+    "icon_prompt": "Drenched, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text",
+    "resistance_mods": {
+      "fire": 0.15,
+      "lightning": -0.15
+    }
+  },
+  {
+    "id": "intimidated",
+    "name": "Intimidated",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.16,
+      "status_accuracy": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "blunt",
+    "description": "Intimidated: attack -16%; status accuracy -10%",
+    "icon_prompt": "Intimidated, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "shaken",
+    "name": "Shaken",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.2,
+      "accuracy": -0.09
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "explosive",
+    "description": "Shaken: initiative -20%; accuracy -9%",
+    "icon_prompt": "Shaken, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "rallying_cry",
+    "name": "Rallying Cry",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.12,
+      "initiative": 0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "slashing",
+    "description": "Rallying Cry: attack +12%; initiative +8%",
+    "icon_prompt": "Rallying Cry, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "haunted",
+    "name": "Haunted",
+    "kind": "negative",
+    "mods": {
+      "status_resistance": -0.12
+    },
+    "dot": 0.024,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "spectral",
+    "description": "Haunted: status resistance -12%; 2.4% max HP spectral damage per turn",
+    "icon_prompt": "Haunted, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "sea_sickness",
+    "name": "Sea Sickness",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.1,
+      "initiative": -0.13,
+      "healing": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "water",
+    "description": "Sea Sickness: accuracy -10%; initiative -13%; healing -8%",
+    "icon_prompt": "Sea Sickness, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "lucky_momentum",
+    "name": "Lucky Momentum",
+    "kind": "positive",
+    "mods": {
+      "crit": 0.1,
+      "evasion": 0.05
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "piercing",
+    "description": "Lucky Momentum: crit +10%; evasion +5%",
+    "icon_prompt": "Lucky Momentum, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "last_stand",
+    "name": "Last Stand",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.22,
+      "damage_taken": -0.09
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "blunt",
+    "description": "Last Stand: defense +22%; damage taken -9%",
+    "icon_prompt": "Last Stand, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "powder_burn",
+    "name": "Powder Burn",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.07
+    },
+    "dot": 0.028,
+    "hot": 0,
+    "stack": 2,
+    "damage_type": "fire",
+    "description": "Powder Burn: accuracy -7%; 2.8% max HP fire damage per turn; up to 2 stacks",
+    "icon_prompt": "Powder Burn, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "salt_curse",
+    "name": "Salt Curse",
+    "kind": "negative",
+    "mods": {
+      "healing": -0.12,
+      "attack": -0.07
+    },
+    "dot": 0.017,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "curse",
+    "description": "Salt Curse: healing -12%; attack -7%; 1.7% max HP curse damage per turn",
+    "icon_prompt": "Salt Curse, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "storm_mark",
+    "name": "Storm Mark",
+    "kind": "negative",
+    "mods": {
+      "status_accuracy": -0.1,
+      "evasion": -0.08
+    },
+    "dot": 0.014,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "lightning",
+    "description": "Storm Mark: status accuracy -10%; evasion -8%; 1.4% max HP lightning damage per turn",
+    "icon_prompt": "Storm Mark, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "sea_ward",
+    "name": "Sea Ward",
+    "kind": "positive",
+    "mods": {
+      "resistance": 0.1,
+      "status_resistance": 0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "water",
+    "description": "Sea Ward: resistance +10%; status resistance +8%",
+    "icon_prompt": "Sea Ward, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "cloaked",
+    "name": "Fog Concealment",
+    "kind": "positive",
+    "mods": {
+      "evasion": 0.2
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "water",
+    "description": "Fog Concealment: evasion +20%",
+    "icon_prompt": "Fog Concealment, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "cursed",
+    "name": "Cursed",
+    "kind": "negative",
+    "mods": {
+      "status_resistance": -0.12,
+      "attack": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "curse",
+    "description": "Cursed: status resistance -12%; attack -10%",
+    "icon_prompt": "Cursed, one clear high-contrast color-coded engraved nautical status emblem, exactly centered on neutral medium gray, no text"
+  }
+]

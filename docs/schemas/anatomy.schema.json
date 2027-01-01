@@ -1,0 +1,519 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Optional Worldbound anatomy, movement, size and habitats (1.9)",
+  "type": "object",
+  "required": [
+    "enabled"
+  ],
+  "properties": {
+    "enabled": {
+      "type": "boolean"
+    },
+    "types": {
+      "type": "object",
+      "minProperties": 1,
+      "maxProperties": 100,
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "name",
+          "allowed_movements",
+          "allowed_slots"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "modifiers": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "initiative": {
+                "type": "number",
+                "minimum": -0.16,
+                "maximum": 0.16
+              },
+              "defense": {
+                "type": "number",
+                "minimum": -0.12,
+                "maximum": 0.12
+              },
+              "evasion": {
+                "type": "number",
+                "minimum": -0.06,
+                "maximum": 0.06
+              },
+              "accuracy": {
+                "type": "number",
+                "minimum": -0.04,
+                "maximum": 0.04
+              },
+              "status_resistance": {
+                "type": "number",
+                "minimum": -0.1,
+                "maximum": 0.1
+              },
+              "resistance": {
+                "type": "number",
+                "minimum": -0.05,
+                "maximum": 0.05
+              }
+            }
+          },
+          "damage_resistances": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "number",
+              "minimum": -0.1,
+              "maximum": 0.1
+            }
+          },
+          "allowed_movements": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 300,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_-]{1,99}$"
+            }
+          },
+          "allowed_slots": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 300,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_-]{1,99}$"
+            }
+          },
+          "allowed_classes": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 300,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_-]{1,99}$"
+            }
+          },
+          "allowed_abilities": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 300,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_-]{1,99}$"
+            }
+          },
+          "denied_abilities": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 300,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_-]{1,99}$"
+            }
+          },
+          "status_immunities": {
+            "type": "array",
+            "maxItems": 3,
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_-]{1,99}$"
+            }
+          }
+        }
+      }
+    },
+    "sizes": {
+      "type": "object",
+      "minProperties": 1,
+      "maxProperties": 100,
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "name"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "modifiers": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "initiative": {
+                "type": "number",
+                "minimum": -0.16,
+                "maximum": 0.16
+              },
+              "defense": {
+                "type": "number",
+                "minimum": -0.12,
+                "maximum": 0.12
+              },
+              "evasion": {
+                "type": "number",
+                "minimum": -0.06,
+                "maximum": 0.06
+              },
+              "accuracy": {
+                "type": "number",
+                "minimum": -0.04,
+                "maximum": 0.04
+              },
+              "status_resistance": {
+                "type": "number",
+                "minimum": -0.1,
+                "maximum": 0.1
+              },
+              "resistance": {
+                "type": "number",
+                "minimum": -0.05,
+                "maximum": 0.05
+              }
+            }
+          },
+          "damage_resistances": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "number",
+              "minimum": -0.1,
+              "maximum": 0.1
+            }
+          }
+        }
+      }
+    },
+    "movements": {
+      "type": "object",
+      "minProperties": 1,
+      "maxProperties": 100,
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "name"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "modifiers": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "initiative": {
+                "type": "number",
+                "minimum": -0.16,
+                "maximum": 0.16
+              },
+              "defense": {
+                "type": "number",
+                "minimum": -0.12,
+                "maximum": 0.12
+              },
+              "evasion": {
+                "type": "number",
+                "minimum": -0.06,
+                "maximum": 0.06
+              },
+              "accuracy": {
+                "type": "number",
+                "minimum": -0.04,
+                "maximum": 0.04
+              },
+              "status_resistance": {
+                "type": "number",
+                "minimum": -0.1,
+                "maximum": 0.1
+              },
+              "resistance": {
+                "type": "number",
+                "minimum": -0.05,
+                "maximum": 0.05
+              }
+            }
+          },
+          "damage_resistances": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "number",
+              "minimum": -0.1,
+              "maximum": 0.1
+            }
+          },
+          "ground_mitigation": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 0.25
+          },
+          "withdraw_status": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]{1,99}$"
+          }
+        }
+      }
+    },
+    "habitats": {
+      "type": "object",
+      "minProperties": 1,
+      "maxProperties": 100,
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "name",
+          "scene_ids"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "modifiers": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "initiative": {
+                "type": "number",
+                "minimum": -0.16,
+                "maximum": 0.16
+              },
+              "defense": {
+                "type": "number",
+                "minimum": -0.12,
+                "maximum": 0.12
+              },
+              "evasion": {
+                "type": "number",
+                "minimum": -0.06,
+                "maximum": 0.06
+              },
+              "accuracy": {
+                "type": "number",
+                "minimum": -0.04,
+                "maximum": 0.04
+              },
+              "status_resistance": {
+                "type": "number",
+                "minimum": -0.1,
+                "maximum": 0.1
+              },
+              "resistance": {
+                "type": "number",
+                "minimum": -0.05,
+                "maximum": 0.05
+              }
+            }
+          },
+          "damage_resistances": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "number",
+              "minimum": -0.1,
+              "maximum": 0.1
+            }
+          },
+          "scene_ids": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 300,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_-]{1,99}$"
+            }
+          },
+          "matched_modifiers": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "initiative": {
+                "type": "number",
+                "minimum": -0.16,
+                "maximum": 0.16
+              },
+              "defense": {
+                "type": "number",
+                "minimum": -0.12,
+                "maximum": 0.12
+              },
+              "evasion": {
+                "type": "number",
+                "minimum": -0.06,
+                "maximum": 0.06
+              },
+              "accuracy": {
+                "type": "number",
+                "minimum": -0.04,
+                "maximum": 0.04
+              },
+              "status_resistance": {
+                "type": "number",
+                "minimum": -0.1,
+                "maximum": 0.1
+              },
+              "resistance": {
+                "type": "number",
+                "minimum": -0.05,
+                "maximum": 0.05
+              }
+            }
+          },
+          "movement_bonuses": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "initiative": {
+                  "type": "number",
+                  "minimum": -0.16,
+                  "maximum": 0.16
+                },
+                "defense": {
+                  "type": "number",
+                  "minimum": -0.12,
+                  "maximum": 0.12
+                },
+                "evasion": {
+                  "type": "number",
+                  "minimum": -0.06,
+                  "maximum": 0.06
+                },
+                "accuracy": {
+                  "type": "number",
+                  "minimum": -0.04,
+                  "maximum": 0.04
+                },
+                "status_resistance": {
+                  "type": "number",
+                  "minimum": -0.1,
+                  "maximum": 0.1
+                },
+                "resistance": {
+                  "type": "number",
+                  "minimum": -0.05,
+                  "maximum": 0.05
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "class_requirements": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "anatomies": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 300,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_-]{1,99}$"
+            }
+          },
+          "sizes": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 300,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_-]{1,99}$"
+            }
+          },
+          "movements": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 300,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_-]{1,99}$"
+            }
+          },
+          "habitats": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 300,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_-]{1,99}$"
+            }
+          },
+          "taxa": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 300,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_-]{1,99}$"
+            }
+          }
+        }
+      }
+    },
+    "origin_from_habitat": {
+      "type": "boolean"
+    },
+    "age_phases": {
+      "type": "object",
+      "required": [
+        "young_adult",
+        "adult",
+        "mature"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "young_adult": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "adult": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "mature": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "enabled": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "types",
+          "sizes",
+          "movements",
+          "habitats"
+        ]
+      }
+    }
+  ]
+}

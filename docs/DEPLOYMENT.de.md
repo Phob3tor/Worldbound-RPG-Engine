@@ -141,3 +141,9 @@ Bei einem Import von Workflows installiert die Engine keine fremden Nodes.
 AMD/ROCm und Apple Silicon können nur über ein separat konfiguriertes
 externes Backend bzw. per Mock getestet werden. Die tatsächliche GPU-Inferenz
 des gebündelten Containers muss auf einem geeigneten Zielgerät geprüft werden.
+
+**Engine 1.12.0:** Beim Upgrade `WB_ENGINE_VERSION=1.12.0` setzen, unveränderte ComfyUI-, Modell- und Operator-Konfiguration behalten. Siehe [Upgrade](UPDATE-1.12.de.md).
+
+**Engine 1.16.0:** Bestehende Modelle, CUDA-, ComfyUI- und Operator-Konfiguration
+beibehalten. Nur ggf. die gepinnte Engine-Version auf 1.16.0 setzen.
+Siehe [Upgrade](UPDATE-1.16.de.md).

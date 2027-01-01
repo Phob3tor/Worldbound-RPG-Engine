@@ -1,5 +1,7 @@
 # Art Direction und Bildvarianten
 
+[Artstyle-Regelmanager (1.18)](ARTSTYLE-RULES.de.md)
+
 Unter **Settings → Art Direction** bestimmst du mit 22 mitgelieferten und eigenen Stilen die Darstellung deiner Bilder. Ein Stilwechsel löscht oder regeneriert nichts automatisch. Vorhandene Bilder bleiben sichtbar.
 
 Die Reihenfolge der Stilwahl lautet: einzelner Auftrag → Profil/Modul/Bildkategorie → Profil/Bildkategorie → Profil/Modul → globaler Profilstil → Modulstandard. Das Modul liefert Inhalt, Epoche, Anatomie, Ausrüstung und Schauplatz; der Stil ergänzt das visuelle Medium. Du kannst modulbezogene Prompt-Ergänzungen mit $content, $module und $category bearbeiten. Der ursprüngliche Inhalt bleibt erhalten. Die vollständigen Modul-Promptvorlagen liegen weiterhin in prompts/prompts.json. Die Vorschau zeigt Promptbestandteile, LoRA-Trigger und erkennbare Workflow-Inkompatibilitäten. Vergleiche Stile im FLUX-Testlabor am selben Motiv und Seed.

@@ -1,0 +1,319 @@
+{
+  "definitions": [
+    {
+      "id": "stamina",
+      "name": "Stamina",
+      "color": "#b2d8a1",
+      "max": 12,
+      "start": 8,
+      "regen": 2,
+      "action_gain": 0,
+      "regen_timing": "round",
+      "description": "Physical energy renewed each round.",
+      "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Stamina. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+    },
+    {
+      "id": "focus",
+      "name": "Focus",
+      "color": "#a4da83",
+      "max": 12,
+      "start": 8,
+      "regen": 2,
+      "action_gain": 0,
+      "regen_timing": "round",
+      "description": "A precision pool refilled at each stage round.",
+      "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Focus. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+    },
+    {
+      "id": "applause",
+      "name": "Applause",
+      "color": "#ea8fc9",
+      "max": 12,
+      "start": 3,
+      "regen": 0,
+      "action_gain": 0,
+      "regen_timing": "round",
+      "description": "Varied successful acts earn applause; repeated acts lose impact.",
+      "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Applause. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+    },
+    {
+      "id": "suspense",
+      "name": "Suspense",
+      "color": "#ffc778",
+      "max": 12,
+      "start": 4,
+      "regen": 0,
+      "action_gain": 1,
+      "regen_timing": "round",
+      "description": "Build suspense by acting or deliberately rehearsing; spend it to reveal a finale.",
+      "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Suspense. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+    },
+    {
+      "id": "stage_presence",
+      "name": "Stage Presence",
+      "color": "#e8c285",
+      "max": 12,
+      "start": 9,
+      "regen": 1,
+      "action_gain": 0,
+      "regen_timing": "round",
+      "description": "Stage presence strengthens precision and control resistance; advanced tricks consume it.",
+      "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Stage Presence. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+    },
+    {
+      "id": "arcane_energy",
+      "name": "Arcane Energy",
+      "color": "#a2a3ed",
+      "max": 12,
+      "start": 6,
+      "regen": 2,
+      "action_gain": 0,
+      "regen_timing": "round",
+      "description": "Regenerating arcane energy used by supernatural specialists.",
+      "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Arcane Energy. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+    },
+    {
+      "id": "mechanical_energy",
+      "name": "Mechanical Energy",
+      "color": "#d8a98b",
+      "max": 12,
+      "start": 7,
+      "regen": 2,
+      "action_gain": 0,
+      "regen_timing": "round",
+      "description": "Regenerating mechanical energy for clockwork specialists.",
+      "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Mechanical Energy. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+    }
+  ],
+  "classes": {
+    "ringmaster": [
+      "focus",
+      "applause",
+      "suspense",
+      "stage_presence"
+    ],
+    "clown": [
+      "focus",
+      "applause",
+      "suspense",
+      "stage_presence",
+      "stamina"
+    ],
+    "harlequin": [
+      "focus",
+      "applause",
+      "suspense",
+      "stage_presence",
+      "arcane_energy",
+      "stamina"
+    ],
+    "jester": [
+      "focus",
+      "applause",
+      "suspense",
+      "stage_presence",
+      "stamina"
+    ],
+    "comedian": [
+      "focus",
+      "applause",
+      "suspense",
+      "stage_presence"
+    ],
+    "mime": [
+      "focus",
+      "applause",
+      "suspense",
+      "stage_presence"
+    ],
+    "storyteller": [
+      "focus",
+      "applause",
+      "suspense",
+      "stage_presence"
+    ],
+    "stage_actor": [
+      "focus",
+      "applause",
+      "suspense",
+      "stage_presence"
+    ],
+    "acrobat": [
+      "focus",
+      "applause",
+      "suspense",
+      "stage_presence",
+      "stamina"
+    ],
+    "trapeze_artist": [
+      "focus",
+      "applause",
+      "suspense",
+      "stage_presence",
+      "stamina"
+    ],
+    "tightrope_walker": [
+      "focus",
+      "applause",
+      "suspense",
+      "stage_presence",
+      "stamina"
+    ],
+    "contortionist": [
+      "focus",
+      "applause",
+      "suspense",
+      "stage_presence",
+      "stamina"
+    ],
+    "strongman": [
+      "focus",
+      "applause",
+      "suspense",
+      "stage_presence",
+      "stamina"
+    ],
+    "escape_artist": [
+      "focus",
+      "applause",
+      "suspense",
+      "stage_presence",
+      "stamina"
+    ],
+    "juggler": [
+      "focus",
+      "applause",
+      "suspense",
+      "stage_presence",
+      "stamina"
+    ],
+    "stunt_performer": [
+      "focus",
+      "applause",
+      "suspense",
+      "stage_presence",
+      "stamina"
+    ],
+    "illusionist": [
+      "focus",
+      "applause",
+      "suspense",
+      "stage_presence",
+      "arcane_energy"
+    ],
+    "mirror_illusionist": [
+      "focus",
+      "applause",
+      "suspense",
+      "stage_presence",
+      "arcane_energy"
+    ],
+    "shadow_performer": [
+      "focus",
+      "applause",
+      "suspense",
+      "stage_presence",
+      "arcane_energy"
+    ],
+    "hypnotist": [
+      "focus",
+      "applause",
+      "suspense",
+      "stage_presence"
+    ],
+    "mentalist": [
+      "focus",
+      "applause",
+      "suspense",
+      "stage_presence"
+    ],
+    "fortune_teller": [
+      "focus",
+      "applause",
+      "suspense",
+      "stage_presence",
+      "arcane_energy"
+    ],
+    "spirit_medium": [
+      "focus",
+      "applause",
+      "suspense",
+      "stage_presence",
+      "arcane_energy"
+    ],
+    "mask_weaver": [
+      "focus",
+      "applause",
+      "suspense",
+      "stage_presence",
+      "arcane_energy"
+    ],
+    "puppeteer": [
+      "focus",
+      "applause",
+      "suspense",
+      "stage_presence"
+    ],
+    "marionette_performer": [
+      "focus",
+      "applause",
+      "suspense",
+      "stage_presence",
+      "mechanical_energy",
+      "stamina"
+    ],
+    "clockwork_artisan": [
+      "focus",
+      "applause",
+      "suspense",
+      "stage_presence",
+      "mechanical_energy"
+    ],
+    "prop_master": [
+      "focus",
+      "applause",
+      "suspense",
+      "stage_presence"
+    ],
+    "costume_designer": [
+      "focus",
+      "applause",
+      "suspense",
+      "stage_presence"
+    ],
+    "stage_technician": [
+      "focus",
+      "applause",
+      "suspense",
+      "stage_presence",
+      "mechanical_energy"
+    ]
+  },
+  "default": [
+    "focus",
+    "applause",
+    "suspense",
+    "stage_presence"
+  ],
+  "species": {
+    "automata": [
+      "mechanical_energy"
+    ],
+    "specters": [
+      "arcane_energy"
+    ],
+    "mirrorborn": [
+      "arcane_energy"
+    ],
+    "shadowborn": [
+      "arcane_energy"
+    ],
+    "candle_spirits": [
+      "arcane_energy"
+    ],
+    "illusionborn": [
+      "arcane_energy"
+    ]
+  },
+  "ap_mode": "both"
+}

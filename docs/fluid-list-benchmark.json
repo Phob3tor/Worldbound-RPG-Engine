@@ -1,0 +1,103 @@
+{
+  "instrumentation": "tracemalloc + perf_counter, synthetic SQLite, same parameters, heavy concurrent release test load; not a controlled wall-time comparison",
+  "before": {
+    "characters": 2500,
+    "items": 12000,
+    "results": {
+      "gear_recent": {
+        "median_ms": 6553.7,
+        "max_peak_mib": 110.64,
+        "queries": [
+          4,
+          4,
+          4
+        ],
+        "payload_bytes": 106042,
+        "total": 12000
+      },
+      "gear_filtered": {
+        "median_ms": 9351.4,
+        "max_peak_mib": 110.64,
+        "queries": [
+          4,
+          4,
+          4
+        ],
+        "payload_bytes": 107863,
+        "total": 1276
+      },
+      "roster_recent": {
+        "median_ms": 2308.6,
+        "max_peak_mib": 0.93,
+        "queries": [
+          2,
+          2,
+          2
+        ],
+        "payload_bytes": 115709,
+        "total": 2500
+      },
+      "roster_power": {
+        "median_ms": 19137.9,
+        "max_peak_mib": 32.49,
+        "queries": [
+          1,
+          1,
+          1
+        ],
+        "payload_bytes": 143555,
+        "total": 2500
+      }
+    }
+  },
+  "after": {
+    "characters": 2500,
+    "items": 12000,
+    "results": {
+      "gear_recent": {
+        "median_ms": 3383.8,
+        "max_peak_mib": 0.79,
+        "queries": [
+          6,
+          6,
+          6
+        ],
+        "payload_bytes": 106042,
+        "total": 12000
+      },
+      "gear_filtered": {
+        "median_ms": 4306.5,
+        "max_peak_mib": 0.68,
+        "queries": [
+          5,
+          5,
+          5
+        ],
+        "payload_bytes": 107864,
+        "total": 1276
+      },
+      "roster_recent": {
+        "median_ms": 2778.2,
+        "max_peak_mib": 0.94,
+        "queries": [
+          2,
+          2,
+          2
+        ],
+        "payload_bytes": 115709,
+        "total": 2500
+      },
+      "roster_power": {
+        "median_ms": 39375.6,
+        "max_peak_mib": 4.3,
+        "queries": [
+          1,
+          1,
+          1
+        ],
+        "payload_bytes": 143555,
+        "total": 2500
+      }
+    }
+  }
+}

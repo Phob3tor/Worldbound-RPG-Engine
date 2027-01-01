@@ -1,0 +1,2245 @@
+{
+  "default_scene": "carnival_grounds",
+  "legacy_campaign_anchor": null,
+  "legacy_campaign_expansion": null,
+  "boss_tiers": {
+    "street": {
+      "label": "First Attraction",
+      "rank_bonus": 0,
+      "level_bonus": 0,
+      "minions": 1,
+      "hp": 1.0,
+      "attack": 1.0,
+      "reward": 28
+    },
+    "elite": {
+      "label": "Featured Attraction",
+      "rank_bonus": 1,
+      "level_bonus": 15,
+      "minions": 2,
+      "hp": 1.15,
+      "attack": 1.03,
+      "reward": 55
+    },
+    "legendary": {
+      "label": "Legendary Attraction",
+      "rank_bonus": 2,
+      "level_bonus": 35,
+      "minions": 3,
+      "hp": 1.3,
+      "attack": 1.07,
+      "reward": 95
+    }
+  },
+  "raid_modifiers": {
+    "reinforced": {
+      "name": "Velvet Protection",
+      "description": "Opponents gain 12% defensive strength.",
+      "stat": "defense",
+      "side": "B",
+      "factor": 1.12
+    },
+    "fortified": {
+      "name": "Opening Barrier",
+      "description": "Opponents begin with a 10% protective reserve.",
+      "shield": 0.1,
+      "side": "B"
+    },
+    "fast_enemy": {
+      "name": "Quick Stage Cue",
+      "description": "Opponents gain 15% initiative.",
+      "stat": "initiative",
+      "side": "B",
+      "factor": 1.15
+    },
+    "pressure": {
+      "name": "Grand Finale Fervour",
+      "description": "Opponents gain 10% abstract action strength.",
+      "stat": "attack",
+      "side": "B",
+      "factor": 1.1
+    },
+    "charged": {
+      "name": "Ready for Stage",
+      "description": "Participants begin inspired for two turns.",
+      "status": "inspired",
+      "side": "A"
+    },
+    "drained": {
+      "name": "Dimmed Spotlight",
+      "description": "Participants lose one opening action point.",
+      "ap": -1,
+      "side": "A"
+    },
+    "supply": {
+      "name": "Troupe Readiness",
+      "description": "Participants begin with a 10% protective reserve.",
+      "shield": 0.1,
+      "side": "A"
+    },
+    "slow_field": {
+      "name": "Slow Frame",
+      "description": "Participants lose 10% initiative.",
+      "stat": "initiative",
+      "side": "A",
+      "factor": 0.9
+    },
+    "exposed_enemy": {
+      "name": "Exposed Cue",
+      "description": "Opponents begin exposed for two turns.",
+      "status": "exposed",
+      "side": "B"
+    }
+  },
+  "tower": {
+    "total": 40,
+    "set_id": "tower_mirrors_set",
+    "set_name": "Tower of Mirrors Collection",
+    "bands": [
+      [
+        "Lobby of Mirrors",
+        "Complete five progressively demanding original theatrical encounters.",
+        2,
+        6,
+        4,
+        3,
+        "normal",
+        "hall_of_mirrors"
+      ],
+      [
+        "Velvet Corridor",
+        "Complete five progressively demanding original theatrical encounters.",
+        3,
+        24,
+        5,
+        4,
+        "normal",
+        "vienna"
+      ],
+      [
+        "Marionette Gallery",
+        "Complete five progressively demanding original theatrical encounters.",
+        4,
+        45,
+        6,
+        4,
+        "hard",
+        "marionette_theatre"
+      ],
+      [
+        "Shadow Floor",
+        "Complete five progressively demanding original theatrical encounters.",
+        5,
+        70,
+        6,
+        5,
+        "hard",
+        "shadow_theatre"
+      ],
+      [
+        "Clockwork Level",
+        "Complete five progressively demanding original theatrical encounters.",
+        6,
+        96,
+        7,
+        5,
+        "hard",
+        "clockwork_workshop"
+      ],
+      [
+        "Faded Stage",
+        "Complete five progressively demanding original theatrical encounters.",
+        6,
+        126,
+        6,
+        5,
+        "expert",
+        "abandoned_theatre"
+      ],
+      [
+        "Silver Reflection",
+        "Complete five progressively demanding original theatrical encounters.",
+        6,
+        150,
+        0,
+        5,
+        "expert",
+        "mirror_realm"
+      ],
+      [
+        "Tower of Mirrors",
+        "Complete five progressively demanding original theatrical encounters.",
+        6,
+        150,
+        0,
+        5,
+        "expert",
+        "hall_of_mirrors"
+      ]
+    ],
+    "compositions": [
+      [
+        "ringmaster",
+        "clown",
+        "harlequin",
+        "jester",
+        "comedian",
+        "mime"
+      ],
+      [
+        "storyteller",
+        "stage_actor",
+        "acrobat",
+        "trapeze_artist",
+        "tightrope_walker",
+        "contortionist"
+      ],
+      [
+        "strongman",
+        "escape_artist",
+        "juggler",
+        "stunt_performer",
+        "illusionist",
+        "mirror_illusionist"
+      ],
+      [
+        "shadow_performer",
+        "hypnotist",
+        "mentalist",
+        "fortune_teller",
+        "spirit_medium",
+        "mask_weaver"
+      ],
+      [
+        "puppeteer",
+        "marionette_performer",
+        "clockwork_artisan",
+        "prop_master",
+        "costume_designer",
+        "stage_technician"
+      ]
+    ],
+    "milestone_tokens": {
+      "5": "elite",
+      "10": "rare",
+      "15": "epic",
+      "20": "legendary",
+      "25": "legendary",
+      "30": "mythic",
+      "35": "mythic",
+      "40": "mythic"
+    },
+    "scaling": {
+      "after_floor": 30,
+      "step": 0.035,
+      "round_limit": 55,
+      "late_after": 25,
+      "late_round_limit": 70,
+      "promotion_base": 10,
+      "promotion_per_floor": 2,
+      "milestone_bonus": 20,
+      "milestone_per_floor": 1,
+      "training_bonus": 8,
+      "xp_base": 90,
+      "xp_per_floor": 5,
+      "milestone_xp": 80,
+      "early_gear_count": 1,
+      "late_gear_count": 2,
+      "gear_after_floor": 20
+    }
+  },
+  "bounty": {
+    "set_id": "grand_arena_set",
+    "set_name": "Grand Arena Collection",
+    "tiers": {
+      "street": {
+        "label": "Troupe Trial",
+        "description": "A bounded fictional arena challenge against an original theatrical performer.",
+        "rank": [
+          2,
+          3
+        ],
+        "level": [
+          10,
+          22
+        ],
+        "size": 1,
+        "difficulty": "normal",
+        "multiplier": 1.06,
+        "round_limit": 50,
+        "promotion": 35,
+        "training": 45,
+        "xp": 180,
+        "gear_count": 1,
+        "token": "standard"
+      },
+      "veteran": {
+        "label": "Featured Trial",
+        "description": "A bounded fictional arena challenge against an original theatrical performer.",
+        "rank": [
+          4,
+          5
+        ],
+        "level": [
+          35,
+          58
+        ],
+        "size": 4,
+        "difficulty": "hard",
+        "multiplier": 1.1,
+        "round_limit": 60,
+        "promotion": 75,
+        "training": 95,
+        "xp": 340,
+        "gear_count": 2,
+        "token": "elite"
+      },
+      "legendary": {
+        "label": "Legendary Trial",
+        "description": "A bounded fictional arena challenge against an original theatrical performer.",
+        "rank": [
+          6,
+          6
+        ],
+        "level": [
+          82,
+          120
+        ],
+        "size": 5,
+        "difficulty": "expert",
+        "multiplier": 1.18,
+        "round_limit": 70,
+        "promotion": 140,
+        "training": 170,
+        "xp": 650,
+        "gear_count": 2,
+        "token": "rare"
+      }
+    },
+    "adjectives": [
+      "Velvet",
+      "Indigo",
+      "Silver",
+      "Ivory",
+      "Amber",
+      "Crimson",
+      "Scarlet",
+      "Golden",
+      "Moonlit",
+      "Painted"
+    ],
+    "nouns": [
+      "Performer",
+      "Guest",
+      "Acrobat",
+      "Puppet",
+      "Mask",
+      "Jester",
+      "Illusionist",
+      "Artisan",
+      "Double",
+      "Star"
+    ],
+    "backgrounds": [
+      "paris",
+      "london",
+      "vienna",
+      "prague",
+      "venice",
+      "budapest",
+      "barcelona",
+      "amsterdam",
+      "edinburgh",
+      "lantern_village",
+      "abandoned_theatre",
+      "mirror_realm"
+    ],
+    "lead_classes": [
+      "ringmaster",
+      "clown",
+      "acrobat",
+      "mirror_illusionist",
+      "spirit_medium",
+      "clockwork_artisan"
+    ]
+  },
+  "expeditions": [
+    {
+      "id": "tour_paris",
+      "name": "Paris Costume and Props Tour",
+      "description": "Recover and catalogue fictional theatrical fragments in this city. Belle Époque boulevards and a lively, elegant canvas ring under golden lights.",
+      "background": "paris",
+      "kind": "tour_paris",
+      "seconds": 600,
+      "rank": 1,
+      "level": 1,
+      "size": 1,
+      "reward": {
+        "promotion": 3,
+        "training": 5,
+        "materials": {
+          "velvet": 2,
+          "silk": 2
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "tour_london",
+      "name": "London Costume and Props Tour",
+      "description": "Recover and catalogue fictional theatrical fragments in this city. Misty brick lanes surround a warm original music hall and painted stage.",
+      "background": "london",
+      "kind": "tour_london",
+      "seconds": 900,
+      "rank": 1,
+      "level": 8,
+      "size": 1,
+      "reward": {
+        "promotion": 5,
+        "training": 9,
+        "materials": {
+          "silk": 2,
+          "wood": 2
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "tour_vienna",
+      "name": "Vienna Costume and Props Tour",
+      "description": "Recover and catalogue fictional theatrical fragments in this city. Velvet balconies, gilded theatre boxes and an imagined elegant late-Victorian ball.",
+      "background": "vienna",
+      "kind": "tour_vienna",
+      "seconds": 1200,
+      "rank": 2,
+      "level": 15,
+      "size": 1,
+      "reward": {
+        "promotion": 7,
+        "training": 13,
+        "materials": {
+          "wood": 2,
+          "porcelain": 2
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "tour_prague",
+      "name": "Prague Costume and Props Tour",
+      "description": "Recover and catalogue fictional theatrical fragments in this city. A period puppet theatre beside a quiet cobblestone courtyard with warmly lit windows.",
+      "background": "prague",
+      "kind": "tour_prague",
+      "seconds": 1800,
+      "rank": 2,
+      "level": 22,
+      "size": 1,
+      "reward": {
+        "promotion": 9,
+        "training": 17,
+        "materials": {
+          "porcelain": 3,
+          "brass": 3
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "tour_venice",
+      "name": "Venice Costume and Props Tour",
+      "description": "Recover and catalogue fictional theatrical fragments in this city. An imagined Venetian masked theatre with old canal reflections and intricate glass panels.",
+      "background": "venice",
+      "kind": "tour_venice",
+      "seconds": 2400,
+      "rank": 3,
+      "level": 29,
+      "size": 2,
+      "reward": {
+        "promotion": 11,
+        "training": 21,
+        "materials": {
+          "brass": 3,
+          "glass": 3
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "tour_budapest",
+      "name": "Budapest Costume and Props Tour",
+      "description": "Recover and catalogue fictional theatrical fragments in this city. A brass-lit exhibition hall of whimsical imaginary mechanical performers.",
+      "background": "budapest",
+      "kind": "tour_budapest",
+      "seconds": 3600,
+      "rank": 3,
+      "level": 36,
+      "size": 2,
+      "reward": {
+        "promotion": 13,
+        "training": 25,
+        "materials": {
+          "glass": 3,
+          "wax": 3
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "tour_barcelona",
+      "name": "Barcelona Costume and Props Tour",
+      "description": "Recover and catalogue fictional theatrical fragments in this city. An airy circus arena in a colourfully painted exhibition pavilion, full of ribbons and banners.",
+      "background": "barcelona",
+      "kind": "tour_barcelona",
+      "seconds": 5400,
+      "rank": 4,
+      "level": 43,
+      "size": 2,
+      "reward": {
+        "promotion": 15,
+        "training": 29,
+        "materials": {
+          "wax": 4,
+          "paint": 4
+        },
+        "tokens": {
+          "standard": 1
+        }
+      }
+    },
+    {
+      "id": "tour_amsterdam",
+      "name": "Amsterdam Costume and Props Tour",
+      "description": "Recover and catalogue fictional theatrical fragments in this city. Invented market wagons and travelling theatre tents beside quiet canal warehouses.",
+      "background": "amsterdam",
+      "kind": "tour_amsterdam",
+      "seconds": 7200,
+      "rank": 4,
+      "level": 50,
+      "size": 2,
+      "reward": {
+        "promotion": 17,
+        "training": 33,
+        "materials": {
+          "paint": 4,
+          "thread": 4
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "tour_edinburgh",
+      "name": "Edinburgh Costume and Props Tour",
+      "description": "Recover and catalogue fictional theatrical fragments in this city. A candlelit stone theatre with painted moonlit scenery and intimate balconies.",
+      "background": "edinburgh",
+      "kind": "tour_edinburgh",
+      "seconds": 10800,
+      "rank": 5,
+      "level": 57,
+      "size": 3,
+      "reward": {
+        "promotion": 19,
+        "training": 37,
+        "materials": {
+          "thread": 4,
+          "clockwork_components": 4
+        },
+        "tokens": {
+          "standard": 1
+        }
+      }
+    },
+    {
+      "id": "tour_lantern_village",
+      "name": "Lantern Village Costume and Props Tour",
+      "description": "Recover and catalogue fictional theatrical fragments in this city. A wholly fictional village with a cheerful fair, colourful caravans and a mysterious lantern-lined lane.",
+      "background": "lantern_village",
+      "kind": "tour_lantern_village",
+      "seconds": 14400,
+      "rank": 5,
+      "level": 64,
+      "size": 3,
+      "reward": {
+        "promotion": 21,
+        "training": 41,
+        "materials": {
+          "clockwork_components": 5,
+          "arcane_fragments": 5
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "tour_abandoned_theatre",
+      "name": "The Abandoned Theatre Costume and Props Tour",
+      "description": "Recover and catalogue fictional theatrical fragments in this city. An imaginary forgotten playhouse, aged paint, velvet scraps and moonbeams through its roof.",
+      "background": "abandoned_theatre",
+      "kind": "tour_abandoned_theatre",
+      "seconds": 21600,
+      "rank": 6,
+      "level": 71,
+      "size": 3,
+      "reward": {
+        "promotion": 23,
+        "training": 45,
+        "materials": {
+          "arcane_fragments": 5,
+          "costume_materials": 5
+        },
+        "tokens": {
+          "standard": 1
+        }
+      }
+    },
+    {
+      "id": "tour_mirror_realm",
+      "name": "The Mirror Realm Costume and Props Tour",
+      "description": "Recover and catalogue fictional theatrical fragments in this city. A wholly fictional reflection realm beyond a stage, with impossible glass arches and living silhouettes.",
+      "background": "mirror_realm",
+      "kind": "tour_mirror_realm",
+      "seconds": 43200,
+      "rank": 6,
+      "level": 78,
+      "size": 3,
+      "reward": {
+        "promotion": 25,
+        "training": 49,
+        "materials": {
+          "costume_materials": 5,
+          "velvet": 5
+        },
+        "tokens": {}
+      }
+    }
+  ],
+  "challenges": {
+    "limited_name": "Trickster Tournament",
+    "limited_description": "Complete an original theatrical challenge under the stated troupe restrictions.",
+    "allegiance_name": "Grand Masquerade",
+    "allegiance_description": "Bring at least two performers with the featured existence form or a specified diverse cast.",
+    "daily": {
+      "rank": 4,
+      "level": 40,
+      "size": 3,
+      "difficulty": "hard",
+      "round_limit": 65,
+      "strong_resistance": 0.52,
+      "weak_resistance": -0.22,
+      "reward": {
+        "promotion": 85,
+        "training": 105,
+        "xp": 350,
+        "gear_count": 2,
+        "tokens": {
+          "elite": 1
+        },
+        "materials": {
+          "wood": 3,
+          "porcelain": 3
+        }
+      }
+    },
+    "weekly": {
+      "limited": {
+        "rank": 3,
+        "level": 28,
+        "size": 3,
+        "difficulty": "hard",
+        "restriction": {
+          "max_rank": 4
+        }
+      },
+      "allegiance": {
+        "rank": 4,
+        "level": 42,
+        "size": 4,
+        "difficulty": "hard",
+        "restriction": {
+          "min_faction": 2
+        }
+      },
+      "round_limit": 70,
+      "reward": {
+        "promotion": 110,
+        "training": 145,
+        "xp": 550,
+        "gear_count": 2,
+        "tokens": {
+          "rare": 1
+        },
+        "materials": {
+          "brass": 4,
+          "glass": 4
+        }
+      },
+      "rotations": {
+        "limited": [
+          {
+            "name": "Trickster Tournament",
+            "description": "No performer above four stars.",
+            "restriction": {
+              "max_rank": 4
+            }
+          },
+          {
+            "name": "Mechanical Exhibition",
+            "description": "Include a Clockwork Artisan.",
+            "restriction": {
+              "required_classes": [
+                "clockwork_artisan"
+              ]
+            }
+          },
+          {
+            "name": "Travelling Carnival Festival",
+            "description": "Include three distinct existence forms.",
+            "restriction": {
+              "min_distinct_factions": 3
+            }
+          }
+        ],
+        "allegiance": [
+          {
+            "name": "Grand Masquerade",
+            "description": "Use at least two performers of the featured form.",
+            "restriction": {
+              "min_faction": 2,
+              "featured_faction": true
+            }
+          },
+          {
+            "name": "Midnight Performance",
+            "description": "Include the featured form and use rank five or less.",
+            "restriction": {
+              "min_faction": 2,
+              "featured_faction": true,
+              "max_rank": 5
+            }
+          },
+          {
+            "name": "Mirror Duels",
+            "description": "Use at least three different forms.",
+            "restriction": {
+              "min_distinct_factions": 3
+            }
+          }
+        ]
+      }
+    }
+  },
+  "quests": {
+    "daily_groups": [
+      [
+        {
+          "id": "carnival_daily_0_0",
+          "name": "Performance Contract: Grand Arena trials won",
+          "metric": "arena",
+          "target": 2,
+          "label": "Grand Arena trials won",
+          "reward": {
+            "promotion": 3,
+            "training": 8,
+            "materials": {
+              "velvet": 1,
+              "silk": 1
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "carnival_daily_0_1",
+          "name": "Performance Contract: Stage abilities used",
+          "metric": "uses",
+          "target": 8,
+          "label": "Stage abilities used",
+          "reward": {
+            "promotion": 5,
+            "training": 8,
+            "materials": {
+              "silk": 2,
+              "wood": 2
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "carnival_daily_0_2",
+          "name": "Performance Contract: Props discovered",
+          "metric": "loot",
+          "target": 2,
+          "label": "Props discovered",
+          "reward": {
+            "promotion": 7,
+            "training": 8,
+            "materials": {
+              "wood": 3,
+              "porcelain": 3
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ],
+      [
+        {
+          "id": "carnival_daily_1_0",
+          "name": "Performance Contract: Carnival chronicles completed",
+          "metric": "campaign",
+          "target": 1,
+          "label": "Carnival chronicles completed",
+          "reward": {
+            "promotion": 3,
+            "training": 12,
+            "materials": {
+              "silk": 2,
+              "wood": 2
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "carnival_daily_1_1",
+          "name": "Performance Contract: Demanding acts completed",
+          "metric": "hard",
+          "target": 1,
+          "label": "Demanding acts completed",
+          "reward": {
+            "promotion": 5,
+            "training": 12,
+            "materials": {
+              "wood": 3,
+              "porcelain": 3
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "carnival_daily_1_2",
+          "name": "Performance Contract: Forbidden attractions resolved",
+          "metric": "boss",
+          "target": 1,
+          "label": "Forbidden attractions resolved",
+          "reward": {
+            "promotion": 7,
+            "training": 12,
+            "materials": {
+              "porcelain": 1,
+              "brass": 1
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ],
+      [
+        {
+          "id": "carnival_daily_2_0",
+          "name": "Performance Contract: Performances completed",
+          "metric": "wins",
+          "target": 5,
+          "label": "Performances completed",
+          "reward": {
+            "promotion": 3,
+            "training": 16,
+            "materials": {
+              "wood": 3,
+              "porcelain": 3
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "carnival_daily_2_1",
+          "name": "Performance Contract: Troupe readiness restored",
+          "metric": "healing",
+          "target": 200,
+          "label": "Troupe readiness restored",
+          "reward": {
+            "promotion": 5,
+            "training": 16,
+            "materials": {
+              "porcelain": 1,
+              "brass": 1
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "carnival_daily_2_2",
+          "name": "Performance Contract: Stage endurance completed",
+          "metric": "survival",
+          "target": 1,
+          "label": "Stage endurance completed",
+          "reward": {
+            "promotion": 7,
+            "training": 16,
+            "materials": {
+              "brass": 2,
+              "glass": 2
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ]
+    ],
+    "weekly_groups": [
+      [
+        {
+          "id": "carnival_weekly_0_0",
+          "name": "Weekly Act: Grand Arena trials won",
+          "metric": "arena",
+          "target": 6,
+          "label": "Grand Arena trials won",
+          "reward": {
+            "promotion": 25,
+            "training": 35,
+            "materials": {
+              "velvet": 1,
+              "silk": 1
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "carnival_weekly_0_1",
+          "name": "Weekly Act: Legendary performances completed",
+          "metric": "raid",
+          "target": 1,
+          "label": "Legendary performances completed",
+          "reward": {
+            "promotion": 27,
+            "training": 35,
+            "materials": {
+              "silk": 2,
+              "wood": 2
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "carnival_weekly_0_2",
+          "name": "Weekly Act: Mirror floors passed",
+          "metric": "tower",
+          "target": 9,
+          "label": "Mirror floors passed",
+          "reward": {
+            "promotion": 29,
+            "training": 35,
+            "materials": {
+              "wood": 3,
+              "porcelain": 3
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        }
+      ],
+      [
+        {
+          "id": "carnival_weekly_1_0",
+          "name": "Weekly Act: Performances completed",
+          "metric": "wins",
+          "target": 15,
+          "label": "Performances completed",
+          "reward": {
+            "promotion": 25,
+            "training": 39,
+            "materials": {
+              "silk": 2,
+              "wood": 2
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "carnival_weekly_1_1",
+          "name": "Weekly Act: Forbidden attractions resolved",
+          "metric": "boss",
+          "target": 3,
+          "label": "Forbidden attractions resolved",
+          "reward": {
+            "promotion": 27,
+            "training": 39,
+            "materials": {
+              "wood": 3,
+              "porcelain": 3
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "carnival_weekly_1_2",
+          "name": "Weekly Act: Stage abilities used",
+          "metric": "uses",
+          "target": 24,
+          "label": "Stage abilities used",
+          "reward": {
+            "promotion": 29,
+            "training": 39,
+            "materials": {
+              "porcelain": 1,
+              "brass": 1
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        }
+      ],
+      [
+        {
+          "id": "carnival_weekly_2_0",
+          "name": "Weekly Act: Carnival chronicles completed",
+          "metric": "campaign",
+          "target": 3,
+          "label": "Carnival chronicles completed",
+          "reward": {
+            "promotion": 25,
+            "training": 43,
+            "materials": {
+              "wood": 3,
+              "porcelain": 3
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "carnival_weekly_2_1",
+          "name": "Weekly Act: Troupe readiness restored",
+          "metric": "healing",
+          "target": 600,
+          "label": "Troupe readiness restored",
+          "reward": {
+            "promotion": 27,
+            "training": 43,
+            "materials": {
+              "porcelain": 1,
+              "brass": 1
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "carnival_weekly_2_2",
+          "name": "Weekly Act: Theatrical impact scored",
+          "metric": "damage",
+          "target": 600,
+          "label": "Theatrical impact scored",
+          "reward": {
+            "promotion": 29,
+            "training": 43,
+            "materials": {
+              "brass": 2,
+              "glass": 2
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        }
+      ]
+    ],
+    "achievements": [
+      {
+        "id": "carnival_achievement_0",
+        "name": "First Performer",
+        "metric": "roster",
+        "target": 1,
+        "label": "First Performer",
+        "category": "Collection",
+        "reward": {
+          "promotion": 10,
+          "training": 10,
+          "materials": {
+            "velvet": 1,
+            "silk": 1
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 2
+        }
+      },
+      {
+        "id": "carnival_achievement_1",
+        "name": "A Growing Troupe",
+        "metric": "roster",
+        "target": 10,
+        "label": "A Growing Troupe",
+        "category": "Collection",
+        "reward": {
+          "promotion": 15,
+          "training": 14,
+          "materials": {
+            "silk": 2,
+            "wood": 2
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 2
+        }
+      },
+      {
+        "id": "carnival_achievement_2",
+        "name": "All Kinds of Performers",
+        "metric": "classes",
+        "target": 15,
+        "label": "All Kinds of Performers",
+        "category": "Collection",
+        "reward": {
+          "promotion": 20,
+          "training": 18,
+          "materials": {
+            "wood": 3,
+            "porcelain": 3
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 2
+        }
+      },
+      {
+        "id": "carnival_achievement_3",
+        "name": "Original Stars",
+        "metric": "generated",
+        "target": 10,
+        "label": "Original Stars",
+        "category": "Collection",
+        "reward": {
+          "promotion": 25,
+          "training": 22,
+          "materials": {
+            "porcelain": 1,
+            "brass": 1
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 2
+        }
+      },
+      {
+        "id": "carnival_achievement_4",
+        "name": "Every Chronicle",
+        "metric": "campaign_clear",
+        "target": 50,
+        "label": "Every Chronicle",
+        "category": "Collection",
+        "reward": {
+          "promotion": 30,
+          "training": 26,
+          "materials": {
+            "brass": 2,
+            "glass": 2
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        }
+      },
+      {
+        "id": "carnival_achievement_5",
+        "name": "Forbidden Attraction Specialist",
+        "metric": "boss_clear",
+        "target": 8,
+        "label": "Forbidden Attraction Specialist",
+        "category": "Progression",
+        "reward": {
+          "promotion": 35,
+          "training": 30,
+          "materials": {
+            "glass": 3,
+            "wax": 3
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        }
+      },
+      {
+        "id": "carnival_achievement_6",
+        "name": "Legendary Performer",
+        "metric": "raid_clear",
+        "target": 8,
+        "label": "Legendary Performer",
+        "category": "Progression",
+        "reward": {
+          "promotion": 40,
+          "training": 34,
+          "materials": {
+            "wax": 1,
+            "paint": 1
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        }
+      },
+      {
+        "id": "carnival_achievement_7",
+        "name": "Mirror Maestro",
+        "metric": "tower_floor",
+        "target": 40,
+        "label": "Mirror Maestro",
+        "category": "Progression",
+        "reward": {
+          "promotion": 45,
+          "training": 38,
+          "materials": {
+            "paint": 2,
+            "thread": 2
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        }
+      },
+      {
+        "id": "carnival_achievement_8",
+        "name": "Tour Veteran",
+        "metric": "expedition_claims",
+        "target": 20,
+        "label": "Tour Veteran",
+        "category": "Progression",
+        "reward": {
+          "promotion": 50,
+          "training": 42,
+          "materials": {
+            "thread": 3,
+            "clockwork_components": 3
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 4
+        }
+      },
+      {
+        "id": "carnival_achievement_9",
+        "name": "Stage Veteran",
+        "metric": "max_level",
+        "target": 75,
+        "label": "Stage Veteran",
+        "category": "Progression",
+        "reward": {
+          "promotion": 55,
+          "training": 46,
+          "materials": {
+            "clockwork_components": 1,
+            "arcane_fragments": 1
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 4
+        }
+      },
+      {
+        "id": "carnival_achievement_10",
+        "name": "Mythical Stage Presence",
+        "metric": "max_rank",
+        "target": 6,
+        "label": "Mythical Stage Presence",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 60,
+          "training": 50,
+          "materials": {
+            "arcane_fragments": 2,
+            "costume_materials": 2
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 4
+        }
+      },
+      {
+        "id": "carnival_achievement_11",
+        "name": "Professional Performer",
+        "metric": "promotions",
+        "target": 15,
+        "label": "Professional Performer",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 65,
+          "training": 54,
+          "materials": {
+            "costume_materials": 3,
+            "velvet": 3
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 4
+        }
+      },
+      {
+        "id": "carnival_achievement_12",
+        "name": "Carnival Mastery",
+        "metric": "talent_max",
+        "target": 3,
+        "label": "Carnival Mastery",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 70,
+          "training": 58,
+          "materials": {
+            "velvet": 1,
+            "silk": 1
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 5
+        }
+      },
+      {
+        "id": "carnival_achievement_13",
+        "name": "Prop Master Veteran",
+        "metric": "gear_upgrade",
+        "target": 10,
+        "label": "Prop Master Veteran",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 75,
+          "training": 62,
+          "materials": {
+            "silk": 2,
+            "wood": 2
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 5
+        }
+      },
+      {
+        "id": "carnival_achievement_14",
+        "name": "Coordinated Wardrobe",
+        "metric": "set_pieces",
+        "target": 3,
+        "label": "Coordinated Wardrobe",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 80,
+          "training": 66,
+          "materials": {
+            "wood": 3,
+            "porcelain": 3
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 5
+        }
+      },
+      {
+        "id": "carnival_achievement_15",
+        "name": "Grand Arena Veteran",
+        "metric": "arena",
+        "target": 20,
+        "label": "Grand Arena Veteran",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 85,
+          "training": 70,
+          "materials": {
+            "porcelain": 1,
+            "brass": 1
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 5
+        }
+      }
+    ],
+    "login_rewards": [
+      {
+        "promotion": 0,
+        "training": 8,
+        "materials": {
+          "velvet": 1,
+          "silk": 1
+        },
+        "tokens": {
+          "standard": 1
+        },
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 2,
+        "training": 10,
+        "materials": {
+          "silk": 2,
+          "wood": 2
+        },
+        "tokens": {},
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 4,
+        "training": 12,
+        "materials": {
+          "wood": 3,
+          "porcelain": 3
+        },
+        "tokens": {
+          "standard": 1
+        },
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 6,
+        "training": 14,
+        "materials": {
+          "porcelain": 1,
+          "brass": 1
+        },
+        "tokens": {},
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 8,
+        "training": 16,
+        "materials": {
+          "brass": 2,
+          "glass": 2
+        },
+        "tokens": {
+          "standard": 1
+        },
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 10,
+        "training": 18,
+        "materials": {
+          "glass": 3,
+          "wax": 3
+        },
+        "tokens": {},
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 12,
+        "training": 20,
+        "materials": {
+          "wax": 1,
+          "paint": 1
+        },
+        "tokens": {
+          "elite": 1
+        },
+        "gear_specs": [],
+        "farm_marks": 2
+      }
+    ],
+    "rotation_salt": "carnival-performance"
+  },
+  "enabled_modes": [
+    "arena",
+    "roster",
+    "sandbox",
+    "training",
+    "campaign",
+    "survival",
+    "scenario",
+    "boss",
+    "raid",
+    "tower",
+    "bounty",
+    "daily_boss",
+    "weekly_challenge"
+  ],
+  "scene_conditions": {},
+  "relationships": {
+    "labels": {
+      "Acquaintances": "Fellow Performers",
+      "Friends": "Close Friends",
+      "Rivals": "Rival Performers",
+      "Teammates": "Troupe Partners"
+    },
+    "contexts": [
+      {
+        "id": "performing_partners",
+        "name": "Performing Partners"
+      },
+      {
+        "id": "acrobatics_duo",
+        "name": "Acrobatics Duo"
+      },
+      {
+        "id": "lifelong_troupe",
+        "name": "Lifelong Troupe Members"
+      },
+      {
+        "id": "rival_illusionists",
+        "name": "Rival Illusionists"
+      },
+      {
+        "id": "mentor_apprentice",
+        "name": "Mentor and Apprentice"
+      },
+      {
+        "id": "puppeteer_marionette",
+        "name": "Puppeteer and Marionette"
+      },
+      {
+        "id": "shared_stage",
+        "name": "Shared Stage"
+      },
+      {
+        "id": "former_rivals",
+        "name": "Former Rivals"
+      },
+      {
+        "id": "trusted_stage_partners",
+        "name": "Trusted Stage Partners"
+      },
+      {
+        "id": "mirror_bound",
+        "name": "Mirror-Bound Companions"
+      },
+      {
+        "id": "close_friends",
+        "name": "Close Friends"
+      },
+      {
+        "id": "shared_mystery",
+        "name": "Shared Mystery"
+      },
+      {
+        "id": "travel",
+        "name": "Shared Tour"
+      },
+      {
+        "id": "mentor",
+        "name": "Mentor and Apprentice"
+      },
+      {
+        "id": "friends",
+        "name": "Close Friends"
+      },
+      {
+        "id": "rivals",
+        "name": "Rival Illusionists"
+      },
+      {
+        "id": "shared_lore",
+        "name": "Shared Mystery"
+      },
+      {
+        "id": "expedition",
+        "name": "Performing Partners"
+      },
+      {
+        "id": "homeland",
+        "name": "Lifelong Troupe Members"
+      },
+      {
+        "id": "old_treaty",
+        "name": "Trusted Stage Partners"
+      }
+    ],
+    "bonuses": {
+      "Friends": {
+        "defense": 0.025,
+        "status_resistance": 0.03
+      },
+      "Rivals": {
+        "accuracy": 0.02
+      },
+      "Teammates": {
+        "initiative": 0.02
+      }
+    },
+    "training_routes": [
+      "tour_barcelona",
+      "tour_amsterdam",
+      "tour_edinburgh"
+    ]
+  },
+  "time_states": {
+    "enabled": false
+  },
+  "duels": {
+    "enabled": true,
+    "bounty_slots": [],
+    "weekly_slots": []
+  },
+  "nemesis": {
+    "enabled": true,
+    "max_rivals": 8,
+    "max_stage": 5,
+    "background": "rehearsal_grounds",
+    "rank": 1,
+    "level": 1,
+    "stage_levels": 3,
+    "ally_count": 1,
+    "alias_prefixes": [
+      "Velvet",
+      "Indigo",
+      "Silver",
+      "Ivory",
+      "Amber",
+      "Crimson",
+      "Scarlet",
+      "Golden",
+      "Moonlit",
+      "Painted"
+    ],
+    "alias_suffixes": [
+      "Performer",
+      "Guest",
+      "Acrobat",
+      "Puppet",
+      "Mask",
+      "Jester",
+      "Illusionist",
+      "Artisan",
+      "Double",
+      "Star"
+    ],
+    "reward": {
+      "promotion": 15,
+      "training": 20,
+      "xp": 70,
+      "materials": {
+        "velvet": 3,
+        "silk": 3
+      },
+      "tokens": {}
+    },
+    "portrait_hint": "An original fictional circa-1900 carnival performer; preserve explicitly specified anatomical form and materials. No recognizable real person or existing fictional character.",
+    "story_hint": "A familiar fictional carnival rival returns in a bounded new theatrical encounter. Competition does not define personality or identity."
+  },
+  "crises": {
+    "enabled": true,
+    "max_active": 3,
+    "max_stages": 4,
+    "templates": [
+      {
+        "id": "interruption_paris",
+        "name": "Paris: Interrupted Performance",
+        "description": "Belle Époque boulevards and a lively, elegant canvas ring under golden lights.",
+        "stages": [
+          {
+            "id": "paris_first",
+            "name": "Opening Act",
+            "description": "Belle Époque boulevards and a lively, elegant canvas ring under golden lights.",
+            "scenes": [
+              "paris"
+            ],
+            "rank": 1,
+            "level": 2,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "paris_return",
+            "name": "Return to the Stage",
+            "description": "Belle Époque boulevards and a lively, elegant canvas ring under golden lights.",
+            "scenes": [
+              "paris",
+              "london"
+            ],
+            "rank": 1,
+            "level": 5,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 15,
+          "training": 20,
+          "xp": 120,
+          "materials": {
+            "velvet": 3,
+            "silk": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "interruption_london",
+        "name": "London: Interrupted Performance",
+        "description": "Misty brick lanes surround a warm original music hall and painted stage.",
+        "stages": [
+          {
+            "id": "london_first",
+            "name": "Opening Act",
+            "description": "Misty brick lanes surround a warm original music hall and painted stage.",
+            "scenes": [
+              "london"
+            ],
+            "rank": 1,
+            "level": 6,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "london_return",
+            "name": "Return to the Stage",
+            "description": "Misty brick lanes surround a warm original music hall and painted stage.",
+            "scenes": [
+              "london",
+              "vienna"
+            ],
+            "rank": 1,
+            "level": 9,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 16,
+          "training": 23,
+          "xp": 135,
+          "materials": {
+            "silk": 3,
+            "wood": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "interruption_vienna",
+        "name": "Vienna: Interrupted Performance",
+        "description": "Velvet balconies, gilded theatre boxes and an imagined elegant late-Victorian ball.",
+        "stages": [
+          {
+            "id": "vienna_first",
+            "name": "Opening Act",
+            "description": "Velvet balconies, gilded theatre boxes and an imagined elegant late-Victorian ball.",
+            "scenes": [
+              "vienna"
+            ],
+            "rank": 1,
+            "level": 10,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "vienna_return",
+            "name": "Return to the Stage",
+            "description": "Velvet balconies, gilded theatre boxes and an imagined elegant late-Victorian ball.",
+            "scenes": [
+              "vienna",
+              "prague"
+            ],
+            "rank": 1,
+            "level": 13,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 17,
+          "training": 26,
+          "xp": 150,
+          "materials": {
+            "wood": 3,
+            "porcelain": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "interruption_prague",
+        "name": "Prague: Interrupted Performance",
+        "description": "A period puppet theatre beside a quiet cobblestone courtyard with warmly lit windows.",
+        "stages": [
+          {
+            "id": "prague_first",
+            "name": "Opening Act",
+            "description": "A period puppet theatre beside a quiet cobblestone courtyard with warmly lit windows.",
+            "scenes": [
+              "prague"
+            ],
+            "rank": 2,
+            "level": 14,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "prague_return",
+            "name": "Return to the Stage",
+            "description": "A period puppet theatre beside a quiet cobblestone courtyard with warmly lit windows.",
+            "scenes": [
+              "prague",
+              "venice"
+            ],
+            "rank": 2,
+            "level": 17,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 18,
+          "training": 29,
+          "xp": 165,
+          "materials": {
+            "porcelain": 3,
+            "brass": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "interruption_venice",
+        "name": "Venice: Interrupted Performance",
+        "description": "An imagined Venetian masked theatre with old canal reflections and intricate glass panels.",
+        "stages": [
+          {
+            "id": "venice_first",
+            "name": "Opening Act",
+            "description": "An imagined Venetian masked theatre with old canal reflections and intricate glass panels.",
+            "scenes": [
+              "venice"
+            ],
+            "rank": 2,
+            "level": 18,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "venice_return",
+            "name": "Return to the Stage",
+            "description": "An imagined Venetian masked theatre with old canal reflections and intricate glass panels.",
+            "scenes": [
+              "venice",
+              "budapest"
+            ],
+            "rank": 2,
+            "level": 21,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 19,
+          "training": 32,
+          "xp": 180,
+          "materials": {
+            "brass": 3,
+            "glass": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "interruption_budapest",
+        "name": "Budapest: Interrupted Performance",
+        "description": "A brass-lit exhibition hall of whimsical imaginary mechanical performers.",
+        "stages": [
+          {
+            "id": "budapest_first",
+            "name": "Opening Act",
+            "description": "A brass-lit exhibition hall of whimsical imaginary mechanical performers.",
+            "scenes": [
+              "budapest"
+            ],
+            "rank": 2,
+            "level": 22,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "budapest_return",
+            "name": "Return to the Stage",
+            "description": "A brass-lit exhibition hall of whimsical imaginary mechanical performers.",
+            "scenes": [
+              "budapest",
+              "barcelona"
+            ],
+            "rank": 2,
+            "level": 25,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 20,
+          "training": 35,
+          "xp": 195,
+          "materials": {
+            "glass": 3,
+            "wax": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "interruption_barcelona",
+        "name": "Barcelona: Interrupted Performance",
+        "description": "An airy circus arena in a colourfully painted exhibition pavilion, full of ribbons and banners.",
+        "stages": [
+          {
+            "id": "barcelona_first",
+            "name": "Opening Act",
+            "description": "An airy circus arena in a colourfully painted exhibition pavilion, full of ribbons and banners.",
+            "scenes": [
+              "barcelona"
+            ],
+            "rank": 3,
+            "level": 26,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "barcelona_return",
+            "name": "Return to the Stage",
+            "description": "An airy circus arena in a colourfully painted exhibition pavilion, full of ribbons and banners.",
+            "scenes": [
+              "barcelona",
+              "amsterdam"
+            ],
+            "rank": 3,
+            "level": 29,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 21,
+          "training": 38,
+          "xp": 210,
+          "materials": {
+            "wax": 3,
+            "paint": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "interruption_amsterdam",
+        "name": "Amsterdam: Interrupted Performance",
+        "description": "Invented market wagons and travelling theatre tents beside quiet canal warehouses.",
+        "stages": [
+          {
+            "id": "amsterdam_first",
+            "name": "Opening Act",
+            "description": "Invented market wagons and travelling theatre tents beside quiet canal warehouses.",
+            "scenes": [
+              "amsterdam"
+            ],
+            "rank": 3,
+            "level": 30,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "amsterdam_return",
+            "name": "Return to the Stage",
+            "description": "Invented market wagons and travelling theatre tents beside quiet canal warehouses.",
+            "scenes": [
+              "amsterdam",
+              "edinburgh"
+            ],
+            "rank": 3,
+            "level": 33,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 22,
+          "training": 41,
+          "xp": 225,
+          "materials": {
+            "paint": 3,
+            "thread": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "interruption_edinburgh",
+        "name": "Edinburgh: Interrupted Performance",
+        "description": "A candlelit stone theatre with painted moonlit scenery and intimate balconies.",
+        "stages": [
+          {
+            "id": "edinburgh_first",
+            "name": "Opening Act",
+            "description": "A candlelit stone theatre with painted moonlit scenery and intimate balconies.",
+            "scenes": [
+              "edinburgh"
+            ],
+            "rank": 3,
+            "level": 34,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "edinburgh_return",
+            "name": "Return to the Stage",
+            "description": "A candlelit stone theatre with painted moonlit scenery and intimate balconies.",
+            "scenes": [
+              "edinburgh",
+              "lantern_village"
+            ],
+            "rank": 3,
+            "level": 37,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 23,
+          "training": 44,
+          "xp": 240,
+          "materials": {
+            "thread": 3,
+            "clockwork_components": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "interruption_lantern_village",
+        "name": "Lantern Village: Interrupted Performance",
+        "description": "A wholly fictional village with a cheerful fair, colourful caravans and a mysterious lantern-lined lane.",
+        "stages": [
+          {
+            "id": "lantern_village_first",
+            "name": "Opening Act",
+            "description": "A wholly fictional village with a cheerful fair, colourful caravans and a mysterious lantern-lined lane.",
+            "scenes": [
+              "lantern_village"
+            ],
+            "rank": 4,
+            "level": 38,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "lantern_village_return",
+            "name": "Return to the Stage",
+            "description": "A wholly fictional village with a cheerful fair, colourful caravans and a mysterious lantern-lined lane.",
+            "scenes": [
+              "lantern_village",
+              "abandoned_theatre"
+            ],
+            "rank": 4,
+            "level": 41,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 24,
+          "training": 47,
+          "xp": 255,
+          "materials": {
+            "clockwork_components": 3,
+            "arcane_fragments": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "interruption_abandoned_theatre",
+        "name": "The Abandoned Theatre: Interrupted Performance",
+        "description": "An imaginary forgotten playhouse, aged paint, velvet scraps and moonbeams through its roof.",
+        "stages": [
+          {
+            "id": "abandoned_theatre_first",
+            "name": "Opening Act",
+            "description": "An imaginary forgotten playhouse, aged paint, velvet scraps and moonbeams through its roof.",
+            "scenes": [
+              "abandoned_theatre"
+            ],
+            "rank": 4,
+            "level": 42,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "abandoned_theatre_return",
+            "name": "Return to the Stage",
+            "description": "An imaginary forgotten playhouse, aged paint, velvet scraps and moonbeams through its roof.",
+            "scenes": [
+              "abandoned_theatre",
+              "mirror_realm"
+            ],
+            "rank": 4,
+            "level": 45,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 25,
+          "training": 50,
+          "xp": 270,
+          "materials": {
+            "arcane_fragments": 3,
+            "costume_materials": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "interruption_mirror_realm",
+        "name": "The Mirror Realm: Interrupted Performance",
+        "description": "A wholly fictional reflection realm beyond a stage, with impossible glass arches and living silhouettes.",
+        "stages": [
+          {
+            "id": "mirror_realm_first",
+            "name": "Opening Act",
+            "description": "A wholly fictional reflection realm beyond a stage, with impossible glass arches and living silhouettes.",
+            "scenes": [
+              "mirror_realm"
+            ],
+            "rank": 4,
+            "level": 46,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "mirror_realm_return",
+            "name": "Return to the Stage",
+            "description": "A wholly fictional reflection realm beyond a stage, with impossible glass arches and living silhouettes.",
+            "scenes": [
+              "mirror_realm",
+              "paris"
+            ],
+            "rank": 4,
+            "level": 49,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 26,
+          "training": 53,
+          "xp": 285,
+          "materials": {
+            "costume_materials": 3,
+            "velvet": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      }
+    ]
+  }
+}

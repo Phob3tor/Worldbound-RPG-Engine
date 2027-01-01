@@ -1,0 +1,126 @@
+{
+  "velvet_circuit": {
+    "species": "human",
+    "name": "Human traveler",
+    "allowed_classes": [
+      "wanderer",
+      "keeper",
+      "scout",
+      "sage",
+      "mender"
+    ],
+    "name_pool": "human",
+    "visual": {
+      "anatomy": "ordinary human facial structure",
+      "composition": "centered face and upper torso, adult traveler"
+    },
+    "subtypes": [
+      {
+        "id": "frontier_human",
+        "name": "Frontier human",
+        "weight": 1,
+        "traits": "human traveler",
+        "forms": [
+          {
+            "value": "natural",
+            "weight": 1
+          }
+        ],
+        "taxon_id": "human",
+        "taxon_name": "Human traveler",
+        "variant_kind": "species",
+        "scientific_name": "Homo sapiens",
+        "anatomy_id": "humanoid",
+        "size_id": "medium",
+        "movement_ids": [
+          "walk"
+        ],
+        "habitat_ids": [
+          "frontier"
+        ],
+        "natural_slots": [
+          "armor",
+          "tool",
+          "accessory"
+        ]
+      }
+    ]
+  },
+  "iron_harbor": {
+    "species": "clockwork_guardian",
+    "name": "Clockwork guardian",
+    "allowed_classes": [
+      "wanderer",
+      "keeper",
+      "scout",
+      "sage",
+      "mender"
+    ],
+    "name_pool": "human",
+    "nonbiological": true,
+    "gender_weights": {
+      "male": 48,
+      "female": 48,
+      "nonbinary": 4
+    },
+    "visual": {
+      "anatomy": "brass mechanical head, riveted plates, glass lantern lens instead of human eyes, visible gear joints",
+      "composition": "centered head and mechanical upper torso",
+      "genderless": true,
+      "nonhumanoid": true,
+      "omit_traits": [
+        "skin",
+        "hair_color",
+        "hair_texture",
+        "hair_length",
+        "hairstyle",
+        "face",
+        "eye_shape",
+        "eye_color"
+      ]
+    },
+    "subtypes": [
+      {
+        "id": "lantern_construct",
+        "name": "Lantern construct",
+        "weight": 1,
+        "traits": "clockwork body",
+        "forms": [
+          {
+            "value": "closed chassis",
+            "weight": 1
+          },
+          {
+            "value": "open chassis",
+            "weight": 1
+          }
+        ],
+        "form_visuals": {
+          "closed chassis": {
+            "details": "closed brass protective casing"
+          },
+          "open chassis": {
+            "details": "exposed clockwork gears under glowing lantern glass"
+          }
+        },
+        "taxon_id": "clockwork_guardian",
+        "taxon_name": "Clockwork guardian",
+        "variant_kind": "species",
+        "scientific_name": "Fictional clockwork construct",
+        "anatomy_id": "construct",
+        "size_id": "medium",
+        "movement_ids": [
+          "walk"
+        ],
+        "habitat_ids": [
+          "frontier"
+        ],
+        "natural_slots": [
+          "armor",
+          "tool",
+          "accessory"
+        ]
+      }
+    ]
+  }
+}

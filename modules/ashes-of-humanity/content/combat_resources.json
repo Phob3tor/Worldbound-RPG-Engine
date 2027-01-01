@@ -1,0 +1,178 @@
+{
+  "definitions": [
+    {
+      "id": "stamina",
+      "name": "Stamina",
+      "color": "#92df9a",
+      "max": 10,
+      "start": 7,
+      "regen": 2,
+      "action_gain": 0,
+      "description": "Finite effort for physical abilities. Regenerates every turn.",
+      "icon_prompt": "A single bold worn industrial resource emblem: Stamina, #92df9a rusted steel and enamel, centered neutral gray"
+    },
+    {
+      "id": "focus",
+      "name": "Focus",
+      "color": "#b7ccda",
+      "max": 10,
+      "start": 7,
+      "regen": 2,
+      "action_gain": 0,
+      "description": "Attention for precision and control abilities.",
+      "icon_prompt": "A single bold worn industrial resource emblem: Focus, #b7ccda rusted steel and enamel, centered neutral gray"
+    },
+    {
+      "id": "resolve",
+      "name": "Resolve",
+      "color": "#bfd2a4",
+      "max": 10,
+      "start": 7,
+      "regen": 2,
+      "action_gain": 0,
+      "description": "Personal resolve supports resilience and planned actions.",
+      "icon_prompt": "A single bold worn industrial resource emblem: Resolve, #bfd2a4 rusted steel and enamel, centered neutral gray"
+    },
+    {
+      "id": "adrenaline",
+      "name": "Adrenaline",
+      "color": "#da7967",
+      "max": 10,
+      "start": 5,
+      "regen": 1,
+      "action_gain": 1,
+      "description": "Abstract momentum generated through actions.",
+      "icon_prompt": "A single bold worn industrial resource emblem: Adrenaline, #da7967 rusted steel and enamel, centered neutral gray"
+    },
+    {
+      "id": "charge",
+      "name": "Charge",
+      "color": "#e9c16c",
+      "max": 10,
+      "start": 7,
+      "regen": 1,
+      "action_gain": 0,
+      "description": "Abstract technical energy for fictional equipment effects.",
+      "icon_prompt": "A single bold worn industrial resource emblem: Charge, #e9c16c rusted steel and enamel, centered neutral gray"
+    },
+    {
+      "id": "supplies",
+      "name": "Supplies",
+      "color": "#bcac87",
+      "max": 10,
+      "start": 7,
+      "regen": 1,
+      "action_gain": 0,
+      "description": "Combat support reserve, distinct from base inventory.",
+      "icon_prompt": "A single bold worn industrial resource emblem: Supplies, #bcac87 rusted steel and enamel, centered neutral gray"
+    },
+    {
+      "id": "adaptation",
+      "name": "Adaptation",
+      "color": "#85b6a0",
+      "max": 10,
+      "start": 5,
+      "regen": 1,
+      "action_gain": 1,
+      "description": "Biological and behavioral adaptation, renewed through activity.",
+      "icon_prompt": "A single bold worn industrial resource emblem: Adaptation, #85b6a0 rusted steel and enamel, centered neutral gray"
+    },
+    {
+      "id": "command",
+      "name": "Command",
+      "color": "#bd9ed3",
+      "max": 10,
+      "start": 5,
+      "regen": 1,
+      "action_gain": 1,
+      "description": "Team coordination reserve builds through turns and actions.",
+      "icon_prompt": "A single bold worn industrial resource emblem: Command, #bd9ed3 rusted steel and enamel, centered neutral gray"
+    }
+  ],
+  "classes": {
+    "survivor": [
+      "stamina",
+      "resolve"
+    ],
+    "scavenger": [
+      "supplies",
+      "focus"
+    ],
+    "marauder": [
+      "adrenaline",
+      "stamina"
+    ],
+    "wasteland_ranger": [
+      "focus",
+      "resolve"
+    ],
+    "scout": [
+      "focus",
+      "stamina"
+    ],
+    "gunslinger": [
+      "focus",
+      "adrenaline"
+    ],
+    "heavy_gunner": [
+      "charge",
+      "resolve"
+    ],
+    "sentinel": [
+      "resolve",
+      "stamina"
+    ],
+    "mechanic": [
+      "supplies",
+      "charge"
+    ],
+    "engineer": [
+      "charge",
+      "supplies"
+    ],
+    "combat_medic": [
+      "supplies",
+      "resolve"
+    ],
+    "chemist": [
+      "supplies",
+      "focus"
+    ],
+    "mutant_brawler": [
+      "adrenaline",
+      "adaptation"
+    ],
+    "biohazard_specialist": [
+      "adaptation",
+      "supplies"
+    ],
+    "saboteur": [
+      "focus",
+      "charge"
+    ],
+    "tech_hunter": [
+      "charge",
+      "focus"
+    ],
+    "outrider": [
+      "stamina",
+      "command"
+    ],
+    "beast_handler": [
+      "adaptation",
+      "command"
+    ],
+    "survivalist": [
+      "stamina",
+      "adaptation"
+    ],
+    "field_commander": [
+      "command",
+      "resolve"
+    ]
+  },
+  "groups": {
+    "faction": {}
+  },
+  "default": []
+}

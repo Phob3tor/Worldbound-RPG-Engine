@@ -1,0 +1,5 @@
+# Localization
+
+English, German, French, Spanish and Italian dictionaries include the 540 authored ability names and numerical descriptions, 30 class labels/descriptions, 12 fictional networks and descriptions, 84 trait names/descriptions, 112 item names, all status names and numerical descriptions, materials, gear slots, core resource names, 50 campaign mission titles/descriptions, regional and facility panels, and personal background labels. Terminology maps generic play-mode labels to the historical module's presentation.
+
+The dictionaries also supply translated composite talent, set and recipe labels where their constituent terms are localized. Some supplementary narrative, optional equipment-lore, rare item set labels, and newly generated personal stories can use an English fallback. The generated narrative language remains a player setting; it is not guaranteed by the authored dictionary alone. All scenario imagery and prose are labeled fictional, historical inspiration, not documentary records.

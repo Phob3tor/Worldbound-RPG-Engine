@@ -1,0 +1,464 @@
+{
+  "enabled": true,
+  "name": "Expedition Headquarters",
+  "description": "Expand optional period-inspired research facilities and assign available characters to appropriate abstract roles. Offline progress never incurs penalties.",
+  "offline_cap_hours": 24,
+  "buildings": [
+    {
+      "id": "expedition_office",
+      "name": "Expedition Office",
+      "description": "A coordinating office for permitted fictional research invitations and records.",
+      "art_prompt": "Original 1920s–1930s-inspired expedition society interior representing Expedition Office. A coordinating office for permitted fictional research invitations and records. Period furnishings, centered composition, no readable text or technical schematic.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "expedition_leader",
+        "explorer"
+      ],
+      "attribute": "intelligence",
+      "production": {
+        "paper": 1.0
+      },
+      "cost": {
+        "materials": {
+          "cloth": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "expedition_duration": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "museum",
+      "name": "Museum",
+      "description": "A fictional public museum of authorized loans, images and clearly labelled replicas.",
+      "art_prompt": "Original 1920s–1930s-inspired expedition society interior representing Museum. A fictional public museum of authorized loans, images and clearly labelled replicas. Period furnishings, centered composition, no readable text or technical schematic.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "historian",
+        "archaeologist"
+      ],
+      "attribute": "intelligence",
+      "production": {
+        "glass": 0.7
+      },
+      "cost": {
+        "materials": {
+          "cloth": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "production_bonus": 0.009
+      },
+      "requirements": {
+        "expedition_office": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "research_library",
+      "name": "Research Library",
+      "description": "A reading room for ordinary research materials and fictional catalogues.",
+      "art_prompt": "Original 1920s–1930s-inspired expedition society interior representing Research Library. A reading room for ordinary research materials and fictional catalogues. Period furnishings, centered composition, no readable text or technical schematic.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "historian",
+        "linguist",
+        "cryptographer"
+      ],
+      "attribute": "intelligence",
+      "production": {
+        "paper": 0.7
+      },
+      "cost": {
+        "materials": {
+          "cloth": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "training_cost": 0.009
+      },
+      "requirements": {
+        "expedition_office": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "restoration_laboratory",
+      "name": "Restoration Laboratory",
+      "description": "A workspace supporting abstract documentation and restoration of fictional objects.",
+      "art_prompt": "Original 1920s–1930s-inspired expedition society interior representing Restoration Laboratory. A workspace supporting abstract documentation and restoration of fictional objects. Period furnishings, centered composition, no readable text or technical schematic.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "relic_researcher",
+        "archaeologist"
+      ],
+      "attribute": "dexterity",
+      "production": {
+        "restoration_fiber": 0.7
+      },
+      "cost": {
+        "materials": {
+          "cloth": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "craft_duration": 0.009
+      },
+      "requirements": {
+        "research_library": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "occult_research_chamber",
+      "name": "Occult Research Chamber",
+      "description": "An entirely fictional fantasy research space for imaginary prism phenomena.",
+      "art_prompt": "Original 1920s–1930s-inspired expedition society interior representing Occult Research Chamber. An entirely fictional fantasy research space for imaginary prism phenomena. Period furnishings, centered composition, no readable text or technical schematic.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "occult_scholar",
+        "cursebreaker",
+        "medium"
+      ],
+      "attribute": "willpower",
+      "production": {
+        "relic_shard": 0.7
+      },
+      "cost": {
+        "materials": {
+          "cloth": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "production_bonus": 0.009
+      },
+      "requirements": {
+        "research_library": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "medical_ward",
+      "name": "Medical Ward",
+      "description": "A calm facility supporting the expedition’s fictional readiness.",
+      "art_prompt": "Original 1920s–1930s-inspired expedition society interior representing Medical Ward. A calm facility supporting the expedition’s fictional readiness. Period furnishings, centered composition, no readable text or technical schematic.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "expedition_medic",
+        "bodyguard"
+      ],
+      "attribute": "intelligence",
+      "production": {
+        "cloth": 1.0
+      },
+      "cost": {
+        "materials": {
+          "cloth": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "training_cost": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "supply_warehouse",
+      "name": "Supply Warehouse",
+      "description": "An ordinary inventory facility for abstract expedition materials.",
+      "art_prompt": "Original 1920s–1930s-inspired expedition society interior representing Supply Warehouse. An ordinary inventory facility for abstract expedition materials. Period furnishings, centered composition, no readable text or technical schematic.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "quartermaster",
+        "navigator"
+      ],
+      "attribute": "endurance",
+      "production": {
+        "wood": 1.0
+      },
+      "cost": {
+        "materials": {
+          "cloth": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "production_bonus": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "workshop",
+      "name": "Workshop",
+      "description": "A fictional period civilian workshop that supports ordinary equipment maintenance.",
+      "art_prompt": "Original 1920s–1930s-inspired expedition society interior representing Workshop. A fictional period civilian workshop that supports ordinary equipment maintenance. Period furnishings, centered composition, no readable text or technical schematic.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "mechanic",
+        "geologist"
+      ],
+      "attribute": "dexterity",
+      "production": {
+        "mechanical_parts": 1.0
+      },
+      "cost": {
+        "materials": {
+          "cloth": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "craft_duration": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "cartography_room",
+      "name": "Cartography Room",
+      "description": "A room for original imaginary charts rather than real operational routes.",
+      "art_prompt": "Original 1920s–1930s-inspired expedition society interior representing Cartography Room. A room for original imaginary charts rather than real operational routes. Period furnishings, centered composition, no readable text or technical schematic.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "cartographer",
+        "navigator"
+      ],
+      "attribute": "perception",
+      "production": {
+        "ink": 0.7
+      },
+      "cost": {
+        "materials": {
+          "cloth": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "expedition_duration": 0.009
+      },
+      "requirements": {
+        "expedition_office": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "photography_laboratory",
+      "name": "Photography Laboratory",
+      "description": "A fictional period darkroom supporting record keeping, not technical procedures.",
+      "art_prompt": "Original 1920s–1930s-inspired expedition society interior representing Photography Laboratory. A fictional period darkroom supporting record keeping, not technical procedures. Period furnishings, centered composition, no readable text or technical schematic.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "photographer",
+        "naturalist"
+      ],
+      "attribute": "perception",
+      "production": {
+        "glass": 0.7
+      },
+      "cost": {
+        "materials": {
+          "cloth": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "production_bonus": 0.009
+      },
+      "requirements": {
+        "research_library": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "archives",
+      "name": "Archives",
+      "description": "A consent-based fictional repository of copies and catalogues.",
+      "art_prompt": "Original 1920s–1930s-inspired expedition society interior representing Archives. A consent-based fictional repository of copies and catalogues. Period furnishings, centered composition, no readable text or technical schematic.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "historian",
+        "linguist"
+      ],
+      "attribute": "intelligence",
+      "production": {
+        "paper": 0.7
+      },
+      "cost": {
+        "materials": {
+          "cloth": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "training_cost": 0.009
+      },
+      "requirements": {
+        "museum": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "training_grounds",
+      "name": "Training Grounds",
+      "description": "A voluntary fictional tabletop and RPG training space.",
+      "art_prompt": "Original 1920s–1930s-inspired expedition society interior representing Training Grounds. A voluntary fictional tabletop and RPG training space. Period furnishings, centered composition, no readable text or technical schematic.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "adventurer",
+        "bodyguard",
+        "expedition_leader"
+      ],
+      "attribute": "endurance",
+      "production": {
+        "leather": 1.0
+      },
+      "cost": {
+        "materials": {
+          "cloth": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "training_cost": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "natural_history_department",
+      "name": "Natural History Department",
+      "description": "A department for invented observation records and non-destructive study.",
+      "art_prompt": "Original 1920s–1930s-inspired expedition society interior representing Natural History Department. A department for invented observation records and non-destructive study. Period furnishings, centered composition, no readable text or technical schematic.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "naturalist",
+        "anthropologist",
+        "geologist"
+      ],
+      "attribute": "intelligence",
+      "production": {
+        "stone": 0.7
+      },
+      "cost": {
+        "materials": {
+          "cloth": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "production_bonus": 0.009
+      },
+      "requirements": {
+        "museum": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "transport_hangar",
+      "name": "Transport Hangar",
+      "description": "A civilian period vehicle storage and maintenance area, no technical procedures.",
+      "art_prompt": "Original 1920s–1930s-inspired expedition society interior representing Transport Hangar. A civilian period vehicle storage and maintenance area, no technical procedures. Period furnishings, centered composition, no readable text or technical schematic.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "pilot",
+        "mechanic",
+        "quartermaster"
+      ],
+      "attribute": "dexterity",
+      "production": {
+        "steel": 0.7
+      },
+      "cost": {
+        "materials": {
+          "cloth": 2,
+          "wood": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "expedition_duration": 0.009
+      },
+      "requirements": {
+        "workshop": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    }
+  ]
+}

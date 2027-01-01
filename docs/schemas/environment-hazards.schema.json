@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Optional Worldbound environment hazards",
+  "description": "Referenced scene, status, damage, species and class IDs are checked by the engine registry.",
+  "type": "object",
+  "properties": {
+    "definitions": {
+      "type": "object",
+      "minProperties": 1,
+      "maxProperties": 64,
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "countermeasures": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "status": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]{1,63}$"
+          },
+          "duration": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 2
+          },
+          "interval": {
+            "type": "integer",
+            "minimum": 3,
+            "maximum": 8
+          },
+          "resistance_type": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]{1,63}$"
+          },
+          "class_protection": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.5
+            }
+          },
+          "species_protection": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.5
+            }
+          },
+          "resource_penalty": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "damage_modifiers": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "number",
+              "minimum": -0.15,
+              "maximum": 0.15
+            }
+          }
+        },
+        "required": [
+          "name",
+          "description",
+          "countermeasures"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "scenes": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_]{1,63}$"
+      }
+    }
+  },
+  "required": [
+    "definitions",
+    "scenes"
+  ],
+  "additionalProperties": false
+}

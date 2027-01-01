@@ -1,0 +1,2082 @@
+{
+  "default_scene": "resistance_headquarters",
+  "legacy_campaign_anchor": null,
+  "legacy_campaign_expansion": null,
+  "boss_tiers": {
+    "street": {
+      "label": "Introductory Assessment",
+      "rank_bonus": 0,
+      "level_bonus": 0,
+      "minions": 1,
+      "hp": 1.0,
+      "attack": 1.0,
+      "reward": 28
+    },
+    "elite": {
+      "label": "Structured Assessment",
+      "rank_bonus": 1,
+      "level_bonus": 15,
+      "minions": 2,
+      "hp": 1.15,
+      "attack": 1.03,
+      "reward": 55
+    },
+    "legendary": {
+      "label": "Joint Readiness Assessment",
+      "rank_bonus": 2,
+      "level_bonus": 35,
+      "minions": 3,
+      "hp": 1.3,
+      "attack": 1.07,
+      "reward": 95
+    }
+  },
+  "raid_modifiers": {
+    "reinforced": {
+      "name": "Prepared Exercise Partners",
+      "description": "Exercise partners gain 12% defensive readiness.",
+      "stat": "defense",
+      "side": "B",
+      "factor": 1.12
+    },
+    "fortified": {
+      "name": "Protected Assessment",
+      "description": "Exercise partners start with a 10% protective reserve.",
+      "shield": 0.1,
+      "side": "B"
+    },
+    "fast_enemy": {
+      "name": "Prompt Response",
+      "description": "Exercise partners gain 15% initiative.",
+      "stat": "initiative",
+      "side": "B",
+      "factor": 1.15
+    },
+    "pressure": {
+      "name": "Extra Exercise Pressure",
+      "description": "Exercise partners gain 10% abstract action strength.",
+      "stat": "attack",
+      "side": "B",
+      "factor": 1.1
+    },
+    "charged": {
+      "name": "Encouraging Briefing",
+      "description": "Participants begin inspired for two turns.",
+      "status": "inspired",
+      "side": "A"
+    },
+    "drained": {
+      "name": "Rest Interval",
+      "description": "Participants lose one opening action point.",
+      "ap": -1,
+      "side": "A"
+    },
+    "supply": {
+      "name": "Mutual Support",
+      "description": "Participants start with a 10% protective reserve.",
+      "shield": 0.1,
+      "side": "A"
+    },
+    "slow_field": {
+      "name": "Deliberate Assessment",
+      "description": "Participants lose 10% initiative.",
+      "stat": "initiative",
+      "side": "A",
+      "factor": 0.9
+    },
+    "exposed_enemy": {
+      "name": "Review of Assumptions",
+      "description": "Exercise partners begin exposed for two turns.",
+      "status": "exposed",
+      "side": "B"
+    }
+  },
+  "tower": {
+    "total": 40,
+    "set_id": "endurance_trials_set",
+    "set_name": "Endurance Readiness Collection",
+    "bands": [
+      [
+        "First Readiness Trials",
+        "Complete five introductory tabletop trials.",
+        2,
+        6,
+        4,
+        3,
+        "normal",
+        "resistance_headquarters"
+      ],
+      [
+        "Support Under Pressure",
+        "Review abstract support scores.",
+        3,
+        24,
+        5,
+        4,
+        "normal",
+        "community_assembly"
+      ],
+      [
+        "Winter Readiness",
+        "Complete exercises of fictional endurance.",
+        4,
+        45,
+        6,
+        4,
+        "hard",
+        "winter_relief"
+      ],
+      [
+        "Resource Balance",
+        "Review fictional resource stability.",
+        5,
+        70,
+        6,
+        5,
+        "hard",
+        "supply_conference"
+      ],
+      [
+        "Shared Responsibility",
+        "Recognise the value of diverse supporting roles.",
+        6,
+        96,
+        7,
+        5,
+        "hard",
+        "united_dispatch"
+      ],
+      [
+        "Rest and Recovery",
+        "Complete bounded assessments of sustained readiness.",
+        6,
+        126,
+        6,
+        5,
+        "expert",
+        "quiet_return"
+      ],
+      [
+        "Continued Cooperation",
+        "Compare abstract team outcomes.",
+        6,
+        150,
+        0,
+        5,
+        "expert",
+        "archive_of_letters"
+      ],
+      [
+        "Trials of Endurance",
+        "Finish eight finite sets of voluntary practice trials.",
+        6,
+        150,
+        0,
+        5,
+        "expert",
+        "renewal_council"
+      ]
+    ],
+    "compositions": [
+      [
+        "resistance_fighter",
+        "guardian",
+        "field_medic",
+        "doctor",
+        "logistician",
+        "radio_operator"
+      ],
+      [
+        "intelligence_analyst",
+        "civilian_organizer",
+        "journalist",
+        "diplomat",
+        "teacher",
+        "rescue_coordinator"
+      ],
+      [
+        "humanitarian",
+        "engineer",
+        "network_coordinator",
+        "team_leader",
+        "scout",
+        "nurse"
+      ],
+      [
+        "quartermaster",
+        "mechanic",
+        "observer",
+        "courier",
+        "field_officer",
+        "veteran"
+      ],
+      [
+        "marksman",
+        "rifleman",
+        "partisan",
+        "code_specialist",
+        "counterintelligence_specialist",
+        "underground_publisher"
+      ]
+    ],
+    "milestone_tokens": {
+      "5": "elite",
+      "10": "rare",
+      "15": "epic",
+      "20": "legendary",
+      "25": "legendary",
+      "30": "mythic",
+      "35": "mythic",
+      "40": "mythic"
+    },
+    "scaling": {
+      "after_floor": 30,
+      "step": 0.035,
+      "round_limit": 55,
+      "late_after": 25,
+      "late_round_limit": 70,
+      "promotion_base": 10,
+      "promotion_per_floor": 2,
+      "milestone_bonus": 20,
+      "milestone_per_floor": 1,
+      "training_bonus": 8,
+      "xp_base": 90,
+      "xp_per_floor": 5,
+      "milestone_xp": 80,
+      "early_gear_count": 1,
+      "late_gear_count": 2,
+      "gear_after_floor": 20
+    }
+  },
+  "bounty": {
+    "set_id": "resistance_exercise_set",
+    "set_name": "Resistance Practice Collection",
+    "tiers": {
+      "street": {
+        "label": "Practice Assessment",
+        "description": "Participate in a voluntary fictional exercise; rewards represent practice and materials, not human lives or suffering.",
+        "rank": [
+          2,
+          3
+        ],
+        "level": [
+          10,
+          22
+        ],
+        "size": 1,
+        "difficulty": "normal",
+        "multiplier": 1.06,
+        "round_limit": 50,
+        "promotion": 35,
+        "training": 45,
+        "xp": 180,
+        "gear_count": 1,
+        "token": "standard"
+      },
+      "veteran": {
+        "label": "Distinguished Assessment",
+        "description": "Participate in a voluntary fictional exercise; rewards represent practice and materials, not human lives or suffering.",
+        "rank": [
+          4,
+          5
+        ],
+        "level": [
+          35,
+          58
+        ],
+        "size": 4,
+        "difficulty": "hard",
+        "multiplier": 1.1,
+        "round_limit": 60,
+        "promotion": 75,
+        "training": 95,
+        "xp": 340,
+        "gear_count": 2,
+        "token": "elite"
+      },
+      "legendary": {
+        "label": "Advanced Assessment",
+        "description": "Participate in a voluntary fictional exercise; rewards represent practice and materials, not human lives or suffering.",
+        "rank": [
+          6,
+          6
+        ],
+        "level": [
+          82,
+          120
+        ],
+        "size": 5,
+        "difficulty": "expert",
+        "multiplier": 1.18,
+        "round_limit": 70,
+        "promotion": 140,
+        "training": 170,
+        "xp": 650,
+        "gear_count": 2,
+        "token": "rare"
+      }
+    },
+    "adjectives": [
+      "Patient",
+      "Steady",
+      "Thoughtful",
+      "Resourceful",
+      "Careful",
+      "Dedicated",
+      "Experienced",
+      "Practical",
+      "Observant",
+      "Determined"
+    ],
+    "nouns": [
+      "Volunteer",
+      "Teacher",
+      "Medic",
+      "Coordinator",
+      "Assessor",
+      "Companion",
+      "Observer",
+      "Instructor",
+      "Colleague",
+      "Facilitator"
+    ],
+    "backgrounds": [
+      "winter_relief",
+      "community_assembly",
+      "archive_of_letters",
+      "medicine_convoy",
+      "united_dispatch",
+      "quiet_return",
+      "supply_conference",
+      "renewal_council"
+    ],
+    "lead_classes": [
+      "teacher",
+      "guardian",
+      "team_leader",
+      "doctor",
+      "network_coordinator",
+      "logistician"
+    ]
+  },
+  "expeditions": [
+    {
+      "id": "workshop_practice",
+      "name": "Workshop Practice",
+      "description": "Inspect ordinary fictional workshop materials.",
+      "background": "old_workshop",
+      "kind": "workshop_practice",
+      "seconds": 600,
+      "rank": 1,
+      "level": 1,
+      "size": 1,
+      "reward": {
+        "promotion": 3,
+        "training": 5,
+        "materials": {
+          "cloth": 2,
+          "leather": 2
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "reading_circle",
+      "name": "Reading Circle",
+      "description": "Share original fictional writings with a reading group.",
+      "background": "library",
+      "kind": "reading_circle",
+      "seconds": 900,
+      "rank": 1,
+      "level": 8,
+      "size": 1,
+      "reward": {
+        "promotion": 5,
+        "training": 9,
+        "materials": {
+          "leather": 2,
+          "steel": 2
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "record_review",
+      "name": "Record Review",
+      "description": "Review invented public records without exposing personal identities.",
+      "background": "archive_of_letters",
+      "kind": "record_review",
+      "seconds": 1200,
+      "rank": 2,
+      "level": 15,
+      "size": 1,
+      "reward": {
+        "promotion": 7,
+        "training": 13,
+        "materials": {
+          "steel": 2,
+          "glass": 2
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "team_briefing",
+      "name": "Team Briefing",
+      "description": "Attend a voluntary tabletop exercise briefing.",
+      "background": "resistance_headquarters",
+      "kind": "team_briefing",
+      "seconds": 1800,
+      "rank": 2,
+      "level": 22,
+      "size": 1,
+      "reward": {
+        "promotion": 9,
+        "training": 17,
+        "materials": {
+          "glass": 3,
+          "paper": 3
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "farmhouse_inventory",
+      "name": "Farmhouse Inventory",
+      "description": "Check the fictional stock of everyday workshop materials.",
+      "background": "rural_farmhouse",
+      "kind": "farmhouse_inventory",
+      "seconds": 2400,
+      "rank": 3,
+      "level": 29,
+      "size": 2,
+      "reward": {
+        "promotion": 11,
+        "training": 21,
+        "materials": {
+          "paper": 3,
+          "wood": 3
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "community_notes",
+      "name": "Community Notes",
+      "description": "Prepare invented meeting notes; no actual people are counted.",
+      "background": "community_assembly",
+      "kind": "community_notes",
+      "seconds": 3600,
+      "rank": 3,
+      "level": 36,
+      "size": 2,
+      "reward": {
+        "promotion": 13,
+        "training": 25,
+        "materials": {
+          "wood": 3,
+          "medical_fabric": 3
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "equipment_check",
+      "name": "Equipment Check",
+      "description": "Review the abstract condition of harmless ordinary supplies.",
+      "background": "empty_warehouse",
+      "kind": "equipment_check",
+      "seconds": 5400,
+      "rank": 4,
+      "level": 43,
+      "size": 2,
+      "reward": {
+        "promotion": 15,
+        "training": 29,
+        "materials": {
+          "medical_fabric": 4,
+          "mechanical_parts": 4
+        },
+        "tokens": {
+          "standard": 1
+        }
+      }
+    },
+    {
+      "id": "quiet_training",
+      "name": "Quiet Training",
+      "description": "Participate in a scheduled fictional practice session.",
+      "background": "quiet_return",
+      "kind": "quiet_training",
+      "seconds": 7200,
+      "rank": 4,
+      "level": 50,
+      "size": 2,
+      "reward": {
+        "promotion": 17,
+        "training": 33,
+        "materials": {
+          "mechanical_parts": 4,
+          "radio_parts": 4
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "supply_review",
+      "name": "Supply Review",
+      "description": "Review the fictional material inventory and abstract scores.",
+      "background": "supply_conference",
+      "kind": "supply_review",
+      "seconds": 10800,
+      "rank": 5,
+      "level": 57,
+      "size": 3,
+      "reward": {
+        "promotion": 19,
+        "training": 37,
+        "materials": {
+          "radio_parts": 4,
+          "archival_paper": 4
+        },
+        "tokens": {
+          "standard": 1
+        }
+      }
+    },
+    {
+      "id": "coordination_practice",
+      "name": "Coordination Practice",
+      "description": "Attend a scheduled exercise on shared resource scores.",
+      "background": "united_dispatch",
+      "kind": "coordination_practice",
+      "seconds": 14400,
+      "rank": 5,
+      "level": 64,
+      "size": 3,
+      "reward": {
+        "promotion": 21,
+        "training": 41,
+        "materials": {
+          "archival_paper": 5,
+          "brass": 5
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "winter_practice",
+      "name": "Winter Readiness Practice",
+      "description": "Rest and practise abstract readiness in a finite assignment.",
+      "background": "winter_relief",
+      "kind": "winter_practice",
+      "seconds": 21600,
+      "rank": 6,
+      "level": 71,
+      "size": 3,
+      "reward": {
+        "promotion": 23,
+        "training": 45,
+        "materials": {
+          "brass": 5,
+          "rubber": 5
+        },
+        "tokens": {
+          "standard": 1
+        }
+      }
+    },
+    {
+      "id": "renewal_records",
+      "name": "Renewal Records",
+      "description": "Complete a review of fictional public notes.",
+      "background": "renewal_council",
+      "kind": "renewal_records",
+      "seconds": 43200,
+      "rank": 6,
+      "level": 78,
+      "size": 3,
+      "reward": {
+        "promotion": 25,
+        "training": 49,
+        "materials": {
+          "rubber": 5,
+          "cloth": 5
+        },
+        "tokens": {}
+      }
+    }
+  ],
+  "challenges": {
+    "limited_name": "Ordinary Readiness Exercise",
+    "limited_description": "Complete a fictional tabletop exercise with the featured limitations.",
+    "allegiance_name": "Network Collaboration Exercise",
+    "allegiance_description": "Include at least two individuals from the featured resistance network.",
+    "daily": {
+      "rank": 4,
+      "level": 40,
+      "size": 3,
+      "difficulty": "hard",
+      "round_limit": 65,
+      "strong_resistance": 0.52,
+      "weak_resistance": -0.22,
+      "reward": {
+        "promotion": 85,
+        "training": 105,
+        "xp": 350,
+        "gear_count": 2,
+        "tokens": {
+          "elite": 1
+        },
+        "materials": {
+          "steel": 3,
+          "glass": 3
+        }
+      }
+    },
+    "weekly": {
+      "limited": {
+        "rank": 3,
+        "level": 28,
+        "size": 3,
+        "difficulty": "hard",
+        "restriction": {
+          "max_rank": 4
+        }
+      },
+      "allegiance": {
+        "rank": 4,
+        "level": 42,
+        "size": 4,
+        "difficulty": "hard",
+        "restriction": {
+          "min_faction": 2
+        }
+      },
+      "round_limit": 70,
+      "reward": {
+        "promotion": 110,
+        "training": 145,
+        "xp": 550,
+        "gear_count": 2,
+        "tokens": {
+          "rare": 1
+        },
+        "materials": {
+          "paper": 4,
+          "wood": 4
+        }
+      },
+      "rotations": {
+        "limited": [
+          {
+            "name": "Modest Exercise Team",
+            "description": "Complete the drill with characters of no more than four stars.",
+            "restriction": {
+              "max_rank": 4
+            }
+          },
+          {
+            "name": "Supporting Roles",
+            "description": "Complete the drill without Marksmen.",
+            "restriction": {
+              "excluded_classes": [
+                "marksman"
+              ]
+            }
+          },
+          {
+            "name": "International Team",
+            "description": "Use three different networks.",
+            "restriction": {
+              "min_distinct_factions": 3
+            }
+          }
+        ],
+        "allegiance": [
+          {
+            "name": "Shared Network",
+            "description": "Include at least two members of the featured network.",
+            "restriction": {
+              "min_faction": 2,
+              "featured_faction": true
+            }
+          },
+          {
+            "name": "Experienced Group",
+            "description": "Include the featured network and use rank five or less.",
+            "restriction": {
+              "min_faction": 2,
+              "featured_faction": true,
+              "max_rank": 5
+            }
+          },
+          {
+            "name": "Many Partners",
+            "description": "Use at least three different networks.",
+            "restriction": {
+              "min_distinct_factions": 3
+            }
+          }
+        ]
+      }
+    }
+  },
+  "quests": {
+    "daily_groups": [
+      [
+        {
+          "id": "daily_0_0",
+          "name": "Resistance Assignment: Tactical exercises completed",
+          "metric": "arena",
+          "target": 2,
+          "label": "Tactical exercises completed",
+          "reward": {
+            "promotion": 3,
+            "training": 8,
+            "materials": {
+              "cloth": 1,
+              "leather": 1
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "daily_0_1",
+          "name": "Resistance Assignment: Practice abilities used",
+          "metric": "uses",
+          "target": 7,
+          "label": "Practice abilities used",
+          "reward": {
+            "promotion": 5,
+            "training": 8,
+            "materials": {
+              "leather": 2,
+              "steel": 2
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "daily_0_2",
+          "name": "Resistance Assignment: Ordinary equipment obtained",
+          "metric": "loot",
+          "target": 2,
+          "label": "Ordinary equipment obtained",
+          "reward": {
+            "promotion": 7,
+            "training": 8,
+            "materials": {
+              "steel": 3,
+              "glass": 3
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ],
+      [
+        {
+          "id": "daily_1_0",
+          "name": "Resistance Assignment: Tactical exercises completed",
+          "metric": "arena",
+          "target": 2,
+          "label": "Tactical exercises completed",
+          "reward": {
+            "promotion": 3,
+            "training": 12,
+            "materials": {
+              "leather": 2,
+              "steel": 2
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "daily_1_1",
+          "name": "Resistance Assignment: Challenging practice completed",
+          "metric": "hard",
+          "target": 1,
+          "label": "Challenging practice completed",
+          "reward": {
+            "promotion": 5,
+            "training": 12,
+            "materials": {
+              "steel": 3,
+              "glass": 3
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "daily_1_2",
+          "name": "Resistance Assignment: Readiness assessment completed",
+          "metric": "boss",
+          "target": 1,
+          "label": "Readiness assessment completed",
+          "reward": {
+            "promotion": 7,
+            "training": 12,
+            "materials": {
+              "glass": 1,
+              "paper": 1
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ]
+    ],
+    "weekly_groups": [
+      [
+        {
+          "id": "weekly_0_0",
+          "name": "Weekly Exercise: Tactical exercises completed",
+          "metric": "arena",
+          "target": 8,
+          "label": "Tactical exercises completed",
+          "reward": {
+            "promotion": 25,
+            "training": 35,
+            "materials": {
+              "cloth": 1,
+              "leather": 1
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "weekly_0_1",
+          "name": "Weekly Exercise: Joint exercises completed",
+          "metric": "raid",
+          "target": 1,
+          "label": "Joint exercises completed",
+          "reward": {
+            "promotion": 27,
+            "training": 35,
+            "materials": {
+              "leather": 2,
+              "steel": 2
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "weekly_0_2",
+          "name": "Weekly Exercise: Readiness trials completed",
+          "metric": "tower",
+          "target": 3,
+          "label": "Readiness trials completed",
+          "reward": {
+            "promotion": 29,
+            "training": 35,
+            "materials": {
+              "steel": 3,
+              "glass": 3
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        }
+      ],
+      [
+        {
+          "id": "weekly_1_0",
+          "name": "Weekly Exercise: Team exercises completed",
+          "metric": "wins",
+          "target": 12,
+          "label": "Team exercises completed",
+          "reward": {
+            "promotion": 25,
+            "training": 39,
+            "materials": {
+              "leather": 2,
+              "steel": 2
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "weekly_1_1",
+          "name": "Weekly Exercise: Readiness assessments completed",
+          "metric": "boss",
+          "target": 2,
+          "label": "Readiness assessments completed",
+          "reward": {
+            "promotion": 27,
+            "training": 39,
+            "materials": {
+              "steel": 3,
+              "glass": 3
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "weekly_1_2",
+          "name": "Weekly Exercise: Practice abilities activated",
+          "metric": "uses",
+          "target": 45,
+          "label": "Practice abilities activated",
+          "reward": {
+            "promotion": 29,
+            "training": 39,
+            "materials": {
+              "glass": 1,
+              "paper": 1
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        }
+      ]
+    ],
+    "achievements": [
+      {
+        "id": "embers_achievement_0",
+        "name": "The First Volunteer",
+        "metric": "roster",
+        "target": 1,
+        "label": "Roster",
+        "category": "Collection",
+        "reward": {
+          "promotion": 10,
+          "training": 10,
+          "materials": {
+            "cloth": 1,
+            "leather": 1
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 2
+        }
+      },
+      {
+        "id": "embers_achievement_1",
+        "name": "A Growing Network",
+        "metric": "roster",
+        "target": 10,
+        "label": "Roster",
+        "category": "Collection",
+        "reward": {
+          "promotion": 15,
+          "training": 14,
+          "materials": {
+            "leather": 2,
+            "steel": 2
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 2
+        }
+      },
+      {
+        "id": "embers_achievement_2",
+        "name": "Different Ways to Contribute",
+        "metric": "classes",
+        "target": 12,
+        "label": "Classes",
+        "category": "Collection",
+        "reward": {
+          "promotion": 20,
+          "training": 18,
+          "materials": {
+            "steel": 3,
+            "glass": 3
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 2
+        }
+      },
+      {
+        "id": "embers_achievement_3",
+        "name": "Personnel Archive",
+        "metric": "generated",
+        "target": 10,
+        "label": "Generated",
+        "category": "Collection",
+        "reward": {
+          "promotion": 25,
+          "training": 22,
+          "materials": {
+            "glass": 1,
+            "paper": 1
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 2
+        }
+      },
+      {
+        "id": "embers_achievement_4",
+        "name": "A Future Together",
+        "metric": "campaign_clear",
+        "target": 50,
+        "label": "Campaign clear",
+        "category": "Collection",
+        "reward": {
+          "promotion": 30,
+          "training": 26,
+          "materials": {
+            "paper": 2,
+            "wood": 2
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        }
+      },
+      {
+        "id": "embers_achievement_5",
+        "name": "A Readiness Record",
+        "metric": "boss_clear",
+        "target": 8,
+        "label": "Boss clear",
+        "category": "Progression",
+        "reward": {
+          "promotion": 35,
+          "training": 30,
+          "materials": {
+            "wood": 3,
+            "medical_fabric": 3
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        }
+      },
+      {
+        "id": "embers_achievement_6",
+        "name": "Joint Assessment Record",
+        "metric": "raid_clear",
+        "target": 8,
+        "label": "Raid clear",
+        "category": "Progression",
+        "reward": {
+          "promotion": 40,
+          "training": 34,
+          "materials": {
+            "medical_fabric": 1,
+            "mechanical_parts": 1
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        }
+      },
+      {
+        "id": "embers_achievement_7",
+        "name": "Trials of Endurance",
+        "metric": "tower_floor",
+        "target": 40,
+        "label": "Tower floor",
+        "category": "Progression",
+        "reward": {
+          "promotion": 45,
+          "training": 38,
+          "materials": {
+            "mechanical_parts": 2,
+            "radio_parts": 2
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        }
+      },
+      {
+        "id": "embers_achievement_8",
+        "name": "Reliable Volunteer",
+        "metric": "expedition_claims",
+        "target": 20,
+        "label": "Expedition claims",
+        "category": "Progression",
+        "reward": {
+          "promotion": 50,
+          "training": 42,
+          "materials": {
+            "radio_parts": 3,
+            "archival_paper": 3
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 4
+        }
+      },
+      {
+        "id": "embers_achievement_9",
+        "name": "Experienced Volunteer",
+        "metric": "max_level",
+        "target": 75,
+        "label": "Max level",
+        "category": "Progression",
+        "reward": {
+          "promotion": 55,
+          "training": 46,
+          "materials": {
+            "archival_paper": 1,
+            "brass": 1
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 4
+        }
+      },
+      {
+        "id": "embers_achievement_10",
+        "name": "Exceptional Volunteer",
+        "metric": "max_rank",
+        "target": 6,
+        "label": "Max rank",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 60,
+          "training": 50,
+          "materials": {
+            "brass": 2,
+            "rubber": 2
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 4
+        }
+      },
+      {
+        "id": "embers_achievement_11",
+        "name": "Personal Development",
+        "metric": "promotions",
+        "target": 15,
+        "label": "Promotions",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 65,
+          "training": 54,
+          "materials": {
+            "rubber": 3,
+            "cloth": 3
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 4
+        }
+      },
+      {
+        "id": "embers_achievement_12",
+        "name": "Professional Mastery",
+        "metric": "talent_max",
+        "target": 3,
+        "label": "Talent max",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 70,
+          "training": 58,
+          "materials": {
+            "cloth": 1,
+            "leather": 1
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 5
+        }
+      },
+      {
+        "id": "embers_achievement_13",
+        "name": "A Reliable Workshop",
+        "metric": "gear_upgrade",
+        "target": 10,
+        "label": "Gear upgrade",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 75,
+          "training": 62,
+          "materials": {
+            "leather": 2,
+            "steel": 2
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 5
+        }
+      },
+      {
+        "id": "embers_achievement_14",
+        "name": "Careful Preparation",
+        "metric": "set_pieces",
+        "target": 3,
+        "label": "Set pieces",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 80,
+          "training": 66,
+          "materials": {
+            "steel": 3,
+            "glass": 3
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 5
+        }
+      },
+      {
+        "id": "embers_achievement_15",
+        "name": "Practice Makes Progress",
+        "metric": "arena",
+        "target": 20,
+        "label": "Arena",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 85,
+          "training": 70,
+          "materials": {
+            "glass": 1,
+            "paper": 1
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 5
+        }
+      }
+    ],
+    "login_rewards": [
+      {
+        "promotion": 0,
+        "training": 8,
+        "materials": {
+          "cloth": 1,
+          "leather": 1
+        },
+        "tokens": {
+          "standard": 1
+        },
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 2,
+        "training": 10,
+        "materials": {
+          "leather": 2,
+          "steel": 2
+        },
+        "tokens": {},
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 4,
+        "training": 12,
+        "materials": {
+          "steel": 3,
+          "glass": 3
+        },
+        "tokens": {
+          "standard": 1
+        },
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 6,
+        "training": 14,
+        "materials": {
+          "glass": 1,
+          "paper": 1
+        },
+        "tokens": {},
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 8,
+        "training": 16,
+        "materials": {
+          "paper": 2,
+          "wood": 2
+        },
+        "tokens": {
+          "standard": 1
+        },
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 10,
+        "training": 18,
+        "materials": {
+          "wood": 3,
+          "medical_fabric": 3
+        },
+        "tokens": {},
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 12,
+        "training": 20,
+        "materials": {
+          "medical_fabric": 1,
+          "mechanical_parts": 1
+        },
+        "tokens": {
+          "elite": 1
+        },
+        "gear_specs": [],
+        "farm_marks": 2
+      }
+    ],
+    "rotation_salt": "embers-of-resistance-readiness"
+  },
+  "enabled_modes": [
+    "arena",
+    "roster",
+    "sandbox",
+    "training",
+    "campaign",
+    "survival",
+    "scenario",
+    "boss",
+    "raid",
+    "tower",
+    "bounty",
+    "daily_boss",
+    "weekly_challenge"
+  ],
+  "scene_conditions": {},
+  "relationships": {
+    "labels": {
+      "Acquaintances": "Acquaintances",
+      "Friends": "Trusted Friends",
+      "Rivals": "Respectful Rivals",
+      "Teammates": "Fellow Volunteers"
+    },
+    "contexts": [
+      {
+        "id": "childhood_friends",
+        "name": "Childhood Friends"
+      },
+      {
+        "id": "former_colleagues",
+        "name": "Former Colleagues"
+      },
+      {
+        "id": "siblings",
+        "name": "Siblings"
+      },
+      {
+        "id": "relatives",
+        "name": "Relatives"
+      },
+      {
+        "id": "trusted_comrades",
+        "name": "Trusted Comrades"
+      },
+      {
+        "id": "fellow_volunteers",
+        "name": "Fellow Volunteers"
+      },
+      {
+        "id": "mentor_student",
+        "name": "Mentor and Student"
+      },
+      {
+        "id": "shared_homeland",
+        "name": "Shared Homeland"
+      },
+      {
+        "id": "rescuer_survivor",
+        "name": "Rescuer and Survivor"
+      },
+      {
+        "id": "longtime_partners",
+        "name": "Longtime Partners"
+      },
+      {
+        "id": "ideological_rivals",
+        "name": "Ideological Rivals"
+      },
+      {
+        "id": "mutual_respect",
+        "name": "Mutual Respect"
+      },
+      {
+        "id": "travel",
+        "name": "Assignment Colleagues"
+      },
+      {
+        "id": "mentor",
+        "name": "Mentor and Student"
+      },
+      {
+        "id": "friends",
+        "name": "Trusted Friends"
+      },
+      {
+        "id": "rivals",
+        "name": "Respectful Rivals"
+      },
+      {
+        "id": "shared_lore",
+        "name": "Shared Personal History"
+      },
+      {
+        "id": "expedition",
+        "name": "Fellow Volunteers"
+      },
+      {
+        "id": "homeland",
+        "name": "Shared Homeland"
+      },
+      {
+        "id": "old_treaty",
+        "name": "Joint Agreement"
+      }
+    ],
+    "bonuses": {
+      "Friends": {
+        "defense": 0.025,
+        "status_resistance": 0.03
+      },
+      "Rivals": {
+        "accuracy": 0.02
+      },
+      "Teammates": {
+        "initiative": 0.02
+      }
+    },
+    "training_routes": [
+      "team_briefing",
+      "coordination_practice"
+    ]
+  },
+  "time_states": {
+    "enabled": true,
+    "states": [
+      {
+        "id": "morning_review",
+        "name": "Morning Review",
+        "mods": {
+          "accuracy": 0.015
+        },
+        "resource_regen": {
+          "focus": 1
+        }
+      },
+      {
+        "id": "quiet_interval",
+        "name": "Quiet Interval",
+        "mods": {
+          "status_accuracy": 0.025
+        }
+      },
+      {
+        "id": "shared_readiness",
+        "name": "Shared Readiness",
+        "mods": {
+          "initiative": 0.02
+        }
+      },
+      {
+        "id": "rest_period",
+        "name": "Rest Period",
+        "mods": {
+          "status_resistance": 0.025
+        },
+        "resource_regen": {
+          "stamina": 1
+        }
+      }
+    ],
+    "scene_states": {
+      "european_old_town": [
+        "morning_review",
+        "quiet_interval"
+      ],
+      "french_village": [
+        "shared_readiness",
+        "rest_period"
+      ],
+      "norwegian_winter": [
+        "morning_review",
+        "quiet_interval"
+      ],
+      "dutch_streets": [
+        "shared_readiness",
+        "rest_period"
+      ],
+      "historic_station": [
+        "morning_review",
+        "quiet_interval"
+      ],
+      "empty_warehouse": [
+        "shared_readiness",
+        "rest_period"
+      ],
+      "rural_farmhouse": [
+        "morning_review",
+        "quiet_interval"
+      ],
+      "field_hospital": [
+        "shared_readiness",
+        "rest_period"
+      ],
+      "old_workshop": [
+        "morning_review",
+        "quiet_interval"
+      ],
+      "woodland": [
+        "shared_readiness",
+        "rest_period"
+      ],
+      "mountain_village": [
+        "morning_review",
+        "quiet_interval"
+      ],
+      "library": [
+        "shared_readiness",
+        "rest_period"
+      ],
+      "printing_house": [
+        "morning_review",
+        "quiet_interval"
+      ],
+      "harbor_city": [
+        "shared_readiness",
+        "rest_period"
+      ],
+      "blackout_quarter": [
+        "morning_review",
+        "quiet_interval"
+      ],
+      "market_square": [
+        "shared_readiness",
+        "rest_period"
+      ],
+      "underground_shelter": [
+        "morning_review",
+        "quiet_interval"
+      ],
+      "resistance_headquarters": [
+        "shared_readiness",
+        "rest_period"
+      ],
+      "winter_relief": [
+        "morning_review",
+        "quiet_interval"
+      ],
+      "community_assembly": [
+        "shared_readiness",
+        "rest_period"
+      ],
+      "archive_of_letters": [
+        "morning_review",
+        "quiet_interval"
+      ],
+      "medicine_convoy": [
+        "shared_readiness",
+        "rest_period"
+      ],
+      "united_dispatch": [
+        "morning_review",
+        "quiet_interval"
+      ],
+      "quiet_return": [
+        "shared_readiness",
+        "rest_period"
+      ],
+      "supply_conference": [
+        "morning_review",
+        "quiet_interval"
+      ],
+      "renewal_council": [
+        "shared_readiness",
+        "rest_period"
+      ]
+    }
+  },
+  "duels": {
+    "enabled": true,
+    "bounty_slots": [],
+    "weekly_slots": []
+  },
+  "nemesis": {
+    "enabled": true,
+    "max_rivals": 8,
+    "max_stage": 5,
+    "background": "united_dispatch",
+    "rank": 1,
+    "level": 1,
+    "stage_levels": 3,
+    "ally_count": 1,
+    "alias_prefixes": [
+      "Patient",
+      "Steady",
+      "Thoughtful",
+      "Resourceful",
+      "Careful",
+      "Dedicated",
+      "Experienced",
+      "Practical",
+      "Observant",
+      "Determined"
+    ],
+    "alias_suffixes": [
+      "Volunteer",
+      "Teacher",
+      "Medic",
+      "Coordinator",
+      "Assessor",
+      "Companion",
+      "Observer",
+      "Instructor",
+      "Colleague",
+      "Facilitator"
+    ],
+    "reward": {
+      "promotion": 15,
+      "training": 20,
+      "xp": 70,
+      "materials": {
+        "cloth": 3,
+        "leather": 3
+      },
+      "tokens": {}
+    },
+    "portrait_hint": "Original fictional adult volunteer exercise partner, authentic restrained 1940s period clothing, individual natural face, centered portrait composition, no actual historical figure, real insignia or weapon display.",
+    "story_hint": "A familiar fictional training partner returns for a supervised readiness exercise. Respectful rivalry does not determine the dignity of participants or nationality."
+  },
+  "crises": {
+    "enabled": true,
+    "max_active": 3,
+    "max_stages": 4,
+    "templates": [
+      {
+        "id": "practice_winter_relief",
+        "name": "Winter Relief Exercise: Readiness Review",
+        "description": "A finite repeatable tabletop practice challenge. No actual emergency or vulnerable people are simulated.",
+        "stages": [
+          {
+            "id": "winter_relief_briefing",
+            "name": "Abstract Readiness Exercise",
+            "description": "Complete a fictional readiness challenge using ordinary game rules.",
+            "scenes": [
+              "winter_relief"
+            ],
+            "rank": 1,
+            "level": 2,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "winter_relief_review",
+            "name": "Team Review",
+            "description": "Complete another bounded exercise, then record the training result.",
+            "scenes": [
+              "winter_relief",
+              "community_assembly"
+            ],
+            "rank": 1,
+            "level": 5,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 15,
+          "training": 20,
+          "xp": 120,
+          "materials": {
+            "cloth": 3,
+            "leather": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "practice_community_assembly",
+        "name": "Community Assembly: Readiness Review",
+        "description": "A finite repeatable tabletop practice challenge. No actual emergency or vulnerable people are simulated.",
+        "stages": [
+          {
+            "id": "community_assembly_briefing",
+            "name": "Abstract Readiness Exercise",
+            "description": "Complete a fictional readiness challenge using ordinary game rules.",
+            "scenes": [
+              "community_assembly"
+            ],
+            "rank": 1,
+            "level": 5,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "community_assembly_review",
+            "name": "Team Review",
+            "description": "Complete another bounded exercise, then record the training result.",
+            "scenes": [
+              "community_assembly",
+              "archive_of_letters"
+            ],
+            "rank": 1,
+            "level": 8,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 16,
+          "training": 23,
+          "xp": 132,
+          "materials": {
+            "leather": 3,
+            "steel": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "practice_archive_of_letters",
+        "name": "Archive of Letters: Readiness Review",
+        "description": "A finite repeatable tabletop practice challenge. No actual emergency or vulnerable people are simulated.",
+        "stages": [
+          {
+            "id": "archive_of_letters_briefing",
+            "name": "Abstract Readiness Exercise",
+            "description": "Complete a fictional readiness challenge using ordinary game rules.",
+            "scenes": [
+              "archive_of_letters"
+            ],
+            "rank": 1,
+            "level": 8,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "archive_of_letters_review",
+            "name": "Team Review",
+            "description": "Complete another bounded exercise, then record the training result.",
+            "scenes": [
+              "archive_of_letters",
+              "medicine_convoy"
+            ],
+            "rank": 1,
+            "level": 11,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 17,
+          "training": 26,
+          "xp": 144,
+          "materials": {
+            "steel": 3,
+            "glass": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "practice_medicine_convoy",
+        "name": "Medical Coordination Exercise: Readiness Review",
+        "description": "A finite repeatable tabletop practice challenge. No actual emergency or vulnerable people are simulated.",
+        "stages": [
+          {
+            "id": "medicine_convoy_briefing",
+            "name": "Abstract Readiness Exercise",
+            "description": "Complete a fictional readiness challenge using ordinary game rules.",
+            "scenes": [
+              "medicine_convoy"
+            ],
+            "rank": 2,
+            "level": 11,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "medicine_convoy_review",
+            "name": "Team Review",
+            "description": "Complete another bounded exercise, then record the training result.",
+            "scenes": [
+              "medicine_convoy",
+              "united_dispatch"
+            ],
+            "rank": 2,
+            "level": 14,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 18,
+          "training": 29,
+          "xp": 156,
+          "materials": {
+            "glass": 3,
+            "paper": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "practice_united_dispatch",
+        "name": "Joint Coordination Exercise: Readiness Review",
+        "description": "A finite repeatable tabletop practice challenge. No actual emergency or vulnerable people are simulated.",
+        "stages": [
+          {
+            "id": "united_dispatch_briefing",
+            "name": "Abstract Readiness Exercise",
+            "description": "Complete a fictional readiness challenge using ordinary game rules.",
+            "scenes": [
+              "united_dispatch"
+            ],
+            "rank": 2,
+            "level": 14,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "united_dispatch_review",
+            "name": "Team Review",
+            "description": "Complete another bounded exercise, then record the training result.",
+            "scenes": [
+              "united_dispatch",
+              "quiet_return"
+            ],
+            "rank": 2,
+            "level": 17,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 19,
+          "training": 32,
+          "xp": 168,
+          "materials": {
+            "paper": 3,
+            "wood": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "practice_quiet_return",
+        "name": "Quiet Return Exercise: Readiness Review",
+        "description": "A finite repeatable tabletop practice challenge. No actual emergency or vulnerable people are simulated.",
+        "stages": [
+          {
+            "id": "quiet_return_briefing",
+            "name": "Abstract Readiness Exercise",
+            "description": "Complete a fictional readiness challenge using ordinary game rules.",
+            "scenes": [
+              "quiet_return"
+            ],
+            "rank": 2,
+            "level": 17,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "quiet_return_review",
+            "name": "Team Review",
+            "description": "Complete another bounded exercise, then record the training result.",
+            "scenes": [
+              "quiet_return",
+              "supply_conference"
+            ],
+            "rank": 2,
+            "level": 20,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 20,
+          "training": 35,
+          "xp": 180,
+          "materials": {
+            "wood": 3,
+            "medical_fabric": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "practice_supply_conference",
+        "name": "Supply Conference: Readiness Review",
+        "description": "A finite repeatable tabletop practice challenge. No actual emergency or vulnerable people are simulated.",
+        "stages": [
+          {
+            "id": "supply_conference_briefing",
+            "name": "Abstract Readiness Exercise",
+            "description": "Complete a fictional readiness challenge using ordinary game rules.",
+            "scenes": [
+              "supply_conference"
+            ],
+            "rank": 3,
+            "level": 20,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "supply_conference_review",
+            "name": "Team Review",
+            "description": "Complete another bounded exercise, then record the training result.",
+            "scenes": [
+              "supply_conference",
+              "renewal_council"
+            ],
+            "rank": 3,
+            "level": 23,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 21,
+          "training": 38,
+          "xp": 192,
+          "materials": {
+            "medical_fabric": 3,
+            "mechanical_parts": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "practice_renewal_council",
+        "name": "Renewal Council: Readiness Review",
+        "description": "A finite repeatable tabletop practice challenge. No actual emergency or vulnerable people are simulated.",
+        "stages": [
+          {
+            "id": "renewal_council_briefing",
+            "name": "Abstract Readiness Exercise",
+            "description": "Complete a fictional readiness challenge using ordinary game rules.",
+            "scenes": [
+              "renewal_council"
+            ],
+            "rank": 3,
+            "level": 23,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "renewal_council_review",
+            "name": "Team Review",
+            "description": "Complete another bounded exercise, then record the training result.",
+            "scenes": [
+              "renewal_council",
+              "winter_relief"
+            ],
+            "rank": 3,
+            "level": 26,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 22,
+          "training": 41,
+          "xp": 204,
+          "materials": {
+            "mechanical_parts": 3,
+            "radio_parts": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      }
+    ]
+  }
+}

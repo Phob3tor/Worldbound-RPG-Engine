@@ -1,0 +1,12 @@
+import {useState,useEffect} from 'react';
+import {api} from './api';
+import {t as tr,abilityName} from './i18n';
+import {getModuleContent} from './moduleConfig';
+import './FluidQol.css';
+export function CharacterStatistics({characterId}:{characterId:string}){
+ const[open,O]=useState(false),[data,D]=useState<any>(null),[err,E]=useState('');
+ useEffect(()=>{if(!open)return;let active=true;D(null);E('');api('/qol/characters/'+encodeURIComponent(characterId)+'/statistics').then(x=>{if(active)D(x)}).catch(e=>{if(active)E(e.message)});return()=>{active=false}},[open,characterId]);
+ const row=(k:string,v:any,label?:string)=><div key={k} className="row spread"><small>{tr(label??k.replaceAll('_',' '))}</small><b>{v??tr('Not recorded')}</b></div>;
+ const debate=data?.debate;const label:Record<string,string>=debate?{damage:'Debate pressure',healing:'Resolve restored',taken:'Resolve pressure received',kills:'Opponents resolved',healing_received:'Resolve received'}:{};
+ return <details className="panel" data-testid="personal-character-statistics" open={open} onToggle={e=>O(e.currentTarget.open)}><summary><b>{tr('Personal character statistics')}</b></summary>{open&&(!data?err?<p className="error">{err}</p>:<small>{tr('Loading…')}</small>:<div className="grid"><h3>{tr('Recorded lifetime totals')}</h3>{Object.entries(data.lifetime).filter(([k])=>k!=='uses').map(([k,v])=>row(k,k==='win_rate'&&v!=null?String(v)+'%':v,label[k]))}<h3>{tr('Retained battle history')}</h3><small>{tr('Recorded matches')}: {data.history.examined}/{data.history.retained_matches}. {tr('Historical match coverage may be incomplete; unavailable measurements are not estimated.')}</small>{['wins','losses','draws','other','shield_absorbed','healing_received','mvp','shared_wins'].map(k=>row(k,data.history[k],label[k]))}{Object.entries(data.coverage).map(([k,v])=><small key={k}>{tr(k.replaceAll('_',' '))}: {String(v)}/{data.history.examined} {tr('matches with measurements')}</small>)}<h3>{tr('Frequently used abilities')}</h3>{Object.entries(data.lifetime.uses??{}).map(([id,v])=>row(id,v,abilityName(getModuleContent()?.abilities?.find((x:any)=>x.id===id)?.name??id)))}<h3>{tr('Frequent teammates')}</h3>{data.teammates.map((x:any)=><div className="row spread" key={x.id}><b>{x.name}</b><small>{x.matches} {tr('retained matches')} · {x.shared_wins} {tr('Shared wins')}{x.recorded_shared_outings!=null&&<> · {x.recorded_shared_outings} {tr('Recorded shared outings')} · {x.recorded_shared_wins} {tr('Recorded shared wins')}</>}</small></div>)}</div>)}</details>
+}

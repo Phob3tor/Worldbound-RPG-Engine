@@ -69,7 +69,8 @@ def award(state,battle,win):
     points=cfg.get("points",{})
     modekey="challenge" if mode in ("daily_boss","weekly_challenge","tower","bounty") else mode
     earned=points.get(modekey,points.get("win",6))
-    return grant(state,earned)
+    from .custom_combat_rules import reward_scale
+    return grant(state,reward_scale(battle,earned,"module_resources"))
 def attach_synergies(team,units):
     from .synergies import STAT_CAPS
     cfg=rules()

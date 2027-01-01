@@ -97,6 +97,9 @@ def spec(mode,period,slot,progression=True):
         chosen.extend(rng.choice(pool) for _ in range(size-len(chosen)))
         info.update(round_limit=config["round_limit"],background=background,archetypes=chosen,
                     reward={**config["reward"],"tokens":config["reward"]["tokens"] if progression else {}})
+    from .duels import rules as duel_rules
+    dr=duel_rules()
+    if dr.get("enabled") and mode=="weekly_challenge" and slot in dr.get("weekly_slots",[]):info.update(duel=True,size=1,archetypes=info["archetypes"][:1])
     return info
 
 def attach(s,info):

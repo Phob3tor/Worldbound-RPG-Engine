@@ -1,0 +1,381 @@
+{
+  "basic_type": "physical",
+  "basic_name": "Basic Action",
+  "disarm_types": [
+    "physical",
+    "ballistic"
+  ],
+  "revive_cap": 0,
+  "enforce_ability_classes": true,
+  "effect_aware_ai": true,
+  "attrition": {
+    "start": 10,
+    "damage_per_round": 0.047,
+    "damage_cap": 0.85,
+    "recovery_per_round": 0.075,
+    "recovery_cap": 0.8
+  },
+  "status_combos": [
+    {
+      "id": "embers_combo_0",
+      "name": "Shared Assessment",
+      "required_statuses": [
+        "marked"
+      ],
+      "damage_types": [
+        "physical"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.07,
+      "effects": [
+        {
+          "op": "status",
+          "status": "exposed",
+          "duration": 1,
+          "chance": 0.6
+        }
+      ],
+      "consume_statuses": [
+        "marked"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "embers_combo_1",
+      "name": "Combined Effort",
+      "required_statuses": [
+        "suppressed"
+      ],
+      "damage_types": [
+        "ballistic"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.07,
+      "effects": [
+        {
+          "op": "status",
+          "status": "slowed",
+          "duration": 1,
+          "chance": 0.6
+        }
+      ],
+      "consume_statuses": [
+        "suppressed"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "embers_combo_2",
+      "name": "Endurance Challenge",
+      "required_statuses": [
+        "exhausted"
+      ],
+      "damage_types": [
+        "environmental"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.07,
+      "effects": [
+        {
+          "op": "status",
+          "status": "weakened",
+          "duration": 1,
+          "chance": 0.6
+        }
+      ],
+      "consume_statuses": [
+        "exhausted"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    }
+  ],
+  "max_combo_chain": 2,
+  "encounter": {
+    "stability_name": "Network Readiness",
+    "initial_stability": 78,
+    "round_delta": 0,
+    "individual_initial": 70,
+    "individual_round_delta": 0,
+    "max_active": 2,
+    "max_layers": 6,
+    "rules": [
+      {
+        "id": "winter_strain",
+        "name": "Winter Strain",
+        "description": "Temporary, bounded fictional scenario condition.",
+        "duration": 2,
+        "priority": 45,
+        "conflicts": [],
+        "trigger": {
+          "round": 2
+        },
+        "mods": {
+          "initiative": -0.04
+        },
+        "resource_regen": {
+          "stamina": -1
+        }
+      },
+      {
+        "id": "community_support",
+        "name": "Community Support",
+        "description": "Temporary, bounded fictional scenario condition.",
+        "duration": 2,
+        "priority": 50,
+        "conflicts": [],
+        "trigger": {
+          "round": 3
+        },
+        "mods": {
+          "healing": 0.05
+        }
+      },
+      {
+        "id": "quiet_interval",
+        "name": "Quiet Interval",
+        "description": "Temporary, bounded fictional scenario condition.",
+        "duration": 2,
+        "priority": 55,
+        "conflicts": [],
+        "trigger": {
+          "round": 4
+        },
+        "mods": {
+          "status_resistance": 0.05
+        },
+        "clear_statuses": [
+          "shaken"
+        ]
+      },
+      {
+        "id": "shared_readiness",
+        "name": "Shared Readiness",
+        "description": "Temporary, bounded fictional scenario condition.",
+        "duration": 2,
+        "priority": 55,
+        "conflicts": [],
+        "trigger": {
+          "round": 5
+        },
+        "mods": {
+          "initiative": 0.05
+        }
+      },
+      {
+        "id": "recovery_period",
+        "name": "Recovery Period",
+        "description": "Temporary, bounded fictional scenario condition.",
+        "duration": 2,
+        "priority": 45,
+        "conflicts": [],
+        "trigger": {
+          "round": 3
+        },
+        "mods": {
+          "healing": 0.07
+        },
+        "resource_regen": {
+          "resolve": 1
+        }
+      },
+      {
+        "id": "limited_resources",
+        "name": "Limited Resources",
+        "description": "Temporary, bounded fictional scenario condition.",
+        "duration": 2,
+        "priority": 50,
+        "conflicts": [],
+        "trigger": {
+          "round": 6
+        },
+        "mods": {
+          "accuracy": -0.035
+        }
+      },
+      {
+        "id": "harmonious_network",
+        "name": "Harmonious Network",
+        "description": "Temporary, bounded fictional scenario condition.",
+        "duration": 2,
+        "priority": 60,
+        "conflicts": [],
+        "trigger": {
+          "phase": 2
+        },
+        "mods": {
+          "status_resistance": 0.06
+        },
+        "resource_regen": {
+          "focus": 1
+        }
+      },
+      {
+        "id": "protected_space",
+        "name": "Protected Space",
+        "description": "Temporary, bounded fictional scenario condition.",
+        "duration": 2,
+        "priority": 65,
+        "conflicts": [],
+        "trigger": {
+          "round": 7
+        },
+        "mods": {
+          "damage_taken": -0.045
+        }
+      }
+    ]
+  },
+  "operations": {
+    "intel_resource": "focus",
+    "influence_resource": "resolve",
+    "team_intel_max": 20,
+    "team_intel_start": 0,
+    "team_influence_max": 20,
+    "team_influence_start": 0,
+    "exposure_start": 0,
+    "exposure_thresholds": [
+      {
+        "id": "unknown",
+        "name": "Unknown",
+        "at": 0,
+        "description": "Bounded information state for fictional dialogue.",
+        "mods": {},
+        "opponent_intel": 0
+      },
+      {
+        "id": "observed",
+        "name": "Observed",
+        "at": 20,
+        "description": "Bounded information state for fictional dialogue.",
+        "mods": {},
+        "opponent_intel": 0
+      },
+      {
+        "id": "suspected",
+        "name": "Suspected",
+        "at": 40,
+        "description": "Bounded information state for fictional dialogue.",
+        "mods": {},
+        "opponent_intel": 0
+      },
+      {
+        "id": "identified",
+        "name": "Identified",
+        "at": 60,
+        "description": "Bounded information state for fictional dialogue.",
+        "mods": {},
+        "opponent_intel": 0
+      },
+      {
+        "id": "compromised",
+        "name": "Compromised",
+        "at": 80,
+        "description": "Bounded information state for fictional dialogue.",
+        "mods": {},
+        "opponent_intel": 0
+      }
+    ],
+    "negotiation": {
+      "enabled": true,
+      "round_limit": 10,
+      "goal": 14
+    }
+  },
+  "team_support": {
+    "morale_resource": "morale",
+    "resolve_resource": "resolve",
+    "focus_resource": "focus",
+    "coordination_max": 20,
+    "coordination_start": 2,
+    "supplies_max": 20,
+    "supplies_start": 8,
+    "psychological_types": [
+      "psychological"
+    ],
+    "morale_tiers": [
+      {
+        "id": "strained",
+        "name": "Strained",
+        "description": "Temporary support and confidence state, never a judgment of courage.",
+        "at": 0,
+        "initiative": -0.06,
+        "status_resistance": -0.04,
+        "team_support": 0,
+        "focus_regen_delta": -1
+      },
+      {
+        "id": "low",
+        "name": "Low",
+        "description": "Temporary support and confidence state, never a judgment of courage.",
+        "at": 25,
+        "initiative": -0.025,
+        "status_resistance": -0.02,
+        "team_support": 0,
+        "focus_regen_delta": 0
+      },
+      {
+        "id": "steady",
+        "name": "Steady",
+        "description": "Temporary support and confidence state, never a judgment of courage.",
+        "at": 45,
+        "initiative": 0,
+        "status_resistance": 0,
+        "team_support": 0,
+        "focus_regen_delta": 0
+      },
+      {
+        "id": "hopeful",
+        "name": "Hopeful",
+        "description": "Temporary support and confidence state, never a judgment of courage.",
+        "at": 65,
+        "initiative": 0.025,
+        "status_resistance": 0.025,
+        "team_support": 0.04,
+        "focus_regen_delta": 0
+      },
+      {
+        "id": "strong",
+        "name": "Strong",
+        "description": "Temporary support and confidence state, never a judgment of courage.",
+        "at": 85,
+        "initiative": 0.05,
+        "status_resistance": 0.05,
+        "team_support": 0.07,
+        "focus_regen_delta": 1
+      }
+    ],
+    "diversity": [
+      {
+        "networks": 2,
+        "coordination_start": 1,
+        "initiative": 0,
+        "status_resistance": 0,
+        "team_support": 0
+      },
+      {
+        "networks": 3,
+        "coordination_start": 1,
+        "initiative": 0.018,
+        "status_resistance": 0,
+        "team_support": 0
+      },
+      {
+        "networks": 4,
+        "coordination_start": 2,
+        "initiative": 0.018,
+        "status_resistance": 0.027,
+        "team_support": 0
+      },
+      {
+        "networks": 5,
+        "coordination_start": 2,
+        "initiative": 0.018,
+        "status_resistance": 0.027,
+        "team_support": 0.035
+      }
+    ]
+  }
+}

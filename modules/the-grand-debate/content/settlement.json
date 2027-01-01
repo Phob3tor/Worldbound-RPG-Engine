@@ -1,0 +1,333 @@
+{
+  "enabled": true,
+  "name": "My Academy",
+  "description": "Assign fictional scholars, improve rooms and collect resources; unattended study never incurs a penalty.",
+  "offline_cap_hours": 24,
+  "buildings": [
+    {
+      "id": "library",
+      "name": "Library",
+      "description": "Collect and organize scrolls for comparative inquiry.",
+      "art_prompt": "Peaceful historically inspired ancient Greek academy library, inviting olive wood furniture, marble colonnades, papyrus scrolls and wax tablets, warm natural sunlight. Collect and organize scrolls for comparative inquiry. Wide environment view, no readable text.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "scholar",
+        "archivist"
+      ],
+      "attribute": "intelligence",
+      "production": {
+        "papyrus_sheets": 1.1
+      },
+      "cost": {
+        "materials": {
+          "papyrus_sheets": 2,
+          "writing_ink": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "production_bonus": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "lecture_hall",
+      "name": "Lecture Hall",
+      "description": "Teach students through the exchange of carefully reasoned examples.",
+      "art_prompt": "Peaceful historically inspired ancient Greek academy lecture hall, inviting olive wood furniture, marble colonnades, papyrus scrolls and wax tablets, warm natural sunlight. Teach students through the exchange of carefully reasoned examples. Wide environment view, no readable text.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "teacher",
+        "mentor"
+      ],
+      "attribute": "charisma",
+      "production": {
+        "scholarly_letters": 0.7
+      },
+      "cost": {
+        "materials": {
+          "papyrus_sheets": 2,
+          "writing_ink": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "training_cost": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "garden_of_reflection",
+      "name": "Garden of Reflection",
+      "description": "Reflect quietly and exchange perspectives beneath olive trees.",
+      "art_prompt": "Peaceful historically inspired ancient Greek academy garden of reflection, inviting olive wood furniture, marble colonnades, papyrus scrolls and wax tablets, warm natural sunlight. Reflect quietly and exchange perspectives beneath olive trees. Wide environment view, no readable text.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "contemplative",
+        "ethicist"
+      ],
+      "attribute": "willpower",
+      "production": {
+        "olive_branches": 0.7
+      },
+      "cost": {
+        "materials": {
+          "papyrus_sheets": 2,
+          "writing_ink": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "training_cost": 0.009
+      },
+      "requirements": {
+        "library": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "mathematical_workshop",
+      "name": "Mathematical Workshop",
+      "description": "Explore abstract patterns with wax tablets and mathematical instruments.",
+      "art_prompt": "Peaceful historically inspired ancient Greek academy mathematical workshop, inviting olive wood furniture, marble colonnades, papyrus scrolls and wax tablets, warm natural sunlight. Explore abstract patterns with wax tablets and mathematical instruments. Wide environment view, no readable text.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "mathematician",
+        "geometer"
+      ],
+      "attribute": "intelligence",
+      "production": {
+        "geometry_notes": 0.7
+      },
+      "cost": {
+        "materials": {
+          "papyrus_sheets": 2,
+          "writing_ink": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "craft_duration": 0.009
+      },
+      "requirements": {
+        "library": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "observatory",
+      "name": "Observatory",
+      "description": "Record careful observations of the night sky.",
+      "art_prompt": "Peaceful historically inspired ancient Greek academy observatory, inviting olive wood furniture, marble colonnades, papyrus scrolls and wax tablets, warm natural sunlight. Record careful observations of the night sky. Wide environment view, no readable text.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "astronomer",
+        "natural_philosopher"
+      ],
+      "attribute": "perception",
+      "production": {
+        "observation_records": 0.7
+      },
+      "cost": {
+        "materials": {
+          "papyrus_sheets": 2,
+          "writing_ink": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "expedition_duration": 0.009
+      },
+      "requirements": {
+        "library": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "archive",
+      "name": "Archive",
+      "description": "Preserve notes, correspondence, and records of scholarly discussions.",
+      "art_prompt": "Peaceful historically inspired ancient Greek academy archive, inviting olive wood furniture, marble colonnades, papyrus scrolls and wax tablets, warm natural sunlight. Preserve notes, correspondence, and records of scholarly discussions. Wide environment view, no readable text.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "archivist",
+        "historian"
+      ],
+      "attribute": "perception",
+      "production": {
+        "parchment_fragments": 0.7
+      },
+      "cost": {
+        "materials": {
+          "papyrus_sheets": 2,
+          "writing_ink": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "production_bonus": 0.009
+      },
+      "requirements": {
+        "library": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "debate_forum",
+      "name": "Debate Forum",
+      "description": "Welcome public discussions and courteous objections.",
+      "art_prompt": "Peaceful historically inspired ancient Greek academy debate forum, inviting olive wood furniture, marble colonnades, papyrus scrolls and wax tablets, warm natural sunlight. Welcome public discussions and courteous objections. Wide environment view, no readable text.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "dialectician",
+        "rhetorician"
+      ],
+      "attribute": "willpower",
+      "production": {
+        "clay_tokens": 0.7
+      },
+      "cost": {
+        "materials": {
+          "papyrus_sheets": 2,
+          "writing_ink": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "expedition_duration": 0.009
+      },
+      "requirements": {
+        "library": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "scriptorium",
+      "name": "Scriptorium",
+      "description": "Prepare and revise fictional manuscripts.",
+      "art_prompt": "Peaceful historically inspired ancient Greek academy scriptorium, inviting olive wood furniture, marble colonnades, papyrus scrolls and wax tablets, warm natural sunlight. Prepare and revise fictional manuscripts. Wide environment view, no readable text.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "scholar",
+        "poet"
+      ],
+      "attribute": "dexterity",
+      "production": {
+        "writing_ink": 1.1
+      },
+      "cost": {
+        "materials": {
+          "papyrus_sheets": 2,
+          "writing_ink": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "craft_duration": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "botanical_garden",
+      "name": "Botanical Garden",
+      "description": "Study plants and record comparative natural observations.",
+      "art_prompt": "Peaceful historically inspired ancient Greek academy botanical garden, inviting olive wood furniture, marble colonnades, papyrus scrolls and wax tablets, warm natural sunlight. Study plants and record comparative natural observations. Wide environment view, no readable text.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "natural_philosopher",
+        "empirical_observer"
+      ],
+      "attribute": "perception",
+      "production": {
+        "olive_branches": 0.7
+      },
+      "cost": {
+        "materials": {
+          "papyrus_sheets": 2,
+          "writing_ink": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "production_bonus": 0.009
+      },
+      "requirements": {
+        "library": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "hall_of_visiting_scholars",
+      "name": "Hall of Visiting Scholars",
+      "description": "Host visiting schools for intellectual exchange and friendship.",
+      "art_prompt": "Peaceful historically inspired ancient Greek academy hall of visiting scholars, inviting olive wood furniture, marble colonnades, papyrus scrolls and wax tablets, warm natural sunlight. Host visiting schools for intellectual exchange and friendship. Wide environment view, no readable text.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "mediator",
+        "interdisciplinary_scholar"
+      ],
+      "attribute": "willpower",
+      "production": {
+        "academy_seals": 0.7
+      },
+      "cost": {
+        "materials": {
+          "papyrus_sheets": 2,
+          "writing_ink": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "expedition_duration": 0.009
+      },
+      "requirements": {
+        "library": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    }
+  ]
+}

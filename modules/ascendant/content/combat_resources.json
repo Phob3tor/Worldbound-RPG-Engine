@@ -1,0 +1,216 @@
+{
+  "definitions": [
+    {
+      "id": "stamina",
+      "name": "Stamina",
+      "color": "#92df9a",
+      "max": 10,
+      "start": 7,
+      "regen": 2,
+      "action_gain": 0,
+      "description": "Finite effort for physical abilities. Regenerates every turn.",
+      "icon_prompt": "A single bold original superhero resource emblem: Stamina, #92df9a metallic enamel, centered neutral gray"
+    },
+    {
+      "id": "focus",
+      "name": "Focus",
+      "color": "#b9ceea",
+      "max": 10,
+      "start": 6,
+      "regen": 2,
+      "action_gain": 0,
+      "description": "Concentration for precise abilities and tactical powers.",
+      "icon_prompt": "A single bold original superhero resource emblem: Focus, #b9ceea metallic enamel, centered neutral gray"
+    },
+    {
+      "id": "rage",
+      "name": "Rage",
+      "color": "#f09073",
+      "max": 10,
+      "start": 5,
+      "regen": 1,
+      "action_gain": 1,
+      "description": "Determination gathered through actions, fuels powerful physical moves.",
+      "icon_prompt": "A single bold original superhero resource emblem: Rage, #f09073 metallic enamel, centered neutral gray"
+    },
+    {
+      "id": "kinetic_charge",
+      "name": "Kinetic Charge",
+      "color": "#5bd5e4",
+      "max": 10,
+      "start": 5,
+      "regen": 1,
+      "action_gain": 1,
+      "description": "Stored fictional motion energy for speed and sonic powers.",
+      "icon_prompt": "A single bold original superhero resource emblem: Kinetic Charge, #5bd5e4 metallic enamel, centered neutral gray"
+    },
+    {
+      "id": "cosmic_energy",
+      "name": "Cosmic Energy",
+      "color": "#c3a3f9",
+      "max": 12,
+      "start": 6,
+      "regen": 1,
+      "action_gain": 1,
+      "description": "Bounded reserve of fictional celestial energy.",
+      "icon_prompt": "A single bold original superhero resource emblem: Cosmic Energy, #c3a3f9 metallic enamel, centered neutral gray"
+    },
+    {
+      "id": "psionic_energy",
+      "name": "Psionic Energy",
+      "color": "#bd89e7",
+      "max": 10,
+      "start": 5,
+      "regen": 1,
+      "action_gain": 1,
+      "description": "Mental resonance powers psionic control and telekinetic manifestations.",
+      "icon_prompt": "A single bold original superhero resource emblem: Psionic Energy, #bd89e7 metallic enamel, centered neutral gray"
+    },
+    {
+      "id": "arcane_power",
+      "name": "Arcane Power",
+      "color": "#dca4ff",
+      "max": 10,
+      "start": 5,
+      "regen": 1,
+      "action_gain": 1,
+      "description": "Mystical energy fuels rituals, wards and temporary summoned entities.",
+      "icon_prompt": "A single bold original superhero resource emblem: Arcane Power, #dca4ff metallic enamel, centered neutral gray"
+    },
+    {
+      "id": "reactor_energy",
+      "name": "Reactor Energy",
+      "color": "#73decb",
+      "max": 12,
+      "start": 7,
+      "regen": 2,
+      "action_gain": 0,
+      "description": "Abstract reserve of fictional technological power.",
+      "icon_prompt": "A single bold original superhero resource emblem: Reactor Energy, #73decb metallic enamel, centered neutral gray"
+    },
+    {
+      "id": "temporal_charge",
+      "name": "Temporal Charge",
+      "color": "#e6ce86",
+      "max": 9,
+      "start": 4,
+      "regen": 1,
+      "action_gain": 1,
+      "description": "Limited temporal charge powers bounded time-altering effects.",
+      "icon_prompt": "A single bold original superhero resource emblem: Temporal Charge, #e6ce86 metallic enamel, centered neutral gray"
+    },
+    {
+      "id": "elemental_essence",
+      "name": "Elemental Essence",
+      "color": "#f0b37c",
+      "max": 11,
+      "start": 6,
+      "regen": 2,
+      "action_gain": 0,
+      "description": "Fictional elemental strength powers natural energy manifestations.",
+      "icon_prompt": "A single bold original superhero resource emblem: Elemental Essence, #f0b37c metallic enamel, centered neutral gray"
+    }
+  ],
+  "classes": {
+    "titan": [
+      "rage",
+      "stamina"
+    ],
+    "speedster": [
+      "kinetic_charge",
+      "stamina"
+    ],
+    "telepath": [
+      "psionic_energy",
+      "focus"
+    ],
+    "telekinetic": [
+      "psionic_energy",
+      "focus"
+    ],
+    "shapeshifter": [
+      "stamina",
+      "elemental_essence"
+    ],
+    "pyrokinetic": [
+      "elemental_essence",
+      "focus"
+    ],
+    "cryokinetic": [
+      "elemental_essence",
+      "focus"
+    ],
+    "electromancer": [
+      "elemental_essence",
+      "reactor_energy"
+    ],
+    "geokinetic": [
+      "elemental_essence",
+      "stamina"
+    ],
+    "energy_projector": [
+      "reactor_energy",
+      "focus"
+    ],
+    "gravity_manipulator": [
+      "cosmic_energy",
+      "focus"
+    ],
+    "shieldbearer": [
+      "reactor_energy",
+      "focus"
+    ],
+    "regenerator": [
+      "elemental_essence",
+      "stamina"
+    ],
+    "martial_artist": [
+      "stamina",
+      "focus"
+    ],
+    "gadgeteer": [
+      "reactor_energy",
+      "focus"
+    ],
+    "power_armor_specialist": [
+      "reactor_energy",
+      "stamina"
+    ],
+    "illusionist": [
+      "psionic_energy",
+      "arcane_power"
+    ],
+    "time_manipulator": [
+      "temporal_charge",
+      "focus"
+    ],
+    "voidwalker": [
+      "cosmic_energy",
+      "arcane_power"
+    ],
+    "biomancer": [
+      "elemental_essence",
+      "arcane_power"
+    ],
+    "summoner": [
+      "arcane_power",
+      "focus"
+    ],
+    "sonic": [
+      "kinetic_charge",
+      "focus"
+    ],
+    "power_nullifier": [
+      "focus",
+      "reactor_energy"
+    ],
+    "mimic": [
+      "focus",
+      "reactor_energy"
+    ]
+  },
+  "groups": {
+    "faction": {}
+  },
+  "default": []
+}

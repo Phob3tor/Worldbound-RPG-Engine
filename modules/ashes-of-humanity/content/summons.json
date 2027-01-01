@@ -1,0 +1,386 @@
+{
+  "max_per_team": 3,
+  "max_per_owner": 1,
+  "max_total_per_team": 14,
+  "templates": [
+    {
+      "id": "scout_drone",
+      "name": "Scout Drone",
+      "description": "one small battered fictional hovering optical drone with a visible circular sensor",
+      "portrait_hint": "one small battered fictional hovering optical drone with a visible circular sensor",
+      "animation": "electrical",
+      "archetype": "engineer",
+      "duration": 2,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.33,
+        "attack": 0.42,
+        "defense": 0.64,
+        "initiative": 0.93
+      },
+      "damage_type": "electrical",
+      "basic_action": "damage",
+      "basic_power": 0.55,
+      "abilities": [],
+      "ai_priority": "control",
+      "skills": [
+        {
+          "id": "summon_skill_ah_scout_drone",
+          "name": "Scout Drone Action",
+          "description": "Temporary companion signature ability.",
+          "target": "enemy",
+          "category": "control",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "electrical",
+          "effects": [
+            {
+              "op": "damage",
+              "type": "electrical",
+              "power": 0.43
+            },
+            {
+              "op": "status",
+              "status": "marked",
+              "duration": 2,
+              "chance": 0.68
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salvage_drone",
+      "name": "Salvage Drone",
+      "description": "compact wheeled salvage unit with mismatched plating and a grasping arm",
+      "portrait_hint": "compact wheeled salvage unit with mismatched plating and a grasping arm",
+      "animation": "corrosive",
+      "archetype": "scavenger",
+      "duration": 2,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.33,
+        "attack": 0.42,
+        "defense": 0.64,
+        "initiative": 0.93
+      },
+      "damage_type": "corrosive",
+      "basic_action": "damage",
+      "basic_power": 0.52,
+      "abilities": [],
+      "ai_priority": "control",
+      "skills": [
+        {
+          "id": "summon_skill_ah_salvage_drone",
+          "name": "Salvage Drone Action",
+          "description": "Temporary companion signature ability.",
+          "target": "enemy",
+          "category": "control",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "corrosive",
+          "effects": [
+            {
+              "op": "damage",
+              "type": "corrosive",
+              "power": 0.42
+            },
+            {
+              "op": "status",
+              "status": "corroded",
+              "duration": 2,
+              "chance": 0.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guardian_construct",
+      "name": "Guardian Construct",
+      "description": "broad upright fictional mechanical construct with barrier-like chest plates",
+      "portrait_hint": "broad upright fictional mechanical construct with barrier-like chest plates",
+      "animation": "blunt",
+      "archetype": "engineer",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.39,
+        "attack": 0.3,
+        "defense": 0.72,
+        "initiative": 0.85
+      },
+      "damage_type": "blunt",
+      "basic_action": "shield",
+      "basic_power": 0.1,
+      "abilities": [],
+      "ai_priority": "protection",
+      "skills": [
+        {
+          "id": "summon_skill_ah_guardian_construct",
+          "name": "Guardian Construct Action",
+          "description": "Temporary companion signature ability.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "blunt",
+          "effects": [
+            {
+              "op": "shield",
+              "power": 0.15
+            },
+            {
+              "op": "status",
+              "status": "guarded",
+              "duration": 2,
+              "chance": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repair_unit",
+      "name": "Repair Unit",
+      "description": "compact autonomous workshop helper with stylized tool-free diagnostic panels and visible mechanical limbs",
+      "portrait_hint": "compact autonomous workshop helper with stylized tool-free diagnostic panels and visible mechanical limbs",
+      "animation": "electrical",
+      "archetype": "mechanic",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.39,
+        "attack": 0.3,
+        "defense": 0.72,
+        "initiative": 0.85
+      },
+      "damage_type": "electrical",
+      "basic_action": "heal",
+      "basic_power": 0.085,
+      "abilities": [],
+      "ai_priority": "healing",
+      "skills": [
+        {
+          "id": "summon_skill_ah_repair_unit",
+          "name": "Repair Unit Action",
+          "description": "Temporary companion signature ability.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "electrical",
+          "effects": [
+            {
+              "op": "heal",
+              "power": 0.14
+            },
+            {
+              "op": "status",
+              "status": "repaired",
+              "duration": 2,
+              "chance": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trail_companion",
+      "name": "Trail Companion",
+      "description": "one adult intelligent canine-like original wasteland animal with dusty coat and distinct long muzzle",
+      "portrait_hint": "one adult intelligent canine-like original wasteland animal with dusty coat and distinct long muzzle",
+      "animation": "piercing",
+      "archetype": "beast_handler",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.33,
+        "attack": 0.42,
+        "defense": 0.64,
+        "initiative": 0.93
+      },
+      "damage_type": "piercing",
+      "basic_action": "damage",
+      "basic_power": 0.62,
+      "abilities": [],
+      "ai_priority": "damage",
+      "skills": [
+        {
+          "id": "summon_skill_ah_trail_companion",
+          "name": "Trail Companion Action",
+          "description": "Temporary companion signature ability.",
+          "target": "enemy",
+          "category": "direct",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "piercing",
+          "effects": [
+            {
+              "op": "damage",
+              "type": "piercing",
+              "power": 0.67
+            },
+            {
+              "op": "status",
+              "status": "exposed",
+              "duration": 2,
+              "chance": 0.53
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "feral_companion",
+      "name": "Feral Companion",
+      "description": "one original large mutated nonhuman creature with broad scaly snout and sturdy animal body",
+      "portrait_hint": "one original large mutated nonhuman creature with broad scaly snout and sturdy animal body",
+      "animation": "biological",
+      "archetype": "beast_handler",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.33,
+        "attack": 0.42,
+        "defense": 0.64,
+        "initiative": 0.93
+      },
+      "damage_type": "biological",
+      "basic_action": "damage",
+      "basic_power": 0.6,
+      "abilities": [],
+      "ai_priority": "control",
+      "skills": [
+        {
+          "id": "summon_skill_ah_feral_companion",
+          "name": "Feral Companion Action",
+          "description": "Temporary companion signature ability.",
+          "target": "enemy",
+          "category": "control",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "biological",
+          "effects": [
+            {
+              "op": "damage",
+              "type": "biological",
+              "power": 0.64
+            },
+            {
+              "op": "status",
+              "status": "rooted",
+              "duration": 2,
+              "chance": 0.62
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spore_symbiote",
+      "name": "Spore Symbiote",
+      "description": "one uncanny but nonmagical autonomous fungal animal-shaped organism with visible layered caps and mycelium",
+      "portrait_hint": "one uncanny but nonmagical autonomous fungal animal-shaped organism with visible layered caps and mycelium",
+      "animation": "biological",
+      "archetype": "biohazard_specialist",
+      "duration": 2,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.33,
+        "attack": 0.42,
+        "defense": 0.64,
+        "initiative": 0.93
+      },
+      "damage_type": "biological",
+      "basic_action": "damage",
+      "basic_power": 0.48,
+      "abilities": [],
+      "ai_priority": "control",
+      "skills": [
+        {
+          "id": "summon_skill_ah_spore_symbiote",
+          "name": "Spore Symbiote Action",
+          "description": "Temporary companion signature ability.",
+          "target": "all_enemies",
+          "category": "area",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "biological",
+          "effects": [
+            {
+              "op": "damage",
+              "type": "biological",
+              "power": 0.38
+            },
+            {
+              "op": "status",
+              "status": "spore_infection",
+              "duration": 2,
+              "chance": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "field_support",
+      "name": "Field Support",
+      "description": "one unnamed adult settlement aid volunteer in reclaimed canvas coat with closed medical satchel",
+      "portrait_hint": "one unnamed adult settlement aid volunteer in reclaimed canvas coat with closed medical satchel",
+      "animation": "chemical",
+      "archetype": "combat_medic",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.39,
+        "attack": 0.3,
+        "defense": 0.72,
+        "initiative": 0.85
+      },
+      "damage_type": "chemical",
+      "basic_action": "heal",
+      "basic_power": 0.09,
+      "abilities": [],
+      "ai_priority": "healing",
+      "skills": [
+        {
+          "id": "summon_skill_ah_field_support",
+          "name": "Field Support Action",
+          "description": "Temporary companion signature ability.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "chemical",
+          "effects": [
+            {
+              "op": "heal",
+              "power": 0.14
+            },
+            {
+              "op": "cleanse",
+              "power": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

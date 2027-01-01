@@ -1,0 +1,18 @@
+.operation-banner h2,.operation-banner h3,.operation-banner summary,.operation-intel-facts b{display:flex;align-items:center;gap:.45rem}
+.operation-team-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.operation-team-grid>article,.operation-intel-facts article{border:1px solid var(--wb-border);padding:.8rem;border-radius:.65rem;background:color-mix(in srgb,var(--wb-panel),var(--wb-bg) 24%)}
+.operation-team-grid p,.operation-next p{margin:.35rem 0;color:var(--wb-muted);font-size:.9em}
+.operation-meter{display:grid;gap:.2rem;margin:.5rem 0;--meter:#80b5c5}
+.operation-meter.influence{--meter:#bb9bd1}.operation-meter.exposure{--meter:#e4a77a}.operation-meter.persuasion{--meter:#b9d1a4}
+.operation-meter span{display:flex;justify-content:space-between;align-items:center;gap:.4rem;font-size:.86em}
+.operation-meter progress{width:100%;height:.55rem;border:0;border-radius:1rem;overflow:hidden;background:var(--wb-bg)}
+.operation-meter progress::-webkit-progress-bar{background:var(--wb-bg)}
+.operation-meter progress::-webkit-progress-value{background:var(--meter)}
+.operation-meter progress::-moz-progress-bar{background:var(--meter)}
+.operation-next{display:flex;align-items:flex-start;gap:.45rem;padding:.45rem;margin-top:.5rem;border-left:2px solid #e4a77a}
+.operation-next svg{flex-shrink:0}.operation-intel-facts{display:grid;gap:.4rem;margin-top:.5rem}
+.operation-intel-facts .badge{margin:.15rem}.operation-intel-facts h4{margin:.5rem 0 .25rem}
+.operation-objectives{display:grid;gap:.4rem;margin-top:1rem}.operation-goal{display:flex;align-items:center;justify-content:space-between;gap:.5rem;border:1px solid var(--wb-border);border-radius:.5rem;padding:.55rem}.operation-goal.complete{border-color:#9cbe91}
+.operation-cost{display:flex;gap:.25rem .4rem;flex-wrap:wrap;font-size:.75em;color:var(--wb-muted)}
+.operation-unit{font-size:.85em;text-align:left}.operation-unit .operation-meter{margin:.2rem 0}
+@media(max-width:720px){.operation-team-grid{grid-template-columns:1fr}.operation-goal{display:grid}}

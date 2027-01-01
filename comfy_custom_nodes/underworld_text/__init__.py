@@ -58,11 +58,21 @@ def _json_text(content):
     # an actually parsable object; the game still validates its full schema.
     import json
     required = {"first_name", "last_name", "personality", "biography", "motivation"}
+    def unique_pairs(pairs):
+        out = {}
+        for key, value in pairs:
+            if key in out:
+                raise ValueError("duplicate JSON field")
+            out[key] = value
+        return out
+
     for i, char in enumerate(content):
         if char != "{":
             continue
         try:
-            obj, _ = json.JSONDecoder().raw_decode(content[i:])
+            obj, end = json.JSONDecoder(object_pairs_hook=unique_pairs).raw_decode(content[i:])
+            if content[i+end:].strip() not in ("", "```"):
+                continue
         except ValueError:
             continue
         if not isinstance(obj, dict):
@@ -78,7 +88,14 @@ def _json_text(content):
             name = canonical.get(folded, k)
             if name not in normalized or k == name:
                 normalized[name] = v
-        if required.issubset(normalized) and all(isinstance(normalized[k], str) and normalized[k].strip() for k in required):
+        # Empty last_name is valid for authored mononym/title pools. The
+        # server applies the recruit's exact assigned naming schema.
+        if required.issubset(normalized) and all(isinstance(normalized[k], str) and (k == "last_name" or normalized[k].strip()) for k in required):
+            return json.dumps(normalized, ensure_ascii=False)
+        # Short flavor tasks (items, programmes, chronicles) use a description
+        # object. If a biography-shaped object is present, malformed required
+        # biography fields still fail; the engine independently validates.
+        if not required.intersection(normalized) and isinstance(normalized.get("description"), str) and normalized["description"].strip():
             return json.dumps(normalized, ensure_ascii=False)
     raise RuntimeError("Local LLM did not generate a complete biography JSON object; retry or increase Maximum tokens.")
 
@@ -156,7 +173,7 @@ class UDLocalGGUF:
             schema_instruction = (
                 '\nOutput exactly one JSON object. Use these exact lowercase keys, no Markdown, no explanation. '
                 'Required values are nonempty strings. Keep each field concise. '
-                'Format: {"first_name":"given name","last_name":"family name","alias":"nickname or empty",'
+                'Format: {"first_name":"given name","last_name":"family name or empty for a title-only identity","alias":"nickname or empty",'
                 '"description":"short description","personality":"personality traits",'
                 '"biography":"two to four sentences","motivation":"motivation",'
                 '"quote":"short quote","specialization_tags":["short tag"]}. '

@@ -1,0 +1,1308 @@
+{
+  "basic_type": "physical",
+  "basic_name": "Rehearsed Move",
+  "disarm_types": [
+    "physical",
+    "mechanical"
+  ],
+  "revive_cap": 1,
+  "enforce_ability_classes": true,
+  "effect_aware_ai": true,
+  "attrition": {
+    "start": 9,
+    "damage_per_round": 0.05,
+    "damage_cap": 0.85,
+    "recovery_per_round": 0.08,
+    "recovery_cap": 0.8
+  },
+  "max_combo_chain": 2,
+  "status_combos": [
+    {
+      "id": "carnival_combo_0",
+      "name": "Misdirection",
+      "required_statuses": [
+        "distracted"
+      ],
+      "damage_types": [
+        "illusion"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.07,
+      "effects": [
+        {
+          "op": "status",
+          "status": "entangled",
+          "duration": 1,
+          "chance": 0.65
+        }
+      ],
+      "consume_statuses": [
+        "distracted"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "carnival_combo_1",
+      "name": "Acrobatic Cue",
+      "required_statuses": [
+        "marked"
+      ],
+      "damage_types": [
+        "physical"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.07,
+      "effects": [
+        {
+          "op": "status",
+          "status": "overwhelmed",
+          "duration": 1,
+          "chance": 0.65
+        }
+      ],
+      "consume_statuses": [
+        "marked"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "carnival_combo_2",
+      "name": "Dramatic Reveal",
+      "required_statuses": [
+        "overwhelmed"
+      ],
+      "damage_types": [
+        "psychic"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.07,
+      "effects": [
+        {
+          "op": "status",
+          "status": "terrified",
+          "duration": 1,
+          "chance": 0.65
+        }
+      ],
+      "consume_statuses": [
+        "overwhelmed"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "carnival_combo_3",
+      "name": "Perfect Landing",
+      "required_statuses": [
+        "slowed"
+      ],
+      "damage_types": [
+        "physical"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.07,
+      "effects": [
+        {
+          "op": "status",
+          "status": "exposed",
+          "duration": 1,
+          "chance": 0.65
+        }
+      ],
+      "consume_statuses": [
+        "slowed"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "carnival_combo_4",
+      "name": "Lantern Shadow",
+      "required_statuses": [
+        "shadowbound"
+      ],
+      "damage_types": [
+        "spectral"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.07,
+      "effects": [
+        {
+          "op": "status",
+          "status": "cursed",
+          "duration": 1,
+          "chance": 0.65
+        }
+      ],
+      "consume_statuses": [
+        "shadowbound"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "carnival_combo_5",
+      "name": "Staggered Rhythm",
+      "required_statuses": [
+        "clockwork_failure"
+      ],
+      "damage_types": [
+        "mechanical"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.07,
+      "effects": [
+        {
+          "op": "status",
+          "status": "distracted",
+          "duration": 1,
+          "chance": 0.65
+        }
+      ],
+      "consume_statuses": [
+        "clockwork_failure"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    }
+  ],
+  "forms": [
+    {
+      "id": "ordinary_form",
+      "name": "Original Form",
+      "mods": {
+        "defense": 0.035
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "guest_form",
+      "name": "Alternate Stage Form",
+      "mods": {
+        "evasion": 0.04,
+        "status_resistance": 0.06
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "mask_switch",
+      "name": "Masked Stage Identity",
+      "mods": {
+        "status_resistance": 0.085,
+        "defense": 0.025
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "reflection_switch",
+      "name": "Silver Reflection",
+      "mods": {
+        "evasion": 0.085,
+        "attack": 0.025
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "shadow_switch",
+      "name": "Shadow Silhouette",
+      "mods": {
+        "initiative": 0.065,
+        "evasion": 0.045
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "puppet_switch",
+      "name": "Marionette Act",
+      "mods": {
+        "healing": 0.08,
+        "evasion": 0.045
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "clockwork_switch",
+      "name": "Clockwork Act",
+      "mods": {
+        "defense": 0.1,
+        "initiative": -0.045
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "veiled_switch",
+      "name": "Veiled Performance",
+      "mods": {
+        "accuracy": 0.075,
+        "defense": 0.035
+      },
+      "abilities": [],
+      "replace_abilities": false
+    }
+  ],
+  "encounter": {
+    "stability_name": "Stage Stability",
+    "initial_stability": 80,
+    "individual_initial": 75,
+    "individual_initial_by_class": {
+      "shadow_performer": 42,
+      "mirror_illusionist": 55
+    },
+    "round_delta": -1,
+    "individual_round_delta": -1,
+    "stability_affinity": {
+      "ringmaster": "stable",
+      "clown": "stable",
+      "harlequin": "stable",
+      "jester": "stable",
+      "comedian": "stable",
+      "mime": "stable",
+      "storyteller": "stable",
+      "stage_actor": "stable",
+      "acrobat": "stable",
+      "trapeze_artist": "stable",
+      "tightrope_walker": "stable",
+      "contortionist": "stable",
+      "strongman": "stable",
+      "escape_artist": "stable",
+      "juggler": "stable",
+      "stunt_performer": "stable",
+      "illusionist": "stable",
+      "mirror_illusionist": "unstable",
+      "shadow_performer": "unstable",
+      "hypnotist": "stable",
+      "mentalist": "stable",
+      "fortune_teller": "stable",
+      "spirit_medium": "stable",
+      "mask_weaver": "stable",
+      "puppeteer": "stable",
+      "marionette_performer": "stable",
+      "clockwork_artisan": "stable",
+      "prop_master": "stable",
+      "costume_designer": "stable",
+      "stage_technician": "stable"
+    },
+    "group_stability_affinity": {
+      "troupe": {
+        "black_lantern_company": "unstable"
+      }
+    },
+    "max_active": 2,
+    "max_layers": 6,
+    "rules": [
+      {
+        "id": "center_stage",
+        "name": "Center Stage",
+        "description": "All performers gain confident presence.",
+        "duration": 4,
+        "priority": 60,
+        "conflicts": [
+          "spotlight",
+          "complete_darkness",
+          "mirror_stage",
+          "silent_audience",
+          "standing_ovation",
+          "mechanical_stage",
+          "shadow_theatre",
+          "comedy_act",
+          "grand_finale",
+          "rehearsal_stage",
+          "lantern_interlude",
+          "spotlight_specialty",
+          "complete_darkness_specialty",
+          "mirror_stage_specialty",
+          "silent_audience_specialty",
+          "standing_ovation_specialty",
+          "mechanical_stage_specialty",
+          "shadow_theatre_specialty",
+          "comedy_act_specialty",
+          "grand_finale_specialty",
+          "rehearsal_stage_specialty",
+          "lantern_interlude_specialty"
+        ],
+        "mods": {
+          "status_resistance": 0.05,
+          "accuracy": 0.04
+        },
+        "resource_regen": {
+          "stage_presence": 1
+        }
+      },
+      {
+        "id": "center_stage_specialty",
+        "name": "Center Stage · Stage Expertise",
+        "description": "Performers trained for this stage receive a small additional bonus.",
+        "duration": 4,
+        "priority": 50,
+        "classes": [
+          "ringmaster",
+          "clown",
+          "harlequin",
+          "jester",
+          "comedian",
+          "mime",
+          "storyteller",
+          "stage_actor"
+        ],
+        "conflicts": [
+          "spotlight_specialty",
+          "complete_darkness_specialty",
+          "mirror_stage_specialty",
+          "silent_audience_specialty",
+          "standing_ovation_specialty",
+          "mechanical_stage_specialty",
+          "shadow_theatre_specialty",
+          "comedy_act_specialty",
+          "grand_finale_specialty",
+          "rehearsal_stage_specialty",
+          "lantern_interlude_specialty"
+        ],
+        "mods": {
+          "accuracy": 0.04
+        }
+      },
+      {
+        "id": "spotlight",
+        "name": "Spotlight",
+        "description": "Spectacular acts gain precision and initiative.",
+        "duration": 4,
+        "priority": 60,
+        "conflicts": [
+          "center_stage",
+          "complete_darkness",
+          "mirror_stage",
+          "silent_audience",
+          "standing_ovation",
+          "mechanical_stage",
+          "shadow_theatre",
+          "comedy_act",
+          "grand_finale",
+          "rehearsal_stage",
+          "lantern_interlude",
+          "center_stage_specialty",
+          "complete_darkness_specialty",
+          "mirror_stage_specialty",
+          "silent_audience_specialty",
+          "standing_ovation_specialty",
+          "mechanical_stage_specialty",
+          "shadow_theatre_specialty",
+          "comedy_act_specialty",
+          "grand_finale_specialty",
+          "rehearsal_stage_specialty",
+          "lantern_interlude_specialty"
+        ],
+        "mods": {
+          "accuracy": 0.06,
+          "initiative": 0.04
+        }
+      },
+      {
+        "id": "spotlight_specialty",
+        "name": "Spotlight · Stage Expertise",
+        "description": "Performers trained for this stage receive a small additional bonus.",
+        "duration": 4,
+        "priority": 50,
+        "classes": [
+          "acrobat",
+          "trapeze_artist",
+          "tightrope_walker",
+          "contortionist",
+          "strongman",
+          "escape_artist",
+          "juggler",
+          "stunt_performer"
+        ],
+        "conflicts": [
+          "center_stage_specialty",
+          "complete_darkness_specialty",
+          "mirror_stage_specialty",
+          "silent_audience_specialty",
+          "standing_ovation_specialty",
+          "mechanical_stage_specialty",
+          "shadow_theatre_specialty",
+          "comedy_act_specialty",
+          "grand_finale_specialty",
+          "rehearsal_stage_specialty",
+          "lantern_interlude_specialty"
+        ],
+        "mods": {
+          "attack": 0.04
+        }
+      },
+      {
+        "id": "complete_darkness",
+        "name": "Complete Darkness",
+        "description": "Perfect darkness reduces visibility for both teams.",
+        "duration": 4,
+        "priority": 60,
+        "conflicts": [
+          "center_stage",
+          "spotlight",
+          "mirror_stage",
+          "silent_audience",
+          "standing_ovation",
+          "mechanical_stage",
+          "shadow_theatre",
+          "comedy_act",
+          "grand_finale",
+          "rehearsal_stage",
+          "lantern_interlude",
+          "center_stage_specialty",
+          "spotlight_specialty",
+          "mirror_stage_specialty",
+          "silent_audience_specialty",
+          "standing_ovation_specialty",
+          "mechanical_stage_specialty",
+          "shadow_theatre_specialty",
+          "comedy_act_specialty",
+          "grand_finale_specialty",
+          "rehearsal_stage_specialty",
+          "lantern_interlude_specialty"
+        ],
+        "mods": {
+          "accuracy": -0.07,
+          "evasion": 0.05
+        }
+      },
+      {
+        "id": "complete_darkness_specialty",
+        "name": "Complete Darkness · Stage Expertise",
+        "description": "Performers trained for this stage receive a small additional bonus.",
+        "duration": 4,
+        "priority": 50,
+        "classes": [
+          "shadow_performer",
+          "spirit_medium",
+          "illusionist"
+        ],
+        "conflicts": [
+          "center_stage_specialty",
+          "spotlight_specialty",
+          "mirror_stage_specialty",
+          "silent_audience_specialty",
+          "standing_ovation_specialty",
+          "mechanical_stage_specialty",
+          "shadow_theatre_specialty",
+          "comedy_act_specialty",
+          "grand_finale_specialty",
+          "rehearsal_stage_specialty",
+          "lantern_interlude_specialty"
+        ],
+        "mods": {
+          "accuracy": 0.04
+        }
+      },
+      {
+        "id": "mirror_stage",
+        "name": "Mirror Stage",
+        "description": "Reflections reward a small defensive advantage.",
+        "duration": 4,
+        "priority": 60,
+        "conflicts": [
+          "center_stage",
+          "spotlight",
+          "complete_darkness",
+          "silent_audience",
+          "standing_ovation",
+          "mechanical_stage",
+          "shadow_theatre",
+          "comedy_act",
+          "grand_finale",
+          "rehearsal_stage",
+          "lantern_interlude",
+          "center_stage_specialty",
+          "spotlight_specialty",
+          "complete_darkness_specialty",
+          "silent_audience_specialty",
+          "standing_ovation_specialty",
+          "mechanical_stage_specialty",
+          "shadow_theatre_specialty",
+          "comedy_act_specialty",
+          "grand_finale_specialty",
+          "rehearsal_stage_specialty",
+          "lantern_interlude_specialty"
+        ],
+        "mods": {
+          "evasion": 0.065,
+          "status_accuracy": 0.03
+        }
+      },
+      {
+        "id": "mirror_stage_specialty",
+        "name": "Mirror Stage · Stage Expertise",
+        "description": "Performers trained for this stage receive a small additional bonus.",
+        "duration": 4,
+        "priority": 50,
+        "classes": [
+          "mirror_illusionist",
+          "illusionist",
+          "mask_weaver"
+        ],
+        "conflicts": [
+          "center_stage_specialty",
+          "spotlight_specialty",
+          "complete_darkness_specialty",
+          "silent_audience_specialty",
+          "standing_ovation_specialty",
+          "mechanical_stage_specialty",
+          "shadow_theatre_specialty",
+          "comedy_act_specialty",
+          "grand_finale_specialty",
+          "rehearsal_stage_specialty",
+          "lantern_interlude_specialty"
+        ],
+        "mods": {
+          "attack": 0.04
+        }
+      },
+      {
+        "id": "silent_audience",
+        "name": "Silent Audience",
+        "description": "Audience enthusiasm is harder to build in silence.",
+        "duration": 2,
+        "priority": 60,
+        "conflicts": [
+          "center_stage",
+          "spotlight",
+          "complete_darkness",
+          "mirror_stage",
+          "standing_ovation",
+          "mechanical_stage",
+          "shadow_theatre",
+          "comedy_act",
+          "grand_finale",
+          "rehearsal_stage",
+          "lantern_interlude",
+          "center_stage_specialty",
+          "spotlight_specialty",
+          "complete_darkness_specialty",
+          "mirror_stage_specialty",
+          "standing_ovation_specialty",
+          "mechanical_stage_specialty",
+          "shadow_theatre_specialty",
+          "comedy_act_specialty",
+          "grand_finale_specialty",
+          "rehearsal_stage_specialty",
+          "lantern_interlude_specialty"
+        ],
+        "mods": {
+          "healing": -0.025
+        },
+        "audience_delta": -1
+      },
+      {
+        "id": "silent_audience_specialty",
+        "name": "Silent Audience · Stage Expertise",
+        "description": "Performers trained for this stage receive a small additional bonus.",
+        "duration": 2,
+        "priority": 50,
+        "classes": [
+          "mime",
+          "storyteller",
+          "stage_actor"
+        ],
+        "conflicts": [
+          "center_stage_specialty",
+          "spotlight_specialty",
+          "complete_darkness_specialty",
+          "mirror_stage_specialty",
+          "standing_ovation_specialty",
+          "mechanical_stage_specialty",
+          "shadow_theatre_specialty",
+          "comedy_act_specialty",
+          "grand_finale_specialty",
+          "rehearsal_stage_specialty",
+          "lantern_interlude_specialty"
+        ],
+        "mods": {
+          "status_resistance": 0.045
+        }
+      },
+      {
+        "id": "standing_ovation",
+        "name": "Standing Ovation",
+        "description": "The audience rewards team support and recovery.",
+        "duration": 2,
+        "priority": 80,
+        "conflicts": [
+          "center_stage",
+          "spotlight",
+          "complete_darkness",
+          "mirror_stage",
+          "silent_audience",
+          "mechanical_stage",
+          "shadow_theatre",
+          "comedy_act",
+          "grand_finale",
+          "rehearsal_stage",
+          "lantern_interlude",
+          "center_stage_specialty",
+          "spotlight_specialty",
+          "complete_darkness_specialty",
+          "mirror_stage_specialty",
+          "silent_audience_specialty",
+          "mechanical_stage_specialty",
+          "shadow_theatre_specialty",
+          "comedy_act_specialty",
+          "grand_finale_specialty",
+          "rehearsal_stage_specialty",
+          "lantern_interlude_specialty"
+        ],
+        "mods": {
+          "healing": 0.12,
+          "defense": 0.045
+        },
+        "resource_regen": {
+          "stage_presence": 1,
+          "focus": 1
+        },
+        "clear_statuses": [
+          "stage_fright"
+        ],
+        "blocked_statuses": [
+          "terrified"
+        ]
+      },
+      {
+        "id": "standing_ovation_specialty",
+        "name": "Standing Ovation · Stage Expertise",
+        "description": "Performers trained for this stage receive a small additional bonus.",
+        "duration": 2,
+        "priority": 50,
+        "classes": [
+          "ringmaster",
+          "comedian",
+          "storyteller",
+          "stage_actor",
+          "costume_designer"
+        ],
+        "conflicts": [
+          "center_stage_specialty",
+          "spotlight_specialty",
+          "complete_darkness_specialty",
+          "mirror_stage_specialty",
+          "silent_audience_specialty",
+          "mechanical_stage_specialty",
+          "shadow_theatre_specialty",
+          "comedy_act_specialty",
+          "grand_finale_specialty",
+          "rehearsal_stage_specialty",
+          "lantern_interlude_specialty"
+        ],
+        "mods": {
+          "accuracy": 0.04
+        }
+      },
+      {
+        "id": "mechanical_stage",
+        "name": "Mechanical Stage",
+        "description": "Mechanical equipment makes precision and preparation easier.",
+        "duration": 4,
+        "priority": 60,
+        "conflicts": [
+          "center_stage",
+          "spotlight",
+          "complete_darkness",
+          "mirror_stage",
+          "silent_audience",
+          "standing_ovation",
+          "shadow_theatre",
+          "comedy_act",
+          "grand_finale",
+          "rehearsal_stage",
+          "lantern_interlude",
+          "center_stage_specialty",
+          "spotlight_specialty",
+          "complete_darkness_specialty",
+          "mirror_stage_specialty",
+          "silent_audience_specialty",
+          "standing_ovation_specialty",
+          "shadow_theatre_specialty",
+          "comedy_act_specialty",
+          "grand_finale_specialty",
+          "rehearsal_stage_specialty",
+          "lantern_interlude_specialty"
+        ],
+        "mods": {
+          "accuracy": 0.06,
+          "status_resistance": 0.04
+        },
+        "resource_regen": {
+          "mechanical_energy": 1
+        }
+      },
+      {
+        "id": "mechanical_stage_specialty",
+        "name": "Mechanical Stage · Stage Expertise",
+        "description": "Performers trained for this stage receive a small additional bonus.",
+        "duration": 4,
+        "priority": 50,
+        "classes": [
+          "puppeteer",
+          "marionette_performer",
+          "clockwork_artisan",
+          "prop_master",
+          "costume_designer",
+          "stage_technician"
+        ],
+        "conflicts": [
+          "center_stage_specialty",
+          "spotlight_specialty",
+          "complete_darkness_specialty",
+          "mirror_stage_specialty",
+          "silent_audience_specialty",
+          "standing_ovation_specialty",
+          "shadow_theatre_specialty",
+          "comedy_act_specialty",
+          "grand_finale_specialty",
+          "rehearsal_stage_specialty",
+          "lantern_interlude_specialty"
+        ],
+        "mods": {
+          "accuracy": 0.04
+        }
+      },
+      {
+        "id": "shadow_theatre",
+        "name": "Shadow Theatre",
+        "description": "Uncertain outlines reward careful control.",
+        "duration": 4,
+        "priority": 60,
+        "conflicts": [
+          "center_stage",
+          "spotlight",
+          "complete_darkness",
+          "mirror_stage",
+          "silent_audience",
+          "standing_ovation",
+          "mechanical_stage",
+          "comedy_act",
+          "grand_finale",
+          "rehearsal_stage",
+          "lantern_interlude",
+          "center_stage_specialty",
+          "spotlight_specialty",
+          "complete_darkness_specialty",
+          "mirror_stage_specialty",
+          "silent_audience_specialty",
+          "standing_ovation_specialty",
+          "mechanical_stage_specialty",
+          "comedy_act_specialty",
+          "grand_finale_specialty",
+          "rehearsal_stage_specialty",
+          "lantern_interlude_specialty"
+        ],
+        "mods": {
+          "status_accuracy": 0.07
+        }
+      },
+      {
+        "id": "shadow_theatre_specialty",
+        "name": "Shadow Theatre · Stage Expertise",
+        "description": "Performers trained for this stage receive a small additional bonus.",
+        "duration": 4,
+        "priority": 50,
+        "classes": [
+          "illusionist",
+          "mirror_illusionist",
+          "shadow_performer",
+          "hypnotist",
+          "mentalist",
+          "fortune_teller",
+          "spirit_medium",
+          "mask_weaver"
+        ],
+        "conflicts": [
+          "center_stage_specialty",
+          "spotlight_specialty",
+          "complete_darkness_specialty",
+          "mirror_stage_specialty",
+          "silent_audience_specialty",
+          "standing_ovation_specialty",
+          "mechanical_stage_specialty",
+          "comedy_act_specialty",
+          "grand_finale_specialty",
+          "rehearsal_stage_specialty",
+          "lantern_interlude_specialty"
+        ],
+        "mods": {
+          "attack": 0.04
+        }
+      },
+      {
+        "id": "comedy_act",
+        "name": "Comedy Act",
+        "description": "A lighter act restores confidence and agility.",
+        "duration": 4,
+        "priority": 60,
+        "conflicts": [
+          "center_stage",
+          "spotlight",
+          "complete_darkness",
+          "mirror_stage",
+          "silent_audience",
+          "standing_ovation",
+          "mechanical_stage",
+          "shadow_theatre",
+          "grand_finale",
+          "rehearsal_stage",
+          "lantern_interlude",
+          "center_stage_specialty",
+          "spotlight_specialty",
+          "complete_darkness_specialty",
+          "mirror_stage_specialty",
+          "silent_audience_specialty",
+          "standing_ovation_specialty",
+          "mechanical_stage_specialty",
+          "shadow_theatre_specialty",
+          "grand_finale_specialty",
+          "rehearsal_stage_specialty",
+          "lantern_interlude_specialty"
+        ],
+        "mods": {
+          "evasion": 0.035,
+          "healing": 0.06
+        }
+      },
+      {
+        "id": "comedy_act_specialty",
+        "name": "Comedy Act · Stage Expertise",
+        "description": "Performers trained for this stage receive a small additional bonus.",
+        "duration": 4,
+        "priority": 50,
+        "classes": [
+          "clown",
+          "harlequin",
+          "jester",
+          "comedian",
+          "mime"
+        ],
+        "conflicts": [
+          "center_stage_specialty",
+          "spotlight_specialty",
+          "complete_darkness_specialty",
+          "mirror_stage_specialty",
+          "silent_audience_specialty",
+          "standing_ovation_specialty",
+          "mechanical_stage_specialty",
+          "shadow_theatre_specialty",
+          "grand_finale_specialty",
+          "rehearsal_stage_specialty",
+          "lantern_interlude_specialty"
+        ],
+        "mods": {
+          "accuracy": 0.04
+        }
+      },
+      {
+        "id": "grand_finale",
+        "name": "Grand Finale",
+        "description": "The finishing sequence rewards committed performances.",
+        "duration": 4,
+        "priority": 60,
+        "conflicts": [
+          "center_stage",
+          "spotlight",
+          "complete_darkness",
+          "mirror_stage",
+          "silent_audience",
+          "standing_ovation",
+          "mechanical_stage",
+          "shadow_theatre",
+          "comedy_act",
+          "rehearsal_stage",
+          "lantern_interlude",
+          "center_stage_specialty",
+          "spotlight_specialty",
+          "complete_darkness_specialty",
+          "mirror_stage_specialty",
+          "silent_audience_specialty",
+          "standing_ovation_specialty",
+          "mechanical_stage_specialty",
+          "shadow_theatre_specialty",
+          "comedy_act_specialty",
+          "rehearsal_stage_specialty",
+          "lantern_interlude_specialty"
+        ],
+        "mods": {
+          "attack": 0.08,
+          "initiative": 0.035
+        },
+        "resource_regen": {
+          "suspense": 1
+        }
+      },
+      {
+        "id": "grand_finale_specialty",
+        "name": "Grand Finale · Stage Expertise",
+        "description": "Performers trained for this stage receive a small additional bonus.",
+        "duration": 4,
+        "priority": 50,
+        "classes": [
+          "ringmaster",
+          "illusionist",
+          "acrobat",
+          "trapeze_artist",
+          "strongman"
+        ],
+        "conflicts": [
+          "center_stage_specialty",
+          "spotlight_specialty",
+          "complete_darkness_specialty",
+          "mirror_stage_specialty",
+          "silent_audience_specialty",
+          "standing_ovation_specialty",
+          "mechanical_stage_specialty",
+          "shadow_theatre_specialty",
+          "comedy_act_specialty",
+          "rehearsal_stage_specialty",
+          "lantern_interlude_specialty"
+        ],
+        "mods": {
+          "attack": 0.04
+        }
+      },
+      {
+        "id": "rehearsal_stage",
+        "name": "Rehearsal Stage",
+        "description": "A measured rehearsal improves precision and focus.",
+        "duration": 4,
+        "priority": 60,
+        "conflicts": [
+          "center_stage",
+          "spotlight",
+          "complete_darkness",
+          "mirror_stage",
+          "silent_audience",
+          "standing_ovation",
+          "mechanical_stage",
+          "shadow_theatre",
+          "comedy_act",
+          "grand_finale",
+          "lantern_interlude",
+          "center_stage_specialty",
+          "spotlight_specialty",
+          "complete_darkness_specialty",
+          "mirror_stage_specialty",
+          "silent_audience_specialty",
+          "standing_ovation_specialty",
+          "mechanical_stage_specialty",
+          "shadow_theatre_specialty",
+          "comedy_act_specialty",
+          "grand_finale_specialty",
+          "lantern_interlude_specialty"
+        ],
+        "mods": {
+          "accuracy": 0.055
+        }
+      },
+      {
+        "id": "rehearsal_stage_specialty",
+        "name": "Rehearsal Stage · Stage Expertise",
+        "description": "Performers trained for this stage receive a small additional bonus.",
+        "duration": 4,
+        "priority": 50,
+        "classes": [
+          "puppeteer",
+          "marionette_performer",
+          "clockwork_artisan",
+          "prop_master",
+          "costume_designer",
+          "stage_technician"
+        ],
+        "conflicts": [
+          "center_stage_specialty",
+          "spotlight_specialty",
+          "complete_darkness_specialty",
+          "mirror_stage_specialty",
+          "silent_audience_specialty",
+          "standing_ovation_specialty",
+          "mechanical_stage_specialty",
+          "shadow_theatre_specialty",
+          "comedy_act_specialty",
+          "grand_finale_specialty",
+          "lantern_interlude_specialty"
+        ],
+        "mods": {
+          "status_resistance": 0.045
+        }
+      },
+      {
+        "id": "lantern_interlude",
+        "name": "Lantern Interlude",
+        "description": "A gentle lantern scene rewards supernatural support.",
+        "duration": 4,
+        "priority": 60,
+        "conflicts": [
+          "center_stage",
+          "spotlight",
+          "complete_darkness",
+          "mirror_stage",
+          "silent_audience",
+          "standing_ovation",
+          "mechanical_stage",
+          "shadow_theatre",
+          "comedy_act",
+          "grand_finale",
+          "rehearsal_stage",
+          "center_stage_specialty",
+          "spotlight_specialty",
+          "complete_darkness_specialty",
+          "mirror_stage_specialty",
+          "silent_audience_specialty",
+          "standing_ovation_specialty",
+          "mechanical_stage_specialty",
+          "shadow_theatre_specialty",
+          "comedy_act_specialty",
+          "grand_finale_specialty",
+          "rehearsal_stage_specialty"
+        ],
+        "mods": {
+          "status_resistance": 0.06
+        }
+      },
+      {
+        "id": "lantern_interlude_specialty",
+        "name": "Lantern Interlude · Stage Expertise",
+        "description": "Performers trained for this stage receive a small additional bonus.",
+        "duration": 4,
+        "priority": 50,
+        "classes": [
+          "spirit_medium",
+          "fortune_teller",
+          "mask_weaver"
+        ],
+        "conflicts": [
+          "center_stage_specialty",
+          "spotlight_specialty",
+          "complete_darkness_specialty",
+          "mirror_stage_specialty",
+          "silent_audience_specialty",
+          "standing_ovation_specialty",
+          "mechanical_stage_specialty",
+          "shadow_theatre_specialty",
+          "comedy_act_specialty",
+          "grand_finale_specialty",
+          "rehearsal_stage_specialty"
+        ],
+        "mods": {
+          "status_resistance": 0.045
+        }
+      }
+    ],
+    "replace_active_on_layer": true,
+    "default_scene": "carnival_grounds",
+    "signal_resource": "stage_presence",
+    "audience": {
+      "resource": "applause",
+      "profiles": [
+        {
+          "id": "adult_variety",
+          "name": "Children-Free Adult Variety Audience",
+          "ops": [
+            "damage",
+            "heal",
+            "shield"
+          ],
+          "classes": [
+            "ringmaster",
+            "clown",
+            "harlequin",
+            "jester",
+            "comedian",
+            "mime",
+            "storyteller",
+            "stage_actor"
+          ]
+        },
+        {
+          "id": "mystery_enthusiasts",
+          "name": "Mystery Enthusiasts",
+          "ops": [
+            "status",
+            "mimic",
+            "dispel"
+          ],
+          "classes": [
+            "illusionist",
+            "mirror_illusionist",
+            "shadow_performer",
+            "hypnotist",
+            "mentalist",
+            "fortune_teller"
+          ]
+        },
+        {
+          "id": "comedy_audience",
+          "name": "Comedy Audience",
+          "ops": [
+            "heal",
+            "mimic",
+            "status"
+          ],
+          "classes": [
+            "clown",
+            "harlequin",
+            "jester",
+            "comedian",
+            "mime"
+          ]
+        },
+        {
+          "id": "theatre_critics",
+          "name": "Theatre Critics",
+          "ops": [
+            "cleanse",
+            "resource",
+            "shield"
+          ],
+          "classes": [
+            "ringmaster",
+            "storyteller",
+            "stage_actor",
+            "costume_designer"
+          ]
+        },
+        {
+          "id": "acrobatics_fans",
+          "name": "Acrobatics Fans",
+          "ops": [
+            "damage",
+            "extra_action",
+            "shield"
+          ],
+          "classes": [
+            "acrobat",
+            "trapeze_artist",
+            "tightrope_walker",
+            "contortionist",
+            "strongman",
+            "escape_artist",
+            "juggler",
+            "stunt_performer"
+          ]
+        },
+        {
+          "id": "supernatural_enthusiasts",
+          "name": "Supernatural Enthusiasts",
+          "ops": [
+            "shapeshift",
+            "summon",
+            "status"
+          ],
+          "classes": [
+            "illusionist",
+            "mirror_illusionist",
+            "shadow_performer",
+            "hypnotist",
+            "mentalist",
+            "fortune_teller",
+            "spirit_medium",
+            "mask_weaver",
+            "puppeteer"
+          ]
+        },
+        {
+          "id": "aristocratic_audience",
+          "name": "Aristocratic Audience",
+          "ops": [
+            "shield",
+            "heal",
+            "resource"
+          ],
+          "classes": [
+            "ringmaster",
+            "mask_weaver",
+            "costume_designer",
+            "fortune_teller"
+          ]
+        },
+        {
+          "id": "curious_villagers",
+          "name": "Curious Villagers",
+          "ops": [
+            "summon",
+            "cleanse",
+            "resource"
+          ],
+          "classes": [
+            "puppeteer",
+            "marionette_performer",
+            "clockwork_artisan",
+            "prop_master",
+            "costume_designer",
+            "stage_technician"
+          ]
+        }
+      ],
+      "rule_profiles": {
+        "center_stage": "adult_variety",
+        "spotlight": "theatre_critics",
+        "complete_darkness": "mystery_enthusiasts",
+        "mirror_stage": "mystery_enthusiasts",
+        "silent_audience": "theatre_critics",
+        "standing_ovation": "adult_variety",
+        "mechanical_stage": "curious_villagers",
+        "shadow_theatre": "supernatural_enthusiasts",
+        "comedy_act": "comedy_audience",
+        "grand_finale": "acrobatics_fans",
+        "rehearsal_stage": "curious_villagers",
+        "lantern_interlude": "aristocratic_audience"
+      },
+      "default_profile": "adult_variety"
+    }
+  },
+  "operations": {
+    "opt_in": true,
+    "intel_resource": "focus",
+    "influence_resource": "applause",
+    "rating_resource": "applause",
+    "team_intel_max": 20,
+    "team_intel_start": 0,
+    "team_influence_max": 20,
+    "team_influence_start": 0,
+    "exposure_start": 0,
+    "exposure_thresholds": [
+      {
+        "id": "off_stage",
+        "name": "Off Stage",
+        "at": 0,
+        "description": "Temporary pressure during a stage performance.",
+        "mods": {},
+        "opponent_intel": 0
+      },
+      {
+        "id": "observed",
+        "name": "Being Watched",
+        "at": 35,
+        "description": "Temporary pressure during a stage performance.",
+        "mods": {},
+        "opponent_intel": 0
+      },
+      {
+        "id": "overexposed",
+        "name": "Public Pressure",
+        "at": 70,
+        "description": "Temporary pressure during a stage performance.",
+        "mods": {
+          "evasion": -0.025
+        },
+        "opponent_intel": 0
+      }
+    ],
+    "negotiation": {
+      "enabled": true,
+      "round_limit": 12,
+      "goal": 14
+    }
+  }
+}

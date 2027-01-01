@@ -1,0 +1,328 @@
+{
+  "basic_type": "physical",
+  "basic_name": "Standard Strike",
+  "disarm_types": [
+    "ballistic",
+    "physical"
+  ],
+  "revive_cap": 1,
+  "enforce_ability_classes": true,
+  "effect_aware_ai": true,
+  "attrition": {
+    "start": 12,
+    "damage_per_round": 0.045,
+    "damage_cap": 0.85,
+    "recovery_per_round": 0.075,
+    "recovery_cap": 0.8
+  },
+  "max_combo_chain": 2,
+  "status_combos": [
+    {
+      "id": "conductive_surge",
+      "name": "Conductive Surge",
+      "required_statuses": [
+        "drenched"
+      ],
+      "damage_types": [
+        "electrical"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.18,
+      "effects": [
+        {
+          "op": "status",
+          "status": "ionized",
+          "duration": 1,
+          "chance": 0.65
+        }
+      ],
+      "consume_statuses": [
+        "drenched"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "shatter",
+      "name": "Shatter",
+      "required_statuses": [
+        "frozen"
+      ],
+      "damage_types": [
+        "physical",
+        "kinetic"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.2,
+      "effects": [
+        {
+          "op": "damage",
+          "type": "frost",
+          "power": 0.16
+        }
+      ],
+      "consume_statuses": [
+        "frozen"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "firestorm",
+      "name": "Firestorm",
+      "required_statuses": [
+        "burning"
+      ],
+      "damage_types": [
+        "wind"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.18,
+      "effects": [
+        {
+          "op": "damage",
+          "type": "fire",
+          "power": 0.2
+        }
+      ],
+      "consume_statuses": [
+        "burning"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "tactical_execution",
+      "name": "Tactical Execution",
+      "required_statuses": [
+        "marked"
+      ],
+      "damage_types": [
+        "ballistic",
+        "physical",
+        "kinetic"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.17,
+      "effects": [
+        {
+          "op": "status",
+          "status": "exposed",
+          "duration": 1,
+          "chance": 0.55
+        }
+      ],
+      "consume_statuses": [
+        "marked"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "energy_overload",
+      "name": "Energy Overload",
+      "required_statuses": [
+        "ionized"
+      ],
+      "damage_types": [
+        "energy"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.17,
+      "effects": [
+        {
+          "op": "damage",
+          "type": "electrical",
+          "power": 0.17
+        }
+      ],
+      "consume_statuses": [
+        "ionized"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "compression_impact",
+      "name": "Compression Impact",
+      "required_statuses": [
+        "gravitational_lock"
+      ],
+      "damage_types": [
+        "kinetic",
+        "physical"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.18,
+      "effects": [
+        {
+          "op": "status",
+          "status": "gravitational_crush",
+          "duration": 2,
+          "chance": 0.55
+        }
+      ],
+      "consume_statuses": [
+        "gravitational_lock"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "mental_collapse",
+      "name": "Mental Collapse",
+      "required_statuses": [
+        "psychic_disruption"
+      ],
+      "damage_types": [
+        "psychic",
+        "arcane"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.16,
+      "effects": [
+        {
+          "op": "status",
+          "status": "mind_disrupted",
+          "duration": 1,
+          "chance": 0.6
+        }
+      ],
+      "consume_statuses": [
+        "psychic_disruption"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "armor_fracture",
+      "name": "Armor Fracture",
+      "required_statuses": [
+        "corroded"
+      ],
+      "damage_types": [
+        "physical"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.17,
+      "effects": [
+        {
+          "op": "status",
+          "status": "exposed",
+          "duration": 2,
+          "chance": 0.55
+        }
+      ],
+      "consume_statuses": [
+        "corroded"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "unshielded_impact",
+      "name": "Unshielded Impact",
+      "required_statuses": [
+        "shield_break"
+      ],
+      "damage_types": [
+        "energy"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.19,
+      "effects": [
+        {
+          "op": "damage",
+          "type": "energy",
+          "power": 0.16
+        }
+      ],
+      "consume_statuses": [
+        "shield_break"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "temporal_collision",
+      "name": "Temporal Collision",
+      "required_statuses": [
+        "temporal_lock"
+      ],
+      "damage_types": [
+        "kinetic",
+        "temporal"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.16,
+      "effects": [
+        {
+          "op": "drain_ap",
+          "power": 1
+        }
+      ],
+      "consume_statuses": [
+        "temporal_lock"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    }
+  ],
+  "forms": [
+    {
+      "id": "as_shape_guard",
+      "name": "Guardian Form",
+      "mods": {
+        "defense": 0.2,
+        "attack": -0.08
+      },
+      "abilities": [
+        "as_shapeshifter_armor_morph",
+        "as_shapeshifter_reactive_shell"
+      ],
+      "replace_abilities": false
+    },
+    {
+      "id": "as_shape_hunter",
+      "name": "Hunter Form",
+      "mods": {
+        "initiative": 0.17,
+        "evasion": 0.1,
+        "defense": -0.08
+      },
+      "abilities": [
+        "as_shapeshifter_morphing_talon",
+        "as_shapeshifter_fluid_ambush"
+      ],
+      "replace_abilities": false
+    },
+    {
+      "id": "as_shape_mender",
+      "name": "Mender Form",
+      "mods": {
+        "defense": 0.1,
+        "attack": -0.1,
+        "healing": 0.12
+      },
+      "abilities": [
+        "as_shapeshifter_regrowth_pulse",
+        "as_shapeshifter_adaptive_strike"
+      ],
+      "replace_abilities": false
+    },
+    {
+      "id": "as_shape_striker",
+      "name": "Prime Form",
+      "mods": {
+        "attack": 0.2,
+        "initiative": 0.09,
+        "defense": -0.1
+      },
+      "abilities": [
+        "as_shapeshifter_adaptive_strike",
+        "as_shapeshifter_fluid_ambush"
+      ],
+      "replace_abilities": false
+    }
+  ]
+}

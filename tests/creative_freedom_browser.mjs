@@ -1,0 +1,62 @@
+import {chromium} from '../.browsers/node_modules/playwright-core/index.mjs';
+import serverChromium from '../.browsers/node_modules/@sparticuz/chromium/build/index.js';
+import assert from 'node:assert/strict';
+const url=process.env.WB_FREEDOM_URL??'http://127.0.0.1:19086';
+const browser=await chromium.launch({executablePath:process.env.CHROMIUM||await serverChromium.executablePath(),args:['--no-sandbox','--disable-dev-shm-usage','--disable-gpu']});
+const page=await browser.newPage({viewport:{width:1450,height:1000},acceptDownloads:true});page.setDefaultTimeout(45000);
+const errors=[],outside=[];page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>{if(/^https?:/.test(r.url())&&!r.url().startsWith(url))outside.push(r.url())});page.on('dialog',d=>d.accept());
+const click=(s,n)=>s.getByRole('button',{name:n,exact:true}).click();
+const call=(path,method='GET',body)=>page.evaluate(async({path,method,body})=>{const h={};const auth=await fetch('/api/auth/me');if(auth.ok)h['X-UD-Profile']=(await auth.json()).id;if(body!==undefined)h['Content-Type']='application/json';const r=await fetch('/api'+path,{method,headers:h,body:body===undefined?undefined:JSON.stringify(body)});return [r.status,await r.json()]},{path,method,body});
+const ok=async(...args)=>{const [s,r]=await call(...args);assert.ok(s<400,JSON.stringify(r));return r};
+const expand=async(s,txt)=>{const el=s.getByText(txt,{exact:true}).first();if(!await el.evaluate(e=>e.parentElement.open))await el.click()};
+try{
+ await page.goto(url,{waitUntil:'domcontentloaded'});await page.getByLabel('Username',{exact:true}).waitFor();console.log('Login loaded');
+ // First installation may start directly in registration; otherwise open it.
+ if(await page.getByRole('button',{name:'Create an account',exact:true}).count())await click(page,'Create an account');
+ await page.locator('input[name=module_id][value="underworld-dynasty"]').check();
+ await page.getByLabel('Username',{exact:true}).fill('creative-browser-'+Date.now());
+ await page.getByLabel('Password',{exact:true}).fill('test-password-123');
+ await page.getByLabel('Game mode').selectOption('custom');
+ const reg=page.locator('.cg-registration');await reg.waitFor();await expand(page,'Customize initial rules (optional)');
+ await reg.locator('.cg-table table').waitFor();console.log('Registration rules loaded');
+ const d=await ok('/custom-game/defaults?module_id=underworld-dynasty');
+ const token=d.metadata.tokens[0],ranks=d.metadata.ranks,standard=reg.locator('.cg-table tbody tr').first();
+ for(const r of ranks)await standard.getByLabel(token.name+' '+r.name+' %',{exact:true}).fill(r.rank===Math.max(...ranks.map(r=>r.rank))?'100':'0');
+ await expand(reg,'Pity protection');
+ console.log('Probability inputs edited');const pity=reg.locator('.cg-pity').first();await pity.getByRole('checkbox',{name:'Enabled',exact:true}).uncheck();
+ await expand(reg,'Starter resources');await reg.getByRole('spinbutton',{name:token.name,exact:true}).fill('12');
+ assert.equal(await page.getByRole('button',{name:'Create account',exact:true}).isDisabled(),true);
+ await click(reg,'Validate and apply to new profile');
+ await reg.getByText('Validated rules will be used at registration.',{exact:true}).waitFor();await click(page,'Create account');
+ await page.locator('nav').waitFor();console.log('Registered');let me=await ok('/auth/me');assert.equal(me.game_mode,'custom');assert.equal(me.recruit_tokens[token.id],12);
+ let actual=await ok('/custom-game');assert.equal(actual.rules.recruitment.rarity_probabilities[token.id][String(ranks.at(-1).rank)],100);
+ assert.equal(actual.rules.recruitment.pity[token.id].enabled,false);
+ await page.locator('nav').getByRole('button',{name:'Settings',exact:true}).first().click();
+ let panel=page.getByTestId('custom-game-panel');await panel.locator('.cg-table').waitFor();
+ await expand(panel,'Difficulty');await panel.locator('details').filter({has:page.locator('summary').filter({hasText:/^Difficulty$/})}).last().locator('select').first().selectOption('nightmare');
+ await expand(panel,'Combat rewards');await panel.getByLabel('Character XP multiplier',{exact:true}).first().fill('2');
+ await click(panel,'Preview changes');await panel.getByText('Rules validated.',{exact:true}).waitFor();await click(panel,'Save rules');
+ await panel.getByText('Rules saved.',{exact:true}).waitFor();console.log('Rules saved');actual=await ok('/custom-game');assert.equal(actual.revision,2);assert.equal(actual.rules.difficulty.preset,'nightmare');assert.equal(actual.rules.rewards.default.xp,2);
+ await expand(panel,'Rule presets');await panel.getByLabel('Preset name',{exact:true}).fill('Browser preset');await click(panel,'Save draft as preset');
+ await panel.getByText('Preset saved.',{exact:true}).waitFor();assert.equal((await ok('/custom-game')).presets.length,1);
+ const [download]=await Promise.all([page.waitForEvent('download'),click(panel,'Export draft JSON')]);assert.equal(download.suggestedFilename(),'worldbound-custom-rules.json');
+ const bytes=Buffer.from(JSON.stringify({schema_version:1,module_id:'underworld-dynasty',name:'Imported Browser preset',rules:actual.rules}));
+ await panel.getByLabel('Import preset JSON',{exact:true}).setInputFiles({name:'rules.json',mimeType:'application/json',buffer:bytes});
+ await panel.getByText('Preset imported. Load and preview it to apply.',{exact:true}).waitFor();assert.equal((await ok('/custom-game')).presets.length,2);
+ await click(panel,'Reset to module defaults');await panel.getByText('Module defaults restored.',{exact:true}).waitFor();assert.equal((await ok('/auth/me')).recruit_tokens[token.id],12);
+ // New UI retains original progress and shows a versioned prompt from the actual mapped graph.
+ const inspect=await ok('/flux/preview','POST',{category:'character_portrait',module_id:'underworld-dynasty',seed:42,subject:{archetype:'brawler'}});
+ assert.equal(inspect.prompt_version,'1.20');assert.ok(inspect.prompt&&inspect.template_id&&inspect.age);
+ assert.ok(inspect.workflow||inspect.graph);
+ // New targeting selector rendered and version is accepted by the real estimate endpoint.
+ const estimate=await ok('/art-direction/rule-selection/estimate','POST',{prompt_version:'missing',include_missing:true,all_characters:true,categories:['character_portrait']});
+ assert.equal(typeof estimate.count,'number');
+ const manager=page.getByTestId('art-rule-manager');await manager.waitFor();
+ const studio=page.locator('.generation-studio');await studio.getByRole('tab',{name:'FLUX test lab',exact:true}).click();await studio.getByRole('button',{name:'Preview workflow and prompt',exact:true}).click();await studio.getByTestId('prompt-diagnostics').waitFor();assert.match(await studio.getByTestId('prompt-diagnostics').innerText(),/Prompt version.*1.20/s);
+ await page.screenshot({path:'test-output/creative-freedom-settings.png'});
+ await page.setViewportSize({width:480,height:950});
+ await page.screenshot({path:'test-output/creative-freedom-mobile.png'});
+ assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+3),'Horizontal overflow on mobile');
+ assert.deepEqual(errors,[]);assert.deepEqual(outside,[]);
+ console.log('PASS real Chromium: Custom registration, dirty guard, flexible rank and starter grant, configure difficulty/rewards, preview/save, presets JSON import/export, reset without token loss, real workflow prompt/version, mobile and no external network requests');
+}catch(e){console.error(errors);console.error((await page.locator('body').innerText()).slice(0,6000));throw e}finally{await browser.close()}

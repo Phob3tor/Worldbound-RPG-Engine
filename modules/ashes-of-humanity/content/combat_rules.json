@@ -1,0 +1,225 @@
+{
+  "basic_type": "physical",
+  "basic_name": "Standard Strike",
+  "disarm_types": [
+    "ballistic",
+    "physical",
+    "slashing",
+    "piercing",
+    "blunt",
+    "explosive"
+  ],
+  "revive_cap": 1,
+  "enforce_ability_classes": true,
+  "effect_aware_ai": true,
+  "attrition": {
+    "start": 12,
+    "damage_per_round": 0.045,
+    "damage_cap": 0.85,
+    "recovery_per_round": 0.075,
+    "recovery_cap": 0.8
+  },
+  "status_combos": [
+    {
+      "id": "ah_combo_0",
+      "name": "Conductive Ruins",
+      "required_statuses": [
+        "wet"
+      ],
+      "damage_types": [
+        "electrical"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.15,
+      "effects": [
+        {
+          "op": "status",
+          "status": "shocked",
+          "duration": 1,
+          "chance": 0.72
+        }
+      ],
+      "consume_statuses": [
+        "wet"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "ah_combo_1",
+      "name": "Cracked Protection",
+      "required_statuses": [
+        "corroded"
+      ],
+      "damage_types": [
+        "piercing"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.18,
+      "effects": [
+        {
+          "op": "status",
+          "status": "exposed",
+          "duration": 1,
+          "chance": 0.72
+        }
+      ],
+      "consume_statuses": [
+        "corroded"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "ah_combo_2",
+      "name": "Vulnerable Structure",
+      "required_statuses": [
+        "fractured"
+      ],
+      "damage_types": [
+        "blunt"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.15,
+      "effects": [
+        {
+          "op": "status",
+          "status": "weakened",
+          "duration": 1,
+          "chance": 0.72
+        }
+      ],
+      "consume_statuses": [
+        "fractured"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "ah_combo_3",
+      "name": "Spore Reaction",
+      "required_statuses": [
+        "spore_infection"
+      ],
+      "damage_types": [
+        "chemical"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.14,
+      "effects": [
+        {
+          "op": "status",
+          "status": "contaminated",
+          "duration": 1,
+          "chance": 0.72
+        }
+      ],
+      "consume_statuses": [
+        "spore_infection"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "ah_combo_4",
+      "name": "Biological Strain",
+      "required_statuses": [
+        "infected"
+      ],
+      "damage_types": [
+        "toxic"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.14,
+      "effects": [
+        {
+          "op": "status",
+          "status": "poisoned",
+          "duration": 1,
+          "chance": 0.72
+        }
+      ],
+      "consume_statuses": [
+        "infected"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "ah_combo_5",
+      "name": "Thermal Feedback",
+      "required_statuses": [
+        "overheated"
+      ],
+      "damage_types": [
+        "electrical"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.14,
+      "effects": [
+        {
+          "op": "status",
+          "status": "jammed",
+          "duration": 1,
+          "chance": 0.72
+        }
+      ],
+      "consume_statuses": [
+        "overheated"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "ah_combo_6",
+      "name": "Marked Pressure",
+      "required_statuses": [
+        "marked"
+      ],
+      "damage_types": [
+        "ballistic"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.16,
+      "effects": [
+        {
+          "op": "status",
+          "status": "suppressed",
+          "duration": 1,
+          "chance": 0.72
+        }
+      ],
+      "consume_statuses": [
+        "marked"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "ah_combo_7",
+      "name": "Radiant Stress",
+      "required_statuses": [
+        "irradiated"
+      ],
+      "damage_types": [
+        "biological"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.14,
+      "effects": [
+        {
+          "op": "status",
+          "status": "exhausted",
+          "duration": 1,
+          "chance": 0.72
+        }
+      ],
+      "consume_statuses": [
+        "irradiated"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    }
+  ],
+  "max_combo_chain": 2
+}

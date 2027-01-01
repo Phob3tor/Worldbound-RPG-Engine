@@ -3,7 +3,7 @@ import copy,io,json,hashlib,zipfile,math,time
 from fastapi import APIRouter,Depends,HTTPException,UploadFile,File
 from fastapi.responses import Response
 from pydantic import BaseModel,Field
-from sqlalchemy import select
+from sqlalchemy import select,func
 from .generation_settings import normalize_generation_settings
 from .db import Account,Character,Media,Entry,Battle,Job,get_db,uid,now
 from .auth import account
@@ -23,10 +23,18 @@ from .mission_backgrounds import KIND as BACKGROUND_CACHE, portable_background, 
 from .farming import KIND as CAMPAIGN_FARM, portable_data as portable_farm_data
 from .relationships import validate_relation,pair_key
 from .collection_gallery import KINDS as COLLECTION_KINDS, LOOT as COLLECTION_LOOT, validate_loot, validate_discovery, import_record as import_collection, sync_owner as sync_collection
+from . import anatomy,compendium
 from .notifications import KIND as NOTIFICATION_KIND, validate_state as validate_notifications, import_state as import_notifications
-from .expeditions import portable_data as expedition_portable,reward_for as expedition_reward,route as expedition_route
+from .expeditions import portable_data as expedition_portable,portable_reward_for as expedition_reward,route as expedition_route
 router=APIRouter(prefix="/api/portable")
 MAX_ZIP=100*1024*1024;MAX_UNPACKED=256*1024*1024
+def _engine_at_least(manifest, major, minor):
+    # Feature requirements persist across subsequent engine releases.
+    try:
+        parts=manifest.get("engine_version", "").split(".")
+        return len(parts)>=3 and (int(parts[0]),int(parts[1])) >= (major,minor)
+    except (AttributeError,ValueError,TypeError):return False
+
 def sha(data):return hashlib.sha256(data).hexdigest()
 def encoded(x):return json.dumps(x,ensure_ascii=False,allow_nan=False,separators=(",",":")).encode()
 def archive(files,kind):
@@ -60,13 +68,25 @@ def unpack(raw):
             if info.get("sha256")!=sha(b) or info.get("size")!=len(b):raise ValueError(f"Checksum mismatch: {name}")
             files[name]=b
         return m,files
-def safe_settings(s):
+def safe_settings(s,game_mode=None):
     s=normalize_generation_settings(s)
-    allowed={"language","bio_language","portrait_profile","bio_profile","width","height","steps","guidance","model","clip_l","t5","vae","lora","lora_strength","llm_model","temperature","max_tokens","llm_context_size","llm_gpu_layers","llm_keep_gpu_loaded","sandbox_free","avatar","private_art_history","private_art_current","private_art_manual","pity_enabled","pity_counts"}
+    allowed={"language","bio_language","bio_include_traits","portrait_profile","bio_profile","width","height","steps","guidance","model","clip_l","t5","vae","lora","lora_strength","llm_model","temperature","max_tokens","llm_context_size","llm_gpu_layers","llm_keep_gpu_loaded","sandbox_free","avatar","private_art_history","private_art_current","private_art_manual","pity_enabled","pity_counts","enemy_pool_mode"}
     from .pity import validate_counts
-    if "pity_counts" in s:s["pity_counts"]=validate_counts(s["pity_counts"])
+    custom_record=None;custom_policies=None
+    if game_mode=="custom":
+        from .custom_game import validate_record
+        from .recruitment import policy
+        custom_record=validate_record(s.get("custom_game"))
+        custom_policies=policy(custom_recruitment=custom_record["rules"]["recruitment"])
+    if "pity_counts" in s:s["pity_counts"]=validate_counts(s["pity_counts"],custom_policies)
     if "pity_enabled" in s and type(s["pity_enabled"]) is not bool:raise ValueError("Invalid pity setting")
+    if "bio_include_traits" in s and type(s["bio_include_traits"]) is not bool:raise ValueError("Invalid biography traits setting")
+    if "enemy_pool_mode" in s and s["enemy_pool_mode"] not in ("compact","detailed"):raise ValueError("Invalid enemy portrait pool mode")
     clean={k:v for k,v in s.items() if k in allowed}
+    if custom_record is not None:clean["custom_game"]=custom_record
+    if "fluid_interface" in s:
+        from .global_search import validate_preferences
+        clean["fluid_interface"]=validate_preferences(s["fluid_interface"])
     from .art_direction import portable_art_settings
     from .flux import validate_config
     from .llm_management import sanitize_preferences
@@ -76,6 +96,16 @@ def safe_settings(s):
         for lora in cfg.get("loras",[]):lora.pop("preview",None)
         clean["flux_config"]=cfg
     if "llm" in s:clean["llm"]=sanitize_preferences(s["llm"])
+    if "frontier_progress" in s:
+        from .frontier_systems import validate_progress
+        clean["frontier_progress"]=validate_progress(s["frontier_progress"])
+    if "scenario_paths_state" in s:
+        from .scenario_paths import validate_record
+        clean["scenario_paths_state"]=validate_record(s["scenario_paths_state"])
+    for key,module in (("operation_paths_state","operation_paths"),("agent_network_state","agent_network"),("department_bureau_state","department_bureau"),("scholarly_academy_state","scholarly_academy"),("regional_campaign_state","regional_campaign")):
+        if key in s:
+            from importlib import import_module
+            clean[key]=import_module("."+module,__package__).validate_record(s[key])
     return clean
 def char_json(c):
     from .compatibility import freeze
@@ -91,13 +121,15 @@ def export(b:Export,db=Depends(get_db),a:Account=Depends(account)):
     with queue_lock,gear_lock:
         db.refresh(a)
         if b.kind=="profile":
-            sync_collection(db,a.id);db.commit()
+            sync_collection(db,a.id)
+            if compendium.enabled():compendium.capture(db,a.id,list(db.scalars(select(Character).where(Character.owner==a.id))))
+            db.commit()
         return _export(b,db,a)
 
 def _export(b,db,a):
     if b.kind not in ("profile","characters","teams"):raise HTTPException(422,"Unsupported export kind")
     c=list(db.scalars(select(Character).where(Character.owner==a.id)))
-    e=list(db.scalars(select(Entry).where(Entry.owner==a.id,Entry.kind.notin_(("import_receipt","art_generation_plan")))))
+    e=list(db.scalars(select(Entry).where(Entry.owner==a.id,Entry.kind.notin_(("import_receipt","art_generation_plan","asset_preview_plan","asset_preview_item")))))
     if b.kind=="characters":
         c=[x for x in c if x.id in b.ids];e=[]
     if b.kind=="teams":
@@ -108,15 +140,32 @@ def _export(b,db,a):
         equipped={x.get("id") for character in c for x in character.state.get("equipment",{}).values() if isinstance(x,dict) and x.get("generated") is True}
         if equipped:e.extend(db.scalars(select(Entry).where(Entry.owner==a.id,Entry.kind=="gear",Entry.id.in_(equipped))))
         character_ids={x.id for x in c}
+        from . import implants
+        if implants.cfg():
+            installed={item["id"] for ch in c for item in ch.state.get("implants",{}).values()}
+            e.extend(db.scalars(select(Entry).where(Entry.owner==a.id,Entry.kind==implants.KIND,Entry.id.in_(installed))))
         e.extend(x for x in db.scalars(select(Entry).where(Entry.owner==a.id,Entry.kind=="relationship")) if set(x.data.get("members",[]))<=character_ids)
     # Include gear illustration media for every included instance.
     mids={x.portrait for x in c if x.portrait}
     if b.kind=="teams":mids|={x.data.get("image") for x in e if x.data.get("image")}
     mids|={x.data.get("image") for x in e if x.kind=="gear" and x.data.get("image")}
+    mids|={x.data.get("image") for x in e if x.kind=="implant" and x.data.get("image")}
     mids|={v.get("id") for x in c for v in x.state.get("private_art_history",[])}
+    mids|={x.state.get("private_art_current",{}).get("id") for x in c}
+    mids|={mid for x in c for mid in x.state.get("alternative_portraits",{}).values()}
     mids|={v.get("id") for x in e if x.kind=="gear" for v in x.data.get("private_art_history",[])}
     media=list(db.scalars(select(Media).where(Media.owner==a.id)))
     if b.kind!="profile":media=[m for m in media if m.id in mids]
+    else:
+        # Preview jobs and their private samples are transient; canonical accepted assets are shared.
+        preview_ids=set()
+        for j in db.scalars(select(Job).where(Job.owner==a.id)):
+            if j.payload.get("asset_preview"):
+                preview_ids.update(j.result.get("images",[]));preview_ids.add(j.result.get("portrait"))
+        preview_ids.discard(None)
+        # Keep a sample if explicitly adopted via normal character/entry/settings references.
+        refs=encoded({"characters":[char_json(x) for x in c],"entries":[x.data for x in e],"settings":a.settings})
+        media=[m for m in media if m.id not in preview_ids or m.id.encode() in refs]
     files={};media_meta=[]
     for m in media:
         item=read_media_bytes(a.id,m.id)
@@ -129,8 +178,8 @@ def _export(b,db,a):
     if b.kind=="profile":
         battle=[{"id":x.id,"mode":x.mode,"status":x.status,"state":x.state,"created":x.created,"updated":x.updated} for x in db.scalars(select(Battle).where(Battle.owner==a.id))]
         for x in db.scalars(select(Job).where(Job.owner==a.id,Job.status.in_(["complete","failed","cancelled","queued","running"] if is_progression(a) else ["complete","failed","cancelled"]))):
-            if x.payload.get("profile_avatar") or x.payload.get("queue_hidden"):continue  # image and avatar setting travel; transient cosmetic queue does not
-            p={k:v for k,v in x.payload.items() if k not in ("settings","content_pack")}
+            if x.payload.get("profile_avatar") or x.payload.get("queue_hidden") or x.payload.get("alternative_form") or x.payload.get("implant_preview"):continue  # persisted image travels; transient cosmetic queue does not
+            p={k:v for k,v in x.payload.items() if k not in ("settings","content_pack","_timing")}
             p["settings"]={"comfy_mode":x.payload.get("settings",{}).get("comfy_mode","mock")}
             result=copy.deepcopy(x.result)
             # A running image stage may finish after the media snapshot. Retry
@@ -144,6 +193,18 @@ def _export(b,db,a):
             oldgen=data.get("generation",{})
             data={**data,"generation":{k:oldgen[k] for k in ("status","mode","description_generated","portrait_style","width","height") if k in oldgen}}
         if x.kind=="relationship":data=validate_relation(data)
+        if x.kind=="colony":
+            from .development import validate_colony
+            data=validate_colony(data)
+        if x.kind=="settlement":
+            from . import settlement
+            data=settlement.export_state(data)
+        if x.kind in ("discovery_artifact","discovery_event","museum_profile"):
+            from . import discovery_museum
+            data=discovery_museum.portable_export(x.kind,data,included_media)
+        if x.kind=="implant":
+            from .implants import portable_export as implant_export
+            data=implant_export(data,included_media)
         if x.kind==COLLECTION_LOOT and data.get("image") not in included_media:data={**data,"image":None}
         if x.kind=="farm_marks":
             from .progression import CAP
@@ -152,7 +213,7 @@ def _export(b,db,a):
             data={**data,"balance":min(CAP,int(data["balance"])+reserved)}
         return {"id":x.id,"kind":x.kind,"name":x.name,"data":data,"created":x.created}
     data={"characters":[char_json(x) for x in c],"entries":[portable_entry(x) for x in e],"media":media_meta,"battles":battle,"jobs":jobs}
-    if b.kind=="profile":data["profile"]={"display":a.display,"points":a.points,"training":a.training,"settings":safe_settings(a.settings),"game_mode":a.game_mode or "sandbox","recruit_tokens":balances(a)}
+    if b.kind=="profile":data["profile"]={"display":a.display,"points":a.points,"training":a.training,"settings":safe_settings(a.settings,a.game_mode),"game_mode":a.game_mode or "sandbox","recruit_tokens":balances(a)}
     files["data.json"]=encoded(data)
     return Response(archive(files,b.kind),media_type="application/zip",headers={"Content-Disposition":f'attachment; filename="worldbound-{b.kind}.zip"'})
 def rewrite(v,ids):
@@ -189,6 +250,7 @@ def check_state(s):
         spec=read("species",{}).get(s.get("faction_id"),{})
         if spec:
             if s.get("species")!=spec.get("species"):raise ValueError("Invalid species")
+            if set(spec.get("gender_weights",{}))=={"unspecified"} and s.get("gender")!="unspecified":raise ValueError("Invalid genderless anatomical identity")
             subtype=next((x for x in spec.get("subtypes",[]) if x["id"]==s.get("subtype")),None)
             if not subtype:raise ValueError("Unknown subtype")
             if s.get("form") not in {x["value"] for x in subtype["forms"]}:raise ValueError("Invalid species form")
@@ -210,6 +272,38 @@ def check_state(s):
     validate_mastery(s)
     from .tactics import validate_priority
     validate_priority(s.get("ai_priority","balanced"))
+    from .individualization import validate_state as validate_individualization
+    validate_individualization(s)
+    from .identity_rules import validate_state as validate_identity
+    validate_identity(s)
+    from .narrative_identity import validate_state as validate_narrative
+    from .names import validate_identity_name
+    validate_narrative(s);validate_identity_name(s,s["identity"])
+    from .agent_identity import validate_state as validate_agent_identity
+    validate_agent_identity(s)
+    from .career_identity import validate_state as validate_career_identity
+    validate_career_identity(s)
+    from .intellectual_identity import validate_state as validate_intellectual_identity
+    validate_intellectual_identity(s)
+    from .personal_background import validate_state as validate_personal_background
+    validate_personal_background(s)
+    from .expedition_identity import validate_state as validate_expedition_identity
+    validate_expedition_identity(s)
+    from .broadcast_identity import validate_state as validate_broadcast_identity
+    validate_broadcast_identity(s)
+    from .carnival_identity import validate_state as validate_carnival_identity
+    validate_carnival_identity(s)
+    from .neon_identity import validate_state as validate_neon_identity
+    validate_neon_identity(s)
+    from .chronicle import validate_state as validate_chronicle
+    validate_chronicle(s)
+    anatomy.validate_state(s)
+    if read("names",{}).get("sexless") and s.get("gender")!="unspecified":raise ValueError("Invalid sexless identity")
+    from .development import validate_state as validate_development
+    validate_development(s)
+    from .frontier_systems import validate_state as validate_frontier
+    validate_frontier(s)
+    if "compendium_origin" in s and (not compendium.enabled() or not compendium.valid_origin(s["compendium_origin"])):raise ValueError("Invalid compendium specimen identity")
     stats(s)
 @router.post("/import")
 async def import_zip(file:UploadFile=File(...),db=Depends(get_db),a:Account=Depends(account)):
@@ -238,17 +332,29 @@ async def import_zip(file:UploadFile=File(...),db=Depends(get_db),a:Account=Depe
                     pack_token=pack_context.set(chosen["data"]["content"]);activate_pack_id=chosen["id"]
                 else:raise ValueError("Restore this profile into an empty Sandbox or activate the matching content pack")
             imported_wallet=None
+            from .progression import is_custom
+            imported_mode=d.get("profile",{}).get("game_mode","sandbox")
+            if m["kind"]=="profile" and imported_mode=="custom" and not is_custom(a):
+                raise ValueError("A Custom Game profile backup requires a new Custom Game profile")
             if is_progression(a):
-                # Prevent ordinary character/team imports from bypassing the
-                # recruitment economy. A full migration restores, not adds, a wallet.
-                if m["kind"]!="profile" or d.get("profile",{}).get("game_mode")!="progression":
-                    raise ValueError("Progression profiles accept only full Progression profile backups")
-                if balances(a)!=starter_tokens() or a.points or a.training or any(db.scalar(select(model.id).where(model.owner==a.id).limit(1)) for model in (Character,Job,Battle,Entry)):
-                    raise ValueError("Restore a Progression backup into a new empty Progression profile")
+                # Prevent ordinary character/team imports from bypassing either
+                # earned recruitment economy. Preserve permanent mode binding.
+                if m["kind"]!="profile" or imported_mode!=a.game_mode:
+                    raise ValueError("Earned-economy profiles accept only full backups from the same game mode")
+                if is_custom(a):
+                    from .custom_game import initial_grant
+                    grant=initial_grant(a)
+                    empty=balances(a)==grant["tokens"] and a.points==grant["points"] and a.training==grant["training"]
+                else:empty=balances(a)==starter_tokens() and not a.points and not a.training
+                if not empty or any(db.scalar(select(model.id).where(model.owner==a.id).limit(1)) for model in (Character,Job,Battle,Entry)):
+                    raise ValueError("Restore an earned-economy backup into a new empty profile of the same game mode")
                 imported_wallet=validate_balances(d["profile"].get("recruit_tokens"))
                 for job in d["jobs"]:
                     if job["status"]!="complete" and not (job["payload"].get("paid_token") in TOKENS or job["payload"].get("test") or job["payload"].get("target")):
                         raise ValueError("Unpaid recruit in Progression backup")
+                    if is_custom(a) and job["payload"].get("paid_token"):
+                        from .custom_game import validate_recruitment_snapshot
+                        validate_recruitment_snapshot(job["payload"],required=True)
             ids={}
             for k in ("characters","entries","media","battles","jobs"):
                 for x in d[k]:
@@ -256,14 +362,146 @@ async def import_zip(file:UploadFile=File(...),db=Depends(get_db),a:Account=Depe
                     if not isinstance(id,str) or len(id)>100:raise ValueError("Invalid identifier")
                     # A completed recruitment job may deliberately share a character ID.
                     ids.setdefault(id,uid())
-            gear_entries={};enemy_cache_entries={};background_entries={};other_entries={};pairset=set();active_expeditions=0;expedition_members=set();daily_records=set()
+            gear_entries={};enemy_cache_entries={};background_entries={};other_entries={};pairset=set();colony_members=set();colony_count=0;active_expeditions=0;expedition_members=set();daily_records=set()
             character_ids={x["id"] for x in d["characters"]}
             active_crafts=0
             can_resume_crafts=not any(db.scalar(select(model.id).where(model.owner==a.id).limit(1)) for model in (Character,Job,Battle,Entry))
             media_ids={x["id"] for x in d["media"]}
             battle_ids={x["id"] for x in d["battles"]}
-            collection_keys=set()
+            from . import implants
+            implant_records=implants.portable_records(d["entries"],d["characters"],media_ids)
+            if implants.cfg():
+                if sum(kind==implants.KIND for kind,_ in implant_records.values())+len(implants.rows(db,a))>implants.cfg()["max_inventory"]:raise ValueError("Cyberware inventory full")
+                if sum(kind==implants.PRESET for kind,_ in implant_records.values())+len(implants.rows(db,a,implants.PRESET))>implants.cfg()["max_presets"]:raise ValueError("Cyberware preset limit")
+            from . import rivalries
+            rivalry_records=rivalries.portable_records(d["entries"],character_ids,media_ids,battle_ids,fresh=can_resume_crafts)
+            if rivalry_records and m["kind"]!="profile":raise ValueError("Rivalries require a profile archive")
+            from . import settlement
+            settlement_entries={}
+            available_workers={x["id"] for x in d["characters"] if not any(x.get(k) for k in ("enemy","archived","deleted"))}
             for x in d["entries"]:
+                if x["kind"]!=settlement.KIND:continue
+                if m["kind"]!="profile" or settlement_entries or x["id"] in character_ids or x["id"] in media_ids or x["id"] in battle_ids or not can_resume_crafts:raise ValueError("Restore a settlement into a fresh profile")
+                settlement_entries[x["id"]]=settlement.portable_state(x["data"],available_workers,fresh=True)
+            from . import expedition_vehicles as vehicles
+            vehicle_entries={};vehicle_members=set();active_vehicles=set()
+            for x in d["entries"]:
+                if x["kind"]!=vehicles.KIND:continue
+                if m["kind"]!="profile" or x["id"] in vehicle_entries or x["id"] in character_ids or x["id"] in media_ids:raise ValueError("Invalid vehicle entry")
+                val=vehicles.portable_vehicle(x["data"],character_ids,media_ids)
+                crew=set(val["crew"].values())
+                if crew & vehicle_members:raise ValueError("Character assigned to multiple vehicles")
+                vehicle_members.update(crew);vehicle_entries[x["id"]]=val
+            if vehicle_entries and len(vehicle_entries)+len(vehicles.fleet(db,a))>vehicles.configuration().get("max_owned",8):raise ValueError("Too many expedition vehicles")
+            museum_records={}
+            museum_kinds=("discovery_artifact","discovery_event","museum_profile")
+            if any(x["kind"] in museum_kinds for x in d["entries"]):
+                from . import discovery_museum
+                if m["kind"]!="profile" or not can_resume_crafts or not read("discovery_museum",{}).get("enabled"):
+                    raise ValueError("Restore a discovery museum into a fresh matching profile")
+                for x in d["entries"]:
+                    if x["kind"] not in museum_kinds:continue
+                    if x["id"] in museum_records or x["id"] in character_ids or x["id"] in media_ids or x["id"] in battle_ids or sum(e["id"]==x["id"] for e in d["entries"])!=1:
+                        raise ValueError("Duplicate museum identifier")
+                    museum_records[x["id"]]=(x["kind"],discovery_museum.portable_record(x["kind"],x["data"],character_ids,media_ids))
+                discovery_museum.validate_archive(museum_records.values())
+            from . import expedition_journeys as journeys
+            journey_kinds=(journeys.KIND,journeys.PRESET)
+            journey_records={};journey_members=set();journey_vehicles=set();active_journeys=0;preset_count=0;terminal_journeys=0
+            if any(x["kind"] in journey_kinds for x in d["entries"]):
+                if m["kind"]!="profile" or not can_resume_crafts or not journeys.enabled():
+                    raise ValueError("Restore expedition journeys into a fresh matching profile")
+                entry_ids={x["id"] for x in d["entries"]}
+                for x in d["entries"]:
+                    kind=x["kind"]
+                    if kind not in journey_kinds:continue
+                    mid=x["id"]
+                    if mid in character_ids or mid in media_ids or mid in battle_ids or sum(e["id"]==mid for e in d["entries"])!=1:
+                        raise ValueError("Duplicate journey identifier")
+                    val=journeys.portable_data(kind,x["data"],character_ids,set(vehicle_entries))
+                    if val.get("production") and kind!=journeys.PRESET:
+                        plan=val["production"]
+                        current_levels=next(iter(settlement_entries.values()))["levels"] if settlement_entries else {b["id"]:b["initial_level"] for b in settlement.configuration()["buildings"]}
+                        if plan["studio_level"]>current_levels.get(plan["studio"],0):raise ValueError("Invalid production studio snapshot")
+                    if kind==journeys.PRESET:
+                        preset_count+=1
+                        if preset_count>journeys.cfg().get("max_presets",12):raise ValueError("Too many expedition presets")
+                    elif val["status"]=="active":
+                        active_journeys+=1;selected=set(val["members"])
+                        if active_journeys>journeys.cfg().get("max_active",3) or selected & journey_members or not selected<=available_workers:
+                            raise ValueError("Overlapping or unavailable active journey members")
+                        journey_members.update(selected)
+                        vessel=val.get("vehicle")
+                        if vessel:
+                            vid=vessel["id"];v=vehicle_entries.get(vid)
+                            if not v or vid in journey_vehicles or v["type"]!=vessel["type"]:raise ValueError("Invalid active journey vehicle")
+                            vs=vehicles.stats(v,vehicles.required_config())
+                            envs=journeys.cfg().get("vehicle_environment",{}).get(v["type"],[])
+                            compatible=val["region_snapshot"]["environment"] in envs or not envs
+                            expected=(min(10,vs["cargo"]//12) if compatible else min(3,vs["cargo"]//25),min(2,vs["maneuver"]//35) if compatible else 0,min(100,vs["durability"]),compatible)
+                            if (vessel["capacity"],vessel["efficiency"],vessel["reliability"],vessel["compatible"])!=expected:raise ValueError("Invalid active journey vehicle stats")
+                            journey_vehicles.add(vid)
+                    else:
+                        terminal_journeys+=1
+                        if terminal_journeys+active_journeys>journeys.cfg().get("max_history",500):raise ValueError("Too many completed journey receipts")
+                        artifact=val.get("reward",{}).get("artifact")
+                        if artifact and artifact.get("id") and artifact["id"] in entry_ids and museum_records.get(artifact["id"],(None,))[0]!="discovery_artifact":
+                            raise ValueError("Invalid expedition discovery receipt")
+                    journey_records[mid]=val
+                if terminal_journeys+active_journeys>journeys.cfg().get("max_history",500):raise ValueError("Too many journey receipts")
+            from . import carnival_performances as performances,carnival_curiosities as cabinet
+            performance_records={};performance_kinds=(performances.KIND,performances.PRESET)
+            if any(x['kind'] in performance_kinds for x in d['entries']):
+                if m['kind']!='profile' or not can_resume_crafts or not performances.cfg():raise ValueError('Restore performances into a fresh matching profile')
+                active_shows=0;preset_count=0;terminal_shows=0;programme_receipts=set()
+                current_levels=next(iter(settlement_entries.values()))['levels'] if settlement_entries else {b['id']:b['initial_level'] for b in settlement.configuration()['buildings']}
+                for x in d['entries']:
+                    kind=x['kind']
+                    if kind not in performance_kinds:continue
+                    mid=x['id']
+                    if mid in character_ids or mid in media_ids or mid in battle_ids or sum(e['id']==mid for e in d['entries'])!=1:raise ValueError('Duplicate performance identifier')
+                    val=performances.portable_data(kind,x['data'],character_ids)
+                    if kind==performances.PRESET:
+                        preset_count+=1
+                        if preset_count>performances.jc()['max_presets']:raise ValueError('Too many performance presets')
+                    else:
+                        plan=val['performance']
+                        if plan['studio_level']>current_levels.get(plan['studio'],0):raise ValueError('Invalid performance studio snapshot')
+                        if val['status']=='active':
+                            active_shows+=1;selected=set(val['members'])
+                            if active_shows>performances.jc()['max_active'] or selected & journey_members or not selected<=available_workers:raise ValueError('Overlapping performance reservations')
+                            journey_members.update(selected)
+                        else:
+                            terminal_shows+=1;artifact=(val.get('reward') or {}).get('artifact')
+                            if artifact and artifact.get('id'):
+                                aid=artifact['id'];record=museum_records.get(aid)
+                                if aid in programme_receipts or not record or record[0]!='discovery_artifact' or record[1].get('programme')!=cabinet.programme_snapshot(val) or record[1]['participants']!=val['members']:raise ValueError('Invalid performance programme receipt')
+                                programme_receipts.add(aid)
+                    performance_records[mid]=val
+                if terminal_shows+active_shows>performances.jc()['max_history']:raise ValueError('Too many performance receipts')
+                if any(kind=='discovery_artifact' and v.get('programme') and id not in programme_receipts for id,(kind,v) in museum_records.items()):raise ValueError('Programme missing performance source')
+            elif any(kind=='discovery_artifact' and v.get('programme') for kind,v in museum_records.values()):raise ValueError('Programme missing performance source')
+            if cabinet.cfg():
+                char_records={x['id']:x for x in d['characters']}
+                for kind,v in museum_records.values():
+                    if kind!='discovery_artifact' or not v.get('bound') or not v['facts'].get('mask'):continue
+                    ch=char_records.get(v['bound'])
+                    if not ch or any(ch.get(k) for k in ('enemy','archived','deleted')) or not cabinet.compatible(v['facts'],ch['state']) or cabinet.ordinary_mask(ch['state']):raise ValueError('Invalid mask equipment association')
+            collection_keys=set()
+            compendium_seen=False
+            from .qol import FILTER_KIND,FILTER_LIMIT,validate_saved_filter
+            filter_records=0
+            for x in d["entries"]:
+                if x["kind"]==FILTER_KIND:
+                    if m["kind"]!="profile" or x["id"] in other_entries or x["id"] in character_ids or x["id"] in media_ids or not isinstance(x["name"],str) or not 1<=len(x["name"].strip())<=100:raise ValueError("Invalid saved filter record")
+                    filter_records+=1
+                    if filter_records>FILTER_LIMIT or filter_records+(db.scalar(select(func.count()).select_from(Entry).where(Entry.owner==a.id,Entry.kind==FILTER_KIND)) or 0)>FILTER_LIMIT:raise ValueError("Saved filter limit would be exceeded; remove unused filters before importing")
+                    other_entries[x["id"]]=validate_saved_filter(x["data"])
+                if x["kind"]=="team":
+                    if not isinstance(x["data"],dict) or ("favorite" in x["data"] and type(x["data"]["favorite"]) is not bool):raise ValueError("Invalid team favorite metadata")
+                if x["kind"]==compendium.KIND:
+                    if compendium_seen or m["kind"]!="profile" or not compendium.enabled() or x["id"] in other_entries or x["id"] in character_ids or x["id"] in media_ids:raise ValueError("Invalid or duplicate compendium record")
+                    compendium_seen=True;other_entries[x["id"]]=compendium.validate_record(x["data"])
                 if x["kind"] in (*COLLECTION_KINDS,NOTIFICATION_KIND):
                     if x["id"] in other_entries or x["id"] in character_ids or x["id"] in media_ids:raise ValueError("Duplicate collection or notification record")
                     if x["kind"]==COLLECTION_LOOT:val=validate_loot(x["data"],media_ids)
@@ -317,7 +555,7 @@ async def import_zip(file:UploadFile=File(...),db=Depends(get_db),a:Account=Depe
                 if x["kind"]==BACKGROUND_CACHE:
                     if x["id"] in background_entries or x["id"] in character_ids or x["id"] in media_ids:raise ValueError("Duplicate location background identifier")
                     background_entries[x["id"]]=portable_background(x["data"],media_ids)
-                if x["kind"] in ("tower_progress","expedition","relationship",CAMPAIGN_FARM,"quest_journal","farm_marks"):
+                if x["kind"] in ("tower_progress","expedition","relationship",CAMPAIGN_FARM,"quest_journal","farm_marks","colony"):
                     if x["id"] in other_entries or x["id"] in character_ids or x["id"] in media_ids:raise ValueError("Duplicate progress identifier")
                     kind=x["kind"]
                     if kind=="tower_progress":
@@ -327,6 +565,12 @@ async def import_zip(file:UploadFile=File(...),db=Depends(get_db),a:Account=Depe
                     elif kind=="expedition":
                         val=expedition_portable(x["data"],character_ids)
                         if val["status"]=="active":
+                            vid=val.get("vehicle_id")
+                            if vid:
+                                vessel=vehicle_entries.get(vid)
+                                snap=val["vehicle_snapshot"]
+                                if not vessel or vid in active_vehicles or vessel["crew"]!=snap["roles"] or vessel["type"]!=snap["type"] or vessel["level"]!=snap["level"]:raise ValueError("Invalid active expedition vehicle")
+                                active_vehicles.add(vid)
                             active_expeditions+=1
                             selected=set(val["members"])
                             if active_expeditions>3 or expedition_members & selected:raise ValueError("Overlapping active expeditions")
@@ -334,7 +578,13 @@ async def import_zip(file:UploadFile=File(...),db=Depends(get_db),a:Account=Depe
                             # Sandbox profiles can merge archives, unlike a fresh
                             # Progression restore; never replay an imported timer there.
                             if not is_progression(a):val={**val,"status":"cancelled","closed":now()}
-                        if val["status"] in ("active","cancelled"):val["reward"]=expedition_reward(expedition_route(val["route"]),a)
+                        if val["status"] in ("active","cancelled"):val["reward"]=expedition_reward(val,a)
+                    elif kind=="colony":
+                        from .development import validate_colony,_co_config,_colonies
+                        if m["kind"]!="profile":raise ValueError("Colonies require profile import")
+                        val=validate_colony(x["data"],{ch["id"] for ch in d["characters"] if not ch.get("enemy")});colony_count+=1
+                        if colony_count+len(_colonies(db,a.id))>_co_config()["max_colonies"] or colony_members&set(val["members"]):raise ValueError("Colony capacity or duplicate membership")
+                        colony_members.update(val["members"])
                     elif kind=="relationship":
                         val=validate_relation(x["data"],character_ids)
                         pair=tuple(val["members"])
@@ -368,6 +618,20 @@ async def import_zip(file:UploadFile=File(...),db=Depends(get_db),a:Account=Depe
                     if oldgen.get("portrait_style") in ("gray-v1","gray-centered-v2"):item["generation"]["portrait_style"]=oldgen["portrait_style"]
                     item["source"]={k:v for k,v in item.get("source",{}).items() if k in ("mode","mission","boss_id","boss_tier","raid_id","tower_floor","rank","level","market_day","market_slot","bounty_day","bounty_slot","faction_id","offer","challenge_id","recipe_id") and isinstance(v,(str,int,type(None)))} if isinstance(item.get("source"),dict) else {}
                     gear_entries[x["id"]]=item
+            farming_members={v for x in d["entries"] if x["kind"]==CAMPAIGN_FARM and x["data"].get("status") in ("queued","running") for v in x["data"].get("members",[])}
+            active_battle_members=set()
+            if journey_members:
+                for battle in d["battles"]:
+                    if battle.get("status")=="active":
+                        state=battle.get("state",{})
+                        active_battle_members.update(u.get("character") for u in state.get("units",[]) if u.get("character"))
+                        active_battle_members.update(c.get("id") for c in state.get("original_a",[]) if c.get("id"))
+            if journey_members & (expedition_members|farming_members|active_battle_members) or journey_vehicles & active_vehicles:
+                raise ValueError("Conflicting active journey reservation")
+            if settlement_entries:
+                workers={v for record in settlement_entries.values() for members in record["assignments"].values() for v in members}
+                if workers & (expedition_members|farming_members|journey_members):raise ValueError("Settlement workers overlap an active expedition or farm")
+                if any(sum(e["id"]==x for e in d["entries"])!=1 for x in settlement_entries):raise ValueError("Duplicate settlement identifier")
             from .equipment_presets import validate_preset
             for x in d["entries"]:
                 if x["kind"]=="equipment_preset":other_entries[x["id"]]=validate_preset(other_entries[x["id"]],character_ids,gear_entries)
@@ -389,35 +653,90 @@ async def import_zip(file:UploadFile=File(...),db=Depends(get_db),a:Account=Depe
                         if not definition or slot not in allowed_slots(definition):raise ValueError("Invalid equipped catalog item")
                         eq[slot]=legacy_snapshot(definition,slot)
                 if not valid_loadout(eq):raise ValueError("Overlapping equipment slots")
-                if m.get("engine_version","").startswith(("1.2.","1.3.")) and not x["state"].get("compatibility_version"):raise ValueError("Missing new compatibility metadata")
+                if _engine_at_least(m,1,2) and not x["state"].get("compatibility_version"):raise ValueError("Missing new compatibility metadata")
+                if _engine_at_least(m,1,8) and anatomy.config() and x["state"].get("anatomy_version")!=anatomy.VERSION:raise ValueError("Missing canonical anatomy metadata")
                 check_state(x["state"])
+                if "alternative_portraits" in x["state"]:
+                    from .private_art import _alternative_form
+                    forms=x["state"]["alternative_portraits"];alternative=_alternative_form(x["state"])
+                    if not alternative or not isinstance(forms,dict) or set(forms)!={alternative} or not isinstance(forms[alternative],str) or forms[alternative] not in media_ids:
+                        raise ValueError("Invalid or missing private alternate portrait")
             if any(v.get("equipped_to") and k not in equipped_ids for k,v in gear_entries.items()):raise ValueError("Dangling equipment owner")
             db.info["collection_import"]=True
             for x in d["media"]:
                 paths=["media/"+x["id"]+ext for ext in (".jpg",".webp",".png") if "media/"+x["id"]+ext in files]
                 if len(paths)!=1:raise ValueError("Missing or duplicate media file")
                 fmt={".png":"png",".webp":"webp",".jpg":"jpeg"}[paths[0][paths[0].rindex("."):]]
-                if m.get("engine_version","").startswith("1.3.") and fmt!="jpeg":
+                if _engine_at_least(m,1,3) and fmt!="jpeg":
                     ids[x["id"]]=store_image(db,a.id,files[paths[0]],x["filename"],format=fmt)
                 else:ids[x["id"]]=store_image(db,a.id,files[paths[0]],x["filename"])
+            from .identity_rules import unique_import_alias, enabled as identity_enabled, reserved_aliases
+            used_aliases=reserved_aliases(db,a.id) if identity_enabled() else None
             imported=[]
             for x in d["characters"]:
                 st=rewrite(x["state"],ids);mid=ids.get(x.get("portrait"));cid=ids[x["id"]]
                 if "talents" in x["state"]:st["talents"]=copy.deepcopy(x["state"]["talents"]) # local talent IDs are never portable entity IDs
+                if "traits" in x["state"]:st["traits"]=copy.deepcopy(x["state"]["traits"])
+                if "attribute_potential" in x["state"]:st["attribute_potential"]=copy.deepcopy(x["state"]["attribute_potential"])
                 validate_talents(st)
+                if identity_enabled():
+                    variants=[*x["state"].get("private_art_history",[]),x["state"].get("private_art_current",{})]
+                    if any(v.get("costume") and v.get("id") not in media_ids for v in variants):raise ValueError("Costume image missing")
                 if "mastery" in x["state"]:st["mastery"]=copy.deepcopy(x["state"]["mastery"])
                 if "faction_id" in st and read("factions",{}).get("assignment")!="explicit":
                     from .faction_rules import faction_id_for_seed
                     st["faction_id"]=faction_id_for_seed(st["seed"])
-                db.add(Character(id=cid,owner=a.id,name=(st["identity"]["first_name"]+" "+st["identity"]["last_name"])[:200],rank=st["rank"],level=st["level"],archetype=st["archetype"],state=st,portrait=mid,favorite=bool(x.get("favorite")),archived=bool(x.get("archived")),deleted=bool(x.get("deleted")),enemy=bool(x.get("enemy")),created=float(x.get("created",now()))));imported.append(cid)
+                unique_import_alias(db,a.id,st,used_aliases)
+                from .career_identity import bind_number
+                bind_number(st,cid,replace=True)
+                db.add(Character(id=cid,owner=a.id,name=((st["identity"]["first_name"]+" "+st["identity"]["last_name"]).strip())[:200],rank=st["rank"],level=st["level"],archetype=st["archetype"],state=st,portrait=mid,favorite=bool(x.get("favorite")),archived=bool(x.get("archived")),deleted=bool(x.get("deleted")),enemy=bool(x.get("enemy")),created=float(x.get("created",now()))));imported.append(cid)
             for x in d["entries"]:
                 kind=x["kind"]
+                if kind in (implants.KIND,implants.PRESET):
+                    val=rewrite(implant_records[x["id"]][1],ids)
+                    db.add(Entry(id=ids[x["id"]],owner=a.id,kind=kind,name=str(x["name"])[:200],data=val,created=float(x.get("created",now()))));continue
+                if kind in performance_kinds:
+                    val=copy.deepcopy(performance_records[x['id']])
+                    val['members']=[ids.get(v,v) for v in val['members']]
+                    if kind!=performances.PRESET:
+                        for member in val['party']:member['id']=ids.get(member['id'],member['id'])
+                        receipt=(val.get('reward') or {}).get('artifact')
+                        if receipt and receipt.get('id'):receipt['id']=ids.get(receipt['id'],receipt['id'])
+                    db.add(Entry(id=ids[x['id']],owner=a.id,kind=kind,name=str(x['name'])[:200],data=val,created=float(x.get('created',now()))));continue
+                if kind in journey_kinds:
+                    val=copy.deepcopy(journey_records[x["id"]])
+                    val["members"]=[ids.get(v,v) for v in val["members"]]
+                    if kind==journeys.PRESET:
+                        val["vehicle_id"]=ids.get(val.get("vehicle_id"))
+                    else:
+                        for member in val["party"]:member["id"]=ids.get(member["id"],member["id"])
+                        if val.get("vehicle"):
+                            v=val["vehicle"];v["id"]=ids.get(v["id"],v["id"])
+                        receipt=(val.get("reward") or {}).get("artifact")
+                        if receipt and receipt.get("id"):receipt["id"]=ids.get(receipt["id"],receipt["id"])
+                    db.add(Entry(id=ids[x["id"]],owner=a.id,kind=kind,name=str(x["name"])[:200],data=val,created=float(x.get("created",now()))));continue
+                if kind in museum_kinds:
+                    canonical=museum_records[x["id"]][1]
+                    val=discovery_museum.remap_record(kind,canonical,ids,ids)
+                    db.add(Entry(id=ids[x["id"]],owner=a.id,kind=kind,name=str(x["name"])[:200],data=val,created=float(x.get("created",now()))));continue
+                if kind==settlement.KIND:
+                    settlement.restore_record(db,a,x["id"],settlement_entries[x["id"]],ids,fresh=True);continue
+                if kind in rivalries.KINDS:
+                    rivalries.restore_record(db,a,x["id"],kind,x["name"],rivalry_records[x["id"]],ids);continue
+                if kind==compendium.KIND:
+                    compendium.import_record(db,a.id,other_entries[x["id"]],ids);continue
                 if kind in (*COLLECTION_KINDS,NOTIFICATION_KIND):
                     if m["kind"]=="profile":
                         if kind==NOTIFICATION_KIND:import_notifications(db,a.id,other_entries[x["id"]],ids)
                         else:import_collection(db,a.id,kind,other_entries[x["id"]],ids)
                     continue
-                if kind not in ("team","faction","scenario","chapter","item","progress","content_pack","gear","boss_progress","gear_materials","raid_progress",ENEMY_CACHE,BACKGROUND_CACHE,"tower_progress","expedition","relationship",CAMPAIGN_FARM,"quest_journal","market_stock","bounty_progress","faction_progress","equipment_preset","farm_marks","challenge_progress","craft_job","craft_profile"):continue
+                if kind==FILTER_KIND:
+                    if m["kind"]!="profile":continue
+                    db.add(Entry(id=ids[x["id"]],owner=a.id,kind=kind,name=str(x["name"])[:100],data=copy.deepcopy(other_entries[x["id"]])));continue
+                if kind not in ("team","faction","scenario","chapter","item","progress","content_pack","gear","boss_progress","gear_materials","raid_progress",ENEMY_CACHE,BACKGROUND_CACHE,"tower_progress","expedition","relationship",CAMPAIGN_FARM,"quest_journal","market_stock","bounty_progress","faction_progress","equipment_preset","farm_marks","challenge_progress","craft_job","craft_profile","colony",vehicles.KIND):continue
+                if kind==vehicles.KIND:
+                    val=copy.deepcopy(vehicle_entries[x["id"]]);val["crew"]={k:ids[v] for k,v in val["crew"].items()};val["image"]=ids.get(val.get("image"))
+                    db.add(Entry(id=ids[x["id"]],owner=a.id,kind=kind,name=val["name"],data=val));continue
                 if kind in ("craft_job","craft_profile"):
                     if m["kind"]!="profile":continue
                     val=rewrite(other_entries[x["id"]],ids)
@@ -484,6 +803,8 @@ async def import_zip(file:UploadFile=File(...),db=Depends(get_db),a:Account=Depe
                 elif kind in ("expedition",CAMPAIGN_FARM):
                     if m["kind"]!="profile":continue
                     val=rewrite(other_entries[x["id"]],ids)
+                elif kind=="colony":
+                    val=copy.deepcopy(other_entries[x["id"]]);val["members"]=[ids[k] for k in val["members"]];val["last_battle"]=""
                 elif kind=="relationship":
                     canonical=other_entries[x["id"]]
                     val=rewrite(canonical,ids);val["members"]=sorted(val["members"])
@@ -524,17 +845,37 @@ async def import_zip(file:UploadFile=File(...),db=Depends(get_db),a:Account=Depe
                 if status=="active":status="abandoned";st["status"]="abandoned"
                 db.add(Battle(id=ids[x["id"]],owner=a.id,mode=str(x["mode"])[:30],status=status,state=st,created=x.get("created",now()),updated=now()))
             for x in d["jobs"]:
-                db.add(Job(id=ids[x["id"]],owner=a.id,status="complete" if x["status"]=="complete" else "cancelled",step="imported",payload=rewrite(x["payload"],ids),result=rewrite(x["result"],ids),error=x.get("error"),created=x.get("created",now()),updated=x.get("updated",now())))
+                db.add(Job(id=ids[x["id"]],owner=a.id,status="complete" if x["status"]=="complete" else "cancelled",step="imported",payload=rewrite({k:v for k,v in x["payload"].items() if k!="_timing"},ids),result=rewrite(x["result"],ids),error=x.get("error"),created=x.get("created",now()),updated=x.get("updated",now())))
             if m["kind"]=="profile":
-                p=d["profile"];a.points+=max(0,min(10000000,int(p["points"])));a.training+=max(0,min(10000000,int(p["training"])))
-                a.settings={**a.settings,**safe_settings(rewrite(p.get("settings",{}),ids)),"comfy_mode":"mock"}
+                p=d["profile"]
+                # Starter grants on a fresh Custom account are replaced, not
+                # added, when restoring a full existing Custom profile.
+                if is_custom(a) and imported_wallet is not None:a.points=0;a.training=0
+                a.points+=max(0,min(10000000,int(p["points"])));a.training+=max(0,min(10000000,int(p["training"])))
+                raw_settings=p.get("settings",{})
+                restored_settings=rewrite(raw_settings,ids)
+                if "custom_game" in raw_settings:restored_settings["custom_game"]=raw_settings["custom_game"]
+                incoming_settings=safe_settings(restored_settings,a.game_mode)
+                if "frontier_progress" in incoming_settings:
+                    from .frontier_systems import merge_progress
+                    incoming_settings["frontier_progress"]=merge_progress(a.settings.get("frontier_progress"),incoming_settings["frontier_progress"])
+                if "scenario_paths_state" in incoming_settings:
+                    from .scenario_paths import merge_record
+                    incoming_settings["scenario_paths_state"]=merge_record(a.settings.get("scenario_paths_state"),incoming_settings["scenario_paths_state"])
+                for key,module in (("operation_paths_state","operation_paths"),("agent_network_state","agent_network"),("department_bureau_state","department_bureau"),("scholarly_academy_state","scholarly_academy"),("regional_campaign_state","regional_campaign")):
+                    if key in incoming_settings:
+                        from importlib import import_module
+                        incoming_settings[key]=import_module("."+module,__package__).merge_record(a.settings.get(key),incoming_settings[key])
+                a.settings={**a.settings,**incoming_settings,"comfy_mode":"mock"}
                 if imported_wallet is not None:
                     a.recruit_tokens=imported_wallet
                     a.settings={**a.settings,"sandbox_free":False}
             db.add(Entry(owner=a.id,kind="import_receipt",name=fingerprint,data={"kind":m["kind"],"count":len(imported)}))
             db.flush()
             db.info.pop("collection_import",None)
-            sync_collection(db,a.id);db.commit()
+            sync_collection(db,a.id)
+            if compendium.enabled():compendium.capture(db,a.id,list(db.scalars(select(Character).where(Character.owner==a.id))))
+            db.commit()
             return {"characters":len(imported),"entries":len(d["entries"]),"new_ids":imported,"kind":m["kind"]}
     except Exception as e:
         db.rollback();raise HTTPException(422,f"Import refused: {str(e)[:800]}")

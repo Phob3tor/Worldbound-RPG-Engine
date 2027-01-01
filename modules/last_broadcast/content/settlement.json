@@ -1,0 +1,509 @@
+{
+  "enabled": true,
+  "name": "Broadcast Station",
+  "description": "Develop optional studio departments, place available performers into their roles and collect bounded offline materials.",
+  "offline_cap_hours": 24,
+  "buildings": [
+    {
+      "id": "production_office",
+      "name": "Production Office",
+      "description": "Coordinate the cast and the studio bookings for independent fictional programmes.",
+      "art_prompt": "Wide interior of an original fictional 1980s television studio: Production Office. Coordinate the cast and the studio bookings for independent fictional programmes. Use period analogue equipment and the correct filmed, cel-painted or practical miniature medium. No logos or readable text.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "talk_show_host",
+        "infomercial_host",
+        "broadcast_technician"
+      ],
+      "attribute": "discipline",
+      "production": {
+        "production_materials": 1.0
+      },
+      "cost": {
+        "materials": {
+          "fabric": 2,
+          "production_materials": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "expedition_duration": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "news_studio",
+      "name": "News Studio",
+      "description": "A period news desk and painted meteorological maps support live reporting.",
+      "art_prompt": "Wide interior of an original fictional 1980s television studio: News Studio. A period news desk and painted meteorological maps support live reporting. Use period analogue equipment and the correct filmed, cel-painted or practical miniature medium. No logos or readable text.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "news_anchor",
+        "field_reporter",
+        "weather_presenter",
+        "talk_show_host",
+        "investigative_journalist"
+      ],
+      "attribute": "perception",
+      "production": {
+        "film_stock": 1.0
+      },
+      "cost": {
+        "materials": {
+          "fabric": 2,
+          "production_materials": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "training_cost": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "cartoon_animation_studio",
+      "name": "Cartoon Animation Studio",
+      "description": "Painted animation cels and original expression sheets develop the drawn cast.",
+      "art_prompt": "Wide interior of an original fictional 1980s television studio: Cartoon Animation Studio. Painted animation cels and original expression sheets develop the drawn cast. Use period analogue equipment and the correct filmed, cel-painted or practical miniature medium. No logos or readable text.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "cartoon_hero",
+        "cartoon_villain",
+        "animated_trickster",
+        "cartoon_inventor",
+        "cartoon_sidekick"
+      ],
+      "attribute": "dexterity",
+      "production": {
+        "cel_sheets": 0.7
+      },
+      "cost": {
+        "materials": {
+          "fabric": 2,
+          "production_materials": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "production_bonus": 0.009
+      },
+      "requirements": {
+        "production_office": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "commercial_studio",
+      "name": "Commercial Studio",
+      "description": "Original product mascots and bright fictional packaging populate a cheerful set.",
+      "art_prompt": "Wide interior of an original fictional 1980s television studio: Commercial Studio. Original product mascots and bright fictional packaging populate a cheerful set. Use period analogue equipment and the correct filmed, cel-painted or practical miniature medium. No logos or readable text.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "commercial_presenter",
+        "product_mascot",
+        "infomercial_host",
+        "game_show_host",
+        "comedy_performer"
+      ],
+      "attribute": "charisma",
+      "production": {
+        "fabric": 0.7
+      },
+      "cost": {
+        "materials": {
+          "fabric": 2,
+          "production_materials": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "production_bonus": 0.009
+      },
+      "requirements": {
+        "production_office": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "action_film_set",
+      "name": "Action Film Set",
+      "description": "Painted false fronts and theatrical backdrops provide a controlled rehearsal space.",
+      "art_prompt": "Wide interior of an original fictional 1980s television studio: Action Film Set. Painted false fronts and theatrical backdrops provide a controlled rehearsal space. Use period analogue equipment and the correct filmed, cel-painted or practical miniature medium. No logos or readable text.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "action_hero",
+        "stunt_performer"
+      ],
+      "attribute": "agility",
+      "production": {
+        "aluminum": 1.0
+      },
+      "cost": {
+        "materials": {
+          "fabric": 2,
+          "production_materials": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "training_cost": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "horror_film_studio",
+      "name": "Horror Film Studio",
+      "description": "A miniature theatrical set and handcrafted monsters support original late-night performances.",
+      "art_prompt": "Wide interior of an original fictional 1980s television studio: Horror Film Studio. A miniature theatrical set and handcrafted monsters support original late-night performances. Use period analogue equipment and the correct filmed, cel-painted or practical miniature medium. No logos or readable text.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "creature_performer",
+        "horror_protagonist",
+        "midnight_monster",
+        "spectral_performer",
+        "practical_effects_specialist"
+      ],
+      "attribute": "willpower",
+      "production": {
+        "foam_latex": 0.7
+      },
+      "cost": {
+        "materials": {
+          "fabric": 2,
+          "production_materials": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "expedition_duration": 0.009
+      },
+      "requirements": {
+        "practical_effects_workshop": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "sports_studio",
+      "name": "Sports Studio",
+      "description": "Period exercise mats and abstract score graphics support athletics rehearsals.",
+      "art_prompt": "Wide interior of an original fictional 1980s television studio: Sports Studio. Period exercise mats and abstract score graphics support athletics rehearsals. Use period analogue equipment and the correct filmed, cel-painted or practical miniature medium. No logos or readable text.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "sports_champion",
+        "fitness_instructor"
+      ],
+      "attribute": "endurance",
+      "production": {
+        "fabric": 0.7
+      },
+      "cost": {
+        "materials": {
+          "fabric": 2,
+          "production_materials": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "training_cost": 0.009
+      },
+      "requirements": {
+        "production_office": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "music_studio",
+      "name": "Music Studio",
+      "description": "Geometric stage lights support fictional musical performances without actual recordings.",
+      "art_prompt": "Wide interior of an original fictional 1980s television studio: Music Studio. Geometric stage lights support fictional musical performances without actual recordings. Use period analogue equipment and the correct filmed, cel-painted or practical miniature medium. No logos or readable text.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "music_performer",
+        "comedy_performer",
+        "broadcast_technician"
+      ],
+      "attribute": "charisma",
+      "production": {
+        "tape_reels": 0.7
+      },
+      "cost": {
+        "materials": {
+          "fabric": 2,
+          "production_materials": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "production_bonus": 0.009
+      },
+      "requirements": {
+        "production_office": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "editing_room",
+      "name": "Editing Room",
+      "description": "The imaginary editing desk supports abstract continuity and cue management.",
+      "art_prompt": "Wide interior of an original fictional 1980s television studio: Editing Room. The imaginary editing desk supports abstract continuity and cue management. Use period analogue equipment and the correct filmed, cel-painted or practical miniature medium. No logos or readable text.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "broadcast_technician",
+        "investigative_journalist",
+        "cartoon_inventor"
+      ],
+      "attribute": "intelligence",
+      "production": {
+        "tape_reels": 1.0
+      },
+      "cost": {
+        "materials": {
+          "fabric": 2,
+          "production_materials": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "craft_duration": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "vhs_archive",
+      "name": "VHS Archive",
+      "description": "Shelves of blank original fictional cassette jackets support the archive collection.",
+      "art_prompt": "Wide interior of an original fictional 1980s television studio: VHS Archive. Shelves of blank original fictional cassette jackets support the archive collection. Use period analogue equipment and the correct filmed, cel-painted or practical miniature medium. No logos or readable text.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "investigative_journalist",
+        "documentary_presenter",
+        "broadcast_technician"
+      ],
+      "attribute": "intelligence",
+      "production": {
+        "archive_tokens": 0.7
+      },
+      "cost": {
+        "materials": {
+          "fabric": 2,
+          "production_materials": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "expedition_duration": 0.009
+      },
+      "requirements": {
+        "editing_room": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "costume_department",
+      "name": "Costume Department",
+      "description": "Distinct silhouettes, fabric panels and wardrobe racks help cast forms stay recognizable.",
+      "art_prompt": "Wide interior of an original fictional 1980s television studio: Costume Department. Distinct silhouettes, fabric panels and wardrobe racks help cast forms stay recognizable. Use period analogue equipment and the correct filmed, cel-painted or practical miniature medium. No logos or readable text.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "creature_performer",
+        "practical_effects_specialist",
+        "product_mascot"
+      ],
+      "attribute": "dexterity",
+      "production": {
+        "fabric": 1.0
+      },
+      "cost": {
+        "materials": {
+          "fabric": 2,
+          "production_materials": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "craft_duration": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "practical_effects_workshop",
+      "name": "Practical Effects Workshop",
+      "description": "Handcrafted puppets and original creature miniatures line the shelves.",
+      "art_prompt": "Wide interior of an original fictional 1980s television studio: Practical Effects Workshop. Handcrafted puppets and original creature miniatures line the shelves. Use period analogue equipment and the correct filmed, cel-painted or practical miniature medium. No logos or readable text.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "practical_effects_specialist",
+        "creature_performer",
+        "cartoon_inventor"
+      ],
+      "attribute": "dexterity",
+      "production": {
+        "foam_latex": 0.7
+      },
+      "cost": {
+        "materials": {
+          "fabric": 2,
+          "production_materials": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "craft_duration": 0.009
+      },
+      "requirements": {
+        "costume_department": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "signal_control_room",
+      "name": "Signal Control Room",
+      "description": "Abstract dials and test patterns support the station’s stability rating.",
+      "art_prompt": "Wide interior of an original fictional 1980s television studio: Signal Control Room. Abstract dials and test patterns support the station’s stability rating. Use period analogue equipment and the correct filmed, cel-painted or practical miniature medium. No logos or readable text.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "broadcast_technician",
+        "signal_manipulator",
+        "static_weaver"
+      ],
+      "attribute": "discipline",
+      "production": {
+        "signal_fragments": 1.0
+      },
+      "cost": {
+        "materials": {
+          "fabric": 2,
+          "production_materials": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "production_bonus": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "broadcasting_tower",
+      "name": "Broadcasting Tower",
+      "description": "An original miniature broadcast tower connects the imaginary programme regions.",
+      "art_prompt": "Wide interior of an original fictional 1980s television studio: Broadcasting Tower. An original miniature broadcast tower connects the imaginary programme regions. Use period analogue equipment and the correct filmed, cel-painted or practical miniature medium. No logos or readable text.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "broadcast_technician",
+        "signal_manipulator",
+        "static_weaver"
+      ],
+      "attribute": "discipline",
+      "production": {
+        "copper_wire": 0.7
+      },
+      "cost": {
+        "materials": {
+          "fabric": 2,
+          "production_materials": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "expedition_duration": 0.009
+      },
+      "requirements": {
+        "signal_control_room": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "research_department",
+      "name": "Research Department",
+      "description": "Fictional broadcast observation records support comparisons of mismatched programmes.",
+      "art_prompt": "Wide interior of an original fictional 1980s television studio: Research Department. Fictional broadcast observation records support comparisons of mismatched programmes. Use period analogue equipment and the correct filmed, cel-painted or practical miniature medium. No logos or readable text.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "television_scientist",
+        "documentary_presenter",
+        "broadcast_technician"
+      ],
+      "attribute": "intelligence",
+      "production": {
+        "glass": 0.7
+      },
+      "cost": {
+        "materials": {
+          "fabric": 2,
+          "production_materials": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "production_bonus": 0.009
+      },
+      "requirements": {
+        "news_studio": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    }
+  ]
+}

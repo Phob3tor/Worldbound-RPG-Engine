@@ -8,7 +8,7 @@ so their unknown fields are null rather than guessed from a truncated log.
 from copy import deepcopy
 
 VERSION=1
-EXTENDED=("shield_absorbed","shield_damage","shield_provided","shield_granted","revives","revive_hp","cleanses","dispels","turns_denied","control_credit","misses")
+EXTENDED=("healing_received","shield_absorbed","shield_damage","shield_provided","shield_granted","revives","revive_hp","cleanses","dispels","turns_denied","control_credit","misses")
 LEGACY=("damage","taken","healing","kills","crits","effects","actions")
 FIELDS=LEGACY+EXTENDED
 
@@ -26,7 +26,7 @@ def initialize_report(state,opening_shields=None):
 
 
 def bump(unit,key,amount=1):
-    if unit is not None and "metrics" in unit:
+    if unit is not None and "metrics" in unit and key in unit["metrics"]:
         unit["metrics"][key]+=amount
 
 
@@ -113,14 +113,14 @@ def _performance(rows,complete_coverage):
     mvp={}
     for side in ("A","B"):
         group=[u for u in rows if u["side"]==side]
-        totals[side]={k:sum(u["values"][k] for u in group) if group and all(u["values"][k] is not None for u in group) else None for k in FIELDS}
+        totals[side]={k:sum(u["values"].get(k) for u in group) if group and all(u["values"].get(k) is not None for u in group) else None for k in FIELDS}
         # Equal HP-equivalent units for effective damage, healing, protection,
         # revived HP; a fully denied enemy turn is worth 10% of its max HP.
         # Damage taken is not rewarded merely for suffering injuries.
         score_fields=("damage","healing","shield_provided","revive_hp","control_credit")
         for u in group:
             vals=u["values"]
-            u["score"]=sum(vals[k] for k in score_fields) if all(vals[k] is not None for k in score_fields) else None
+            u["score"]=sum(vals.get(k) for k in score_fields) if all(vals.get(k) is not None for k in score_fields) else None
         if complete_coverage and group and all(u["score"] is not None for u in group):
             winner=max(group,key=lambda u:u["score"])
             mvp[side]=winner["key"] if winner["score"]>0 else None
@@ -150,7 +150,7 @@ def report(state):
             if key not in merged:merged[key]={**deepcopy(u),"key":key,"stages":[stage["stage"]]}
             else:
                 rec=merged[key]
-                rec["values"]={k:_sum_value(rec["values"][k],u["values"][k]) for k in FIELDS}
+                rec["values"]={k:_sum_value(rec["values"].get(k),u["values"].get(k)) for k in FIELDS}
                 rec["stages"].append(stage["stage"])
                 rec.update({"hp":u["hp"],"max_hp":u["max_hp"]})
     scope=_performance(list(merged.values()),coverage and state["status"]=="complete")

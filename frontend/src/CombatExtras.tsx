@@ -1,7 +1,7 @@
 import {PlacementInfo,type PlacementItem} from "./EquipmentPlacement";
 import {GearRequirements,type GearRequirementItem} from "./GearRequirements";
 import React,{useEffect,useState} from 'react';
-import {Package,Shield,Skull,AlertTriangle} from 'lucide-react';
+import {Package,Shield,Skull,BookOpen,AlertTriangle} from 'lucide-react';
 import {api} from './api';
 import {colors} from './Roster';
 import {t as tr} from './i18n';
@@ -29,13 +29,13 @@ export function LootResult({loot}:{loot:any[]}){
   <p>{tr("Loot is in Inventory. Item artwork and descriptions generate in the background.")}</p>
  </section>;
 }
-export function BossCombatBanner({boss}:{boss:any}){
+export function BossCombatBanner({boss,debate=false}:{boss:any,debate?:boolean}){
  if(!boss)return null;
  const phase=Number(boss.phase??1),phases=Array.isArray(boss.phases)?boss.phases.length:Number(boss.phases??boss.phase_count??1);
  return <section className="boss-combat-banner">
-   <div className="row spread"><h3><Skull size={19}/> {tr(boss.name??'Dungeon boss')}</h3><span className="badge">{tr('Phase')} {phase}/{phases} · {tr(String(boss.tier??''))}</span></div>
+   <div className="row spread"><h3>{debate?<BookOpen size={19}/>:<Skull size={19}/>} {tr(boss.name??(debate?'Philosophical challenge':'Dungeon boss'))}</h3><span className="badge">{tr('Phase')} {phase}/{phases} · {tr(String(boss.tier??''))}</span></div>
    <div className="boss-phase-meter" aria-label={tr('Phase')+' '+phase+'/'+phases}>{Array.from({length:Math.min(8,Math.max(1,phases))},(_,i)=><span className={i+1===phase?'active':i+1<phase?'past':''} key={i}/>)}</div>
-   <strong>{boss.defeated?tr("Defeated"):tr(boss.phase_name??"")}</strong>
-   {boss.telegraph&&<p><AlertTriangle size={15}/> {tr(typeof boss.telegraph==='string'?boss.telegraph:String(boss.telegraph.name??boss.telegraph.description??''))}{typeof boss.countdown==='number'&&<small> · {tr('Boss turns until mechanic')}: {boss.countdown}</small>}</p>}
+   <strong>{boss.defeated?tr(debate?"Position conceded":"Defeated"):tr(boss.phase_name??"")}</strong>
+   {boss.telegraph&&<p><AlertTriangle size={15}/> {tr(typeof boss.telegraph==='string'?boss.telegraph:String(boss.telegraph.name??boss.telegraph.description??''))}{typeof boss.countdown==='number'&&<small> · {tr(debate?'Discussion turns until next condition':'Boss turns until mechanic')}: {boss.countdown}</small>}</p>}
  </section>
 }

@@ -28,7 +28,11 @@
         ],
         "traits": "An attentive investigator who has learned to recognize the signs of breaches in the Veil.",
         "appearance": {},
-        "resistances": {}
+        "resistances": {},
+        "visual": {
+          "details": "Attentive eyes and weathered investigative fieldwear.",
+          "accessories": "Small protective pendant or marked field journal."
+        }
       },
       {
         "id": "sealkeeper",
@@ -53,7 +57,11 @@
             }
           ]
         },
-        "resistances": {}
+        "resistances": {},
+        "visual": {
+          "details": "Quiet, focused presence and ash seal markings on protective gloves.",
+          "accessories": "Visible silver ward medallion."
+        }
       },
       {
         "id": "wanderer",
@@ -67,7 +75,11 @@
         ],
         "traits": "A traveler who protects ordinary people and investigates cursed places.",
         "appearance": {},
-        "resistances": {}
+        "resistances": {},
+        "visual": {
+          "details": "Travel-worn fabric, practical layered clothing and distinctive individual features.",
+          "accessories": "Personal travel charm."
+        }
       }
     ],
     "resistances": {
@@ -93,7 +105,20 @@
         }
       ]
     },
-    "actual_age_max": 100
+    "actual_age_max": 100,
+    "visual": {
+      "anatomy": "Ordinary adult human anatomy, natural human face and skin.",
+      "composition": "Centered head-and-shoulders portrait showing the complete head and shoulders, with a little breathing space.",
+      "clothing": "Functional weatherproof modern clothing; visible practical occult-investigator protective gear appropriate to the class.",
+      "accessories": "Personal ward amulet, protective charm or small symbolic ritual object; keep the face readable.",
+      "environment": "Rain-dark Vesperbridge alley or abandoned municipal building.",
+      "lighting": "Soft cool streetlight and warm lantern rim light."
+    },
+    "form_visuals": {
+      "human": {
+        "details": "Natural adult human figure; occult details reside in clothing and carried objects, not altered anatomy."
+      }
+    }
   },
   "vampires": {
     "name": "Vampires",
@@ -131,16 +156,20 @@
         "appearance": {
           "fangs": [
             {
-              "value": "subtle sharp fangs",
+              "value": "delicate visible upper fangs",
               "weight": 1
             },
             {
-              "value": "delicate visible fangs",
+              "value": "subtle sharp upper canines",
               "weight": 1
             }
           ]
         },
-        "resistances": {}
+        "resistances": {},
+        "visual": {
+          "details": "Elegant vampiric countenance, delicate but unmistakable sharp upper fangs and red or silver reflective eyes.",
+          "accessories": "Antique silver clasp or ruby-toned court jewelry."
+        }
       },
       {
         "id": "feral",
@@ -185,7 +214,15 @@
             }
           ]
         },
-        "resistances": {}
+        "resistances": {},
+        "visual": {
+          "details": "Bestial cheek and brow structure, pronounced muscular jaw, visibly long canine teeth, dark veins on cool desaturated skin.",
+          "omit_traits": [
+            "freckles",
+            "face"
+          ],
+          "nonhumanoid": true
+        }
       },
       {
         "id": "dayveil",
@@ -201,22 +238,35 @@
         "appearance": {
           "fangs": [
             {
-              "value": "concealed fangs",
+              "value": "tiny fang tips visible at parted lips",
               "weight": 1
             }
           ],
           "skin": [
             {
-              "value": "natural skin",
+              "value": "cool desaturated complexion",
               "weight": 1
             },
             {
-              "value": "pale human skin",
+              "value": "pale marble-like complexion",
+              "weight": 1
+            }
+          ],
+          "eye_color": [
+            {
+              "value": "silver reflective irises",
+              "weight": 1
+            },
+            {
+              "value": "faint ruby-glowing irises",
               "weight": 1
             }
           ]
         },
-        "resistances": {}
+        "resistances": {},
+        "visual": {
+          "details": "Seemingly composed courtier with visibly pale cool undertone, unnatural irises and tiny fang tips; the disguise remains imperfect rather than an ordinary human."
+        }
       }
     ],
     "resistances": {
@@ -232,39 +282,39 @@
     "appearance": {
       "skin": [
         {
-          "value": "cool pale complexion",
+          "value": "cool chalk-pale complexion",
           "weight": 1
         },
         {
-          "value": "natural complexion with cool undertone",
+          "value": "natural complexion with visibly cold desaturated undertone",
           "weight": 1
         },
         {
-          "value": "warm russet complexion",
+          "value": "deep brown skin with an unnatural cool pallor",
+          "weight": 1
+        },
+        {
+          "value": "marble-grey pale complexion with faint dark veins",
           "weight": 1
         }
       ],
       "eye_color": [
         {
-          "value": "deep ruby irises",
+          "value": "deep ruby reflective irises",
           "weight": 1
         },
         {
-          "value": "hazel",
+          "value": "cold silver luminous eyes",
           "weight": 1
         },
         {
-          "value": "grey",
-          "weight": 1
-        },
-        {
-          "value": "dark brown",
+          "value": "pale amber reflective irises",
           "weight": 1
         }
       ],
       "fangs": [
         {
-          "value": "small fangs",
+          "value": "visible elongated vampire fangs",
           "weight": 1
         }
       ],
@@ -293,7 +343,62 @@
         }
       ]
     },
-    "actual_age_max": 600
+    "actual_age_max": 600,
+    "visual": {
+      "anatomy": "An unmistakable supernatural vampire. Slightly parted lips expose the two elongated pointed upper canine fangs against the dark mouth; the incisors remain distinct. Cool bloodless skin, individual facial planes and otherworldly reflective irises distinguish the vampire.",
+      "composition": "A square close upper-torso portrait with the mouth, eyes, complete head and shoulders clearly visible, softly lit from the front so both long fang tips read at thumbnail scale.",
+      "details": "Predatory cheekbones, cold skin undertone and a glimpse of fang points even with a restrained expression.",
+      "clothing": "Fitted midnight clothing in a variety of modern formal or nocturnal combat styles.",
+      "environment": "Shadowed nocturnal city, dim gothic windows or rain-dark stone.",
+      "lighting": "Soft cool light clearly illuminates the mouth, ivory fangs and irises, with a subtler nocturnal rim.",
+      "omit_traits": [
+        "facial_expression"
+      ]
+    },
+    "form_visuals": {
+      "elegant humanoid": {
+        "details": "An elegant humanlike vampire with two visible upper canine fangs and an individually composed expression, with the lips parted enough to see the fang points.",
+        "omit_traits": [
+          "facial_expression"
+        ]
+      },
+      "near-human with exposed fangs": {
+        "details": "Parted lips show long pointed vampire fangs; luminous ruby or silver irises.",
+        "omit_traits": [
+          "facial_expression"
+        ]
+      },
+      "monstrous humanoid": {
+        "anatomy": "Monstrous vampire with deformed predatory facial planes, protruding cheek bones, pointed ears, elongated fangs, dark subcutaneous veins and crimson glowing eyes.",
+        "composition": "Centered upper-body portrait, zoomed out just enough to include the whole head, shoulders and unmistakable anatomical silhouette.",
+        "omit_traits": [
+          "face",
+          "freckles",
+          "eye_shape",
+          "facial_expression"
+        ],
+        "nonhumanoid": true
+      },
+      "predatory nocturnal form": {
+        "anatomy": "Bestial nocturnal vampire, extended angular jaw, visible pointed ear silhouette, prominent pointed fangs and luminous eyes.",
+        "composition": "Centered upper-body portrait, zoomed out just enough to include the whole head, shoulders and unmistakable anatomical silhouette.",
+        "omit_traits": [
+          "face",
+          "freckles",
+          "eye_shape",
+          "facial_expression"
+        ],
+        "nonhumanoid": true
+      },
+      "near-human": {
+        "details": "A subdued near-human disguise, with individually natural face shape, visibly cool skin and subtly reflective eyes; the small fang tips are only barely visible at parted lips.",
+        "omit_traits": [
+          "fangs",
+          "facial_expression"
+        ]
+      }
+    },
+    "portrait_pool_forms": true
   },
   "undead": {
     "name": "Undead",
@@ -326,37 +431,46 @@
         "appearance": {
           "skin": [
             {
-              "value": "ashen desaturated skin",
+              "value": "dry green-grey decayed skin",
               "weight": 1
             },
             {
-              "value": "clay-like pallor",
+              "value": "flaking ashen lifeless skin",
               "weight": 1
             }
           ],
           "face": [
             {
-              "value": "weathered features with faint cracks",
+              "value": "sunken decayed facial planes",
               "weight": 1
             },
             {
-              "value": "expressionless rounded face",
+              "value": "weathered hollow cheeks with dry cracked texture",
               "weight": 1
             }
           ],
           "eye_color": [
             {
-              "value": "clouded grey",
+              "value": "cloudy milky-white eyes",
               "weight": 1
             },
             {
-              "value": "dim white",
+              "value": "lifeless dim grey eyes",
               "weight": 1
             }
           ]
         },
         "resistances": {
           "toxic": 0.04
+        },
+        "visual": {
+          "anatomy": "Zombie with flaking dry skin, desaturated green-grey pallor, deep-set sunken cheeks and milky dead eyes; visibly reanimated corpse.",
+          "composition": "Centered upper-body portrait, zoomed out just enough to include the whole head, shoulders and unmistakable anatomical silhouette.",
+          "details": "Threadbare damaged old garment, slack muscles and uneven posture; decay is non-graphic.",
+          "omit_traits": [
+            "face",
+            "eye_shape"
+          ]
         }
       },
       {
@@ -387,7 +501,7 @@
           ],
           "fangs": [
             {
-              "value": "uneven pointed teeth",
+              "value": "uneven pointed ghoul teeth",
               "weight": 1
             }
           ],
@@ -400,9 +514,40 @@
               "value": "ashen brown skin",
               "weight": 1
             }
+          ],
+          "face": [
+            {
+              "value": "elongated predatory gaunt skull",
+              "weight": 1
+            },
+            {
+              "value": "sharp protruding cheekbones and jutting jaw",
+              "weight": 1
+            }
+          ],
+          "eye_color": [
+            {
+              "value": "dim yellow-white dead eyes",
+              "weight": 1
+            },
+            {
+              "value": "hollow grey-white eyes",
+              "weight": 1
+            }
           ]
         },
-        "resistances": {}
+        "resistances": {},
+        "visual": {
+          "anatomy": "Ghoul with a skeletal gaunt build, unnaturally long fingers and forearms, elongated angular jaw, uneven pointed teeth and ashen grey leathery skin.",
+          "composition": "Centered portrait from the head to the waist, leaving space around the whole body contour and anatomical features.",
+          "details": "Scavenger anatomy, hollow sockets and a predatory hunched silhouette; show one long-fingered clawed hand.",
+          "omit_traits": [
+            "body_build",
+            "face",
+            "eye_shape"
+          ],
+          "nonhumanoid": true
+        }
       },
       {
         "id": "returner",
@@ -418,16 +563,29 @@
         "appearance": {
           "skin": [
             {
-              "value": "cool natural complexion",
+              "value": "cold waxlike pale skin with fine surface cracks",
               "weight": 1
             },
             {
-              "value": "faint alabaster complexion",
+              "value": "desaturated preserved grey flesh",
+              "weight": 1
+            }
+          ],
+          "eye_color": [
+            {
+              "value": "milky silver-grey eyes",
+              "weight": 1
+            },
+            {
+              "value": "unnatural pale glow",
               "weight": 1
             }
           ]
         },
-        "resistances": {}
+        "resistances": {},
+        "visual": {
+          "details": "Partly restored undead face, subtle wax-like texture, pale lifeless eyes and fine cracks near the temple; recognizably dead despite preserved features."
+        }
       },
       {
         "id": "remembered",
@@ -452,7 +610,10 @@
             }
           ]
         },
-        "resistances": {}
+        "resistances": {},
+        "visual": {
+          "details": "Sentient undead face with visible pale burial sigils and an uncanny white gaze; weathered grey skin and grave ritual ornament."
+        }
       }
     ],
     "resistances": {
@@ -469,15 +630,15 @@
     "appearance": {
       "clothes": [
         {
-          "value": "aged wool coat",
+          "value": "worn threadbare coat",
           "weight": 1
         },
         {
-          "value": "dusty layered clothing",
+          "value": "weathered funerary fabric",
           "weight": 1
         },
         {
-          "value": "old-fashioned mourning clothes",
+          "value": "tattered class-appropriate layers",
           "weight": 1
         }
       ],
@@ -504,9 +665,74 @@
           "value": "wavy",
           "weight": 1
         }
+      ],
+      "skin": [
+        {
+          "value": "grey-green lifeless skin",
+          "weight": 1
+        },
+        {
+          "value": "chalk-white dry skin",
+          "weight": 1
+        },
+        {
+          "value": "desaturated ash-grey skin",
+          "weight": 1
+        }
+      ],
+      "eye_color": [
+        {
+          "value": "milky dead white eyes",
+          "weight": 1
+        },
+        {
+          "value": "clouded silver eyes",
+          "weight": 1
+        },
+        {
+          "value": "dull blue-white glow",
+          "weight": 1
+        }
       ]
     },
-    "actual_age_max": 400
+    "actual_age_max": 400,
+    "visual": {
+      "anatomy": "A visibly reanimated undead body. The flesh is dry, desaturated and waxlike with sunken facial planes, unnatural pale pupils or hollow magically lit sockets. The exact subtype determines the structure of the dead body.",
+      "composition": "Centered upper-body portrait, zoomed out just enough to include the whole head, shoulders and unmistakable anatomical silhouette.",
+      "omit_traits": [
+        "freckles"
+      ],
+      "clothing": "Age-worn, weathered fabric and grave-associated layered garments, adjusted to the class.",
+      "environment": "Ancient cemetery, catacomb entrance or misted abandoned hall.",
+      "lighting": "Gentle directional light reveals dry pale surface texture and hollow cheek structure, with soft cool ambient light."
+    },
+    "form_visuals": {
+      "reanimated humanoid": {
+        "details": "Dried cracked facial skin and pale dead pupils are conspicuous; no active blood or gore."
+      },
+      "gaunt humanoid": {
+        "details": "Long fingers and pronounced protruding cheekbones remain visible in the portrait."
+      },
+      "grave-adapted creature": {
+        "anatomy": "Grave ghoul with an elongated hunched silhouette, disproportionate arms and oversized hands, pointed crooked teeth and a narrow predatory skull.",
+        "composition": "Centered portrait from the head to the waist, leaving space around the whole body contour and anatomical features.",
+        "omit_traits": [
+          "body_build",
+          "face",
+          "eye_shape",
+          "hair_length",
+          "hairstyle"
+        ],
+        "nonhumanoid": true
+      },
+      "restored humanlike form": {
+        "details": "Restored but uncanny waxlike face and visibly milky grey eyes; burial marks at the temples."
+      },
+      "intelligent undead humanoid": {
+        "details": "Cold grey reanimated flesh and luminous dead eyes, distinct deliberate expression."
+      }
+    },
+    "portrait_pool_subtypes": true
   },
   "werewolves": {
     "name": "Werewolves",
@@ -546,7 +772,10 @@
         ],
         "traits": "A restless shifter whose path follows the moon cycle.",
         "appearance": {},
-        "resistances": {}
+        "resistances": {},
+        "visual": {
+          "details": "Lunar reflective eyes and a clear moon-facing expression."
+        }
       },
       {
         "id": "silverfang",
@@ -564,7 +793,10 @@
         ],
         "traits": "A formidable pack wanderer with marked lupine instincts.",
         "appearance": {},
-        "resistances": {}
+        "resistances": {},
+        "visual": {
+          "details": "Pale silver or charcoal wolf-fur highlights and especially pronounced ivory canine teeth."
+        }
       },
       {
         "id": "duskkin",
@@ -582,7 +814,10 @@
         ],
         "traits": "A shifter more comfortable with subtle human guise.",
         "appearance": {},
-        "resistances": {}
+        "resistances": {},
+        "visual": {
+          "details": "Dark amber or warm-grey lunar pupils and quiet twilight coloring."
+        }
       }
     ],
     "resistances": {
@@ -639,7 +874,7 @@
       "human disguise": {
         "fangs": [
           {
-            "value": "none",
+            "value": "subtly enlarged canine teeth",
             "weight": 1
           }
         ],
@@ -660,6 +895,16 @@
         "supernatural_traits": [
           {
             "value": "alert predatory senses and hidden lunar affinity",
+            "weight": 1
+          }
+        ],
+        "eye_color": [
+          {
+            "value": "luminous amber wolf eyes",
+            "weight": 1
+          },
+          {
+            "value": "moon-reflective pale grey eyes",
             "weight": 1
           }
         ]
@@ -689,11 +934,65 @@
         ],
         "skin": [
           {
-            "value": "human complexion with patches of grey fur",
+            "value": "thick grey and charcoal fur patches",
             "weight": 1
           },
           {
-            "value": "russet fur",
+            "value": "russet and cream facial fur",
+            "weight": 1
+          },
+          {
+            "value": "silver-grey facial fur",
+            "weight": 1
+          }
+        ],
+        "ears": [
+          {
+            "value": "upright wolf ears",
+            "weight": 1
+          }
+        ],
+        "fur": [
+          {
+            "value": "coarse speckled wolf fur",
+            "weight": 1
+          },
+          {
+            "value": "dense grey and black wolf coat",
+            "weight": 1
+          },
+          {
+            "value": "russet wolf fur",
+            "weight": 1
+          }
+        ],
+        "facial_hair": [
+          {
+            "value": "none",
+            "weight": 1
+          }
+        ],
+        "hair_color": [
+          {
+            "value": "none",
+            "weight": 1
+          }
+        ],
+        "hairstyle": [
+          {
+            "value": "none",
+            "weight": 1
+          }
+        ],
+        "hair_texture": [
+          {
+            "value": "none",
+            "weight": 1
+          }
+        ],
+        "hair_length": [
+          {
+            "value": "none",
             "weight": 1
           }
         ]
@@ -746,9 +1045,109 @@
             "value": "natural lupine mane",
             "weight": 1
           }
+        ],
+        "ears": [
+          {
+            "value": "upright lupine ears",
+            "weight": 1
+          }
+        ],
+        "fur": [
+          {
+            "value": "thick charcoal wolf fur",
+            "weight": 1
+          },
+          {
+            "value": "dense silver-grey wolf fur",
+            "weight": 1
+          },
+          {
+            "value": "deep umber wolf fur",
+            "weight": 1
+          }
+        ],
+        "hair_color": [
+          {
+            "value": "none",
+            "weight": 1
+          }
+        ],
+        "hair_texture": [
+          {
+            "value": "none",
+            "weight": 1
+          }
+        ],
+        "hair_length": [
+          {
+            "value": "none",
+            "weight": 1
+          }
         ]
       }
-    }
+    },
+    "visual": {
+      "anatomy": "Werewolf whose visible anatomy follows the selected lunar transformation exactly; retain a distinctly lupine gaze in every form.",
+      "composition": "Centered upper-body portrait, zoomed out just enough to include the whole head, shoulders and unmistakable anatomical silhouette.",
+      "clothing": "Travel-worn modern fieldwear adapted to the transformed anatomy; keep fur and the face unobstructed.",
+      "environment": "Moonlit woodland or abandoned suburb beneath the silver moon.",
+      "lighting": "Silver-blue moonlight with a warm edge accent."
+    },
+    "form_visuals": {
+      "human disguise": {
+        "anatomy": "Adult werewolf in human disguise with mostly human anatomy; distinctly luminous amber wolf eyes and subtly enlarged canine teeth glimpsed at parted lips.",
+        "composition": "Centered head-and-shoulders portrait showing the complete head and shoulders, with a little breathing space.",
+        "details": "Pupils reflect the moon; no full lupine muzzle or fur in this concealed form.",
+        "omit_traits": [
+          "fangs"
+        ]
+      },
+      "hybrid lupine form": {
+        "anatomy": "A powerful hybrid werewolf with genuine long canine muzzle, black wolf nose, fur over the cheeks and neck, pointed wolf ears rising above the skull, clawed hands and golden lupine eyes. The bipedal body retains visible thick wolf fur over the shoulders and upper chest. Show coarse fur spreading from the muzzle and cheeks across the upper chest.",
+        "composition": "A centered three-quarter body view from slightly below eye level showing the whole wolf head, ears, protruding muzzle, visible fur and one clawed hand; enough space for the powerful lupine body contour.",
+        "details": "Visible wolf jaw and coarse cheek fur; one clawed hand makes the transformation unmistakable.",
+        "omit_traits": [
+          "face",
+          "eye_shape",
+          "eyebrows",
+          "freckles",
+          "tattoo",
+          "piercing",
+          "facial_hair",
+          "hair_length",
+          "hair_texture",
+          "hairstyle",
+          "hair_color",
+          "skin",
+          "headwear",
+          "facial_expression"
+        ],
+        "nonhumanoid": true
+      },
+      "fully transformed wolf-like humanoid": {
+        "anatomy": "An upright fully transformed lupine creature with a true wolf skull and long protruding canine muzzle, black wet nose, high upright ears, natural dense wolf fur, muscular digitigrade stance and clawed hands. The neck and shoulders have a thick mane of fur. The distinct true wolf head and upright wolf ears remain unobscured.",
+        "composition": "A centered three-quarter body view from slightly below eye level showing the whole wolf head, ears, protruding muzzle, visible fur and one clawed hand; enough space for the powerful lupine body contour.",
+        "details": "Thick natural lupine mane around the throat merges into shoulder fur.",
+        "omit_traits": [
+          "face",
+          "eye_shape",
+          "eyebrows",
+          "freckles",
+          "tattoo",
+          "piercing",
+          "facial_hair",
+          "hair_length",
+          "hair_texture",
+          "hairstyle",
+          "hair_color",
+          "skin",
+          "headwear",
+          "facial_expression"
+        ],
+        "nonhumanoid": true
+      }
+    },
+    "portrait_pool_forms": true
   },
   "demons": {
     "name": "Demons",
@@ -816,6 +1215,9 @@
         },
         "resistances": {
           "fire": 0.04
+        },
+        "visual": {
+          "details": "Ember-orange glowing fissures across dark or copper-toned skin; glowing amber eyes and heat shimmer."
         }
       },
       {
@@ -849,9 +1251,22 @@
               "value": "ink-like vow sigils",
               "weight": 1
             }
+          ],
+          "eye_color": [
+            {
+              "value": "metallic gold glowing irises",
+              "weight": 1
+            },
+            {
+              "value": "infernal violet eyes",
+              "weight": 1
+            }
           ]
         },
-        "resistances": {}
+        "resistances": {},
+        "visual": {
+          "details": "Angular infernal features, vivid luminous vow sigils at wrist or temple and uncanny golden irises."
+        }
       },
       {
         "id": "abyssal",
@@ -892,7 +1307,10 @@
             }
           ]
         },
-        "resistances": {}
+        "resistances": {},
+        "visual": {
+          "details": "Obsidian-violet coloring and dark vapor radiating from the body, alien facial structure, void-lit eyes."
+        }
       }
     ],
     "resistances": {
@@ -937,6 +1355,38 @@
           "value": "faint circular glyphs",
           "weight": 1
         }
+      ],
+      "eye_color": [
+        {
+          "value": "ember-orange supernatural eyes",
+          "weight": 1
+        },
+        {
+          "value": "piercing luminous violet eyes",
+          "weight": 1
+        },
+        {
+          "value": "gold infernal irises",
+          "weight": 1
+        }
+      ],
+      "skin": [
+        {
+          "value": "deep ember-maroon hide",
+          "weight": 1
+        },
+        {
+          "value": "ashen violet leathery skin",
+          "weight": 1
+        },
+        {
+          "value": "obsidian-grey skin with infernal markings",
+          "weight": 1
+        },
+        {
+          "value": "warm copper skin with a luminous undertone",
+          "weight": 1
+        }
       ]
     },
     "actual_age_max": 600,
@@ -963,9 +1413,104 @@
             "value": "none",
             "weight": 1
           }
+        ],
+        "eye_color": [
+          {
+            "value": "unnatural gold luminous eyes",
+            "weight": 1
+          },
+          {
+            "value": "faint violet infernal glow",
+            "weight": 1
+          }
+        ],
+        "occult_marks": [
+          {
+            "value": "glowing vow sigils",
+            "weight": 1
+          },
+          {
+            "value": "subtle ember glyphs at temples",
+            "weight": 1
+          }
+        ]
+      },
+      "horned humanoid": {
+        "horns": [
+          {
+            "value": "prominent swept-back horns",
+            "weight": 1
+          },
+          {
+            "value": "solid curved horn pair",
+            "weight": 1
+          },
+          {
+            "value": "angular obsidian horns",
+            "weight": 1
+          }
         ]
       }
-    }
+    },
+    "visual": {
+      "anatomy": "A distinctly otherworldly demon whose visible manifestation determines its facial structure and bodily material. Luminous patterned irises and visible infernal markings distinguish even restrained guises; exposed horns and nonhuman ridges dominate the transformed forms.",
+      "composition": "Centered upper-body portrait, zoomed out just enough to include the whole head, shoulders and unmistakable anatomical silhouette.",
+      "details": "Unnatural eye glow and supernatural surface patterns remain visible even when the manifestation is subdued.",
+      "clothing": "Varied nocturnal ritual or combat garments tailored around horns and any wings.",
+      "environment": "Veil fissure, dim occult interior or otherworldly city ruin.",
+      "lighting": "Infernal ember or violet side light revealing unusual surface texture."
+    },
+    "form_visuals": {
+      "horned humanoid": {
+        "anatomy": "Two solid horns project clearly above a nonhuman brow ridge. The eyes are luminous and angular infernal features are framed by textured supernatural skin.",
+        "composition": "Centered upper-body portrait, zoomed out just enough to include the whole head, shoulders and unmistakable anatomical silhouette.",
+        "details": "Leave the horns fully visible above the head.",
+        "omit_traits": [
+          "horns",
+          "headwear"
+        ]
+      },
+      "ember-lit otherworldly manifestation": {
+        "anatomy": "Demon with coal-dark textured hide, glowing orange-red cracks, molten ember eyes and smoke-black horns merging with flame, inhuman facial ridges.",
+        "composition": "Centered portrait from the head to the waist, leaving space around the whole body contour and anatomical features.",
+        "omit_traits": [
+          "face",
+          "skin",
+          "eye_shape",
+          "hair_texture"
+        ],
+        "nonhumanoid": true
+      },
+      "humanlike guise": {
+        "anatomy": "Veiled demon in humanlike guise with small glowing sigils under the skin, unnatural gold or violet eyes and subtle inhuman angular facial ridges.",
+        "composition": "Centered head-and-shoulders portrait showing the complete head and shoulders, with a little breathing space.",
+        "details": "Subtle concealed form: no protruding horns are required; visible sigils and eyes provide the infernal tell.",
+        "omit_traits": [
+          "horns"
+        ]
+      },
+      "shadow-bound humanoid": {
+        "anatomy": "Demon standing within coils of black supernatural vapor; smoke-like edge contours, obsidian horn ridges and glowing void eyes.",
+        "composition": "Centered portrait from the head to the waist, leaving space around the whole body contour and anatomical features.",
+        "omit_traits": [
+          "face",
+          "eye_shape",
+          "freckles"
+        ]
+      },
+      "otherworldly horned manifestation": {
+        "anatomy": "Otherworldly horned demon with spiraling obsidian horns, textured shadow-black and violet hide, luminous fissures and a nonhuman angular face partly dissolved into vapor.",
+        "composition": "Centered portrait from the head to the waist, leaving space around the whole body contour and anatomical features.",
+        "omit_traits": [
+          "face",
+          "eye_shape",
+          "freckles",
+          "hair_texture"
+        ],
+        "nonhumanoid": true
+      }
+    },
+    "portrait_pool_forms": true
   },
   "angels": {
     "name": "Angels",
@@ -1022,7 +1567,10 @@
             }
           ]
         },
-        "resistances": {}
+        "resistances": {},
+        "visual": {
+          "details": "Radiant ivory and gold light, pristine feathers or feather-shaped luminous outline, serene luminous eyes."
+        }
       },
       {
         "id": "fallen",
@@ -1057,7 +1605,10 @@
             }
           ]
         },
-        "resistances": {}
+        "resistances": {},
+        "visual": {
+          "details": "Weathered ashen feathers or fractured light outline, glowing broken halo and visibly luminous broken sigil."
+        }
       },
       {
         "id": "watcher",
@@ -1077,16 +1628,25 @@
         "appearance": {
           "wings": [
             {
-              "value": "concealed luminous wings",
+              "value": "luminous translucent feather-shaped wings",
+              "weight": 1
+            }
+          ],
+          "eye_color": [
+            {
+              "value": "opalescent luminous eyes",
               "weight": 1
             },
             {
-              "value": "partially visible translucent wings",
+              "value": "silver starlight eyes",
               "weight": 1
             }
           ]
         },
-        "resistances": {}
+        "resistances": {},
+        "visual": {
+          "details": "Opalescent translucent light, constellation-like symbols and clear celestial eye glow."
+        }
       }
     ],
     "resistances": {
@@ -1135,6 +1695,20 @@
           "value": "quiet celestial resonance",
           "weight": 1
         }
+      ],
+      "eye_color": [
+        {
+          "value": "luminous silvery eyes",
+          "weight": 1
+        },
+        {
+          "value": "glowing celestial gold irises",
+          "weight": 1
+        },
+        {
+          "value": "opalescent white eyes",
+          "weight": 1
+        }
       ]
     },
     "actual_age_max": 600,
@@ -1162,8 +1736,79 @@
             "weight": 1
           }
         ]
+      },
+      "winged celestial humanoid": {
+        "wings": [
+          {
+            "value": "broad luminous white feather wings",
+            "weight": 1
+          },
+          {
+            "value": "wide silver feather wings",
+            "weight": 1
+          }
+        ]
+      },
+      "luminous celestial manifestation": {
+        "wings": [
+          {
+            "value": "opalescent translucent feather wings",
+            "weight": 1
+          },
+          {
+            "value": "silver-white wing-shaped light",
+            "weight": 1
+          }
+        ]
       }
-    }
+    },
+    "visual": {
+      "anatomy": "A visibly celestial being, with luminous supernatural eyes and a radiant halo or fragmented crown of light. Wings, when present in the selected manifestation, extend from both shoulders in a separately legible silhouette.",
+      "composition": "Centered upper-body portrait, zoomed out just enough to include the whole head, shoulders and unmistakable anatomical silhouette.",
+      "clothing": "Celestial-inspired modern ceremonial armor, layered bright linen and metallic thread, arranged so wings or ethereal outlines are not hidden.",
+      "environment": "Broken cathedral or a celestial rift above the night city.",
+      "lighting": "A clear halo-like heavenly rim light and radiant silver edges."
+    },
+    "form_visuals": {
+      "winged celestial humanoid": {
+        "anatomy": "Angelic humanoid with unmistakable broad white or silver feathered wings rising from both shoulder blades, luminous eyes and a bright halo.",
+        "composition": "A wide centered waist-up view showing both wing roots, broad feathered arcs, head and halo against an open background. The frame includes the complete outline of the wings."
+      },
+      "concealed celestial form": {
+        "anatomy": "Veiled celestial angel with luminous gold eyes, fine holy markings on the temples and a visible translucent feather-shaped radiance behind the shoulders.",
+        "composition": "Centered upper-body portrait, zoomed out just enough to include the whole head, shoulders and unmistakable anatomical silhouette.",
+        "details": "The solid wings are concealed; ethereal wing outlines and a faint halo remain readable.",
+        "omit_traits": [
+          "wings"
+        ]
+      },
+      "winged fallen celestial": {
+        "anatomy": "Fallen angel with large visibly weathered ash-grey or dark feathered wings, fragmented luminous halo behind the head and glowing eyes.",
+        "composition": "A wide centered waist-up view showing both wing roots, broad feathered arcs, head and halo against an open background. The frame includes the complete outline of the wings."
+      },
+      "weathered humanlike guise": {
+        "anatomy": "Weathered celestial in humanlike guise with faint broken halo, luminous eyes and silver celestial glyphs; ash-grey feather-shaped light traces on the shoulders.",
+        "composition": "Centered upper-body portrait, zoomed out just enough to include the whole head, shoulders and unmistakable anatomical silhouette.",
+        "omit_traits": [
+          "wings"
+        ]
+      },
+      "humanlike guise": {
+        "anatomy": "Celestial in a partly concealed humanlike guise with opalescent supernatural eyes, holy symbols glowing beneath the temples and subtle feather-shaped beams behind shoulders.",
+        "composition": "Centered upper-body portrait, zoomed out just enough to include the whole head, shoulders and unmistakable anatomical silhouette.",
+        "omit_traits": [
+          "wings"
+        ]
+      },
+      "luminous celestial manifestation": {
+        "anatomy": "Radiant otherworldly angel with clearly visible translucent luminous feather wings, starlight halo and opalescent glowing eyes.",
+        "composition": "Centered waist-up portrait with both wing roots and the side silhouette of the wings visible; frame all of the head and wing tips if space permits.",
+        "omit_traits": [
+          "wings"
+        ]
+      }
+    },
+    "portrait_pool_forms": true
   },
   "killers": {
     "name": "Killers",
@@ -1209,7 +1854,11 @@
             }
           ]
         },
-        "resistances": {}
+        "resistances": {},
+        "visual": {
+          "details": "A distinctive made-object mask with ceramic, fabric or theatre texture, expressive visible eyes where possible.",
+          "accessories": "Only use the selected mask; it belongs to this manifestation."
+        }
       },
       {
         "id": "phantom",
@@ -1234,7 +1883,13 @@
             }
           ]
         },
-        "resistances": {}
+        "resistances": {},
+        "visual": {
+          "details": "Ordinary unmasked adult, restrained expression and memorable distinctive casual clothes.",
+          "omit_traits": [
+            "accessory"
+          ]
+        }
       },
       {
         "id": "obsessed",
@@ -1259,7 +1914,10 @@
             }
           ]
         },
-        "resistances": {}
+        "resistances": {},
+        "visual": {
+          "details": "Unmasked intense individual with an unusual personal emblem, faded symbolic tattoo or vintage accessory."
+        }
       }
     ],
     "resistances": {
@@ -1271,15 +1929,27 @@
     "appearance": {
       "clothes": [
         {
-          "value": "drab long coat",
+          "value": "weathered burgundy bomber jacket",
           "weight": 1
         },
         {
-          "value": "weathered dark streetwear",
+          "value": "faded mustard field coat",
           "weight": 1
         },
         {
-          "value": "formal charcoal attire",
+          "value": "old charcoal dress coat over teal sweater",
+          "weight": 1
+        },
+        {
+          "value": "dusty purple cardigan and dark denim",
+          "weight": 1
+        },
+        {
+          "value": "olive modern workwear",
+          "weight": 1
+        },
+        {
+          "value": "worn patterned jacket",
           "weight": 1
         }
       ],
@@ -1294,7 +1964,25 @@
         }
       ]
     },
-    "actual_age_max": 100
+    "actual_age_max": 100,
+    "visual": {
+      "anatomy": "Adult human with ordinary anatomical features; individual unsettling expression and wardrobe, not a generic black-clad masked figure.",
+      "composition": "Centered head-and-shoulders portrait showing the complete head and shoulders, with a little breathing space.",
+      "clothing": "Individually distinctive modern streetwear, dyed fabrics, weathered jackets or personal theatrical clothing.",
+      "environment": "Dim hotel corridor, empty rainy street or abandoned urban interior.",
+      "lighting": "Directional moody light rendering the individual expression or mask legible."
+    },
+    "form_visuals": {
+      "human in mysterious mask": {
+        "details": "A readable singular theatrical mask frames the eyes; show individual clothing and silhouette."
+      },
+      "unassuming human": {
+        "details": "Unmasked unassuming human, subtle uncomfortable gaze and varied everyday attire."
+      },
+      "human": {
+        "details": "Distinct natural facial features and suggestive personal clothing, without a required mask."
+      }
+    }
   },
   "spirits": {
     "name": "Spirits",
@@ -1341,7 +2029,10 @@
             }
           ]
         },
-        "resistances": {}
+        "resistances": {},
+        "visual": {
+          "details": "Agitated floating ectoplasmic bands, discontinuous fragmented torso contours and levitating fragments of its own silhouette."
+        }
       },
       {
         "id": "restless",
@@ -1362,7 +2053,10 @@
             }
           ]
         },
-        "resistances": {}
+        "resistances": {},
+        "visual": {
+          "details": "Soft pale blue mist, peacefully floating shoulders and gentle spectral eye glimmer through a transparent face."
+        }
       },
       {
         "id": "shadow",
@@ -1389,7 +2083,19 @@
             }
           ]
         },
-        "resistances": {}
+        "resistances": {},
+        "visual": {
+          "anatomy": "A nearly faceless dark shadow-spirit made of black vapor, with two faint glowing points for eyes and a partially transparent silhouette.",
+          "composition": "Centered spectral upper-body portrait, torso and partially dissolved lower body in view; the background is visible through the translucent figure.",
+          "omit_traits": [
+            "skin",
+            "hair_color",
+            "hair_length",
+            "hairstyle",
+            "eyebrows"
+          ],
+          "nonhumanoid": true
+        }
       },
       {
         "id": "apparition",
@@ -1410,7 +2116,10 @@
             }
           ]
         },
-        "resistances": {}
+        "resistances": {},
+        "visual": {
+          "details": "Faint recognizable former appearance but the face and body visibly flicker as translucent afterimages."
+        }
       },
       {
         "id": "cursed",
@@ -1441,7 +2150,10 @@
             }
           ]
         },
-        "resistances": {}
+        "resistances": {},
+        "visual": {
+          "details": "Glowing violet spectral ribbons and luminous binding glyphs embedded into the immaterial outline."
+        }
       }
     ],
     "resistances": {
@@ -1457,43 +2169,43 @@
     "appearance": {
       "skin": [
         {
-          "value": "translucent pale blue",
+          "value": "translucent pale blue ectoplasm",
           "weight": 1
         },
         {
-          "value": "transparent smoky grey",
+          "value": "transparent smoky grey ether",
           "weight": 1
         },
         {
-          "value": "faintly luminous human complexion",
+          "value": "semi-transparent silver ghostlight",
           "weight": 1
         }
       ],
       "eye_color": [
         {
-          "value": "dim silver glow",
+          "value": "dim silver glowing eyes",
           "weight": 1
         },
         {
-          "value": "pale lavender",
+          "value": "pale lavender ghostlight eyes",
           "weight": 1
         },
         {
-          "value": "opaque white",
+          "value": "opaque white luminous ghost eyes",
           "weight": 1
         }
       ],
       "clothes": [
         {
-          "value": "faded translucent period coat",
+          "value": "spectral flowing robe outline",
           "weight": 1
         },
         {
-          "value": "floating spectral robes",
+          "value": "translucent worn modern clothing",
           "weight": 1
         },
         {
-          "value": "semi-materialized modern clothes",
+          "value": "frayed translucent garment",
           "weight": 1
         }
       ],
@@ -1516,8 +2228,103 @@
           "value": "ghostly translucent silhouette",
           "weight": 1
         }
+      ],
+      "body_material": [
+        {
+          "value": "translucent spectral ectoplasm",
+          "weight": 1
+        },
+        {
+          "value": "ethereal glowing vapor",
+          "weight": 1
+        }
+      ],
+      "accessory": [
+        {
+          "value": "faint translucent ring outline",
+          "weight": 1
+        },
+        {
+          "value": "ethereal silver chain",
+          "weight": 1
+        },
+        {
+          "value": "ghostlike pendant made of light",
+          "weight": 1
+        },
+        {
+          "value": "none",
+          "weight": 1
+        }
       ]
     },
-    "actual_age_max": 500
+    "actual_age_max": 500,
+    "visual": {
+      "anatomy": "A genuinely semi-transparent ghost, entirely composed of light and translucent ectoplasmic vapor. Distinct architecture, window frames or paving lines are clearly visible THROUGH the cheeks, torso and dissolving lower body, not merely behind a person. Edges dissolve into pale spectral mist. The dissolving contours are clearly visible, and the softly lit windows are visible through the body.",
+      "composition": "One centered floating spectral figure viewed from the head down into its tapered, dissolved lower body. A patterned stone wall or window behind it remains visibly continuous through the transparent body.",
+      "details": "Float slightly above the scene, with wisps of mist continuous with the body; show physical translucency in the depicted subject.",
+      "omit_traits": [
+        "freckles",
+        "scar",
+        "tattoo",
+        "piercing",
+        "facial_hair",
+        "hair_texture",
+        "face",
+        "eye_shape",
+        "eyebrows",
+        "body_build",
+        "hair_color",
+        "hair_length",
+        "hairstyle",
+        "facial_expression"
+      ],
+      "clothing": "Any remembered garments are translucent, discontinuous contours formed from the same ectoplasmic vapor as the body.",
+      "environment": "Hazy abandoned city or cemetery with recognizable windows or stone visible through the figure.",
+      "lighting": "Backlight outlines the spectral vapor, while softly lit architectural features remain readable through the figure itself.",
+      "nonhumanoid": true
+    },
+    "form_visuals": {
+      "semi-materialized humanoid": {
+        "details": "Upper torso partly visible as translucent ectoplasm; fingertips dissolve into smoky threads."
+      },
+      "floating silhouette": {
+        "anatomy": "Hovering roughly person-shaped silhouette made of broken bands of ghost-light and vapor, not a material human body.",
+        "composition": "Centered spectral upper-body portrait, torso and partially dissolved lower body in view; the background is visible through the translucent figure.",
+        "omit_traits": [
+          "hair_color",
+          "hair_length",
+          "hairstyle",
+          "skin",
+          "body_build"
+        ],
+        "nonhumanoid": true
+      },
+      "translucent humanlike form": {
+        "details": "A calm recognizable facial outline of pale transparent light, with clearly visible background window lines continuing through the torso."
+      },
+      "dark spectral silhouette": {
+        "details": "A darker, nearly faceless vapor silhouette with translucent charcoal edges, empty smoky interior and two faint glowing points; the wall behind shows through it."
+      },
+      "semi-materialized humanlike form": {
+        "details": "Layered flickering transparent humanlike apparition with a soft doubled outline and dissolving shoulders."
+      },
+      "spectral humanoid": {
+        "details": "Violet ghost-shaped torso visibly dissolves below waist into luminous ectoplasm."
+      },
+      "luminous silhouette": {
+        "anatomy": "Luminous nonmaterial spirit silhouette, bright occult bindings suspended within its semi-transparent outline.",
+        "composition": "Centered spectral upper-body portrait, torso and partially dissolved lower body in view; the background is visible through the translucent figure.",
+        "omit_traits": [
+          "hair_color",
+          "hair_length",
+          "hairstyle",
+          "skin",
+          "body_build"
+        ],
+        "nonhumanoid": true
+      }
+    },
+    "portrait_pool_forms": true
   }
 }

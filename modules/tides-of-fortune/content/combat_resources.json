@@ -1,0 +1,168 @@
+{
+  "definitions": [
+    {
+      "id": "stamina",
+      "name": "Stamina",
+      "color": "#92df9a",
+      "max": 10,
+      "start": 7,
+      "regen": 2,
+      "action_gain": 0,
+      "description": "Finite effort for physical abilities. Regenerates every turn.",
+      "icon_prompt": "A single bold antique nautical resource emblem: Stamina, #92df9a brass and enamel, centered neutral gray"
+    },
+    {
+      "id": "ammunition",
+      "name": "Ammunition",
+      "color": "#c5ad79",
+      "max": 10,
+      "start": 7,
+      "regen": 1,
+      "action_gain": 0,
+      "description": "Abstract ammunition reserve; restored by abstract resource abilities.",
+      "icon_prompt": "A single bold antique nautical resource emblem: Ammunition, #c5ad79 brass and enamel, centered neutral gray"
+    },
+    {
+      "id": "morale",
+      "name": "Morale",
+      "color": "#efcf6a",
+      "max": 10,
+      "start": 5,
+      "regen": 1,
+      "action_gain": 1,
+      "description": "Crew morale fuels leadership, coordination and supportive abilities.",
+      "icon_prompt": "A single bold antique nautical resource emblem: Morale, #efcf6a brass and enamel, centered neutral gray"
+    },
+    {
+      "id": "momentum",
+      "name": "Momentum",
+      "color": "#5bd5e4",
+      "max": 10,
+      "start": 5,
+      "regen": 1,
+      "action_gain": 1,
+      "description": "Duelling and exploration momentum builds through turns and actions.",
+      "icon_prompt": "A single bold antique nautical resource emblem: Momentum, #5bd5e4 brass and enamel, centered neutral gray"
+    },
+    {
+      "id": "resolve",
+      "name": "Resolve",
+      "color": "#bfd2a4",
+      "max": 10,
+      "start": 7,
+      "regen": 2,
+      "action_gain": 0,
+      "description": "Personal resolve supports resilience and planned actions.",
+      "icon_prompt": "A single bold antique nautical resource emblem: Resolve, #bfd2a4 brass and enamel, centered neutral gray"
+    },
+    {
+      "id": "black_powder",
+      "name": "Black Powder",
+      "color": "#f29e73",
+      "max": 8,
+      "start": 6,
+      "regen": 1,
+      "action_gain": 0,
+      "description": "Abstract game resource for fictional powder-themed effects; no practical processes.",
+      "icon_prompt": "A single bold antique nautical resource emblem: Black Powder, #f29e73 brass and enamel, centered neutral gray"
+    },
+    {
+      "id": "curse_energy",
+      "name": "Curse Energy",
+      "color": "#bd89e7",
+      "max": 10,
+      "start": 5,
+      "regen": 1,
+      "action_gain": 1,
+      "description": "Supernatural energy for hexes and maritime curses.",
+      "icon_prompt": "A single bold antique nautical resource emblem: Curse Energy, #bd89e7 brass and enamel, centered neutral gray"
+    },
+    {
+      "id": "spectral_essence",
+      "name": "Spectral Essence",
+      "color": "#73decb",
+      "max": 10,
+      "start": 5,
+      "regen": 1,
+      "action_gain": 1,
+      "description": "Ghostly essence behind spectral abilities and temporary spirits.",
+      "icon_prompt": "A single bold antique nautical resource emblem: Spectral Essence, #73decb brass and enamel, centered neutral gray"
+    }
+  ],
+  "classes": {
+    "captain": [
+      "morale",
+      "resolve"
+    ],
+    "first_mate": [
+      "morale",
+      "stamina"
+    ],
+    "swashbuckler": [
+      "momentum",
+      "stamina"
+    ],
+    "buccaneer": [
+      "stamina",
+      "ammunition"
+    ],
+    "privateer": [
+      "resolve",
+      "ammunition"
+    ],
+    "musketeer": [
+      "ammunition",
+      "black_powder"
+    ],
+    "sharpshooter": [
+      "ammunition",
+      "momentum"
+    ],
+    "gunner": [
+      "black_powder",
+      "ammunition"
+    ],
+    "boarding_master": [
+      "stamina",
+      "resolve"
+    ],
+    "marine": [
+      "resolve",
+      "stamina"
+    ],
+    "navigator": [
+      "morale",
+      "momentum"
+    ],
+    "surgeon": [
+      "resolve",
+      "stamina"
+    ],
+    "quartermaster": [
+      "morale",
+      "resolve"
+    ],
+    "smuggler": [
+      "momentum",
+      "resolve"
+    ],
+    "treasure_hunter": [
+      "momentum",
+      "stamina"
+    ],
+    "saboteur": [
+      "resolve",
+      "black_powder"
+    ],
+    "sea_witch": [
+      "curse_energy"
+    ],
+    "ghostblade": [
+      "spectral_essence"
+    ]
+  },
+  "groups": {
+    "faction": {}
+  },
+  "default": []
+}

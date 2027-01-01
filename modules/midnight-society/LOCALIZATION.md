@@ -1,0 +1,4 @@
+# Midnight Society · localization
+The module declares all five existing Worldbound interface languages (English, German, French, Spanish and Italian) and uses the existing localization layer. Authored translations cover the main navigation, professions, organizations, equipment slots, resources, Exposure levels, combat status labels, selected rules, personality traits, cultural and professional groupings, cover identities, campaign titles and location names.
+
+Long-form authored prose, many individually titled abilities, item names and original character names may use an English fallback. The local ComfyUI biography workflow accepts the selected language. All information, negotiation, identity and gadget mechanics are fictional RPG abstractions, not instructions for real espionage or illegal activities.

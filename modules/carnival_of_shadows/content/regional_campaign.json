@@ -1,0 +1,1644 @@
+{
+  "enabled": true,
+  "name": "Carnival Cities",
+  "regions": [
+    {
+      "id": "paris",
+      "name": "Paris",
+      "description": "Belle Époque boulevards and a lively, elegant canvas ring under golden lights.",
+      "scenes": [
+        "carnival_grounds",
+        "paris",
+        "grand_circus_tent",
+        "administration_office"
+      ],
+      "position": [
+        0.15,
+        0.17
+      ],
+      "prerequisites": [],
+      "unlock_threshold": 35,
+      "network": "crimson_carnival",
+      "tasks": [
+        {
+          "id": "paris_restore",
+          "name": "Paris: Restore a Playbill",
+          "description": "Compare the city’s original archived cues and restore a readable copy.",
+          "facility": "administration_office",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "velvet": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 4,
+            "promotion": 3,
+            "xp": 25,
+            "reputation": 3
+          },
+          "requires": []
+        },
+        {
+          "id": "paris_join",
+          "name": "Paris: Joint Rehearsal",
+          "description": "Invite distinct performers to a mutually agreed rehearsal.",
+          "facility": "grand_circus_tent",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "silk": 3
+          },
+          "effect": {
+            "presence": 25,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 5,
+            "promotion": 4,
+            "xp": 30,
+            "reputation": 4
+          },
+          "requires": [
+            "paris_restore"
+          ]
+        },
+        {
+          "id": "paris_prepare",
+          "name": "Paris: Prepare the Ring",
+          "description": "Use abstract troupe effort to improve the imaginary venue’s readiness.",
+          "facility": "grand_circus_tent",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "wood": 4
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 28,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 5,
+            "xp": 35,
+            "reputation": 5
+          },
+          "requires": [
+            "paris_join"
+          ]
+        },
+        {
+          "id": "paris_festival",
+          "name": "Paris: Share a Festival",
+          "description": "Complete a new fictional festival programme with the local performers.",
+          "facility": "grand_circus_tent",
+          "level": 3,
+          "workers": 2,
+          "cost": {
+            "porcelain": 5
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 6,
+            "xp": 40,
+            "reputation": 6
+          },
+          "requires": [
+            "paris_prepare"
+          ]
+        }
+      ],
+      "income": {
+        "velvet": 2
+      },
+      "income_threshold": 46,
+      "recruit_threshold": 75
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "description": "Misty brick lanes surround a warm original music hall and painted stage.",
+      "scenes": [
+        "london",
+        "prop_workshop"
+      ],
+      "position": [
+        0.38,
+        0.17
+      ],
+      "prerequisites": [
+        "paris"
+      ],
+      "unlock_threshold": 35,
+      "network": "order_of_the_painted_smile",
+      "tasks": [
+        {
+          "id": "london_restore",
+          "name": "London: Restore a Playbill",
+          "description": "Compare the city’s original archived cues and restore a readable copy.",
+          "facility": "administration_office",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "silk": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 4,
+            "promotion": 3,
+            "xp": 25,
+            "reputation": 3
+          },
+          "requires": []
+        },
+        {
+          "id": "london_join",
+          "name": "London: Joint Rehearsal",
+          "description": "Invite distinct performers to a mutually agreed rehearsal.",
+          "facility": "rehearsal_grounds",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "wood": 3
+          },
+          "effect": {
+            "presence": 25,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 5,
+            "promotion": 4,
+            "xp": 30,
+            "reputation": 4
+          },
+          "requires": [
+            "london_restore"
+          ]
+        },
+        {
+          "id": "london_prepare",
+          "name": "London: Prepare the Ring",
+          "description": "Use abstract troupe effort to improve the imaginary venue’s readiness.",
+          "facility": "grand_circus_tent",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "porcelain": 4
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 28,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 5,
+            "xp": 35,
+            "reputation": 5
+          },
+          "requires": [
+            "london_join"
+          ]
+        },
+        {
+          "id": "london_festival",
+          "name": "London: Share a Festival",
+          "description": "Complete a new fictional festival programme with the local performers.",
+          "facility": "rehearsal_grounds",
+          "level": 3,
+          "workers": 2,
+          "cost": {
+            "brass": 5
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 6,
+            "xp": 40,
+            "reputation": 6
+          },
+          "requires": [
+            "london_prepare"
+          ]
+        }
+      ],
+      "income": {
+        "silk": 3
+      },
+      "income_threshold": 46,
+      "recruit_threshold": 75
+    },
+    {
+      "id": "vienna",
+      "name": "Vienna",
+      "description": "Velvet balconies, gilded theatre boxes and an imagined elegant late-Victorian ball.",
+      "scenes": [
+        "vienna",
+        "illusionist_stage",
+        "mask_atelier"
+      ],
+      "position": [
+        0.61,
+        0.17
+      ],
+      "prerequisites": [
+        "london"
+      ],
+      "unlock_threshold": 35,
+      "network": "velvet_masquerade",
+      "tasks": [
+        {
+          "id": "vienna_restore",
+          "name": "Vienna: Restore a Playbill",
+          "description": "Compare the city’s original archived cues and restore a readable copy.",
+          "facility": "administration_office",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "wood": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 4,
+            "promotion": 3,
+            "xp": 25,
+            "reputation": 3
+          },
+          "requires": []
+        },
+        {
+          "id": "vienna_join",
+          "name": "Vienna: Joint Rehearsal",
+          "description": "Invite distinct performers to a mutually agreed rehearsal.",
+          "facility": "mask_atelier",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "porcelain": 3
+          },
+          "effect": {
+            "presence": 25,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 5,
+            "promotion": 4,
+            "xp": 30,
+            "reputation": 4
+          },
+          "requires": [
+            "vienna_restore"
+          ]
+        },
+        {
+          "id": "vienna_prepare",
+          "name": "Vienna: Prepare the Ring",
+          "description": "Use abstract troupe effort to improve the imaginary venue’s readiness.",
+          "facility": "grand_circus_tent",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "brass": 4
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 28,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 5,
+            "xp": 35,
+            "reputation": 5
+          },
+          "requires": [
+            "vienna_join"
+          ]
+        },
+        {
+          "id": "vienna_festival",
+          "name": "Vienna: Share a Festival",
+          "description": "Complete a new fictional festival programme with the local performers.",
+          "facility": "mask_atelier",
+          "level": 3,
+          "workers": 2,
+          "cost": {
+            "glass": 5
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 6,
+            "xp": 40,
+            "reputation": 6
+          },
+          "requires": [
+            "vienna_prepare"
+          ]
+        }
+      ],
+      "income": {
+        "wood": 4
+      },
+      "income_threshold": 46,
+      "recruit_threshold": 75
+    },
+    {
+      "id": "prague",
+      "name": "Prague",
+      "description": "A period puppet theatre beside a quiet cobblestone courtyard with warmly lit windows.",
+      "scenes": [
+        "prague",
+        "marionette_theatre"
+      ],
+      "position": [
+        0.84,
+        0.17
+      ],
+      "prerequisites": [
+        "vienna"
+      ],
+      "unlock_threshold": 35,
+      "network": "hollow_marionettes",
+      "tasks": [
+        {
+          "id": "prague_restore",
+          "name": "Prague: Restore a Playbill",
+          "description": "Compare the city’s original archived cues and restore a readable copy.",
+          "facility": "administration_office",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "porcelain": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 4,
+            "promotion": 3,
+            "xp": 25,
+            "reputation": 3
+          },
+          "requires": []
+        },
+        {
+          "id": "prague_join",
+          "name": "Prague: Joint Rehearsal",
+          "description": "Invite distinct performers to a mutually agreed rehearsal.",
+          "facility": "marionette_theatre",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "brass": 3
+          },
+          "effect": {
+            "presence": 25,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 5,
+            "promotion": 4,
+            "xp": 30,
+            "reputation": 4
+          },
+          "requires": [
+            "prague_restore"
+          ]
+        },
+        {
+          "id": "prague_prepare",
+          "name": "Prague: Prepare the Ring",
+          "description": "Use abstract troupe effort to improve the imaginary venue’s readiness.",
+          "facility": "grand_circus_tent",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "glass": 4
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 28,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 5,
+            "xp": 35,
+            "reputation": 5
+          },
+          "requires": [
+            "prague_join"
+          ]
+        },
+        {
+          "id": "prague_festival",
+          "name": "Prague: Share a Festival",
+          "description": "Complete a new fictional festival programme with the local performers.",
+          "facility": "marionette_theatre",
+          "level": 3,
+          "workers": 2,
+          "cost": {
+            "wax": 5
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 6,
+            "xp": 40,
+            "reputation": 6
+          },
+          "requires": [
+            "prague_prepare"
+          ]
+        }
+      ],
+      "income": {
+        "porcelain": 2
+      },
+      "income_threshold": 46,
+      "recruit_threshold": 75
+    },
+    {
+      "id": "venice",
+      "name": "Venice",
+      "description": "An imagined Venetian masked theatre with old canal reflections and intricate glass panels.",
+      "scenes": [
+        "venice",
+        "hall_of_mirrors"
+      ],
+      "position": [
+        0.15,
+        0.49
+      ],
+      "prerequisites": [
+        "prague"
+      ],
+      "unlock_threshold": 35,
+      "network": "house_of_mirrors",
+      "tasks": [
+        {
+          "id": "venice_restore",
+          "name": "Venice: Restore a Playbill",
+          "description": "Compare the city’s original archived cues and restore a readable copy.",
+          "facility": "administration_office",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "brass": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 4,
+            "promotion": 3,
+            "xp": 25,
+            "reputation": 3
+          },
+          "requires": []
+        },
+        {
+          "id": "venice_join",
+          "name": "Venice: Joint Rehearsal",
+          "description": "Invite distinct performers to a mutually agreed rehearsal.",
+          "facility": "hall_of_mirrors",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "glass": 3
+          },
+          "effect": {
+            "presence": 25,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 5,
+            "promotion": 4,
+            "xp": 30,
+            "reputation": 4
+          },
+          "requires": [
+            "venice_restore"
+          ]
+        },
+        {
+          "id": "venice_prepare",
+          "name": "Venice: Prepare the Ring",
+          "description": "Use abstract troupe effort to improve the imaginary venue’s readiness.",
+          "facility": "grand_circus_tent",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "wax": 4
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 28,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 5,
+            "xp": 35,
+            "reputation": 5
+          },
+          "requires": [
+            "venice_join"
+          ]
+        },
+        {
+          "id": "venice_festival",
+          "name": "Venice: Share a Festival",
+          "description": "Complete a new fictional festival programme with the local performers.",
+          "facility": "hall_of_mirrors",
+          "level": 3,
+          "workers": 2,
+          "cost": {
+            "paint": 5
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 6,
+            "xp": 40,
+            "reputation": 6
+          },
+          "requires": [
+            "venice_prepare"
+          ]
+        }
+      ],
+      "income": {
+        "brass": 3
+      },
+      "income_threshold": 46,
+      "recruit_threshold": 75
+    },
+    {
+      "id": "budapest",
+      "name": "Budapest",
+      "description": "A brass-lit exhibition hall of whimsical imaginary mechanical performers.",
+      "scenes": [
+        "budapest",
+        "clockwork_workshop"
+      ],
+      "position": [
+        0.38,
+        0.49
+      ],
+      "prerequisites": [
+        "venice"
+      ],
+      "unlock_threshold": 35,
+      "network": "clockwork_circus",
+      "tasks": [
+        {
+          "id": "budapest_restore",
+          "name": "Budapest: Restore a Playbill",
+          "description": "Compare the city’s original archived cues and restore a readable copy.",
+          "facility": "administration_office",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "glass": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 4,
+            "promotion": 3,
+            "xp": 25,
+            "reputation": 3
+          },
+          "requires": []
+        },
+        {
+          "id": "budapest_join",
+          "name": "Budapest: Joint Rehearsal",
+          "description": "Invite distinct performers to a mutually agreed rehearsal.",
+          "facility": "clockwork_workshop",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "wax": 3
+          },
+          "effect": {
+            "presence": 25,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 5,
+            "promotion": 4,
+            "xp": 30,
+            "reputation": 4
+          },
+          "requires": [
+            "budapest_restore"
+          ]
+        },
+        {
+          "id": "budapest_prepare",
+          "name": "Budapest: Prepare the Ring",
+          "description": "Use abstract troupe effort to improve the imaginary venue’s readiness.",
+          "facility": "grand_circus_tent",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "paint": 4
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 28,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 5,
+            "xp": 35,
+            "reputation": 5
+          },
+          "requires": [
+            "budapest_join"
+          ]
+        },
+        {
+          "id": "budapest_festival",
+          "name": "Budapest: Share a Festival",
+          "description": "Complete a new fictional festival programme with the local performers.",
+          "facility": "clockwork_workshop",
+          "level": 3,
+          "workers": 2,
+          "cost": {
+            "thread": 5
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 6,
+            "xp": 40,
+            "reputation": 6
+          },
+          "requires": [
+            "budapest_prepare"
+          ]
+        }
+      ],
+      "income": {
+        "glass": 4
+      },
+      "income_threshold": 46,
+      "recruit_threshold": 75
+    },
+    {
+      "id": "barcelona",
+      "name": "Barcelona",
+      "description": "An airy circus arena in a colourfully painted exhibition pavilion, full of ribbons and banners.",
+      "scenes": [
+        "barcelona",
+        "acrobatics_arena",
+        "rehearsal_grounds"
+      ],
+      "position": [
+        0.61,
+        0.49
+      ],
+      "prerequisites": [
+        "budapest"
+      ],
+      "unlock_threshold": 35,
+      "network": "silver_acrobats",
+      "tasks": [
+        {
+          "id": "barcelona_restore",
+          "name": "Barcelona: Restore a Playbill",
+          "description": "Compare the city’s original archived cues and restore a readable copy.",
+          "facility": "administration_office",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "wax": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 4,
+            "promotion": 3,
+            "xp": 25,
+            "reputation": 3
+          },
+          "requires": []
+        },
+        {
+          "id": "barcelona_join",
+          "name": "Barcelona: Joint Rehearsal",
+          "description": "Invite distinct performers to a mutually agreed rehearsal.",
+          "facility": "acrobatics_arena",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "paint": 3
+          },
+          "effect": {
+            "presence": 25,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 5,
+            "promotion": 4,
+            "xp": 30,
+            "reputation": 4
+          },
+          "requires": [
+            "barcelona_restore"
+          ]
+        },
+        {
+          "id": "barcelona_prepare",
+          "name": "Barcelona: Prepare the Ring",
+          "description": "Use abstract troupe effort to improve the imaginary venue’s readiness.",
+          "facility": "grand_circus_tent",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "thread": 4
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 28,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 5,
+            "xp": 35,
+            "reputation": 5
+          },
+          "requires": [
+            "barcelona_join"
+          ]
+        },
+        {
+          "id": "barcelona_festival",
+          "name": "Barcelona: Share a Festival",
+          "description": "Complete a new fictional festival programme with the local performers.",
+          "facility": "acrobatics_arena",
+          "level": 3,
+          "workers": 2,
+          "cost": {
+            "clockwork_components": 5
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 6,
+            "xp": 40,
+            "reputation": 6
+          },
+          "requires": [
+            "barcelona_prepare"
+          ]
+        }
+      ],
+      "income": {
+        "wax": 2
+      },
+      "income_threshold": 46,
+      "recruit_threshold": 75
+    },
+    {
+      "id": "amsterdam",
+      "name": "Amsterdam",
+      "description": "Invented market wagons and travelling theatre tents beside quiet canal warehouses.",
+      "scenes": [
+        "amsterdam",
+        "costume_department",
+        "performer_caravans"
+      ],
+      "position": [
+        0.84,
+        0.49
+      ],
+      "prerequisites": [
+        "barcelona"
+      ],
+      "unlock_threshold": 35,
+      "network": "wandering_performers",
+      "tasks": [
+        {
+          "id": "amsterdam_restore",
+          "name": "Amsterdam: Restore a Playbill",
+          "description": "Compare the city’s original archived cues and restore a readable copy.",
+          "facility": "administration_office",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "paint": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 4,
+            "promotion": 3,
+            "xp": 25,
+            "reputation": 3
+          },
+          "requires": []
+        },
+        {
+          "id": "amsterdam_join",
+          "name": "Amsterdam: Joint Rehearsal",
+          "description": "Invite distinct performers to a mutually agreed rehearsal.",
+          "facility": "performer_caravans",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "thread": 3
+          },
+          "effect": {
+            "presence": 25,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 5,
+            "promotion": 4,
+            "xp": 30,
+            "reputation": 4
+          },
+          "requires": [
+            "amsterdam_restore"
+          ]
+        },
+        {
+          "id": "amsterdam_prepare",
+          "name": "Amsterdam: Prepare the Ring",
+          "description": "Use abstract troupe effort to improve the imaginary venue’s readiness.",
+          "facility": "grand_circus_tent",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "clockwork_components": 4
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 28,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 5,
+            "xp": 35,
+            "reputation": 5
+          },
+          "requires": [
+            "amsterdam_join"
+          ]
+        },
+        {
+          "id": "amsterdam_festival",
+          "name": "Amsterdam: Share a Festival",
+          "description": "Complete a new fictional festival programme with the local performers.",
+          "facility": "performer_caravans",
+          "level": 3,
+          "workers": 2,
+          "cost": {
+            "arcane_fragments": 5
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 6,
+            "xp": 40,
+            "reputation": 6
+          },
+          "requires": [
+            "amsterdam_prepare"
+          ]
+        }
+      ],
+      "income": {
+        "paint": 3
+      },
+      "income_threshold": 46,
+      "recruit_threshold": 75
+    },
+    {
+      "id": "edinburgh",
+      "name": "Edinburgh",
+      "description": "A candlelit stone theatre with painted moonlit scenery and intimate balconies.",
+      "scenes": [
+        "edinburgh",
+        "curiosity_cabinet"
+      ],
+      "position": [
+        0.15,
+        0.81
+      ],
+      "prerequisites": [
+        "amsterdam"
+      ],
+      "unlock_threshold": 35,
+      "network": "candlelight_theatre",
+      "tasks": [
+        {
+          "id": "edinburgh_restore",
+          "name": "Edinburgh: Restore a Playbill",
+          "description": "Compare the city’s original archived cues and restore a readable copy.",
+          "facility": "administration_office",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "thread": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 4,
+            "promotion": 3,
+            "xp": 25,
+            "reputation": 3
+          },
+          "requires": []
+        },
+        {
+          "id": "edinburgh_join",
+          "name": "Edinburgh: Joint Rehearsal",
+          "description": "Invite distinct performers to a mutually agreed rehearsal.",
+          "facility": "curiosity_cabinet",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "clockwork_components": 3
+          },
+          "effect": {
+            "presence": 25,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 5,
+            "promotion": 4,
+            "xp": 30,
+            "reputation": 4
+          },
+          "requires": [
+            "edinburgh_restore"
+          ]
+        },
+        {
+          "id": "edinburgh_prepare",
+          "name": "Edinburgh: Prepare the Ring",
+          "description": "Use abstract troupe effort to improve the imaginary venue’s readiness.",
+          "facility": "grand_circus_tent",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "arcane_fragments": 4
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 28,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 5,
+            "xp": 35,
+            "reputation": 5
+          },
+          "requires": [
+            "edinburgh_join"
+          ]
+        },
+        {
+          "id": "edinburgh_festival",
+          "name": "Edinburgh: Share a Festival",
+          "description": "Complete a new fictional festival programme with the local performers.",
+          "facility": "curiosity_cabinet",
+          "level": 3,
+          "workers": 2,
+          "cost": {
+            "costume_materials": 5
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 6,
+            "xp": 40,
+            "reputation": 6
+          },
+          "requires": [
+            "edinburgh_prepare"
+          ]
+        }
+      ],
+      "income": {
+        "thread": 4
+      },
+      "income_threshold": 46,
+      "recruit_threshold": 75
+    },
+    {
+      "id": "lantern_village",
+      "name": "Lantern Village",
+      "description": "A wholly fictional village with a cheerful fair, colourful caravans and a mysterious lantern-lined lane.",
+      "scenes": [
+        "lantern_village",
+        "fortune_teller_caravan",
+        "medical_wagon"
+      ],
+      "position": [
+        0.38,
+        0.81
+      ],
+      "prerequisites": [
+        "edinburgh"
+      ],
+      "unlock_threshold": 35,
+      "network": "whispering_oracle",
+      "tasks": [
+        {
+          "id": "lantern_village_restore",
+          "name": "Lantern Village: Restore a Playbill",
+          "description": "Compare the city’s original archived cues and restore a readable copy.",
+          "facility": "administration_office",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "clockwork_components": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 4,
+            "promotion": 3,
+            "xp": 25,
+            "reputation": 3
+          },
+          "requires": []
+        },
+        {
+          "id": "lantern_village_join",
+          "name": "Lantern Village: Joint Rehearsal",
+          "description": "Invite distinct performers to a mutually agreed rehearsal.",
+          "facility": "fortune_teller_caravan",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "arcane_fragments": 3
+          },
+          "effect": {
+            "presence": 25,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 5,
+            "promotion": 4,
+            "xp": 30,
+            "reputation": 4
+          },
+          "requires": [
+            "lantern_village_restore"
+          ]
+        },
+        {
+          "id": "lantern_village_prepare",
+          "name": "Lantern Village: Prepare the Ring",
+          "description": "Use abstract troupe effort to improve the imaginary venue’s readiness.",
+          "facility": "grand_circus_tent",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "costume_materials": 4
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 28,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 5,
+            "xp": 35,
+            "reputation": 5
+          },
+          "requires": [
+            "lantern_village_join"
+          ]
+        },
+        {
+          "id": "lantern_village_festival",
+          "name": "Lantern Village: Share a Festival",
+          "description": "Complete a new fictional festival programme with the local performers.",
+          "facility": "fortune_teller_caravan",
+          "level": 3,
+          "workers": 2,
+          "cost": {
+            "velvet": 5
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 6,
+            "xp": 40,
+            "reputation": 6
+          },
+          "requires": [
+            "lantern_village_prepare"
+          ]
+        }
+      ],
+      "income": {
+        "clockwork_components": 2
+      },
+      "income_threshold": 46,
+      "recruit_threshold": 75
+    },
+    {
+      "id": "abandoned_theatre",
+      "name": "The Abandoned Theatre",
+      "description": "An imaginary forgotten playhouse, aged paint, velvet scraps and moonbeams through its roof.",
+      "scenes": [
+        "abandoned_theatre"
+      ],
+      "position": [
+        0.61,
+        0.81
+      ],
+      "prerequisites": [
+        "lantern_village"
+      ],
+      "unlock_threshold": 35,
+      "network": "midnight_menagerie",
+      "tasks": [
+        {
+          "id": "abandoned_theatre_restore",
+          "name": "The Abandoned Theatre: Restore a Playbill",
+          "description": "Compare the city’s original archived cues and restore a readable copy.",
+          "facility": "administration_office",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "arcane_fragments": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 4,
+            "promotion": 3,
+            "xp": 25,
+            "reputation": 3
+          },
+          "requires": []
+        },
+        {
+          "id": "abandoned_theatre_join",
+          "name": "The Abandoned Theatre: Joint Rehearsal",
+          "description": "Invite distinct performers to a mutually agreed rehearsal.",
+          "facility": "illusionist_stage",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "costume_materials": 3
+          },
+          "effect": {
+            "presence": 25,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 5,
+            "promotion": 4,
+            "xp": 30,
+            "reputation": 4
+          },
+          "requires": [
+            "abandoned_theatre_restore"
+          ]
+        },
+        {
+          "id": "abandoned_theatre_prepare",
+          "name": "The Abandoned Theatre: Prepare the Ring",
+          "description": "Use abstract troupe effort to improve the imaginary venue’s readiness.",
+          "facility": "grand_circus_tent",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "velvet": 4
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 28,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 5,
+            "xp": 35,
+            "reputation": 5
+          },
+          "requires": [
+            "abandoned_theatre_join"
+          ]
+        },
+        {
+          "id": "abandoned_theatre_festival",
+          "name": "The Abandoned Theatre: Share a Festival",
+          "description": "Complete a new fictional festival programme with the local performers.",
+          "facility": "illusionist_stage",
+          "level": 3,
+          "workers": 2,
+          "cost": {
+            "silk": 5
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 6,
+            "xp": 40,
+            "reputation": 6
+          },
+          "requires": [
+            "abandoned_theatre_prepare"
+          ]
+        }
+      ],
+      "income": {
+        "arcane_fragments": 3
+      },
+      "income_threshold": 46,
+      "recruit_threshold": 75
+    },
+    {
+      "id": "mirror_realm",
+      "name": "The Mirror Realm",
+      "description": "A wholly fictional reflection realm beyond a stage, with impossible glass arches and living silhouettes.",
+      "scenes": [
+        "mirror_realm",
+        "shadow_theatre"
+      ],
+      "position": [
+        0.84,
+        0.81
+      ],
+      "prerequisites": [
+        "abandoned_theatre"
+      ],
+      "unlock_threshold": 35,
+      "network": "black_lantern_company",
+      "tasks": [
+        {
+          "id": "mirror_realm_restore",
+          "name": "The Mirror Realm: Restore a Playbill",
+          "description": "Compare the city’s original archived cues and restore a readable copy.",
+          "facility": "administration_office",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "costume_materials": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 4,
+            "promotion": 3,
+            "xp": 25,
+            "reputation": 3
+          },
+          "requires": []
+        },
+        {
+          "id": "mirror_realm_join",
+          "name": "The Mirror Realm: Joint Rehearsal",
+          "description": "Invite distinct performers to a mutually agreed rehearsal.",
+          "facility": "shadow_theatre",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "velvet": 3
+          },
+          "effect": {
+            "presence": 25,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 5,
+            "promotion": 4,
+            "xp": 30,
+            "reputation": 4
+          },
+          "requires": [
+            "mirror_realm_restore"
+          ]
+        },
+        {
+          "id": "mirror_realm_prepare",
+          "name": "The Mirror Realm: Prepare the Ring",
+          "description": "Use abstract troupe effort to improve the imaginary venue’s readiness.",
+          "facility": "grand_circus_tent",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "silk": 4
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 28,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 5,
+            "xp": 35,
+            "reputation": 5
+          },
+          "requires": [
+            "mirror_realm_join"
+          ]
+        },
+        {
+          "id": "mirror_realm_festival",
+          "name": "The Mirror Realm: Share a Festival",
+          "description": "Complete a new fictional festival programme with the local performers.",
+          "facility": "shadow_theatre",
+          "level": 3,
+          "workers": 2,
+          "cost": {
+            "wood": 5
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 6,
+            "xp": 40,
+            "reputation": 6
+          },
+          "requires": [
+            "mirror_realm_prepare"
+          ]
+        }
+      ],
+      "income": {
+        "costume_materials": 4
+      },
+      "income_threshold": 46,
+      "recruit_threshold": 75
+    }
+  ],
+  "campaign_effect": {
+    "presence": 14,
+    "support": 10,
+    "stability": 16,
+    "network": 10,
+    "pressure": -14
+  },
+  "humanitarian_effect": {
+    "presence": 12,
+    "support": 18,
+    "stability": 16,
+    "network": 16,
+    "pressure": -12
+  },
+  "income_interval_hours": 24
+}

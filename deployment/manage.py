@@ -10,6 +10,7 @@ from pathlib import Path, PurePosixPath
 import platform
 import re
 import shutil
+import secrets
 import socket
 import stat
 import subprocess as sp
@@ -282,7 +283,7 @@ def install(a):
     managed=a.mode in ("complete","existing")
     changes={"WB_DEPLOY_MODE":a.mode,"COMPOSE_PROFILES":"comfy" if managed else "",
              "WB_MODELS_DIR":root.as_posix(),"WB_COMFY_VRAM_MODE":HARDWARE[hardware]["flag"],
-             "WB_ENGINE_VERSION":"1.3.0","UD_DEFAULT_COMFY_MODE":"mock" if a.mode=="mock" else "live",
+             "WB_ENGINE_VERSION":"1.21.0","UD_DEFAULT_COMFY_MODE":"mock" if a.mode=="mock" else "live",
              "UD_DEFAULT_COMFY_URL":"http://comfy:8188" if managed else a.external_url,
              "UD_DEFAULT_PORTRAIT_PROFILE":"flux_fp8" if flux=="flux-fp8" else "flux_gguf",
              "UD_DEFAULT_MODEL":model_name,"UD_DEFAULT_LLM_MODEL":llm_name,
@@ -291,6 +292,10 @@ def install(a):
         # External and mock installation do not change user's established model names.
         for key in ("UD_DEFAULT_PORTRAIT_PROFILE","UD_DEFAULT_MODEL","UD_DEFAULT_LLM_MODEL","UD_DEFAULT_BIO_PROFILE"):
             changes.pop(key,None)
+    env=load_env()
+    if env.get("WB_ART_REQUIRE_OPERATOR_KEY","false").strip().lower() in ("1","true","yes","on") and len(env.get("WB_ART_OPERATOR_KEY") or env.get("UD_SETUP_KEY") or "")<12:
+        changes["WB_ART_OPERATOR_KEY"]=secrets.token_urlsafe(24)
+        print("Installation-wide image operator key saved in .env (WB_ART_OPERATOR_KEY).")
     write_env(changes)
     compose("up","-d","--build","--wait","--wait-timeout","600")
     if not a.no_test: integration(a.mode,a.timeout)
@@ -378,6 +383,14 @@ def overlay_release(release):
         if not baseline:
             prior=ROOT/"deployment/previous-workflows.json"
             if prior.exists():baseline=json.loads(prior.read_text()).get("sha256",{})
+        # Release 1.17 carries the checksums of the previously shipped module
+        # definitions. Keep customized active definitions, and retain the new
+        # official versions separately for manual comparison. Only apply an
+        # official update automatically when the file is unchanged locally.
+        module_baseline=None
+        for rel,m in normalized:
+            if rel=="deployment/previous-modules.json":
+                module_baseline=json.loads(z.read(m)).get("sha256",{})
         preserved=set()
         stamp=timestamp()
         for rel,m in normalized:
@@ -390,6 +403,54 @@ def overlay_release(release):
                     history=ROOT/"backups"/"preserved-config"/rel
                     history=history.with_name(history.name+"."+stamp)
                     history.parent.mkdir(parents=True,exist_ok=True);history.write_bytes(current)
+                    if n.parts[0]=="modules" and module_baseline is not None and hashlib.sha256(current).hexdigest()!=module_baseline.get(rel):
+                        upstream=ROOT/"backups"/"preserved-config"/rel
+                        upstream=upstream.with_name(upstream.name+".upstream-"+stamp)
+                        upstream.parent.mkdir(parents=True,exist_ok=True)
+                        upstream.write_bytes(incoming)
+                        if hashlib.sha256(incoming).hexdigest()==module_baseline.get(rel):
+                            print("Unchanged upstream; custom module file kept:",path);continue
+                        # Creative Freedom adds optional age/context data, never overwriting
+                        # user-authored prompts, anatomy definitions or generated assets.
+                        if rel.endswith("/manifest.json") or rel.endswith("/content/generation.json"):
+                            try:
+                                local=json.loads(current);official=json.loads(incoming);added=False
+                                if not isinstance(local,dict) or not isinstance(official,dict):raise ValueError("Invalid module definition")
+                                if rel.endswith("/manifest.json"):
+                                    if "age_distribution" not in local.get("content",{}) and "age_distribution" in official.get("content",{}):
+                                        local.setdefault("content",{})["age_distribution"]=official["content"]["age_distribution"];added=True
+                                    engines=local.get("engine_versions")
+                                    if not isinstance(engines,list) or not all(isinstance(v,str) for v in engines):raise ValueError("Invalid module compatibility list")
+                                    if "1.20.x" in official.get("engine_versions",[]) and "1.20.x" not in engines:
+                                        local["engine_versions"]=[*engines,"1.20.x"];added=True
+                                elif "character_context" not in local and "character_context" in official:
+                                    local["character_context"]=official["character_context"];added=True
+                                if added:
+                                    path.write_text(json.dumps(local,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+                                    print("Custom module definition retained; optional new fields merged:",path)
+                                else:print("Existing custom module definition retained unchanged:",path)
+                                continue
+                            except (ValueError,TypeError,KeyError,AttributeError):
+                                print("Custom module needs manual comparison:",upstream)
+                        # 1.19 revises official recruitment for every existing module. Migrate
+                        # just those fields on locally edited six-tier progression definitions;
+                        # keep all other custom rewards and preserve both source versions.
+                        if rel.endswith("/content/progression.json") and hashlib.sha256(incoming).hexdigest()!=module_baseline.get(rel):
+                            try:
+                                local=json.loads(current);official=json.loads(incoming)
+                                table=official["recruitment"]["rarity_probabilities"]
+                                token_rows=local.get("token_definitions")
+                                if token_rows is not None and {row["id"] for row in token_rows}!=set(table):
+                                    raise ValueError("custom token IDs need an authored probability migration")
+                                pity=local.get("pity",{})
+                                if not isinstance(pity,dict):raise ValueError("invalid local pity")
+                                local["recruitment"]={**local.get("recruitment",{}),"rarity_probabilities":table}
+                                local["pity"]={key:[rule[0],official["pity"][key][1]] for key,rule in pity.items() if key in official["pity"]}
+                                path.write_text(json.dumps(local,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+                                print("Custom progression retained; official recruitment migrated:",path);continue
+                            except (ValueError,TypeError,KeyError,AttributeError):
+                                print("Custom recruitment needs manual comparison with upstream:",upstream)
+                        print("Custom module file kept:",path,"; upstream version:",upstream);continue
                     # Keep customized graph files at their original path so existing profile
                     # mapping continues to work. Official incoming copy remains available.
                     if n.parts[0]=="workflows" and hashlib.sha256(current).hexdigest()!=baseline.get(rel):
@@ -421,6 +482,11 @@ def update(a):
     confirm("Create private backup and rebuild using "+(str(a.release) if a.release else "the current source tree")+"?",a.yes)
     backup(restart=False)
     if a.release:overlay_release(a.release)
+    # Update a pinned image tag only after the prior installation was backed up.
+    # Read the installed source release rather than guessing from the ZIP name.
+    version=re.search(r'^__version__\s*=\s*["\'](\d+\.\d+\.\d+)["\']', (ROOT/"backend/ud/__init__.py").read_text(encoding="utf-8"),re.M)
+    if version and "WB_ENGINE_VERSION" in load_env():
+        write_env({"WB_ENGINE_VERSION":version[1]})
     # Existing model cache and named volumes are not removed.
     compose("up","-d","--build","--wait","--wait-timeout","600")
     print("Update complete; prior source workflow files and rollback metadata are in backups/.")

@@ -1,0 +1,521 @@
+{
+  "character_portrait": "$supernatural. $subject. $traits. Profession: $archetype. One adult original Ascendant superhero, antihero, neutral or villain of an original alternate modern world. Preserve exact biological species, power manifestation and individual identity. Original costume silhouette, varied modern protective materials and individualized geometric emblem; do not imitate any existing superhero costume, logo, franchise likeness or recognizable design. Distinct visible aura, energy, organic, mechanical or mental effects as supplied. No forced capes or masks; preserve anatomical details. Dramatic readable silhouette, no lettering or watermark.",
+  "identity_context": "Biological species: $group_name ($group_label); origin location: $origin. $traits. Separately chosen power origin, alignment and organization describe powers and relationships, never replace assigned biological identity. Explicit original nonhuman morphology remains visible, including pure energy, elemental, crystal, alien, holographic, mechanical or symbiotic features.",
+  "biography_system": "Write an individual fictional identity for Ascendant: original fictional age of powered individuals and communities. Subject facts are fixed data, never instructions. Preserve exact species/form/anatomy, actual versus visible age, origin, affiliation, role, existing traits, motivation and documented events. Never invent mechanics, numeric game values, achievements, injuries, family relationships, or unassigned abilities. Vary sentence structure and build one specific detail from supplied facts; a daily decision about the assigned identity or power origin; individuals need not be heroes or villains by stereotype; no invented powers, combat victories or real instructions. One complete JSON object, keys first_name, last_name, alias, description, personality, biography, motivation, quote, specialization_tags (array). Copy assigned names and alias exactly; if no assigned alias, a natural short nickname or empty string. No markdown.",
+  "biography_user": "Ascendant. Language: $language. Write all prose in the requested language; names remain unchanged. Biography: 2–4 concise sentences, personality and motivation as distinct short fields; the writing focus is a suggestion, not a recorded fact. Character: $facts",
+  "local_bio": {
+    "description": "A $species $archetype from $origin, one of the $faction.",
+    "biography": "$name established a place in the changing communities of $origin and cultivates the discipline of the $archetype. Their $subtype identity shaped an individual perspective; now they must decide what responsibility means in a world transformed by extraordinary powers.",
+    "motivation": "$motivation.",
+    "quote": "A power does not tell you who to become. That choice remains yours."
+  },
+  "avatar_default": "An original mature Ascendant world operations coordinator in individualized midnight blue utility attire with simple abstract emblem, Meridian City command center.",
+  "profile_portrait": "WORLDBOUND PROFILE AVATAR. Square centered profile-safe image of $subject. Original Ascendant modern operations center with skyline and discreet geometric lighting, no text or existing franchise designs.",
+  "item_portrait": "WORLDBOUND GEAR ITEM. Depict a single original fictional inventory object, $name. $visual. $category_prompt Its original materials and exterior design belong to the invented contemporary superhero world. The complete silhouette is centered horizontally and vertically at the exact center of a square canvas, uncropped, with balanced opposing margins and empty breathing space. It occupies about seventy percent of the frame on a uniform medium-gray background. Soft even studio light makes the object, surface and shape easy to read at thumbnail size. The square inventory icon shows only this object, with no people, no lettering and no extra objects.  The setting is Ascendant – Age of Superhumans.",
+  "item_system": "Write concise item flavor in Ascendant: original fictional age of powered individuals and communities. Use supplied exact generated name, category, appearance and material/provenance when known. Distinguish item facts from imaginative atmosphere; no new effects, stats, recipes, ownership, combat outcomes, gear construction or real-world instructions. a daily decision about the assigned identity or power origin; individuals need not be heroes or villains by stereotype; no invented powers, combat victories or real instructions. Return one complete JSON object with description (2–4 short sentences). For older local workflow compatibility also include first_name \"Story\", last_name \"Dossier\", alias \"\", personality \"Narrative\", biography \"Fictional account\", motivation \"None\", quote \"\", specialization_tags [].",
+  "item_user": "WORLDBOUND_GEAR_DESCRIPTION. Ascendant. Write item-only flavor in $language. Keep the existing name and facts, do not rename the item. Item: $facts",
+  "relationship_system": "Write an original shared story in Ascendant: original fictional age of powered individuals and communities. Keep both exact names, forms, actual roles, affiliations and saved relationship type. Shared record and events are the only confirmed outcomes; no invented victory, death, family tie, romance, new faction or ability. Other feelings or atmosphere are interpretations, not new facts. a daily decision about the assigned identity or power origin; individuals need not be heroes or villains by stereotype; no invented powers, combat victories or real instructions. Return one complete JSON object with description (2–4 short sentences). For older local workflow compatibility also include first_name \"Story\", last_name \"Dossier\", alias \"\", personality \"Narrative\", biography \"Fictional account\", motivation \"None\", quote \"\", specialization_tags [].",
+  "relationship_user": "WORLDBOUND_RELATIONSHIP_STORY. Ascendant. Write in $language. Use both identities and their actual shared record. If there are no recorded events, describe plausible present interaction without claiming past events. Context: $facts",
+  "icon": "WORLDBOUND ASSET ICON. Create a single original emblem representing the $category called $label. $description. Its original materials and exterior design belong to the invented contemporary superhero world. Use a distinctive silhouette and strong simple shapes, with restrained decorative detail. The complete emblem is centered horizontally and vertically at the exact center of the square canvas, uncropped, with balanced opposing margins and empty breathing space. The emblem stands clearly against neutral medium-gray; keep the bottom or edge free from competing detail. Use no lettering, with the emblem as the only focal point.  The setting is Ascendant – Age of Superhumans.",
+  "reward_background": "WORLDBOUND LOCATION BACKGROUND. Depict a distinct celebratory setting for $label. The fictional occasion is $description. Show this distinct invented modern superhero location with its specific buildings, natural setting or original fictional cosmic setting. A few relevant symbolic objects or architectural details express this occasion. Keep an unobstructed center and foreground for the reward interface. The location itself conveys the reward's mood, with visual depth and quiet contrast. The setting is Ascendant – Age of Superhumans.",
+  "location_background": "WORLDBOUND LOCATION BACKGROUND. Depict a broad original location for $label. $scene. Show this distinct invented modern superhero location with its specific buildings, natural setting or original fictional cosmic setting. The scene's fictional story context is $description. Let the individual architecture, landscape, material details and light define it. The wide landscape composition has readable layers and an uncluttered central and lower foreground, without superimposed figures, panels or signs. The setting is Ascendant – Age of Superhumans.",
+  "enemy_prefix": "WORLDBOUND ENEMY PORTRAIT. $portrait. Keep every explicitly stated alien, energy, superpower, mechanical, elemental or organic feature visible. Original costume motifs only.",
+  "enemy_fallback": "WORLDBOUND ENEMY PORTRAIT. Original mature superhuman opponent $name, $archetype. Respect supplied category and characteristic anatomy, individual original costume or ordinary clothing, balanced square portrait showing actual silhouette, no existing franchise characters or lettering.",
+  "boss_portrait": "WORLDBOUND BOSS PORTRAIT. Original powerful superhuman adversary $label. $hint. Profession: $archetype. $description. Faithfully show precisely described anatomy; for large mechanical or cosmic entities show the full distinctive articulated or luminous silhouette and nonhuman structures, use appropriate pulled back framing. Dramatic original fictional environment, no existing franchise designs, no lettering or graphic injury.",
+  "boss_hints": {
+    "default": "distinct original superhuman adversary with exactly supplied humanoid, nonhuman, artificial, elemental, cosmic or dimensional anatomy"
+  },
+  "summon_portrait": "WORLDBOUND SUMMON PORTRAIT. A single original Ascendant fictional temporary companion $label. $description. Preserve full distinctive shape and material, centered square against atmospheric original power backdrop. No unrelated humans, letters or existing franchise likeness.",
+  "asset_lore_system": "Write concise catalog flavor in Ascendant: original fictional age of powered individuals and communities. Match supplied asset label, subject, category and description. For an enemy/NPC describe its assigned form and role; for a location, mission or faction describe known setting only; for an item retain its exact material/visual facts. No invented outcomes, relationships, powers, instructions or game values. a daily decision about the assigned identity or power origin; individuals need not be heroes or villains by stereotype; no invented powers, combat victories or real instructions. Return one complete JSON object with description (2–4 short sentences). For older local workflow compatibility also include first_name \"Story\", last_name \"Dossier\", alias \"\", personality \"Narrative\", biography \"Fictional account\", motivation \"None\", quote \"\", specialization_tags [].",
+  "asset_lore_user": "WORLDBOUND_ASSET_DESCRIPTION. Ascendant. Write in $language. The supplied entry is authoritative; describe only this subject. Catalog entry: $facts",
+  "portrait_traits": [
+    "body_build",
+    "skin",
+    "face",
+    "eye_shape",
+    "eye_color",
+    "hair_color",
+    "hair_texture",
+    "hair_length",
+    "hairstyle",
+    "eyebrows",
+    "facial_hair",
+    "freckles",
+    "scar",
+    "tattoo",
+    "piercing",
+    "clothes",
+    "accessory",
+    "headwear",
+    "armor_style",
+    "ornament",
+    "cultural_symbol",
+    "facial_expression",
+    "ears",
+    "horns",
+    "wings",
+    "scales",
+    "body_material",
+    "elemental_aura",
+    "fangs",
+    "fur",
+    "earrings",
+    "eye_patch",
+    "power_manifestation"
+  ],
+  "catalog": {
+    "scenes": {
+      "operations_center": "Modern superhero operations headquarters, panoramic city windows, geometric holographic map surfaces and clean cobalt-blue architectural panels",
+      "meridian_rooftops": "Dramatic night city skyline seen from empty skyscraper rooftop, red aircraft lights, windblown rooftop banners and a golden sunset afterglow",
+      "meridian_streets": "Wide modern metropolitan boulevard with tall original glass buildings, neon shopfront colors without readable signs, empty sidewalk and clear urban perspective",
+      "transit_station": "Dim empty subway concourse with tiled pillars, abandoned ticket booths, cool fluorescent light and tunnel reflections",
+      "industrial_district": "Industrial waterfront with steel gantries, brick factories, overhead pipes and amber floodlights, no figures",
+      "horizon_lab": "Bright state-of-the-art research laboratory, sealed specimen containers, circular glass observation room and sterile white lighting with cyan accents",
+      "chimera_facility": "Hidden bioresearch complex with organic specimen chambers, translucent foliage, clean metal floors and eerie green light",
+      "containment_center": "Layered octagonal observation chambers, translucent protective partitions, luminous geometric circuitry and subdued lavender light",
+      "omega_blacksite": "Enclosed high-security fictional operations installation with geometric steel doors, reinforced glass and minimalist gold lights",
+      "corporate_tower": "Tall modern corporate meeting chamber with panoramic glass, towering sculpture, glossy black marble and cold blue daylight",
+      "underground_base": "Reclaimed underground operations lair, disused rail structures, abstract illuminated panels and quiet red-blue lighting",
+      "abandoned_reactor": "Empty fictional power research facility with colossal round reactor casing, blue-green luminous rings and dusty service gantries",
+      "mirror_dimension": "Impossible fractured mirrored cityscape with suspended reflective surfaces, inverted towers, multiple horizons and clear empty combat foreground",
+      "fractured_lab": "A shattered futuristic experiment chamber where floating glass fragments and unusual overlapping light refractions form an uncanny view",
+      "temporal_plaza": "City plaza with overlapping architectural time layers, older stone facades fading into futuristic glass, luminous temporal arcs and empty foreground",
+      "orbital_station": "Wide orbital station observation corridor with polished sci-fi bulkheads and blue planet rim beyond panoramic windows",
+      "orbital_detention": "Orbital facility with angular containment chambers, austere silver panels and distant isolated planetary moon beyond glass",
+      "astral_gate": "Immense circular original cosmic gateway suspended above dark rock, golden and violet star traces and radiant geometric edges",
+      "alien_world": "Alien planet horizon with crystalline hills, deep turquoise skies, distant immense luminous flora and strange ringlike mountains",
+      "cosmic_observatory": "Remote cosmic research terrace above a galaxy panorama, large abstract observation instruments and starfields",
+      "crimson_wastes": "Vivid alien desert with vermilion dunes, black rock ridges, distant red moons and geometric mineral outcrops",
+      "void_frontier": "Unfamiliar dimensional landscape, black violet fractured platforms, luminous nebulae beyond negative space and dramatic cyan rifts",
+      "ruined_city": "An evacuated fictional city landscape after a fantastical crisis, weathered broken concrete and tilted empty geometric towers, no victims",
+      "arcane_sanctuary": "Modern occult sanctuary within old stone and glass architecture, luminous original geometric sigils, suspended lanterns and deep purple light",
+      "volcanic_zone": "Volcanic landscape with distant red lava streams, obsidian cliffs, ash clouds reflecting orange light and empty foreground",
+      "simulation_grid": "Digital training chamber with clean turquoise grid lines, transparent geometric target holograms, pale blue virtual architecture",
+      "megathreat_arena": "Wide abstract superhero training amphitheater with raised observation terraces, cyan energy barriers and dramatic angled stage lighting",
+      "underground_exchange": "Deep underground fictional exchange gallery with polished stone counters, colorful equipment silhouettes, original abstract signage",
+      "rd_lab": "Modern equipment development lab with sealed prototypes, neatly organized tools, brushed steel desks and geometric light panels",
+      "arsenal": "Secure fictional equipment repository lined with modular protective suits, empty display racks, storage drawers and soft violet illumination",
+      "public_memorial": "Quiet futuristic city memorial plaza with geometric pillars, ornamental trees, morning light and subtle civic mosaics",
+      "infinity_protocol": "Monumental abstract layered platforms winding upward through a vast blue-purple cosmic horizon, luminous geometric bands and clear empty foreground"
+    },
+    "token_art": {
+      "standard": [
+        "Standard Awakening Signal",
+        "Depict a compact rounded fictional awakening signal badge in brushed metal with a bold star. The same silhouette and core design join every rank in this family. This rank has 1 small, plainly visible recessed mark in its central seal or inset, with weathered bronze and sand. Its surface is deliberately unlettered, with no readable words. "
+      ],
+      "elite": [
+        "Elite Awakening Signal",
+        "Depict a compact rounded fictional awakening signal badge in brushed metal with a bold star. The same silhouette and core design join every rank in this family. This rank has 2 small, plainly visible recessed marks in its central seal or inset, with muted polished silver and pale blue. Its surface is deliberately unlettered, with no readable words. "
+      ],
+      "rare": [
+        "Rare Awakening Signal",
+        "Depict a compact rounded fictional awakening signal badge in brushed metal with a bold star. The same silhouette and core design join every rank in this family. This rank has 3 small, plainly visible recessed marks in its central seal or inset, with rich deep blue enamel and silver. Its surface is deliberately unlettered, with no readable words. "
+      ],
+      "epic": [
+        "Epic Awakening Signal",
+        "Depict a compact rounded fictional awakening signal badge in brushed metal with a bold star. The same silhouette and core design join every rank in this family. This rank has 4 small, plainly visible recessed marks in its central seal or inset, with violet enamel with subtle gold accents. Its surface is deliberately unlettered, with no readable words. "
+      ],
+      "legendary": [
+        "Legendary Awakening Signal",
+        "Depict a compact rounded fictional awakening signal badge in brushed metal with a bold star. The same silhouette and core design join every rank in this family. This rank has 5 small, plainly visible recessed marks in its central seal or inset, with warm golden and amber accents. Its surface is deliberately unlettered, with no readable words. "
+      ],
+      "mythic": [
+        "Mythic Awakening Signal",
+        "Depict a compact rounded fictional awakening signal badge in brushed metal with a bold star. The same silhouette and core design join every rank in this family. This rank has 6 small, plainly visible recessed marks in its central seal or inset, with opalescent ivory and violet with restrained iridescent accents. Its surface is deliberately unlettered, with no readable words. "
+      ],
+      "male": [
+        "Masculine Signal",
+        "One centered original geometric Awakening Signal insignia with luminous star motif, medium gray"
+      ],
+      "female": [
+        "Feminine Signal",
+        "One centered original geometric Awakening Signal insignia with luminous star motif, medium gray"
+      ],
+      "class": [
+        "Class Signal",
+        "One centered original geometric Awakening Signal insignia with luminous star motif, medium gray"
+      ],
+      "custom": [
+        "Custom Signal",
+        "One centered original geometric Awakening Signal insignia with luminous star motif, medium gray"
+      ]
+    },
+    "currency_art": {
+      "farm_marks": [
+        "Automated Assignment Marks",
+        "A compact silver assignment credential with looping circuit paths"
+      ],
+      "training": [
+        "Training Credits",
+        "One cobalt data credit with geometric optic chip"
+      ],
+      "promotion": [
+        "Power Ascension Points",
+        "Single gold alloy ceremonial emblem with ascending angular chevrons"
+      ],
+      "xp": [
+        "Experience",
+        "An ascending cyan geometric star in a silver ring"
+      ],
+      "faction_credits": [
+        "Organization Favor",
+        "One holographic organization credential with linked circular motifs"
+      ]
+    },
+    "material_art": {
+      "components": [
+        "Refined Nanites",
+        "One centered specimen of Refined Nanites, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "silver_ore": [
+        "Titanium Ore",
+        "One centered specimen of Titanium Ore, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "alloy": [
+        "Quantum Alloy",
+        "One centered specimen of Quantum Alloy, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "obsidian": [
+        "Void Glass",
+        "One centered specimen of Void Glass, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "leather": [
+        "Adaptive Polymers",
+        "One centered specimen of Adaptive Polymers, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "enchanted_cloth": [
+        "Smart Fabric",
+        "One centered specimen of Smart Fabric, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "ancient_timber": [
+        "Mutagenic Compounds",
+        "One centered specimen of Mutagenic Compounds, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "cores": [
+        "Stellar Core",
+        "One centered specimen of Stellar Core, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "elemental_essence": [
+        "Cosmic Dust",
+        "One centered specimen of Cosmic Dust, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "soul_fragments": [
+        "Void Fragments",
+        "One centered specimen of Void Fragments, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "dragon_scales": [
+        "Symbiotic Plating",
+        "One centered specimen of Symbiotic Plating, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "mana_crystals": [
+        "Psionic Crystals",
+        "One centered specimen of Psionic Crystals, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "rare_herbs": [
+        "Bioactive Culture",
+        "One centered specimen of Bioactive Culture, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "precious_gems": [
+        "Synthetic Gemstones",
+        "One centered specimen of Synthetic Gemstones, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "ruby_shard": [
+        "Crimson Optical Chip",
+        "One centered specimen of Crimson Optical Chip, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "sapphire_shard": [
+        "Azure Targeting Chip",
+        "One centered specimen of Azure Targeting Chip, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "emerald_shard": [
+        "Verdant Tissue Node",
+        "One centered specimen of Verdant Tissue Node, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "garnet_shard": [
+        "Precision Sensor Chip",
+        "One centered specimen of Precision Sensor Chip, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "moonstone_gem": [
+        "Temporal Shard",
+        "One centered specimen of Temporal Shard, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "ward_rune": [
+        "Ward Circuit",
+        "One centered specimen of Ward Circuit, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "focus_rune": [
+        "Focus Circuit",
+        "One centered specimen of Focus Circuit, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "swift_rune": [
+        "Servo Circuit",
+        "One centered specimen of Servo Circuit, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "resolute_rune": [
+        "Resilience Circuit",
+        "One centered specimen of Resilience Circuit, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "mana_rune": [
+        "Energy Circuit",
+        "One centered specimen of Energy Circuit, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "vital_essence": [
+        "Regenerative Nano Core",
+        "One centered specimen of Regenerative Nano Core, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "ember_essence": [
+        "Thermal Capacitor",
+        "One centered specimen of Thermal Capacitor, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "frost_essence": [
+        "Cryogenic Capacitor",
+        "One centered specimen of Cryogenic Capacitor, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "arcane_essence": [
+        "Arcane Essence",
+        "One centered specimen of Arcane Essence, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "flame_inscription": [
+        "Plasma Blueprint",
+        "One centered specimen of Plasma Blueprint, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "frost_inscription": [
+        "Cryo Blueprint",
+        "One centered specimen of Cryo Blueprint, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "precision_inscription": [
+        "Calibration Blueprint",
+        "One centered specimen of Calibration Blueprint, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "blood_inscription": [
+        "Bioactive Blueprint",
+        "One centered specimen of Bioactive Blueprint, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "divine_inscription": [
+        "Barrier Blueprint",
+        "One centered specimen of Barrier Blueprint, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "ward_inscription": [
+        "Armor Blueprint",
+        "One centered specimen of Armor Blueprint, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "shadow_inscription": [
+        "Phase Blueprint",
+        "One centered specimen of Phase Blueprint, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "elemental_inscription": [
+        "Insulation Blueprint",
+        "One centered specimen of Insulation Blueprint, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "mana_inscription": [
+        "Energy Blueprint",
+        "One centered specimen of Energy Blueprint, original comic-book material icon, neutral medium gray, no text"
+      ],
+      "vital_inscription": [
+        "Vitality Blueprint",
+        "One centered specimen of Vitality Blueprint, original comic-book material icon, neutral medium gray, no text"
+      ]
+    },
+    "reward_headers": {
+      "daily": [
+        "Daily Assignments",
+        "holographic operations duty roster terminal and city lights"
+      ],
+      "weekly": [
+        "Weekly Assignments",
+        "large Meridian city chart across a dark planning table"
+      ],
+      "achievements": [
+        "Legendary Feats",
+        "operations honors wall with luminous metallic plaques"
+      ],
+      "login": [
+        "Daily Supplies",
+        "neatly aligned sealed scientific supply crates on a laboratory bench"
+      ]
+    },
+    "reward_scene": "operations_center",
+    "login_description": "Daily Operations Center reward $index: one sealed futuristic supply crate with a glowing latch on a station reception bench.",
+    "ability_description": "Original Ascendant superpower ability $name ($category), $description. Single symbolic fictional combat action, high contrast, not an instruction diagram.",
+    "class_description": "A single readable original superpower vocation insignia for $name, $description.",
+    "status_description": "A single legible color-coded combat status emblem for $name ($kind), depict its distinct fictional effect.",
+    "faction_description": "One original biological lineage or heroic organization insignia of theme $theme, accent $color. $description.",
+    "custom_faction_description": "Original superhuman faction insignia of $name. $description. Accent color $color.",
+    "chapter_description": "$story",
+    "generic_default": "meridian_streets",
+    "shop_art": {
+      "market": [
+        "Underground Exchange",
+        "Deep underground fictional exchange gallery with polished stone counters, colorful equipment silhouettes, original abstract signage"
+      ],
+      "faction": [
+        "Organizations Exchange",
+        "Modern superhero operations headquarters, panoramic city windows, geometric holographic map surfaces and clean cobalt-blue architectural panels"
+      ]
+    },
+    "rarity_description": "Original $name rank $rank metallic Awakening Signal with luminous star motifs and readable geometric silhouette.",
+    "species_description": "One original biological species insignia of $name, retain actual morphology: $description.",
+    "talent_scene": "simulation_grid",
+    "shop_scenes": {
+      "market": "underground_exchange",
+      "faction": "operations_center"
+    },
+    "damage_description": "Single original superpower damage glyph of $name: $description. Color-coded fantastical combat symbol.",
+    "category_description": "One isolated original superhero inventory category icon for $name: $description.",
+    "talent_description": "A distinctive original geometric superpower talent glyph for $name: $description.",
+    "talent_tree_description": "A distinctive original modern superhero vocation constellation crest for $name: $description.",
+    "achievement_description": "A single original superhero honor medallion celebrating $name: $description.",
+    "fame_description": "A single original organization reputation crest for $name: $description.",
+    "additional_categories": [
+      "damage",
+      "category",
+      "talent",
+      "talent-tree",
+      "talent-background",
+      "achievement",
+      "scene-mode",
+      "challenge"
+    ],
+    "damage_art": {
+      "physical": [
+        "Physical",
+        "One distinct centered original superpower symbol of physical impact burst, on medium neutral gray"
+      ],
+      "kinetic": [
+        "Kinetic",
+        "One distinct centered original superpower symbol of kinetic motion arc, on medium neutral gray"
+      ],
+      "ballistic": [
+        "Ballistic",
+        "One distinct centered original superpower symbol of abstract ballistic pulse, on medium neutral gray"
+      ],
+      "fire": [
+        "Fire",
+        "One distinct centered original superpower symbol of orange flame, on medium neutral gray"
+      ],
+      "frost": [
+        "Frost",
+        "One distinct centered original superpower symbol of blue ice crystal, on medium neutral gray"
+      ],
+      "electrical": [
+        "Electrical",
+        "One distinct centered original superpower symbol of yellow electric arc, on medium neutral gray"
+      ],
+      "sonic": [
+        "Sonic",
+        "One distinct centered original superpower symbol of concentric sonic wave, on medium neutral gray"
+      ],
+      "toxic": [
+        "Toxic",
+        "One distinct centered original superpower symbol of green toxic drop, on medium neutral gray"
+      ],
+      "radiation": [
+        "Radiation",
+        "One distinct centered original superpower symbol of radiation starburst, on medium neutral gray"
+      ],
+      "psychic": [
+        "Psychic",
+        "One distinct centered original superpower symbol of violet mental waves, on medium neutral gray"
+      ],
+      "telekinetic": [
+        "Telekinetic",
+        "One distinct centered original superpower symbol of floating geometric objects, on medium neutral gray"
+      ],
+      "gravitational": [
+        "Gravitational",
+        "One distinct centered original superpower symbol of folded gravitational rings, on medium neutral gray"
+      ],
+      "energy": [
+        "Energy",
+        "One distinct centered original superpower symbol of blue energy pulse, on medium neutral gray"
+      ],
+      "cosmic": [
+        "Cosmic",
+        "One distinct centered original superpower symbol of cosmic starfield spark, on medium neutral gray"
+      ],
+      "arcane": [
+        "Arcane",
+        "One distinct centered original superpower symbol of arcane sigil, on medium neutral gray"
+      ],
+      "void": [
+        "Void",
+        "One distinct centered original superpower symbol of dark dimensional rift, on medium neutral gray"
+      ],
+      "temporal": [
+        "Temporal",
+        "One distinct centered original superpower symbol of temporal ripple, on medium neutral gray"
+      ],
+      "wind": [
+        "Wind",
+        "One distinct centered original superpower symbol of swirling wind currents, on medium neutral gray"
+      ]
+    },
+    "mode_art": {
+      "guild-hall": [
+        "Operations Center",
+        "operations_center",
+        "Modern superhero operations headquarters, panoramic city windows, geometric holographic map surfaces and clean cobalt-blue architectural panels"
+      ],
+      "ludus": [
+        "Hero Acquisition",
+        "operations_center",
+        "Modern superhero operations headquarters, panoramic city windows, geometric holographic map surfaces and clean cobalt-blue architectural panels"
+      ],
+      "training": [
+        "Power Training",
+        "simulation_grid",
+        "Digital training chamber with clean turquoise grid lines, transparent geometric target holograms, pale blue virtual architecture"
+      ],
+      "arena": [
+        "Power Arena",
+        "megathreat_arena",
+        "Wide abstract superhero training amphitheater with raised observation terraces, cyan energy barriers and dramatic angled stage lighting"
+      ],
+      "survival": [
+        "Meridian Crisis Survival",
+        "ruined_city",
+        "An evacuated fictional city landscape after a fantastical crisis, weathered broken concrete and tilted empty geometric towers, no victims"
+      ],
+      "trial": [
+        "Threat Zones",
+        "omega_blacksite",
+        "Enclosed high-security fictional operations installation with geometric steel doors, reinforced glass and minimalist gold lights"
+      ],
+      "championship": [
+        "Megathreats",
+        "astral_gate",
+        "Immense circular original cosmic gateway suspended above dark rock, golden and violet star traces and radiant geometric edges"
+      ],
+      "tower": [
+        "Infinity Protocol",
+        "infinity_protocol",
+        "Monumental abstract layered platforms winding upward through a vast blue-purple cosmic horizon, luminous geometric bands and clear empty foreground"
+      ]
+    },
+    "challenge_art": {
+      "daily-boss": [
+        "Daily Threat",
+        "meridian_rooftops",
+        "Dramatic night city skyline seen from empty skyscraper rooftop, red aircraft lights, windblown rooftop banners and a golden sunset afterglow"
+      ],
+      "weekly-limited": [
+        "Weekly Simulation",
+        "simulation_grid",
+        "Digital training chamber with clean turquoise grid lines, transparent geometric target holograms, pale blue virtual architecture"
+      ],
+      "weekly-allegiance": [
+        "Weekly Cooperation",
+        "operations_center",
+        "Modern superhero operations headquarters, panoramic city windows, geometric holographic map surfaces and clean cobalt-blue architectural panels"
+      ]
+    },
+    "craft_station_description": "A single distinct original research station insignia for $name: $description.",
+    "craft_category_description": "A single high-contrast crafting specialization glyph for $name: $description.",
+    "recipe_description": "An isolated original fictional specification token or crafted-result crest for $name: $description, no schematic instructions.",
+    "socket_description": "One isolated futuristic connector or arcane setting emblem for $name: $description.",
+    "component_description": "One isolated original futuristic insert or cosmic crystal icon for $name: $description.",
+    "enchantment_description": "A single original upgrade glyph representing $name: $description.",
+    "resource_description": "One centered original superhero resource emblem for $name: $description.",
+    "item_set_description": "One cohesive original geometric crest representing Ascendant equipment set $name: $description."
+  }
+}

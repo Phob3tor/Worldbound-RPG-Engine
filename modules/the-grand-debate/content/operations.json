@@ -1,0 +1,1043 @@
+{
+  "enabled": true,
+  "debate_routes": true,
+  "modes": [
+    {
+      "id": "dialogue",
+      "name": "Philosophical Dialogue"
+    },
+    {
+      "id": "public",
+      "name": "Public Debate"
+    },
+    {
+      "id": "symposium",
+      "name": "The Symposium"
+    },
+    {
+      "id": "logical",
+      "name": "Logical Challenge"
+    },
+    {
+      "id": "duel",
+      "name": "Dialectical Duel"
+    },
+    {
+      "id": "assembly",
+      "name": "The Assembly"
+    },
+    {
+      "id": "examination",
+      "name": "The Great Examination"
+    }
+  ],
+  "locations": [
+    {
+      "id": "athenian_agora",
+      "name": "Athenian Agora",
+      "description": "An original fictionalized scholarly location inspired by ancient Greece."
+    },
+    {
+      "id": "olive_grove",
+      "name": "Olive Grove",
+      "description": "An original fictionalized scholarly location inspired by ancient Greece."
+    },
+    {
+      "id": "marble_academy",
+      "name": "Marble Academy",
+      "description": "An original fictionalized scholarly location inspired by ancient Greece."
+    },
+    {
+      "id": "garden_of_tranquility",
+      "name": "Garden Of Tranquility",
+      "description": "An original fictionalized scholarly location inspired by ancient Greece."
+    },
+    {
+      "id": "stoa",
+      "name": "Stoa",
+      "description": "An original fictionalized scholarly location inspired by ancient Greece."
+    },
+    {
+      "id": "harbor_forum",
+      "name": "Harbor Forum",
+      "description": "An original fictionalized scholarly location inspired by ancient Greece."
+    },
+    {
+      "id": "hall_of_geometry",
+      "name": "Hall Of Geometry",
+      "description": "An original fictionalized scholarly location inspired by ancient Greece."
+    },
+    {
+      "id": "hill_of_observation",
+      "name": "Hill Of Observation",
+      "description": "An original fictionalized scholarly location inspired by ancient Greece."
+    },
+    {
+      "id": "silent_library",
+      "name": "Silent Library",
+      "description": "An original fictionalized scholarly location inspired by ancient Greece."
+    },
+    {
+      "id": "amphitheatre",
+      "name": "Amphitheatre",
+      "description": "An original fictionalized scholarly location inspired by ancient Greece."
+    },
+    {
+      "id": "school_of_questions",
+      "name": "School Of Questions",
+      "description": "An original fictionalized scholarly location inspired by ancient Greece."
+    },
+    {
+      "id": "courtyard_of_ideas",
+      "name": "Courtyard Of Ideas",
+      "description": "An original fictionalized scholarly location inspired by ancient Greece."
+    },
+    {
+      "id": "temple_steps",
+      "name": "Temple Steps",
+      "description": "An original fictionalized scholarly location inspired by ancient Greece."
+    },
+    {
+      "id": "symposium_hall",
+      "name": "Symposium Hall",
+      "description": "An original fictionalized scholarly location inspired by ancient Greece."
+    },
+    {
+      "id": "coastal_observatory",
+      "name": "Coastal Observatory",
+      "description": "An original fictionalized scholarly location inspired by ancient Greece."
+    },
+    {
+      "id": "great_philosophical_forum",
+      "name": "Great Philosophical Forum",
+      "description": "An original fictionalized scholarly location inspired by ancient Greece."
+    }
+  ],
+  "operations": [
+    {
+      "id": "dialogue_friendship",
+      "name": "Dialogues Beneath the Olive Tree",
+      "description": "An original fictional intellectual challenge. Its outcome is a game resolution, not proof of any real philosophical proposition.",
+      "mode": "dialogue",
+      "scene": "olive_grove",
+      "rank": 1,
+      "level": 1,
+      "size": 1,
+      "team_max": 1,
+      "stages": [
+        {
+          "type": "briefing",
+          "name": "Opening inquiry",
+          "description": "Choose how the fictional scholars prepare for the next discussion. No philosophical answer is established by these game choices.",
+          "scene": "olive_grove",
+          "choices": [
+            {
+              "id": "study",
+              "name": "Study the available reasons",
+              "description": "Prepare a small reserve of inquiry and shared understanding.",
+              "focus": "intel"
+            },
+            {
+              "id": "present",
+              "name": "Practice a public presentation",
+              "description": "Prepare audience influence without claiming proof.",
+              "focus": "influence"
+            },
+            {
+              "id": "reflect",
+              "name": "Reflect before responding",
+              "description": "Reduce attention and the pressure to reach premature agreement.",
+              "focus": "exposure"
+            },
+            {
+              "id": "listen",
+              "name": "Listen to another viewpoint",
+              "description": "Prepare collaborative understanding and a composure reserve.",
+              "focus": "protection"
+            }
+          ]
+        },
+        {
+          "type": "tactical",
+          "name": "Friendship \u00b7 Dialogue",
+          "description": "Resolve the game objective through peaceful reasoning and intellectual collaboration.",
+          "scene": "olive_grove",
+          "objectives": [
+            {
+              "id": "dialogue_argument",
+              "kind": "arguments_completed",
+              "target": 1,
+              "name": "Complete an argument"
+            }
+          ],
+          "logic": "all",
+          "allow_defeat": false,
+          "round_limit": 30,
+          "debate_setup": {
+            "topic": "friendship",
+            "format": "dialogue",
+            "cooperative": false,
+            "initial": {
+              "A": {
+                "audience": 2
+              },
+              "B": {
+                "audience": 2
+              },
+              "shared": 0
+            }
+          },
+          "size": 1
+        },
+        {
+          "type": "debriefing",
+          "name": "Record the reflections",
+          "description": "Choose how the fictional scholars prepare for the next discussion. No philosophical answer is established by these game choices.",
+          "scene": "olive_grove",
+          "choices": [
+            {
+              "id": "study",
+              "name": "Study the available reasons",
+              "description": "Prepare a small reserve of inquiry and shared understanding.",
+              "focus": "intel"
+            },
+            {
+              "id": "present",
+              "name": "Practice a public presentation",
+              "description": "Prepare audience influence without claiming proof.",
+              "focus": "influence"
+            },
+            {
+              "id": "reflect",
+              "name": "Reflect before responding",
+              "description": "Reduce attention and the pressure to reach premature agreement.",
+              "focus": "exposure"
+            },
+            {
+              "id": "listen",
+              "name": "Listen to another viewpoint",
+              "description": "Prepare collaborative understanding and a composure reserve.",
+              "focus": "protection"
+            }
+          ]
+        }
+      ],
+      "reward": {
+        "promotion": 12,
+        "training": 19
+      }
+    },
+    {
+      "id": "public_freedom",
+      "name": "The Voices of the Agora",
+      "description": "An original fictional intellectual challenge. Its outcome is a game resolution, not proof of any real philosophical proposition.",
+      "mode": "public",
+      "scene": "athenian_agora",
+      "rank": 1,
+      "level": 1,
+      "size": 3,
+      "team_max": 5,
+      "stages": [
+        {
+          "type": "briefing",
+          "name": "Opening inquiry",
+          "description": "Choose how the fictional scholars prepare for the next discussion. No philosophical answer is established by these game choices.",
+          "scene": "athenian_agora",
+          "choices": [
+            {
+              "id": "study",
+              "name": "Study the available reasons",
+              "description": "Prepare a small reserve of inquiry and shared understanding.",
+              "focus": "intel"
+            },
+            {
+              "id": "present",
+              "name": "Practice a public presentation",
+              "description": "Prepare audience influence without claiming proof.",
+              "focus": "influence"
+            },
+            {
+              "id": "reflect",
+              "name": "Reflect before responding",
+              "description": "Reduce attention and the pressure to reach premature agreement.",
+              "focus": "exposure"
+            },
+            {
+              "id": "listen",
+              "name": "Listen to another viewpoint",
+              "description": "Prepare collaborative understanding and a composure reserve.",
+              "focus": "protection"
+            }
+          ]
+        },
+        {
+          "type": "tactical",
+          "name": "Freedom \u00b7 Public",
+          "description": "Resolve the game objective through peaceful reasoning and intellectual collaboration.",
+          "scene": "athenian_agora",
+          "objectives": [
+            {
+              "id": "public_audience",
+              "kind": "audience_at_least",
+              "target": 8,
+              "name": "Reach audience influence 8"
+            }
+          ],
+          "logic": "all",
+          "allow_defeat": false,
+          "round_limit": 30,
+          "debate_setup": {
+            "topic": "freedom",
+            "format": "public",
+            "cooperative": false,
+            "initial": {
+              "A": {
+                "audience": 2
+              },
+              "B": {
+                "audience": 2
+              },
+              "shared": 0
+            }
+          },
+          "size": 3
+        },
+        {
+          "type": "debriefing",
+          "name": "Record the reflections",
+          "description": "Choose how the fictional scholars prepare for the next discussion. No philosophical answer is established by these game choices.",
+          "scene": "athenian_agora",
+          "choices": [
+            {
+              "id": "study",
+              "name": "Study the available reasons",
+              "description": "Prepare a small reserve of inquiry and shared understanding.",
+              "focus": "intel"
+            },
+            {
+              "id": "present",
+              "name": "Practice a public presentation",
+              "description": "Prepare audience influence without claiming proof.",
+              "focus": "influence"
+            },
+            {
+              "id": "reflect",
+              "name": "Reflect before responding",
+              "description": "Reduce attention and the pressure to reach premature agreement.",
+              "focus": "exposure"
+            },
+            {
+              "id": "listen",
+              "name": "Listen to another viewpoint",
+              "description": "Prepare collaborative understanding and a composure reserve.",
+              "focus": "protection"
+            }
+          ]
+        }
+      ],
+      "reward": {
+        "promotion": 12,
+        "training": 19
+      }
+    },
+    {
+      "id": "symposium_common_ground",
+      "name": "The Common Ground Symposium",
+      "description": "An original fictional intellectual challenge. Its outcome is a game resolution, not proof of any real philosophical proposition.",
+      "mode": "symposium",
+      "scene": "symposium_hall",
+      "rank": 1,
+      "level": 1,
+      "size": 3,
+      "team_max": 5,
+      "stages": [
+        {
+          "type": "briefing",
+          "name": "Opening inquiry",
+          "description": "Choose how the fictional scholars prepare for the next discussion. No philosophical answer is established by these game choices.",
+          "scene": "symposium_hall",
+          "choices": [
+            {
+              "id": "study",
+              "name": "Study the available reasons",
+              "description": "Prepare a small reserve of inquiry and shared understanding.",
+              "focus": "intel"
+            },
+            {
+              "id": "present",
+              "name": "Practice a public presentation",
+              "description": "Prepare audience influence without claiming proof.",
+              "focus": "influence"
+            },
+            {
+              "id": "reflect",
+              "name": "Reflect before responding",
+              "description": "Reduce attention and the pressure to reach premature agreement.",
+              "focus": "exposure"
+            },
+            {
+              "id": "listen",
+              "name": "Listen to another viewpoint",
+              "description": "Prepare collaborative understanding and a composure reserve.",
+              "focus": "protection"
+            }
+          ]
+        },
+        {
+          "type": "tactical",
+          "name": "Good Life \u00b7 Symposium",
+          "description": "Resolve the game objective through peaceful reasoning and intellectual collaboration.",
+          "scene": "symposium_hall",
+          "objectives": [
+            {
+              "id": "joint_understanding",
+              "kind": "shared_understanding",
+              "target": 8,
+              "name": "Achieve shared understanding"
+            }
+          ],
+          "logic": "all",
+          "allow_defeat": false,
+          "round_limit": 30,
+          "debate_setup": {
+            "topic": "good_life",
+            "format": "symposium",
+            "cooperative": true,
+            "initial": {
+              "A": {
+                "audience": 2
+              },
+              "B": {
+                "audience": 2
+              },
+              "shared": 0
+            }
+          },
+          "size": 3
+        },
+        {
+          "type": "debriefing",
+          "name": "Record the reflections",
+          "description": "Choose how the fictional scholars prepare for the next discussion. No philosophical answer is established by these game choices.",
+          "scene": "symposium_hall",
+          "choices": [
+            {
+              "id": "study",
+              "name": "Study the available reasons",
+              "description": "Prepare a small reserve of inquiry and shared understanding.",
+              "focus": "intel"
+            },
+            {
+              "id": "present",
+              "name": "Practice a public presentation",
+              "description": "Prepare audience influence without claiming proof.",
+              "focus": "influence"
+            },
+            {
+              "id": "reflect",
+              "name": "Reflect before responding",
+              "description": "Reduce attention and the pressure to reach premature agreement.",
+              "focus": "exposure"
+            },
+            {
+              "id": "listen",
+              "name": "Listen to another viewpoint",
+              "description": "Prepare collaborative understanding and a composure reserve.",
+              "focus": "protection"
+            }
+          ]
+        }
+      ],
+      "reward": {
+        "promotion": 12,
+        "training": 19
+      }
+    },
+    {
+      "id": "logical_premises",
+      "name": "The Ordered Premises",
+      "description": "An original fictional intellectual challenge. Its outcome is a game resolution, not proof of any real philosophical proposition.",
+      "mode": "logical",
+      "scene": "hall_of_geometry",
+      "rank": 2,
+      "level": 2,
+      "size": 2,
+      "team_max": 5,
+      "stages": [
+        {
+          "type": "briefing",
+          "name": "Opening inquiry",
+          "description": "Choose how the fictional scholars prepare for the next discussion. No philosophical answer is established by these game choices.",
+          "scene": "hall_of_geometry",
+          "choices": [
+            {
+              "id": "study",
+              "name": "Study the available reasons",
+              "description": "Prepare a small reserve of inquiry and shared understanding.",
+              "focus": "intel"
+            },
+            {
+              "id": "present",
+              "name": "Practice a public presentation",
+              "description": "Prepare audience influence without claiming proof.",
+              "focus": "influence"
+            },
+            {
+              "id": "reflect",
+              "name": "Reflect before responding",
+              "description": "Reduce attention and the pressure to reach premature agreement.",
+              "focus": "exposure"
+            },
+            {
+              "id": "listen",
+              "name": "Listen to another viewpoint",
+              "description": "Prepare collaborative understanding and a composure reserve.",
+              "focus": "protection"
+            }
+          ]
+        },
+        {
+          "type": "tactical",
+          "name": "Certainty \u00b7 Logical",
+          "description": "Resolve the game objective through peaceful reasoning and intellectual collaboration.",
+          "scene": "hall_of_geometry",
+          "objectives": [
+            {
+              "id": "proof_chain",
+              "kind": "arguments_completed",
+              "target": 1,
+              "name": "Complete a valid game chain"
+            }
+          ],
+          "logic": "all",
+          "allow_defeat": false,
+          "round_limit": 30,
+          "debate_setup": {
+            "topic": "certainty",
+            "format": "logical",
+            "cooperative": false,
+            "initial": {
+              "A": {
+                "audience": 2
+              },
+              "B": {
+                "audience": 2
+              },
+              "shared": 0
+            }
+          },
+          "size": 2
+        },
+        {
+          "type": "debriefing",
+          "name": "Record the reflections",
+          "description": "Choose how the fictional scholars prepare for the next discussion. No philosophical answer is established by these game choices.",
+          "scene": "hall_of_geometry",
+          "choices": [
+            {
+              "id": "study",
+              "name": "Study the available reasons",
+              "description": "Prepare a small reserve of inquiry and shared understanding.",
+              "focus": "intel"
+            },
+            {
+              "id": "present",
+              "name": "Practice a public presentation",
+              "description": "Prepare audience influence without claiming proof.",
+              "focus": "influence"
+            },
+            {
+              "id": "reflect",
+              "name": "Reflect before responding",
+              "description": "Reduce attention and the pressure to reach premature agreement.",
+              "focus": "exposure"
+            },
+            {
+              "id": "listen",
+              "name": "Listen to another viewpoint",
+              "description": "Prepare collaborative understanding and a composure reserve.",
+              "focus": "protection"
+            }
+          ]
+        }
+      ],
+      "reward": {
+        "promotion": 15,
+        "training": 23
+      }
+    },
+    {
+      "id": "duel_question",
+      "name": "The Relentless Question",
+      "description": "An original fictional intellectual challenge. Its outcome is a game resolution, not proof of any real philosophical proposition.",
+      "mode": "duel",
+      "scene": "school_of_questions",
+      "rank": 1,
+      "level": 1,
+      "size": 1,
+      "team_max": 1,
+      "stages": [
+        {
+          "type": "briefing",
+          "name": "Opening inquiry",
+          "description": "Choose how the fictional scholars prepare for the next discussion. No philosophical answer is established by these game choices.",
+          "scene": "school_of_questions",
+          "choices": [
+            {
+              "id": "study",
+              "name": "Study the available reasons",
+              "description": "Prepare a small reserve of inquiry and shared understanding.",
+              "focus": "intel"
+            },
+            {
+              "id": "present",
+              "name": "Practice a public presentation",
+              "description": "Prepare audience influence without claiming proof.",
+              "focus": "influence"
+            },
+            {
+              "id": "reflect",
+              "name": "Reflect before responding",
+              "description": "Reduce attention and the pressure to reach premature agreement.",
+              "focus": "exposure"
+            },
+            {
+              "id": "listen",
+              "name": "Listen to another viewpoint",
+              "description": "Prepare collaborative understanding and a composure reserve.",
+              "focus": "protection"
+            }
+          ]
+        },
+        {
+          "type": "tactical",
+          "name": "Opinion Knowledge \u00b7 Duel",
+          "description": "Resolve the game objective through peaceful reasoning and intellectual collaboration.",
+          "scene": "school_of_questions",
+          "objectives": [
+            {
+              "id": "hold_position",
+              "kind": "position_held",
+              "target": 3,
+              "name": "Maintain a coherent position for three turns"
+            }
+          ],
+          "logic": "all",
+          "allow_defeat": false,
+          "round_limit": 30,
+          "debate_setup": {
+            "topic": "opinion_knowledge",
+            "format": "duel",
+            "cooperative": false,
+            "initial": {
+              "A": {
+                "audience": 2
+              },
+              "B": {
+                "audience": 2
+              },
+              "shared": 0
+            }
+          },
+          "size": 1
+        },
+        {
+          "type": "debriefing",
+          "name": "Record the reflections",
+          "description": "Choose how the fictional scholars prepare for the next discussion. No philosophical answer is established by these game choices.",
+          "scene": "school_of_questions",
+          "choices": [
+            {
+              "id": "study",
+              "name": "Study the available reasons",
+              "description": "Prepare a small reserve of inquiry and shared understanding.",
+              "focus": "intel"
+            },
+            {
+              "id": "present",
+              "name": "Practice a public presentation",
+              "description": "Prepare audience influence without claiming proof.",
+              "focus": "influence"
+            },
+            {
+              "id": "reflect",
+              "name": "Reflect before responding",
+              "description": "Reduce attention and the pressure to reach premature agreement.",
+              "focus": "exposure"
+            },
+            {
+              "id": "listen",
+              "name": "Listen to another viewpoint",
+              "description": "Prepare collaborative understanding and a composure reserve.",
+              "focus": "protection"
+            }
+          ]
+        }
+      ],
+      "reward": {
+        "promotion": 12,
+        "training": 19
+      }
+    },
+    {
+      "id": "assembly_justice",
+      "name": "The Question of Fair Distribution",
+      "description": "An original fictional intellectual challenge. Its outcome is a game resolution, not proof of any real philosophical proposition.",
+      "mode": "assembly",
+      "scene": "great_philosophical_forum",
+      "rank": 2,
+      "level": 2,
+      "size": 3,
+      "team_max": 5,
+      "stages": [
+        {
+          "type": "briefing",
+          "name": "Opening inquiry",
+          "description": "Choose how the fictional scholars prepare for the next discussion. No philosophical answer is established by these game choices.",
+          "scene": "great_philosophical_forum",
+          "choices": [
+            {
+              "id": "study",
+              "name": "Study the available reasons",
+              "description": "Prepare a small reserve of inquiry and shared understanding.",
+              "focus": "intel"
+            },
+            {
+              "id": "present",
+              "name": "Practice a public presentation",
+              "description": "Prepare audience influence without claiming proof.",
+              "focus": "influence"
+            },
+            {
+              "id": "reflect",
+              "name": "Reflect before responding",
+              "description": "Reduce attention and the pressure to reach premature agreement.",
+              "focus": "exposure"
+            },
+            {
+              "id": "listen",
+              "name": "Listen to another viewpoint",
+              "description": "Prepare collaborative understanding and a composure reserve.",
+              "focus": "protection"
+            }
+          ]
+        },
+        {
+          "type": "tactical",
+          "name": "Justice \u00b7 Assembly",
+          "description": "Resolve the game objective through peaceful reasoning and intellectual collaboration.",
+          "scene": "great_philosophical_forum",
+          "objectives": [
+            {
+              "id": "assembly_influence",
+              "kind": "audience_at_least",
+              "target": 8,
+              "name": "Reach audience influence 8"
+            },
+            {
+              "id": "assembly_evidence",
+              "kind": "evidence_at_least",
+              "target": 4,
+              "name": "Accumulate Evidence"
+            }
+          ],
+          "logic": "all",
+          "allow_defeat": false,
+          "round_limit": 30,
+          "debate_setup": {
+            "topic": "justice",
+            "format": "assembly",
+            "cooperative": false,
+            "initial": {
+              "A": {
+                "audience": 2
+              },
+              "B": {
+                "audience": 2
+              },
+              "shared": 0
+            }
+          },
+          "size": 3
+        },
+        {
+          "type": "debriefing",
+          "name": "Record the reflections",
+          "description": "Choose how the fictional scholars prepare for the next discussion. No philosophical answer is established by these game choices.",
+          "scene": "great_philosophical_forum",
+          "choices": [
+            {
+              "id": "study",
+              "name": "Study the available reasons",
+              "description": "Prepare a small reserve of inquiry and shared understanding.",
+              "focus": "intel"
+            },
+            {
+              "id": "present",
+              "name": "Practice a public presentation",
+              "description": "Prepare audience influence without claiming proof.",
+              "focus": "influence"
+            },
+            {
+              "id": "reflect",
+              "name": "Reflect before responding",
+              "description": "Reduce attention and the pressure to reach premature agreement.",
+              "focus": "exposure"
+            },
+            {
+              "id": "listen",
+              "name": "Listen to another viewpoint",
+              "description": "Prepare collaborative understanding and a composure reserve.",
+              "focus": "protection"
+            }
+          ]
+        }
+      ],
+      "reward": {
+        "promotion": 15,
+        "training": 23
+      }
+    },
+    {
+      "id": "examination_three_questions",
+      "name": "The Great Examination: Three Inquiries",
+      "description": "An original fictional intellectual challenge. Its outcome is a game resolution, not proof of any real philosophical proposition.",
+      "mode": "examination",
+      "scene": "marble_academy",
+      "rank": 2,
+      "level": 2,
+      "size": 3,
+      "team_max": 5,
+      "stages": [
+        {
+          "type": "briefing",
+          "name": "Opening inquiry",
+          "description": "Choose how the fictional scholars prepare for the next discussion. No philosophical answer is established by these game choices.",
+          "scene": "marble_academy",
+          "choices": [
+            {
+              "id": "study",
+              "name": "Study the available reasons",
+              "description": "Prepare a small reserve of inquiry and shared understanding.",
+              "focus": "intel"
+            },
+            {
+              "id": "present",
+              "name": "Practice a public presentation",
+              "description": "Prepare audience influence without claiming proof.",
+              "focus": "influence"
+            },
+            {
+              "id": "reflect",
+              "name": "Reflect before responding",
+              "description": "Reduce attention and the pressure to reach premature agreement.",
+              "focus": "exposure"
+            },
+            {
+              "id": "listen",
+              "name": "Listen to another viewpoint",
+              "description": "Prepare collaborative understanding and a composure reserve.",
+              "focus": "protection"
+            }
+          ]
+        },
+        {
+          "type": "tactical",
+          "name": "Knowledge Origin \u00b7 Examination",
+          "description": "Resolve the game objective through peaceful reasoning and intellectual collaboration.",
+          "scene": "marble_academy",
+          "objectives": [
+            {
+              "id": "exam_evidence",
+              "kind": "evidence_at_least",
+              "target": 4,
+              "name": "Collect Evidence"
+            }
+          ],
+          "logic": "all",
+          "allow_defeat": false,
+          "round_limit": 30,
+          "debate_setup": {
+            "topic": "knowledge_origin",
+            "format": "examination",
+            "cooperative": false,
+            "initial": {
+              "A": {
+                "audience": 2
+              },
+              "B": {
+                "audience": 2
+              },
+              "shared": 0
+            }
+          },
+          "size": 3
+        },
+        {
+          "type": "analysis",
+          "name": "Reconsider the first inquiry",
+          "description": "Choose how the fictional scholars prepare for the next discussion. No philosophical answer is established by these game choices.",
+          "scene": "silent_library",
+          "choices": [
+            {
+              "id": "study",
+              "name": "Study the available reasons",
+              "description": "Prepare a small reserve of inquiry and shared understanding.",
+              "focus": "intel"
+            },
+            {
+              "id": "present",
+              "name": "Practice a public presentation",
+              "description": "Prepare audience influence without claiming proof.",
+              "focus": "influence"
+            },
+            {
+              "id": "reflect",
+              "name": "Reflect before responding",
+              "description": "Reduce attention and the pressure to reach premature agreement.",
+              "focus": "exposure"
+            },
+            {
+              "id": "listen",
+              "name": "Listen to another viewpoint",
+              "description": "Prepare collaborative understanding and a composure reserve.",
+              "focus": "protection"
+            }
+          ]
+        },
+        {
+          "type": "tactical",
+          "name": "Truth \u00b7 Logical",
+          "description": "Build a coherent abstract chain.",
+          "scene": "silent_library",
+          "objectives": [
+            {
+              "id": "exam_argument",
+              "kind": "arguments_completed",
+              "target": 1,
+              "name": "Complete the formal structure"
+            }
+          ],
+          "logic": "all",
+          "allow_defeat": false,
+          "round_limit": 30,
+          "debate_setup": {
+            "topic": "truth",
+            "format": "logical",
+            "cooperative": false,
+            "initial": {
+              "A": {
+                "audience": 2
+              },
+              "B": {
+                "audience": 2
+              },
+              "shared": 0
+            }
+          },
+          "size": 3
+        },
+        {
+          "type": "social",
+          "name": "Exchange perspectives",
+          "description": "Choose how the fictional scholars prepare for the next discussion. No philosophical answer is established by these game choices.",
+          "scene": "courtyard_of_ideas",
+          "choices": [
+            {
+              "id": "study",
+              "name": "Study the available reasons",
+              "description": "Prepare a small reserve of inquiry and shared understanding.",
+              "focus": "intel"
+            },
+            {
+              "id": "present",
+              "name": "Practice a public presentation",
+              "description": "Prepare audience influence without claiming proof.",
+              "focus": "influence"
+            },
+            {
+              "id": "reflect",
+              "name": "Reflect before responding",
+              "description": "Reduce attention and the pressure to reach premature agreement.",
+              "focus": "exposure"
+            },
+            {
+              "id": "listen",
+              "name": "Listen to another viewpoint",
+              "description": "Prepare collaborative understanding and a composure reserve.",
+              "focus": "protection"
+            }
+          ]
+        },
+        {
+          "type": "tactical",
+          "name": "Wisdom \u00b7 Symposium",
+          "description": "Neither school is declared historically correct.",
+          "scene": "symposium_hall",
+          "objectives": [
+            {
+              "id": "exam_shared",
+              "kind": "shared_understanding",
+              "target": 9,
+              "name": "Achieve shared understanding together"
+            }
+          ],
+          "logic": "all",
+          "allow_defeat": false,
+          "round_limit": 30,
+          "debate_setup": {
+            "topic": "wisdom",
+            "format": "symposium",
+            "cooperative": true,
+            "initial": {
+              "A": {
+                "audience": 2
+              },
+              "B": {
+                "audience": 2
+              },
+              "shared": 0
+            }
+          },
+          "size": 3
+        },
+        {
+          "type": "debriefing",
+          "name": "Record the reflections",
+          "description": "Choose how the fictional scholars prepare for the next discussion. No philosophical answer is established by these game choices.",
+          "scene": "marble_academy",
+          "choices": [
+            {
+              "id": "study",
+              "name": "Study the available reasons",
+              "description": "Prepare a small reserve of inquiry and shared understanding.",
+              "focus": "intel"
+            },
+            {
+              "id": "present",
+              "name": "Practice a public presentation",
+              "description": "Prepare audience influence without claiming proof.",
+              "focus": "influence"
+            },
+            {
+              "id": "reflect",
+              "name": "Reflect before responding",
+              "description": "Reduce attention and the pressure to reach premature agreement.",
+              "focus": "exposure"
+            },
+            {
+              "id": "listen",
+              "name": "Listen to another viewpoint",
+              "description": "Prepare collaborative understanding and a composure reserve.",
+              "focus": "protection"
+            }
+          ]
+        }
+      ],
+      "reward": {
+        "promotion": 15,
+        "training": 23
+      }
+    }
+  ]
+}

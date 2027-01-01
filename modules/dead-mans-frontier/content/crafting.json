@@ -1,0 +1,2315 @@
+{
+  "enabled": true,
+  "max_queue": 8,
+  "stations": {
+    "exchange": {
+      "id": "exchange",
+      "name": "Frontier Exchange",
+      "description": "Frontier Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of a small closed wooden chest, neutral gray background, no text or technical details",
+      "background_prompt": "Small empty timber market street, canvas awnings, old crates and muted amber light. Wide cinematic gothic Weird Western environmental illustration, unoccupied scene, desaturated sepia, atmospheric dust, no text, no real-world heraldry."
+    },
+    "clothwork": {
+      "id": "clothwork",
+      "name": "Outfitter",
+      "description": "Outfitter: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of a folded period-inspired coat, neutral gray background, no text or technical details",
+      "background_prompt": "Remote weathered frontier cabin beneath a rocky slope and twisted bare trees, warm light behind a window. Wide cinematic gothic Weird Western environmental illustration, unoccupied scene, desaturated sepia, atmospheric dust, no text, no real-world heraldry."
+    },
+    "relics": {
+      "id": "relics",
+      "name": "Relic Cabinet",
+      "description": "Relic Cabinet: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of a glowing abstract ornamental seal, neutral gray background, no text or technical details",
+      "background_prompt": "Fictional gothic stone crypt chamber, old carved arches, empty stone alcoves, faint spectral blue candle-like glow. Wide cinematic gothic Weird Western environmental illustration, unoccupied scene, desaturated sepia, atmospheric dust, no text, no real-world heraldry."
+    },
+    "supplies": {
+      "id": "supplies",
+      "name": "Travel Supplies",
+      "description": "Travel Supplies: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of a closed travel bundle, neutral gray background, no text or technical details",
+      "background_prompt": "Empty temporary frontier camp with weathered tents, a softly glowing lantern and low hills. Wide cinematic gothic Weird Western environmental illustration, unoccupied scene, desaturated sepia, atmospheric dust, no text, no real-world heraldry."
+    }
+  },
+  "categories": {
+    "main_hand": {
+      "id": "main_hand",
+      "name": "Main Hand Exchange",
+      "description": "Main Hand Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of simple stylized period-inspired fictional handheld object silhouette, neutral gray background, no text or technical details"
+    },
+    "off_hand": {
+      "id": "off_hand",
+      "name": "Off Hand Exchange",
+      "description": "Off Hand Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of single stylized fictional small frontier accessory silhouette, neutral gray background, no text or technical details"
+    },
+    "head": {
+      "id": "head",
+      "name": "Headwear Exchange",
+      "description": "Headwear Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of one isolated fictional period-inspired headwear emblem, neutral gray background, no text or technical details"
+    },
+    "body_armor": {
+      "id": "body_armor",
+      "name": "Frontier Clothing Exchange",
+      "description": "Frontier Clothing Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of one isolated fictional period-inspired garment, neutral gray background, no text or technical details"
+    },
+    "arm_guards": {
+      "id": "arm_guards",
+      "name": "Belt & Sashes Exchange",
+      "description": "Belt & Sashes Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of one isolated period-inspired decorative belt or sash, neutral gray background, no text or technical details"
+    },
+    "gloves": {
+      "id": "gloves",
+      "name": "Gloves Exchange",
+      "description": "Gloves Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of one stylized pair of fictional worn frontier gloves, neutral gray background, no text or technical details"
+    },
+    "leg_guards": {
+      "id": "leg_guards",
+      "name": "Class Accessory Exchange",
+      "description": "Class Accessory Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of one stylized fictional period-inspired accessory, neutral gray background, no text or technical details"
+    },
+    "footwear": {
+      "id": "footwear",
+      "name": "Boots Exchange",
+      "description": "Boots Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of one isolated pair of original fictional period-inspired boots, neutral gray background, no text or technical details"
+    },
+    "cloak": {
+      "id": "cloak",
+      "name": "Coat Exchange",
+      "description": "Coat Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of one isolated fictional nineteenth-century frontier coat, neutral gray background, no text or technical details"
+    },
+    "ring_left": {
+      "id": "ring_left",
+      "name": "Relic Exchange",
+      "description": "Relic Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of single small fictional ornamental relic with abstract glow, neutral gray background, no text or technical details"
+    },
+    "ring_right": {
+      "id": "ring_right",
+      "name": "Talisman Exchange",
+      "description": "Talisman Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of single small fictional ornamental talisman with abstract glow, neutral gray background, no text or technical details"
+    },
+    "amulet": {
+      "id": "amulet",
+      "name": "Amulet Exchange",
+      "description": "Amulet Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of single small fictional ornate pendant with abstract glow, neutral gray background, no text or technical details"
+    }
+  },
+  "recipes": {
+    "exchange_main_hand_0": {
+      "id": "exchange_main_hand_0",
+      "name": "Introductory Main Hand Exchange",
+      "description": "Introductory Main Hand Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of simple stylized period-inspired fictional handheld object silhouette, neutral gray background, no text or technical details",
+      "station": "exchange",
+      "category": "main_hand",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "trade_goods": 4,
+          "iron_marks": 1
+        }
+      },
+      "duration": 0,
+      "unlocks": {
+        "min_level": 1
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:frontier_revolver",
+          "main_hand:railway_sidearm",
+          "main_hand:county_rifle",
+          "main_hand:warden_blade",
+          "main_hand:dustcoat_pistol",
+          "main_hand:silver_covenant_emblem",
+          "main_hand:ridge_carbine",
+          "main_hand:old_trail_blade",
+          "main_hand:echo_focus",
+          "main_hand:pale_light",
+          "main_hand:hollow_sigil"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      }
+    },
+    "exchange_main_hand_1": {
+      "id": "exchange_main_hand_1",
+      "name": "Focused Main Hand Exchange",
+      "description": "Focused Main Hand Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of simple stylized period-inspired fictional handheld object silhouette, neutral gray background, no text or technical details",
+      "station": "exchange",
+      "category": "main_hand",
+      "cost": {
+        "training": 17,
+        "promotion": 3,
+        "materials": {
+          "trade_goods": 8,
+          "iron_marks": 3,
+          "silver_shards": 2
+        }
+      },
+      "duration": 15,
+      "unlocks": {
+        "min_level": 15
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:frontier_revolver",
+          "main_hand:railway_sidearm",
+          "main_hand:county_rifle",
+          "main_hand:warden_blade",
+          "main_hand:dustcoat_pistol",
+          "main_hand:silver_covenant_emblem",
+          "main_hand:ridge_carbine",
+          "main_hand:old_trail_blade",
+          "main_hand:echo_focus",
+          "main_hand:pale_light",
+          "main_hand:hollow_sigil"
+        ],
+        "rarity_weights": {
+          "3": 6,
+          "4": 4
+        },
+        "level": 25,
+        "amount": 1
+      }
+    },
+    "exchange_main_hand_2": {
+      "id": "exchange_main_hand_2",
+      "name": "Advanced Main Hand Exchange",
+      "description": "Advanced Main Hand Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of simple stylized period-inspired fictional handheld object silhouette, neutral gray background, no text or technical details",
+      "station": "exchange",
+      "category": "main_hand",
+      "cost": {
+        "training": 26,
+        "promotion": 6,
+        "materials": {
+          "trade_goods": 12,
+          "iron_marks": 5,
+          "silver_shards": 4
+        }
+      },
+      "duration": 30,
+      "unlocks": {
+        "min_level": 45
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:frontier_revolver",
+          "main_hand:railway_sidearm",
+          "main_hand:county_rifle",
+          "main_hand:warden_blade",
+          "main_hand:dustcoat_pistol",
+          "main_hand:silver_covenant_emblem",
+          "main_hand:ridge_carbine",
+          "main_hand:old_trail_blade",
+          "main_hand:echo_focus",
+          "main_hand:pale_light",
+          "main_hand:hollow_sigil"
+        ],
+        "rarity_weights": {
+          "4": 3,
+          "5": 6,
+          "6": 1
+        },
+        "level": 60,
+        "amount": 1
+      }
+    },
+    "exchange_off_hand_0": {
+      "id": "exchange_off_hand_0",
+      "name": "Introductory Off Hand Exchange",
+      "description": "Introductory Off Hand Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of single stylized fictional small frontier accessory silhouette, neutral gray background, no text or technical details",
+      "station": "exchange",
+      "category": "off_hand",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "trade_goods": 4,
+          "iron_marks": 1
+        }
+      },
+      "duration": 0,
+      "unlocks": {
+        "min_level": 1
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:field_satchel",
+          "off_hand:travel_lantern",
+          "off_hand:old_badge",
+          "off_hand:roadside_charm",
+          "off_hand:weathered_buckle",
+          "off_hand:doctor_s_case",
+          "off_hand:railway_lamp",
+          "off_hand:covenant_medal",
+          "off_hand:mist_emblem",
+          "off_hand:ghostlight_token",
+          "off_hand:echo_charm"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      }
+    },
+    "exchange_off_hand_1": {
+      "id": "exchange_off_hand_1",
+      "name": "Focused Off Hand Exchange",
+      "description": "Focused Off Hand Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of single stylized fictional small frontier accessory silhouette, neutral gray background, no text or technical details",
+      "station": "exchange",
+      "category": "off_hand",
+      "cost": {
+        "training": 17,
+        "promotion": 3,
+        "materials": {
+          "trade_goods": 8,
+          "iron_marks": 3,
+          "silver_shards": 2
+        }
+      },
+      "duration": 15,
+      "unlocks": {
+        "min_level": 15
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:field_satchel",
+          "off_hand:travel_lantern",
+          "off_hand:old_badge",
+          "off_hand:roadside_charm",
+          "off_hand:weathered_buckle",
+          "off_hand:doctor_s_case",
+          "off_hand:railway_lamp",
+          "off_hand:covenant_medal",
+          "off_hand:mist_emblem",
+          "off_hand:ghostlight_token",
+          "off_hand:echo_charm"
+        ],
+        "rarity_weights": {
+          "3": 6,
+          "4": 4
+        },
+        "level": 25,
+        "amount": 1
+      }
+    },
+    "exchange_off_hand_2": {
+      "id": "exchange_off_hand_2",
+      "name": "Advanced Off Hand Exchange",
+      "description": "Advanced Off Hand Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of single stylized fictional small frontier accessory silhouette, neutral gray background, no text or technical details",
+      "station": "exchange",
+      "category": "off_hand",
+      "cost": {
+        "training": 26,
+        "promotion": 6,
+        "materials": {
+          "trade_goods": 12,
+          "iron_marks": 5,
+          "silver_shards": 4
+        }
+      },
+      "duration": 30,
+      "unlocks": {
+        "min_level": 45
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:field_satchel",
+          "off_hand:travel_lantern",
+          "off_hand:old_badge",
+          "off_hand:roadside_charm",
+          "off_hand:weathered_buckle",
+          "off_hand:doctor_s_case",
+          "off_hand:railway_lamp",
+          "off_hand:covenant_medal",
+          "off_hand:mist_emblem",
+          "off_hand:ghostlight_token",
+          "off_hand:echo_charm"
+        ],
+        "rarity_weights": {
+          "4": 3,
+          "5": 6,
+          "6": 1
+        },
+        "level": 60,
+        "amount": 1
+      }
+    },
+    "exchange_head_0": {
+      "id": "exchange_head_0",
+      "name": "Introductory Headwear Exchange",
+      "description": "Introductory Headwear Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of one isolated fictional period-inspired headwear emblem, neutral gray background, no text or technical details",
+      "station": "clothwork",
+      "category": "head",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "trade_goods": 4,
+          "iron_marks": 1
+        }
+      },
+      "duration": 0,
+      "unlocks": {
+        "min_level": 1
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "head:frontier_hat",
+          "head:weathered_derby",
+          "head:railway_cap",
+          "head:prospector_hat",
+          "head:vesper_hood",
+          "head:wide_brim",
+          "head:dusk_veil",
+          "head:silvercloth_hat",
+          "head:moon_halo",
+          "head:spectral_crest",
+          "head:rift_crown"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      }
+    },
+    "exchange_head_1": {
+      "id": "exchange_head_1",
+      "name": "Focused Headwear Exchange",
+      "description": "Focused Headwear Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of one isolated fictional period-inspired headwear emblem, neutral gray background, no text or technical details",
+      "station": "clothwork",
+      "category": "head",
+      "cost": {
+        "training": 17,
+        "promotion": 3,
+        "materials": {
+          "trade_goods": 8,
+          "iron_marks": 3,
+          "silver_shards": 2
+        }
+      },
+      "duration": 15,
+      "unlocks": {
+        "min_level": 15
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "head:frontier_hat",
+          "head:weathered_derby",
+          "head:railway_cap",
+          "head:prospector_hat",
+          "head:vesper_hood",
+          "head:wide_brim",
+          "head:dusk_veil",
+          "head:silvercloth_hat",
+          "head:moon_halo",
+          "head:spectral_crest",
+          "head:rift_crown"
+        ],
+        "rarity_weights": {
+          "3": 6,
+          "4": 4
+        },
+        "level": 25,
+        "amount": 1
+      }
+    },
+    "exchange_head_2": {
+      "id": "exchange_head_2",
+      "name": "Advanced Headwear Exchange",
+      "description": "Advanced Headwear Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of one isolated fictional period-inspired headwear emblem, neutral gray background, no text or technical details",
+      "station": "clothwork",
+      "category": "head",
+      "cost": {
+        "training": 26,
+        "promotion": 6,
+        "materials": {
+          "trade_goods": 12,
+          "iron_marks": 5,
+          "silver_shards": 4
+        }
+      },
+      "duration": 30,
+      "unlocks": {
+        "min_level": 45
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "head:frontier_hat",
+          "head:weathered_derby",
+          "head:railway_cap",
+          "head:prospector_hat",
+          "head:vesper_hood",
+          "head:wide_brim",
+          "head:dusk_veil",
+          "head:silvercloth_hat",
+          "head:moon_halo",
+          "head:spectral_crest",
+          "head:rift_crown"
+        ],
+        "rarity_weights": {
+          "4": 3,
+          "5": 6,
+          "6": 1
+        },
+        "level": 60,
+        "amount": 1
+      }
+    },
+    "exchange_body_armor_0": {
+      "id": "exchange_body_armor_0",
+      "name": "Introductory Frontier Clothing Exchange",
+      "description": "Introductory Frontier Clothing Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of one isolated fictional period-inspired garment, neutral gray background, no text or technical details",
+      "station": "clothwork",
+      "category": "body_armor",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "trade_goods": 4,
+          "iron_marks": 1
+        }
+      },
+      "duration": 0,
+      "unlocks": {
+        "min_level": 1
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "body_armor:canvas_vest",
+          "body_armor:railway_waistcoat",
+          "body_armor:wool_jacket",
+          "body_armor:deputy_vest",
+          "body_armor:roadside_tunic",
+          "body_armor:quiet_linen",
+          "body_armor:traveler_shirt",
+          "body_armor:covenant_garment",
+          "body_armor:pale_shroud",
+          "body_armor:echo_veil",
+          "body_armor:mist_field"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      }
+    },
+    "exchange_body_armor_1": {
+      "id": "exchange_body_armor_1",
+      "name": "Focused Frontier Clothing Exchange",
+      "description": "Focused Frontier Clothing Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of one isolated fictional period-inspired garment, neutral gray background, no text or technical details",
+      "station": "clothwork",
+      "category": "body_armor",
+      "cost": {
+        "training": 17,
+        "promotion": 3,
+        "materials": {
+          "trade_goods": 8,
+          "iron_marks": 3,
+          "silver_shards": 2
+        }
+      },
+      "duration": 15,
+      "unlocks": {
+        "min_level": 15
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "body_armor:canvas_vest",
+          "body_armor:railway_waistcoat",
+          "body_armor:wool_jacket",
+          "body_armor:deputy_vest",
+          "body_armor:roadside_tunic",
+          "body_armor:quiet_linen",
+          "body_armor:traveler_shirt",
+          "body_armor:covenant_garment",
+          "body_armor:pale_shroud",
+          "body_armor:echo_veil",
+          "body_armor:mist_field"
+        ],
+        "rarity_weights": {
+          "3": 6,
+          "4": 4
+        },
+        "level": 25,
+        "amount": 1
+      }
+    },
+    "exchange_body_armor_2": {
+      "id": "exchange_body_armor_2",
+      "name": "Advanced Frontier Clothing Exchange",
+      "description": "Advanced Frontier Clothing Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of one isolated fictional period-inspired garment, neutral gray background, no text or technical details",
+      "station": "clothwork",
+      "category": "body_armor",
+      "cost": {
+        "training": 26,
+        "promotion": 6,
+        "materials": {
+          "trade_goods": 12,
+          "iron_marks": 5,
+          "silver_shards": 4
+        }
+      },
+      "duration": 30,
+      "unlocks": {
+        "min_level": 45
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "body_armor:canvas_vest",
+          "body_armor:railway_waistcoat",
+          "body_armor:wool_jacket",
+          "body_armor:deputy_vest",
+          "body_armor:roadside_tunic",
+          "body_armor:quiet_linen",
+          "body_armor:traveler_shirt",
+          "body_armor:covenant_garment",
+          "body_armor:pale_shroud",
+          "body_armor:echo_veil",
+          "body_armor:mist_field"
+        ],
+        "rarity_weights": {
+          "4": 3,
+          "5": 6,
+          "6": 1
+        },
+        "level": 60,
+        "amount": 1
+      }
+    },
+    "exchange_arm_guards_0": {
+      "id": "exchange_arm_guards_0",
+      "name": "Introductory Belt & Sashes Exchange",
+      "description": "Introductory Belt & Sashes Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of one isolated period-inspired decorative belt or sash, neutral gray background, no text or technical details",
+      "station": "clothwork",
+      "category": "arm_guards",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "trade_goods": 4,
+          "iron_marks": 1
+        }
+      },
+      "duration": 0,
+      "unlocks": {
+        "min_level": 1
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "arm_guards:roadside_belt",
+          "arm_guards:deputy_sash",
+          "arm_guards:railway_belt",
+          "arm_guards:faded_velvet_sash",
+          "arm_guards:prospector_belt",
+          "arm_guards:travel_bind",
+          "arm_guards:old_brass_belt",
+          "arm_guards:vesper_sash",
+          "arm_guards:luminous_band",
+          "arm_guards:echo_ribbon",
+          "arm_guards:pale_sash"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      }
+    },
+    "exchange_arm_guards_1": {
+      "id": "exchange_arm_guards_1",
+      "name": "Focused Belt & Sashes Exchange",
+      "description": "Focused Belt & Sashes Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of one isolated period-inspired decorative belt or sash, neutral gray background, no text or technical details",
+      "station": "clothwork",
+      "category": "arm_guards",
+      "cost": {
+        "training": 17,
+        "promotion": 3,
+        "materials": {
+          "trade_goods": 8,
+          "iron_marks": 3,
+          "silver_shards": 2
+        }
+      },
+      "duration": 15,
+      "unlocks": {
+        "min_level": 15
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "arm_guards:roadside_belt",
+          "arm_guards:deputy_sash",
+          "arm_guards:railway_belt",
+          "arm_guards:faded_velvet_sash",
+          "arm_guards:prospector_belt",
+          "arm_guards:travel_bind",
+          "arm_guards:old_brass_belt",
+          "arm_guards:vesper_sash",
+          "arm_guards:luminous_band",
+          "arm_guards:echo_ribbon",
+          "arm_guards:pale_sash"
+        ],
+        "rarity_weights": {
+          "3": 6,
+          "4": 4
+        },
+        "level": 25,
+        "amount": 1
+      }
+    },
+    "exchange_arm_guards_2": {
+      "id": "exchange_arm_guards_2",
+      "name": "Advanced Belt & Sashes Exchange",
+      "description": "Advanced Belt & Sashes Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of one isolated period-inspired decorative belt or sash, neutral gray background, no text or technical details",
+      "station": "clothwork",
+      "category": "arm_guards",
+      "cost": {
+        "training": 26,
+        "promotion": 6,
+        "materials": {
+          "trade_goods": 12,
+          "iron_marks": 5,
+          "silver_shards": 4
+        }
+      },
+      "duration": 30,
+      "unlocks": {
+        "min_level": 45
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "arm_guards:roadside_belt",
+          "arm_guards:deputy_sash",
+          "arm_guards:railway_belt",
+          "arm_guards:faded_velvet_sash",
+          "arm_guards:prospector_belt",
+          "arm_guards:travel_bind",
+          "arm_guards:old_brass_belt",
+          "arm_guards:vesper_sash",
+          "arm_guards:luminous_band",
+          "arm_guards:echo_ribbon",
+          "arm_guards:pale_sash"
+        ],
+        "rarity_weights": {
+          "4": 3,
+          "5": 6,
+          "6": 1
+        },
+        "level": 60,
+        "amount": 1
+      }
+    },
+    "exchange_gloves_0": {
+      "id": "exchange_gloves_0",
+      "name": "Introductory Gloves Exchange",
+      "description": "Introductory Gloves Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of one stylized pair of fictional worn frontier gloves, neutral gray background, no text or technical details",
+      "station": "clothwork",
+      "category": "gloves",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "trade_goods": 4,
+          "iron_marks": 1
+        }
+      },
+      "duration": 0,
+      "unlocks": {
+        "min_level": 1
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "gloves:leather_gloves",
+          "gloves:railway_gloves",
+          "gloves:dustcloth_gloves",
+          "gloves:quiet_palms",
+          "gloves:travel_mitts",
+          "gloves:warden_gloves",
+          "gloves:silvercloth_gloves",
+          "gloves:vesper_gloves",
+          "gloves:pale_gesture",
+          "gloves:echo_touch",
+          "gloves:spectral_mark"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      }
+    },
+    "exchange_gloves_1": {
+      "id": "exchange_gloves_1",
+      "name": "Focused Gloves Exchange",
+      "description": "Focused Gloves Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of one stylized pair of fictional worn frontier gloves, neutral gray background, no text or technical details",
+      "station": "clothwork",
+      "category": "gloves",
+      "cost": {
+        "training": 17,
+        "promotion": 3,
+        "materials": {
+          "trade_goods": 8,
+          "iron_marks": 3,
+          "silver_shards": 2
+        }
+      },
+      "duration": 15,
+      "unlocks": {
+        "min_level": 15
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "gloves:leather_gloves",
+          "gloves:railway_gloves",
+          "gloves:dustcloth_gloves",
+          "gloves:quiet_palms",
+          "gloves:travel_mitts",
+          "gloves:warden_gloves",
+          "gloves:silvercloth_gloves",
+          "gloves:vesper_gloves",
+          "gloves:pale_gesture",
+          "gloves:echo_touch",
+          "gloves:spectral_mark"
+        ],
+        "rarity_weights": {
+          "3": 6,
+          "4": 4
+        },
+        "level": 25,
+        "amount": 1
+      }
+    },
+    "exchange_gloves_2": {
+      "id": "exchange_gloves_2",
+      "name": "Advanced Gloves Exchange",
+      "description": "Advanced Gloves Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of one stylized pair of fictional worn frontier gloves, neutral gray background, no text or technical details",
+      "station": "clothwork",
+      "category": "gloves",
+      "cost": {
+        "training": 26,
+        "promotion": 6,
+        "materials": {
+          "trade_goods": 12,
+          "iron_marks": 5,
+          "silver_shards": 4
+        }
+      },
+      "duration": 30,
+      "unlocks": {
+        "min_level": 45
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "gloves:leather_gloves",
+          "gloves:railway_gloves",
+          "gloves:dustcloth_gloves",
+          "gloves:quiet_palms",
+          "gloves:travel_mitts",
+          "gloves:warden_gloves",
+          "gloves:silvercloth_gloves",
+          "gloves:vesper_gloves",
+          "gloves:pale_gesture",
+          "gloves:echo_touch",
+          "gloves:spectral_mark"
+        ],
+        "rarity_weights": {
+          "4": 3,
+          "5": 6,
+          "6": 1
+        },
+        "level": 60,
+        "amount": 1
+      }
+    },
+    "exchange_leg_guards_0": {
+      "id": "exchange_leg_guards_0",
+      "name": "Introductory Class Accessory Exchange",
+      "description": "Introductory Class Accessory Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of one stylized fictional period-inspired accessory, neutral gray background, no text or technical details",
+      "station": "exchange",
+      "category": "leg_guards",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "trade_goods": 4,
+          "iron_marks": 1
+        }
+      },
+      "duration": 0,
+      "unlocks": {
+        "min_level": 1
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "leg_guards:marshal_credential",
+          "leg_guards:doctor_s_emblem",
+          "leg_guards:occult_token",
+          "leg_guards:prospector_keepsake",
+          "leg_guards:railway_insignia",
+          "leg_guards:tracker_knot",
+          "leg_guards:gambler_s_token",
+          "leg_guards:undertaker_seal",
+          "leg_guards:marshal_badge",
+          "leg_guards:healer_seal",
+          "leg_guards:hunter_charm",
+          "leg_guards:grave_ward",
+          "leg_guards:pact_mark",
+          "leg_guards:rail_credential"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      }
+    },
+    "exchange_leg_guards_1": {
+      "id": "exchange_leg_guards_1",
+      "name": "Focused Class Accessory Exchange",
+      "description": "Focused Class Accessory Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of one stylized fictional period-inspired accessory, neutral gray background, no text or technical details",
+      "station": "exchange",
+      "category": "leg_guards",
+      "cost": {
+        "training": 17,
+        "promotion": 3,
+        "materials": {
+          "trade_goods": 8,
+          "iron_marks": 3,
+          "silver_shards": 2
+        }
+      },
+      "duration": 15,
+      "unlocks": {
+        "min_level": 15
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "leg_guards:marshal_credential",
+          "leg_guards:doctor_s_emblem",
+          "leg_guards:occult_token",
+          "leg_guards:prospector_keepsake",
+          "leg_guards:railway_insignia",
+          "leg_guards:tracker_knot",
+          "leg_guards:gambler_s_token",
+          "leg_guards:undertaker_seal",
+          "leg_guards:marshal_badge",
+          "leg_guards:healer_seal",
+          "leg_guards:hunter_charm",
+          "leg_guards:grave_ward",
+          "leg_guards:pact_mark",
+          "leg_guards:rail_credential"
+        ],
+        "rarity_weights": {
+          "3": 6,
+          "4": 4
+        },
+        "level": 25,
+        "amount": 1
+      }
+    },
+    "exchange_leg_guards_2": {
+      "id": "exchange_leg_guards_2",
+      "name": "Advanced Class Accessory Exchange",
+      "description": "Advanced Class Accessory Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of one stylized fictional period-inspired accessory, neutral gray background, no text or technical details",
+      "station": "exchange",
+      "category": "leg_guards",
+      "cost": {
+        "training": 26,
+        "promotion": 6,
+        "materials": {
+          "trade_goods": 12,
+          "iron_marks": 5,
+          "silver_shards": 4
+        }
+      },
+      "duration": 30,
+      "unlocks": {
+        "min_level": 45
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "leg_guards:marshal_credential",
+          "leg_guards:doctor_s_emblem",
+          "leg_guards:occult_token",
+          "leg_guards:prospector_keepsake",
+          "leg_guards:railway_insignia",
+          "leg_guards:tracker_knot",
+          "leg_guards:gambler_s_token",
+          "leg_guards:undertaker_seal",
+          "leg_guards:marshal_badge",
+          "leg_guards:healer_seal",
+          "leg_guards:hunter_charm",
+          "leg_guards:grave_ward",
+          "leg_guards:pact_mark",
+          "leg_guards:rail_credential"
+        ],
+        "rarity_weights": {
+          "4": 3,
+          "5": 6,
+          "6": 1
+        },
+        "level": 60,
+        "amount": 1
+      }
+    },
+    "exchange_footwear_0": {
+      "id": "exchange_footwear_0",
+      "name": "Introductory Boots Exchange",
+      "description": "Introductory Boots Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of one isolated pair of original fictional period-inspired boots, neutral gray background, no text or technical details",
+      "station": "clothwork",
+      "category": "footwear",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "trade_goods": 4,
+          "iron_marks": 1
+        }
+      },
+      "duration": 0,
+      "unlocks": {
+        "min_level": 1
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "footwear:dusty_boots",
+          "footwear:railway_boots",
+          "footwear:traveler_boots",
+          "footwear:warden_boots",
+          "footwear:canyon_boots",
+          "footwear:quiet_boots",
+          "footwear:ashcloth_boots",
+          "footwear:mercy_boots",
+          "footwear:quiet_trail",
+          "footwear:ghostlight_path",
+          "footwear:ivory_trail"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      }
+    },
+    "exchange_footwear_1": {
+      "id": "exchange_footwear_1",
+      "name": "Focused Boots Exchange",
+      "description": "Focused Boots Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of one isolated pair of original fictional period-inspired boots, neutral gray background, no text or technical details",
+      "station": "clothwork",
+      "category": "footwear",
+      "cost": {
+        "training": 17,
+        "promotion": 3,
+        "materials": {
+          "trade_goods": 8,
+          "iron_marks": 3,
+          "silver_shards": 2
+        }
+      },
+      "duration": 15,
+      "unlocks": {
+        "min_level": 15
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "footwear:dusty_boots",
+          "footwear:railway_boots",
+          "footwear:traveler_boots",
+          "footwear:warden_boots",
+          "footwear:canyon_boots",
+          "footwear:quiet_boots",
+          "footwear:ashcloth_boots",
+          "footwear:mercy_boots",
+          "footwear:quiet_trail",
+          "footwear:ghostlight_path",
+          "footwear:ivory_trail"
+        ],
+        "rarity_weights": {
+          "3": 6,
+          "4": 4
+        },
+        "level": 25,
+        "amount": 1
+      }
+    },
+    "exchange_footwear_2": {
+      "id": "exchange_footwear_2",
+      "name": "Advanced Boots Exchange",
+      "description": "Advanced Boots Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of one isolated pair of original fictional period-inspired boots, neutral gray background, no text or technical details",
+      "station": "clothwork",
+      "category": "footwear",
+      "cost": {
+        "training": 26,
+        "promotion": 6,
+        "materials": {
+          "trade_goods": 12,
+          "iron_marks": 5,
+          "silver_shards": 4
+        }
+      },
+      "duration": 30,
+      "unlocks": {
+        "min_level": 45
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "footwear:dusty_boots",
+          "footwear:railway_boots",
+          "footwear:traveler_boots",
+          "footwear:warden_boots",
+          "footwear:canyon_boots",
+          "footwear:quiet_boots",
+          "footwear:ashcloth_boots",
+          "footwear:mercy_boots",
+          "footwear:quiet_trail",
+          "footwear:ghostlight_path",
+          "footwear:ivory_trail"
+        ],
+        "rarity_weights": {
+          "4": 3,
+          "5": 6,
+          "6": 1
+        },
+        "level": 60,
+        "amount": 1
+      }
+    },
+    "exchange_cloak_0": {
+      "id": "exchange_cloak_0",
+      "name": "Introductory Coat Exchange",
+      "description": "Introductory Coat Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of one isolated fictional nineteenth-century frontier coat, neutral gray background, no text or technical details",
+      "station": "clothwork",
+      "category": "cloak",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "trade_goods": 4,
+          "iron_marks": 1
+        }
+      },
+      "duration": 0,
+      "unlocks": {
+        "min_level": 1
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "cloak:weathered_duster",
+          "cloak:blackrail_coat",
+          "cloak:widow_s_mantle",
+          "cloak:covenant_cloak",
+          "cloak:pale_vesper_coat",
+          "cloak:mercy_coat",
+          "cloak:moonlit_coat",
+          "cloak:prospector_coat",
+          "cloak:mist_mantle",
+          "cloak:echo_mantle",
+          "cloak:moonlit_veil"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      }
+    },
+    "exchange_cloak_1": {
+      "id": "exchange_cloak_1",
+      "name": "Focused Coat Exchange",
+      "description": "Focused Coat Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of one isolated fictional nineteenth-century frontier coat, neutral gray background, no text or technical details",
+      "station": "clothwork",
+      "category": "cloak",
+      "cost": {
+        "training": 17,
+        "promotion": 3,
+        "materials": {
+          "trade_goods": 8,
+          "iron_marks": 3,
+          "silver_shards": 2
+        }
+      },
+      "duration": 15,
+      "unlocks": {
+        "min_level": 15
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "cloak:weathered_duster",
+          "cloak:blackrail_coat",
+          "cloak:widow_s_mantle",
+          "cloak:covenant_cloak",
+          "cloak:pale_vesper_coat",
+          "cloak:mercy_coat",
+          "cloak:moonlit_coat",
+          "cloak:prospector_coat",
+          "cloak:mist_mantle",
+          "cloak:echo_mantle",
+          "cloak:moonlit_veil"
+        ],
+        "rarity_weights": {
+          "3": 6,
+          "4": 4
+        },
+        "level": 25,
+        "amount": 1
+      }
+    },
+    "exchange_cloak_2": {
+      "id": "exchange_cloak_2",
+      "name": "Advanced Coat Exchange",
+      "description": "Advanced Coat Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of one isolated fictional nineteenth-century frontier coat, neutral gray background, no text or technical details",
+      "station": "clothwork",
+      "category": "cloak",
+      "cost": {
+        "training": 26,
+        "promotion": 6,
+        "materials": {
+          "trade_goods": 12,
+          "iron_marks": 5,
+          "silver_shards": 4
+        }
+      },
+      "duration": 30,
+      "unlocks": {
+        "min_level": 45
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "cloak:weathered_duster",
+          "cloak:blackrail_coat",
+          "cloak:widow_s_mantle",
+          "cloak:covenant_cloak",
+          "cloak:pale_vesper_coat",
+          "cloak:mercy_coat",
+          "cloak:moonlit_coat",
+          "cloak:prospector_coat",
+          "cloak:mist_mantle",
+          "cloak:echo_mantle",
+          "cloak:moonlit_veil"
+        ],
+        "rarity_weights": {
+          "4": 3,
+          "5": 6,
+          "6": 1
+        },
+        "level": 60,
+        "amount": 1
+      }
+    },
+    "exchange_ring_left_0": {
+      "id": "exchange_ring_left_0",
+      "name": "Introductory Relic Exchange",
+      "description": "Introductory Relic Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of single small fictional ornamental relic with abstract glow, neutral gray background, no text or technical details",
+      "station": "relics",
+      "category": "ring_left",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "trade_goods": 4,
+          "iron_marks": 1
+        }
+      },
+      "duration": 0,
+      "unlocks": {
+        "min_level": 1
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "ring_left:faded_relic",
+          "ring_left:moonstone",
+          "ring_left:old_copper_seal",
+          "ring_left:quiet_ring",
+          "ring_left:pale_ornament",
+          "ring_left:station_keepsake",
+          "ring_left:echo_token",
+          "ring_left:gothic_seal"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      }
+    },
+    "exchange_ring_left_1": {
+      "id": "exchange_ring_left_1",
+      "name": "Focused Relic Exchange",
+      "description": "Focused Relic Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of single small fictional ornamental relic with abstract glow, neutral gray background, no text or technical details",
+      "station": "relics",
+      "category": "ring_left",
+      "cost": {
+        "training": 17,
+        "promotion": 3,
+        "materials": {
+          "trade_goods": 8,
+          "iron_marks": 3,
+          "silver_shards": 2
+        }
+      },
+      "duration": 15,
+      "unlocks": {
+        "min_level": 15
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "ring_left:faded_relic",
+          "ring_left:moonstone",
+          "ring_left:old_copper_seal",
+          "ring_left:quiet_ring",
+          "ring_left:pale_ornament",
+          "ring_left:station_keepsake",
+          "ring_left:echo_token",
+          "ring_left:gothic_seal"
+        ],
+        "rarity_weights": {
+          "3": 6,
+          "4": 4
+        },
+        "level": 25,
+        "amount": 1
+      }
+    },
+    "exchange_ring_left_2": {
+      "id": "exchange_ring_left_2",
+      "name": "Advanced Relic Exchange",
+      "description": "Advanced Relic Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of single small fictional ornamental relic with abstract glow, neutral gray background, no text or technical details",
+      "station": "relics",
+      "category": "ring_left",
+      "cost": {
+        "training": 26,
+        "promotion": 6,
+        "materials": {
+          "trade_goods": 12,
+          "iron_marks": 5,
+          "silver_shards": 4
+        }
+      },
+      "duration": 30,
+      "unlocks": {
+        "min_level": 45
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "ring_left:faded_relic",
+          "ring_left:moonstone",
+          "ring_left:old_copper_seal",
+          "ring_left:quiet_ring",
+          "ring_left:pale_ornament",
+          "ring_left:station_keepsake",
+          "ring_left:echo_token",
+          "ring_left:gothic_seal"
+        ],
+        "rarity_weights": {
+          "4": 3,
+          "5": 6,
+          "6": 1
+        },
+        "level": 60,
+        "amount": 1
+      }
+    },
+    "exchange_ring_right_0": {
+      "id": "exchange_ring_right_0",
+      "name": "Introductory Talisman Exchange",
+      "description": "Introductory Talisman Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of single small fictional ornamental talisman with abstract glow, neutral gray background, no text or technical details",
+      "station": "relics",
+      "category": "ring_right",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "trade_goods": 4,
+          "iron_marks": 1
+        }
+      },
+      "duration": 0,
+      "unlocks": {
+        "min_level": 1
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "ring_right:frontier_talisman",
+          "ring_right:vesper_talisman",
+          "ring_right:silent_watch",
+          "ring_right:lantern_charm",
+          "ring_right:canyon_token",
+          "ring_right:pale_seal",
+          "ring_right:widow_s_keepsake",
+          "ring_right:echo_pendant"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      }
+    },
+    "exchange_ring_right_1": {
+      "id": "exchange_ring_right_1",
+      "name": "Focused Talisman Exchange",
+      "description": "Focused Talisman Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of single small fictional ornamental talisman with abstract glow, neutral gray background, no text or technical details",
+      "station": "relics",
+      "category": "ring_right",
+      "cost": {
+        "training": 17,
+        "promotion": 3,
+        "materials": {
+          "trade_goods": 8,
+          "iron_marks": 3,
+          "silver_shards": 2
+        }
+      },
+      "duration": 15,
+      "unlocks": {
+        "min_level": 15
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "ring_right:frontier_talisman",
+          "ring_right:vesper_talisman",
+          "ring_right:silent_watch",
+          "ring_right:lantern_charm",
+          "ring_right:canyon_token",
+          "ring_right:pale_seal",
+          "ring_right:widow_s_keepsake",
+          "ring_right:echo_pendant"
+        ],
+        "rarity_weights": {
+          "3": 6,
+          "4": 4
+        },
+        "level": 25,
+        "amount": 1
+      }
+    },
+    "exchange_ring_right_2": {
+      "id": "exchange_ring_right_2",
+      "name": "Advanced Talisman Exchange",
+      "description": "Advanced Talisman Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of single small fictional ornamental talisman with abstract glow, neutral gray background, no text or technical details",
+      "station": "relics",
+      "category": "ring_right",
+      "cost": {
+        "training": 26,
+        "promotion": 6,
+        "materials": {
+          "trade_goods": 12,
+          "iron_marks": 5,
+          "silver_shards": 4
+        }
+      },
+      "duration": 30,
+      "unlocks": {
+        "min_level": 45
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "ring_right:frontier_talisman",
+          "ring_right:vesper_talisman",
+          "ring_right:silent_watch",
+          "ring_right:lantern_charm",
+          "ring_right:canyon_token",
+          "ring_right:pale_seal",
+          "ring_right:widow_s_keepsake",
+          "ring_right:echo_pendant"
+        ],
+        "rarity_weights": {
+          "4": 3,
+          "5": 6,
+          "6": 1
+        },
+        "level": 60,
+        "amount": 1
+      }
+    },
+    "exchange_amulet_0": {
+      "id": "exchange_amulet_0",
+      "name": "Introductory Amulet Exchange",
+      "description": "Introductory Amulet Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of single small fictional ornate pendant with abstract glow, neutral gray background, no text or technical details",
+      "station": "relics",
+      "category": "amulet",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "trade_goods": 4,
+          "iron_marks": 1
+        }
+      },
+      "duration": 0,
+      "unlocks": {
+        "min_level": 1
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "amulet:silver_medallion",
+          "amulet:vesper_pendant",
+          "amulet:morrow_amulet",
+          "amulet:crows_hollow_charm",
+          "amulet:quiet_cross",
+          "amulet:rift_pendant",
+          "amulet:midnight_seal",
+          "amulet:travel_amulet"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      }
+    },
+    "exchange_amulet_1": {
+      "id": "exchange_amulet_1",
+      "name": "Focused Amulet Exchange",
+      "description": "Focused Amulet Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of single small fictional ornate pendant with abstract glow, neutral gray background, no text or technical details",
+      "station": "relics",
+      "category": "amulet",
+      "cost": {
+        "training": 17,
+        "promotion": 3,
+        "materials": {
+          "trade_goods": 8,
+          "iron_marks": 3,
+          "silver_shards": 2
+        }
+      },
+      "duration": 15,
+      "unlocks": {
+        "min_level": 15
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "amulet:silver_medallion",
+          "amulet:vesper_pendant",
+          "amulet:morrow_amulet",
+          "amulet:crows_hollow_charm",
+          "amulet:quiet_cross",
+          "amulet:rift_pendant",
+          "amulet:midnight_seal",
+          "amulet:travel_amulet"
+        ],
+        "rarity_weights": {
+          "3": 6,
+          "4": 4
+        },
+        "level": 25,
+        "amount": 1
+      }
+    },
+    "exchange_amulet_2": {
+      "id": "exchange_amulet_2",
+      "name": "Advanced Amulet Exchange",
+      "description": "Advanced Amulet Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of single small fictional ornate pendant with abstract glow, neutral gray background, no text or technical details",
+      "station": "relics",
+      "category": "amulet",
+      "cost": {
+        "training": 26,
+        "promotion": 6,
+        "materials": {
+          "trade_goods": 12,
+          "iron_marks": 5,
+          "silver_shards": 4
+        }
+      },
+      "duration": 30,
+      "unlocks": {
+        "min_level": 45
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "amulet:silver_medallion",
+          "amulet:vesper_pendant",
+          "amulet:morrow_amulet",
+          "amulet:crows_hollow_charm",
+          "amulet:quiet_cross",
+          "amulet:rift_pendant",
+          "amulet:midnight_seal",
+          "amulet:travel_amulet"
+        ],
+        "rarity_weights": {
+          "4": 3,
+          "5": 6,
+          "6": 1
+        },
+        "level": 60,
+        "amount": 1
+      }
+    },
+    "relic_exchange_mourning_lantern": {
+      "id": "relic_exchange_mourning_lantern",
+      "name": "The Mourning Lantern Exchange",
+      "description": "The Mourning Lantern Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of An old fictional lantern with pale blue glow, ornate weathered brass cage, neutral gray background, no text or technical details",
+      "station": "relics",
+      "category": "off_hand",
+      "cost": {
+        "training": 30,
+        "promotion": 10,
+        "materials": {
+          "relic_dust": 3,
+          "old_coins": 2,
+          "ghostlight": 1
+        }
+      },
+      "duration": 30,
+      "unlocks": {
+        "min_level": 30
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:mourning_lantern"
+        ],
+        "rarity_weights": {
+          "3": 5,
+          "4": 4,
+          "5": 1
+        },
+        "level": 40,
+        "amount": 1
+      }
+    },
+    "relic_exchange_coffin_nail_pendant": {
+      "id": "relic_exchange_coffin_nail_pendant",
+      "name": "Coffin Nail Pendant Exchange",
+      "description": "Coffin Nail Pendant Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of A fictional dark silver pendant with one simple elongated ornamental shape, neutral gray background, no text or technical details",
+      "station": "relics",
+      "category": "amulet",
+      "cost": {
+        "training": 30,
+        "promotion": 10,
+        "materials": {
+          "relic_dust": 3,
+          "old_coins": 2,
+          "ghostlight": 1
+        }
+      },
+      "duration": 30,
+      "unlocks": {
+        "min_level": 30
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "amulet:coffin_nail_pendant"
+        ],
+        "rarity_weights": {
+          "3": 5,
+          "4": 4,
+          "5": 1
+        },
+        "level": 40,
+        "amount": 1
+      }
+    },
+    "relic_exchange_borrowed_hour": {
+      "id": "relic_exchange_borrowed_hour",
+      "name": "The Borrowed Hour Exchange",
+      "description": "The Borrowed Hour Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of A fictional pocket-watch-like talisman with luminous abstract hourglass emblem, neutral gray background, no text or technical details",
+      "station": "relics",
+      "category": "ring_right",
+      "cost": {
+        "training": 30,
+        "promotion": 10,
+        "materials": {
+          "relic_dust": 3,
+          "old_coins": 2,
+          "ghostlight": 1
+        }
+      },
+      "duration": 30,
+      "unlocks": {
+        "min_level": 30
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "ring_right:borrowed_hour"
+        ],
+        "rarity_weights": {
+          "3": 5,
+          "4": 4,
+          "5": 1
+        },
+        "level": 40,
+        "amount": 1
+      }
+    },
+    "relic_exchange_widows_ring": {
+      "id": "relic_exchange_widows_ring",
+      "name": "Widow's Ring Exchange",
+      "description": "Widow's Ring Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of A fictional dark silver ring with an abstract violet gemstone, neutral gray background, no text or technical details",
+      "station": "relics",
+      "category": "ring_left",
+      "cost": {
+        "training": 30,
+        "promotion": 10,
+        "materials": {
+          "relic_dust": 3,
+          "old_coins": 2,
+          "ghostlight": 1
+        }
+      },
+      "duration": 30,
+      "unlocks": {
+        "min_level": 30
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "ring_left:widows_ring"
+        ],
+        "rarity_weights": {
+          "3": 5,
+          "4": 4,
+          "5": 1
+        },
+        "level": 40,
+        "amount": 1
+      }
+    },
+    "relic_exchange_midnight_pocket_watch": {
+      "id": "relic_exchange_midnight_pocket_watch",
+      "name": "Midnight Pocket Watch Exchange",
+      "description": "Midnight Pocket Watch Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of A fictional closed antique pocket-watch motif with crescent ornament, neutral gray background, no text or technical details",
+      "station": "relics",
+      "category": "ring_right",
+      "cost": {
+        "training": 30,
+        "promotion": 10,
+        "materials": {
+          "relic_dust": 3,
+          "old_coins": 2,
+          "ghostlight": 1
+        }
+      },
+      "duration": 30,
+      "unlocks": {
+        "min_level": 30
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "ring_right:midnight_pocket_watch"
+        ],
+        "rarity_weights": {
+          "3": 5,
+          "4": 4,
+          "5": 1
+        },
+        "level": 40,
+        "amount": 1
+      }
+    },
+    "relic_exchange_hollow_coin": {
+      "id": "relic_exchange_hollow_coin",
+      "name": "The Hollow Coin Exchange",
+      "description": "The Hollow Coin Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of A fictional hollow-centered decorative ancient coin with worn brass rim, neutral gray background, no text or technical details",
+      "station": "relics",
+      "category": "ring_left",
+      "cost": {
+        "training": 30,
+        "promotion": 10,
+        "materials": {
+          "relic_dust": 3,
+          "old_coins": 2,
+          "ghostlight": 1
+        }
+      },
+      "duration": 30,
+      "unlocks": {
+        "min_level": 30
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "ring_left:hollow_coin"
+        ],
+        "rarity_weights": {
+          "3": 5,
+          "4": 4,
+          "5": 1
+        },
+        "level": 40,
+        "amount": 1
+      }
+    },
+    "relic_exchange_ashen_spurs": {
+      "id": "relic_exchange_ashen_spurs",
+      "name": "Ashen Spurs Exchange",
+      "description": "Ashen Spurs Exchange: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of A fictional pair of ornamental spurs with subtle ember-like highlights, neutral gray background, no text or technical details",
+      "station": "relics",
+      "category": "footwear",
+      "cost": {
+        "training": 30,
+        "promotion": 10,
+        "materials": {
+          "relic_dust": 3,
+          "old_coins": 2,
+          "ghostlight": 1
+        }
+      },
+      "duration": 30,
+      "unlocks": {
+        "min_level": 30
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "footwear:ashen_spurs"
+        ],
+        "rarity_weights": {
+          "3": 5,
+          "4": 4,
+          "5": 1
+        },
+        "level": 40,
+        "amount": 1
+      }
+    }
+  },
+  "socket_types": {
+    "focus": {
+      "id": "focus",
+      "name": "Focus Emblem",
+      "description": "Focus Emblem: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of an abstract compass-like ornamental ring, neutral gray background, no text or technical details",
+      "removable": true,
+      "return_component": true,
+      "install_cost": {
+        "training": 1,
+        "promotion": 0,
+        "materials": {}
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      }
+    },
+    "balance": {
+      "id": "balance",
+      "name": "Ward Emblem",
+      "description": "Ward Emblem: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of balanced angular ornament, neutral gray background, no text or technical details",
+      "removable": true,
+      "return_component": true,
+      "install_cost": {
+        "training": 1,
+        "promotion": 0,
+        "materials": {}
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      }
+    },
+    "reserve": {
+      "id": "reserve",
+      "name": "Reserve Emblem",
+      "description": "Reserve Emblem: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of nested decorative medallions, neutral gray background, no text or technical details",
+      "removable": true,
+      "return_component": true,
+      "install_cost": {
+        "training": 1,
+        "promotion": 0,
+        "materials": {}
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      }
+    }
+  },
+  "components": {
+    "iron_marks": {
+      "id": "iron_marks",
+      "name": "Iron Emblem",
+      "description": "Iron Emblem: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of stylized iron token, neutral gray background, no text or technical details",
+      "type": "focus",
+      "material_id": "iron_marks",
+      "rarity": 2,
+      "bonuses": {
+        "accuracy": 0.0088
+      }
+    },
+    "old_coins": {
+      "id": "old_coins",
+      "name": "Old Coin Focus",
+      "description": "Old Coin Focus: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of decorative old coin, neutral gray background, no text or technical details",
+      "type": "focus",
+      "material_id": "old_coins",
+      "rarity": 2,
+      "bonuses": {
+        "status_accuracy": 0.0088
+      }
+    },
+    "ghostlight": {
+      "id": "ghostlight",
+      "name": "Ghostlight Charm",
+      "description": "Ghostlight Charm: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of small glowing fictional orb, neutral gray background, no text or technical details",
+      "type": "focus",
+      "material_id": "ghostlight",
+      "rarity": 2,
+      "bonuses": {
+        "initiative": 1.65
+      }
+    },
+    "silver_shards": {
+      "id": "silver_shards",
+      "name": "Silver Ward",
+      "description": "Silver Ward: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of abstract silver ornament, neutral gray background, no text or technical details",
+      "type": "balance",
+      "material_id": "silver_shards",
+      "rarity": 3,
+      "bonuses": {
+        "defense": 1.65
+      }
+    },
+    "medicine": {
+      "id": "medicine",
+      "name": "Travel Reserve",
+      "description": "Travel Reserve: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of a closed travel case, neutral gray background, no text or technical details",
+      "type": "balance",
+      "material_id": "medicine",
+      "rarity": 3,
+      "bonuses": {
+        "hp": 4.4
+      }
+    },
+    "cloth": {
+      "id": "cloth",
+      "name": "Travel Emblem",
+      "description": "Travel Emblem: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of a folded cloth badge, neutral gray background, no text or technical details",
+      "type": "balance",
+      "material_id": "cloth",
+      "rarity": 3,
+      "bonuses": {
+        "evasion": 0.0088
+      }
+    },
+    "provisions": {
+      "id": "provisions",
+      "name": "Quiet Reserve",
+      "description": "Quiet Reserve: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of closed small bundle, neutral gray background, no text or technical details",
+      "type": "reserve",
+      "material_id": "provisions",
+      "rarity": 4,
+      "bonuses": {
+        "hp": 4.4
+      }
+    },
+    "ward_tokens": {
+      "id": "ward_tokens",
+      "name": "Ward Token",
+      "description": "Ward Token: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of protective circular motif, neutral gray background, no text or technical details",
+      "type": "reserve",
+      "material_id": "ward_tokens",
+      "rarity": 4,
+      "bonuses": {
+        "status_resistance": 0.0088
+      }
+    },
+    "relic_dust": {
+      "id": "relic_dust",
+      "name": "Relic Sigil",
+      "description": "Relic Sigil: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of abstract luminous symbol, neutral gray background, no text or technical details",
+      "type": "reserve",
+      "material_id": "relic_dust",
+      "rarity": 4,
+      "bonuses": {
+        "defense": 1.65
+      }
+    }
+  },
+  "enchantments": {
+    "quiet_trail": {
+      "id": "quiet_trail",
+      "name": "Quiet Trail",
+      "description": "Quiet Trail: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of a winding abstract trail, neutral gray background, no text or technical details",
+      "rarity": 3,
+      "max_level": 2,
+      "bonuses": {
+        "evasion": 0.0072
+      },
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "iron_marks": 2,
+          "relic_dust": 1
+        }
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "removable": true,
+      "remove_refund": 0
+    },
+    "steady_resolve": {
+      "id": "steady_resolve",
+      "name": "Steady Resolve",
+      "description": "Steady Resolve: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of a pair of rounded waves, neutral gray background, no text or technical details",
+      "rarity": 3,
+      "max_level": 2,
+      "bonuses": {
+        "status_resistance": 0.0072
+      },
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "iron_marks": 2,
+          "relic_dust": 1
+        }
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "removable": true,
+      "remove_refund": 0
+    },
+    "travel_reserve": {
+      "id": "travel_reserve",
+      "name": "Travel Reserve",
+      "description": "Travel Reserve: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of ornamental reserve ring, neutral gray background, no text or technical details",
+      "rarity": 3,
+      "max_level": 2,
+      "bonuses": {
+        "hp": 3.6
+      },
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "iron_marks": 2,
+          "relic_dust": 1
+        }
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "removable": true,
+      "remove_refund": 0
+    },
+    "focused_sight": {
+      "id": "focused_sight",
+      "name": "Focused Sight",
+      "description": "Focused Sight: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of a decorative concentric ring, neutral gray background, no text or technical details",
+      "rarity": 3,
+      "max_level": 2,
+      "bonuses": {
+        "accuracy": 0.0072
+      },
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "iron_marks": 2,
+          "relic_dust": 1
+        }
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "removable": true,
+      "remove_refund": 0
+    },
+    "firm_ward": {
+      "id": "firm_ward",
+      "name": "Firm Ward",
+      "description": "Firm Ward: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of nested protective emblem, neutral gray background, no text or technical details",
+      "rarity": 3,
+      "max_level": 2,
+      "bonuses": {
+        "defense": 1.35
+      },
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "iron_marks": 2,
+          "relic_dust": 1
+        }
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "removable": true,
+      "remove_refund": 0
+    },
+    "timed_response": {
+      "id": "timed_response",
+      "name": "Timed Response",
+      "description": "Timed Response: abstract fictional RPG equipment exchange.",
+      "icon_prompt": "Single centered fictional Gothic-Western emblem of a sweeping decorative glyph, neutral gray background, no text or technical details",
+      "rarity": 3,
+      "max_level": 2,
+      "bonuses": {
+        "initiative": 1.35
+      },
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "iron_marks": 2,
+          "relic_dust": 1
+        }
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "removable": true,
+      "remove_refund": 0
+    }
+  },
+  "socket_rules": [
+    {
+      "min_rarity": 2,
+      "types": [
+        "focus"
+      ]
+    },
+    {
+      "min_rarity": 4,
+      "types": [
+        "focus",
+        "balance"
+      ]
+    },
+    {
+      "min_rarity": 6,
+      "types": [
+        "focus",
+        "balance",
+        "reserve"
+      ]
+    }
+  ],
+  "enchant_limit": 1,
+  "bonus_caps": {
+    "hp": 30,
+    "attack": 4,
+    "defense": 5,
+    "initiative": 3,
+    "accuracy": 0.025,
+    "evasion": 0.025,
+    "crit": 0.025,
+    "status_accuracy": 0.03,
+    "status_resistance": 0.03
+  },
+  "salvage": {
+    "sockets": "return",
+    "enchantments": "destroy",
+    "training_multiplier": 1,
+    "material_multiplier": 1,
+    "upgrade_bonus": 0.025
+  },
+  "combat_materials": [
+    {
+      "min_rank": 1,
+      "rolls": 2,
+      "chance": 0.92,
+      "amount": [
+        1,
+        2
+      ],
+      "weights": {
+        "frontier_scrap": 4,
+        "trade_goods": 4,
+        "provisions": 4,
+        "medicine": 4,
+        "iron_marks": 2,
+        "silver_shards": 2,
+        "cloth": 2,
+        "leather": 2,
+        "old_coins": 1,
+        "relic_dust": 1,
+        "ghostlight": 1,
+        "ward_tokens": 1
+      }
+    },
+    {
+      "min_rank": 3,
+      "rolls": 3,
+      "chance": 0.92,
+      "amount": [
+        1,
+        3
+      ],
+      "weights": {
+        "frontier_scrap": 4,
+        "trade_goods": 4,
+        "provisions": 4,
+        "medicine": 4,
+        "iron_marks": 2,
+        "silver_shards": 2,
+        "cloth": 2,
+        "leather": 2,
+        "old_coins": 1,
+        "relic_dust": 1,
+        "ghostlight": 1,
+        "ward_tokens": 1
+      }
+    },
+    {
+      "min_rank": 5,
+      "rolls": 4,
+      "chance": 0.92,
+      "amount": [
+        1,
+        4
+      ],
+      "weights": {
+        "frontier_scrap": 4,
+        "trade_goods": 4,
+        "provisions": 4,
+        "medicine": 4,
+        "iron_marks": 2,
+        "silver_shards": 2,
+        "cloth": 2,
+        "leather": 2,
+        "old_coins": 1,
+        "relic_dust": 1,
+        "ghostlight": 1,
+        "ward_tokens": 1
+      }
+    }
+  ]
+}

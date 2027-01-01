@@ -1,0 +1,16 @@
+.discovery-museum,.discovery-museum .panel{min-width:0;max-width:100%;overflow-wrap:anywhere}
+.discovery-museum .museum-filters{display:flex;flex-wrap:wrap;gap:.7rem;align-items:end}
+.discovery-museum label{display:flex;flex-direction:column;gap:.25rem;min-width:0;max-width:100%}
+.discovery-museum select,.discovery-museum input{max-width:100%;min-width:0}
+.museum-departments,.museum-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:.7rem}
+.museum-departments article,.museum-artifact{display:flex;flex-direction:column;align-items:stretch;gap:.5rem;min-width:0}
+.museum-artifact img,.museum-placeholder{width:100%;aspect-ratio:1;object-fit:contain;background:#777;border-radius:.5rem}
+.museum-placeholder{display:grid;place-items:center;font-size:4rem;color:#ddd}
+.museum-artifact.selected{outline:2px solid var(--accent,#dda85b)}
+.museum-detail-grid{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:1rem}
+.museum-large{max-width:100%;width:240px;aspect-ratio:1;object-fit:contain;background:#777;border-radius:.4rem}
+.museum-event{border-bottom:1px solid #8885;padding:.75rem 0;display:grid;gap:.3rem}
+.museum-event .badge{justify-self:start}
+.discovery-museum progress{width:100%}
+@media(max-width:600px){.museum-detail-grid{grid-template-columns:1fr}.museum-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.museum-comparison{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;margin-top:.7rem}

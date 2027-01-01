@@ -1,0 +1,474 @@
+[
+  {
+    "id": "stunned",
+    "name": "Disoriented",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "psychological",
+    "description": "Disoriented: A bounded temporary game effect.",
+    "icon_prompt": "Single centered original brass and enamel emblem for Disoriented, medium gray, no writing or historical insignia",
+    "stun": true
+  },
+  {
+    "id": "weakened",
+    "name": "Weakened",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Weakened: attack -12%",
+    "icon_prompt": "Single centered original brass and enamel emblem for Weakened, medium gray, no writing or historical insignia"
+  },
+  {
+    "id": "exposed",
+    "name": "Exposed",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Exposed: defense -12%",
+    "icon_prompt": "Single centered original brass and enamel emblem for Exposed, medium gray, no writing or historical insignia"
+  },
+  {
+    "id": "marked",
+    "name": "Observed",
+    "kind": "negative",
+    "mods": {
+      "damage_taken": 0.09
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "psychological",
+    "description": "Observed: damage taken +9%",
+    "icon_prompt": "Single centered original brass and enamel emblem for Observed, medium gray, no writing or historical insignia"
+  },
+  {
+    "id": "slowed",
+    "name": "Slowed",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "environmental",
+    "description": "Slowed: initiative -12%",
+    "icon_prompt": "Single centered original brass and enamel emblem for Slowed, medium gray, no writing or historical insignia"
+  },
+  {
+    "id": "silenced",
+    "name": "Interrupted",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "psychological",
+    "description": "Interrupted: A bounded temporary game effect.",
+    "icon_prompt": "Single centered original brass and enamel emblem for Interrupted, medium gray, no writing or historical insignia",
+    "silence": true
+  },
+  {
+    "id": "blinded",
+    "name": "Uncertain",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "psychological",
+    "description": "Uncertain: accuracy -10%",
+    "icon_prompt": "Single centered original brass and enamel emblem for Uncertain, medium gray, no writing or historical insignia"
+  },
+  {
+    "id": "feared",
+    "name": "Distressed",
+    "kind": "negative",
+    "mods": {
+      "status_accuracy": -0.06,
+      "initiative": -0.06
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "psychological",
+    "description": "Distressed: status accuracy -6%; initiative -6%",
+    "icon_prompt": "Single centered original brass and enamel emblem for Distressed, medium gray, no writing or historical insignia"
+  },
+  {
+    "id": "guarded",
+    "name": "Guarded",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.13
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Guarded: defense +13%",
+    "icon_prompt": "Single centered original brass and enamel emblem for Guarded, medium gray, no writing or historical insignia"
+  },
+  {
+    "id": "inspired",
+    "name": "Inspired",
+    "kind": "positive",
+    "mods": {
+      "accuracy": 0.04,
+      "status_resistance": 0.07
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "psychological",
+    "description": "Inspired: accuracy +4%; status resistance +7%",
+    "icon_prompt": "Single centered original brass and enamel emblem for Inspired, medium gray, no writing or historical insignia"
+  },
+  {
+    "id": "fortified",
+    "name": "Fortified",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.14
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Fortified: defense +14%",
+    "icon_prompt": "Single centered original brass and enamel emblem for Fortified, medium gray, no writing or historical insignia"
+  },
+  {
+    "id": "warded",
+    "name": "Prepared",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "psychological",
+    "description": "Prepared: status resistance +12%",
+    "icon_prompt": "Single centered original brass and enamel emblem for Prepared, medium gray, no writing or historical insignia"
+  },
+  {
+    "id": "regenerating",
+    "name": "Recovery Period",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0.026,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Recovery Period: 2.6% health recovered per turn",
+    "icon_prompt": "Single centered original brass and enamel emblem for Recovery Period, medium gray, no writing or historical insignia"
+  },
+  {
+    "id": "haste",
+    "name": "Ready",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "psychological",
+    "description": "Ready: initiative +12%",
+    "icon_prompt": "Single centered original brass and enamel emblem for Ready, medium gray, no writing or historical insignia"
+  },
+  {
+    "id": "cloaked",
+    "name": "Concealed",
+    "kind": "positive",
+    "mods": {
+      "evasion": 0.11
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Concealed: evasion +11%",
+    "icon_prompt": "Single centered original brass and enamel emblem for Concealed, medium gray, no writing or historical insignia"
+  },
+  {
+    "id": "temporary_immunity",
+    "name": "Brief Immunity",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "psychological",
+    "description": "Brief Immunity: A bounded temporary game effect.",
+    "icon_prompt": "Single centered original brass and enamel emblem for Brief Immunity, medium gray, no writing or historical insignia",
+    "immunity": true
+  },
+  {
+    "id": "suppressed",
+    "name": "Suppressed",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.13
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "psychological",
+    "description": "Suppressed: accuracy -13%",
+    "icon_prompt": "Single centered original brass and enamel emblem for Suppressed, medium gray, no writing or historical insignia"
+  },
+  {
+    "id": "disoriented",
+    "name": "Disoriented Focus",
+    "kind": "negative",
+    "mods": {
+      "status_accuracy": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "psychological",
+    "description": "Disoriented Focus: status accuracy -10%",
+    "icon_prompt": "Single centered original brass and enamel emblem for Disoriented Focus, medium gray, no writing or historical insignia"
+  },
+  {
+    "id": "exhausted",
+    "name": "Exhausted",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.08,
+      "evasion": -0.04
+    },
+    "dot": 0.008,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "environmental",
+    "description": "Exhausted: initiative -8%; evasion -4%; 0.8% health lost per turn",
+    "icon_prompt": "Single centered original brass and enamel emblem for Exhausted, medium gray, no writing or historical insignia"
+  },
+  {
+    "id": "shaken",
+    "name": "Shaken",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.06,
+      "initiative": -0.06
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "psychological",
+    "description": "Shaken: accuracy -6%; initiative -6%",
+    "icon_prompt": "Single centered original brass and enamel emblem for Shaken, medium gray, no writing or historical insignia"
+  },
+  {
+    "id": "protected",
+    "name": "Protected",
+    "kind": "positive",
+    "mods": {
+      "damage_taken": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Protected: damage taken -10%",
+    "icon_prompt": "Single centered original brass and enamel emblem for Protected, medium gray, no writing or historical insignia"
+  },
+  {
+    "id": "stabilized",
+    "name": "Stabilized",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.1
+    },
+    "dot": 0,
+    "hot": 0.012,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Stabilized: status resistance +10%; 1.2% health recovered per turn",
+    "icon_prompt": "Single centered original brass and enamel emblem for Stabilized, medium gray, no writing or historical insignia"
+  },
+  {
+    "id": "focused",
+    "name": "Focused",
+    "kind": "positive",
+    "mods": {
+      "accuracy": 0.09,
+      "crit": 0.04
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "psychological",
+    "description": "Focused: accuracy +9%; crit +4%",
+    "icon_prompt": "Single centered original brass and enamel emblem for Focused, medium gray, no writing or historical insignia"
+  },
+  {
+    "id": "entrenched",
+    "name": "Secure Position",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.1,
+      "damage_taken": -0.05
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Secure Position: defense +10%; damage taken -5%",
+    "icon_prompt": "Single centered original brass and enamel emblem for Secure Position, medium gray, no writing or historical insignia"
+  },
+  {
+    "id": "demoralized",
+    "name": "Demoralized",
+    "kind": "negative",
+    "mods": {
+      "status_resistance": -0.08,
+      "initiative": -0.05
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "psychological",
+    "description": "Demoralized: status resistance -8%; initiative -5%",
+    "icon_prompt": "Single centered original brass and enamel emblem for Demoralized, medium gray, no writing or historical insignia"
+  },
+  {
+    "id": "coordinated",
+    "name": "Coordinated",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.08,
+      "evasion": 0.03
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "psychological",
+    "description": "Coordinated: initiative +8%; evasion +3%",
+    "icon_prompt": "Single centered original brass and enamel emblem for Coordinated, medium gray, no writing or historical insignia"
+  },
+  {
+    "id": "concealed",
+    "name": "Sheltered",
+    "kind": "positive",
+    "mods": {
+      "evasion": 0.07,
+      "damage_taken": -0.05
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Sheltered: evasion +7%; damage taken -5%",
+    "icon_prompt": "Single centered original brass and enamel emblem for Sheltered, medium gray, no writing or historical insignia"
+  },
+  {
+    "id": "recovering",
+    "name": "Recovering",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0.023,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Recovering: 2.3% health recovered per turn",
+    "icon_prompt": "Single centered original brass and enamel emblem for Recovering, medium gray, no writing or historical insignia"
+  },
+  {
+    "id": "determined",
+    "name": "Determined",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.1,
+      "initiative": 0.04
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "psychological",
+    "description": "Determined: status resistance +10%; initiative +4%",
+    "icon_prompt": "Single centered original brass and enamel emblem for Determined, medium gray, no writing or historical insignia"
+  },
+  {
+    "id": "counterattack",
+    "name": "Reactive Guard",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Reactive Guard: A bounded temporary game effect.",
+    "icon_prompt": "Single centered original brass and enamel emblem for Reactive Guard, medium gray, no writing or historical insignia",
+    "counter": true
+  },
+  {
+    "id": "bleeding",
+    "name": "Injured",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.016,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Injured: 1.6% health lost per turn",
+    "icon_prompt": "Single centered original brass and enamel emblem for Injured, medium gray, no writing or historical insignia"
+  },
+  {
+    "id": "rooted",
+    "name": "Delayed",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "environmental",
+    "description": "Delayed: initiative -12%",
+    "icon_prompt": "Single centered original brass and enamel emblem for Delayed, medium gray, no writing or historical insignia"
+  },
+  {
+    "id": "burning",
+    "name": "Environmental Strain",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.018,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "environmental",
+    "description": "Environmental Strain: 1.8% health lost per turn",
+    "icon_prompt": "Single centered original brass and enamel emblem for Environmental Strain, medium gray, no writing or historical insignia"
+  },
+  {
+    "id": "poisoned",
+    "name": "Debilitated",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.012,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Debilitated: 1.2% health lost per turn",
+    "icon_prompt": "Single centered original brass and enamel emblem for Debilitated, medium gray, no writing or historical insignia"
+  }
+]

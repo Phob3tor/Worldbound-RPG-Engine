@@ -46,7 +46,8 @@ class Credentials(BaseModel):
     password:str=Field(min_length=8,max_length=200)
     setup_key:str=""
 class Registration(Credentials):
-    game_mode:Literal["sandbox","progression"]="sandbox" # legacy API clients retain their old mode
+    game_mode:Literal["sandbox","progression","custom"]="sandbox" # legacy API clients retain their old mode
+    custom_rules:dict|None=None
     module_id:str=Field(default=DEFAULT_MODULE,min_length=2,max_length=80)
     language:Literal["en","de","fr","es","it"]="en"
 @router.get("/status")
@@ -67,8 +68,18 @@ def register(c:Registration,req:Request,res:Response,db:DB=Depends(get_db)):
     name=c.username.strip().casefold()
     if not re.fullmatch(r"[\w.-]{3,64}",name):raise HTTPException(422,"Use letters, numbers, dot, dash or underscore")
     if not valid_module(c.module_id):raise HTTPException(422,"Module unavailable: "+c.module_id)
+    if c.game_mode!="custom" and c.custom_rules is not None:raise HTTPException(422,"Custom Game rules require Custom Game mode")
     with module_scope(c.module_id):
-        a=Account(username=name,password=ph.hash(c.password),display=c.username.strip(),settings={**default_generation_settings(),"language":c.language},module_id=c.module_id,game_mode=c.game_mode,points=read("progression")["starter_points"],training=read("progression")["starter_training"],recruit_tokens=starter_tokens() if c.game_mode=="progression" else {})
+        settings={**default_generation_settings(),"language":c.language}
+        points=read("progression")["starter_points"];training=read("progression")["starter_training"]
+        wallet=starter_tokens() if c.game_mode=="progression" else {}
+        if c.game_mode=="custom":
+            from .custom_game import make_record
+            try:record=make_record(c.custom_rules)
+            except (ValueError,TypeError,KeyError) as exc:raise HTTPException(422,str(exc)[:800])
+            settings["custom_game"]=record;starter=record["initial_grant"]
+            points=starter["points"];training=starter["training"];wallet=starter["tokens"]
+        a=Account(username=name,password=ph.hash(c.password),display=c.username.strip(),settings=settings,module_id=c.module_id,game_mode=c.game_mode,points=points,training=training,recruit_tokens=wallet)
     db.add(a)
     try:db.flush()
     except IntegrityError:raise HTTPException(409,"Username already exists")
@@ -90,4 +101,4 @@ def me(a:Account=Depends(account)):return public(a)
 
 @router.get("/token-odds")
 def token_odds(a:Account=Depends(account)):
-    return catalog()
+    return catalog(a)

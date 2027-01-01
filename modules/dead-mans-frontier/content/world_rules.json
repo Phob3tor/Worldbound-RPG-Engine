@@ -1,0 +1,4228 @@
+{
+  "default_scene": "duel_square",
+  "legacy_campaign_anchor": "a_place_at_the_table",
+  "legacy_campaign_expansion": "horizon_of_echoes",
+  "boss_tiers": {
+    "street": {
+      "label": "Local Encounter",
+      "rank_bonus": 0,
+      "level_bonus": 0,
+      "minions": 1,
+      "hp": 1.0,
+      "attack": 1.0,
+      "reward": 28
+    },
+    "elite": {
+      "label": "Veteran Encounter",
+      "rank_bonus": 1,
+      "level_bonus": 15,
+      "minions": 2,
+      "hp": 1.15,
+      "attack": 1.03,
+      "reward": 55
+    },
+    "legendary": {
+      "label": "Frontier Legend",
+      "rank_bonus": 2,
+      "level_bonus": 35,
+      "minions": 3,
+      "hp": 1.3,
+      "attack": 1.07,
+      "reward": 95
+    }
+  },
+  "raid_modifiers": {
+    "reinforced": {
+      "name": "Warded Protection",
+      "description": "All opponents start with 12% additional defense.",
+      "stat": "defense",
+      "side": "B",
+      "factor": 1.12
+    },
+    "fortified": {
+      "name": "Defensive Posture",
+      "description": "All opponents start with a barrier worth 10% of maximum health.",
+      "shield": 0.1,
+      "side": "B"
+    },
+    "fast_enemy": {
+      "name": "Alert Response",
+      "description": "Opponent initiative is increased by 15%.",
+      "stat": "initiative",
+      "side": "B",
+      "factor": 1.15
+    },
+    "pressure": {
+      "name": "Supernatural Pressure",
+      "description": "Opponent attack is increased by 10%.",
+      "stat": "attack",
+      "side": "B",
+      "factor": 1.1
+    },
+    "charged": {
+      "name": "Shared Resolve",
+      "description": "Challengers begin inspired for two turns.",
+      "status": "inspired",
+      "side": "A"
+    },
+    "drained": {
+      "name": "Unsettled Terrain",
+      "description": "Challengers lose 1 opening action point.",
+      "ap": -1,
+      "side": "A"
+    },
+    "supply": {
+      "name": "Lantern Protection",
+      "description": "Challengers gain a barrier worth 10% of maximum health.",
+      "shield": 0.1,
+      "side": "A"
+    },
+    "slow_field": {
+      "name": "Difficult Terrain",
+      "description": "Challenger initiative is reduced by 10%.",
+      "stat": "initiative",
+      "side": "A",
+      "factor": 0.9
+    },
+    "toxic_haze": {
+      "name": "Haunting Presence",
+      "description": "Challengers begin haunted for two turns.",
+      "status": "haunted",
+      "side": "A"
+    },
+    "exposed_enemy": {
+      "name": "Exposed Defenses",
+      "description": "Opponents begin exposed for two turns.",
+      "status": "exposed",
+      "side": "B"
+    }
+  },
+  "tower": {
+    "total": 40,
+    "set_id": "endless_night_set",
+    "set_name": "Endless Night Relics",
+    "bands": [
+      [
+        "Hollow Creek Trial",
+        "Cross Hollow Creek in a series of progressively harder fictional frontier encounters.",
+        2,
+        6,
+        4,
+        3,
+        "normal",
+        "hollow_creek"
+      ],
+      [
+        "Ironveil Station Trial",
+        "Cross Ironveil Station in a series of progressively harder fictional frontier encounters.",
+        3,
+        24,
+        5,
+        4,
+        "normal",
+        "ironveil_station"
+      ],
+      [
+        "Desert Ridge Trial",
+        "Cross Desert Ridge in a series of progressively harder fictional frontier encounters.",
+        4,
+        45,
+        6,
+        4,
+        "hard",
+        "desert_ridge"
+      ],
+      [
+        "Saint Vesper's Reach Trial",
+        "Cross Saint Vesper's Reach in a series of progressively harder fictional frontier encounters.",
+        5,
+        70,
+        6,
+        5,
+        "hard",
+        "saint_vespers_reach"
+      ],
+      [
+        "Coal Yard Trial",
+        "Cross Coal Yard in a series of progressively harder fictional frontier encounters.",
+        6,
+        96,
+        7,
+        5,
+        "hard",
+        "coal_yard"
+      ],
+      [
+        "The Bone Orchard Trial",
+        "Cross The Bone Orchard in a series of progressively harder fictional frontier encounters.",
+        6,
+        126,
+        6,
+        5,
+        "expert",
+        "bone_orchard"
+      ],
+      [
+        "Crow's Hollow Trial",
+        "Cross Crow's Hollow in a series of progressively harder fictional frontier encounters.",
+        6,
+        150,
+        0,
+        5,
+        "expert",
+        "crows_hollow"
+      ],
+      [
+        "Horizon Road Trial",
+        "Cross Horizon Road in a series of progressively harder fictional frontier encounters.",
+        6,
+        150,
+        0,
+        5,
+        "expert",
+        "horizon_road"
+      ]
+    ],
+    "compositions": [
+      [
+        "marshal",
+        "gunslinger",
+        "frontier_doctor",
+        "preacher",
+        "railway_guard"
+      ],
+      [
+        "occultist",
+        "hexbinder",
+        "spirit_medium",
+        "exorcist",
+        "night_hunter"
+      ],
+      [
+        "revenant_knight",
+        "gravekeeper",
+        "undertaker",
+        "blacksmith",
+        "prospector"
+      ],
+      [
+        "duelist",
+        "sharpshooter",
+        "bounty_hunter",
+        "tracker",
+        "outlaw"
+      ],
+      [
+        "gambler",
+        "drifter",
+        "alchemist",
+        "saboteur",
+        "rift_walker",
+        "soul_collector"
+      ]
+    ],
+    "milestone_tokens": {
+      "5": "elite",
+      "10": "rare",
+      "15": "epic",
+      "20": "legendary",
+      "25": "legendary",
+      "30": "mythic",
+      "35": "mythic",
+      "40": "mythic"
+    },
+    "scaling": {
+      "after_floor": 30,
+      "step": 0.035,
+      "round_limit": 55,
+      "late_after": 25,
+      "late_round_limit": 70,
+      "promotion_base": 10,
+      "promotion_per_floor": 2,
+      "milestone_bonus": 20,
+      "milestone_per_floor": 1,
+      "training_bonus": 8,
+      "xp_base": 90,
+      "xp_per_floor": 5,
+      "milestone_xp": 80,
+      "early_gear_count": 1,
+      "late_gear_count": 2,
+      "gear_after_floor": 20
+    }
+  },
+  "bounty": {
+    "set_id": "bounty_board_set",
+    "set_name": "Bounty Board Relics",
+    "tiers": {
+      "street": {
+        "label": "Local Notice",
+        "description": "Face a solitary fictional rival in an abstract frontier duel.",
+        "rank": [
+          2,
+          3
+        ],
+        "level": [
+          10,
+          22
+        ],
+        "size": 1,
+        "difficulty": "normal",
+        "multiplier": 1.06,
+        "round_limit": 50,
+        "promotion": 35,
+        "training": 45,
+        "xp": 180,
+        "gear_count": 1,
+        "token": "standard"
+      },
+      "veteran": {
+        "label": "Frontier Notice",
+        "description": "Meet a coordinated group of experienced frontier opponents.",
+        "rank": [
+          4,
+          5
+        ],
+        "level": [
+          35,
+          58
+        ],
+        "size": 4,
+        "difficulty": "hard",
+        "multiplier": 1.1,
+        "round_limit": 60,
+        "promotion": 75,
+        "training": 95,
+        "xp": 340,
+        "gear_count": 2,
+        "token": "elite"
+      },
+      "legendary": {
+        "label": "Legendary Notice",
+        "description": "Overcome a renowned coalition competing over the historical record.",
+        "rank": [
+          6,
+          6
+        ],
+        "level": [
+          82,
+          120
+        ],
+        "size": 5,
+        "difficulty": "expert",
+        "multiplier": 1.18,
+        "round_limit": 70,
+        "promotion": 140,
+        "training": 170,
+        "xp": 650,
+        "gear_count": 2,
+        "token": "rare"
+      }
+    },
+    "adjectives": [
+      "Dust",
+      "Iron",
+      "Hollow",
+      "Ash",
+      "Pale",
+      "Silent",
+      "Midnight",
+      "Silver"
+    ],
+    "nouns": [
+      "Wanderer",
+      "Warden",
+      "Rover",
+      "Traveler",
+      "Watcher",
+      "Keeper",
+      "Rival",
+      "Echo"
+    ],
+    "backgrounds": [
+      "mercys_end",
+      "mercy_saloon",
+      "mercys_outskirts",
+      "blackwater_crossing",
+      "river_ferry",
+      "blackwater_depot",
+      "hollow_creek",
+      "whispering_mine",
+      "mine_depths",
+      "widows_rest",
+      "widows_manor",
+      "bone_orchard",
+      "ashfall_junction",
+      "ashfall_prison",
+      "coal_yard",
+      "saint_vespers_reach",
+      "saint_vespers_crypt",
+      "hollow_churchyard",
+      "deadlight_canyon",
+      "desert_ridge",
+      "canyon_pass",
+      "crows_hollow",
+      "forgotten_cemetery",
+      "hollow_caverns",
+      "ironveil_station",
+      "abandoned_station",
+      "midnight_train",
+      "last_frontier",
+      "black_sundown_gate",
+      "horizon_road",
+      "pale_court_manor",
+      "blood_moon_ridge",
+      "moonlit_ravine",
+      "haunted_farm",
+      "lantern_camp",
+      "frontier_market",
+      "hideout",
+      "dusty_trail",
+      "duel_square",
+      "rift_crossing"
+    ],
+    "lead_classes": [
+      "marshal",
+      "duelist",
+      "bounty_hunter",
+      "drifter",
+      "tracker"
+    ]
+  },
+  "expeditions": [
+    {
+      "id": "mercy_patrol",
+      "name": "Mercy Patrol",
+      "description": "Survey the quiet outskirts and gather independent testimony.",
+      "background": "mercys_outskirts",
+      "kind": "mercy_patrol",
+      "seconds": 600,
+      "rank": 1,
+      "level": 1,
+      "size": 1,
+      "reward": {
+        "promotion": 3,
+        "training": 5,
+        "materials": {
+          "provisions": 2,
+          "trade_goods": 2,
+          "frontier_scrap": 2
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "lost_traveler",
+      "name": "Lost Traveler",
+      "description": "Search the quiet frontier trail for a missing fictional traveler.",
+      "background": "dusty_trail",
+      "kind": "lost_traveler",
+      "seconds": 1200,
+      "rank": 1,
+      "level": 5,
+      "size": 2,
+      "reward": {
+        "promotion": 5,
+        "training": 9,
+        "materials": {
+          "provisions": 2,
+          "medicine": 2,
+          "iron_marks": 2
+        },
+        "tokens": {}
+      },
+      "vehicle": {
+        "required_roles": [
+          "guide",
+          "quartermaster"
+        ],
+        "min_vehicle_level": 1,
+        "min_quality": 1,
+        "success_chance": 0.961,
+        "xp": 58,
+        "member_xp": 37,
+        "events": [
+          "found_record",
+          "quiet_road",
+          "strange_echo",
+          "unexpected_delay"
+        ]
+      }
+    },
+    {
+      "id": "ferry_inquiry",
+      "name": "Ferry Inquiry",
+      "description": "Collect independent copies of the ferry register.",
+      "background": "blackwater_crossing",
+      "kind": "ferry_inquiry",
+      "seconds": 1800,
+      "rank": 1,
+      "level": 8,
+      "size": 2,
+      "reward": {
+        "promotion": 7,
+        "training": 13,
+        "materials": {
+          "trade_goods": 3,
+          "old_coins": 3,
+          "provisions": 3
+        },
+        "tokens": {}
+      },
+      "vehicle": {
+        "required_roles": [
+          "guide",
+          "quartermaster"
+        ],
+        "min_vehicle_level": 1,
+        "min_quality": 1,
+        "success_chance": 0.952,
+        "xp": 76,
+        "member_xp": 49,
+        "events": [
+          "found_record",
+          "quiet_road",
+          "strange_echo",
+          "unexpected_delay"
+        ]
+      }
+    },
+    {
+      "id": "lantern_route",
+      "name": "Lantern Route",
+      "description": "Visit scattered independent camps and exchange records.",
+      "background": "lantern_camp",
+      "kind": "lantern_route",
+      "seconds": 2400,
+      "rank": 2,
+      "level": 12,
+      "size": 2,
+      "reward": {
+        "promotion": 9,
+        "training": 17,
+        "materials": {
+          "medicine": 3,
+          "cloth": 3,
+          "trade_goods": 3
+        },
+        "tokens": {}
+      },
+      "vehicle": {
+        "required_roles": [
+          "guide",
+          "quartermaster",
+          "lookout"
+        ],
+        "min_vehicle_level": 1,
+        "min_quality": 2,
+        "success_chance": 0.943,
+        "xp": 94,
+        "member_xp": 61,
+        "events": [
+          "found_record",
+          "quiet_road",
+          "strange_echo",
+          "unexpected_delay"
+        ]
+      }
+    },
+    {
+      "id": "mine_exploration",
+      "name": "Mine Exploration",
+      "description": "Investigate the abandoned fictional mining region and document its strange echoes.",
+      "background": "whispering_mine",
+      "kind": "mine_exploration",
+      "seconds": 3600,
+      "rank": 2,
+      "level": 18,
+      "size": 2,
+      "reward": {
+        "promotion": 11,
+        "training": 21,
+        "materials": {
+          "frontier_scrap": 4,
+          "iron_marks": 4,
+          "relic_dust": 4
+        },
+        "tokens": {
+          "standard": 1
+        }
+      },
+      "vehicle": {
+        "required_roles": [
+          "guide",
+          "quartermaster"
+        ],
+        "min_vehicle_level": 1,
+        "min_quality": 1,
+        "success_chance": 0.9339999999999999,
+        "xp": 112,
+        "member_xp": 73,
+        "events": [
+          "found_record",
+          "quiet_road",
+          "strange_echo",
+          "unexpected_delay"
+        ]
+      }
+    },
+    {
+      "id": "orchard_search",
+      "name": "Orchard Search",
+      "description": "Survey the quiet orchard and collect historical fictional relics.",
+      "background": "bone_orchard",
+      "kind": "orchard_search",
+      "seconds": 4800,
+      "rank": 2,
+      "level": 22,
+      "size": 3,
+      "reward": {
+        "promotion": 13,
+        "training": 25,
+        "materials": {
+          "old_coins": 4,
+          "relic_dust": 4,
+          "cloth": 4
+        },
+        "tokens": {
+          "standard": 1
+        }
+      },
+      "vehicle": {
+        "required_roles": [
+          "guide",
+          "quartermaster",
+          "lookout"
+        ],
+        "min_vehicle_level": 3,
+        "min_quality": 2,
+        "success_chance": 0.9249999999999999,
+        "xp": 130,
+        "member_xp": 85,
+        "events": [
+          "found_record",
+          "quiet_road",
+          "strange_echo",
+          "unexpected_delay"
+        ]
+      }
+    },
+    {
+      "id": "railway_inquiry",
+      "name": "Railway Inquiry",
+      "description": "Compare old station registers and interview independent witnesses.",
+      "background": "ironveil_station",
+      "kind": "railway_inquiry",
+      "seconds": 5400,
+      "rank": 3,
+      "level": 28,
+      "size": 3,
+      "reward": {
+        "promotion": 15,
+        "training": 29,
+        "materials": {
+          "trade_goods": 5,
+          "iron_marks": 5,
+          "ghostlight": 5
+        },
+        "tokens": {
+          "standard": 1
+        }
+      },
+      "vehicle": {
+        "required_roles": [
+          "guide",
+          "quartermaster",
+          "lookout"
+        ],
+        "min_vehicle_level": 3,
+        "min_quality": 3,
+        "success_chance": 0.9159999999999999,
+        "xp": 148,
+        "member_xp": 97,
+        "events": [
+          "found_record",
+          "quiet_road",
+          "strange_echo",
+          "unexpected_delay"
+        ]
+      }
+    },
+    {
+      "id": "canyon_exploration",
+      "name": "Canyon Exploration",
+      "description": "Follow original fictional routes between quiet canyon overlooks.",
+      "background": "deadlight_canyon",
+      "kind": "canyon_exploration",
+      "seconds": 7200,
+      "rank": 3,
+      "level": 35,
+      "size": 3,
+      "reward": {
+        "promotion": 17,
+        "training": 33,
+        "materials": {
+          "leather": 5,
+          "provisions": 5,
+          "silver_shards": 5
+        },
+        "tokens": {
+          "standard": 1
+        }
+      },
+      "vehicle": {
+        "required_roles": [
+          "guide",
+          "quartermaster",
+          "lookout"
+        ],
+        "min_vehicle_level": 3,
+        "min_quality": 3,
+        "success_chance": 0.907,
+        "xp": 166,
+        "member_xp": 109,
+        "events": [
+          "found_record",
+          "quiet_road",
+          "strange_echo",
+          "unexpected_delay"
+        ]
+      }
+    },
+    {
+      "id": "vesper_archive",
+      "name": "Vesper Archive",
+      "description": "Gather independent copies of the chapel’s surviving register.",
+      "background": "saint_vespers_reach",
+      "kind": "vesper_archive",
+      "seconds": 9000,
+      "rank": 4,
+      "level": 45,
+      "size": 3,
+      "reward": {
+        "promotion": 19,
+        "training": 37,
+        "materials": {
+          "ward_tokens": 6,
+          "ghostlight": 6,
+          "relic_dust": 6
+        },
+        "tokens": {
+          "elite": 1
+        }
+      }
+    },
+    {
+      "id": "midnight_route",
+      "name": "Midnight Route",
+      "description": "Observe the uncanny rail route and compare conflicting old accounts.",
+      "background": "midnight_train",
+      "kind": "midnight_route",
+      "seconds": 10800,
+      "rank": 4,
+      "level": 55,
+      "size": 3,
+      "reward": {
+        "promotion": 21,
+        "training": 41,
+        "materials": {
+          "relic_dust": 6,
+          "ghostlight": 6,
+          "old_coins": 6
+        },
+        "tokens": {
+          "elite": 1
+        }
+      },
+      "vehicle": {
+        "required_roles": [
+          "guide",
+          "quartermaster",
+          "lookout"
+        ],
+        "min_vehicle_level": 7,
+        "min_quality": 4,
+        "success_chance": 0.889,
+        "xp": 202,
+        "member_xp": 133,
+        "events": [
+          "found_record",
+          "quiet_road",
+          "strange_echo",
+          "unexpected_delay"
+        ]
+      }
+    },
+    {
+      "id": "moonlit_exploration",
+      "name": "Moonlit Exploration",
+      "description": "Explore the ravine and document supernatural anomalies in the fictional setting.",
+      "background": "moonlit_ravine",
+      "kind": "moonlit_exploration",
+      "seconds": 14400,
+      "rank": 5,
+      "level": 70,
+      "size": 3,
+      "reward": {
+        "promotion": 23,
+        "training": 45,
+        "materials": {
+          "ward_tokens": 7,
+          "silver_shards": 7,
+          "ghostlight": 7
+        },
+        "tokens": {
+          "rare": 1
+        }
+      },
+      "vehicle": {
+        "required_roles": [
+          "guide",
+          "quartermaster",
+          "lookout"
+        ],
+        "min_vehicle_level": 7,
+        "min_quality": 3,
+        "success_chance": 0.88,
+        "xp": 220,
+        "member_xp": 145,
+        "events": [
+          "found_record",
+          "quiet_road",
+          "strange_echo",
+          "unexpected_delay"
+        ]
+      }
+    },
+    {
+      "id": "last_horizon",
+      "name": "Last Horizon",
+      "description": "Bring surviving records to the last independent refuge.",
+      "background": "last_frontier",
+      "kind": "last_horizon",
+      "seconds": 21600,
+      "rank": 6,
+      "level": 90,
+      "size": 3,
+      "reward": {
+        "promotion": 25,
+        "training": 49,
+        "materials": {
+          "ward_tokens": 7,
+          "relic_dust": 7,
+          "ghostlight": 7
+        },
+        "tokens": {
+          "rare": 1
+        }
+      },
+      "vehicle": {
+        "required_roles": [
+          "guide",
+          "quartermaster",
+          "lookout"
+        ],
+        "min_vehicle_level": 7,
+        "min_quality": 4,
+        "success_chance": 0.871,
+        "xp": 238,
+        "member_xp": 157,
+        "events": [
+          "found_record",
+          "quiet_road",
+          "strange_echo",
+          "unexpected_delay"
+        ]
+      }
+    }
+  ],
+  "challenges": {
+    "limited_name": "Showdown Trial",
+    "limited_description": "Win a formal duel under the featured restrictions.",
+    "allegiance_name": "Frontier Allegiance Trial",
+    "allegiance_description": "Include at least two individuals from the featured species.",
+    "daily": {
+      "rank": 4,
+      "level": 40,
+      "size": 3,
+      "difficulty": "hard",
+      "round_limit": 65,
+      "strong_resistance": 0.52,
+      "weak_resistance": -0.22,
+      "reward": {
+        "promotion": 85,
+        "training": 105,
+        "xp": 350,
+        "gear_count": 2,
+        "tokens": {
+          "elite": 1
+        },
+        "materials": {
+          "iron_marks": 4,
+          "medicine": 3,
+          "trade_goods": 4
+        }
+      }
+    },
+    "weekly": {
+      "limited": {
+        "rank": 3,
+        "level": 28,
+        "size": 1,
+        "difficulty": "hard",
+        "restriction": {
+          "max_rank": 4
+        }
+      },
+      "allegiance": {
+        "rank": 4,
+        "level": 42,
+        "size": 4,
+        "difficulty": "hard",
+        "restriction": {
+          "min_faction": 2
+        }
+      },
+      "round_limit": 70,
+      "reward": {
+        "promotion": 110,
+        "training": 145,
+        "xp": 550,
+        "gear_count": 2,
+        "tokens": {
+          "rare": 1
+        },
+        "materials": {
+          "old_coins": 5,
+          "relic_dust": 5,
+          "ghostlight": 4
+        }
+      },
+      "rotations": {
+        "limited": [
+          {
+            "name": "Quiet Showdown",
+            "description": "Win a duel with a character no higher than four stars.",
+            "restriction": {
+              "max_rank": 4
+            }
+          },
+          {
+            "name": "Resolute Showdown",
+            "description": "Win a duel without the Rift Walker class.",
+            "restriction": {
+              "excluded_classes": [
+                "rift_walker"
+              ]
+            }
+          },
+          {
+            "name": "Plain Showdown",
+            "description": "Win a duel without the Cursed Relic: The Hollow Coin category.",
+            "restriction": {
+              "excluded_gear_categories": [
+                "cursed_hollow_coin"
+              ]
+            }
+          },
+          {
+            "name": "The Duelist's Trial",
+            "description": "Win a duel using one Duelist.",
+            "restriction": {
+              "required_classes": [
+                "duelist"
+              ]
+            }
+          }
+        ],
+        "allegiance": [
+          {
+            "name": "Shared Origins",
+            "description": "Include two recruits of the featured species.",
+            "restriction": {
+              "min_faction": 2,
+              "featured_faction": true
+            }
+          },
+          {
+            "name": "Kindred Forms",
+            "description": "All participants belong to the featured species.",
+            "restriction": {
+              "only_faction": true,
+              "featured_faction": true
+            }
+          },
+          {
+            "name": "United Territories",
+            "description": "Include at least three different species.",
+            "restriction": {
+              "min_distinct_factions": 3
+            }
+          }
+        ]
+      }
+    }
+  },
+  "quests": {
+    "daily_groups": [
+      [
+        {
+          "id": "d_victories",
+          "name": "Frontier Notice: Rewarded encounters won",
+          "metric": "wins",
+          "target": 2,
+          "label": "Rewarded encounters won",
+          "reward": {
+            "training": 5,
+            "promotion": 0,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {
+              "leather": 1,
+              "frontier_scrap": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_arena",
+          "name": "Frontier Notice: Showdown victories",
+          "metric": "arena",
+          "target": 2,
+          "label": "Showdown victories",
+          "reward": {
+            "training": 6,
+            "promotion": 0,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {
+              "leather": 1,
+              "frontier_scrap": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_campaign",
+          "name": "Frontier Notice: Hollow Territories victories",
+          "metric": "campaign",
+          "target": 1,
+          "label": "Hollow Territories victories",
+          "reward": {
+            "training": 6,
+            "promotion": 2,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {
+              "leather": 1,
+              "frontier_scrap": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ],
+      [
+        {
+          "id": "d_kills",
+          "name": "Frontier Notice: Opponents defeated",
+          "metric": "kills",
+          "target": 4,
+          "label": "Opponents defeated",
+          "reward": {
+            "training": 6,
+            "promotion": 0,
+            "tokens": {},
+            "materials": {
+              "provisions": 4,
+              "trade_goods": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_damage",
+          "name": "Frontier Notice: Abstract contest damage",
+          "metric": "damage",
+          "target": 700,
+          "label": "Abstract contest damage",
+          "reward": {
+            "training": 7,
+            "promotion": 0,
+            "tokens": {},
+            "materials": {
+              "provisions": 3,
+              "trade_goods": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_uses",
+          "name": "Frontier Notice: Ability activations",
+          "metric": "uses",
+          "target": 10,
+          "label": "Ability activations",
+          "reward": {
+            "training": 6,
+            "promotion": 0,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {
+              "trade_goods": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ],
+      [
+        {
+          "id": "d_loot",
+          "name": "Frontier Notice: Equipment recovered",
+          "metric": "loot",
+          "target": 2,
+          "label": "Equipment recovered",
+          "reward": {
+            "training": 3,
+            "promotion": 0,
+            "tokens": {},
+            "materials": {
+              "provisions": 5,
+              "ghostlight": 1,
+              "frontier_scrap": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_survival",
+          "name": "Frontier Notice: Survival victories",
+          "metric": "survival",
+          "target": 1,
+          "label": "Survival victories",
+          "reward": {
+            "training": 6,
+            "promotion": 0,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {
+              "frontier_scrap": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_hard",
+          "name": "Frontier Notice: Hard or Expert victories",
+          "metric": "hard",
+          "target": 1,
+          "label": "Hard or Expert victories",
+          "reward": {
+            "training": 5,
+            "promotion": 3,
+            "tokens": {},
+            "materials": {
+              "provisions": 4,
+              "frontier_scrap": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ]
+    ],
+    "weekly_groups": [
+      [
+        {
+          "id": "w_victories",
+          "name": "Frontier Notice: Rewarded encounters won",
+          "metric": "wins",
+          "target": 10,
+          "label": "Rewarded encounters won",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "provisions": 8,
+              "trade_goods": 4
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_arena",
+          "name": "Frontier Notice: Showdown victories",
+          "metric": "arena",
+          "target": 7,
+          "label": "Showdown victories",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "provisions": 8,
+              "trade_goods": 4
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_campaign",
+          "name": "Frontier Notice: Hollow Territories victories",
+          "metric": "campaign",
+          "target": 5,
+          "label": "Hollow Territories victories",
+          "reward": {
+            "training": 18,
+            "promotion": 6,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "provisions": 3,
+              "trade_goods": 4
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        }
+      ],
+      [
+        {
+          "id": "w_kills",
+          "name": "Frontier Notice: Opponents defeated",
+          "metric": "kills",
+          "target": 20,
+          "label": "Opponents defeated",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "standard": 2
+            },
+            "materials": {
+              "ghostlight": 3,
+              "iron_marks": 3,
+              "frontier_scrap": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_damage",
+          "name": "Frontier Notice: Abstract contest damage",
+          "metric": "damage",
+          "target": 5000,
+          "label": "Abstract contest damage",
+          "reward": {
+            "training": 20,
+            "promotion": 0,
+            "tokens": {
+              "standard": 2
+            },
+            "materials": {
+              "provisions": 6,
+              "iron_marks": 3,
+              "frontier_scrap": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_uses",
+          "name": "Frontier Notice: Ability activations",
+          "metric": "uses",
+          "target": 50,
+          "label": "Ability activations",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "iron_marks": 3,
+              "frontier_scrap": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        }
+      ],
+      [
+        {
+          "id": "w_loot",
+          "name": "Frontier Notice: Equipment recovered",
+          "metric": "loot",
+          "target": 10,
+          "label": "Equipment recovered",
+          "reward": {
+            "training": 12,
+            "promotion": 0,
+            "tokens": {},
+            "materials": {
+              "provisions": 10,
+              "ghostlight": 3,
+              "leather": 5,
+              "medicine": 2
+            },
+            "gear_specs": [
+              {
+                "rank": 2,
+                "level": 1
+              }
+            ],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_survival",
+          "name": "Frontier Notice: Survival victories",
+          "metric": "survival",
+          "target": 3,
+          "label": "Survival victories",
+          "reward": {
+            "training": 15,
+            "promotion": 0,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "leather": 5,
+              "medicine": 2
+            },
+            "gear_specs": [
+              {
+                "rank": 2,
+                "level": 1
+              }
+            ],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_hard",
+          "name": "Frontier Notice: Hard or Expert victories",
+          "metric": "hard",
+          "target": 3,
+          "label": "Hard or Expert victories",
+          "reward": {
+            "training": 16,
+            "promotion": 5,
+            "tokens": {},
+            "materials": {
+              "provisions": 8,
+              "ghostlight": 2,
+              "leather": 5,
+              "medicine": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        }
+      ],
+      [
+        {
+          "id": "w_boss",
+          "name": "Frontier Notice: Haunted Location victories",
+          "metric": "boss",
+          "target": 1,
+          "label": "Haunted Location victories",
+          "reward": {
+            "training": 15,
+            "promotion": 0,
+            "tokens": {
+              "rare": 1
+            },
+            "materials": {
+              "ghostlight": 4,
+              "old_coins": 3,
+              "relic_dust": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_raid",
+          "name": "Frontier Notice: Calamity victories",
+          "metric": "raid",
+          "target": 1,
+          "label": "Calamity victories",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "rare": 1
+            },
+            "materials": {
+              "ward_tokens": 1,
+              "old_coins": 3,
+              "relic_dust": 2,
+              "ghostlight": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_tower",
+          "name": "Frontier Notice: Endless Night first clears",
+          "metric": "tower",
+          "target": 3,
+          "label": "Endless Night first clears",
+          "reward": {
+            "training": 16,
+            "promotion": 0,
+            "tokens": {
+              "rare": 1
+            },
+            "materials": {
+              "ghostlight": 4,
+              "old_coins": 3,
+              "relic_dust": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_extra",
+          "name": "Frontier Notice: Rewarded encounters won",
+          "metric": "wins",
+          "target": 15,
+          "label": "Rewarded encounters won",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "rare": 1
+            },
+            "materials": {
+              "provisions": 8,
+              "old_coins": 3,
+              "relic_dust": 2,
+              "ghostlight": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        }
+      ]
+    ],
+    "achievements": [
+      {
+        "id": "first_recruit",
+        "name": "First Arrival",
+        "metric": "roster",
+        "target": 1,
+        "label": "Individuals currently recruited",
+        "reward": {
+          "training": 5,
+          "promotion": 0,
+          "tokens": {
+            "standard": 1
+          },
+          "materials": {
+            "leather": 3,
+            "trade_goods": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "roster_10",
+        "name": "Growing Ledger",
+        "metric": "roster",
+        "target": 10,
+        "label": "Individuals currently recruited",
+        "reward": {
+          "training": 10,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "leather": 3,
+            "trade_goods": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "roster_30",
+        "name": "Many Faces",
+        "metric": "roster",
+        "target": 30,
+        "label": "Individuals currently recruited",
+        "reward": {
+          "training": 15,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "leather": 3,
+            "trade_goods": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "roster_100",
+        "name": "Frontier Hideout",
+        "metric": "roster",
+        "target": 100,
+        "label": "Individuals currently recruited",
+        "reward": {
+          "training": 40,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "leather": 3,
+            "trade_goods": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "rank_5",
+        "name": "Legendary Companion",
+        "metric": "max_rank",
+        "target": 5,
+        "label": "Highest current recruit rank",
+        "reward": {
+          "training": 12,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "leather": 3,
+            "trade_goods": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "rank_6",
+        "name": "Mythic Companion",
+        "metric": "max_rank",
+        "target": 6,
+        "label": "Highest current recruit rank",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "leather": 3,
+            "trade_goods": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "classes_6",
+        "name": "Mixed Callings",
+        "metric": "classes",
+        "target": 6,
+        "label": "Distinct classes recruited",
+        "reward": {
+          "training": 12,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "provisions": 8,
+            "leather": 3,
+            "trade_goods": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "classes_12",
+        "name": "Every Calling",
+        "metric": "classes",
+        "target": 26,
+        "label": "Distinct classes recruited",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "leather": 3,
+            "trade_goods": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "generated_10",
+        "name": "Frontier Recruitment",
+        "metric": "generated",
+        "target": 10,
+        "label": "Successful recruitment",
+        "reward": {
+          "training": 12,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "leather": 3,
+            "trade_goods": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "generated_50",
+        "name": "Faces of the Frontier",
+        "metric": "generated",
+        "target": 50,
+        "label": "Successful recruitment",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "leather": 3,
+            "trade_goods": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "wins_1",
+        "name": "First Encounter",
+        "metric": "wins",
+        "target": 1,
+        "label": "Rewarded encounters won",
+        "reward": {
+          "training": 8,
+          "promotion": 0,
+          "tokens": {
+            "standard": 1
+          },
+          "materials": {
+            "leather": 3,
+            "trade_goods": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "wins_10",
+        "name": "Experienced Party",
+        "metric": "wins",
+        "target": 10,
+        "label": "Rewarded encounters won",
+        "reward": {
+          "training": 16,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "leather": 3,
+            "trade_goods": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "wins_50",
+        "name": "Renowned Company",
+        "metric": "wins",
+        "target": 50,
+        "label": "Rewarded encounters won",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "ghostlight": 3,
+            "medicine": 2,
+            "provisions": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "wins_150",
+        "name": "Frontier Legends",
+        "metric": "wins",
+        "target": 150,
+        "label": "Rewarded encounters won",
+        "reward": {
+          "training": 40,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "ward_tokens": 2,
+            "medicine": 2,
+            "provisions": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "arena_20",
+        "name": "Showdown Champion",
+        "metric": "arena",
+        "target": 20,
+        "label": "Showdown victories",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "medicine": 2,
+            "provisions": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "kills_100",
+        "name": "Unbroken Watch",
+        "metric": "kills",
+        "target": 100,
+        "label": "Opponents defeated",
+        "reward": {
+          "training": 22,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "provisions": 15,
+            "ghostlight": 3,
+            "medicine": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "damage_10000",
+        "name": "Frontier Company",
+        "metric": "damage",
+        "target": 10000,
+        "label": "Abstract contest damage",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "medicine": 2,
+            "provisions": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "healing_5000",
+        "name": "Keeper of Life",
+        "metric": "healing",
+        "target": 5000,
+        "label": "Team recovery during rewarded contests",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "medicine": 2,
+            "provisions": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "campaign_5",
+        "name": "First Record",
+        "metric": "campaign_clear",
+        "target": 5,
+        "label": "Unique campaign clearances",
+        "reward": {
+          "training": 15,
+          "promotion": 7,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "medicine": 2,
+            "provisions": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "campaign_15",
+        "name": "Hollow Wanderer",
+        "metric": "campaign_clear",
+        "target": 15,
+        "label": "Unique campaign clearances",
+        "reward": {
+          "training": 30,
+          "promotion": 15,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "medicine": 2,
+            "provisions": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "campaign_19",
+        "name": "Across the Territories",
+        "metric": "campaign_clear",
+        "target": 40,
+        "label": "Unique campaign clearances",
+        "reward": {
+          "training": 45,
+          "promotion": 24,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "medicine": 2,
+            "provisions": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "campaign_23",
+        "name": "When the Sun Never Rises",
+        "metric": "campaign_clear",
+        "target": 50,
+        "label": "Unique campaign clearances",
+        "reward": {
+          "training": 60,
+          "promotion": 35,
+          "tokens": {
+            "mythic": 1
+          },
+          "materials": {
+            "medicine": 2,
+            "provisions": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "boss_1",
+        "name": "First Haunted Location",
+        "metric": "boss_clear",
+        "target": 1,
+        "label": "Unique boss clearances",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "medicine": 2,
+            "provisions": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "boss_12",
+        "name": "Haunted Location Expert",
+        "metric": "boss_clear",
+        "target": 20,
+        "label": "Unique boss clearances",
+        "reward": {
+          "training": 40,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "medicine": 2,
+            "provisions": 3
+          },
+          "gear_specs": [
+            {
+              "rank": 4,
+              "level": 20
+            }
+          ],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "raid_1",
+        "name": "First Calamity",
+        "metric": "raid_clear",
+        "target": 1,
+        "label": "Unique calamity clearances",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "ghostlight": 4,
+            "medicine": 2,
+            "provisions": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "raid_4",
+        "name": "Calamity Keeper",
+        "metric": "raid_clear",
+        "target": 10,
+        "label": "Unique calamity clearances",
+        "reward": {
+          "training": 45,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "ward_tokens": 2,
+            "medicine": 2,
+            "provisions": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "tower_5",
+        "name": "Beyond the Hideout",
+        "metric": "tower_floor",
+        "target": 5,
+        "label": "Highest Endless Night floor",
+        "reward": {
+          "training": 15,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "medicine": 2,
+            "provisions": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "tower_20",
+        "name": "Horizon Traveler",
+        "metric": "tower_floor",
+        "target": 20,
+        "label": "Highest Endless Night floor",
+        "reward": {
+          "training": 30,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "medicine": 2,
+            "provisions": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "tower_40",
+        "name": "The Endless Night",
+        "metric": "tower_floor",
+        "target": 40,
+        "label": "Highest Endless Night floor",
+        "reward": {
+          "training": 50,
+          "promotion": 0,
+          "tokens": {
+            "mythic": 1
+          },
+          "materials": {
+            "ward_tokens": 3,
+            "iron_marks": 3,
+            "ghostlight": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "expedition_1",
+        "name": "First Trail Expedition",
+        "metric": "expedition_claims",
+        "target": 1,
+        "label": "Expeditions completed",
+        "reward": {
+          "training": 8,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "provisions": 5,
+            "iron_marks": 3,
+            "ghostlight": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "expedition_10",
+        "name": "Seasoned Explorer",
+        "metric": "expedition_claims",
+        "target": 10,
+        "label": "Expeditions completed",
+        "reward": {
+          "training": 18,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "ghostlight": 4,
+            "iron_marks": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "expedition_30",
+        "name": "Trails of the Frontier",
+        "metric": "expedition_claims",
+        "target": 30,
+        "label": "Expeditions completed",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "ward_tokens": 1,
+            "iron_marks": 3,
+            "ghostlight": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "train_10",
+        "name": "First Frontier Lesson",
+        "metric": "training_total",
+        "target": 10,
+        "label": "Frontier training completed",
+        "reward": {
+          "training": 8,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "provisions": 4,
+            "iron_marks": 3,
+            "ghostlight": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "train_100",
+        "name": "Frontier Training Expert",
+        "metric": "training_total",
+        "target": 100,
+        "label": "Frontier training completed",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "iron_marks": 3,
+            "ghostlight": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "promote_1",
+        "name": "Rising Potential",
+        "metric": "promotions",
+        "target": 1,
+        "label": "Rank advancements",
+        "reward": {
+          "training": 12,
+          "promotion": 5,
+          "tokens": {
+            "standard": 1
+          },
+          "materials": {
+            "iron_marks": 3,
+            "ghostlight": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "level_20",
+        "name": "Awakened Potential",
+        "metric": "max_level",
+        "target": 20,
+        "label": "Highest recruit level",
+        "reward": {
+          "training": 15,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "iron_marks": 3,
+            "ghostlight": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "level_50",
+        "name": "Frontier Veteran",
+        "metric": "max_level",
+        "target": 50,
+        "label": "Highest recruit level",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "iron_marks": 3,
+            "ghostlight": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "level_100",
+        "name": "Master of the Frontier",
+        "metric": "max_level",
+        "target": 100,
+        "label": "Highest recruit level",
+        "reward": {
+          "training": 40,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "iron_marks": 3,
+            "ghostlight": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "talent_5",
+        "name": "Hidden Potential",
+        "metric": "talent_max",
+        "target": 5,
+        "label": "Talent progress",
+        "reward": {
+          "training": 15,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "provisions": 8,
+            "iron_marks": 3,
+            "ghostlight": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "talent_15",
+        "name": "Infamous Deeds",
+        "metric": "talent_max",
+        "target": 15,
+        "label": "Talent progress",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "iron_marks": 3,
+            "ghostlight": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "loot_10",
+        "name": "Relic Collector",
+        "metric": "loot",
+        "target": 10,
+        "label": "Equipment recovered",
+        "reward": {
+          "training": 10,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "provisions": 8,
+            "ghostlight": 4,
+            "iron_marks": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Equipment"
+      },
+      {
+        "id": "loot_50",
+        "name": "Reserve Keeper",
+        "metric": "loot",
+        "target": 50,
+        "label": "Equipment recovered",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "ward_tokens": 2,
+            "iron_marks": 3,
+            "ghostlight": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Equipment"
+      },
+      {
+        "id": "gear_upgrade_5",
+        "name": "Exchange Honor",
+        "metric": "gear_upgrade",
+        "target": 5,
+        "label": "Highest equipment improvement",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "ghostlight": 6,
+            "iron_marks": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Equipment"
+      },
+      {
+        "id": "gear_set",
+        "name": "Complete Loadout",
+        "metric": "set_pieces",
+        "target": 3,
+        "label": "Equipment set pieces",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "iron_marks": 3,
+            "ghostlight": 2
+          },
+          "gear_specs": [
+            {
+              "rank": 3,
+              "level": 1
+            }
+          ],
+          "farm_marks": 3
+        },
+        "category": "Equipment"
+      }
+    ],
+    "login_rewards": [
+      {
+        "training": 5,
+        "promotion": 0,
+        "tokens": {
+          "standard": 1
+        },
+        "materials": {
+          "leather": 2
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 6,
+        "promotion": 0,
+        "tokens": {},
+        "materials": {
+          "provisions": 5,
+          "ghostlight": 1,
+          "frontier_scrap": 4
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 8,
+        "promotion": 0,
+        "tokens": {
+          "standard": 1
+        },
+        "materials": {
+          "trade_goods": 2
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 8,
+        "promotion": 3,
+        "tokens": {
+          "elite": 1
+        },
+        "materials": {
+          "provisions": 2
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 6,
+        "promotion": 0,
+        "tokens": {},
+        "materials": {
+          "iron_marks": 2
+        },
+        "gear_specs": [
+          {
+            "rank": 2,
+            "level": 1
+          }
+        ]
+      },
+      {
+        "training": 10,
+        "promotion": 0,
+        "tokens": {
+          "rare": 1
+        },
+        "materials": {
+          "ghostlight": 2,
+          "frontier_scrap": 2,
+          "medicine": 2
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 15,
+        "promotion": 0,
+        "tokens": {
+          "epic": 1
+        },
+        "materials": {
+          "ward_tokens": 1,
+          "relic_dust": 2,
+          "ghostlight": 2
+        },
+        "gear_specs": []
+      }
+    ],
+    "rotation_salt": "dead-mans-frontier"
+  },
+  "enabled_modes": [
+    "arena",
+    "roster",
+    "sandbox",
+    "training",
+    "campaign",
+    "survival",
+    "scenario",
+    "boss",
+    "raid",
+    "tower",
+    "bounty",
+    "daily_boss",
+    "weekly_challenge"
+  ],
+  "scene_conditions": {},
+  "relationships": {
+    "labels": {
+      "Acquaintances": "Frontier Acquaintances",
+      "Friends": "Trusted Companions",
+      "Rivals": "Frontier Rivals",
+      "Teammates": "Trail Partners"
+    },
+    "contexts": [
+      {
+        "id": "travel",
+        "name": "Shared Expedition"
+      },
+      {
+        "id": "old_treaty",
+        "name": "Historical Accord"
+      },
+      {
+        "id": "friends",
+        "name": "Trusted Companions"
+      },
+      {
+        "id": "rivals",
+        "name": "Frontier Rivals"
+      },
+      {
+        "id": "mentor",
+        "name": "Mentor and Trainee"
+      },
+      {
+        "id": "shared_lore",
+        "name": "Shared Records"
+      },
+      {
+        "id": "homeland",
+        "name": "Shared Refuge"
+      },
+      {
+        "id": "expedition",
+        "name": "Trail Partners"
+      }
+    ],
+    "bonuses": {
+      "Friends": {
+        "defense": 0.03,
+        "initiative": 0.02
+      },
+      "Rivals": {
+        "attack": 0.03
+      }
+    },
+    "training_routes": [
+      "vesper_archive",
+      "ferry_inquiry"
+    ]
+  },
+  "duels": {
+    "enabled": true,
+    "bounty_slots": [
+      "street"
+    ],
+    "weekly_slots": [
+      "limited"
+    ]
+  },
+  "resource_pressure": {
+    "resolve": "resolve",
+    "dread": "dread",
+    "max_accuracy_penalty": 0.12,
+    "max_initiative_penalty": 0.12,
+    "max_control_vulnerability": 0.1,
+    "max_resolve_resistance": 0.1
+  },
+  "time_states": {
+    "enabled": true,
+    "states": [
+      {
+        "id": "dawn",
+        "name": "Dawn",
+        "mods": {
+          "accuracy": 0.015
+        },
+        "resource_regen": {
+          "resolve": 1
+        }
+      },
+      {
+        "id": "daylight",
+        "name": "Daylight",
+        "mods": {
+          "accuracy": 0.02
+        },
+        "species": {
+          "nightkin": {
+            "mods": {
+              "initiative": -0.025
+            }
+          },
+          "vampires": {
+            "mods": {
+              "initiative": -0.025
+            }
+          }
+        }
+      },
+      {
+        "id": "dusk",
+        "name": "Dusk",
+        "mods": {
+          "initiative": 0.015
+        },
+        "species": {
+          "humans": {
+            "mods": {
+              "accuracy": 0.02
+            }
+          }
+        }
+      },
+      {
+        "id": "midnight",
+        "name": "Midnight",
+        "mods": {
+          "accuracy": -0.015
+        },
+        "species": {
+          "specters": {
+            "mods": {
+              "defense": 0.03
+            }
+          },
+          "nightkin": {
+            "mods": {
+              "initiative": 0.025
+            }
+          }
+        }
+      },
+      {
+        "id": "new_moon",
+        "name": "New Moon",
+        "mods": {
+          "accuracy": -0.02
+        },
+        "species": {
+          "riftborn": {
+            "mods": {
+              "evasion": 0.02
+            }
+          }
+        }
+      },
+      {
+        "id": "full_moon",
+        "name": "Full Moon",
+        "mods": {
+          "initiative": 0.01
+        },
+        "species": {
+          "skinshifters": {
+            "mods": {
+              "status_resistance": 0.03
+            }
+          },
+          "vampires": {
+            "mods": {
+              "initiative": 0.02
+            }
+          }
+        }
+      },
+      {
+        "id": "blood_moon",
+        "name": "Blood Moon",
+        "mods": {
+          "status_resistance": -0.015
+        },
+        "species": {
+          "nightkin": {
+            "mods": {
+              "status_resistance": 0.025
+            }
+          },
+          "revenants": {
+            "mods": {
+              "defense": 0.02
+            }
+          }
+        },
+        "resource_regen": {
+          "dread": 1
+        }
+      },
+      {
+        "id": "black_sundown",
+        "name": "Black Sundown",
+        "mods": {
+          "initiative": -0.02
+        },
+        "species": {
+          "riftborn": {
+            "mods": {
+              "defense": 0.03
+            }
+          },
+          "specters": {
+            "mods": {
+              "status_resistance": 0.025
+            }
+          }
+        },
+        "resource_regen": {
+          "dread": 1,
+          "resolve": -1
+        }
+      }
+    ],
+    "scene_states": {
+      "mercys_end": [
+        "dawn",
+        "daylight",
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "mercy_saloon": [
+        "dawn",
+        "daylight",
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "mercys_outskirts": [
+        "dawn",
+        "daylight",
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "blackwater_crossing": [
+        "dawn",
+        "daylight",
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "river_ferry": [
+        "dawn",
+        "daylight",
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "blackwater_depot": [
+        "dawn",
+        "daylight",
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "hollow_creek": [
+        "dawn",
+        "daylight",
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "whispering_mine": [
+        "dawn",
+        "daylight",
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "mine_depths": [
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "widows_rest": [
+        "dawn",
+        "daylight",
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "widows_manor": [
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "bone_orchard": [
+        "dawn",
+        "daylight",
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "ashfall_junction": [
+        "dawn",
+        "daylight",
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "ashfall_prison": [
+        "dawn",
+        "daylight",
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "coal_yard": [
+        "dawn",
+        "daylight",
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "saint_vespers_reach": [
+        "dawn",
+        "daylight",
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "saint_vespers_crypt": [
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "hollow_churchyard": [
+        "dawn",
+        "daylight",
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "deadlight_canyon": [
+        "dawn",
+        "daylight",
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "desert_ridge": [
+        "dawn",
+        "daylight",
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "canyon_pass": [
+        "dawn",
+        "daylight",
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "crows_hollow": [
+        "dawn",
+        "daylight",
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "forgotten_cemetery": [
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "hollow_caverns": [
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "ironveil_station": [
+        "dawn",
+        "daylight",
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "abandoned_station": [
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "midnight_train": [
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "last_frontier": [
+        "dawn",
+        "daylight",
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "black_sundown_gate": [
+        "black_sundown"
+      ],
+      "horizon_road": [
+        "dawn",
+        "daylight",
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "pale_court_manor": [
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "blood_moon_ridge": [
+        "blood_moon",
+        "full_moon"
+      ],
+      "moonlit_ravine": [
+        "dawn",
+        "daylight",
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "haunted_farm": [
+        "dawn",
+        "daylight",
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "lantern_camp": [
+        "dawn",
+        "daylight",
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "frontier_market": [
+        "dawn",
+        "daylight",
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "hideout": [
+        "dawn",
+        "daylight",
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "dusty_trail": [
+        "dawn",
+        "daylight",
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "duel_square": [
+        "dawn",
+        "daylight",
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ],
+      "rift_crossing": [
+        "dawn",
+        "daylight",
+        "dusk",
+        "midnight",
+        "new_moon",
+        "full_moon"
+      ]
+    }
+  },
+  "expedition_vehicles": {
+    "enabled": true,
+    "name": "Trail Transports",
+    "singular": "Transport",
+    "starter_type": "trail_horse",
+    "max_level": 30,
+    "max_owned": 8,
+    "stats_labels": {
+      "durability": "Travel Stability",
+      "speed": "Travel Pace",
+      "maneuver": "Mobility",
+      "cargo": "Storage",
+      "crew": "Party Capacity",
+      "armament": "Protection Rating"
+    },
+    "types": [
+      {
+        "id": "trail_horse",
+        "name": "Trail Horse",
+        "description": "Trail Horse: an abstract frontier expedition transport option.",
+        "quality": 1,
+        "min_level": 1,
+        "cost": {
+          "promotion": 0,
+          "materials": {}
+        },
+        "stats": {
+          "durability": 45,
+          "speed": 70,
+          "maneuver": 68,
+          "cargo": 24,
+          "crew": 2,
+          "armament": 22
+        },
+        "portrait_prompt": "A sturdy fictional frontier riding horse in a calm natural pose, weathered decorative travel tack. Full side view, fictional Gothic-Western illustration, no technical diagram or labels."
+      },
+      {
+        "id": "travel_coach",
+        "name": "Travel Coach",
+        "description": "Travel Coach: an abstract frontier expedition transport option.",
+        "quality": 2,
+        "min_level": 1,
+        "cost": {
+          "promotion": 25,
+          "materials": {
+            "trade_goods": 4,
+            "iron_marks": 2,
+            "cloth": 2
+          }
+        },
+        "stats": {
+          "durability": 54,
+          "speed": 55,
+          "maneuver": 47,
+          "cargo": 56,
+          "crew": 3,
+          "armament": 28
+        },
+        "portrait_prompt": "A fictional period-inspired horse-drawn wooden travel coach, weathered fabric and brass ornaments. Full side view, fictional Gothic-Western illustration, no technical diagram or labels."
+      },
+      {
+        "id": "supply_wagon",
+        "name": "Supply Wagon",
+        "description": "Supply Wagon: an abstract frontier expedition transport option.",
+        "quality": 3,
+        "min_level": 3,
+        "cost": {
+          "promotion": 60,
+          "materials": {
+            "trade_goods": 6,
+            "iron_marks": 3,
+            "cloth": 3
+          }
+        },
+        "stats": {
+          "durability": 68,
+          "speed": 43,
+          "maneuver": 37,
+          "cargo": 82,
+          "crew": 4,
+          "armament": 40
+        },
+        "portrait_prompt": "A fictional frontier wooden supply wagon with closed parcels and canvas cover. Full side view, fictional Gothic-Western illustration, no technical diagram or labels."
+      },
+      {
+        "id": "rail_carriage",
+        "name": "Rail Carriage",
+        "description": "Rail Carriage: an abstract frontier expedition transport option.",
+        "quality": 4,
+        "min_level": 7,
+        "cost": {
+          "promotion": 125,
+          "materials": {
+            "trade_goods": 8,
+            "iron_marks": 4,
+            "cloth": 4
+          }
+        },
+        "stats": {
+          "durability": 75,
+          "speed": 71,
+          "maneuver": 42,
+          "cargo": 78,
+          "crew": 5,
+          "armament": 50
+        },
+        "portrait_prompt": "A fictional weathered nineteenth-century passenger railway carriage in a cinematic frontier scene. Full side view, fictional Gothic-Western illustration, no technical diagram or labels."
+      },
+      {
+        "id": "lantern_carriage",
+        "name": "Lantern Carriage",
+        "description": "Lantern Carriage: an abstract frontier expedition transport option.",
+        "quality": 5,
+        "min_level": 12,
+        "cost": {
+          "promotion": 220,
+          "materials": {
+            "trade_goods": 10,
+            "iron_marks": 5,
+            "cloth": 5
+          }
+        },
+        "stats": {
+          "durability": 84,
+          "speed": 75,
+          "maneuver": 52,
+          "cargo": 83,
+          "crew": 6,
+          "armament": 58
+        },
+        "portrait_prompt": "A fictional dark Gothic-Western railway carriage, soft pale blue supernatural lantern glow. Full side view, fictional Gothic-Western illustration, no technical diagram or labels."
+      },
+      {
+        "id": "horizon_carriage",
+        "name": "Horizon Carriage",
+        "description": "Horizon Carriage: an abstract frontier expedition transport option.",
+        "quality": 6,
+        "min_level": 18,
+        "cost": {
+          "promotion": 380,
+          "materials": {
+            "trade_goods": 12,
+            "iron_marks": 6,
+            "cloth": 6
+          }
+        },
+        "stats": {
+          "durability": 92,
+          "speed": 82,
+          "maneuver": 62,
+          "cargo": 88,
+          "crew": 7,
+          "armament": 64
+        },
+        "portrait_prompt": "A fictional ornate ghostly frontier railway carriage with weathered dark wood and subtle translucent edges. Full side view, fictional Gothic-Western illustration, no technical diagram or labels."
+      }
+    ],
+    "slots": [
+      {
+        "id": "shelter",
+        "name": "Shelter"
+      },
+      {
+        "id": "comfort",
+        "name": "Comfort"
+      },
+      {
+        "id": "supplies",
+        "name": "Supplies"
+      },
+      {
+        "id": "signal",
+        "name": "Signals"
+      },
+      {
+        "id": "storage",
+        "name": "Storage"
+      },
+      {
+        "id": "travel_ward",
+        "name": "Travel Ward"
+      }
+    ],
+    "equipment": [
+      {
+        "id": "weathered_cover",
+        "name": "Weathered Cover",
+        "slot": "shelter",
+        "description": "Weathered Cover: abstract expedition stat bonus, not a practical modification.",
+        "min_level": 1,
+        "cost": {
+          "promotion": 8,
+          "materials": {
+            "trade_goods": 2,
+            "cloth": 1
+          }
+        },
+        "bonuses": {
+          "durability": 5
+        }
+      },
+      {
+        "id": "quiet_cushions",
+        "name": "Quiet Cushions",
+        "slot": "comfort",
+        "description": "Quiet Cushions: abstract expedition stat bonus, not a practical modification.",
+        "min_level": 1,
+        "cost": {
+          "promotion": 11,
+          "materials": {
+            "trade_goods": 2,
+            "cloth": 1
+          }
+        },
+        "bonuses": {
+          "maneuver": 4
+        }
+      },
+      {
+        "id": "travel_bundle",
+        "name": "Travel Bundle",
+        "slot": "supplies",
+        "description": "Travel Bundle: abstract expedition stat bonus, not a practical modification.",
+        "min_level": 1,
+        "cost": {
+          "promotion": 14,
+          "materials": {
+            "trade_goods": 2,
+            "cloth": 1
+          }
+        },
+        "bonuses": {
+          "cargo": 5
+        }
+      },
+      {
+        "id": "signal_lantern",
+        "name": "Signal Lantern",
+        "slot": "signal",
+        "description": "Signal Lantern: abstract expedition stat bonus, not a practical modification.",
+        "min_level": 2,
+        "cost": {
+          "promotion": 17,
+          "materials": {
+            "trade_goods": 3,
+            "cloth": 1
+          }
+        },
+        "bonuses": {
+          "speed": 4
+        }
+      },
+      {
+        "id": "parcel_rack",
+        "name": "Parcel Rack",
+        "slot": "storage",
+        "description": "Parcel Rack: abstract expedition stat bonus, not a practical modification.",
+        "min_level": 2,
+        "cost": {
+          "promotion": 20,
+          "materials": {
+            "trade_goods": 3,
+            "cloth": 1
+          }
+        },
+        "bonuses": {
+          "cargo": 7
+        }
+      },
+      {
+        "id": "pale_ward",
+        "name": "Pale Ward",
+        "slot": "travel_ward",
+        "description": "Pale Ward: abstract expedition stat bonus, not a practical modification.",
+        "min_level": 2,
+        "cost": {
+          "promotion": 23,
+          "materials": {
+            "trade_goods": 3,
+            "cloth": 1
+          }
+        },
+        "bonuses": {
+          "armament": 5
+        }
+      },
+      {
+        "id": "shelter_canvas",
+        "name": "Shelter Canvas",
+        "slot": "shelter",
+        "description": "Shelter Canvas: abstract expedition stat bonus, not a practical modification.",
+        "min_level": 3,
+        "cost": {
+          "promotion": 26,
+          "materials": {
+            "trade_goods": 4,
+            "cloth": 1
+          }
+        },
+        "bonuses": {
+          "durability": 8
+        }
+      },
+      {
+        "id": "padded_rest",
+        "name": "Padded Rest",
+        "slot": "comfort",
+        "description": "Padded Rest: abstract expedition stat bonus, not a practical modification.",
+        "min_level": 3,
+        "cost": {
+          "promotion": 29,
+          "materials": {
+            "trade_goods": 4,
+            "cloth": 1
+          }
+        },
+        "bonuses": {
+          "maneuver": 7
+        }
+      },
+      {
+        "id": "shared_reserve",
+        "name": "Shared Reserve",
+        "slot": "supplies",
+        "description": "Shared Reserve: abstract expedition stat bonus, not a practical modification.",
+        "min_level": 4,
+        "cost": {
+          "promotion": 32,
+          "materials": {
+            "trade_goods": 4,
+            "cloth": 1
+          }
+        },
+        "bonuses": {
+          "cargo": 8
+        }
+      },
+      {
+        "id": "ghostlight_signal",
+        "name": "Ghostlight Signal",
+        "slot": "signal",
+        "description": "Ghostlight Signal: abstract expedition stat bonus, not a practical modification.",
+        "min_level": 4,
+        "cost": {
+          "promotion": 35,
+          "materials": {
+            "trade_goods": 5,
+            "cloth": 1
+          }
+        },
+        "bonuses": {
+          "speed": 7
+        }
+      },
+      {
+        "id": "sealed_chest",
+        "name": "Sealed Chest",
+        "slot": "storage",
+        "description": "Sealed Chest: abstract expedition stat bonus, not a practical modification.",
+        "min_level": 4,
+        "cost": {
+          "promotion": 38,
+          "materials": {
+            "trade_goods": 5,
+            "cloth": 1
+          }
+        },
+        "bonuses": {
+          "cargo": 9
+        }
+      },
+      {
+        "id": "silver_ward",
+        "name": "Silver Ward",
+        "slot": "travel_ward",
+        "description": "Silver Ward: abstract expedition stat bonus, not a practical modification.",
+        "min_level": 5,
+        "cost": {
+          "promotion": 41,
+          "materials": {
+            "trade_goods": 5,
+            "cloth": 1
+          }
+        },
+        "bonuses": {
+          "armament": 8
+        }
+      }
+    ],
+    "roles": [
+      {
+        "id": "guide",
+        "name": "Guide",
+        "attributes": [
+          "perception",
+          "intelligence"
+        ],
+        "classes": [
+          "tracker",
+          "drifter",
+          "prospector"
+        ],
+        "benefit": "duration",
+        "weight": 0.09
+      },
+      {
+        "id": "quartermaster",
+        "name": "Quartermaster",
+        "attributes": [
+          "intelligence",
+          "perception"
+        ],
+        "classes": [
+          "frontier_doctor",
+          "blacksmith",
+          "alchemist"
+        ],
+        "benefit": "reward",
+        "weight": 0.08
+      },
+      {
+        "id": "lookout",
+        "name": "Lookout",
+        "attributes": [
+          "perception",
+          "agility"
+        ],
+        "classes": [
+          "night_hunter",
+          "sharpshooter",
+          "bounty_hunter"
+        ],
+        "benefit": "success",
+        "weight": 0.08
+      },
+      {
+        "id": "keeper",
+        "name": "Record Keeper",
+        "attributes": [
+          "intelligence",
+          "willpower"
+        ],
+        "classes": [
+          "undertaker",
+          "occultist",
+          "spirit_medium"
+        ],
+        "benefit": "materials",
+        "weight": 0.08
+      },
+      {
+        "id": "guardian",
+        "name": "Guardian",
+        "attributes": [
+          "strength",
+          "vitality"
+        ],
+        "classes": [
+          "marshal",
+          "railway_guard",
+          "gravekeeper"
+        ],
+        "benefit": "success",
+        "weight": 0.1
+      },
+      {
+        "id": "observer",
+        "name": "Observer",
+        "attributes": [
+          "perception",
+          "intelligence"
+        ],
+        "classes": [
+          "preacher",
+          "exorcist",
+          "rift_walker"
+        ],
+        "benefit": "event",
+        "weight": 0.06
+      }
+    ],
+    "events": [
+      {
+        "id": "found_record",
+        "name": "Found Record",
+        "description": "A fictional traveler shares a lost register copy.",
+        "kind": "bonus",
+        "reward_bonus": 0.14,
+        "material_bonus": 0.12,
+        "success_bonus": 0.03,
+        "weight": 8.0
+      },
+      {
+        "id": "quiet_road",
+        "name": "Quiet Road",
+        "description": "A peaceful stretch allows the party to conserve reserves.",
+        "kind": "bonus",
+        "reward_bonus": 0.05,
+        "material_bonus": 0.07,
+        "success_bonus": 0.06,
+        "weight": 8.0
+      },
+      {
+        "id": "strange_echo",
+        "name": "Strange Echo",
+        "description": "A harmless apparition reveals a different account of the road.",
+        "kind": "neutral",
+        "reward_bonus": 0.03,
+        "material_bonus": 0.04,
+        "success_bonus": 0.0,
+        "weight": 6.0
+      },
+      {
+        "id": "unexpected_delay",
+        "name": "Unexpected Delay",
+        "description": "The travelers pause to compare contradictory route records.",
+        "kind": "hazard",
+        "reward_bonus": -0.08,
+        "material_bonus": -0.04,
+        "success_bonus": -0.06,
+        "weight": 5.0
+      }
+    ]
+  },
+  "nemesis": {
+    "enabled": true,
+    "max_rivals": 8,
+    "max_stage": 5,
+    "background": "duel_square",
+    "rank": 1,
+    "level": 1,
+    "stage_levels": 3,
+    "ally_count": 1,
+    "alias_prefixes": [
+      "Pale",
+      "Silent",
+      "Dust",
+      "Ash",
+      "Iron",
+      "Hollow",
+      "Moonlit",
+      "Silver",
+      "Midnight",
+      "Widowed",
+      "Quiet",
+      "Lost"
+    ],
+    "alias_suffixes": [
+      "Watcher",
+      "Drifter",
+      "Warden",
+      "Witness",
+      "Traveler",
+      "Keeper",
+      "Rival",
+      "Echo",
+      "Rover",
+      "Guide"
+    ],
+    "reward": {
+      "promotion": 15,
+      "training": 20,
+      "xp": 70,
+      "materials": {
+        "trade_goods": 4,
+        "old_coins": 2,
+        "ward_tokens": 1
+      },
+      "tokens": {}
+    },
+    "portrait_hint": "Original fictional Gothic-Western frontier rival, precise preassigned supernatural or human morphology and period attire, visibly the same individual, weathered sepia lighting, no graphic injuries.",
+    "story_hint": "An independent fictional rival seeking an alternate account of the Black Sundown. Their name and original identity remain intact as new abstract supernatural marks appear."
+  },
+  "crises": {
+    "enabled": true,
+    "max_active": 3,
+    "max_stages": 5,
+    "templates": [
+      {
+        "id": "crisis_mercy",
+        "name": "Mercy's End Disturbance",
+        "description": "Mercy is a small settlement that still maintains an open refuge and a public register after the Black Sundown.",
+        "stages": [
+          {
+            "id": "mercy_stage_1",
+            "name": "Mercy's End: First Report",
+            "description": "First Report: investigate conflicting accounts in Mercy's End.",
+            "scenes": [
+              "mercys_end",
+              "mercys_end"
+            ],
+            "rank": 1,
+            "level": 3,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "mercy_stage_2",
+            "name": "Mercy's End: Missing Record",
+            "description": "Missing Record: investigate conflicting accounts in Mercy's End.",
+            "scenes": [
+              "mercys_end",
+              "mercys_end"
+            ],
+            "rank": 1,
+            "level": 6,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "mercy_stage_3",
+            "name": "Mercy's End: Final Witness",
+            "description": "Final Witness: investigate conflicting accounts in Mercy's End.",
+            "scenes": [
+              "mercys_end",
+              "mercys_end"
+            ],
+            "rank": 2,
+            "level": 6,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48,
+            "boss_ids": [
+              "frontier_pale_marshal"
+            ],
+            "boss_tier": "street"
+          }
+        ],
+        "reward": {
+          "promotion": 25,
+          "training": 35,
+          "xp": 120,
+          "materials": {
+            "trade_goods": 3,
+            "ward_tokens": 1,
+            "relic_dust": 1
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_blackwater",
+        "name": "Blackwater Crossing Disturbance",
+        "description": "An isolated crossing where independent ferrymen and travelers protect a disputed route along the river.",
+        "stages": [
+          {
+            "id": "blackwater_stage_1",
+            "name": "Blackwater Crossing: First Report",
+            "description": "First Report: investigate conflicting accounts in Blackwater Crossing.",
+            "scenes": [
+              "blackwater_crossing",
+              "river_ferry"
+            ],
+            "rank": 1,
+            "level": 12,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 49
+          },
+          {
+            "id": "blackwater_stage_2",
+            "name": "Blackwater Crossing: Missing Record",
+            "description": "Missing Record: investigate conflicting accounts in Blackwater Crossing.",
+            "scenes": [
+              "blackwater_crossing",
+              "river_ferry"
+            ],
+            "rank": 1,
+            "level": 15,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 49
+          },
+          {
+            "id": "blackwater_stage_3",
+            "name": "Blackwater Crossing: Final Witness",
+            "description": "Final Witness: investigate conflicting accounts in Blackwater Crossing.",
+            "scenes": [
+              "blackwater_crossing",
+              "river_ferry"
+            ],
+            "rank": 2,
+            "level": 13,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 49,
+            "boss_ids": [
+              "frontier_ferryman_echoes"
+            ],
+            "boss_tier": "street"
+          }
+        ],
+        "reward": {
+          "promotion": 32,
+          "training": 43,
+          "xp": 150,
+          "materials": {
+            "trade_goods": 4,
+            "ward_tokens": 1,
+            "relic_dust": 1
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_hollow_creek",
+        "name": "Hollow Creek Disturbance",
+        "description": "An abandoned mining settlement whose recovered records contain the first traces of the Black Sundown.",
+        "stages": [
+          {
+            "id": "hollow_creek_stage_1",
+            "name": "Hollow Creek: First Report",
+            "description": "First Report: investigate conflicting accounts in Hollow Creek.",
+            "scenes": [
+              "hollow_creek",
+              "mine_depths"
+            ],
+            "rank": 2,
+            "level": 21,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 50
+          },
+          {
+            "id": "hollow_creek_stage_2",
+            "name": "Hollow Creek: Missing Record",
+            "description": "Missing Record: investigate conflicting accounts in Hollow Creek.",
+            "scenes": [
+              "hollow_creek",
+              "mine_depths"
+            ],
+            "rank": 2,
+            "level": 24,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 50
+          },
+          {
+            "id": "hollow_creek_stage_3",
+            "name": "Hollow Creek: Final Witness",
+            "description": "Final Witness: investigate conflicting accounts in Hollow Creek.",
+            "scenes": [
+              "hollow_creek",
+              "mine_depths"
+            ],
+            "rank": 2,
+            "level": 20,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 50,
+            "boss_ids": [
+              "frontier_choir_beneath"
+            ],
+            "boss_tier": "street"
+          }
+        ],
+        "reward": {
+          "promotion": 39,
+          "training": 51,
+          "xp": 180,
+          "materials": {
+            "trade_goods": 5,
+            "ward_tokens": 1,
+            "relic_dust": 1
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_widows_rest",
+        "name": "Widow's Rest Disturbance",
+        "description": "A quiet orchard settlement where long-held traditions of remembrance conceal a disputed inheritance.",
+        "stages": [
+          {
+            "id": "widows_rest_stage_1",
+            "name": "Widow's Rest: First Report",
+            "description": "First Report: investigate conflicting accounts in Widow's Rest.",
+            "scenes": [
+              "widows_rest",
+              "midnight_train"
+            ],
+            "rank": 2,
+            "level": 30,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 51
+          },
+          {
+            "id": "widows_rest_stage_2",
+            "name": "Widow's Rest: Missing Record",
+            "description": "Missing Record: investigate conflicting accounts in Widow's Rest.",
+            "scenes": [
+              "widows_rest",
+              "midnight_train"
+            ],
+            "rank": 2,
+            "level": 33,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 51
+          },
+          {
+            "id": "widows_rest_stage_3",
+            "name": "Widow's Rest: Final Witness",
+            "description": "Final Witness: investigate conflicting accounts in Widow's Rest.",
+            "scenes": [
+              "widows_rest",
+              "midnight_train"
+            ],
+            "rank": 3,
+            "level": 27,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 51,
+            "boss_ids": [
+              "frontier_hollow_conductor"
+            ],
+            "boss_tier": "street"
+          }
+        ],
+        "reward": {
+          "promotion": 46,
+          "training": 59,
+          "xp": 210,
+          "materials": {
+            "trade_goods": 6,
+            "ward_tokens": 2,
+            "relic_dust": 2
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_ashfall",
+        "name": "Ashfall Junction Disturbance",
+        "description": "A deserted rail junction whose records reveal unexplained inconsistencies in the schedules.",
+        "stages": [
+          {
+            "id": "ashfall_stage_1",
+            "name": "Ashfall Junction: First Report",
+            "description": "First Report: investigate conflicting accounts in Ashfall Junction.",
+            "scenes": [
+              "ashfall_junction",
+              "deadlight_canyon"
+            ],
+            "rank": 3,
+            "level": 39,
+            "size": 3,
+            "difficulty": "hard",
+            "round_limit": 52
+          },
+          {
+            "id": "ashfall_stage_2",
+            "name": "Ashfall Junction: Missing Record",
+            "description": "Missing Record: investigate conflicting accounts in Ashfall Junction.",
+            "scenes": [
+              "ashfall_junction",
+              "deadlight_canyon"
+            ],
+            "rank": 3,
+            "level": 42,
+            "size": 3,
+            "difficulty": "hard",
+            "round_limit": 52
+          },
+          {
+            "id": "ashfall_stage_3",
+            "name": "Ashfall Junction: Final Witness",
+            "description": "Final Witness: investigate conflicting accounts in Ashfall Junction.",
+            "scenes": [
+              "ashfall_junction",
+              "deadlight_canyon"
+            ],
+            "rank": 3,
+            "level": 34,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 52,
+            "boss_ids": [
+              "frontier_ashen_giant"
+            ],
+            "boss_tier": "street"
+          }
+        ],
+        "reward": {
+          "promotion": 53,
+          "training": 67,
+          "xp": 240,
+          "materials": {
+            "trade_goods": 7,
+            "ward_tokens": 2,
+            "relic_dust": 2
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_vesper",
+        "name": "Saint Vesper's Reach Disturbance",
+        "description": "An isolated chapel settlement preserving a record of people who survived the strange night.",
+        "stages": [
+          {
+            "id": "vesper_stage_1",
+            "name": "Saint Vesper's Reach: First Report",
+            "description": "First Report: investigate conflicting accounts in Saint Vesper's Reach.",
+            "scenes": [
+              "saint_vespers_reach",
+              "saint_vespers_crypt"
+            ],
+            "rank": 3,
+            "level": 48,
+            "size": 3,
+            "difficulty": "hard",
+            "round_limit": 53
+          },
+          {
+            "id": "vesper_stage_2",
+            "name": "Saint Vesper's Reach: Missing Record",
+            "description": "Missing Record: investigate conflicting accounts in Saint Vesper's Reach.",
+            "scenes": [
+              "saint_vespers_reach",
+              "saint_vespers_crypt"
+            ],
+            "rank": 3,
+            "level": 50,
+            "size": 3,
+            "difficulty": "hard",
+            "round_limit": 53
+          },
+          {
+            "id": "vesper_stage_3",
+            "name": "Saint Vesper's Reach: Final Witness",
+            "description": "Final Witness: investigate conflicting accounts in Saint Vesper's Reach.",
+            "scenes": [
+              "saint_vespers_reach",
+              "saint_vespers_crypt"
+            ],
+            "rank": 3,
+            "level": 41,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 53,
+            "boss_ids": [
+              "frontier_lantern_keeper"
+            ],
+            "boss_tier": "street"
+          }
+        ],
+        "reward": {
+          "promotion": 60,
+          "training": 75,
+          "xp": 270,
+          "materials": {
+            "trade_goods": 8,
+            "ward_tokens": 2,
+            "relic_dust": 2
+          },
+          "tokens": {
+            "elite": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_deadlight",
+        "name": "Deadlight Canyon Disturbance",
+        "description": "An isolated canyon region where conflicting accounts of shifting shadows lead investigators along the empty paths.",
+        "stages": [
+          {
+            "id": "deadlight_stage_1",
+            "name": "Deadlight Canyon: First Report",
+            "description": "First Report: investigate conflicting accounts in Deadlight Canyon.",
+            "scenes": [
+              "deadlight_canyon",
+              "ashfall_junction"
+            ],
+            "rank": 4,
+            "level": 57,
+            "size": 4,
+            "difficulty": "hard",
+            "round_limit": 54
+          },
+          {
+            "id": "deadlight_stage_2",
+            "name": "Deadlight Canyon: Missing Record",
+            "description": "Missing Record: investigate conflicting accounts in Deadlight Canyon.",
+            "scenes": [
+              "deadlight_canyon",
+              "ashfall_junction"
+            ],
+            "rank": 4,
+            "level": 60,
+            "size": 4,
+            "difficulty": "hard",
+            "round_limit": 54
+          },
+          {
+            "id": "deadlight_stage_3",
+            "name": "Deadlight Canyon: Final Witness",
+            "description": "Final Witness: investigate conflicting accounts in Deadlight Canyon.",
+            "scenes": [
+              "deadlight_canyon",
+              "ashfall_junction"
+            ],
+            "rank": 4,
+            "level": 48,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 54,
+            "boss_ids": [
+              "frontier_ironveil_warden"
+            ],
+            "boss_tier": "street"
+          }
+        ],
+        "reward": {
+          "promotion": 67,
+          "training": 83,
+          "xp": 300,
+          "materials": {
+            "trade_goods": 9,
+            "ward_tokens": 3,
+            "relic_dust": 3
+          },
+          "tokens": {
+            "elite": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_crow",
+        "name": "Crow's Hollow Disturbance",
+        "description": "A hamlet where careful witnesses preserve the names of the missing without assigning blame to their families.",
+        "stages": [
+          {
+            "id": "crow_stage_1",
+            "name": "Crow's Hollow: First Report",
+            "description": "First Report: investigate conflicting accounts in Crow's Hollow.",
+            "scenes": [
+              "crows_hollow",
+              "pale_court_manor"
+            ],
+            "rank": 4,
+            "level": 66,
+            "size": 4,
+            "difficulty": "hard",
+            "round_limit": 55
+          },
+          {
+            "id": "crow_stage_2",
+            "name": "Crow's Hollow: Missing Record",
+            "description": "Missing Record: investigate conflicting accounts in Crow's Hollow.",
+            "scenes": [
+              "crows_hollow",
+              "pale_court_manor"
+            ],
+            "rank": 4,
+            "level": 69,
+            "size": 4,
+            "difficulty": "hard",
+            "round_limit": 55
+          },
+          {
+            "id": "crow_stage_3",
+            "name": "Crow's Hollow: Final Witness",
+            "description": "Final Witness: investigate conflicting accounts in Crow's Hollow.",
+            "scenes": [
+              "crows_hollow",
+              "pale_court_manor"
+            ],
+            "rank": 4,
+            "level": 55,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 55,
+            "boss_ids": [
+              "frontier_nameless_widow"
+            ],
+            "boss_tier": "street"
+          }
+        ],
+        "reward": {
+          "promotion": 74,
+          "training": 91,
+          "xp": 330,
+          "materials": {
+            "trade_goods": 10,
+            "ward_tokens": 3,
+            "relic_dust": 3
+          },
+          "tokens": {
+            "elite": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_ironveil",
+        "name": "Ironveil Station Disturbance",
+        "description": "A quiet station where travelers exchange independent copies of logs from the ghost railway.",
+        "stages": [
+          {
+            "id": "ironveil_stage_1",
+            "name": "Ironveil Station: First Report",
+            "description": "First Report: investigate conflicting accounts in Ironveil Station.",
+            "scenes": [
+              "ironveil_station",
+              "blood_moon_ridge"
+            ],
+            "rank": 5,
+            "level": 75,
+            "size": 4,
+            "difficulty": "hard",
+            "round_limit": 56
+          },
+          {
+            "id": "ironveil_stage_2",
+            "name": "Ironveil Station: Missing Record",
+            "description": "Missing Record: investigate conflicting accounts in Ironveil Station.",
+            "scenes": [
+              "ironveil_station",
+              "blood_moon_ridge"
+            ],
+            "rank": 5,
+            "level": 78,
+            "size": 4,
+            "difficulty": "hard",
+            "round_limit": 56
+          },
+          {
+            "id": "ironveil_stage_3",
+            "name": "Ironveil Station: Final Witness",
+            "description": "Final Witness: investigate conflicting accounts in Ironveil Station.",
+            "scenes": [
+              "ironveil_station",
+              "blood_moon_ridge"
+            ],
+            "rank": 4,
+            "level": 62,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 56,
+            "boss_ids": [
+              "frontier_blood_moon_witness"
+            ],
+            "boss_tier": "street"
+          }
+        ],
+        "reward": {
+          "promotion": 81,
+          "training": 99,
+          "xp": 360,
+          "materials": {
+            "trade_goods": 11,
+            "ward_tokens": 3,
+            "relic_dust": 3
+          },
+          "tokens": {
+            "elite": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_frontier",
+        "name": "The Last Frontier Disturbance",
+        "description": "A refuge near the unnatural horizon where survivors gather to reconcile contradictory records.",
+        "stages": [
+          {
+            "id": "frontier_stage_1",
+            "name": "The Last Frontier: First Report",
+            "description": "First Report: investigate conflicting accounts in The Last Frontier.",
+            "scenes": [
+              "last_frontier",
+              "black_sundown_gate"
+            ],
+            "rank": 5,
+            "level": 84,
+            "size": 5,
+            "difficulty": "hard",
+            "round_limit": 57
+          },
+          {
+            "id": "frontier_stage_2",
+            "name": "The Last Frontier: Missing Record",
+            "description": "Missing Record: investigate conflicting accounts in The Last Frontier.",
+            "scenes": [
+              "last_frontier",
+              "black_sundown_gate"
+            ],
+            "rank": 5,
+            "level": 87,
+            "size": 5,
+            "difficulty": "hard",
+            "round_limit": 57
+          },
+          {
+            "id": "frontier_stage_3",
+            "name": "The Last Frontier: Final Witness",
+            "description": "Final Witness: investigate conflicting accounts in The Last Frontier.",
+            "scenes": [
+              "last_frontier",
+              "black_sundown_gate"
+            ],
+            "rank": 5,
+            "level": 69,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 57,
+            "boss_ids": [
+              "frontier_passenger_end"
+            ],
+            "boss_tier": "street"
+          }
+        ],
+        "reward": {
+          "promotion": 88,
+          "training": 107,
+          "xp": 390,
+          "materials": {
+            "trade_goods": 12,
+            "ward_tokens": 4,
+            "relic_dust": 4
+          },
+          "tokens": {
+            "elite": 1
+          }
+        }
+      }
+    ]
+  }
+}

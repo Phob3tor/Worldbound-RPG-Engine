@@ -1,14 +1,21 @@
 import random,math,json,copy,re
-from pydantic import BaseModel,Field,ConfigDict
+from pydantic import BaseModel,Field,ConfigDict,field_validator
 from .content import ATTRS,DAMAGE,read,ranks,classes,abilities,settings,max_rank
-from .names import choose_name,name_text
+from .names import choose_name,name_text,choose_alias
 from .faction_rules import faction_id_for_seed
 from .gear_rules import active_set_bonuses
 from .talents import apply_base as apply_talents
 class Biography(BaseModel):
     model_config=ConfigDict(extra="ignore",str_strip_whitespace=True)
     first_name:str=Field(min_length=1,max_length=80)
-    last_name:str=Field(min_length=1,max_length=80)
+    last_name:str=Field(max_length=80)
+    @field_validator("last_name")
+    @classmethod
+    def required_family_name(cls,value):
+        from .names import allows_mononym
+        if not value and not allows_mononym():
+            raise ValueError("Family name required for this module")
+        return value
     alias:str=Field(default="",max_length=100)
     description:str=Field(default="",max_length=1000)
     personality:str=Field(min_length=1,max_length=500)
@@ -25,8 +32,8 @@ def parse_bio(text,assigned=None):
     obj=json.loads(t)
     if not isinstance(obj,dict):raise ValueError("Expected biography JSON object")
     given=obj.get("first_name");family=obj.get("last_name")
-    if isinstance(given,str) and isinstance(family,str) and given.strip() and family.strip():
-        old=f"{given.strip()} {family.strip()}"
+    if isinstance(given,str) and isinstance(family,str) and given.strip() and (family.strip() or not assigned.get("last_name")):
+        old=f"{given.strip()} {family.strip()}".strip()
         new=name_text(assigned)
         if old!=new:
             for field in ("description","biography","motivation","personality","quote"):
@@ -75,7 +82,8 @@ def freeze_ability_access(b):
 
 def ability_compatible(b,ability,always_class=False,allow_legacy=False,resolved_faction=None,compatibility_config=None):
     from .patrons import permits
-    if not permits(b,ability):return False
+    from .anatomy import ability_allowed
+    if not ability_allowed(b,ability) or not permits(b,ability):return False
     if allow_legacy and ability.get("id") in _legacy_ability_access(b):return True
     from .compatibility import allowed
     if not allowed(b,"ability",ability.get("id"),cfg=compatibility_config,faction=resolved_faction):return False
@@ -101,14 +109,14 @@ def _species_foundation(base,overrides,defs):
     explicit_class=bool(overrides.get("archetype"))
     explicit_faction=bool(overrides.get("faction_id"))
     subtype_id=overrides.get("subtype")
-    data={"classes":read("classes"),"species":defs,"compatibility":read("compatibility",{}),"groupings":read("groupings",[])}
+    data={"classes":read("classes"),"species":defs,"compatibility":read("compatibility",{}),"groupings":read("groupings",[]),"anatomy":read("anatomy",{})}
     def entries(fid):
         if fid not in defs:return []
+        if overrides.get("_gender_token") and set(defs[fid].get("gender_weights",{}))=={"unspecified"}:return []
         out=[]
         for t in defs[fid]["subtypes"]:
             if subtype_id and subtype_id!=t["id"]:continue
-            cs=candidates(fid,t["id"],data=data,groups=overrides.get("groups"))
-            if explicit_class:cs={k:w for k,w in cs.items() if k==base["archetype"]}
+            cs=candidates(fid,t["id"],data=data,groups=overrides.get("groups"),only_class=base["archetype"] if explicit_class else None)
             if cs and t["weight"]>0:out.append((t,cs))
         return out
     if faction not in defs:raise ValueError("Invalid faction")
@@ -124,10 +132,15 @@ def _species_foundation(base,overrides,defs):
             base["archetype"]=rng.choices(list(weights),weights=list(weights.values()))[0]
     form=overrides.get("form") or weighted(rng,subtype["forms"])
     if form not in {x["value"] for x in subtype["forms"]}:raise ValueError("Form does not belong to selected subtype")
+    gender_weights=subtype.get("gender_weights",profile.get("gender_weights"))
+    if gender_weights and set(gender_weights)=={"unspecified"}:
+        base["gender"]="unspecified"
+    elif gender_weights and not overrides.get("gender") and not overrides.get("_gender_token"):
+        base["gender"]=rng.choices(list(gender_weights),weights=list(gender_weights.values()))[0]
     base.update(faction_id=faction,species=profile["species"],subtype=subtype["id"],subtype_name=subtype["name"],form=form,
                 actual_age=rng.randint(base["age"],max(base["age"],int(profile.get("actual_age_max",100)))) if profile.get("actual_age_max",100)>100 else base["age"],
-                supernatural_traits=subtype["traits"],name_pool=profile.get("name_pool","human"))
-    choices={**profile.get("appearance",{}),**subtype.get("appearance",{}),**profile.get("form_overrides",{}).get(form,{})}
+                supernatural_traits=subtype["traits"],name_pool=subtype.get("name_pool",profile.get("name_pool","human")))
+    choices={**profile.get("appearance",{}),**subtype.get("appearance",{}),**profile.get("form_overrides",{}).get(form,{}),**subtype.get("form_overrides",{}).get(form,{})}
     for key,items in choices.items():
         base[key]=weighted(rng,items)
     # Freeform ordinary appearance remains editable; supernatural parts obey
@@ -142,6 +155,20 @@ def _species_foundation(base,overrides,defs):
                 if value not in allowed:raise ValueError("Trait incompatible with faction/form: "+key)
             base[key]=value[:150]
     base["supernatural_traits"]=subtype["traits"]+" "+str(base.get("supernatural_traits","")) if base.get("supernatural_traits")!=subtype["traits"] else subtype["traits"]
+    # New individuals inherit only compatible random traits. Keep appearance
+    # fields as strings for existing forms/editors, rather than deleting them.
+    visual_layers=[profile.get("visual",{}),subtype.get("visual",{}),profile.get("form_visuals",{}).get(form,{}),subtype.get("form_visuals",{}).get(form,{})]
+    if any(visual_layers):
+        from .portrait_visual import HUMAN_TRAITS
+        omit=set().union(*(v.get("omit_traits",[]) for v in visual_layers))
+        resolved={k:val for v in visual_layers for k,val in v.items() if k in ("nonhumanoid","genderless")}
+        if resolved.get("nonhumanoid") or _is_nonbiological(profile,subtype):omit.update(HUMAN_TRAITS-set(choices))
+        omit.update(profile.get("omit_portrait_traits",[]));omit.update(subtype.get("omit_portrait_traits",[]))
+        if base["gender"]=="female" and "facial_hair" not in overrides and "facial_hair" not in choices:base["facial_hair"]="clean shaven"
+        appearance_keys=read("appearance")
+        for k in omit:
+            if k in base and k in appearance_keys:base[k]="none"
+    elif base["gender"]=="female" and "facial_hair" not in overrides:base["facial_hair"]="clean shaven"
     # Preserve individualized variation on top of modest faction affinities,
     # and keep all resistances within existing edit/import limits.
     base["status_resistances"]=dict(profile.get("status_resistances",{}))
@@ -149,15 +176,33 @@ def _species_foundation(base,overrides,defs):
     for typ,v in subtype.get("resistances",{}).items():offset[typ]=offset.get(typ,0)+v
     return offset
 
-def foundation(seed,token="standard",overrides=None):
+def foundation(seed,token=None,overrides=None,*,rolled_rank=None,rarity_policy=None):
     r=random.Random(seed);rar=ranks();cl=classes();overrides=dict(overrides or {})
+    # Omitted token plus an authored rank is the historical internal fixture/
+    # custom helper. An explicitly named genuine token must never be able to
+    # override its own rarity, even when called directly outside HTTP.
+    if token is None:token="custom" if overrides.get("rank") not in (None,"") else "standard"
     if isinstance(overrides.get("groups"),dict) and overrides["groups"].get("faction"):
         overrides["faction_id"]=overrides["groups"]["faction"]
     if token not in TOKEN_TYPES:raise ValueError("Unknown token")
-    from .progression import token_definitions
-    minimum=next((x["min_rank"] for x in token_definitions() if x["id"]==token),1)
-    pool=[x for x in rar.values() if x["rank"]>=minimum]
-    rank=r.choices([x["rank"] for x in pool],[max(0,x["weight"]) for x in pool])[0]
+    from .progression import TOKENS
+    ranked_token=token in TOKENS
+    if ranked_token:
+        if overrides.get("rank") not in (None,""):raise ValueError("Rank token rarity cannot be overridden; use a Custom Sandbox recruit")
+        from .recruitment import policy,seeded_rank
+        policies=policy() if rarity_policy is None else rarity_policy
+        rule=policies[token]
+        # Retain exactly one legacy draw from the demographic RNG. Actual
+        # token rarity uses a dedicated integer-ticket stream.
+        r.random()
+        rank=seeded_rank(seed,token,policies) if rolled_rank is None else rolled_rank
+        if not rule.allowed(rank):raise ValueError("Token recruitment rank is outside the configured probability range")
+    else:
+        if rolled_rank is not None:raise ValueError("A ranked token is required")
+        # Custom / gender / class Sandbox tools and authored enemy generation
+        # retain their original unconditioned rarity weights.
+        pool=list(rar.values())
+        rank=r.choices([x["rank"] for x in pool],[max(0,x["weight"]) for x in pool])[0]
     # Random demographics only; explicit token and custom overrides retain priority.
     from .character_rules import DEFAULT_GENDER
     genders=read("character_rules",{}).get("gender_weights",DEFAULT_GENDER)
@@ -173,7 +218,7 @@ def foundation(seed,token="standard",overrides=None):
     if base["archetype"] not in cl or int(base["rank"]) not in rar:raise ValueError("Invalid rank or class")
     base["rank"]=int(base["rank"]);base["original_rank"]=base["rank"];base["age"]=int(base["age"]);base["height"]=int(base["height"])
     if not 18<=base["age"]<=100 or not 120<=base["height"]<=230:raise ValueError("Adult age 18–100 and height 120–230 cm required")
-    species=read("species",{});offset=_species_foundation(base,overrides,species) if species else {}
+    species=read("species",{});offset=_species_foundation(base,{**overrides,"_gender_token":token in ("male","female")},species) if species else {}
     if not species:
         from .compatibility import candidates
         cfg=read("factions",{});fid=overrides.get("faction_id") or faction_id_for_seed(seed)
@@ -191,7 +236,7 @@ def foundation(seed,token="standard",overrides=None):
         if not overrides.get("archetype") and (crdata["compatibility"].get("rules") or base["archetype"] not in weights):base["archetype"]=rr.choices(list(weights),weights=list(weights.values()))[0]
         if cfg.get("assignment")=="explicit":base["faction_id"]=fid
     if base.get("hairstyle")=="bald":base["hair_length"]="shaved"
-    if base["gender"]=="female" and "facial_hair" not in overrides:base["facial_hair"]="clean shaven"
+    if not species and base["gender"]=="female" and "facial_hair" not in overrides:base["facial_hair"]="clean shaven"
     base.setdefault("faction_id",faction_id_for_seed(seed))
     from .groupings import assign_groups
     from .compatibility import state_class_allowed,VERSION,group_choice
@@ -199,6 +244,20 @@ def foundation(seed,token="standard",overrides=None):
     group_overrides=group_choice(base,overrides)
     if group_overrides:overrides={**overrides,"groups":{**overrides.get("groups",{}),**group_overrides}}
     assign_groups(base,overrides)
+    from .age_distribution import assign as assign_age
+    age_assigned=assign_age(base,overrides)
+    # Authored dossier routines preserve the age chosen after class/species.
+    dossier_overrides={**overrides,"age":base["age"]} if age_assigned else overrides
+    from .broadcast_identity import assign as assign_broadcast_identity
+    assign_broadcast_identity(base,dossier_overrides)
+    from .carnival_identity import assign as assign_carnival_identity
+    assign_carnival_identity(base,dossier_overrides)
+    from .neon_identity import assign as assign_neon_identity
+    assign_neon_identity(base,dossier_overrides)
+    from .compatibility import _peek as peek_definition
+    if peek_definition("names",{}).get("sexless"):base["gender"]="unspecified"
+    from .anatomy import assign as assign_anatomy
+    assign_anatomy(base)
     if not state_class_allowed(base):raise ValueError("Invalid class and grouping combination")
     base["compatibility_version"]=VERSION
     rr=random.Random(seed ^ 0xD73D);pref=cl[base["archetype"]]["preferred"]
@@ -212,12 +271,43 @@ def foundation(seed,token="standard",overrides=None):
             growth=sum(x.get("growth_bonus",{}).get(a,0) for x in (ancestry,subtype))
             base["aptitude"][a]=max(1,base["aptitude"][a]+max(-4,min(4,apt)))
             base["growth"][a]=round(base["growth"][a]+max(-.15,min(.15,growth)),3)
+    # Power origins/affiliation modifiers are snapshotted for new individuals,
+    # never retroactively applied to legacy saves. Total optional modifiers are capped.
+    from .groupings import selected_members
+    grouped=selected_members(base)
+    for a in ATTRS:
+        apt=max(-2,min(2,sum(x.get("attribute_bonus",{}).get(a,0) for x in grouped)))
+        growth=max(-.06,min(.06,sum(x.get("growth_bonus",{}).get(a,0) for x in grouped)))
+        if apt:base["aptitude"][a]=max(1,min(30,base["aptitude"][a]+apt))
+        if growth:base["growth"][a]=round(max(.1,min(3,base["growth"][a]+growth)),3)
+    for d in DAMAGE:
+        extra=max(-.25,min(.25,sum(x.get("resistances",{}).get(d,0) for x in grouped)))
+        if extra:offset[d]=offset.get(d,0)+extra
     base["resistances"]={d:round(max(-.5,min(.65,rr.uniform(-.17,.23)+offset.get(d,0))),3) for d in DAMAGE}
     base["training"]={a:0 for a in ATTRS};base["equipment"]={};base["abilities"]={};base["loadout"]=[];base["passives"]=[]
     base["history"]=[];base["combat"]={"battles":0,"wins":0,"damage":0,"healing":0,"kills":0,"crits":0,"uses":{}}
     from .patrons import assign as assign_patron
     assign_patron(base,overrides)
-    base["locked"]=False;base["faction"]="";base.setdefault("faction_id",faction_id_for_seed(seed));return base
+    base["locked"]=False;base["faction"]="";base.setdefault("faction_id",faction_id_for_seed(seed))
+    from .individualization import assign as assign_individualization
+    assign_individualization(base)
+    from .identity_rules import assign as assign_identity
+    assign_identity(base)
+    from .narrative_identity import assign as assign_narrative
+    assign_narrative(base)
+    from .agent_identity import assign as assign_agent
+    assign_agent(base)
+    from .career_identity import assign as assign_career
+    assign_career(base)
+    from .intellectual_identity import assign as assign_intellectual
+    assign_intellectual(base)
+    from .personal_background import assign as assign_background
+    assign_background(base)
+    from .expedition_identity import assign as assign_expedition
+    assign_expedition(base)
+    if ranked_token and (base["rank"]!=rank or base["original_rank"]!=rank):
+        raise ValueError("A character foundation modifier attempted to alter the resolved token rarity")
+    return base
 def _group_context(b):
     from .groupings import group_fields,definitions
     fields=group_fields(b);dims=definitions()
@@ -240,7 +330,11 @@ def _omit_human_traits(profile,subtype=None):
     default=("skin","hair_color","hair_texture","hairstyle","hair_length","facial_hair","freckles","piercing")
     return set(subtype.get("omit_portrait_traits",profile.get("omit_portrait_traits",default)))
 
-def _fiction_facts(b):
+def _fiction_facts(b,include_traits=True):
+    from .micro_subject import enabled as micro_enabled,facts as micro_facts
+    if micro_enabled():return micro_facts(b,include_traits)
+    from .animal_subject import enabled as animal_enabled,facts as animal_facts
+    if animal_enabled():return animal_facts(b,include_traits)
     # All authored appearance, affiliation and individual facts, never numerical RPG stats.
     keys=("gender","age","height","origin","archetype","personality","species","faction_id","subtype","subtype_name","form",
           "supernatural_traits","moral_alignment","motivation","actual_age","occult_marks","horns","wings","fangs","spectral_presence",
@@ -256,17 +350,82 @@ def _fiction_facts(b):
         for key in _omit_human_traits(profile,subtype):clean.pop(key,None)
         clean["nonbiological"]=True;clean["identity_presentation"]=clean.pop("gender",None)
         clean["apparent_age"]=clean.pop("age",None)
+    from .portrait_visual import visual_details
+    visual=visual_details(b)
+    if visual["layers"]:
+        r=visual["resolved"]
+        for k in r["omit_traits"]:clean.pop(k,None)
+        for k,value in visual["traits"].items():
+            if k in clean:clean[k]=value
+        if r.get("genderless") and not _is_nonbiological(profile,subtype):
+            clean["identity_presentation"]=clean.pop("gender",None);clean["sex_anatomy"]="species-specific; no human sex anatomy"
+        clean["visible_anatomy"]=r["anatomy"]+r["details"]
     clean.update(_group_context(b));clean["class_name"]=classes().get(b.get("archetype"),{}).get("name",b.get("archetype",""))
     from .patrons import patron
     patron_def=patron(b)
     if patron_def:clean["patron"]={"name":patron_def["name"],"description":patron_def["description"]}
+    from .frontier_systems import enabled as frontier_facts,binding_def
+    if frontier_facts():
+        pact=binding_def(b)
+        if pact:clean["supernatural_binding"]={k:pact[k] for k in ("name","description","visual") if k in pact}
+        if isinstance(b.get("rival_manifestation"),str):clean["rival_manifestation"]=b["rival_manifestation"][:800]
     if b.get("assigned_name"):clean.update(b["assigned_name"])
-    names=read("names")
+    assigned_alias=choose_alias(b)
+    if assigned_alias is not None:clean["assigned_alias"]=assigned_alias
+    from .individualization import biography_traits
+    immutable_traits=biography_traits(b) if include_traits else []
+    if immutable_traits:
+        clean["character_traits"]=immutable_traits
+        clean["character_traits_rule"]="These are immutable authored characteristics. You may describe them naturally in the biography, but never invent, assign, remove or change any personality traits or game effects."
+    from .compatibility import _peek
+    names=_peek("names",{})
     if names.get("pool_policy")=="strict":
         pool=names.get("pools",{}).get(b.get("name_pool"))
         if not pool:raise ValueError("Missing strict cultural name pool")
         clean["naming_convention"]=pool.get("naming_convention","Retain the assigned composed name.")
-        clean["allowed_aliases"]=pool.get("alias",[])[:32]
+        clean["allowed_aliases"]=([assigned_alias] if assigned_alias else []) if assigned_alias is not None else pool.get("alias",[])[:32]
+    from .identity_rules import bio_facts
+    clean.update(bio_facts(b))
+    from .narrative_identity import bio_facts as narrative_facts,local_facts as narrative_labels,canonical_origin
+    clean.update(narrative_facts(b))
+    if canonical_origin(b):clean["origin"]=narrative_labels(b).get("origin",clean.get("origin"))
+    from .agent_identity import bio_facts as agent_bio
+    clean.update(agent_bio(b))
+    from .career_identity import bio_facts as career_bio
+    clean.update(career_bio(b))
+    from .intellectual_identity import bio_facts as intellectual_bio
+    intel=intellectual_bio(b)
+    if intel:clean.update(intel);clean["origin"]=intel["intellectual_dossier"]["origin"]
+    from .personal_background import bio_facts as personal_bio
+    personal=personal_bio(b)
+    if personal:clean.update(personal);clean["origin"]=personal["personal_dossier"]["origin"]
+    from .expedition_identity import bio_facts as expedition_bio
+    expedition=expedition_bio(b)
+    if expedition:clean.update(expedition);clean["origin"]=expedition["expedition_dossier"]["origin"]
+    from .broadcast_identity import bio_facts as broadcast_bio
+    broadcast=broadcast_bio(b)
+    if broadcast:
+        clean.update(broadcast)
+        clean.pop("actual_age",None) # Legacy numeric field is not time in the signal.
+        if broadcast["broadcast_dossier"].get("visible_age") is None:
+            for k in ("age","apparent_age","height"):clean.pop(k,None)
+    from .carnival_identity import bio_facts as carnival_bio
+    carnival=carnival_bio(b)
+    if carnival:
+        clean.update(carnival)
+        clean.pop("actual_age",None) # Authoritative chronology belongs to the stage dossier.
+        if carnival["carnival_dossier"].get("visible_age") is None:
+            for k in ("age","apparent_age","height"):clean.pop(k,None)
+    from .neon_identity import bio_facts as neon_bio
+    neon=neon_bio(b)
+    if neon:
+        clean.update(neon)
+        clean["origin"]=neon["neon_dossier"]["home_district"]
+        if neon["neon_dossier"].get("installed_visible_modifications"):
+            clean["visible_anatomy"]=[v.replace("absolutely no visible cybernetic parts or electronic markings","preserve original natural features outside the explicitly installed visible components").replace("no mechanical implants","no additional mechanical implants beyond those installed").replace("no visible implants","no additional visible implants beyond those installed") for v in clean.get("visible_anatomy",[])] + neon["neon_dossier"]["installed_visible_modifications"]
+        clean.pop("actual_age",None)
+        if neon["neon_dossier"].get("visible_age") is None:
+            for k in ("age","apparent_age","height"):clean.pop(k,None)
     return clean
 
 def _supernatural_prompt(b):
@@ -286,54 +445,133 @@ def _supernatural_prompt(b):
     from .patrons import patron
     patron_def=patron(b)
     if patron_def:hints.append("Subtle iconography of the patron "+patron_def["name"])
+    from .career_identity import visual_hint
+    career_hint=visual_hint(b)
+    if career_hint:hints.append(career_hint)
+    from .intellectual_identity import visual_hint as intellectual_hint
+    hint=intellectual_hint(b)
+    if hint:hints.append(hint)
+    from .personal_background import visual_hint as personal_visual
+    personal_hint=personal_visual(b)
+    if personal_hint:hints.append(personal_hint)
+    from .expedition_identity import visual_hint as expedition_visual
+    expedition_hint=expedition_visual(b)
+    if expedition_hint:hints.append(expedition_hint)
     if hints:traits="; ".join([traits,*hints])
     if custom:return substitute(custom,group_name=group["group_name"],group_label=group["group_label"],origin=b.get("origin",""),traits=traits)
     if not b.get("species") and not other and read("factions",{}).get("assignment")!="explicit":return ""
     return f"{group['group_label']}: {group['group_name']}."+(" Identity: "+traits+"." if traits else "")
 
-def image_prompt(b):
-    from .prompts import render,definitions
+def legacy_image_prompt(b,legacy=True):
+    from .micro_subject import enabled as micro_enabled,render as render_micro
+    if micro_enabled():return render_micro(b)['content']
+    from .animal_subject import enabled as animal_enabled,render as render_animal
+    if animal_enabled():return render_animal(b)["content"]
+    from .prompts import substitute,definitions
     p=definitions();profile,subtype=_portrait_profile(b)
-    portrait_traits=p.get("portrait_traits") or ("body_build","skin","face","eye_shape","eye_color","hair_color","hair_texture","hairstyle","facial_hair","freckles","scar","tattoo","piercing","clothes","accessory")
+    portrait_traits=(p.get("legacy_portrait_traits") if legacy else None) or p.get("portrait_traits") or ("body_build","skin","face","eye_shape","eye_color","hair_color","hair_texture","hairstyle","facial_hair","freckles","scar","tattoo","piercing","clothes","accessory")
     omit=_omit_human_traits(profile,subtype)
     traits=", ".join(str(b[k]) for k in portrait_traits if k not in omit and b.get(k) not in (None,"none",""))
     gender=b.get("gender","person");age=b.get("age",30)
     subject=("a fictional adult-presenting nonbiological humanoid, without human age or sex anatomy" if _is_nonbiological(profile,subtype)
              else f"a fictional adult {gender} with apparent age {age}")
-    return render("character_portrait",gender=gender,age=age,traits=traits,subject=subject,
+    template=p.get("legacy_character_portrait",p["character_portrait"]) if legacy else p["character_portrait"]
+    return substitute(template,gender=gender,age=age,traits=traits,subject=subject,
                   archetype=classes().get(b.get("archetype"),{}).get("name",b.get("archetype","specialist")),supernatural=_supernatural_prompt(b))
 
-def biography_prompt(b,language="en"):
+def image_prompt_data(b):
+    from .portrait_visual import render_visual
+    info=render_visual(b,legacy_image_prompt)
+    from .age_distribution import metadata
+    age=metadata(b)
+    info.setdefault("age",age)
+    for key in ("visible_age","actual_age","age_model","age_stage"):info.setdefault(key,age[key])
+    if isinstance(info.get("subject"),dict):info["subject"]={**info["subject"],**age}
+    info.setdefault("template_id","character_portrait")
+    info.setdefault("prompt_version","1.20")
+    return info
+
+def image_prompt(b):
+    return image_prompt_data(b)["content"]
+
+def narrative_biography_facts(b,include_traits=True):
+    from .narrative_text import bio_context
+    return bio_context(b,_fiction_facts(b,include_traits=include_traits))
+
+def biography_prompt(b,language="en",include_traits=True):
     from .prompts import render
-    return render("biography_user",language=language,facts=json.dumps(_fiction_facts(b),ensure_ascii=False))
+    from .narrative_text import language_token
+    return render("biography_user",language=language_token(language),facts=json.dumps(narrative_biography_facts(b,include_traits=include_traits),ensure_ascii=False,separators=(',',':')))
 
 def biography_system_prompt():
     from .prompts import render
     return render("biography_system")
 
-def local_bio(base):
+def local_bio(base,language="en"):
+    from .micro_subject import enabled as micro_enabled,local_identity as micro_identity
+    if micro_enabled():return Biography.model_validate(micro_identity(base,language)).model_dump()
+    from .animal_subject import enabled as animal_enabled,local_identity
+    if animal_enabled():return Biography.model_validate(local_identity(base,language)).model_dump()
     from .prompts import definitions,substitute
-    r=random.Random(base["seed"]^0x925A);n=read("names");pair=base.get("assigned_name") or choose_name(base);f,l=pair["first_name"],pair["last_name"]
+    from .compatibility import _peek
+    r=random.Random(base["seed"]^0x925A);n=_peek("names",{});pair=base.get("assigned_name") or choose_name(base);f,l=pair["first_name"],pair["last_name"]
     # Local enemy simulations need only the stable primary affiliation, not the
     # full display grouping catalog or any LLM generation context.
     from .faction_rules import faction_for
     faction_config=read("factions")
     fid=faction_for(base,faction_config)
     group_name=faction_config["factions"].get(fid,{}).get("name","the city")
-    facts={**base,"name":f+" "+l,"species":base.get("species","human"),"faction":group_name,"subtype":base.get("subtype","wanderer"),"motivation":base.get("motivation","Protect the people they trust.")}
+    facts={**base,"name":name_text(pair),"species":base.get("species","human"),"faction":group_name,"subtype":base.get("subtype","wanderer"),"motivation":base.get("motivation","Protect the people they trust.")}
+    from .narrative_identity import local_facts
+    facts.update(local_facts(base))
+    from .career_identity import view as career_view
+    career=career_view(base,False)
+    if career:facts.update({k:v for k,v in career.items() if k not in ("employee_number","initialized","career_stage") and v is not None})
+    from .intellectual_identity import local_facts as intellectual_facts
+    facts.update(intellectual_facts(base))
+    from .personal_background import local_facts as personal_facts
+    facts.update(personal_facts(base))
+    from .expedition_identity import local_facts as expedition_facts
+    facts.update(expedition_facts(base))
+    from .broadcast_identity import local_facts as broadcast_facts
+    broadcast=broadcast_facts(base)
+    if broadcast:
+        facts.update(broadcast)
+        facts["archetype"]=classes()[base["archetype"]]["name"]
+    from .carnival_identity import local_facts as carnival_facts
+    carnival=carnival_facts(base)
+    if carnival:
+        facts.update(carnival)
+        facts["archetype"]=classes()[base["archetype"]]["name"]
+    from .neon_identity import local_facts as neon_facts
+    neon=neon_facts(base)
+    if neon:
+        facts.update(neon)
+        facts["archetype"]=classes()[base["archetype"]]["name"]
     d={k:substitute(v,**facts) for k,v in definitions()["local_bio"].items()}
     aliases=n.get("alias",[])
     if n.get("pool_policy")=="strict":
         pool=n.get("pools",{}).get(base.get("name_pool"))
         if not pool:raise ValueError("Missing strict cultural name pool")
         aliases=pool.get("alias",[])
-    alias=r.choice(aliases) if aliases else ""
+    assigned_alias=choose_alias(base)
+    alias=assigned_alias if assigned_alias is not None else (r.choice(aliases) if aliases else "")
     return Biography(first_name=f,last_name=l,alias=alias,description=d["description"],personality=str(base["personality"]).capitalize(),
                      biography=d["biography"],motivation=d["motivation"],quote=d["quote"],specialization_tags=classes()[base["archetype"]]["tags"]).model_dump()
 
 def restrict_generated_alias(base,identity):
     """Never allow a strict-cultural pool's LLM alias to leak unrelated names."""
-    names=read("names")
+    assigned_alias=choose_alias(base)
+    if assigned_alias is not None:
+        identity={**identity};old=identity.get("alias","")
+        if isinstance(old,str) and old.strip() and old!=assigned_alias:
+            for field in ("description","biography","motivation","personality","quote"):
+                if isinstance(identity.get(field),str):
+                    identity[field]=re.sub(r"(?<!\w)"+re.escape(old)+r"(?!\w)",lambda _:assigned_alias or ("the character" if read("identity_rules",{}).get("enabled") else "the sailor"),identity[field],flags=re.IGNORECASE)
+        identity["alias"]=assigned_alias
+        return identity
+    from .compatibility import _peek
+    names=_peek("names",{})
     if names.get("pool_policy")=="strict":
         pool=names.get("pools",{}).get(base.get("name_pool")) or {}
         if identity.get("alias") not in pool.get("alias",[]):identity={**identity,"alias":""}
@@ -343,7 +581,11 @@ def primary(b,level=None,rank=None):
     level=level or b["level"];rank=rank or b["rank"];p=settings()
     from .talents import primary_bonuses
     bonuses=primary_bonuses(b,level,rank)
-    return {a:round((p["attribute_base"]+b["aptitude"][a]+rank*p["rank_bonus"]+(level-1)*p["growth_scale"]*b["growth"][a]+b.get("training",{}).get(a,0))*(1+bonuses.get(a,0)),2) for a in ATTRS}
+    from .individualization import aggregate_effects,growth_multipliers
+    individual=aggregate_effects(b);pot=growth_multipliers(b)
+    from .career_identity import primary_bonuses as career_bonuses
+    career=career_bonuses(b)
+    return {a:round((p["attribute_base"]+b["aptitude"][a]+rank*p["rank_bonus"]+(level-1)*p["growth_scale"]*b["growth"][a]*pot.get(a,1)+b.get("training",{}).get(a,0))*(1+bonuses.get(a,0))*(1+individual.get("attribute:"+a,0))*(1+career.get(a,0)),2) for a in ATTRS}
 def stats(b,level=None,rank=None):
     p=primary(b,level,rank);rank=rank or b["rank"];level=level or b["level"]
     legacy_p={k:p.get(k,0) for k in ("vitality","endurance","strength","dexterity","intelligence","perception","agility","willpower")}
@@ -367,6 +609,14 @@ def stats(b,level=None,rank=None):
             if k in s:s[k]+=v
     from .patrons import apply as apply_patron
     apply_patron(s,b)
+    from .individualization import apply_stats as apply_traits
+    apply_traits(s,b)
+    from .anatomy import adjust_stats as anatomy_stats
+    anatomy_stats(s,b)
+    from .development import apply_stats as apply_development
+    apply_development(s,b,level,rank)
+    from .frontier_systems import apply_stats as apply_binding
+    apply_binding(s,b,level,rank)
     s["power"]=round(s["hp"]/8+s["attack"]*2+s["defense"]*1.5+s["initiative"]+100*s["crit"]+utility_power)
     s["primary"]=p;return s
 def slots(b):
@@ -382,6 +632,7 @@ def learn_abilities(b):
     resolved_faction=faction_for(b)
     from .compatibility import config as compatibility_config
     compat=compatibility_config()
+    compat={**compat,"rules":[r for r in compat.get("rules",[]) if r["target"]=="ability"]}
     compatible=[x for x in all_.values() if x.get("rank",1)<=b["rank"] and x.get("level",1)<=b["level"] and ability_compatible(b,x,True,resolved_faction=resolved_faction,compatibility_config=compat)]
     for arr,count,passive in ((active,act,False),(passives,pa,True)):
         if read("combat_rules",{}).get("enforce_ability_classes",False) or any(x.get("classes") or x.get("factions") or x.get("species") or x.get("subtypes") or x.get("origins") for x in all_.values()):
@@ -395,10 +646,16 @@ def learn_abilities(b):
     from .patrons import unlock
     unlock(b)
 def finalize(base,identity):
-    b=copy.deepcopy(base);b["identity"]=Biography.model_validate(identity).model_dump();learn_abilities(b);return b
+    b=copy.deepcopy(base);b["identity"]=Biography.model_validate(identity).model_dump()
+    from .names import validate_identity_name
+    validate_identity_name(b,b["identity"])
+    from .identity_rules import enabled as identity_enabled
+    if identity_enabled():b["identity"]=restrict_generated_alias(b,b["identity"])
+    learn_abilities(b);return b
 def xp_needed(level):p=settings();return int(p["xp_base"]+level*p["xp_per_level"])
 def add_xp(b,xp):
-    b["xp"]+=max(0,int(xp));old=b["level"];cap=ranks()[b["rank"]]["max_level"]
+    from .individualization import xp_amount
+    gained=xp_amount(b,xp);b["xp"]+=gained;old=b["level"];cap=ranks()[b["rank"]]["max_level"]
     while b["level"]<cap and b["xp"]>=xp_needed(b["level"]):
         b["xp"]-=xp_needed(b["level"]);b["level"]+=1
     if b["level"]==cap:b["xp"]=min(b["xp"],xp_needed(cap))
@@ -406,6 +663,7 @@ def add_xp(b,xp):
         b["history"].append({"type":"level","from":old,"to":b["level"]})
         from .patrons import milestone
         milestone(b,old);learn_abilities(b)
+    return gained
 def promote(b):
     if b["rank"]>=max_rank() or b["level"]<ranks()[b["rank"]]["max_level"]:raise ValueError("Max level required; final rank reached")
     old=b["rank"];b["rank"]+=1;b["history"].append({"type":"promotion","from":old,"to":b["rank"],"level":b["level"]});learn_abilities(b)

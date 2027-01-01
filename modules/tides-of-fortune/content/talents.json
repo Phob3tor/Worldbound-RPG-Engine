@@ -1,0 +1,5612 @@
+{
+  "format": "graph",
+  "enabled": true,
+  "points": {
+    "cap": 28,
+    "refund_enabled": true,
+    "refund_cost": 12,
+    "sources": [
+      {
+        "source": "level",
+        "start": 1,
+        "end": 50,
+        "every": 5,
+        "amount": 1
+      },
+      {
+        "source": "level",
+        "start": 60,
+        "end": 150,
+        "every": 10,
+        "amount": 1
+      },
+      {
+        "source": "rank",
+        "start": 2,
+        "end": 6,
+        "every": 1,
+        "amount": 1
+      },
+      {
+        "source": "achievement",
+        "metric": "wins",
+        "start": 25,
+        "end": 100,
+        "every": 25,
+        "amount": 1
+      }
+    ]
+  },
+  "trees": [
+    {
+      "id": "tf_tree_captain",
+      "name": "Captain Specialization",
+      "description": "Captain Specialization: choose one of four distinct maritime masteries.",
+      "classes": [
+        "captain"
+      ],
+      "groups": [],
+      "cap": 14,
+      "nodes": [
+        {
+          "id": "tf_tree_captain_basis",
+          "name": "Captain Foundation",
+          "description": "The foundation for all four maritime specialization paths.",
+          "position": {
+            "x": 475,
+            "y": 45
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.009
+            }
+          ],
+          "icon_prompt": "Centered brass compass foundation icon on neutral gray"
+        },
+        {
+          "id": "tf_tree_captain_path0",
+          "name": "Captain Bold Orders",
+          "description": "Develop bold orders through controlled bonuses.",
+          "position": {
+            "x": 110,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_captain_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Captain Bold Orders, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_captain_path0_mastery",
+          "name": "Captain Bold Orders Mastery",
+          "description": "Exclusive advanced focus on bold orders.",
+          "position": {
+            "x": 110,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_captain_path0",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "damage_bonus:slashing",
+              "label": "Slashing damage",
+              "mode": "add",
+              "amount": 0.075
+            }
+          ],
+          "exclusive_group": "tf_tree_captain_exclusive",
+          "icon_prompt": "Captain Bold Orders Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_captain_path1",
+          "name": "Captain Defensive Organization",
+          "description": "Develop defensive organization through controlled bonuses.",
+          "position": {
+            "x": 355,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_captain_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Captain Defensive Organization, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_captain_path1_mastery",
+          "name": "Captain Defensive Organization Mastery",
+          "description": "Exclusive advanced focus on defensive organization.",
+          "position": {
+            "x": 355,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_captain_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "opening_shield",
+              "label": "Opening Shield",
+              "mode": "add",
+              "amount": 0.065
+            }
+          ],
+          "exclusive_group": "tf_tree_captain_exclusive",
+          "icon_prompt": "Captain Defensive Organization Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_captain_path2",
+          "name": "Captain Crew Morale",
+          "description": "Develop crew morale through controlled bonuses.",
+          "position": {
+            "x": 600,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_captain_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Captain Crew Morale, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_captain_path2_mastery",
+          "name": "Captain Crew Morale Mastery",
+          "description": "Exclusive advanced focus on crew morale.",
+          "position": {
+            "x": 600,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_captain_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.026
+            },
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.038
+            }
+          ],
+          "exclusive_group": "tf_tree_captain_exclusive",
+          "icon_prompt": "Captain Crew Morale Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_captain_path3",
+          "name": "Captain Resource Command",
+          "description": "Develop resource command through controlled bonuses.",
+          "position": {
+            "x": 845,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_captain_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Captain Resource Command, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_captain_path3_mastery",
+          "name": "Captain Resource Command Mastery",
+          "description": "Exclusive advanced focus on resource command.",
+          "position": {
+            "x": 845,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_captain_path3",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "resource_regen:morale",
+              "label": "Resource Regeneration",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:resolve",
+              "label": "Resource Capacity",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "exclusive_group": "tf_tree_captain_exclusive",
+          "icon_prompt": "Captain Resource Command Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        }
+      ],
+      "icon_prompt": "Captain maritime talent crest, centered on neutral grey",
+      "background_prompt": "Dark wood and parchment sea chart with subdued brass compass lines; low contrast behind interactive tree"
+    },
+    {
+      "id": "tf_tree_first_mate",
+      "name": "First Mate Specialization",
+      "description": "First Mate Specialization: choose one of four distinct maritime masteries.",
+      "classes": [
+        "first_mate"
+      ],
+      "groups": [],
+      "cap": 14,
+      "nodes": [
+        {
+          "id": "tf_tree_first_mate_basis",
+          "name": "First Mate Foundation",
+          "description": "The foundation for all four maritime specialization paths.",
+          "position": {
+            "x": 475,
+            "y": 45
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.009
+            }
+          ],
+          "icon_prompt": "Centered brass compass foundation icon on neutral gray"
+        },
+        {
+          "id": "tf_tree_first_mate_path0",
+          "name": "First Mate Offensive Support",
+          "description": "Develop offensive support through controlled bonuses.",
+          "position": {
+            "x": 110,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_first_mate_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "First Mate Offensive Support, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_first_mate_path0_mastery",
+          "name": "First Mate Offensive Support Mastery",
+          "description": "Exclusive advanced focus on offensive support.",
+          "position": {
+            "x": 110,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_first_mate_path0",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "damage_bonus:slashing",
+              "label": "Slashing damage",
+              "mode": "add",
+              "amount": 0.075
+            }
+          ],
+          "exclusive_group": "tf_tree_first_mate_exclusive",
+          "icon_prompt": "First Mate Offensive Support Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_first_mate_path1",
+          "name": "First Mate Crew Formation",
+          "description": "Develop crew formation through controlled bonuses.",
+          "position": {
+            "x": 355,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_first_mate_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "First Mate Crew Formation, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_first_mate_path1_mastery",
+          "name": "First Mate Crew Formation Mastery",
+          "description": "Exclusive advanced focus on crew formation.",
+          "position": {
+            "x": 355,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_first_mate_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "opening_shield",
+              "label": "Opening Shield",
+              "mode": "add",
+              "amount": 0.065
+            }
+          ],
+          "exclusive_group": "tf_tree_first_mate_exclusive",
+          "icon_prompt": "First Mate Crew Formation Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_first_mate_path2",
+          "name": "First Mate Companion Resolve",
+          "description": "Develop companion resolve through controlled bonuses.",
+          "position": {
+            "x": 600,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_first_mate_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "First Mate Companion Resolve, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_first_mate_path2_mastery",
+          "name": "First Mate Companion Resolve Mastery",
+          "description": "Exclusive advanced focus on companion resolve.",
+          "position": {
+            "x": 600,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_first_mate_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.038
+            }
+          ],
+          "exclusive_group": "tf_tree_first_mate_exclusive",
+          "icon_prompt": "First Mate Companion Resolve Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_first_mate_path3",
+          "name": "First Mate Fast Signals",
+          "description": "Develop fast signals through controlled bonuses.",
+          "position": {
+            "x": 845,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_first_mate_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "First Mate Fast Signals, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_first_mate_path3_mastery",
+          "name": "First Mate Fast Signals Mastery",
+          "description": "Exclusive advanced focus on fast signals.",
+          "position": {
+            "x": 845,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_first_mate_path3",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "resource_regen:morale",
+              "label": "Resource Regeneration",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:stamina",
+              "label": "Resource Capacity",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "exclusive_group": "tf_tree_first_mate_exclusive",
+          "icon_prompt": "First Mate Fast Signals Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        }
+      ],
+      "icon_prompt": "First Mate maritime talent crest, centered on neutral grey",
+      "background_prompt": "Dark wood and parchment sea chart with subdued brass compass lines; low contrast behind interactive tree"
+    },
+    {
+      "id": "tf_tree_swashbuckler",
+      "name": "Swashbuckler Specialization",
+      "description": "Swashbuckler Specialization: choose one of four distinct maritime masteries.",
+      "classes": [
+        "swashbuckler"
+      ],
+      "groups": [],
+      "cap": 14,
+      "nodes": [
+        {
+          "id": "tf_tree_swashbuckler_basis",
+          "name": "Swashbuckler Foundation",
+          "description": "The foundation for all four maritime specialization paths.",
+          "position": {
+            "x": 475,
+            "y": 45
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.009
+            }
+          ],
+          "icon_prompt": "Centered brass compass foundation icon on neutral gray"
+        },
+        {
+          "id": "tf_tree_swashbuckler_path0",
+          "name": "Swashbuckler Precision Duel",
+          "description": "Develop precision duel through controlled bonuses.",
+          "position": {
+            "x": 110,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_swashbuckler_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit",
+              "label": "Crit",
+              "mode": "add",
+              "amount": 0.014
+            }
+          ],
+          "icon_prompt": "Swashbuckler Precision Duel, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_swashbuckler_path0_mastery",
+          "name": "Swashbuckler Precision Duel Mastery",
+          "description": "Exclusive advanced focus on precision duel.",
+          "position": {
+            "x": 110,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_swashbuckler_path0",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit",
+              "label": "Crit",
+              "mode": "add",
+              "amount": 0.026
+            },
+            {
+              "stat": "damage_bonus:slashing",
+              "label": "Slashing damage",
+              "mode": "add",
+              "amount": 0.075
+            }
+          ],
+          "exclusive_group": "tf_tree_swashbuckler_exclusive",
+          "icon_prompt": "Swashbuckler Precision Duel Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_swashbuckler_path1",
+          "name": "Swashbuckler Elusive Footwork",
+          "description": "Develop elusive footwork through controlled bonuses.",
+          "position": {
+            "x": 355,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_swashbuckler_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "evasion",
+              "label": "Evasion",
+              "mode": "add",
+              "amount": 0.014
+            }
+          ],
+          "icon_prompt": "Swashbuckler Elusive Footwork, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_swashbuckler_path1_mastery",
+          "name": "Swashbuckler Elusive Footwork Mastery",
+          "description": "Exclusive advanced focus on elusive footwork.",
+          "position": {
+            "x": 355,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_swashbuckler_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "evasion",
+              "label": "Evasion",
+              "mode": "add",
+              "amount": 0.026
+            },
+            {
+              "stat": "opening_shield",
+              "label": "Opening Shield",
+              "mode": "add",
+              "amount": 0.065
+            }
+          ],
+          "exclusive_group": "tf_tree_swashbuckler_exclusive",
+          "icon_prompt": "Swashbuckler Elusive Footwork Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_swashbuckler_path2",
+          "name": "Swashbuckler Riposte Mastery",
+          "description": "Develop riposte mastery through controlled bonuses.",
+          "position": {
+            "x": 600,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_swashbuckler_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Swashbuckler Riposte Mastery, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_swashbuckler_path2_mastery",
+          "name": "Swashbuckler Riposte Mastery Mastery",
+          "description": "Exclusive advanced focus on riposte mastery.",
+          "position": {
+            "x": 600,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_swashbuckler_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.038
+            }
+          ],
+          "exclusive_group": "tf_tree_swashbuckler_exclusive",
+          "icon_prompt": "Swashbuckler Riposte Mastery Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_swashbuckler_path3",
+          "name": "Swashbuckler Cutlass Mastery",
+          "description": "Develop cutlass mastery through controlled bonuses.",
+          "position": {
+            "x": 845,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_swashbuckler_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Swashbuckler Cutlass Mastery, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_swashbuckler_path3_mastery",
+          "name": "Swashbuckler Cutlass Mastery Mastery",
+          "description": "Exclusive advanced focus on cutlass mastery.",
+          "position": {
+            "x": 845,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_swashbuckler_path3",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "resource_regen:momentum",
+              "label": "Resource Regeneration",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:stamina",
+              "label": "Resource Capacity",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "exclusive_group": "tf_tree_swashbuckler_exclusive",
+          "icon_prompt": "Swashbuckler Cutlass Mastery Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        }
+      ],
+      "icon_prompt": "Swashbuckler maritime talent crest, centered on neutral grey",
+      "background_prompt": "Dark wood and parchment sea chart with subdued brass compass lines; low contrast behind interactive tree"
+    },
+    {
+      "id": "tf_tree_buccaneer",
+      "name": "Buccaneer Specialization",
+      "description": "Buccaneer Specialization: choose one of four distinct maritime masteries.",
+      "classes": [
+        "buccaneer"
+      ],
+      "groups": [],
+      "cap": 14,
+      "nodes": [
+        {
+          "id": "tf_tree_buccaneer_basis",
+          "name": "Buccaneer Foundation",
+          "description": "The foundation for all four maritime specialization paths.",
+          "position": {
+            "x": 475,
+            "y": 45
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.009
+            }
+          ],
+          "icon_prompt": "Centered brass compass foundation icon on neutral gray"
+        },
+        {
+          "id": "tf_tree_buccaneer_path0",
+          "name": "Buccaneer Crimson Fury",
+          "description": "Develop crimson fury through controlled bonuses.",
+          "position": {
+            "x": 110,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_buccaneer_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Buccaneer Crimson Fury, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_buccaneer_path0_mastery",
+          "name": "Buccaneer Crimson Fury Mastery",
+          "description": "Exclusive advanced focus on crimson fury.",
+          "position": {
+            "x": 110,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_buccaneer_path0",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "damage_bonus:slashing",
+              "label": "Slashing damage",
+              "mode": "add",
+              "amount": 0.075
+            }
+          ],
+          "exclusive_group": "tf_tree_buccaneer_exclusive",
+          "icon_prompt": "Buccaneer Crimson Fury Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_buccaneer_path1",
+          "name": "Buccaneer Resilient Body",
+          "description": "Develop resilient body through controlled bonuses.",
+          "position": {
+            "x": 355,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_buccaneer_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Buccaneer Resilient Body, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_buccaneer_path1_mastery",
+          "name": "Buccaneer Resilient Body Mastery",
+          "description": "Exclusive advanced focus on resilient body.",
+          "position": {
+            "x": 355,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_buccaneer_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "opening_shield",
+              "label": "Opening Shield",
+              "mode": "add",
+              "amount": 0.065
+            }
+          ],
+          "exclusive_group": "tf_tree_buccaneer_exclusive",
+          "icon_prompt": "Buccaneer Resilient Body Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_buccaneer_path2",
+          "name": "Buccaneer Bold Aim",
+          "description": "Develop bold aim through controlled bonuses.",
+          "position": {
+            "x": 600,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_buccaneer_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "accuracy",
+              "label": "Accuracy",
+              "mode": "add",
+              "amount": 0.014
+            }
+          ],
+          "icon_prompt": "Buccaneer Bold Aim, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_buccaneer_path2_mastery",
+          "name": "Buccaneer Bold Aim Mastery",
+          "description": "Exclusive advanced focus on bold aim.",
+          "position": {
+            "x": 600,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_buccaneer_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "accuracy",
+              "label": "Accuracy",
+              "mode": "add",
+              "amount": 0.026
+            },
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.038
+            }
+          ],
+          "exclusive_group": "tf_tree_buccaneer_exclusive",
+          "icon_prompt": "Buccaneer Bold Aim Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_buccaneer_path3",
+          "name": "Buccaneer Rapid Deckwork",
+          "description": "Develop rapid deckwork through controlled bonuses.",
+          "position": {
+            "x": 845,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_buccaneer_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Buccaneer Rapid Deckwork, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_buccaneer_path3_mastery",
+          "name": "Buccaneer Rapid Deckwork Mastery",
+          "description": "Exclusive advanced focus on rapid deckwork.",
+          "position": {
+            "x": 845,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_buccaneer_path3",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "resource_regen:stamina",
+              "label": "Resource Regeneration",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:ammunition",
+              "label": "Resource Capacity",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "exclusive_group": "tf_tree_buccaneer_exclusive",
+          "icon_prompt": "Buccaneer Rapid Deckwork Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        }
+      ],
+      "icon_prompt": "Buccaneer maritime talent crest, centered on neutral grey",
+      "background_prompt": "Dark wood and parchment sea chart with subdued brass compass lines; low contrast behind interactive tree"
+    },
+    {
+      "id": "tf_tree_privateer",
+      "name": "Privateer Specialization",
+      "description": "Privateer Specialization: choose one of four distinct maritime masteries.",
+      "classes": [
+        "privateer"
+      ],
+      "groups": [],
+      "cap": 14,
+      "nodes": [
+        {
+          "id": "tf_tree_privateer_basis",
+          "name": "Privateer Foundation",
+          "description": "The foundation for all four maritime specialization paths.",
+          "position": {
+            "x": 475,
+            "y": 45
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.009
+            }
+          ],
+          "icon_prompt": "Centered brass compass foundation icon on neutral gray"
+        },
+        {
+          "id": "tf_tree_privateer_path0",
+          "name": "Privateer Contract Precision",
+          "description": "Develop contract precision through controlled bonuses.",
+          "position": {
+            "x": 110,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_privateer_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "accuracy",
+              "label": "Accuracy",
+              "mode": "add",
+              "amount": 0.014
+            }
+          ],
+          "icon_prompt": "Privateer Contract Precision, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_privateer_path0_mastery",
+          "name": "Privateer Contract Precision Mastery",
+          "description": "Exclusive advanced focus on contract precision.",
+          "position": {
+            "x": 110,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_privateer_path0",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "accuracy",
+              "label": "Accuracy",
+              "mode": "add",
+              "amount": 0.026
+            },
+            {
+              "stat": "damage_bonus:piercing",
+              "label": "Piercing damage",
+              "mode": "add",
+              "amount": 0.075
+            }
+          ],
+          "exclusive_group": "tf_tree_privateer_exclusive",
+          "icon_prompt": "Privateer Contract Precision Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_privateer_path1",
+          "name": "Privateer Letter and Law",
+          "description": "Develop letter and law through controlled bonuses.",
+          "position": {
+            "x": 355,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_privateer_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_accuracy",
+              "label": "Status Accuracy",
+              "mode": "add",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Privateer Letter and Law, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_privateer_path1_mastery",
+          "name": "Privateer Letter and Law Mastery",
+          "description": "Exclusive advanced focus on letter and law.",
+          "position": {
+            "x": 355,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_privateer_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_accuracy",
+              "label": "Status Accuracy",
+              "mode": "add",
+              "amount": 0.026
+            },
+            {
+              "stat": "opening_shield",
+              "label": "Opening Shield",
+              "mode": "add",
+              "amount": 0.065
+            }
+          ],
+          "exclusive_group": "tf_tree_privateer_exclusive",
+          "icon_prompt": "Privateer Letter and Law Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_privateer_path2",
+          "name": "Privateer Royal Resolve",
+          "description": "Develop royal resolve through controlled bonuses.",
+          "position": {
+            "x": 600,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_privateer_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Privateer Royal Resolve, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_privateer_path2_mastery",
+          "name": "Privateer Royal Resolve Mastery",
+          "description": "Exclusive advanced focus on royal resolve.",
+          "position": {
+            "x": 600,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_privateer_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.038
+            }
+          ],
+          "exclusive_group": "tf_tree_privateer_exclusive",
+          "icon_prompt": "Privateer Royal Resolve Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_privateer_path3",
+          "name": "Privateer Calculated Intercept",
+          "description": "Develop calculated intercept through controlled bonuses.",
+          "position": {
+            "x": 845,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_privateer_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit",
+              "label": "Crit",
+              "mode": "add",
+              "amount": 0.014
+            }
+          ],
+          "icon_prompt": "Privateer Calculated Intercept, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_privateer_path3_mastery",
+          "name": "Privateer Calculated Intercept Mastery",
+          "description": "Exclusive advanced focus on calculated intercept.",
+          "position": {
+            "x": 845,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_privateer_path3",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit",
+              "label": "Crit",
+              "mode": "add",
+              "amount": 0.026
+            },
+            {
+              "stat": "resource_regen:resolve",
+              "label": "Resource Regeneration",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:ammunition",
+              "label": "Resource Capacity",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "exclusive_group": "tf_tree_privateer_exclusive",
+          "icon_prompt": "Privateer Calculated Intercept Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        }
+      ],
+      "icon_prompt": "Privateer maritime talent crest, centered on neutral grey",
+      "background_prompt": "Dark wood and parchment sea chart with subdued brass compass lines; low contrast behind interactive tree"
+    },
+    {
+      "id": "tf_tree_musketeer",
+      "name": "Musketeer Specialization",
+      "description": "Musketeer Specialization: choose one of four distinct maritime masteries.",
+      "classes": [
+        "musketeer"
+      ],
+      "groups": [],
+      "cap": 14,
+      "nodes": [
+        {
+          "id": "tf_tree_musketeer_basis",
+          "name": "Musketeer Foundation",
+          "description": "The foundation for all four maritime specialization paths.",
+          "position": {
+            "x": 475,
+            "y": 45
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.009
+            }
+          ],
+          "icon_prompt": "Centered brass compass foundation icon on neutral gray"
+        },
+        {
+          "id": "tf_tree_musketeer_path0",
+          "name": "Musketeer Steady Aim",
+          "description": "Develop steady aim through controlled bonuses.",
+          "position": {
+            "x": 110,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_musketeer_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "accuracy",
+              "label": "Accuracy",
+              "mode": "add",
+              "amount": 0.014
+            }
+          ],
+          "icon_prompt": "Musketeer Steady Aim, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_musketeer_path0_mastery",
+          "name": "Musketeer Steady Aim Mastery",
+          "description": "Exclusive advanced focus on steady aim.",
+          "position": {
+            "x": 110,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_musketeer_path0",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "accuracy",
+              "label": "Accuracy",
+              "mode": "add",
+              "amount": 0.026
+            },
+            {
+              "stat": "damage_bonus:ballistic",
+              "label": "Ballistic damage",
+              "mode": "add",
+              "amount": 0.075
+            }
+          ],
+          "exclusive_group": "tf_tree_musketeer_exclusive",
+          "icon_prompt": "Musketeer Steady Aim Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_musketeer_path1",
+          "name": "Musketeer Silver Echo",
+          "description": "Develop silver echo through controlled bonuses.",
+          "position": {
+            "x": 355,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_musketeer_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit_damage",
+              "label": "Crit Damage",
+              "mode": "add",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Musketeer Silver Echo, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_musketeer_path1_mastery",
+          "name": "Musketeer Silver Echo Mastery",
+          "description": "Exclusive advanced focus on silver echo.",
+          "position": {
+            "x": 355,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_musketeer_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit_damage",
+              "label": "Crit Damage",
+              "mode": "add",
+              "amount": 0.026
+            },
+            {
+              "stat": "opening_shield",
+              "label": "Opening Shield",
+              "mode": "add",
+              "amount": 0.065
+            }
+          ],
+          "exclusive_group": "tf_tree_musketeer_exclusive",
+          "icon_prompt": "Musketeer Silver Echo Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_musketeer_path2",
+          "name": "Musketeer Guard Drill",
+          "description": "Develop guard drill through controlled bonuses.",
+          "position": {
+            "x": 600,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_musketeer_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Musketeer Guard Drill, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_musketeer_path2_mastery",
+          "name": "Musketeer Guard Drill Mastery",
+          "description": "Exclusive advanced focus on guard drill.",
+          "position": {
+            "x": 600,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_musketeer_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.038
+            }
+          ],
+          "exclusive_group": "tf_tree_musketeer_exclusive",
+          "icon_prompt": "Musketeer Guard Drill Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_musketeer_path3",
+          "name": "Musketeer Ammunition Care",
+          "description": "Develop ammunition care through controlled bonuses.",
+          "position": {
+            "x": 845,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_musketeer_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Musketeer Ammunition Care, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_musketeer_path3_mastery",
+          "name": "Musketeer Ammunition Care Mastery",
+          "description": "Exclusive advanced focus on ammunition care.",
+          "position": {
+            "x": 845,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_musketeer_path3",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "resource_regen:ammunition",
+              "label": "Resource Regeneration",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:black_powder",
+              "label": "Resource Capacity",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "exclusive_group": "tf_tree_musketeer_exclusive",
+          "icon_prompt": "Musketeer Ammunition Care Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        }
+      ],
+      "icon_prompt": "Musketeer maritime talent crest, centered on neutral grey",
+      "background_prompt": "Dark wood and parchment sea chart with subdued brass compass lines; low contrast behind interactive tree"
+    },
+    {
+      "id": "tf_tree_sharpshooter",
+      "name": "Sharpshooter Specialization",
+      "description": "Sharpshooter Specialization: choose one of four distinct maritime masteries.",
+      "classes": [
+        "sharpshooter"
+      ],
+      "groups": [],
+      "cap": 14,
+      "nodes": [
+        {
+          "id": "tf_tree_sharpshooter_basis",
+          "name": "Sharpshooter Foundation",
+          "description": "The foundation for all four maritime specialization paths.",
+          "position": {
+            "x": 475,
+            "y": 45
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.009
+            }
+          ],
+          "icon_prompt": "Centered brass compass foundation icon on neutral gray"
+        },
+        {
+          "id": "tf_tree_sharpshooter_path0",
+          "name": "Sharpshooter Critical Sight",
+          "description": "Develop critical sight through controlled bonuses.",
+          "position": {
+            "x": 110,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_sharpshooter_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit",
+              "label": "Crit",
+              "mode": "add",
+              "amount": 0.014
+            }
+          ],
+          "icon_prompt": "Sharpshooter Critical Sight, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_sharpshooter_path0_mastery",
+          "name": "Sharpshooter Critical Sight Mastery",
+          "description": "Exclusive advanced focus on critical sight.",
+          "position": {
+            "x": 110,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_sharpshooter_path0",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit",
+              "label": "Crit",
+              "mode": "add",
+              "amount": 0.026
+            },
+            {
+              "stat": "damage_bonus:ballistic",
+              "label": "Ballistic damage",
+              "mode": "add",
+              "amount": 0.075
+            }
+          ],
+          "exclusive_group": "tf_tree_sharpshooter_exclusive",
+          "icon_prompt": "Sharpshooter Critical Sight Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_sharpshooter_path1",
+          "name": "Sharpshooter Patient Watch",
+          "description": "Develop patient watch through controlled bonuses.",
+          "position": {
+            "x": 355,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_sharpshooter_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "accuracy",
+              "label": "Accuracy",
+              "mode": "add",
+              "amount": 0.014
+            }
+          ],
+          "icon_prompt": "Sharpshooter Patient Watch, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_sharpshooter_path1_mastery",
+          "name": "Sharpshooter Patient Watch Mastery",
+          "description": "Exclusive advanced focus on patient watch.",
+          "position": {
+            "x": 355,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_sharpshooter_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "accuracy",
+              "label": "Accuracy",
+              "mode": "add",
+              "amount": 0.026
+            },
+            {
+              "stat": "opening_shield",
+              "label": "Opening Shield",
+              "mode": "add",
+              "amount": 0.065
+            }
+          ],
+          "exclusive_group": "tf_tree_sharpshooter_exclusive",
+          "icon_prompt": "Sharpshooter Patient Watch Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_sharpshooter_path2",
+          "name": "Sharpshooter Measured Force",
+          "description": "Develop measured force through controlled bonuses.",
+          "position": {
+            "x": 600,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_sharpshooter_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Sharpshooter Measured Force, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_sharpshooter_path2_mastery",
+          "name": "Sharpshooter Measured Force Mastery",
+          "description": "Exclusive advanced focus on measured force.",
+          "position": {
+            "x": 600,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_sharpshooter_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.038
+            }
+          ],
+          "exclusive_group": "tf_tree_sharpshooter_exclusive",
+          "icon_prompt": "Sharpshooter Measured Force Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_sharpshooter_path3",
+          "name": "Sharpshooter Escape Path",
+          "description": "Develop escape path through controlled bonuses.",
+          "position": {
+            "x": 845,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_sharpshooter_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "evasion",
+              "label": "Evasion",
+              "mode": "add",
+              "amount": 0.014
+            }
+          ],
+          "icon_prompt": "Sharpshooter Escape Path, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_sharpshooter_path3_mastery",
+          "name": "Sharpshooter Escape Path Mastery",
+          "description": "Exclusive advanced focus on escape path.",
+          "position": {
+            "x": 845,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_sharpshooter_path3",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "evasion",
+              "label": "Evasion",
+              "mode": "add",
+              "amount": 0.026
+            },
+            {
+              "stat": "resource_regen:ammunition",
+              "label": "Resource Regeneration",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:momentum",
+              "label": "Resource Capacity",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "exclusive_group": "tf_tree_sharpshooter_exclusive",
+          "icon_prompt": "Sharpshooter Escape Path Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        }
+      ],
+      "icon_prompt": "Sharpshooter maritime talent crest, centered on neutral grey",
+      "background_prompt": "Dark wood and parchment sea chart with subdued brass compass lines; low contrast behind interactive tree"
+    },
+    {
+      "id": "tf_tree_gunner",
+      "name": "Gunner Specialization",
+      "description": "Gunner Specialization: choose one of four distinct maritime masteries.",
+      "classes": [
+        "gunner"
+      ],
+      "groups": [],
+      "cap": 14,
+      "nodes": [
+        {
+          "id": "tf_tree_gunner_basis",
+          "name": "Gunner Foundation",
+          "description": "The foundation for all four maritime specialization paths.",
+          "position": {
+            "x": 475,
+            "y": 45
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.009
+            }
+          ],
+          "icon_prompt": "Centered brass compass foundation icon on neutral gray"
+        },
+        {
+          "id": "tf_tree_gunner_path0",
+          "name": "Gunner Broadside Rhythm",
+          "description": "Develop broadside rhythm through controlled bonuses.",
+          "position": {
+            "x": 110,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_gunner_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Gunner Broadside Rhythm, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_gunner_path0_mastery",
+          "name": "Gunner Broadside Rhythm Mastery",
+          "description": "Exclusive advanced focus on broadside rhythm.",
+          "position": {
+            "x": 110,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_gunner_path0",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "damage_bonus:explosive",
+              "label": "Explosive damage",
+              "mode": "add",
+              "amount": 0.075
+            }
+          ],
+          "exclusive_group": "tf_tree_gunner_exclusive",
+          "icon_prompt": "Gunner Broadside Rhythm Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_gunner_path1",
+          "name": "Gunner Deck Hardening",
+          "description": "Develop deck hardening through controlled bonuses.",
+          "position": {
+            "x": 355,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_gunner_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Gunner Deck Hardening, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_gunner_path1_mastery",
+          "name": "Gunner Deck Hardening Mastery",
+          "description": "Exclusive advanced focus on deck hardening.",
+          "position": {
+            "x": 355,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_gunner_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "opening_shield",
+              "label": "Opening Shield",
+              "mode": "add",
+              "amount": 0.065
+            }
+          ],
+          "exclusive_group": "tf_tree_gunner_exclusive",
+          "icon_prompt": "Gunner Deck Hardening Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_gunner_path2",
+          "name": "Gunner Powder Reserve",
+          "description": "Develop powder reserve through controlled bonuses.",
+          "position": {
+            "x": 600,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_gunner_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Gunner Powder Reserve, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_gunner_path2_mastery",
+          "name": "Gunner Powder Reserve Mastery",
+          "description": "Exclusive advanced focus on powder reserve.",
+          "position": {
+            "x": 600,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_gunner_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.038
+            }
+          ],
+          "exclusive_group": "tf_tree_gunner_exclusive",
+          "icon_prompt": "Gunner Powder Reserve Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_gunner_path3",
+          "name": "Gunner Thunder Sense",
+          "description": "Develop thunder sense through controlled bonuses.",
+          "position": {
+            "x": 845,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_gunner_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_accuracy",
+              "label": "Status Accuracy",
+              "mode": "add",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Gunner Thunder Sense, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_gunner_path3_mastery",
+          "name": "Gunner Thunder Sense Mastery",
+          "description": "Exclusive advanced focus on thunder sense.",
+          "position": {
+            "x": 845,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_gunner_path3",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_accuracy",
+              "label": "Status Accuracy",
+              "mode": "add",
+              "amount": 0.026
+            },
+            {
+              "stat": "resource_regen:black_powder",
+              "label": "Resource Regeneration",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:ammunition",
+              "label": "Resource Capacity",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "exclusive_group": "tf_tree_gunner_exclusive",
+          "icon_prompt": "Gunner Thunder Sense Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        }
+      ],
+      "icon_prompt": "Gunner maritime talent crest, centered on neutral grey",
+      "background_prompt": "Dark wood and parchment sea chart with subdued brass compass lines; low contrast behind interactive tree"
+    },
+    {
+      "id": "tf_tree_boarding_master",
+      "name": "Boarding Master Specialization",
+      "description": "Boarding Master Specialization: choose one of four distinct maritime masteries.",
+      "classes": [
+        "boarding_master"
+      ],
+      "groups": [],
+      "cap": 14,
+      "nodes": [
+        {
+          "id": "tf_tree_boarding_master_basis",
+          "name": "Boarding Master Foundation",
+          "description": "The foundation for all four maritime specialization paths.",
+          "position": {
+            "x": 475,
+            "y": 45
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.009
+            }
+          ],
+          "icon_prompt": "Centered brass compass foundation icon on neutral gray"
+        },
+        {
+          "id": "tf_tree_boarding_master_path0",
+          "name": "Boarding Master Anchor Grip",
+          "description": "Develop anchor grip through controlled bonuses.",
+          "position": {
+            "x": 110,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_boarding_master_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Boarding Master Anchor Grip, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_boarding_master_path0_mastery",
+          "name": "Boarding Master Anchor Grip Mastery",
+          "description": "Exclusive advanced focus on anchor grip.",
+          "position": {
+            "x": 110,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_boarding_master_path0",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "damage_bonus:blunt",
+              "label": "Blunt damage",
+              "mode": "add",
+              "amount": 0.075
+            }
+          ],
+          "exclusive_group": "tf_tree_boarding_master_exclusive",
+          "icon_prompt": "Boarding Master Anchor Grip Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_boarding_master_path1",
+          "name": "Boarding Master Deckbreaker",
+          "description": "Develop deckbreaker through controlled bonuses.",
+          "position": {
+            "x": 355,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_boarding_master_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Boarding Master Deckbreaker, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_boarding_master_path1_mastery",
+          "name": "Boarding Master Deckbreaker Mastery",
+          "description": "Exclusive advanced focus on deckbreaker.",
+          "position": {
+            "x": 355,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_boarding_master_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "opening_shield",
+              "label": "Opening Shield",
+              "mode": "add",
+              "amount": 0.065
+            }
+          ],
+          "exclusive_group": "tf_tree_boarding_master_exclusive",
+          "icon_prompt": "Boarding Master Deckbreaker Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_boarding_master_path2",
+          "name": "Boarding Master Control of the Rail",
+          "description": "Develop control of the rail through controlled bonuses.",
+          "position": {
+            "x": 600,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_boarding_master_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_accuracy",
+              "label": "Status Accuracy",
+              "mode": "add",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Boarding Master Control of the Rail, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_boarding_master_path2_mastery",
+          "name": "Boarding Master Control of the Rail Mastery",
+          "description": "Exclusive advanced focus on control of the rail.",
+          "position": {
+            "x": 600,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_boarding_master_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_accuracy",
+              "label": "Status Accuracy",
+              "mode": "add",
+              "amount": 0.026
+            },
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.038
+            }
+          ],
+          "exclusive_group": "tf_tree_boarding_master_exclusive",
+          "icon_prompt": "Boarding Master Control of the Rail Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_boarding_master_path3",
+          "name": "Boarding Master Stubborn Guard",
+          "description": "Develop stubborn guard through controlled bonuses.",
+          "position": {
+            "x": 845,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_boarding_master_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Boarding Master Stubborn Guard, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_boarding_master_path3_mastery",
+          "name": "Boarding Master Stubborn Guard Mastery",
+          "description": "Exclusive advanced focus on stubborn guard.",
+          "position": {
+            "x": 845,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_boarding_master_path3",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "resource_regen:stamina",
+              "label": "Resource Regeneration",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:resolve",
+              "label": "Resource Capacity",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "exclusive_group": "tf_tree_boarding_master_exclusive",
+          "icon_prompt": "Boarding Master Stubborn Guard Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        }
+      ],
+      "icon_prompt": "Boarding Master maritime talent crest, centered on neutral grey",
+      "background_prompt": "Dark wood and parchment sea chart with subdued brass compass lines; low contrast behind interactive tree"
+    },
+    {
+      "id": "tf_tree_marine",
+      "name": "Marine Specialization",
+      "description": "Marine Specialization: choose one of four distinct maritime masteries.",
+      "classes": [
+        "marine"
+      ],
+      "groups": [],
+      "cap": 14,
+      "nodes": [
+        {
+          "id": "tf_tree_marine_basis",
+          "name": "Marine Foundation",
+          "description": "The foundation for all four maritime specialization paths.",
+          "position": {
+            "x": 475,
+            "y": 45
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.009
+            }
+          ],
+          "icon_prompt": "Centered brass compass foundation icon on neutral gray"
+        },
+        {
+          "id": "tf_tree_marine_path0",
+          "name": "Marine Shield Wall",
+          "description": "Develop shield wall through controlled bonuses.",
+          "position": {
+            "x": 110,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_marine_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Marine Shield Wall, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_marine_path0_mastery",
+          "name": "Marine Shield Wall Mastery",
+          "description": "Exclusive advanced focus on shield wall.",
+          "position": {
+            "x": 110,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_marine_path0",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "defense",
+              "label": "Defense",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "damage_bonus:piercing",
+              "label": "Piercing damage",
+              "mode": "add",
+              "amount": 0.075
+            }
+          ],
+          "exclusive_group": "tf_tree_marine_exclusive",
+          "icon_prompt": "Marine Shield Wall Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_marine_path1",
+          "name": "Marine Naval Valor",
+          "description": "Develop naval valor through controlled bonuses.",
+          "position": {
+            "x": 355,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_marine_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Marine Naval Valor, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_marine_path1_mastery",
+          "name": "Marine Naval Valor Mastery",
+          "description": "Exclusive advanced focus on naval valor.",
+          "position": {
+            "x": 355,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_marine_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "opening_shield",
+              "label": "Opening Shield",
+              "mode": "add",
+              "amount": 0.065
+            }
+          ],
+          "exclusive_group": "tf_tree_marine_exclusive",
+          "icon_prompt": "Marine Naval Valor Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_marine_path2",
+          "name": "Marine Fleet Discipline",
+          "description": "Develop fleet discipline through controlled bonuses.",
+          "position": {
+            "x": 600,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_marine_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Marine Fleet Discipline, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_marine_path2_mastery",
+          "name": "Marine Fleet Discipline Mastery",
+          "description": "Exclusive advanced focus on fleet discipline.",
+          "position": {
+            "x": 600,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_marine_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.026
+            },
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.038
+            }
+          ],
+          "exclusive_group": "tf_tree_marine_exclusive",
+          "icon_prompt": "Marine Fleet Discipline Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_marine_path3",
+          "name": "Marine Counter Charge",
+          "description": "Develop counter charge through controlled bonuses.",
+          "position": {
+            "x": 845,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_marine_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Marine Counter Charge, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_marine_path3_mastery",
+          "name": "Marine Counter Charge Mastery",
+          "description": "Exclusive advanced focus on counter charge.",
+          "position": {
+            "x": 845,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_marine_path3",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "resource_regen:resolve",
+              "label": "Resource Regeneration",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:stamina",
+              "label": "Resource Capacity",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "exclusive_group": "tf_tree_marine_exclusive",
+          "icon_prompt": "Marine Counter Charge Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        }
+      ],
+      "icon_prompt": "Marine maritime talent crest, centered on neutral grey",
+      "background_prompt": "Dark wood and parchment sea chart with subdued brass compass lines; low contrast behind interactive tree"
+    },
+    {
+      "id": "tf_tree_navigator",
+      "name": "Navigator Specialization",
+      "description": "Navigator Specialization: choose one of four distinct maritime masteries.",
+      "classes": [
+        "navigator"
+      ],
+      "groups": [],
+      "cap": 14,
+      "nodes": [
+        {
+          "id": "tf_tree_navigator_basis",
+          "name": "Navigator Foundation",
+          "description": "The foundation for all four maritime specialization paths.",
+          "position": {
+            "x": 475,
+            "y": 45
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.009
+            }
+          ],
+          "icon_prompt": "Centered brass compass foundation icon on neutral gray"
+        },
+        {
+          "id": "tf_tree_navigator_path0",
+          "name": "Navigator Weather Reader",
+          "description": "Develop weather reader through controlled bonuses.",
+          "position": {
+            "x": 110,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_navigator_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Navigator Weather Reader, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_navigator_path0_mastery",
+          "name": "Navigator Weather Reader Mastery",
+          "description": "Exclusive advanced focus on weather reader.",
+          "position": {
+            "x": 110,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_navigator_path0",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "damage_bonus:water",
+              "label": "Water damage",
+              "mode": "add",
+              "amount": 0.075
+            }
+          ],
+          "exclusive_group": "tf_tree_navigator_exclusive",
+          "icon_prompt": "Navigator Weather Reader Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_navigator_path1",
+          "name": "Navigator Precise Cartography",
+          "description": "Develop precise cartography through controlled bonuses.",
+          "position": {
+            "x": 355,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_navigator_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "accuracy",
+              "label": "Accuracy",
+              "mode": "add",
+              "amount": 0.014
+            }
+          ],
+          "icon_prompt": "Navigator Precise Cartography, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_navigator_path1_mastery",
+          "name": "Navigator Precise Cartography Mastery",
+          "description": "Exclusive advanced focus on precise cartography.",
+          "position": {
+            "x": 355,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_navigator_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "accuracy",
+              "label": "Accuracy",
+              "mode": "add",
+              "amount": 0.026
+            },
+            {
+              "stat": "opening_shield",
+              "label": "Opening Shield",
+              "mode": "add",
+              "amount": 0.065
+            }
+          ],
+          "exclusive_group": "tf_tree_navigator_exclusive",
+          "icon_prompt": "Navigator Precise Cartography Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_navigator_path2",
+          "name": "Navigator Safe Passage",
+          "description": "Develop safe passage through controlled bonuses.",
+          "position": {
+            "x": 600,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_navigator_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Navigator Safe Passage, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_navigator_path2_mastery",
+          "name": "Navigator Safe Passage Mastery",
+          "description": "Exclusive advanced focus on safe passage.",
+          "position": {
+            "x": 600,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_navigator_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.026
+            },
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.038
+            }
+          ],
+          "exclusive_group": "tf_tree_navigator_exclusive",
+          "icon_prompt": "Navigator Safe Passage Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_navigator_path3",
+          "name": "Navigator Current Mastery",
+          "description": "Develop current mastery through controlled bonuses.",
+          "position": {
+            "x": 845,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_navigator_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_accuracy",
+              "label": "Status Accuracy",
+              "mode": "add",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Navigator Current Mastery, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_navigator_path3_mastery",
+          "name": "Navigator Current Mastery Mastery",
+          "description": "Exclusive advanced focus on current mastery.",
+          "position": {
+            "x": 845,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_navigator_path3",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_accuracy",
+              "label": "Status Accuracy",
+              "mode": "add",
+              "amount": 0.026
+            },
+            {
+              "stat": "resource_regen:morale",
+              "label": "Resource Regeneration",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:momentum",
+              "label": "Resource Capacity",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "exclusive_group": "tf_tree_navigator_exclusive",
+          "icon_prompt": "Navigator Current Mastery Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        }
+      ],
+      "icon_prompt": "Navigator maritime talent crest, centered on neutral grey",
+      "background_prompt": "Dark wood and parchment sea chart with subdued brass compass lines; low contrast behind interactive tree"
+    },
+    {
+      "id": "tf_tree_surgeon",
+      "name": "Surgeon Specialization",
+      "description": "Surgeon Specialization: choose one of four distinct maritime masteries.",
+      "classes": [
+        "surgeon"
+      ],
+      "groups": [],
+      "cap": 14,
+      "nodes": [
+        {
+          "id": "tf_tree_surgeon_basis",
+          "name": "Surgeon Foundation",
+          "description": "The foundation for all four maritime specialization paths.",
+          "position": {
+            "x": 475,
+            "y": 45
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.009
+            }
+          ],
+          "icon_prompt": "Centered brass compass foundation icon on neutral gray"
+        },
+        {
+          "id": "tf_tree_surgeon_path0",
+          "name": "Surgeon Triage",
+          "description": "Develop triage through controlled bonuses.",
+          "position": {
+            "x": 110,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_surgeon_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "healing_power",
+              "label": "Healing Power",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Surgeon Triage, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_surgeon_path0_mastery",
+          "name": "Surgeon Triage Mastery",
+          "description": "Exclusive advanced focus on triage.",
+          "position": {
+            "x": 110,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_surgeon_path0",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "healing_power",
+              "label": "Healing Power",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "damage_bonus:piercing",
+              "label": "Piercing damage",
+              "mode": "add",
+              "amount": 0.075
+            }
+          ],
+          "exclusive_group": "tf_tree_surgeon_exclusive",
+          "icon_prompt": "Surgeon Triage Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_surgeon_path1",
+          "name": "Surgeon Resilience Care",
+          "description": "Develop resilience care through controlled bonuses.",
+          "position": {
+            "x": 355,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_surgeon_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Surgeon Resilience Care, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_surgeon_path1_mastery",
+          "name": "Surgeon Resilience Care Mastery",
+          "description": "Exclusive advanced focus on resilience care.",
+          "position": {
+            "x": 355,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_surgeon_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.026
+            },
+            {
+              "stat": "opening_shield",
+              "label": "Opening Shield",
+              "mode": "add",
+              "amount": 0.065
+            }
+          ],
+          "exclusive_group": "tf_tree_surgeon_exclusive",
+          "icon_prompt": "Surgeon Resilience Care Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_surgeon_path2",
+          "name": "Surgeon Emergency Shielding",
+          "description": "Develop emergency shielding through controlled bonuses.",
+          "position": {
+            "x": 600,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_surgeon_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "shield_power",
+              "label": "Shield Power",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Surgeon Emergency Shielding, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_surgeon_path2_mastery",
+          "name": "Surgeon Emergency Shielding Mastery",
+          "description": "Exclusive advanced focus on emergency shielding.",
+          "position": {
+            "x": 600,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_surgeon_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "shield_power",
+              "label": "Shield Power",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.038
+            }
+          ],
+          "exclusive_group": "tf_tree_surgeon_exclusive",
+          "icon_prompt": "Surgeon Emergency Shielding Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_surgeon_path3",
+          "name": "Surgeon Long Recovery",
+          "description": "Develop long recovery through controlled bonuses.",
+          "position": {
+            "x": 845,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_surgeon_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Surgeon Long Recovery, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_surgeon_path3_mastery",
+          "name": "Surgeon Long Recovery Mastery",
+          "description": "Exclusive advanced focus on long recovery.",
+          "position": {
+            "x": 845,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_surgeon_path3",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "resource_regen:resolve",
+              "label": "Resource Regeneration",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:stamina",
+              "label": "Resource Capacity",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "exclusive_group": "tf_tree_surgeon_exclusive",
+          "icon_prompt": "Surgeon Long Recovery Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        }
+      ],
+      "icon_prompt": "Surgeon maritime talent crest, centered on neutral grey",
+      "background_prompt": "Dark wood and parchment sea chart with subdued brass compass lines; low contrast behind interactive tree"
+    },
+    {
+      "id": "tf_tree_quartermaster",
+      "name": "Quartermaster Specialization",
+      "description": "Quartermaster Specialization: choose one of four distinct maritime masteries.",
+      "classes": [
+        "quartermaster"
+      ],
+      "groups": [],
+      "cap": 14,
+      "nodes": [
+        {
+          "id": "tf_tree_quartermaster_basis",
+          "name": "Quartermaster Foundation",
+          "description": "The foundation for all four maritime specialization paths.",
+          "position": {
+            "x": 475,
+            "y": 45
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.009
+            }
+          ],
+          "icon_prompt": "Centered brass compass foundation icon on neutral gray"
+        },
+        {
+          "id": "tf_tree_quartermaster_path0",
+          "name": "Quartermaster Supply Reserve",
+          "description": "Develop supply reserve through controlled bonuses.",
+          "position": {
+            "x": 110,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_quartermaster_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Quartermaster Supply Reserve, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_quartermaster_path0_mastery",
+          "name": "Quartermaster Supply Reserve Mastery",
+          "description": "Exclusive advanced focus on supply reserve.",
+          "position": {
+            "x": 110,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_quartermaster_path0",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "damage_bonus:blunt",
+              "label": "Blunt damage",
+              "mode": "add",
+              "amount": 0.075
+            }
+          ],
+          "exclusive_group": "tf_tree_quartermaster_exclusive",
+          "icon_prompt": "Quartermaster Supply Reserve Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_quartermaster_path1",
+          "name": "Quartermaster Crew Support",
+          "description": "Develop crew support through controlled bonuses.",
+          "position": {
+            "x": 355,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_quartermaster_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "healing_power",
+              "label": "Healing Power",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Quartermaster Crew Support, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_quartermaster_path1_mastery",
+          "name": "Quartermaster Crew Support Mastery",
+          "description": "Exclusive advanced focus on crew support.",
+          "position": {
+            "x": 355,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_quartermaster_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "healing_power",
+              "label": "Healing Power",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "opening_shield",
+              "label": "Opening Shield",
+              "mode": "add",
+              "amount": 0.065
+            }
+          ],
+          "exclusive_group": "tf_tree_quartermaster_exclusive",
+          "icon_prompt": "Quartermaster Crew Support Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_quartermaster_path2",
+          "name": "Quartermaster Cargo Defense",
+          "description": "Develop cargo defense through controlled bonuses.",
+          "position": {
+            "x": 600,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_quartermaster_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "shield_power",
+              "label": "Shield Power",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Quartermaster Cargo Defense, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_quartermaster_path2_mastery",
+          "name": "Quartermaster Cargo Defense Mastery",
+          "description": "Exclusive advanced focus on cargo defense.",
+          "position": {
+            "x": 600,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_quartermaster_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "shield_power",
+              "label": "Shield Power",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.038
+            }
+          ],
+          "exclusive_group": "tf_tree_quartermaster_exclusive",
+          "icon_prompt": "Quartermaster Cargo Defense Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_quartermaster_path3",
+          "name": "Quartermaster Shared Resolve",
+          "description": "Develop shared resolve through controlled bonuses.",
+          "position": {
+            "x": 845,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_quartermaster_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Quartermaster Shared Resolve, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_quartermaster_path3_mastery",
+          "name": "Quartermaster Shared Resolve Mastery",
+          "description": "Exclusive advanced focus on shared resolve.",
+          "position": {
+            "x": 845,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_quartermaster_path3",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.026
+            },
+            {
+              "stat": "resource_regen:morale",
+              "label": "Resource Regeneration",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:resolve",
+              "label": "Resource Capacity",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "exclusive_group": "tf_tree_quartermaster_exclusive",
+          "icon_prompt": "Quartermaster Shared Resolve Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        }
+      ],
+      "icon_prompt": "Quartermaster maritime talent crest, centered on neutral grey",
+      "background_prompt": "Dark wood and parchment sea chart with subdued brass compass lines; low contrast behind interactive tree"
+    },
+    {
+      "id": "tf_tree_smuggler",
+      "name": "Smuggler Specialization",
+      "description": "Smuggler Specialization: choose one of four distinct maritime masteries.",
+      "classes": [
+        "smuggler"
+      ],
+      "groups": [],
+      "cap": 14,
+      "nodes": [
+        {
+          "id": "tf_tree_smuggler_basis",
+          "name": "Smuggler Foundation",
+          "description": "The foundation for all four maritime specialization paths.",
+          "position": {
+            "x": 475,
+            "y": 45
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.009
+            }
+          ],
+          "icon_prompt": "Centered brass compass foundation icon on neutral gray"
+        },
+        {
+          "id": "tf_tree_smuggler_path0",
+          "name": "Smuggler Fog Veil",
+          "description": "Develop fog veil through controlled bonuses.",
+          "position": {
+            "x": 110,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_smuggler_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "evasion",
+              "label": "Evasion",
+              "mode": "add",
+              "amount": 0.014
+            }
+          ],
+          "icon_prompt": "Smuggler Fog Veil, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_smuggler_path0_mastery",
+          "name": "Smuggler Fog Veil Mastery",
+          "description": "Exclusive advanced focus on fog veil.",
+          "position": {
+            "x": 110,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_smuggler_path0",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "evasion",
+              "label": "Evasion",
+              "mode": "add",
+              "amount": 0.026
+            },
+            {
+              "stat": "damage_bonus:poison",
+              "label": "Poison damage",
+              "mode": "add",
+              "amount": 0.075
+            }
+          ],
+          "exclusive_group": "tf_tree_smuggler_exclusive",
+          "icon_prompt": "Smuggler Fog Veil Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_smuggler_path1",
+          "name": "Smuggler Quiet Interference",
+          "description": "Develop quiet interference through controlled bonuses.",
+          "position": {
+            "x": 355,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_smuggler_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_accuracy",
+              "label": "Status Accuracy",
+              "mode": "add",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Smuggler Quiet Interference, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_smuggler_path1_mastery",
+          "name": "Smuggler Quiet Interference Mastery",
+          "description": "Exclusive advanced focus on quiet interference.",
+          "position": {
+            "x": 355,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_smuggler_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_accuracy",
+              "label": "Status Accuracy",
+              "mode": "add",
+              "amount": 0.026
+            },
+            {
+              "stat": "opening_shield",
+              "label": "Opening Shield",
+              "mode": "add",
+              "amount": 0.065
+            }
+          ],
+          "exclusive_group": "tf_tree_smuggler_exclusive",
+          "icon_prompt": "Smuggler Quiet Interference Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_smuggler_path2",
+          "name": "Smuggler Silver Escape",
+          "description": "Develop silver escape through controlled bonuses.",
+          "position": {
+            "x": 600,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_smuggler_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Smuggler Silver Escape, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_smuggler_path2_mastery",
+          "name": "Smuggler Silver Escape Mastery",
+          "description": "Exclusive advanced focus on silver escape.",
+          "position": {
+            "x": 600,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_smuggler_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.038
+            }
+          ],
+          "exclusive_group": "tf_tree_smuggler_exclusive",
+          "icon_prompt": "Smuggler Silver Escape Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_smuggler_path3",
+          "name": "Smuggler Bitter Cunning",
+          "description": "Develop bitter cunning through controlled bonuses.",
+          "position": {
+            "x": 845,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_smuggler_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit",
+              "label": "Crit",
+              "mode": "add",
+              "amount": 0.014
+            }
+          ],
+          "icon_prompt": "Smuggler Bitter Cunning, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_smuggler_path3_mastery",
+          "name": "Smuggler Bitter Cunning Mastery",
+          "description": "Exclusive advanced focus on bitter cunning.",
+          "position": {
+            "x": 845,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_smuggler_path3",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit",
+              "label": "Crit",
+              "mode": "add",
+              "amount": 0.026
+            },
+            {
+              "stat": "resource_regen:momentum",
+              "label": "Resource Regeneration",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:resolve",
+              "label": "Resource Capacity",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "exclusive_group": "tf_tree_smuggler_exclusive",
+          "icon_prompt": "Smuggler Bitter Cunning Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        }
+      ],
+      "icon_prompt": "Smuggler maritime talent crest, centered on neutral grey",
+      "background_prompt": "Dark wood and parchment sea chart with subdued brass compass lines; low contrast behind interactive tree"
+    },
+    {
+      "id": "tf_tree_treasure_hunter",
+      "name": "Treasure Hunter Specialization",
+      "description": "Treasure Hunter Specialization: choose one of four distinct maritime masteries.",
+      "classes": [
+        "treasure_hunter"
+      ],
+      "groups": [],
+      "cap": 14,
+      "nodes": [
+        {
+          "id": "tf_tree_treasure_hunter_basis",
+          "name": "Treasure Hunter Foundation",
+          "description": "The foundation for all four maritime specialization paths.",
+          "position": {
+            "x": 475,
+            "y": 45
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.009
+            }
+          ],
+          "icon_prompt": "Centered brass compass foundation icon on neutral gray"
+        },
+        {
+          "id": "tf_tree_treasure_hunter_path0",
+          "name": "Treasure Hunter Treasure Sense",
+          "description": "Develop treasure sense through controlled bonuses.",
+          "position": {
+            "x": 110,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_treasure_hunter_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit",
+              "label": "Crit",
+              "mode": "add",
+              "amount": 0.014
+            }
+          ],
+          "icon_prompt": "Treasure Hunter Treasure Sense, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_treasure_hunter_path0_mastery",
+          "name": "Treasure Hunter Treasure Sense Mastery",
+          "description": "Exclusive advanced focus on treasure sense.",
+          "position": {
+            "x": 110,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_treasure_hunter_path0",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "crit",
+              "label": "Crit",
+              "mode": "add",
+              "amount": 0.026
+            },
+            {
+              "stat": "damage_bonus:blunt",
+              "label": "Blunt damage",
+              "mode": "add",
+              "amount": 0.075
+            }
+          ],
+          "exclusive_group": "tf_tree_treasure_hunter_exclusive",
+          "icon_prompt": "Treasure Hunter Treasure Sense Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_treasure_hunter_path1",
+          "name": "Treasure Hunter Expedition Resolve",
+          "description": "Develop expedition resolve through controlled bonuses.",
+          "position": {
+            "x": 355,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_treasure_hunter_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Treasure Hunter Expedition Resolve, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_treasure_hunter_path1_mastery",
+          "name": "Treasure Hunter Expedition Resolve Mastery",
+          "description": "Exclusive advanced focus on expedition resolve.",
+          "position": {
+            "x": 355,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_treasure_hunter_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "hp",
+              "label": "Hp",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "opening_shield",
+              "label": "Opening Shield",
+              "mode": "add",
+              "amount": 0.065
+            }
+          ],
+          "exclusive_group": "tf_tree_treasure_hunter_exclusive",
+          "icon_prompt": "Treasure Hunter Expedition Resolve Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_treasure_hunter_path2",
+          "name": "Treasure Hunter Compass Precision",
+          "description": "Develop compass precision through controlled bonuses.",
+          "position": {
+            "x": 600,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_treasure_hunter_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "accuracy",
+              "label": "Accuracy",
+              "mode": "add",
+              "amount": 0.014
+            }
+          ],
+          "icon_prompt": "Treasure Hunter Compass Precision, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_treasure_hunter_path2_mastery",
+          "name": "Treasure Hunter Compass Precision Mastery",
+          "description": "Exclusive advanced focus on compass precision.",
+          "position": {
+            "x": 600,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_treasure_hunter_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "accuracy",
+              "label": "Accuracy",
+              "mode": "add",
+              "amount": 0.026
+            },
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.038
+            }
+          ],
+          "exclusive_group": "tf_tree_treasure_hunter_exclusive",
+          "icon_prompt": "Treasure Hunter Compass Precision Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_treasure_hunter_path3",
+          "name": "Treasure Hunter Ruin Explorer",
+          "description": "Develop ruin explorer through controlled bonuses.",
+          "position": {
+            "x": 845,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_treasure_hunter_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Treasure Hunter Ruin Explorer, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_treasure_hunter_path3_mastery",
+          "name": "Treasure Hunter Ruin Explorer Mastery",
+          "description": "Exclusive advanced focus on ruin explorer.",
+          "position": {
+            "x": 845,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_treasure_hunter_path3",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "resource_regen:momentum",
+              "label": "Resource Regeneration",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:stamina",
+              "label": "Resource Capacity",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "exclusive_group": "tf_tree_treasure_hunter_exclusive",
+          "icon_prompt": "Treasure Hunter Ruin Explorer Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        }
+      ],
+      "icon_prompt": "Treasure Hunter maritime talent crest, centered on neutral grey",
+      "background_prompt": "Dark wood and parchment sea chart with subdued brass compass lines; low contrast behind interactive tree"
+    },
+    {
+      "id": "tf_tree_saboteur",
+      "name": "Saboteur Specialization",
+      "description": "Saboteur Specialization: choose one of four distinct maritime masteries.",
+      "classes": [
+        "saboteur"
+      ],
+      "groups": [],
+      "cap": 14,
+      "nodes": [
+        {
+          "id": "tf_tree_saboteur_basis",
+          "name": "Saboteur Foundation",
+          "description": "The foundation for all four maritime specialization paths.",
+          "position": {
+            "x": 475,
+            "y": 45
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.009
+            }
+          ],
+          "icon_prompt": "Centered brass compass foundation icon on neutral gray"
+        },
+        {
+          "id": "tf_tree_saboteur_path0",
+          "name": "Saboteur Misdirection",
+          "description": "Develop misdirection through controlled bonuses.",
+          "position": {
+            "x": 110,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_saboteur_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_accuracy",
+              "label": "Status Accuracy",
+              "mode": "add",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Saboteur Misdirection, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_saboteur_path0_mastery",
+          "name": "Saboteur Misdirection Mastery",
+          "description": "Exclusive advanced focus on misdirection.",
+          "position": {
+            "x": 110,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_saboteur_path0",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_accuracy",
+              "label": "Status Accuracy",
+              "mode": "add",
+              "amount": 0.026
+            },
+            {
+              "stat": "damage_bonus:poison",
+              "label": "Poison damage",
+              "mode": "add",
+              "amount": 0.075
+            }
+          ],
+          "exclusive_group": "tf_tree_saboteur_exclusive",
+          "icon_prompt": "Saboteur Misdirection Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_saboteur_path1",
+          "name": "Saboteur Cinder Veil",
+          "description": "Develop cinder veil through controlled bonuses.",
+          "position": {
+            "x": 355,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_saboteur_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "evasion",
+              "label": "Evasion",
+              "mode": "add",
+              "amount": 0.014
+            }
+          ],
+          "icon_prompt": "Saboteur Cinder Veil, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_saboteur_path1_mastery",
+          "name": "Saboteur Cinder Veil Mastery",
+          "description": "Exclusive advanced focus on cinder veil.",
+          "position": {
+            "x": 355,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_saboteur_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "evasion",
+              "label": "Evasion",
+              "mode": "add",
+              "amount": 0.026
+            },
+            {
+              "stat": "opening_shield",
+              "label": "Opening Shield",
+              "mode": "add",
+              "amount": 0.065
+            }
+          ],
+          "exclusive_group": "tf_tree_saboteur_exclusive",
+          "icon_prompt": "Saboteur Cinder Veil Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_saboteur_path2",
+          "name": "Saboteur Quiet Control",
+          "description": "Develop quiet control through controlled bonuses.",
+          "position": {
+            "x": 600,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_saboteur_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Saboteur Quiet Control, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_saboteur_path2_mastery",
+          "name": "Saboteur Quiet Control Mastery",
+          "description": "Exclusive advanced focus on quiet control.",
+          "position": {
+            "x": 600,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_saboteur_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.038
+            }
+          ],
+          "exclusive_group": "tf_tree_saboteur_exclusive",
+          "icon_prompt": "Saboteur Quiet Control Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_saboteur_path3",
+          "name": "Saboteur Disruptive Resolve",
+          "description": "Develop disruptive resolve through controlled bonuses.",
+          "position": {
+            "x": 845,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_saboteur_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "resistance",
+              "label": "Resistance",
+              "mode": "add",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Saboteur Disruptive Resolve, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_saboteur_path3_mastery",
+          "name": "Saboteur Disruptive Resolve Mastery",
+          "description": "Exclusive advanced focus on disruptive resolve.",
+          "position": {
+            "x": 845,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_saboteur_path3",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "resistance",
+              "label": "Resistance",
+              "mode": "add",
+              "amount": 0.026
+            },
+            {
+              "stat": "resource_regen:resolve",
+              "label": "Resource Regeneration",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:black_powder",
+              "label": "Resource Capacity",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "exclusive_group": "tf_tree_saboteur_exclusive",
+          "icon_prompt": "Saboteur Disruptive Resolve Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        }
+      ],
+      "icon_prompt": "Saboteur maritime talent crest, centered on neutral grey",
+      "background_prompt": "Dark wood and parchment sea chart with subdued brass compass lines; low contrast behind interactive tree"
+    },
+    {
+      "id": "tf_tree_sea_witch",
+      "name": "Sea Witch Specialization",
+      "description": "Sea Witch Specialization: choose one of four distinct maritime masteries.",
+      "classes": [
+        "sea_witch"
+      ],
+      "groups": [],
+      "cap": 14,
+      "nodes": [
+        {
+          "id": "tf_tree_sea_witch_basis",
+          "name": "Sea Witch Foundation",
+          "description": "The foundation for all four maritime specialization paths.",
+          "position": {
+            "x": 475,
+            "y": 45
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.009
+            }
+          ],
+          "icon_prompt": "Centered brass compass foundation icon on neutral gray"
+        },
+        {
+          "id": "tf_tree_sea_witch_path0",
+          "name": "Sea Witch Tidal Lore",
+          "description": "Develop tidal lore through controlled bonuses.",
+          "position": {
+            "x": 110,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_sea_witch_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_accuracy",
+              "label": "Status Accuracy",
+              "mode": "add",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Sea Witch Tidal Lore, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_sea_witch_path0_mastery",
+          "name": "Sea Witch Tidal Lore Mastery",
+          "description": "Exclusive advanced focus on tidal lore.",
+          "position": {
+            "x": 110,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_sea_witch_path0",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_accuracy",
+              "label": "Status Accuracy",
+              "mode": "add",
+              "amount": 0.026
+            },
+            {
+              "stat": "damage_bonus:curse",
+              "label": "Curse damage",
+              "mode": "add",
+              "amount": 0.075
+            }
+          ],
+          "exclusive_group": "tf_tree_sea_witch_exclusive",
+          "icon_prompt": "Sea Witch Tidal Lore Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_sea_witch_path1",
+          "name": "Sea Witch Protective Charm",
+          "description": "Develop protective charm through controlled bonuses.",
+          "position": {
+            "x": 355,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_sea_witch_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "shield_power",
+              "label": "Shield Power",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Sea Witch Protective Charm, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_sea_witch_path1_mastery",
+          "name": "Sea Witch Protective Charm Mastery",
+          "description": "Exclusive advanced focus on protective charm.",
+          "position": {
+            "x": 355,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_sea_witch_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "shield_power",
+              "label": "Shield Power",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "opening_shield",
+              "label": "Opening Shield",
+              "mode": "add",
+              "amount": 0.065
+            }
+          ],
+          "exclusive_group": "tf_tree_sea_witch_exclusive",
+          "icon_prompt": "Sea Witch Protective Charm Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_sea_witch_path2",
+          "name": "Sea Witch Restorative Tide",
+          "description": "Develop restorative tide through controlled bonuses.",
+          "position": {
+            "x": 600,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_sea_witch_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "healing_power",
+              "label": "Healing Power",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Sea Witch Restorative Tide, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_sea_witch_path2_mastery",
+          "name": "Sea Witch Restorative Tide Mastery",
+          "description": "Exclusive advanced focus on restorative tide.",
+          "position": {
+            "x": 600,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_sea_witch_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "healing_power",
+              "label": "Healing Power",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.038
+            }
+          ],
+          "exclusive_group": "tf_tree_sea_witch_exclusive",
+          "icon_prompt": "Sea Witch Restorative Tide Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_sea_witch_path3",
+          "name": "Sea Witch Deep Curse",
+          "description": "Develop deep curse through controlled bonuses.",
+          "position": {
+            "x": 845,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_sea_witch_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Sea Witch Deep Curse, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_sea_witch_path3_mastery",
+          "name": "Sea Witch Deep Curse Mastery",
+          "description": "Exclusive advanced focus on deep curse.",
+          "position": {
+            "x": 845,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_sea_witch_path3",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "resource_regen:curse_energy",
+              "label": "Resource Regeneration",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:curse_energy",
+              "label": "Resource Capacity",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "exclusive_group": "tf_tree_sea_witch_exclusive",
+          "icon_prompt": "Sea Witch Deep Curse Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        }
+      ],
+      "icon_prompt": "Sea Witch maritime talent crest, centered on neutral grey",
+      "background_prompt": "Dark wood and parchment sea chart with subdued brass compass lines; low contrast behind interactive tree"
+    },
+    {
+      "id": "tf_tree_ghostblade",
+      "name": "Ghostblade Specialization",
+      "description": "Ghostblade Specialization: choose one of four distinct maritime masteries.",
+      "classes": [
+        "ghostblade"
+      ],
+      "groups": [],
+      "cap": 14,
+      "nodes": [
+        {
+          "id": "tf_tree_ghostblade_basis",
+          "name": "Ghostblade Foundation",
+          "description": "The foundation for all four maritime specialization paths.",
+          "position": {
+            "x": 475,
+            "y": 45
+          },
+          "cap": 2,
+          "cost": 1,
+          "level": 1,
+          "rank": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "initiative",
+              "label": "Initiative",
+              "mode": "relative",
+              "amount": 0.009
+            }
+          ],
+          "icon_prompt": "Centered brass compass foundation icon on neutral gray"
+        },
+        {
+          "id": "tf_tree_ghostblade_path0",
+          "name": "Ghostblade Spectral Edge",
+          "description": "Develop spectral edge through controlled bonuses.",
+          "position": {
+            "x": 110,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_ghostblade_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Ghostblade Spectral Edge, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_ghostblade_path0_mastery",
+          "name": "Ghostblade Spectral Edge Mastery",
+          "description": "Exclusive advanced focus on spectral edge.",
+          "position": {
+            "x": 110,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_ghostblade_path0",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "attack",
+              "label": "Attack",
+              "mode": "relative",
+              "amount": 0.026
+            },
+            {
+              "stat": "damage_bonus:spectral",
+              "label": "Spectral damage",
+              "mode": "add",
+              "amount": 0.075
+            }
+          ],
+          "exclusive_group": "tf_tree_ghostblade_exclusive",
+          "icon_prompt": "Ghostblade Spectral Edge Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_ghostblade_path1",
+          "name": "Ghostblade Mist Passage",
+          "description": "Develop mist passage through controlled bonuses.",
+          "position": {
+            "x": 355,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_ghostblade_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "evasion",
+              "label": "Evasion",
+              "mode": "add",
+              "amount": 0.014
+            }
+          ],
+          "icon_prompt": "Ghostblade Mist Passage, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_ghostblade_path1_mastery",
+          "name": "Ghostblade Mist Passage Mastery",
+          "description": "Exclusive advanced focus on mist passage.",
+          "position": {
+            "x": 355,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_ghostblade_path1",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "evasion",
+              "label": "Evasion",
+              "mode": "add",
+              "amount": 0.026
+            },
+            {
+              "stat": "opening_shield",
+              "label": "Opening Shield",
+              "mode": "add",
+              "amount": 0.065
+            }
+          ],
+          "exclusive_group": "tf_tree_ghostblade_exclusive",
+          "icon_prompt": "Ghostblade Mist Passage Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_ghostblade_path2",
+          "name": "Ghostblade Haunting Will",
+          "description": "Develop haunting will through controlled bonuses.",
+          "position": {
+            "x": 600,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_ghostblade_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_accuracy",
+              "label": "Status Accuracy",
+              "mode": "add",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Ghostblade Haunting Will, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_ghostblade_path2_mastery",
+          "name": "Ghostblade Haunting Will Mastery",
+          "description": "Exclusive advanced focus on haunting will.",
+          "position": {
+            "x": 600,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_ghostblade_path2",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_accuracy",
+              "label": "Status Accuracy",
+              "mode": "add",
+              "amount": 0.026
+            },
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.038
+            }
+          ],
+          "exclusive_group": "tf_tree_ghostblade_exclusive",
+          "icon_prompt": "Ghostblade Haunting Will Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        },
+        {
+          "id": "tf_tree_ghostblade_path3",
+          "name": "Ghostblade Phantom Guard",
+          "description": "Develop phantom guard through controlled bonuses.",
+          "position": {
+            "x": 845,
+            "y": 200
+          },
+          "cap": 3,
+          "cost": 1,
+          "level": 8,
+          "rank": 1,
+          "requires": [
+            {
+              "id": "tf_tree_ghostblade_basis",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Ghostblade Phantom Guard, one centered engraved brass and turquoise nautical icon on neutral medium gray"
+        },
+        {
+          "id": "tf_tree_ghostblade_path3_mastery",
+          "name": "Ghostblade Phantom Guard Mastery",
+          "description": "Exclusive advanced focus on phantom guard.",
+          "position": {
+            "x": 845,
+            "y": 405
+          },
+          "cap": 1,
+          "cost": 2,
+          "level": 27,
+          "rank": 2,
+          "requires": [
+            {
+              "id": "tf_tree_ghostblade_path3",
+              "ranks": 2
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.026
+            },
+            {
+              "stat": "resource_regen:spectral_essence",
+              "label": "Resource Regeneration",
+              "mode": "add",
+              "amount": 1
+            },
+            {
+              "stat": "resource_max:spectral_essence",
+              "label": "Resource Capacity",
+              "mode": "add",
+              "amount": 1
+            }
+          ],
+          "exclusive_group": "tf_tree_ghostblade_exclusive",
+          "icon_prompt": "Ghostblade Phantom Guard Mastery, centered nautical engraved talent crest, antique gold and neutral gray"
+        }
+      ],
+      "icon_prompt": "Ghostblade maritime talent crest, centered on neutral grey",
+      "background_prompt": "Dark wood and parchment sea chart with subdued brass compass lines; low contrast behind interactive tree"
+    },
+    {
+      "id": "tf_heritage_humans",
+      "name": "Humans Heritage",
+      "description": "Humans Heritage conveys species-specific adaptation, not cultural origin.",
+      "classes": [],
+      "groups": [
+        "humans"
+      ],
+      "cap": 7,
+      "nodes": [
+        {
+          "id": "tf_heritage_humans_origin",
+          "name": "Humans Adaptation",
+          "description": "Natural or supernatural species adaptation, independent of cultural origin.",
+          "position": {
+            "x": 320,
+            "y": 45
+          },
+          "cap": 2,
+          "cost": 1,
+          "rank": 1,
+          "level": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "damage_resistance:slashing",
+              "label": "Slashing resistance",
+              "mode": "add",
+              "amount": 0.035
+            }
+          ],
+          "icon_prompt": "Humans unique maritime heritage crest, neutral gray"
+        },
+        {
+          "id": "tf_heritage_humans_ward",
+          "name": "Humans Resilience",
+          "description": "Bounded innate resistance.",
+          "position": {
+            "x": 320,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "rank": 1,
+          "level": 8,
+          "requires": [
+            {
+              "id": "tf_heritage_humans_origin",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Centered nautical heritage ward symbol on gray"
+        }
+      ],
+      "icon_prompt": "Humans centered maritime ancestry emblem, gray",
+      "background_prompt": "Faint antique chart border with maritime ancestry iconography, dark blue and brass"
+    },
+    {
+      "id": "tf_heritage_cursed_mariners",
+      "name": "Cursed Mariners Heritage",
+      "description": "Cursed Mariners Heritage conveys species-specific adaptation, not cultural origin.",
+      "classes": [],
+      "groups": [
+        "cursed_mariners"
+      ],
+      "cap": 7,
+      "nodes": [
+        {
+          "id": "tf_heritage_cursed_mariners_origin",
+          "name": "Cursed Mariners Adaptation",
+          "description": "Natural or supernatural species adaptation, independent of cultural origin.",
+          "position": {
+            "x": 320,
+            "y": 45
+          },
+          "cap": 2,
+          "cost": 1,
+          "rank": 1,
+          "level": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "damage_resistance:curse",
+              "label": "Curse resistance",
+              "mode": "add",
+              "amount": 0.035
+            }
+          ],
+          "icon_prompt": "Cursed Mariners unique maritime heritage crest, neutral gray"
+        },
+        {
+          "id": "tf_heritage_cursed_mariners_ward",
+          "name": "Cursed Mariners Resilience",
+          "description": "Bounded innate resistance.",
+          "position": {
+            "x": 320,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "rank": 1,
+          "level": 8,
+          "requires": [
+            {
+              "id": "tf_heritage_cursed_mariners_origin",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Centered nautical heritage ward symbol on gray"
+        }
+      ],
+      "icon_prompt": "Cursed Mariners centered maritime ancestry emblem, gray",
+      "background_prompt": "Faint antique chart border with maritime ancestry iconography, dark blue and brass"
+    },
+    {
+      "id": "tf_heritage_drowned",
+      "name": "Drowned Heritage",
+      "description": "Drowned Heritage conveys species-specific adaptation, not cultural origin.",
+      "classes": [],
+      "groups": [
+        "drowned"
+      ],
+      "cap": 7,
+      "nodes": [
+        {
+          "id": "tf_heritage_drowned_origin",
+          "name": "Drowned Adaptation",
+          "description": "Natural or supernatural species adaptation, independent of cultural origin.",
+          "position": {
+            "x": 320,
+            "y": 45
+          },
+          "cap": 2,
+          "cost": 1,
+          "rank": 1,
+          "level": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "damage_resistance:poison",
+              "label": "Poison resistance",
+              "mode": "add",
+              "amount": 0.035
+            }
+          ],
+          "icon_prompt": "Drowned unique maritime heritage crest, neutral gray"
+        },
+        {
+          "id": "tf_heritage_drowned_ward",
+          "name": "Drowned Resilience",
+          "description": "Bounded innate resistance.",
+          "position": {
+            "x": 320,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "rank": 1,
+          "level": 8,
+          "requires": [
+            {
+              "id": "tf_heritage_drowned_origin",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Centered nautical heritage ward symbol on gray"
+        }
+      ],
+      "icon_prompt": "Drowned centered maritime ancestry emblem, gray",
+      "background_prompt": "Faint antique chart border with maritime ancestry iconography, dark blue and brass"
+    },
+    {
+      "id": "tf_heritage_sea_wraiths",
+      "name": "Sea Wraiths Heritage",
+      "description": "Sea Wraiths Heritage conveys species-specific adaptation, not cultural origin.",
+      "classes": [],
+      "groups": [
+        "sea_wraiths"
+      ],
+      "cap": 7,
+      "nodes": [
+        {
+          "id": "tf_heritage_sea_wraiths_origin",
+          "name": "Sea Wraiths Adaptation",
+          "description": "Natural or supernatural species adaptation, independent of cultural origin.",
+          "position": {
+            "x": 320,
+            "y": 45
+          },
+          "cap": 2,
+          "cost": 1,
+          "rank": 1,
+          "level": 1,
+          "requires": [],
+          "effects": [
+            {
+              "stat": "damage_resistance:spectral",
+              "label": "Spectral resistance",
+              "mode": "add",
+              "amount": 0.035
+            }
+          ],
+          "icon_prompt": "Sea Wraiths unique maritime heritage crest, neutral gray"
+        },
+        {
+          "id": "tf_heritage_sea_wraiths_ward",
+          "name": "Sea Wraiths Resilience",
+          "description": "Bounded innate resistance.",
+          "position": {
+            "x": 320,
+            "y": 220
+          },
+          "cap": 3,
+          "cost": 1,
+          "rank": 1,
+          "level": 8,
+          "requires": [
+            {
+              "id": "tf_heritage_sea_wraiths_origin",
+              "ranks": 1
+            }
+          ],
+          "effects": [
+            {
+              "stat": "status_resistance",
+              "label": "Status Resistance",
+              "mode": "add",
+              "amount": 0.018
+            }
+          ],
+          "icon_prompt": "Centered nautical heritage ward symbol on gray"
+        }
+      ],
+      "icon_prompt": "Sea Wraiths centered maritime ancestry emblem, gray",
+      "background_prompt": "Faint antique chart border with maritime ancestry iconography, dark blue and brass"
+    }
+  ]
+}

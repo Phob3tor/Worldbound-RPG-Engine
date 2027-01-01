@@ -1,0 +1,1643 @@
+{
+  "enabled": true,
+  "name": "Programme Regions",
+  "regions": [
+    {
+      "id": "channel_one",
+      "name": "Channel One",
+      "description": "A busy news studio with weather maps, rolling type and analogue cameras.",
+      "scenes": [
+        "broadcast_station",
+        "channel_one",
+        "news_studio",
+        "production_office"
+      ],
+      "position": [
+        0.15,
+        0.17
+      ],
+      "prerequisites": [],
+      "unlock_threshold": 35,
+      "network": "news_network",
+      "tasks": [
+        {
+          "id": "channel_one_restore",
+          "name": "Channel One: Restore a Cue Record",
+          "description": "Compare the region’s original archived cues and restore a readable copy.",
+          "facility": "production_office",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "film_stock": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 4,
+            "promotion": 3,
+            "xp": 25,
+            "reputation": 3
+          },
+          "requires": []
+        },
+        {
+          "id": "channel_one_join",
+          "name": "Channel One: Joint Rehearsal",
+          "description": "Invite distinct performers to a mutually agreed studio rehearsal.",
+          "facility": "news_studio",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "tape_reels": 3
+          },
+          "effect": {
+            "presence": 25,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 5,
+            "promotion": 4,
+            "xp": 30,
+            "reputation": 4
+          },
+          "requires": [
+            "channel_one_restore"
+          ]
+        },
+        {
+          "id": "channel_one_signal",
+          "name": "Channel One: Verify the Signal",
+          "description": "Use abstract studio effort to improve the programme’s signal reliability.",
+          "facility": "signal_control_room",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "cel_sheets": 4
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 28,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 5,
+            "xp": 35,
+            "reputation": 5
+          },
+          "requires": [
+            "channel_one_join"
+          ]
+        },
+        {
+          "id": "channel_one_rebuild",
+          "name": "Channel One: Recover a Special",
+          "description": "Restore an original fictional special episode for a new airing.",
+          "facility": "news_studio",
+          "level": 3,
+          "workers": 2,
+          "cost": {
+            "ink": 5
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 6,
+            "xp": 40,
+            "reputation": 6
+          },
+          "requires": [
+            "channel_one_signal"
+          ]
+        }
+      ],
+      "income": {
+        "film_stock": 2
+      },
+      "income_threshold": 46,
+      "recruit_threshold": 75
+    },
+    {
+      "id": "cartoon_dimension",
+      "name": "Cartoon Dimension",
+      "description": "Painted landscapes and living linework stretch beyond impossible cartoon horizons.",
+      "scenes": [
+        "cartoon_dimension",
+        "cartoon_animation_studio"
+      ],
+      "position": [
+        0.38,
+        0.17
+      ],
+      "prerequisites": [
+        "channel_one"
+      ],
+      "unlock_threshold": 35,
+      "network": "saturday_cartoons",
+      "tasks": [
+        {
+          "id": "cartoon_dimension_restore",
+          "name": "Cartoon Dimension: Restore a Cue Record",
+          "description": "Compare the region’s original archived cues and restore a readable copy.",
+          "facility": "production_office",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "tape_reels": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 4,
+            "promotion": 3,
+            "xp": 25,
+            "reputation": 3
+          },
+          "requires": []
+        },
+        {
+          "id": "cartoon_dimension_join",
+          "name": "Cartoon Dimension: Joint Rehearsal",
+          "description": "Invite distinct performers to a mutually agreed studio rehearsal.",
+          "facility": "cartoon_animation_studio",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "cel_sheets": 3
+          },
+          "effect": {
+            "presence": 25,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 5,
+            "promotion": 4,
+            "xp": 30,
+            "reputation": 4
+          },
+          "requires": [
+            "cartoon_dimension_restore"
+          ]
+        },
+        {
+          "id": "cartoon_dimension_signal",
+          "name": "Cartoon Dimension: Verify the Signal",
+          "description": "Use abstract studio effort to improve the programme’s signal reliability.",
+          "facility": "signal_control_room",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "ink": 4
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 28,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 5,
+            "xp": 35,
+            "reputation": 5
+          },
+          "requires": [
+            "cartoon_dimension_join"
+          ]
+        },
+        {
+          "id": "cartoon_dimension_rebuild",
+          "name": "Cartoon Dimension: Recover a Special",
+          "description": "Restore an original fictional special episode for a new airing.",
+          "facility": "cartoon_animation_studio",
+          "level": 3,
+          "workers": 2,
+          "cost": {
+            "foam_latex": 5
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 6,
+            "xp": 40,
+            "reputation": 6
+          },
+          "requires": [
+            "cartoon_dimension_signal"
+          ]
+        }
+      ],
+      "income": {
+        "tape_reels": 3
+      },
+      "income_threshold": 46,
+      "recruit_threshold": 75
+    },
+    {
+      "id": "commercial_city",
+      "name": "Commercial City",
+      "description": "A cheerfully overlit avenue of absurd fictional products and dancing package mascots.",
+      "scenes": [
+        "commercial_city",
+        "commercial_studio"
+      ],
+      "position": [
+        0.61,
+        0.17
+      ],
+      "prerequisites": [
+        "cartoon_dimension"
+      ],
+      "unlock_threshold": 35,
+      "network": "commercial_network",
+      "tasks": [
+        {
+          "id": "commercial_city_restore",
+          "name": "Commercial City: Restore a Cue Record",
+          "description": "Compare the region’s original archived cues and restore a readable copy.",
+          "facility": "production_office",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "cel_sheets": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 4,
+            "promotion": 3,
+            "xp": 25,
+            "reputation": 3
+          },
+          "requires": []
+        },
+        {
+          "id": "commercial_city_join",
+          "name": "Commercial City: Joint Rehearsal",
+          "description": "Invite distinct performers to a mutually agreed studio rehearsal.",
+          "facility": "commercial_studio",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "ink": 3
+          },
+          "effect": {
+            "presence": 25,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 5,
+            "promotion": 4,
+            "xp": 30,
+            "reputation": 4
+          },
+          "requires": [
+            "commercial_city_restore"
+          ]
+        },
+        {
+          "id": "commercial_city_signal",
+          "name": "Commercial City: Verify the Signal",
+          "description": "Use abstract studio effort to improve the programme’s signal reliability.",
+          "facility": "signal_control_room",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "foam_latex": 4
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 28,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 5,
+            "xp": 35,
+            "reputation": 5
+          },
+          "requires": [
+            "commercial_city_join"
+          ]
+        },
+        {
+          "id": "commercial_city_rebuild",
+          "name": "Commercial City: Recover a Special",
+          "description": "Restore an original fictional special episode for a new airing.",
+          "facility": "commercial_studio",
+          "level": 3,
+          "workers": 2,
+          "cost": {
+            "fabric": 5
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 6,
+            "xp": 40,
+            "reputation": 6
+          },
+          "requires": [
+            "commercial_city_signal"
+          ]
+        }
+      ],
+      "income": {
+        "cel_sheets": 4
+      },
+      "income_threshold": 46,
+      "recruit_threshold": 75
+    },
+    {
+      "id": "midnight_frequency",
+      "name": "Midnight Frequency",
+      "description": "The painted fog and practical miniature sets of a forgotten late-night creature feature.",
+      "scenes": [
+        "midnight_frequency",
+        "horror_film_studio",
+        "practical_effects_workshop"
+      ],
+      "position": [
+        0.84,
+        0.17
+      ],
+      "prerequisites": [
+        "commercial_city"
+      ],
+      "unlock_threshold": 35,
+      "network": "midnight_horror",
+      "tasks": [
+        {
+          "id": "midnight_frequency_restore",
+          "name": "Midnight Frequency: Restore a Cue Record",
+          "description": "Compare the region’s original archived cues and restore a readable copy.",
+          "facility": "production_office",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "ink": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 4,
+            "promotion": 3,
+            "xp": 25,
+            "reputation": 3
+          },
+          "requires": []
+        },
+        {
+          "id": "midnight_frequency_join",
+          "name": "Midnight Frequency: Joint Rehearsal",
+          "description": "Invite distinct performers to a mutually agreed studio rehearsal.",
+          "facility": "horror_film_studio",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "foam_latex": 3
+          },
+          "effect": {
+            "presence": 25,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 5,
+            "promotion": 4,
+            "xp": 30,
+            "reputation": 4
+          },
+          "requires": [
+            "midnight_frequency_restore"
+          ]
+        },
+        {
+          "id": "midnight_frequency_signal",
+          "name": "Midnight Frequency: Verify the Signal",
+          "description": "Use abstract studio effort to improve the programme’s signal reliability.",
+          "facility": "signal_control_room",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "fabric": 4
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 28,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 5,
+            "xp": 35,
+            "reputation": 5
+          },
+          "requires": [
+            "midnight_frequency_join"
+          ]
+        },
+        {
+          "id": "midnight_frequency_rebuild",
+          "name": "Midnight Frequency: Recover a Special",
+          "description": "Restore an original fictional special episode for a new airing.",
+          "facility": "horror_film_studio",
+          "level": 3,
+          "workers": 2,
+          "cost": {
+            "aluminum": 5
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 6,
+            "xp": 40,
+            "reputation": 6
+          },
+          "requires": [
+            "midnight_frequency_signal"
+          ]
+        }
+      ],
+      "income": {
+        "ink": 2
+      },
+      "income_threshold": 46,
+      "recruit_threshold": 75
+    },
+    {
+      "id": "action_boulevard",
+      "name": "Action Boulevard",
+      "description": "Backlot alleys, cardboard skylines and theatrical chases under colourful arc lights.",
+      "scenes": [
+        "action_boulevard",
+        "action_film_set"
+      ],
+      "position": [
+        0.15,
+        0.49
+      ],
+      "prerequisites": [
+        "midnight_frequency"
+      ],
+      "unlock_threshold": 35,
+      "network": "action_channel",
+      "tasks": [
+        {
+          "id": "action_boulevard_restore",
+          "name": "Action Boulevard: Restore a Cue Record",
+          "description": "Compare the region’s original archived cues and restore a readable copy.",
+          "facility": "production_office",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "foam_latex": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 4,
+            "promotion": 3,
+            "xp": 25,
+            "reputation": 3
+          },
+          "requires": []
+        },
+        {
+          "id": "action_boulevard_join",
+          "name": "Action Boulevard: Joint Rehearsal",
+          "description": "Invite distinct performers to a mutually agreed studio rehearsal.",
+          "facility": "action_film_set",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "fabric": 3
+          },
+          "effect": {
+            "presence": 25,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 5,
+            "promotion": 4,
+            "xp": 30,
+            "reputation": 4
+          },
+          "requires": [
+            "action_boulevard_restore"
+          ]
+        },
+        {
+          "id": "action_boulevard_signal",
+          "name": "Action Boulevard: Verify the Signal",
+          "description": "Use abstract studio effort to improve the programme’s signal reliability.",
+          "facility": "signal_control_room",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "aluminum": 4
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 28,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 5,
+            "xp": 35,
+            "reputation": 5
+          },
+          "requires": [
+            "action_boulevard_join"
+          ]
+        },
+        {
+          "id": "action_boulevard_rebuild",
+          "name": "Action Boulevard: Recover a Special",
+          "description": "Restore an original fictional special episode for a new airing.",
+          "facility": "action_film_set",
+          "level": 3,
+          "workers": 2,
+          "cost": {
+            "copper_wire": 5
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 6,
+            "xp": 40,
+            "reputation": 6
+          },
+          "requires": [
+            "action_boulevard_signal"
+          ]
+        }
+      ],
+      "income": {
+        "foam_latex": 3
+      },
+      "income_threshold": 46,
+      "recruit_threshold": 75
+    },
+    {
+      "id": "sports_arena",
+      "name": "Sports Arena",
+      "description": "An endless indoor sports broadcast with striped floor markings and a hand-painted crowd.",
+      "scenes": [
+        "sports_arena",
+        "sports_studio"
+      ],
+      "position": [
+        0.38,
+        0.49
+      ],
+      "prerequisites": [
+        "action_boulevard"
+      ],
+      "unlock_threshold": 35,
+      "network": "sports_network",
+      "tasks": [
+        {
+          "id": "sports_arena_restore",
+          "name": "Sports Arena: Restore a Cue Record",
+          "description": "Compare the region’s original archived cues and restore a readable copy.",
+          "facility": "production_office",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "fabric": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 4,
+            "promotion": 3,
+            "xp": 25,
+            "reputation": 3
+          },
+          "requires": []
+        },
+        {
+          "id": "sports_arena_join",
+          "name": "Sports Arena: Joint Rehearsal",
+          "description": "Invite distinct performers to a mutually agreed studio rehearsal.",
+          "facility": "sports_studio",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "aluminum": 3
+          },
+          "effect": {
+            "presence": 25,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 5,
+            "promotion": 4,
+            "xp": 30,
+            "reputation": 4
+          },
+          "requires": [
+            "sports_arena_restore"
+          ]
+        },
+        {
+          "id": "sports_arena_signal",
+          "name": "Sports Arena: Verify the Signal",
+          "description": "Use abstract studio effort to improve the programme’s signal reliability.",
+          "facility": "signal_control_room",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "copper_wire": 4
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 28,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 5,
+            "xp": 35,
+            "reputation": 5
+          },
+          "requires": [
+            "sports_arena_join"
+          ]
+        },
+        {
+          "id": "sports_arena_rebuild",
+          "name": "Sports Arena: Recover a Special",
+          "description": "Restore an original fictional special episode for a new airing.",
+          "facility": "sports_studio",
+          "level": 3,
+          "workers": 2,
+          "cost": {
+            "glass": 5
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 6,
+            "xp": 40,
+            "reputation": 6
+          },
+          "requires": [
+            "sports_arena_signal"
+          ]
+        }
+      ],
+      "income": {
+        "fabric": 4
+      },
+      "income_threshold": 46,
+      "recruit_threshold": 75
+    },
+    {
+      "id": "melodrama_county",
+      "name": "Melodrama County",
+      "description": "Pastel parlours, overstuffed sofas and curtains behind which every secret is melodramatic.",
+      "scenes": [
+        "melodrama_county",
+        "costume_department"
+      ],
+      "position": [
+        0.61,
+        0.49
+      ],
+      "prerequisites": [
+        "sports_arena"
+      ],
+      "unlock_threshold": 35,
+      "network": "daytime_drama",
+      "tasks": [
+        {
+          "id": "melodrama_county_restore",
+          "name": "Melodrama County: Restore a Cue Record",
+          "description": "Compare the region’s original archived cues and restore a readable copy.",
+          "facility": "production_office",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "aluminum": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 4,
+            "promotion": 3,
+            "xp": 25,
+            "reputation": 3
+          },
+          "requires": []
+        },
+        {
+          "id": "melodrama_county_join",
+          "name": "Melodrama County: Joint Rehearsal",
+          "description": "Invite distinct performers to a mutually agreed studio rehearsal.",
+          "facility": "costume_department",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "copper_wire": 3
+          },
+          "effect": {
+            "presence": 25,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 5,
+            "promotion": 4,
+            "xp": 30,
+            "reputation": 4
+          },
+          "requires": [
+            "melodrama_county_restore"
+          ]
+        },
+        {
+          "id": "melodrama_county_signal",
+          "name": "Melodrama County: Verify the Signal",
+          "description": "Use abstract studio effort to improve the programme’s signal reliability.",
+          "facility": "signal_control_room",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "glass": 4
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 28,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 5,
+            "xp": 35,
+            "reputation": 5
+          },
+          "requires": [
+            "melodrama_county_join"
+          ]
+        },
+        {
+          "id": "melodrama_county_rebuild",
+          "name": "Melodrama County: Recover a Special",
+          "description": "Restore an original fictional special episode for a new airing.",
+          "facility": "costume_department",
+          "level": 3,
+          "workers": 2,
+          "cost": {
+            "signal_fragments": 5
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 6,
+            "xp": 40,
+            "reputation": 6
+          },
+          "requires": [
+            "melodrama_county_signal"
+          ]
+        }
+      ],
+      "income": {
+        "aluminum": 2
+      },
+      "income_threshold": 46,
+      "recruit_threshold": 75
+    },
+    {
+      "id": "science_laboratory",
+      "name": "Science Laboratory",
+      "description": "A practical-set television lab with whimsical fictional experiments and acetate diagrams.",
+      "scenes": [
+        "science_laboratory",
+        "editing_room",
+        "research_department"
+      ],
+      "position": [
+        0.84,
+        0.49
+      ],
+      "prerequisites": [
+        "melodrama_county"
+      ],
+      "unlock_threshold": 35,
+      "network": "science_channel",
+      "tasks": [
+        {
+          "id": "science_laboratory_restore",
+          "name": "Science Laboratory: Restore a Cue Record",
+          "description": "Compare the region’s original archived cues and restore a readable copy.",
+          "facility": "production_office",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "copper_wire": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 4,
+            "promotion": 3,
+            "xp": 25,
+            "reputation": 3
+          },
+          "requires": []
+        },
+        {
+          "id": "science_laboratory_join",
+          "name": "Science Laboratory: Joint Rehearsal",
+          "description": "Invite distinct performers to a mutually agreed studio rehearsal.",
+          "facility": "research_department",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "glass": 3
+          },
+          "effect": {
+            "presence": 25,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 5,
+            "promotion": 4,
+            "xp": 30,
+            "reputation": 4
+          },
+          "requires": [
+            "science_laboratory_restore"
+          ]
+        },
+        {
+          "id": "science_laboratory_signal",
+          "name": "Science Laboratory: Verify the Signal",
+          "description": "Use abstract studio effort to improve the programme’s signal reliability.",
+          "facility": "signal_control_room",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "signal_fragments": 4
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 28,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 5,
+            "xp": 35,
+            "reputation": 5
+          },
+          "requires": [
+            "science_laboratory_join"
+          ]
+        },
+        {
+          "id": "science_laboratory_rebuild",
+          "name": "Science Laboratory: Recover a Special",
+          "description": "Restore an original fictional special episode for a new airing.",
+          "facility": "research_department",
+          "level": 3,
+          "workers": 2,
+          "cost": {
+            "archive_tokens": 5
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 6,
+            "xp": 40,
+            "reputation": 6
+          },
+          "requires": [
+            "science_laboratory_signal"
+          ]
+        }
+      ],
+      "income": {
+        "copper_wire": 3
+      },
+      "income_threshold": 46,
+      "recruit_threshold": 75
+    },
+    {
+      "id": "sunset_frontier",
+      "name": "Sunset Frontier",
+      "description": "A painted desert backlot with false-front shops and golden theatrical lighting.",
+      "scenes": [
+        "sunset_frontier"
+      ],
+      "position": [
+        0.15,
+        0.81
+      ],
+      "prerequisites": [
+        "science_laboratory"
+      ],
+      "unlock_threshold": 35,
+      "network": "western_classics",
+      "tasks": [
+        {
+          "id": "sunset_frontier_restore",
+          "name": "Sunset Frontier: Restore a Cue Record",
+          "description": "Compare the region’s original archived cues and restore a readable copy.",
+          "facility": "production_office",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "glass": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 4,
+            "promotion": 3,
+            "xp": 25,
+            "reputation": 3
+          },
+          "requires": []
+        },
+        {
+          "id": "sunset_frontier_join",
+          "name": "Sunset Frontier: Joint Rehearsal",
+          "description": "Invite distinct performers to a mutually agreed studio rehearsal.",
+          "facility": "production_office",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "signal_fragments": 3
+          },
+          "effect": {
+            "presence": 25,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 5,
+            "promotion": 4,
+            "xp": 30,
+            "reputation": 4
+          },
+          "requires": [
+            "sunset_frontier_restore"
+          ]
+        },
+        {
+          "id": "sunset_frontier_signal",
+          "name": "Sunset Frontier: Verify the Signal",
+          "description": "Use abstract studio effort to improve the programme’s signal reliability.",
+          "facility": "signal_control_room",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "archive_tokens": 4
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 28,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 5,
+            "xp": 35,
+            "reputation": 5
+          },
+          "requires": [
+            "sunset_frontier_join"
+          ]
+        },
+        {
+          "id": "sunset_frontier_rebuild",
+          "name": "Sunset Frontier: Recover a Special",
+          "description": "Restore an original fictional special episode for a new airing.",
+          "facility": "production_office",
+          "level": 3,
+          "workers": 2,
+          "cost": {
+            "production_materials": 5
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 6,
+            "xp": 40,
+            "reputation": 6
+          },
+          "requires": [
+            "sunset_frontier_signal"
+          ]
+        }
+      ],
+      "income": {
+        "glass": 4
+      },
+      "income_threshold": 46,
+      "recruit_threshold": 75
+    },
+    {
+      "id": "music_district",
+      "name": "Music District",
+      "description": "Neon stage flats, geometric floor lights and overexposed analogue music-video colours.",
+      "scenes": [
+        "music_district",
+        "music_studio"
+      ],
+      "position": [
+        0.38,
+        0.81
+      ],
+      "prerequisites": [
+        "sunset_frontier"
+      ],
+      "unlock_threshold": 35,
+      "network": "music_television",
+      "tasks": [
+        {
+          "id": "music_district_restore",
+          "name": "Music District: Restore a Cue Record",
+          "description": "Compare the region’s original archived cues and restore a readable copy.",
+          "facility": "production_office",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "signal_fragments": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 4,
+            "promotion": 3,
+            "xp": 25,
+            "reputation": 3
+          },
+          "requires": []
+        },
+        {
+          "id": "music_district_join",
+          "name": "Music District: Joint Rehearsal",
+          "description": "Invite distinct performers to a mutually agreed studio rehearsal.",
+          "facility": "music_studio",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "archive_tokens": 3
+          },
+          "effect": {
+            "presence": 25,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 5,
+            "promotion": 4,
+            "xp": 30,
+            "reputation": 4
+          },
+          "requires": [
+            "music_district_restore"
+          ]
+        },
+        {
+          "id": "music_district_signal",
+          "name": "Music District: Verify the Signal",
+          "description": "Use abstract studio effort to improve the programme’s signal reliability.",
+          "facility": "signal_control_room",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "production_materials": 4
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 28,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 5,
+            "xp": 35,
+            "reputation": 5
+          },
+          "requires": [
+            "music_district_join"
+          ]
+        },
+        {
+          "id": "music_district_rebuild",
+          "name": "Music District: Recover a Special",
+          "description": "Restore an original fictional special episode for a new airing.",
+          "facility": "music_studio",
+          "level": 3,
+          "workers": 2,
+          "cost": {
+            "film_stock": 5
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 6,
+            "xp": 40,
+            "reputation": 6
+          },
+          "requires": [
+            "music_district_signal"
+          ]
+        }
+      ],
+      "income": {
+        "signal_fragments": 2
+      },
+      "income_threshold": 46,
+      "recruit_threshold": 75
+    },
+    {
+      "id": "lost_channel",
+      "name": "Lost Channel",
+      "description": "Abandoned miniature sets sit beside blank title cards and dusty never-aired pilot tapes.",
+      "scenes": [
+        "lost_channel",
+        "vhs_archive"
+      ],
+      "position": [
+        0.61,
+        0.81
+      ],
+      "prerequisites": [
+        "music_district"
+      ],
+      "unlock_threshold": 35,
+      "network": "lost_programming",
+      "tasks": [
+        {
+          "id": "lost_channel_restore",
+          "name": "Lost Channel: Restore a Cue Record",
+          "description": "Compare the region’s original archived cues and restore a readable copy.",
+          "facility": "production_office",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "archive_tokens": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 4,
+            "promotion": 3,
+            "xp": 25,
+            "reputation": 3
+          },
+          "requires": []
+        },
+        {
+          "id": "lost_channel_join",
+          "name": "Lost Channel: Joint Rehearsal",
+          "description": "Invite distinct performers to a mutually agreed studio rehearsal.",
+          "facility": "vhs_archive",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "production_materials": 3
+          },
+          "effect": {
+            "presence": 25,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 5,
+            "promotion": 4,
+            "xp": 30,
+            "reputation": 4
+          },
+          "requires": [
+            "lost_channel_restore"
+          ]
+        },
+        {
+          "id": "lost_channel_signal",
+          "name": "Lost Channel: Verify the Signal",
+          "description": "Use abstract studio effort to improve the programme’s signal reliability.",
+          "facility": "signal_control_room",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "film_stock": 4
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 28,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 5,
+            "xp": 35,
+            "reputation": 5
+          },
+          "requires": [
+            "lost_channel_join"
+          ]
+        },
+        {
+          "id": "lost_channel_rebuild",
+          "name": "Lost Channel: Recover a Special",
+          "description": "Restore an original fictional special episode for a new airing.",
+          "facility": "vhs_archive",
+          "level": 3,
+          "workers": 2,
+          "cost": {
+            "tape_reels": 5
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 6,
+            "xp": 40,
+            "reputation": 6
+          },
+          "requires": [
+            "lost_channel_signal"
+          ]
+        }
+      ],
+      "income": {
+        "archive_tokens": 3
+      },
+      "income_threshold": 46,
+      "recruit_threshold": 75
+    },
+    {
+      "id": "static_void",
+      "name": "Static Void",
+      "description": "A surreal coast of geometric test patterns, torn scanlines and intermittent fields of colour.",
+      "scenes": [
+        "static_void",
+        "signal_control_room",
+        "broadcasting_tower"
+      ],
+      "position": [
+        0.84,
+        0.81
+      ],
+      "prerequisites": [
+        "lost_channel"
+      ],
+      "unlock_threshold": 35,
+      "network": "static_entities",
+      "tasks": [
+        {
+          "id": "static_void_restore",
+          "name": "Static Void: Restore a Cue Record",
+          "description": "Compare the region’s original archived cues and restore a readable copy.",
+          "facility": "production_office",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "production_materials": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 4,
+            "promotion": 3,
+            "xp": 25,
+            "reputation": 3
+          },
+          "requires": []
+        },
+        {
+          "id": "static_void_join",
+          "name": "Static Void: Joint Rehearsal",
+          "description": "Invite distinct performers to a mutually agreed studio rehearsal.",
+          "facility": "signal_control_room",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "film_stock": 3
+          },
+          "effect": {
+            "presence": 25,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 5,
+            "promotion": 4,
+            "xp": 30,
+            "reputation": 4
+          },
+          "requires": [
+            "static_void_restore"
+          ]
+        },
+        {
+          "id": "static_void_signal",
+          "name": "Static Void: Verify the Signal",
+          "description": "Use abstract studio effort to improve the programme’s signal reliability.",
+          "facility": "signal_control_room",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "tape_reels": 4
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 28,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 5,
+            "xp": 35,
+            "reputation": 5
+          },
+          "requires": [
+            "static_void_join"
+          ]
+        },
+        {
+          "id": "static_void_rebuild",
+          "name": "Static Void: Recover a Special",
+          "description": "Restore an original fictional special episode for a new airing.",
+          "facility": "signal_control_room",
+          "level": 3,
+          "workers": 2,
+          "cost": {
+            "cel_sheets": 5
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 6,
+            "xp": 40,
+            "reputation": 6
+          },
+          "requires": [
+            "static_void_signal"
+          ]
+        }
+      ],
+      "income": {
+        "production_materials": 4
+      },
+      "income_threshold": 46,
+      "recruit_threshold": 75
+    }
+  ],
+  "campaign_effect": {
+    "presence": 14,
+    "support": 10,
+    "stability": 16,
+    "network": 10,
+    "pressure": -14
+  },
+  "humanitarian_effect": {
+    "presence": 12,
+    "support": 18,
+    "stability": 16,
+    "network": 16,
+    "pressure": -12
+  },
+  "income_interval_hours": 24
+}

@@ -1,0 +1,304 @@
+{
+  "max_per_team": 3,
+  "max_per_owner": 1,
+  "max_total_per_team": 9,
+  "max_total_per_owner": 3,
+  "lifetime": "rounds",
+  "templates": [
+    {
+      "id": "lantern_echo",
+      "name": "Lantern Echo",
+      "description": "single original phantom lantern-shaped blue light, clearly fantastical",
+      "portrait_hint": "single original phantom lantern-shaped blue light, clearly fantastical",
+      "animation": "holy",
+      "archetype": "spirit_medium",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.3,
+        "attack": 0.25,
+        "defense": 0.58,
+        "initiative": 0.86
+      },
+      "damage_type": "holy",
+      "basic_action": "heal",
+      "basic_power": 0.07,
+      "abilities": [],
+      "ai_priority": "healing",
+      "skills": [
+        {
+          "id": "summon_skill_dm_lantern_echo",
+          "name": "Lantern Echo Action",
+          "description": "Bounded action of an abstract temporary apparition.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "holy",
+          "effects": [
+            {
+              "op": "heal",
+              "power": 0.105
+            },
+            {
+              "op": "drain_resource",
+              "resource": "dread",
+              "power": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grave_sentinel",
+      "name": "Grave Sentinel",
+      "description": "single translucent original skeletal guard-like silhouette, no gore",
+      "portrait_hint": "single translucent original skeletal guard-like silhouette, no gore",
+      "animation": "spectral",
+      "archetype": "soul_collector",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.3,
+        "attack": 0.25,
+        "defense": 0.58,
+        "initiative": 0.86
+      },
+      "damage_type": "spectral",
+      "basic_action": "shield",
+      "basic_power": 0.08,
+      "abilities": [],
+      "ai_priority": "protection",
+      "skills": [
+        {
+          "id": "summon_skill_dm_grave_sentinel",
+          "name": "Grave Sentinel Action",
+          "description": "Bounded action of an abstract temporary apparition.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "spectral",
+          "effects": [
+            {
+              "op": "shield",
+              "power": 0.11
+            },
+            {
+              "op": "status",
+              "status": "guarded",
+              "duration": 1,
+              "chance": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spirit_companion",
+      "name": "Spirit Companion",
+      "description": "single soft luminous original spectral mote with trailing mist",
+      "portrait_hint": "single soft luminous original spectral mote with trailing mist",
+      "animation": "spectral",
+      "archetype": "spirit_medium",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.3,
+        "attack": 0.35,
+        "defense": 0.58,
+        "initiative": 0.86
+      },
+      "damage_type": "spectral",
+      "basic_action": "damage",
+      "basic_power": 0.43,
+      "abilities": [],
+      "ai_priority": "control",
+      "skills": [
+        {
+          "id": "summon_skill_dm_spirit_companion",
+          "name": "Spirit Companion Action",
+          "description": "Bounded action of an abstract temporary apparition.",
+          "target": "enemy",
+          "category": "direct",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "spectral",
+          "effects": [
+            {
+              "op": "damage",
+              "type": "spectral",
+              "power": 0.37
+            },
+            {
+              "op": "status",
+              "status": "haunted",
+              "duration": 1,
+              "chance": 0.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "railway_echo",
+      "name": "Railway Echo",
+      "description": "single ghostly original railway lantern and abstract geometric smoke silhouette",
+      "portrait_hint": "single ghostly original railway lantern and abstract geometric smoke silhouette",
+      "animation": "rift",
+      "archetype": "spirit_medium",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.3,
+        "attack": 0.35,
+        "defense": 0.58,
+        "initiative": 0.86
+      },
+      "damage_type": "rift",
+      "basic_action": "damage",
+      "basic_power": 0.44,
+      "abilities": [],
+      "ai_priority": "control",
+      "skills": [
+        {
+          "id": "summon_skill_dm_railway_echo",
+          "name": "Railway Echo Action",
+          "description": "Bounded action of an abstract temporary apparition.",
+          "target": "enemy",
+          "category": "direct",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "rift",
+          "effects": [
+            {
+              "op": "damage",
+              "type": "rift",
+              "power": 0.35
+            },
+            {
+              "op": "status",
+              "status": "rift_mark",
+              "duration": 1,
+              "chance": 0.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ashen_guardian",
+      "name": "Ashen Guardian",
+      "description": "single spectral gray flame-like original guardian silhouette, no graphic injury",
+      "portrait_hint": "single spectral gray flame-like original guardian silhouette, no graphic injury",
+      "animation": "fire",
+      "archetype": "soul_collector",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.3,
+        "attack": 0.25,
+        "defense": 0.58,
+        "initiative": 0.86
+      },
+      "damage_type": "fire",
+      "basic_action": "shield",
+      "basic_power": 0.075,
+      "abilities": [],
+      "ai_priority": "protection",
+      "skills": [
+        {
+          "id": "summon_skill_dm_ashen_guardian",
+          "name": "Ashen Guardian Action",
+          "description": "Bounded action of an abstract temporary apparition.",
+          "target": "all_allies",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "fire",
+          "effects": [
+            {
+              "op": "shield",
+              "power": 0.06
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollow_echo",
+      "name": "Hollow Echo",
+      "description": "single eerie translucent abstract silhouette of invented blank pale light",
+      "portrait_hint": "single eerie translucent abstract silhouette of invented blank pale light",
+      "animation": "curse",
+      "archetype": "soul_collector",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.3,
+        "attack": 0.35,
+        "defense": 0.58,
+        "initiative": 0.86
+      },
+      "damage_type": "curse",
+      "basic_action": "damage",
+      "basic_power": 0.46,
+      "abilities": [],
+      "ai_priority": "control",
+      "skills": [
+        {
+          "id": "summon_skill_dm_hollow_echo",
+          "name": "Hollow Echo Action",
+          "description": "Bounded action of an abstract temporary apparition.",
+          "target": "enemy",
+          "category": "direct",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "curse",
+          "effects": [
+            {
+              "op": "damage",
+              "type": "curse",
+              "power": 0.36
+            },
+            {
+              "op": "resource",
+              "resource": "dread",
+              "power": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

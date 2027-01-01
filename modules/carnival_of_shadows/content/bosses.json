@@ -1,0 +1,1193 @@
+[
+  {
+    "id": "boss_borrowed_laughter",
+    "name": "The Jester of Borrowed Laughter",
+    "description": "A painted jester borrows the crowd’s reactions and releases them in three limited comic cues.",
+    "background": "london",
+    "color": "#d5a77c",
+    "faction_id": "humans",
+    "archetype": "jester",
+    "subtype": "humans_artisan",
+    "form": "Artisan — stage form",
+    "groups": {
+      "troupe": "order_of_the_painted_smile"
+    },
+    "gender": "female",
+    "minion_faction_id": "cursed_ones",
+    "minion_archetype": "mime",
+    "minion_subtype": "cursed_ones_mask_bound",
+    "minion_form": "Mask-Bound — stage form",
+    "minion_groups": {
+      "troupe": "order_of_the_painted_smile"
+    },
+    "minion_gender": "male",
+    "rank": 2,
+    "level": 6,
+    "hp_factor": 1.42,
+    "attack_factor": 0.9,
+    "portrait_hint": "An original fictional carnival performer called The Jester of Borrowed Laughter, appearing in an alternate European world around 1900. practical period workshop clothing and subtle crafted accessories. The scene evokes London. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+    "set_id": "boss_borrowed_laughter_set",
+    "set_name": "The Jester of Borrowed Laughter Performance Collection",
+    "resistances": {
+      "psychic": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Velvet Barrier",
+        "description": "A finite protective stage curtain appears.",
+        "telegraph": "A finite protective stage curtain appears.",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "entry_shield": 0.06
+      },
+      {
+        "name": "Borrowed Spotlight",
+        "description": "The next theatrical cue briefly drains a bounded resource.",
+        "telegraph": "The next theatrical cue briefly drains a bounded resource.",
+        "threshold": 0.62,
+        "mechanic": "resource_drain",
+        "power": 2,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "resource": "applause"
+      },
+      {
+        "name": "Shadowed Interlude",
+        "description": "A short stage condition applies a limited negative effect.",
+        "telegraph": "A short stage condition applies a limited negative effect.",
+        "threshold": 0.28,
+        "mechanic": "pulse_debuff",
+        "power": 0.065,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "damage_type": "psychic",
+        "status": "stage_fright"
+      }
+    ]
+  },
+  {
+    "id": "boss_crimson_host",
+    "name": "The Crimson Host",
+    "description": "An elegant host alternates commanding theatrical cues and a finite curtain of protection.",
+    "background": "paris",
+    "color": "#df9f9b",
+    "faction_id": "vampires",
+    "archetype": "ringmaster",
+    "subtype": "vampires_pale_wanderer",
+    "form": "Pale Wanderer — stage form",
+    "groups": {
+      "troupe": "crimson_carnival"
+    },
+    "gender": "male",
+    "minion_faction_id": "humans",
+    "minion_archetype": "harlequin",
+    "minion_subtype": "humans_aristocrat",
+    "minion_form": "Aristocrat — stage form",
+    "minion_groups": {
+      "troupe": "crimson_carnival"
+    },
+    "minion_gender": "female",
+    "rank": 2,
+    "level": 13,
+    "hp_factor": 1.46,
+    "attack_factor": 0.94,
+    "portrait_hint": "An original fictional carnival performer called The Crimson Host, appearing in an alternate European world around 1900. restrained pale complexion, subtle supernatural eyes, weathered stage coat. The scene evokes Paris. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+    "set_id": "boss_crimson_host_set",
+    "set_name": "The Crimson Host Performance Collection",
+    "resistances": {
+      "arcane": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Velvet Barrier",
+        "description": "A finite protective stage curtain appears.",
+        "telegraph": "A finite protective stage curtain appears.",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "entry_shield": 0.06
+      },
+      {
+        "name": "Theatrical Wave",
+        "description": "A finite imaginative stage pulse reaches the performers.",
+        "telegraph": "A finite imaginative stage pulse reaches the performers.",
+        "threshold": 0.62,
+        "mechanic": "pulse",
+        "power": 0.065,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "damage_type": "arcane"
+      },
+      {
+        "name": "New Act",
+        "description": "Temporary effects are cleared; permanent learning and possessions remain untouched.",
+        "telegraph": "Temporary effects are cleared; permanent learning and possessions remain untouched.",
+        "threshold": 0.28,
+        "mechanic": "purge",
+        "power": 1,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04
+      }
+    ]
+  },
+  {
+    "id": "boss_mirror_maestro",
+    "name": "The Mirror Maestro",
+    "description": "A living reflection introduces a finite mirrored guest, then shifts from a glass barrier into a vulnerable final scene.",
+    "background": "hall_of_mirrors",
+    "color": "#8dc3c5",
+    "faction_id": "mirrorborn",
+    "archetype": "mirror_illusionist",
+    "subtype": "mirrorborn_glass_doppelganger",
+    "form": "Glass Doppelganger — stage form",
+    "groups": {
+      "troupe": "house_of_mirrors"
+    },
+    "gender": "female",
+    "minion_faction_id": "mirrorborn",
+    "minion_archetype": "illusionist",
+    "minion_subtype": "mirrorborn_fractured_reflection",
+    "minion_form": "Fractured Reflection — stage form",
+    "minion_groups": {
+      "troupe": "house_of_mirrors"
+    },
+    "minion_gender": "male",
+    "rank": 2,
+    "level": 20,
+    "hp_factor": 1.5,
+    "attack_factor": 0.97,
+    "portrait_hint": "An original fictional carnival performer called The Mirror Maestro, appearing in an alternate European world around 1900. translucent polished glass with layered reflected facial geometry. The scene evokes Venice. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+    "set_id": "boss_mirror_maestro_set",
+    "set_name": "The Mirror Maestro Performance Collection",
+    "resistances": {
+      "illusion": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Velvet Barrier",
+        "description": "A finite protective stage curtain appears.",
+        "telegraph": "A finite protective stage curtain appears.",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "entry_shield": 0.06
+      },
+      {
+        "name": "Guest Appearance",
+        "description": "A temporary original reflection or puppet guest appears; its lifetime and actions are capped.",
+        "telegraph": "A temporary original reflection or puppet guest appears; its lifetime and actions are capped.",
+        "threshold": 0.73,
+        "mechanic": "summon",
+        "power": 1,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "summon": "carnival_reflection"
+      },
+      {
+        "name": "Unexpected Cue",
+        "description": "An abstract theatrical pulse briefly reduces a performer’s action opportunities.",
+        "telegraph": "An abstract theatrical pulse briefly reduces a performer’s action opportunities.",
+        "threshold": 0.46,
+        "mechanic": "feedback",
+        "power": 0.065,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "damage_type": "illusion"
+      },
+      {
+        "name": "New Act",
+        "description": "Temporary effects are cleared; permanent learning and possessions remain untouched.",
+        "telegraph": "Temporary effects are cleared; permanent learning and possessions remain untouched.",
+        "threshold": 0.24,
+        "mechanic": "purge",
+        "power": 1,
+        "defense": 0.95,
+        "attack": 1.09,
+        "initiative": 1.06
+      }
+    ]
+  },
+  {
+    "id": "boss_mistress_strings",
+    "name": "Mistress of Strings",
+    "description": "A master of strings invites brief puppet guests, changing the abstract control pressure and defensive cues.",
+    "background": "marionette_theatre",
+    "color": "#d3c295",
+    "faction_id": "living_marionettes",
+    "archetype": "puppeteer",
+    "subtype": "living_marionettes_velvet_glove_puppet",
+    "form": "Velvet Glove Puppet — stage form",
+    "groups": {
+      "troupe": "hollow_marionettes"
+    },
+    "gender": "male",
+    "minion_faction_id": "humans",
+    "minion_archetype": "clockwork_artisan",
+    "minion_subtype": "humans_travelling_performer",
+    "minion_form": "Travelling Performer — stage form",
+    "minion_groups": {
+      "troupe": "hollow_marionettes"
+    },
+    "minion_gender": "female",
+    "rank": 3,
+    "level": 27,
+    "hp_factor": 1.54,
+    "attack_factor": 1.01,
+    "portrait_hint": "An original fictional carnival performer called Mistress of Strings, appearing in an alternate European world around 1900. soft stitched velvet construction and expressive embroidered face. The scene evokes Prague. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+    "set_id": "boss_mistress_strings_set",
+    "set_name": "Mistress of Strings Performance Collection",
+    "resistances": {
+      "arcane": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Guest Appearance",
+        "description": "A temporary original reflection or puppet guest appears; its lifetime and actions are capped.",
+        "telegraph": "A temporary original reflection or puppet guest appears; its lifetime and actions are capped.",
+        "threshold": 1,
+        "mechanic": "summon",
+        "power": 1,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "summon": "carnival_marionette"
+      },
+      {
+        "name": "Hold the Cue",
+        "description": "One action opportunity is delayed; inexpensive actions remain possible.",
+        "telegraph": "One action opportunity is delayed; inexpensive actions remain possible.",
+        "threshold": 0.73,
+        "mechanic": "drain",
+        "power": 1,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02
+      },
+      {
+        "name": "Guest Appearance",
+        "description": "A temporary original reflection or puppet guest appears; its lifetime and actions are capped.",
+        "telegraph": "A temporary original reflection or puppet guest appears; its lifetime and actions are capped.",
+        "threshold": 0.46,
+        "mechanic": "summon",
+        "power": 1,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "summon": "carnival_marionette"
+      },
+      {
+        "name": "Dimmed Spotlight",
+        "description": "A brief disruption alters performance readiness.",
+        "telegraph": "A brief disruption alters performance readiness.",
+        "threshold": 0.24,
+        "mechanic": "debuff",
+        "power": 1,
+        "defense": 0.95,
+        "attack": 1.09,
+        "initiative": 1.06,
+        "status": "shadowbound"
+      }
+    ]
+  },
+  {
+    "id": "boss_creature_wings",
+    "name": "The Creature in the Wings",
+    "description": "A creature of stage darkness releases limited atmospheric pulses and clears its stage effects after each act.",
+    "background": "abandoned_theatre",
+    "color": "#b3a5cc",
+    "faction_id": "shadowborn",
+    "archetype": "shadow_performer",
+    "subtype": "shadowborn_night_ribbon",
+    "form": "Night Ribbon — stage form",
+    "groups": {
+      "troupe": "midnight_menagerie"
+    },
+    "gender": "female",
+    "minion_faction_id": "living_masks",
+    "minion_archetype": "marionette_performer",
+    "minion_subtype": "living_masks_venetian_mask",
+    "minion_form": "Venetian Mask — stage form",
+    "minion_groups": {
+      "troupe": "midnight_menagerie"
+    },
+    "minion_gender": "male",
+    "rank": 3,
+    "level": 34,
+    "hp_factor": 1.42,
+    "attack_factor": 0.9,
+    "portrait_hint": "An original fictional carnival performer called The Creature in the Wings, appearing in an alternate European world around 1900. a cluster of intertwined black flowing bands and no human head. The scene evokes The Abandoned Theatre. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+    "set_id": "boss_creature_wings_set",
+    "set_name": "The Creature in the Wings Performance Collection",
+    "resistances": {
+      "shadow": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Theatrical Wave",
+        "description": "A finite imaginative stage pulse reaches the performers.",
+        "telegraph": "A finite imaginative stage pulse reaches the performers.",
+        "threshold": 1,
+        "mechanic": "pulse",
+        "power": 0.065,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "damage_type": "shadow"
+      },
+      {
+        "name": "New Act",
+        "description": "Temporary effects are cleared; permanent learning and possessions remain untouched.",
+        "telegraph": "Temporary effects are cleared; permanent learning and possessions remain untouched.",
+        "threshold": 0.62,
+        "mechanic": "purge",
+        "power": 1,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02
+      },
+      {
+        "name": "Shadowed Interlude",
+        "description": "A short stage condition applies a limited negative effect.",
+        "telegraph": "A short stage condition applies a limited negative effect.",
+        "threshold": 0.28,
+        "mechanic": "pulse_debuff",
+        "power": 0.065,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "damage_type": "shadow",
+        "status": "mesmerized"
+      }
+    ]
+  },
+  {
+    "id": "boss_clockwork_colossus",
+    "name": "The Clockwork Colossus",
+    "description": "A brass theatrical automaton shifts among protected, restorative, accelerated and exposed operating phases.",
+    "background": "budapest",
+    "color": "#cfba8d",
+    "faction_id": "automata",
+    "archetype": "clockwork_artisan",
+    "subtype": "automata_clockface_attendant",
+    "form": "Clockface Attendant — stage form",
+    "groups": {
+      "troupe": "clockwork_circus"
+    },
+    "gender": "male",
+    "minion_faction_id": "mirrorborn",
+    "minion_archetype": "marionette_performer",
+    "minion_subtype": "mirrorborn_glass_doppelganger",
+    "minion_form": "Glass Doppelganger — stage form",
+    "minion_groups": {
+      "troupe": "clockwork_circus"
+    },
+    "minion_gender": "female",
+    "rank": 3,
+    "level": 41,
+    "hp_factor": 1.46,
+    "attack_factor": 0.94,
+    "portrait_hint": "An original fictional carnival performer called The Clockwork Colossus, appearing in an alternate European world around 1900. original unlabeled clocklike engraved face with metal articulated torso. The scene evokes Budapest. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+    "set_id": "boss_clockwork_colossus_set",
+    "set_name": "The Clockwork Colossus Performance Collection",
+    "resistances": {
+      "mechanical": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Velvet Barrier",
+        "description": "A finite protective stage curtain appears.",
+        "telegraph": "A finite protective stage curtain appears.",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "entry_shield": 0.06
+      },
+      {
+        "name": "Makeup Interval",
+        "description": "A finite fraction of the boss’s readiness returns.",
+        "telegraph": "A finite fraction of the boss’s readiness returns.",
+        "threshold": 0.73,
+        "mechanic": "repair",
+        "power": 0.05,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02
+      },
+      {
+        "name": "Unexpected Cue",
+        "description": "An abstract theatrical pulse briefly reduces a performer’s action opportunities.",
+        "telegraph": "An abstract theatrical pulse briefly reduces a performer’s action opportunities.",
+        "threshold": 0.46,
+        "mechanic": "feedback",
+        "power": 0.065,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "damage_type": "mechanical"
+      },
+      {
+        "name": "Theatrical Wave",
+        "description": "A finite imaginative stage pulse reaches the performers.",
+        "telegraph": "A finite imaginative stage pulse reaches the performers.",
+        "threshold": 0.24,
+        "mechanic": "pulse",
+        "power": 0.065,
+        "defense": 0.95,
+        "attack": 1.09,
+        "initiative": 1.06,
+        "damage_type": "mechanical"
+      }
+    ]
+  },
+  {
+    "id": "boss_laughing_lantern",
+    "name": "The Laughing Lantern",
+    "description": "A living shadow changes its approach with the stage rhythm, draining suspense and emitting only bounded pulses.",
+    "background": "shadow_theatre",
+    "color": "#a4b9d1",
+    "faction_id": "shadowborn",
+    "archetype": "shadow_performer",
+    "subtype": "shadowborn_silhouette_being",
+    "form": "Silhouette Being — stage form",
+    "groups": {
+      "troupe": "black_lantern_company"
+    },
+    "gender": "female",
+    "minion_faction_id": "shadowborn",
+    "minion_archetype": "mirror_illusionist",
+    "minion_subtype": "shadowborn_living_shadow",
+    "minion_form": "Living Shadow — stage form",
+    "minion_groups": {
+      "troupe": "black_lantern_company"
+    },
+    "minion_gender": "male",
+    "rank": 4,
+    "level": 48,
+    "hp_factor": 1.5,
+    "attack_factor": 0.97,
+    "portrait_hint": "An original fictional carnival performer called The Laughing Lantern, appearing in an alternate European world around 1900. black cut-paper-like silhouette with layered translucent edges. The scene evokes The Mirror Realm. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+    "set_id": "boss_laughing_lantern_set",
+    "set_name": "The Laughing Lantern Performance Collection",
+    "resistances": {
+      "shadow": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Borrowed Spotlight",
+        "description": "The next theatrical cue briefly drains a bounded resource.",
+        "telegraph": "The next theatrical cue briefly drains a bounded resource.",
+        "threshold": 1,
+        "mechanic": "resource_drain",
+        "power": 2,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "resource": "suspense"
+      },
+      {
+        "name": "Shadowed Interlude",
+        "description": "A short stage condition applies a limited negative effect.",
+        "telegraph": "A short stage condition applies a limited negative effect.",
+        "threshold": 0.62,
+        "mechanic": "pulse_debuff",
+        "power": 0.065,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "damage_type": "shadow",
+        "status": "distracted"
+      },
+      {
+        "name": "Makeup Interval",
+        "description": "A finite fraction of the boss’s readiness returns.",
+        "telegraph": "A finite fraction of the boss’s readiness returns.",
+        "threshold": 0.28,
+        "mechanic": "repair",
+        "power": 0.05,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04
+      }
+    ]
+  },
+  {
+    "id": "boss_heavy_curtain",
+    "name": "The Heavy Velvet Curtain",
+    "description": "A forgotten actor wrapped in enchanted velvet shifts between a finite protection and a brief disruption.",
+    "background": "abandoned_theatre",
+    "color": "#b3a5cc",
+    "faction_id": "revenants",
+    "archetype": "stage_actor",
+    "subtype": "revenants_restless_actor",
+    "form": "Restless Actor — stage form",
+    "groups": {
+      "troupe": "midnight_menagerie"
+    },
+    "gender": "male",
+    "minion_faction_id": "revenants",
+    "minion_archetype": "mask_weaver",
+    "minion_subtype": "revenants_restless_actor",
+    "minion_form": "Restless Actor — stage form",
+    "minion_groups": {
+      "troupe": "midnight_menagerie"
+    },
+    "minion_gender": "female",
+    "rank": 4,
+    "level": 55,
+    "hp_factor": 1.54,
+    "attack_factor": 1.01,
+    "portrait_hint": "An original fictional carnival performer called The Heavy Velvet Curtain, appearing in an alternate European world around 1900. old-fashioned fitted costume and visible faint pale ethereal contour. The scene evokes The Abandoned Theatre. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+    "set_id": "boss_heavy_curtain_set",
+    "set_name": "The Heavy Velvet Curtain Performance Collection",
+    "resistances": {
+      "spectral": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Velvet Barrier",
+        "description": "A finite protective stage curtain appears.",
+        "telegraph": "A finite protective stage curtain appears.",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "entry_shield": 0.06
+      },
+      {
+        "name": "Dimmed Spotlight",
+        "description": "A brief disruption alters performance readiness.",
+        "telegraph": "A brief disruption alters performance readiness.",
+        "threshold": 0.62,
+        "mechanic": "debuff",
+        "power": 1,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "status": "weakened"
+      },
+      {
+        "name": "Hold the Cue",
+        "description": "One action opportunity is delayed; inexpensive actions remain possible.",
+        "telegraph": "One action opportunity is delayed; inexpensive actions remain possible.",
+        "threshold": 0.28,
+        "mechanic": "drain",
+        "power": 1,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04
+      }
+    ]
+  },
+  {
+    "id": "boss_ribbon_cavalier",
+    "name": "The Ribbon Cavalier",
+    "description": "A celebrated acrobat leads a finite sequence of rapid ribbon cues and a final still pose.",
+    "background": "barcelona",
+    "color": "#8fbcbd",
+    "faction_id": "humans",
+    "archetype": "acrobat",
+    "subtype": "humans_travelling_performer",
+    "form": "Travelling Performer — stage form",
+    "groups": {
+      "troupe": "silver_acrobats"
+    },
+    "gender": "female",
+    "minion_faction_id": "living_marionettes",
+    "minion_archetype": "contortionist",
+    "minion_subtype": "living_marionettes_stringbound_doll",
+    "minion_form": "Stringbound Doll — stage form",
+    "minion_groups": {
+      "troupe": "silver_acrobats"
+    },
+    "minion_gender": "male",
+    "rank": 4,
+    "level": 62,
+    "hp_factor": 1.56,
+    "attack_factor": 0.9,
+    "portrait_hint": "An original fictional carnival performer called The Ribbon Cavalier, appearing in an alternate European world around 1900. layered period travelling attire with expressive stage costume detail. The scene evokes Barcelona. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+    "set_id": "boss_ribbon_cavalier_set",
+    "set_name": "The Ribbon Cavalier Performance Collection",
+    "resistances": {
+      "physical": 0.15,
+      "arcane": -0.08
+    },
+    "phases": [
+      {
+        "name": "Sharp Stage Cut",
+        "description": "A theatrical effect is announced before its finite impact.",
+        "telegraph": "A theatrical effect is announced before its finite impact.",
+        "threshold": 1,
+        "mechanic": "strike",
+        "power": 0.065,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "damage_type": "physical"
+      },
+      {
+        "name": "Hold the Cue",
+        "description": "One action opportunity is delayed; inexpensive actions remain possible.",
+        "telegraph": "One action opportunity is delayed; inexpensive actions remain possible.",
+        "threshold": 0.62,
+        "mechanic": "drain",
+        "power": 1,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02
+      },
+      {
+        "name": "Velvet Barrier",
+        "description": "A finite protective stage curtain appears.",
+        "telegraph": "A finite protective stage curtain appears.",
+        "threshold": 0.28,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "entry_shield": 0.06
+      }
+    ]
+  },
+  {
+    "id": "boss_ivory_visage",
+    "name": "The Ivory Visage",
+    "description": "A living decorative mask alternates guarded expression, a limited mirror haze and renewed resolve.",
+    "background": "vienna",
+    "color": "#c7a6ce",
+    "faction_id": "living_masks",
+    "archetype": "mask_weaver",
+    "subtype": "living_masks_harlequin_visage",
+    "form": "Harlequin Visage — stage form",
+    "groups": {
+      "troupe": "velvet_masquerade"
+    },
+    "gender": "male",
+    "minion_faction_id": "cursed_ones",
+    "minion_archetype": "mask_weaver",
+    "minion_subtype": "cursed_ones_eternally_performing",
+    "minion_form": "Eternally Performing — stage form",
+    "minion_groups": {
+      "troupe": "velvet_masquerade"
+    },
+    "minion_gender": "female",
+    "rank": 5,
+    "level": 69,
+    "hp_factor": 1.6,
+    "attack_factor": 0.94,
+    "portrait_hint": "An original fictional carnival performer called The Ivory Visage, appearing in an alternate European world around 1900. vivid geometric diamond paint on crafted mask shell. The scene evokes Vienna. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+    "set_id": "boss_ivory_visage_set",
+    "set_name": "The Ivory Visage Performance Collection",
+    "resistances": {
+      "illusion": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Velvet Barrier",
+        "description": "A finite protective stage curtain appears.",
+        "telegraph": "A finite protective stage curtain appears.",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "entry_shield": 0.06
+      },
+      {
+        "name": "Shadowed Interlude",
+        "description": "A short stage condition applies a limited negative effect.",
+        "telegraph": "A short stage condition applies a limited negative effect.",
+        "threshold": 0.62,
+        "mechanic": "pulse_debuff",
+        "power": 0.065,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "damage_type": "illusion",
+        "status": "mesmerized"
+      },
+      {
+        "name": "Makeup Interval",
+        "description": "A finite fraction of the boss’s readiness returns.",
+        "telegraph": "A finite fraction of the boss’s readiness returns.",
+        "threshold": 0.28,
+        "mechanic": "repair",
+        "power": 0.05,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04
+      }
+    ]
+  },
+  {
+    "id": "boss_untethered_prince",
+    "name": "The Untethered Prince",
+    "description": "A porcelain marionette refuses its old finale and improvises a finite series of alternate poses.",
+    "background": "prague",
+    "color": "#d3c295",
+    "faction_id": "living_marionettes",
+    "archetype": "marionette_performer",
+    "subtype": "living_marionettes_painted_rod_puppet",
+    "form": "Painted Rod Puppet — stage form",
+    "groups": {
+      "troupe": "hollow_marionettes"
+    },
+    "gender": "female",
+    "minion_faction_id": "living_marionettes",
+    "minion_archetype": "prop_master",
+    "minion_subtype": "living_marionettes_velvet_glove_puppet",
+    "minion_form": "Velvet Glove Puppet — stage form",
+    "minion_groups": {
+      "troupe": "hollow_marionettes"
+    },
+    "minion_gender": "male",
+    "rank": 5,
+    "level": 76,
+    "hp_factor": 1.64,
+    "attack_factor": 0.97,
+    "portrait_hint": "An original fictional carnival performer called The Untethered Prince, appearing in an alternate European world around 1900. flat wooden planes, richly painted geometric stage pattern and articulated rod joints. The scene evokes Prague. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+    "set_id": "boss_untethered_prince_set",
+    "set_name": "The Untethered Prince Performance Collection",
+    "resistances": {
+      "physical": 0.15,
+      "arcane": -0.08
+    },
+    "phases": [
+      {
+        "name": "Makeup Interval",
+        "description": "A finite fraction of the boss’s readiness returns.",
+        "telegraph": "A finite fraction of the boss’s readiness returns.",
+        "threshold": 1,
+        "mechanic": "repair",
+        "power": 0.05,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0
+      },
+      {
+        "name": "Theatrical Wave",
+        "description": "A finite imaginative stage pulse reaches the performers.",
+        "telegraph": "A finite imaginative stage pulse reaches the performers.",
+        "threshold": 0.62,
+        "mechanic": "pulse",
+        "power": 0.065,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "damage_type": "physical"
+      },
+      {
+        "name": "Dimmed Spotlight",
+        "description": "A brief disruption alters performance readiness.",
+        "telegraph": "A brief disruption alters performance readiness.",
+        "threshold": 0.28,
+        "mechanic": "debuff",
+        "power": 1,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "status": "stage_fright"
+      }
+    ]
+  },
+  {
+    "id": "boss_the_candle_seer",
+    "name": "The Candle Seer",
+    "description": "A wax spirit reads an imaginary playbill through successive bounded phases of radiance and shadow.",
+    "background": "lantern_village",
+    "color": "#ffd996",
+    "faction_id": "candle_spirits",
+    "archetype": "fortune_teller",
+    "subtype": "candle_spirits_rose_lantern",
+    "form": "Rose Lantern — stage form",
+    "groups": {
+      "troupe": "whispering_oracle"
+    },
+    "gender": "male",
+    "minion_faction_id": "candle_spirits",
+    "minion_archetype": "spirit_medium",
+    "minion_subtype": "candle_spirits_lantern_being",
+    "minion_form": "Lantern Being — stage form",
+    "minion_groups": {
+      "troupe": "whispering_oracle"
+    },
+    "minion_gender": "female",
+    "rank": 5,
+    "level": 83,
+    "hp_factor": 1.68,
+    "attack_factor": 1.01,
+    "portrait_hint": "An original fictional carnival performer called The Candle Seer, appearing in an alternate European world around 1900. warm rose-colored luminous contours and delicate carved wax ornament. The scene evokes Lantern Village. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+    "set_id": "boss_the_candle_seer_set",
+    "set_name": "The Candle Seer Performance Collection",
+    "resistances": {
+      "radiant": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "New Act",
+        "description": "Temporary effects are cleared; permanent learning and possessions remain untouched.",
+        "telegraph": "Temporary effects are cleared; permanent learning and possessions remain untouched.",
+        "threshold": 1,
+        "mechanic": "purge",
+        "power": 1,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0
+      },
+      {
+        "name": "Borrowed Spotlight",
+        "description": "The next theatrical cue briefly drains a bounded resource.",
+        "telegraph": "The next theatrical cue briefly drains a bounded resource.",
+        "threshold": 0.62,
+        "mechanic": "resource_drain",
+        "power": 2,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "resource": "stamina"
+      },
+      {
+        "name": "Theatrical Wave",
+        "description": "A finite imaginative stage pulse reaches the performers.",
+        "telegraph": "A finite imaginative stage pulse reaches the performers.",
+        "threshold": 0.28,
+        "mechanic": "pulse",
+        "power": 0.065,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "damage_type": "radiant"
+      }
+    ]
+  },
+  {
+    "id": "boss_the_midnight_usher",
+    "name": "The Midnight Usher",
+    "description": "A spectral usher reveals safe and bright alternate stage cues, occasionally interrupting the leading performer.",
+    "background": "edinburgh",
+    "color": "#d7b1ac",
+    "faction_id": "specters",
+    "archetype": "spirit_medium",
+    "subtype": "specters_lantern_spirit",
+    "form": "Lantern Spirit — stage form",
+    "groups": {
+      "troupe": "candlelight_theatre"
+    },
+    "gender": "female",
+    "minion_faction_id": "vampires",
+    "minion_archetype": "mask_weaver",
+    "minion_subtype": "vampires_pale_wanderer",
+    "minion_form": "Pale Wanderer — stage form",
+    "minion_groups": {
+      "troupe": "candlelight_theatre"
+    },
+    "minion_gender": "male",
+    "rank": 6,
+    "level": 90,
+    "hp_factor": 1.56,
+    "attack_factor": 0.9,
+    "portrait_hint": "An original fictional carnival performer called The Midnight Usher, appearing in an alternate European world around 1900. concentric warm amber ethereal glow and a floating translucent silhouette. The scene evokes Edinburgh. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+    "set_id": "boss_the_midnight_usher_set",
+    "set_name": "The Midnight Usher Performance Collection",
+    "resistances": {
+      "spectral": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Theatrical Wave",
+        "description": "A finite imaginative stage pulse reaches the performers.",
+        "telegraph": "A finite imaginative stage pulse reaches the performers.",
+        "threshold": 1,
+        "mechanic": "pulse",
+        "power": 0.065,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "damage_type": "spectral"
+      },
+      {
+        "name": "Unexpected Cue",
+        "description": "An abstract theatrical pulse briefly reduces a performer’s action opportunities.",
+        "telegraph": "An abstract theatrical pulse briefly reduces a performer’s action opportunities.",
+        "threshold": 0.62,
+        "mechanic": "feedback",
+        "power": 0.065,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "damage_type": "spectral"
+      },
+      {
+        "name": "Borrowed Spotlight",
+        "description": "The next theatrical cue briefly drains a bounded resource.",
+        "telegraph": "The next theatrical cue briefly drains a bounded resource.",
+        "threshold": 0.28,
+        "mechanic": "resource_drain",
+        "power": 2,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "resource": "focus"
+      }
+    ]
+  },
+  {
+    "id": "boss_the_wandering_double",
+    "name": "The Wandering Double",
+    "description": "A wandering glass performer alternates mirrored guests with a finite cut to the original silhouette.",
+    "background": "mirror_realm",
+    "color": "#a4b9d1",
+    "faction_id": "mirrorborn",
+    "archetype": "mirror_illusionist",
+    "subtype": "mirrorborn_fractured_reflection",
+    "form": "Fractured Reflection — stage form",
+    "groups": {
+      "troupe": "black_lantern_company"
+    },
+    "gender": "male",
+    "minion_faction_id": "living_masks",
+    "minion_archetype": "shadow_performer",
+    "minion_subtype": "living_masks_porcelain_visage",
+    "minion_form": "Porcelain Visage — stage form",
+    "minion_groups": {
+      "troupe": "black_lantern_company"
+    },
+    "minion_gender": "female",
+    "rank": 6,
+    "level": 97,
+    "hp_factor": 1.6,
+    "attack_factor": 0.94,
+    "portrait_hint": "An original fictional carnival performer called The Wandering Double, appearing in an alternate European world around 1900. separate geometric reflective glass segments arranged into a coherent body. The scene evokes The Mirror Realm. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+    "set_id": "boss_the_wandering_double_set",
+    "set_name": "The Wandering Double Performance Collection",
+    "resistances": {
+      "illusion": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Guest Appearance",
+        "description": "A temporary original reflection or puppet guest appears; its lifetime and actions are capped.",
+        "telegraph": "A temporary original reflection or puppet guest appears; its lifetime and actions are capped.",
+        "threshold": 1,
+        "mechanic": "summon",
+        "power": 1,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "summon": "carnival_reflection"
+      },
+      {
+        "name": "Velvet Barrier",
+        "description": "A finite protective stage curtain appears.",
+        "telegraph": "A finite protective stage curtain appears.",
+        "threshold": 0.62,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "entry_shield": 0.06
+      },
+      {
+        "name": "New Act",
+        "description": "Temporary effects are cleared; permanent learning and possessions remain untouched.",
+        "telegraph": "Temporary effects are cleared; permanent learning and possessions remain untouched.",
+        "threshold": 0.28,
+        "mechanic": "purge",
+        "power": 1,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04
+      }
+    ]
+  },
+  {
+    "id": "boss_the_last_oracle",
+    "name": "The Last Oracle",
+    "description": "An imagined oracle lets several possible endings overlap and removes short-lived effects at the final threshold.",
+    "background": "lantern_village",
+    "color": "#ffd996",
+    "faction_id": "dreamlings",
+    "archetype": "mentalist",
+    "subtype": "dreamlings_cloud_familiar",
+    "form": "Cloud Familiar — stage form",
+    "groups": {
+      "troupe": "whispering_oracle"
+    },
+    "gender": "female",
+    "minion_faction_id": "humans",
+    "minion_archetype": "fortune_teller",
+    "minion_subtype": "humans_travelling_performer",
+    "minion_form": "Travelling Performer — stage form",
+    "minion_groups": {
+      "troupe": "whispering_oracle"
+    },
+    "minion_gender": "male",
+    "rank": 6,
+    "level": 104,
+    "hp_factor": 1.64,
+    "attack_factor": 0.97,
+    "portrait_hint": "An original fictional carnival performer called The Last Oracle, appearing in an alternate European world around 1900. pale cloud-like nonhuman body with softly defined original features. The scene evokes Lantern Village. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+    "set_id": "boss_the_last_oracle_set",
+    "set_name": "The Last Oracle Performance Collection",
+    "resistances": {
+      "psychic": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Dimmed Spotlight",
+        "description": "A brief disruption alters performance readiness.",
+        "telegraph": "A brief disruption alters performance readiness.",
+        "threshold": 1,
+        "mechanic": "debuff",
+        "power": 1,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "status": "mesmerized"
+      },
+      {
+        "name": "Borrowed Spotlight",
+        "description": "The next theatrical cue briefly drains a bounded resource.",
+        "telegraph": "The next theatrical cue briefly drains a bounded resource.",
+        "threshold": 0.62,
+        "mechanic": "resource_drain",
+        "power": 2,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "resource": "stage_presence"
+      },
+      {
+        "name": "New Act",
+        "description": "Temporary effects are cleared; permanent learning and possessions remain untouched.",
+        "telegraph": "Temporary effects are cleared; permanent learning and possessions remain untouched.",
+        "threshold": 0.28,
+        "mechanic": "purge",
+        "power": 1,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04
+      }
+    ]
+  },
+  {
+    "id": "boss_eternal_ringmaster",
+    "name": "The Eternal Ringmaster",
+    "description": "A ringmaster tries to repeat the final act forever, advancing through finite defensive, suspense, dramatic and final cues.",
+    "background": "grand_circus_tent",
+    "color": "#df9f9b",
+    "faction_id": "cursed_ones",
+    "archetype": "ringmaster",
+    "subtype": "cursed_ones_curtain_touched",
+    "form": "Curtain-Touched — stage form",
+    "groups": {
+      "troupe": "crimson_carnival"
+    },
+    "gender": "male",
+    "minion_faction_id": "vampires",
+    "minion_archetype": "clown",
+    "minion_subtype": "vampires_nocturnal_performer",
+    "minion_form": "Nocturnal Performer — stage form",
+    "minion_groups": {
+      "troupe": "crimson_carnival"
+    },
+    "minion_gender": "female",
+    "rank": 6,
+    "level": 111,
+    "hp_factor": 1.68,
+    "attack_factor": 1.01,
+    "portrait_hint": "An original fictional carnival performer called The Eternal Ringmaster, appearing in an alternate European world around 1900. softly glowing theatrical curtain motifs across original costume. The scene evokes Paris. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+    "set_id": "boss_eternal_ringmaster_set",
+    "set_name": "The Eternal Ringmaster Performance Collection",
+    "resistances": {
+      "arcane": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Velvet Barrier",
+        "description": "A finite protective stage curtain appears.",
+        "telegraph": "A finite protective stage curtain appears.",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "entry_shield": 0.06
+      },
+      {
+        "name": "Borrowed Spotlight",
+        "description": "The next theatrical cue briefly drains a bounded resource.",
+        "telegraph": "The next theatrical cue briefly drains a bounded resource.",
+        "threshold": 0.73,
+        "mechanic": "resource_drain",
+        "power": 2,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "resource": "stamina"
+      },
+      {
+        "name": "Shadowed Interlude",
+        "description": "A short stage condition applies a limited negative effect.",
+        "telegraph": "A short stage condition applies a limited negative effect.",
+        "threshold": 0.46,
+        "mechanic": "pulse_debuff",
+        "power": 0.065,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "damage_type": "arcane",
+        "status": "stage_fright"
+      },
+      {
+        "name": "New Act",
+        "description": "Temporary effects are cleared; permanent learning and possessions remain untouched.",
+        "telegraph": "Temporary effects are cleared; permanent learning and possessions remain untouched.",
+        "threshold": 0.24,
+        "mechanic": "purge",
+        "power": 1,
+        "defense": 0.95,
+        "attack": 1.09,
+        "initiative": 1.06
+      }
+    ]
+  }
+]

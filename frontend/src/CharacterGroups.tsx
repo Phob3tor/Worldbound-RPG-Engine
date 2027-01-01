@@ -17,8 +17,10 @@ export function FameRewards({rewards,units=[]}:{rewards:Record<string,number>|un
  if(!rewards||!Object.keys(rewards).length)return null;
  return <section className="panel fame-rewards"><h3>{tr('Fame gained')}</h3><div className="row">{Object.entries(rewards).map(([id,value])=><span className="badge" key={id}><AssetIcon assetKey="currency:fame" size={20} fallback="✦"/>{units.find(x=>x.character===id)?.name??tr('Gladiator')} +{value}</span>)}</div></section>;
 }
+export const isGenderless=(content:any=getModuleContent())=>{const weights=content?.character_rules?.gender_weights;return content?.sexless===true||content?.character_rules?.genderless===true||content?.anatomy?.genderless===true||(!Array.isArray(weights)&&weights&&Object.keys(weights).filter(id=>Number(weights[id])>0).every(id=>["none","sexless","asexual","genderless","unspecified"].includes(id)))};
 export function getGenderOptions(content:any=getModuleContent()):[string,string][]{
  const raw=content?.character_rules?.gender_weights;
  const ids=raw&&typeof raw==='object'?(Array.isArray(raw)?raw.filter((x:any)=>Number(x.weight)>0).map((x:any)=>x.id??x.value):Object.entries(raw).filter(([,v])=>Number(v)>0).map(([id])=>id)):['female','male','nonbinary'];
+ if(Object.values(content?.species??{}).some((p:any)=>p.gender_weights?.unspecified)&&!ids.includes('unspecified'))ids.push('unspecified');
  return ids.map((id:string)=>[id,id.charAt(0).toUpperCase()+id.slice(1)]);
 }

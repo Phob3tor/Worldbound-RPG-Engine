@@ -164,7 +164,7 @@ def workshop_materials(action,legacy):
     return out
 INTEGER_STATS=("hp","attack","defense","initiative")
 
-REQUIREMENT_FIELDS=("classes","factions","species","subtypes","origins")
+REQUIREMENT_FIELDS=("classes","factions","species","subtypes","origins","anatomies","sizes","movements","habitats","taxa")
 
 def _requirements(definition,conditional=True):
     """The module supplies allow-lists; no generated text decides eligibility."""
@@ -219,7 +219,15 @@ def compatible_gear(item,state,slot=None,rules=None,skip_compatibility=False):
         # Legacy callers asking generally about compatibility may use any anchor.
         return any(compatible_gear(item,state,k,rules,skip_compatibility) for k in allowed_slots(item,rules))
     if slot not in allowed_slots(item,rules):return False
+    from .anatomy import gear_slot_allowed,gear_requirement_matches,SELECTORS,config as anatomy_config
+    if anatomy_config():
+        base_for_slots=_base_definition(item,rules);category_for_slots=_category(item,rules,base_for_slots)
+        physical_slots=[slot,*base_for_slots.get("occupies",category_for_slots.get("occupies",{})).get(slot,[])]
+        if not gear_slot_allowed(state,physical_slots):return False
     for field,allowed in gear_requirements(item,rules,slot).items():
+        if field in SELECTORS:
+            if not gear_requirement_matches(state,field,allowed):return False
+            continue
         if field.startswith("group:"):
             from .groupings import groups_for
             value=groups_for(state).get(field[6:])
@@ -415,16 +423,23 @@ def _roll_rarity(rng, enemy_rank, difficulty, boss,rules=None):
     weights={k:v for k,v in rarity_weights(enemy_rank,difficulty,boss,rules).items() if v}
     return rng.choices(list(weights),weights=list(weights.values()),k=1)[0]
 
-def roll_gear(seed, enemy_rank=1, level=1, difficulty="normal", boss_set=None, force_slot=None, force_base=None, force_rarity=None, allow_set=True):
+def roll_gear(seed, enemy_rank=1, level=1, difficulty="normal", boss_set=None, force_slot=None, force_base=None, force_rarity=None, allow_set=True,wearers=None):
     rng = random.Random(seed);rules=read("gear_rules");slots_=rules["slots"];sets=rules["sets"]
     level = max(1,min(max_level(),int(level)))
     rarity = _roll_rarity(rng,enemy_rank,difficulty,bool(boss_set),rules) if force_rarity is None else force_rarity
     if type(rarity) is not int or not 1<=rarity<=max_rank(rules):raise ValueError("Invalid generated gear rarity")
     categories=category_definitions(rules)
+    from .anatomy import config as anatomy_config
+    targeted=bool(wearers and anatomy_config())
+    def permitted(slot,row,set_id):
+        if not targeted:return True
+        test={"generated":True,"slot":slot,"base_id":f"{slot}:{row['id']}","seed":int(seed),"set_id":set_id}
+        return any(compatible_gear(test,st,rules=rules) for st in wearers)
     def possible(slot):
         return [row for row in rules["bases"][slot]
                 if (force_base is None or force_base==f"{slot}:{row['id']}") and rarity in categories.get(row.get("category",slot),{}).get("rarities",range(1,max_rank(rules)+1))
-                and (boss_set not in sets or boss_set in categories.get(row.get("category",slot),{}).get("sets",sets))]
+                and (boss_set not in sets or boss_set in categories.get(row.get("category",slot),{}).get("sets",sets))
+                and permitted(slot,row,boss_set if boss_set in sets else None)]
     eligible=[slot for slot in slots_ if possible(slot)]
     # For modules using category rank/set restrictions, skip slots with no
     # candidate. In legacy modules the slot/base random order is identical.
@@ -432,7 +447,7 @@ def roll_gear(seed, enemy_rank=1, level=1, difficulty="normal", boss_set=None, f
     slot = force_slot if force_slot in eligible else rng.choice(eligible)
     base_record=rng.choice(possible(slot));base,visual=base_record["name"],base_record["visual"]
     category=categories[base_record.get("category",slot)]
-    reg=[k for k,v in sets.items() if not v.get("boss_only") and k in category.get("sets",sets)]
+    reg=[k for k,v in sets.items() if not v.get("boss_only") and k in category.get("sets",sets) and permitted(slot,base_record,k)]
     set_id = boss_set if boss_set in sets else (rng.choice(reg) if allow_set and rng.random()<rules["regular_set_chance"] and reg else None)
     if set_id:
         theme=sets[set_id]
@@ -462,12 +477,14 @@ def equip_enemy(state,seed=None):
     rng=random.Random((state.get("seed",0) if seed is None else seed)^0xE91A)
     eq=state.setdefault("equipment",{})
     limit=min(cfg.get("max_items",4),cfg.get("base_items",1)+max(0,state["level"]-cfg.get("min_level",1))//max(1,cfg.get("levels_per_item",35)))
-    candidates=list(rules["slots"]);rng.shuffle(candidates)
+    from .anatomy import gear_slot_allowed
+    candidates=[slot for slot in rules["slots"] if gear_slot_allowed(state,[slot])];rng.shuffle(candidates)
     for native in candidates:
         if len(eq)>=limit:break
         for i in range(8):
             seed_=rng.randrange(2**31)
-            item=roll_gear(seed_,state["rank"],state["level"],"normal",force_slot=native)
+            try:item=roll_gear(seed_,state["rank"],state["level"],"normal",force_slot=native,wearers=[state])
+            except ValueError:continue
             if item["rank"]>state["rank"] or item["required_level"]>state["level"]:continue
             anchors=[k for k in allowed_slots(item,rules) if compatible_gear(item,state,k,rules) and not conflicting_anchors(eq,item,k,rules)]
             if not anchors:continue
@@ -486,7 +503,9 @@ def equipment_snapshot(item,slot=None):
     if native_slot(item)!=slot:common["native_slot"]=native_slot(item)
     for k in ("sockets","enchantments","augment_revision"):
         if k in item:common[k]=item[k].copy() if isinstance(item[k],dict) else item[k]
-    return {**common,**layout_view(item,slot),**requirement_view(item,slot=slot)}
+    from .frontier_systems import curse_view
+    curse=curse_view(item)
+    return {**common,**layout_view(item,slot),**requirement_view(item,slot=slot),**({"curse":curse} if curse else {})}
 
 def legacy_snapshot(item,slot=None):
     slot=native_slot(item) if slot is None else slot

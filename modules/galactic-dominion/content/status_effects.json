@@ -1,0 +1,651 @@
+[
+  {
+    "id": "burning",
+    "name": "Thermal Burn",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.036,
+    "hot": 0,
+    "stack": 2,
+    "damage_type": "thermal",
+    "description": "Thermal Burn: 3.6% max HP thermal damage per turn; up to 2 stacks",
+    "icon_prompt": "Thermal Burn, high-contrast color-coded single futuristic status glyph depicting thermal burn, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "frozen",
+    "name": "Frozen",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.24,
+      "evasion": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "cryogenic",
+    "description": "Frozen: initiative -24%; evasion -10%",
+    "icon_prompt": "Frozen, high-contrast color-coded single futuristic status glyph depicting frozen, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "shocked",
+    "name": "Shock",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.15
+    },
+    "dot": 0.02,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "electrical",
+    "description": "Shock: accuracy -15%; 2.0% max HP electrical damage per turn",
+    "icon_prompt": "Shock, high-contrast color-coded single futuristic status glyph depicting shock, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "poisoned",
+    "name": "Toxin Exposure",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.029,
+    "hot": 0,
+    "stack": 2,
+    "damage_type": "chemical",
+    "description": "Toxin Exposure: 2.9% max HP chemical damage per turn; up to 2 stacks",
+    "icon_prompt": "Toxin Exposure, high-contrast color-coded single futuristic status glyph depicting toxin exposure, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "bleeding",
+    "name": "Structural Leak",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.025,
+    "hot": 0,
+    "stack": 2,
+    "damage_type": "kinetic",
+    "description": "Structural Leak: 2.5% max HP kinetic damage per turn; up to 2 stacks",
+    "icon_prompt": "Structural Leak, high-contrast color-coded single futuristic status glyph depicting structural leak, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "silenced",
+    "name": "Systems Muted",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "psionic",
+    "description": "Systems Muted: special abilities temporarily disabled; basic attack remains",
+    "icon_prompt": "Systems Muted, high-contrast color-coded single futuristic status glyph depicting systems muted, exactly centered on neutral medium grey",
+    "silence": true
+  },
+  {
+    "id": "rooted",
+    "name": "Anchored",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.2,
+      "evasion": -0.14
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "gravitational",
+    "description": "Anchored: initiative -20%; evasion -14%",
+    "icon_prompt": "Anchored, high-contrast color-coded single futuristic status glyph depicting anchored, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "feared",
+    "name": "Panic Signal",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.15,
+      "accuracy": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "psionic",
+    "description": "Panic Signal: attack -15%; accuracy -10%",
+    "icon_prompt": "Panic Signal, high-contrast color-coded single futuristic status glyph depicting panic signal, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "blinded",
+    "name": "Sensor Flare",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.23
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "energy",
+    "description": "Sensor Flare: accuracy -23%",
+    "icon_prompt": "Sensor Flare, high-contrast color-coded single futuristic status glyph depicting sensor flare, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "weakened",
+    "name": "Weakened",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.18
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "kinetic",
+    "description": "Weakened: attack -18%",
+    "icon_prompt": "Weakened, high-contrast color-coded single futuristic status glyph depicting weakened, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "regenerating",
+    "name": "Regenerative Field",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0.036,
+    "stack": 1,
+    "damage_type": "biological",
+    "description": "Regenerative Field: 3.6% max HP healed per turn",
+    "icon_prompt": "Regenerative Field, high-contrast color-coded single futuristic status glyph depicting regenerative field, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "shielded",
+    "name": "Energy Shield",
+    "kind": "positive",
+    "mods": {
+      "damage_taken": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "energy",
+    "description": "Energy Shield: damage taken -12%",
+    "icon_prompt": "Energy Shield, high-contrast color-coded single futuristic status glyph depicting energy shield, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "inspired",
+    "name": "Coordinated",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.1,
+      "accuracy": 0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "kinetic",
+    "description": "Coordinated: attack +10%; accuracy +8%",
+    "icon_prompt": "Coordinated, high-contrast color-coded single futuristic status glyph depicting coordinated, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "empowered",
+    "name": "Power Amplification",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.18
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "energy",
+    "description": "Power Amplification: attack +18%",
+    "icon_prompt": "Power Amplification, high-contrast color-coded single futuristic status glyph depicting power amplification, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "enraged",
+    "name": "Redline Rush",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.22,
+      "defense": -0.15
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "thermal",
+    "description": "Redline Rush: attack +22%; defense -15%",
+    "icon_prompt": "Redline Rush, high-contrast color-coded single futuristic status glyph depicting redline rush, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "blessed",
+    "name": "Adaptive Dampening",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.14,
+      "defense": 0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "energy",
+    "description": "Adaptive Dampening: status resistance +14%; defense +10%",
+    "icon_prompt": "Adaptive Dampening, high-contrast color-coded single futuristic status glyph depicting adaptive dampening, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "corrupted",
+    "name": "Corrupted Circuit",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.12
+    },
+    "dot": 0.022,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "void",
+    "description": "Corrupted Circuit: defense -12%; 2.2% max HP void damage per turn",
+    "icon_prompt": "Corrupted Circuit, high-contrast color-coded single futuristic status glyph depicting corrupted circuit, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "mana_drain",
+    "name": "Charge Depletion",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.1,
+      "status_accuracy": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "energy",
+    "description": "Charge Depletion: attack -10%; status accuracy -12%",
+    "icon_prompt": "Charge Depletion, high-contrast color-coded single futuristic status glyph depicting charge depletion, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "spell_vulnerability",
+    "name": "Field Vulnerability",
+    "kind": "negative",
+    "mods": {
+      "damage_taken": 0.18
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "energy",
+    "description": "Field Vulnerability: damage taken +18%",
+    "icon_prompt": "Field Vulnerability, high-contrast color-coded single futuristic status glyph depicting field vulnerability, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "stunned",
+    "name": "Disoriented",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "kinetic",
+    "description": "Disoriented: next action lost; stun guard prevents lockout",
+    "icon_prompt": "Disoriented, high-contrast color-coded single futuristic status glyph depicting disoriented, exactly centered on neutral medium grey",
+    "stun": true
+  },
+  {
+    "id": "exposed",
+    "name": "Armor Gap",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.2
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "kinetic",
+    "description": "Armor Gap: defense -20%",
+    "icon_prompt": "Armor Gap, high-contrast color-coded single futuristic status glyph depicting armor gap, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "slowed",
+    "name": "Slowed",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.22
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "cryogenic",
+    "description": "Slowed: initiative -22%",
+    "icon_prompt": "Slowed, high-contrast color-coded single futuristic status glyph depicting slowed, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "temporary_immunity",
+    "name": "Signal Isolation",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "electrical",
+    "description": "Signal Isolation: negative status effects temporarily resisted",
+    "icon_prompt": "Signal Isolation, high-contrast color-coded single futuristic status glyph depicting signal isolation, exactly centered on neutral medium grey",
+    "immunity": true
+  },
+  {
+    "id": "counterattack",
+    "name": "Reactive Defense",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "kinetic",
+    "description": "Reactive Defense: 40% chance to counter an attacker once per action",
+    "icon_prompt": "Reactive Defense, high-contrast color-coded single futuristic status glyph depicting reactive defense, exactly centered on neutral medium grey",
+    "counter": true
+  },
+  {
+    "id": "guarded",
+    "name": "Guard Formation",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.18
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "kinetic",
+    "description": "Guard Formation: defense +18%",
+    "icon_prompt": "Guard Formation, high-contrast color-coded single futuristic status glyph depicting guard formation, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "haste",
+    "name": "Reflex Boost",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.22
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "biological",
+    "description": "Reflex Boost: initiative +22%",
+    "icon_prompt": "Reflex Boost, high-contrast color-coded single futuristic status glyph depicting reflex boost, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "focused",
+    "name": "Sensor Focus",
+    "kind": "positive",
+    "mods": {
+      "accuracy": 0.16,
+      "crit": 0.07
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "energy",
+    "description": "Sensor Focus: accuracy +16%; crit +7%",
+    "icon_prompt": "Sensor Focus, high-contrast color-coded single futuristic status glyph depicting sensor focus, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "marked",
+    "name": "Target Painted",
+    "kind": "negative",
+    "mods": {
+      "damage_taken": 0.15
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "kinetic",
+    "description": "Target Painted: damage taken +15%",
+    "icon_prompt": "Target Painted, high-contrast color-coded single futuristic status glyph depicting target painted, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "warded",
+    "name": "Interference Shield",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.18
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "energy",
+    "description": "Interference Shield: status resistance +18%",
+    "icon_prompt": "Interference Shield, high-contrast color-coded single futuristic status glyph depicting interference shield, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "fortified",
+    "name": "Adaptive Armor",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.23
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "kinetic",
+    "description": "Adaptive Armor: defense +23%",
+    "icon_prompt": "Adaptive Armor, high-contrast color-coded single futuristic status glyph depicting adaptive armor, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "disarmed",
+    "name": "Emitter Disabled",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "electrical",
+    "description": "Emitter Disabled: blocks attacks using disarm-sensitive damage types, not every action",
+    "icon_prompt": "Emitter Disabled, high-contrast color-coded single futuristic status glyph depicting emitter disabled, exactly centered on neutral medium grey",
+    "disarm": true
+  },
+  {
+    "id": "overheated",
+    "name": "Overheated",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.14,
+      "accuracy": -0.08
+    },
+    "dot": 0.017,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "thermal",
+    "description": "Overheated: attack -14%; accuracy -8%; 1.7% max HP thermal damage per turn",
+    "icon_prompt": "Overheated, high-contrast color-coded single futuristic status glyph depicting overheated, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "shield_break",
+    "name": "Shield Break",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.14,
+      "damage_taken": 0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "plasma",
+    "description": "Shield Break: defense -14%; damage taken +10%",
+    "icon_prompt": "Shield Break, high-contrast color-coded single futuristic status glyph depicting shield break, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "emp_disruption",
+    "name": "EMP Disruption",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.15,
+      "status_accuracy": -0.12
+    },
+    "dot": 0.014,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "electrical",
+    "description": "EMP Disruption: initiative -15%; status accuracy -12%; 1.4% max HP electrical damage per turn",
+    "icon_prompt": "EMP Disruption, high-contrast color-coded single futuristic status glyph depicting emp disruption, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "hacked",
+    "name": "Hacked",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "electrical",
+    "description": "Hacked: accuracy -12%; blocks attacks using disarm-sensitive damage types, not every action",
+    "icon_prompt": "Hacked, high-contrast color-coded single futuristic status glyph depicting hacked, exactly centered on neutral medium grey",
+    "disarm": true
+  },
+  {
+    "id": "radiation_sickness",
+    "name": "Radiation Sickness",
+    "kind": "negative",
+    "mods": {
+      "healing": -0.13
+    },
+    "dot": 0.028,
+    "hot": 0,
+    "stack": 2,
+    "damage_type": "radiation",
+    "description": "Radiation Sickness: healing -13%; 2.8% max HP radiation damage per turn; up to 2 stacks",
+    "icon_prompt": "Radiation Sickness, high-contrast color-coded single futuristic status glyph depicting radiation sickness, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "cryogenic_lock",
+    "name": "Cryogenic Lock",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.28
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "cryogenic",
+    "description": "Cryogenic Lock: initiative -28%; next action lost; stun guard prevents lockout",
+    "icon_prompt": "Cryogenic Lock, high-contrast color-coded single futuristic status glyph depicting cryogenic lock, exactly centered on neutral medium grey",
+    "stun": true
+  },
+  {
+    "id": "ionized",
+    "name": "Ionized",
+    "kind": "negative",
+    "mods": {
+      "damage_taken": 0.11,
+      "evasion": -0.07
+    },
+    "dot": 0.011,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "electrical",
+    "description": "Ionized: damage taken +11%; evasion -7%; 1.1% max HP electrical damage per turn",
+    "icon_prompt": "Ionized, high-contrast color-coded single futuristic status glyph depicting ionized, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "corroded",
+    "name": "Corroded",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.17
+    },
+    "dot": 0.012,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "chemical",
+    "description": "Corroded: defense -17%; 1.2% max HP chemical damage per turn",
+    "icon_prompt": "Corroded, high-contrast color-coded single futuristic status glyph depicting corroded, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "nanite_repair",
+    "name": "Nanite Repair",
+    "kind": "positive",
+    "mods": {
+      "healing": 0.05
+    },
+    "dot": 0,
+    "hot": 0.035,
+    "stack": 1,
+    "damage_type": "biological",
+    "description": "Nanite Repair: healing +5%; 3.5% max HP healed per turn",
+    "icon_prompt": "Nanite Repair, high-contrast color-coded single futuristic status glyph depicting nanite repair, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "target_locked",
+    "name": "Target Locked",
+    "kind": "negative",
+    "mods": {
+      "evasion": -0.13,
+      "damage_taken": 0.09
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "kinetic",
+    "description": "Target Locked: evasion -13%; damage taken +9%",
+    "icon_prompt": "Target Locked, high-contrast color-coded single futuristic status glyph depicting target locked, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "cloaked",
+    "name": "Cloaked",
+    "kind": "positive",
+    "mods": {
+      "evasion": 0.21
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "energy",
+    "description": "Cloaked: evasion +21%",
+    "icon_prompt": "Cloaked, high-contrast color-coded single futuristic status glyph depicting cloaked, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "psionic_suppression",
+    "name": "Psionic Suppression",
+    "kind": "negative",
+    "mods": {
+      "status_accuracy": -0.2,
+      "attack": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "psionic",
+    "description": "Psionic Suppression: status accuracy -20%; attack -8%",
+    "icon_prompt": "Psionic Suppression, high-contrast color-coded single futuristic status glyph depicting psionic suppression, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "gravity_distortion",
+    "name": "Gravity Distortion",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.21,
+      "defense": -0.06
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "gravitational",
+    "description": "Gravity Distortion: initiative -21%; defense -6%",
+    "icon_prompt": "Gravity Distortion, high-contrast color-coded single futuristic status glyph depicting gravity distortion, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "reactor_instability",
+    "name": "Reactor Instability",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.09
+    },
+    "dot": 0.024,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "radiation",
+    "description": "Reactor Instability: defense -9%; 2.4% max HP radiation damage per turn",
+    "icon_prompt": "Reactor Instability, high-contrast color-coded single futuristic status glyph depicting reactor instability, exactly centered on neutral medium grey"
+  },
+  {
+    "id": "overcharged",
+    "name": "Overcharged",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.13,
+      "status_accuracy": 0.09
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "energy",
+    "description": "Overcharged: attack +13%; status accuracy +9%",
+    "icon_prompt": "Overcharged, high-contrast color-coded single futuristic status glyph depicting overcharged, exactly centered on neutral medium grey"
+  }
+]

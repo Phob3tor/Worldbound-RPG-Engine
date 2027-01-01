@@ -7,7 +7,7 @@ import './Relationships.css';
 type Member={id:string;name:string;archetype:string;portrait:string|null;deleted?:boolean;archived?:boolean};
 type Chronicle={battle:string;mode:string;outcome:string;affinity:number;rounds:number;at:number;location:string;type:string;previous_type:string};
 type Relation={id:string;members:string[];characters:Member[];type:string;type_label?:string;context?:string;context_name?:string;contexts?:{id:string;name:string}[];training?:number;training_enabled?:boolean;bonus?:Record<string,number>;affinity:number;together:number;wins:number;losses:number;draws:number;history:Chronicle[];lore:string;generated_story:string;generation?:{status?:string;mode?:string;error?:string}};
-export type RelationPair={members:string[];names:string[];type:string;affinity:number;together:number;bonus:Record<string,Record<string,number>>};
+export type RelationPair={members:string[];names:string[];type:string;type_label?:string;affinity:number;together:number;bonus:Record<string,Record<string,number>>};
 export type RelationPreview={pairs:RelationPair[];modifiers:Record<string,Record<string,number>>};
 const outcomeNames:Record<string,string>={win:'Victory',loss:'Defeat',draw:'Draw'};
 const statNames:Record<string,string>={attack:'Attack',defense:'Defense',initiative:'Initiative'};
@@ -74,11 +74,11 @@ export function RelationshipPanel({c}:{c:any}){
 
 export function RelationshipPreview({data}:{data?:RelationPreview}){
  if(!data?.pairs?.length)return null;
- return <div className="relationship-preview"><h4>{tr('Shared bonds')}</h4><div className="relationship-pairs">{data.pairs.map(p=><div key={p.members.join(':')} className="relationship-pair"><TypeBadge type={p.type}/><strong>{p.names.join(' & ')}</strong><small>{tr('Affinity')} {sign(p.affinity)} · {p.together} {tr('shared battles')}</small>{hasBonus(p)&&<div className="row">{p.members.map((id,i)=>Object.entries(p.bonus[id]??{}).map(([k,v])=><span className="badge" key={id+k}>{p.names[i]} +{percent(v)}% {tr(statNames[k]??k)}</span>))}</div>}</div>)}</div></div>
+ return <div className="relationship-preview"><h4>{tr('Shared bonds')}</h4><div className="relationship-pairs">{data.pairs.map(p=><div key={p.members.join(':')} className="relationship-pair"><TypeBadge type={p.type} label={p.type_label}/><strong>{p.names.join(' & ')}</strong><small>{tr('Affinity')} {sign(p.affinity)} · {p.together} {tr('shared battles')}</small>{hasBonus(p)&&<div className="row">{p.members.map((id,i)=>Object.entries(p.bonus[id]??{}).map(([k,v])=><span className="badge" key={id+k}>{p.names[i]} +{percent(v)}% {tr(statNames[k]??k)}</span>))}</div>}</div>)}</div></div>
 }
 
 export function RelationshipBadges({data}:{data?:RelationPreview}){
- return <>{data?.pairs?.filter(hasBonus).map(p=><span className="badge relationship-battle-badge" key={p.members.join(':')} title={p.names.join(' & ')}><TypeIcon type={p.type}/>{tr(p.type)} · {p.names.join(' & ')}</span>)}</>
+ return <>{data?.pairs?.filter(hasBonus).map(p=><span className="badge relationship-battle-badge" key={p.members.join(':')} title={p.names.join(' & ')}><TypeIcon type={p.type}/>{tr(p.type_label??p.type)} · {p.names.join(' & ')}</span>)}</>
 }
 type Change={members:string[];names:string[];affinity:number;delta:number;type:string;previous_type:string;together:number};
 export function RelationshipChanges({changes}:{changes?:Change[]}){

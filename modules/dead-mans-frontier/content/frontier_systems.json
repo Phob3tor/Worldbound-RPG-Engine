@@ -1,0 +1,793 @@
+{
+  "enabled": true,
+  "bindings": [
+    {
+      "id": "pale_watcher",
+      "name": "The Pale Watcher",
+      "description": "A patient guardian gives a second chance, at the price of slow deliberation.",
+      "min_rank": 1,
+      "min_level": 2,
+      "costs": [
+        8,
+        18,
+        35
+      ],
+      "modifiers": {
+        "defense": 0.05,
+        "initiative": -0.025
+      },
+      "phase_modifiers": {
+        "midnight": {
+          "status_resistance": 0.035
+        },
+        "new_moon": {
+          "status_resistance": 0.035
+        },
+        "full_moon": {
+          "status_resistance": 0.035
+        },
+        "blood_moon": {
+          "status_resistance": 0.035
+        },
+        "black_sundown": {
+          "status_resistance": 0.035
+        }
+      },
+      "phase_regen": {
+        "daylight": {
+          "resolve": -1
+        }
+      },
+      "passive": {
+        "op": "opening_shield",
+        "power": 0.07
+      },
+      "visual": "faint pale ring of reflected light across one eye, modest supernatural insignia"
+    },
+    {
+      "id": "hollow_moon",
+      "name": "The Hollow Moon",
+      "description": "Moonlit clarity sharpens the bearer but makes their daylight resolve fragile.",
+      "min_rank": 1,
+      "min_level": 2,
+      "costs": [
+        8,
+        18,
+        35
+      ],
+      "modifiers": {
+        "accuracy": 0.035,
+        "hp": -0.03
+      },
+      "phase_modifiers": {
+        "midnight": {
+          "initiative": 0.05
+        },
+        "new_moon": {
+          "initiative": 0.05
+        },
+        "full_moon": {
+          "initiative": 0.05
+        },
+        "blood_moon": {
+          "initiative": 0.05
+        },
+        "black_sundown": {
+          "initiative": 0.05
+        }
+      },
+      "phase_regen": {
+        "daylight": {
+          "resolve": -1
+        }
+      },
+      "passive": {
+        "op": "counter",
+        "power": 0.05
+      },
+      "visual": "subtle crescent-shaped luminous mark on the collar"
+    },
+    {
+      "id": "forgotten_choir",
+      "name": "The Forgotten Choir",
+      "description": "A quiet chorus shelters the bearer, demanding a share of their focus.",
+      "min_rank": 1,
+      "min_level": 2,
+      "costs": [
+        8,
+        18,
+        35
+      ],
+      "modifiers": {
+        "status_resistance": 0.05,
+        "attack": -0.025
+      },
+      "phase_modifiers": {
+        "dusk": {
+          "defense": 0.035
+        },
+        "black_sundown": {
+          "defense": 0.045
+        }
+      },
+      "phase_regen": {
+        "midnight": {
+          "spirit": 1
+        },
+        "daylight": {
+          "focus": -1
+        }
+      },
+      "passive": {
+        "op": "round_heal",
+        "power": 0.015
+      },
+      "visual": "dim overlapping spectral contours behind the shoulders"
+    },
+    {
+      "id": "ashen_judge",
+      "name": "The Ashen Judge",
+      "description": "A severe protector answers aggression with a cost in endurance.",
+      "min_rank": 1,
+      "min_level": 2,
+      "costs": [
+        8,
+        18,
+        35
+      ],
+      "modifiers": {
+        "attack": 0.05,
+        "hp": -0.045
+      },
+      "phase_modifiers": {
+        "dawn": {
+          "accuracy": 0.035
+        },
+        "blood_moon": {
+          "attack": 0.035
+        }
+      },
+      "phase_regen": {
+        "dusk": {
+          "resolve": 1
+        },
+        "daylight": {
+          "stamina": -1
+        }
+      },
+      "passive": {
+        "op": "passive_reflect",
+        "power": 0.035
+      },
+      "visual": "quiet ashen sigil and muted amber glow"
+    },
+    {
+      "id": "midnight_passenger",
+      "name": "The Midnight Passenger",
+      "description": "A mysterious traveler offers unnatural poise and a toll on physical defenses.",
+      "min_rank": 1,
+      "min_level": 2,
+      "costs": [
+        8,
+        18,
+        35
+      ],
+      "modifiers": {
+        "initiative": 0.05,
+        "defense": -0.045
+      },
+      "phase_modifiers": {
+        "midnight": {
+          "evasion": 0.025
+        },
+        "new_moon": {
+          "evasion": 0.025
+        },
+        "full_moon": {
+          "evasion": 0.025
+        },
+        "blood_moon": {
+          "evasion": 0.025
+        },
+        "black_sundown": {
+          "evasion": 0.025
+        }
+      },
+      "phase_regen": {
+        "midnight": {
+          "focus": 1
+        },
+        "daylight": {
+          "focus": -1
+        }
+      },
+      "passive": {
+        "op": "counter",
+        "power": 0.045
+      },
+      "visual": "a small antique spectral ticket tucked into a garment"
+    },
+    {
+      "id": "long_silence",
+      "name": "The Long Silence",
+      "description": "A pact of patience grants resistance but dulls opportunities to strike.",
+      "min_rank": 1,
+      "min_level": 2,
+      "costs": [
+        8,
+        18,
+        35
+      ],
+      "modifiers": {
+        "hp": 0.05,
+        "crit": -0.025
+      },
+      "phase_modifiers": {
+        "new_moon": {
+          "status_resistance": 0.045
+        },
+        "black_sundown": {
+          "status_resistance": 0.045
+        }
+      },
+      "phase_regen": {
+        "daylight": {
+          "spirit": -1
+        }
+      },
+      "passive": {
+        "op": "opening_shield",
+        "power": 0.06
+      },
+      "visual": "a dark still halo of shadow with no text"
+    }
+  ],
+  "standing": [
+    {
+      "id": "lawfulness",
+      "name": "Lawfulness",
+      "description": "Public trust gained through challenges and protection.",
+      "modes": [
+        "campaign",
+        "challenge"
+      ]
+    },
+    {
+      "id": "infamy",
+      "name": "Infamy",
+      "description": "Notoriety earned through rivalries, duels and frontier legend.",
+      "modes": [
+        "arena",
+        "nemesis"
+      ]
+    },
+    {
+      "id": "hunter_reputation",
+      "name": "Hunter Reputation",
+      "description": "Standing among investigators and bounty hunters.",
+      "modes": [
+        "bounty",
+        "boss"
+      ]
+    },
+    {
+      "id": "supernatural_reputation",
+      "name": "Supernatural Reputation",
+      "description": "Recognition among keepers of extraordinary lore.",
+      "modes": [
+        "raid",
+        "crisis",
+        "tower"
+      ]
+    },
+    {
+      "id": "local_standing",
+      "name": "Local Standing",
+      "description": "Renown earned by visiting regions and resolving their troubles.",
+      "modes": [
+        "survival"
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": "mercys_end",
+      "name": "Mercy's End",
+      "description": "A dusty sanctuary where residents maintain the last public well.",
+      "scene": "mercys_end",
+      "scenes": [
+        "mercys_end",
+        "mercy_saloon",
+        "mercys_outskirts",
+        "duel_square"
+      ],
+      "axis": "lawfulness",
+      "offer_threshold": 20,
+      "affiliation": "iron_deputies"
+    },
+    {
+      "id": "blackwater_crossing",
+      "name": "Blackwater Crossing",
+      "description": "A ferry and depot link uncertain communities across a silt-dark river.",
+      "scene": "blackwater_crossing",
+      "scenes": [
+        "blackwater_crossing",
+        "river_ferry",
+        "blackwater_depot"
+      ],
+      "axis": "local_standing",
+      "offer_threshold": 20,
+      "affiliation": "dustborn"
+    },
+    {
+      "id": "hollow_creek",
+      "name": "Hollow Creek",
+      "description": "The disused mine sings softly whenever the wind changes.",
+      "scene": "hollow_creek",
+      "scenes": [
+        "hollow_creek",
+        "whispering_mine",
+        "mine_depths"
+      ],
+      "axis": "hunter_reputation",
+      "offer_threshold": 20,
+      "affiliation": "ashen_prospectors"
+    },
+    {
+      "id": "widows_rest",
+      "name": "Widow's Rest",
+      "description": "A decaying manor overlooks orchards of pallid trees.",
+      "scene": "widows_rest",
+      "scenes": [
+        "widows_rest",
+        "widows_manor",
+        "bone_orchard"
+      ],
+      "axis": "supernatural_reputation",
+      "offer_threshold": 20,
+      "affiliation": "pale_court"
+    },
+    {
+      "id": "ashfall_junction",
+      "name": "Ashfall Junction",
+      "description": "A rail-yard town reclaimed by patient survivors.",
+      "scene": "ashfall_junction",
+      "scenes": [
+        "ashfall_junction",
+        "ashfall_prison",
+        "coal_yard"
+      ],
+      "axis": "infamy",
+      "offer_threshold": 20,
+      "affiliation": "blackrail_company"
+    },
+    {
+      "id": "saint_vespers_reach",
+      "name": "Saint Vesper's Reach",
+      "description": "The bell of the small sanctuary rings when nobody pulls the rope.",
+      "scene": "saint_vespers_reach",
+      "scenes": [
+        "saint_vespers_reach",
+        "saint_vespers_crypt",
+        "hollow_churchyard"
+      ],
+      "axis": "lawfulness",
+      "offer_threshold": 20,
+      "affiliation": "hollow_church"
+    },
+    {
+      "id": "deadlight_canyon",
+      "name": "Deadlight Canyon",
+      "description": "A wide canyon lit by unreachable will-o’-wisps.",
+      "scene": "deadlight_canyon",
+      "scenes": [
+        "deadlight_canyon",
+        "desert_ridge",
+        "canyon_pass"
+      ],
+      "axis": "hunter_reputation",
+      "offer_threshold": 20,
+      "affiliation": "silver_covenant"
+    },
+    {
+      "id": "crows_hollow",
+      "name": "Crow's Hollow",
+      "description": "An old burial ground stands among silent cottages.",
+      "scene": "crows_hollow",
+      "scenes": [
+        "crows_hollow",
+        "forgotten_cemetery",
+        "hollow_caverns"
+      ],
+      "axis": "supernatural_reputation",
+      "offer_threshold": 20,
+      "affiliation": "undertakers_union"
+    },
+    {
+      "id": "ironveil_station",
+      "name": "Ironveil Station",
+      "description": "The signal lanterns still change on the disused line.",
+      "scene": "ironveil_station",
+      "scenes": [
+        "ironveil_station",
+        "abandoned_station",
+        "midnight_train"
+      ],
+      "axis": "infamy",
+      "offer_threshold": 20,
+      "affiliation": "wandering_lanterns"
+    },
+    {
+      "id": "last_frontier",
+      "name": "The Last Frontier",
+      "description": "Beyond the old boundary marker the sky refuses to brighten.",
+      "scene": "last_frontier",
+      "scenes": [
+        "last_frontier",
+        "black_sundown_gate",
+        "horizon_road",
+        "rift_crossing",
+        "blood_moon_ridge"
+      ],
+      "axis": "local_standing",
+      "offer_threshold": 20,
+      "affiliation": "unbound"
+    }
+  ],
+  "events": [
+    {
+      "id": "mercys_end_event",
+      "name": "The Missing Wayfarer",
+      "description": "A wayfarer vanished along the dry road; the residents ask for an escort.",
+      "region": "mercys_end",
+      "axis": "lawfulness",
+      "required": 0,
+      "wins": 2,
+      "standing": 5,
+      "reward": 18
+    },
+    {
+      "id": "mercys_end_return",
+      "name": "Return to Mercy's End",
+      "description": "After earning the trust of the region, resolve its second disturbance and restore the local passage.",
+      "region": "mercys_end",
+      "axis": "lawfulness",
+      "required": 8,
+      "wins": 3,
+      "standing": 8,
+      "reward": 28
+    },
+    {
+      "id": "blackwater_crossing_event",
+      "name": "The Lantern Ferry",
+      "description": "An empty ferry returns under its own power; investigate the strange crossing.",
+      "region": "blackwater_crossing",
+      "axis": "local_standing",
+      "required": 0,
+      "wins": 2,
+      "standing": 5,
+      "reward": 20
+    },
+    {
+      "id": "blackwater_crossing_return",
+      "name": "Return to Blackwater Crossing",
+      "description": "After earning the trust of the region, resolve its second disturbance and restore the local passage.",
+      "region": "blackwater_crossing",
+      "axis": "local_standing",
+      "required": 8,
+      "wins": 3,
+      "standing": 8,
+      "reward": 30
+    },
+    {
+      "id": "hollow_creek_event",
+      "name": "Echoes Below",
+      "description": "A sealed shaft has reopened; the prospectors request an examination.",
+      "region": "hollow_creek",
+      "axis": "hunter_reputation",
+      "required": 0,
+      "wins": 2,
+      "standing": 5,
+      "reward": 22
+    },
+    {
+      "id": "hollow_creek_return",
+      "name": "Return to Hollow Creek",
+      "description": "After earning the trust of the region, resolve its second disturbance and restore the local passage.",
+      "region": "hollow_creek",
+      "axis": "hunter_reputation",
+      "required": 8,
+      "wins": 3,
+      "standing": 8,
+      "reward": 32
+    },
+    {
+      "id": "widows_rest_event",
+      "name": "The Unwritten Letter",
+      "description": "A letter bearing an impossible address appears at the manor.",
+      "region": "widows_rest",
+      "axis": "supernatural_reputation",
+      "required": 0,
+      "wins": 2,
+      "standing": 5,
+      "reward": 24
+    },
+    {
+      "id": "widows_rest_return",
+      "name": "Return to Widow's Rest",
+      "description": "After earning the trust of the region, resolve its second disturbance and restore the local passage.",
+      "region": "widows_rest",
+      "axis": "supernatural_reputation",
+      "required": 8,
+      "wins": 3,
+      "standing": 8,
+      "reward": 34
+    },
+    {
+      "id": "ashfall_junction_event",
+      "name": "The Lost Ledger",
+      "description": "A ledger from the old company is stolen; settle the disputed claim.",
+      "region": "ashfall_junction",
+      "axis": "infamy",
+      "required": 0,
+      "wins": 2,
+      "standing": 5,
+      "reward": 26
+    },
+    {
+      "id": "ashfall_junction_return",
+      "name": "Return to Ashfall Junction",
+      "description": "After earning the trust of the region, resolve its second disturbance and restore the local passage.",
+      "region": "ashfall_junction",
+      "axis": "infamy",
+      "required": 8,
+      "wins": 3,
+      "standing": 8,
+      "reward": 36
+    },
+    {
+      "id": "saint_vespers_reach_event",
+      "name": "The Ninth Bell",
+      "description": "The caretaker asks for help with a mysterious midnight disturbance.",
+      "region": "saint_vespers_reach",
+      "axis": "lawfulness",
+      "required": 0,
+      "wins": 2,
+      "standing": 5,
+      "reward": 28
+    },
+    {
+      "id": "saint_vespers_reach_return",
+      "name": "Return to Saint Vesper's Reach",
+      "description": "After earning the trust of the region, resolve its second disturbance and restore the local passage.",
+      "region": "saint_vespers_reach",
+      "axis": "lawfulness",
+      "required": 8,
+      "wins": 3,
+      "standing": 8,
+      "reward": 38
+    },
+    {
+      "id": "deadlight_canyon_event",
+      "name": "A Trail of Light",
+      "description": "Scouts report pale lights following the canyon’s abandoned trails.",
+      "region": "deadlight_canyon",
+      "axis": "hunter_reputation",
+      "required": 0,
+      "wins": 2,
+      "standing": 5,
+      "reward": 30
+    },
+    {
+      "id": "deadlight_canyon_return",
+      "name": "Return to Deadlight Canyon",
+      "description": "After earning the trust of the region, resolve its second disturbance and restore the local passage.",
+      "region": "deadlight_canyon",
+      "axis": "hunter_reputation",
+      "required": 8,
+      "wins": 3,
+      "standing": 8,
+      "reward": 40
+    },
+    {
+      "id": "crows_hollow_event",
+      "name": "The Quiet Visitors",
+      "description": "A gathering of forgotten travelers is reported at the cemetery.",
+      "region": "crows_hollow",
+      "axis": "supernatural_reputation",
+      "required": 0,
+      "wins": 2,
+      "standing": 5,
+      "reward": 32
+    },
+    {
+      "id": "crows_hollow_return",
+      "name": "Return to Crow's Hollow",
+      "description": "After earning the trust of the region, resolve its second disturbance and restore the local passage.",
+      "region": "crows_hollow",
+      "axis": "supernatural_reputation",
+      "required": 8,
+      "wins": 3,
+      "standing": 8,
+      "reward": 42
+    },
+    {
+      "id": "ironveil_station_event",
+      "name": "The Midnight Ticket",
+      "description": "A conductor returns with tickets for a place absent from every map.",
+      "region": "ironveil_station",
+      "axis": "infamy",
+      "required": 0,
+      "wins": 2,
+      "standing": 5,
+      "reward": 34
+    },
+    {
+      "id": "ironveil_station_return",
+      "name": "Return to Ironveil Station",
+      "description": "After earning the trust of the region, resolve its second disturbance and restore the local passage.",
+      "region": "ironveil_station",
+      "axis": "infamy",
+      "required": 8,
+      "wins": 3,
+      "standing": 8,
+      "reward": 44
+    },
+    {
+      "id": "last_frontier_event",
+      "name": "Beyond the Boundary",
+      "description": "A shifting horizon conceals the source of the regional disturbances.",
+      "region": "last_frontier",
+      "axis": "local_standing",
+      "required": 0,
+      "wins": 2,
+      "standing": 5,
+      "reward": 36
+    },
+    {
+      "id": "last_frontier_return",
+      "name": "Return to The Last Frontier",
+      "description": "After earning the trust of the region, resolve its second disturbance and restore the local passage.",
+      "region": "last_frontier",
+      "axis": "local_standing",
+      "required": 8,
+      "wins": 3,
+      "standing": 8,
+      "reward": 46
+    }
+  ],
+  "curses": {
+    "mourning_lantern": {
+      "name": "The Mourning Lantern",
+      "description": "Protective glow improves vitality, but slows its bearer.",
+      "modifiers": {
+        "hp": 0.065,
+        "initiative": -0.055
+      },
+      "phase_modifiers": {
+        "dusk": {
+          "status_resistance": 0.025
+        }
+      },
+      "phase_regen": {}
+    },
+    "coffin_nail_pendant": {
+      "name": "Coffin Nail Pendant",
+      "description": "Wards off spectral unease at the cost of ordinary protection.",
+      "modifiers": {
+        "status_resistance": 0.065,
+        "defense": -0.06
+      },
+      "phase_modifiers": {},
+      "phase_regen": {}
+    },
+    "borrowed_hour": {
+      "name": "The Borrowed Hour",
+      "description": "Antique charm lends initiative but exacts a resolve toll.",
+      "modifiers": {
+        "initiative": 0.06,
+        "hp": -0.025
+      },
+      "phase_modifiers": {
+        "midnight": {
+          "accuracy": 0.03
+        }
+      },
+      "phase_regen": {
+        "dawn": {
+          "resolve": -1
+        }
+      }
+    },
+    "widows_ring": {
+      "name": "Widow's Ring",
+      "description": "Strengthens attacks, dampening recovery and vitality.",
+      "modifiers": {
+        "attack": 0.065,
+        "hp": -0.055
+      },
+      "phase_modifiers": {
+        "blood_moon": {
+          "crit": 0.025
+        }
+      },
+      "phase_regen": {}
+    },
+    "midnight_pocket_watch": {
+      "name": "Midnight Pocket Watch",
+      "description": "Runs swiftly after dark and slowly in daylight.",
+      "modifiers": {},
+      "phase_modifiers": {
+        "midnight": {
+          "initiative": 0.07
+        },
+        "new_moon": {
+          "initiative": 0.07
+        },
+        "full_moon": {
+          "initiative": 0.07
+        },
+        "blood_moon": {
+          "initiative": 0.07
+        },
+        "black_sundown": {
+          "initiative": 0.07
+        },
+        "dawn": {
+          "initiative": -0.06
+        },
+        "daylight": {
+          "initiative": -0.06
+        }
+      },
+      "phase_regen": {}
+    },
+    "hollow_coin": {
+      "name": "The Hollow Coin",
+      "description": "Uncanny confidence grants precision, but leaves the bearer exposed.",
+      "modifiers": {
+        "crit": 0.055,
+        "defense": -0.055
+      },
+      "phase_modifiers": {
+        "new_moon": {
+          "accuracy": 0.025
+        }
+      },
+      "phase_regen": {}
+    },
+    "ashen_spurs": {
+      "name": "Ashen Spurs",
+      "description": "Fleet movements in exchange for frailty.",
+      "modifiers": {
+        "evasion": 0.055,
+        "hp": -0.075
+      },
+      "phase_modifiers": {},
+      "phase_regen": {}
+    }
+  },
+  "rival_transitions": [
+    {
+      "stage": 2,
+      "label": "Returned with a new scar of pale light",
+      "visual": "one dim spectral streak along the coat"
+    },
+    {
+      "stage": 3,
+      "label": "Marked by the Hollow Moon",
+      "visual": "subtle crescent-shaped spectral light and weathered frontier clothing"
+    },
+    {
+      "stage": 4,
+      "label": "Halfway across the threshold",
+      "visual": "partially spectral edge lighting, original face and recognizable features retained"
+    },
+    {
+      "stage": 5,
+      "label": "The final reckoning",
+      "visual": "pale ghostly silhouette surrounding the original individual, unmistakably the same face"
+    }
+  ],
+  "discovery_group": "affiliation"
+}

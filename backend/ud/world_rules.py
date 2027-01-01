@@ -25,18 +25,29 @@ class RuleList(Sequence):
     def __len__(self):return len(rule(*self.path))
 
 
-def scene_condition(scene):
+def scene_condition(scene,legacy=True):
     """Snapshot an optional opening environment effect for an authoritative scene."""
-    condition=read("world_rules",{}).get("scene_conditions",{}).get(scene)
-    return dict(condition,scene=scene) if condition else None
+    from .environment_hazards import condition as environment_condition
+    from .anatomy import habitat_condition
+    habitat=habitat_condition(scene)
+    hazard=environment_condition(scene)
+    if hazard:return {**hazard,**(habitat or {})}
+    condition=read("world_rules",{}).get("scene_conditions",{}).get(scene) if legacy else None
+    if condition:return dict(condition,scene=scene,**{k:v for k,v in (habitat or {}).items() if k!="scene"})
+    if read("world_rules",{}).get("time_states",{}).get("enabled") or read("combat_rules",{}).get("encounter"):return habitat or {"scene":scene}
+    return habitat
 
 def attach_scene_condition(state,condition):
     """Apply one symmetric, bounded status before initiative and the first action.
     No extra random draw, hidden multiplier or fame-based advantage.
     """
     if not condition:return state
+    if condition.get("environment_version")==1:
+        from .environment_hazards import attach
+        from .combat import log
+        return attach(state,condition,log)
     import copy
-    status=condition["status"]
+    status=condition.get("status")
     if status not in state["statuses"]:return state
     state["scene_condition"]=copy.deepcopy(condition)
     for u in state["units"]:

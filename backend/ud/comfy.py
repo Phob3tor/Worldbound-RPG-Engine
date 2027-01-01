@@ -106,6 +106,8 @@ class ComfyClient:
             if r.status_code>=400:raise WorkflowError(f"ComfyUI rejected prompt: {r.text[:1500]}")
             data=r.json()
             if data.get("node_errors"):raise WorkflowError(str(data["node_errors"])[:1500])
+            from .generation_timing import submitted
+            submitted()
             return str(data["prompt_id"])
     async def wait(self,prompt_id,progress=None):
         deadline=time.monotonic()+self.timeout
@@ -125,13 +127,17 @@ class ComfyClient:
             except Exception:pass # history remains authoritative if WS disconnected
         task=asyncio.create_task(watch())
         try:
+            from .generation_timing import heartbeat,observed_output
             while time.monotonic()<deadline:
+                heartbeat()
                 try:h=await self.get("/history/"+prompt_id)
                 except (httpx.RequestError,httpx.HTTPStatusError):await asyncio.sleep(2);continue
                 if prompt_id in h:
                     v=h[prompt_id];status=v.get("status",{})
                     if status.get("status_str")=="error" or any(x[0]=="execution_error" for x in status.get("messages",[]) if isinstance(x,list)):raise WorkflowError("ComfyUI node execution error: "+str(status)[:1500])
-                    if v.get("outputs") is not None and (status.get("completed",True) or status.get("status_str")=="success"):return v["outputs"]
+                    if v.get("outputs") is not None and (status.get("completed",True) or status.get("status_str")=="success"):
+                        observed_output(prompt_id,v["outputs"])
+                        return v["outputs"]
                 await asyncio.sleep(.8)
             raise WorkflowError("Timed out waiting for ComfyUI; retry will resume known prompt ID")
         finally:task.cancel();await asyncio.gather(task,return_exceptions=True)

@@ -1,0 +1,4 @@
+# The Grand Debate · localization and knowledge boundaries
+The module declares all five existing Worldbound interface languages (English, German, French, Spanish and Italian) and uses the existing localization layer. Authored translations cover the main navigation, peaceful encounter terminology, all professions and schools, equipment slots, resources, debate stages, argument and fallacy names, status labels, personality traits, cultural and occupational identities, campaign titles and location names.
+
+Long-form authored prose, some individual ability and item names, and educational reference explanations use an English fallback. The selected language is supported by the local ComfyUI biography workflow. Educational references are distinguished from fictional module mechanics: no game result proves a philosophical claim, no fictional scholar represents a real historical individual, and no numerical statistic measures actual human intelligence.

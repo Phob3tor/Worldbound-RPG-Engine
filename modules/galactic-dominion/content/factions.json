@@ -1,0 +1,851 @@
+{
+  "factions": {
+    "terrans": {
+      "id": "terrans",
+      "name": "Terrans",
+      "description": "ordinary human anatomy with exactly two eyes, two ears and natural human hair; culturally diverse adult humans",
+      "theme": "Terrans biological or chassis heritage",
+      "color": "#64b5df",
+      "bonus_stat": "attack",
+      "bonus_two": 0.024,
+      "bonus_three": 0.037,
+      "bonus_four": 0.051,
+      "bonus_five": 0.064,
+      "set_id": "faction_terrans",
+      "set_name": "Terrans Lineage",
+      "name_pool": "terrans",
+      "icon_prompt": "Centered single sci-fi species insignia, recognizable silhouette of ordinary human anatomy with exactly two eyes, two ears and natural human hair; culturally diverse adult humans, polished alloy badge, neutral gray, no text"
+    },
+    "synthari": {
+      "id": "synthari",
+      "name": "Synthari",
+      "description": "fully artificial humanoid android, exposed articulated metal jaw and mechanical neck pistons, visible segmented chassis plates and optical sensors, no organic skin",
+      "theme": "Synthari biological or chassis heritage",
+      "color": "#aab8cf",
+      "bonus_stat": "defense",
+      "bonus_two": 0.024,
+      "bonus_three": 0.037,
+      "bonus_four": 0.051,
+      "bonus_five": 0.064,
+      "set_id": "faction_synthari",
+      "set_name": "Synthari Lineage",
+      "name_pool": "synthari",
+      "icon_prompt": "Centered single sci-fi species insignia, recognizable silhouette of fully artificial humanoid android, exposed articulated metal jaw and mechanical neck pistons, visible segmented chassis plates and optical sensors, no organic skin, polished alloy badge, neutral gray, no text"
+    },
+    "augmented": {
+      "id": "augmented",
+      "name": "Augmented",
+      "description": "human anatomy with conspicuous cybernetic face plates, exposed chrome temple implants, one illuminated artificial eye and mechanical jaw or limb segments",
+      "theme": "Augmented biological or chassis heritage",
+      "color": "#3aace0",
+      "bonus_stat": "accuracy",
+      "bonus_two": 0.024,
+      "bonus_three": 0.037,
+      "bonus_four": 0.051,
+      "bonus_five": 0.064,
+      "set_id": "faction_augmented",
+      "set_name": "Augmented Lineage",
+      "name_pool": "augmented",
+      "icon_prompt": "Centered single sci-fi species insignia, recognizable silhouette of human anatomy with conspicuous cybernetic face plates, exposed chrome temple implants, one illuminated artificial eye and mechanical jaw or limb segments, polished alloy badge, neutral gray, no text"
+    },
+    "veyrathi": {
+      "id": "veyrathi",
+      "name": "Veyrathi",
+      "description": "slim alien humanoid with elongated tapered cranium, enormous dark reflective almond eyes, smooth iridescent blue-lavender skin, narrow chin and finlike cranial ridges",
+      "theme": "Veyrathi biological or chassis heritage",
+      "color": "#b9acff",
+      "bonus_stat": "status_accuracy",
+      "bonus_two": 0.024,
+      "bonus_three": 0.037,
+      "bonus_four": 0.051,
+      "bonus_five": 0.064,
+      "set_id": "faction_veyrathi",
+      "set_name": "Veyrathi Lineage",
+      "name_pool": "veyrathi",
+      "icon_prompt": "Centered single sci-fi species insignia, recognizable silhouette of slim alien humanoid with elongated tapered cranium, enormous dark reflective almond eyes, smooth iridescent blue-lavender skin, narrow chin and finlike cranial ridges, polished alloy badge, neutral gray, no text"
+    },
+    "kharvok": {
+      "id": "kharvok",
+      "name": "Kharvok",
+      "description": "massive broad-shouldered reptilian alien, extended armored crocodilian snout, slit-pupil amber eyes, rough scales, strong jaw with visible conical reptile teeth, reptile anatomy",
+      "theme": "Kharvok biological or chassis heritage",
+      "color": "#d79b5a",
+      "bonus_stat": "defense",
+      "bonus_two": 0.024,
+      "bonus_three": 0.037,
+      "bonus_four": 0.051,
+      "bonus_five": 0.064,
+      "set_id": "faction_kharvok",
+      "set_name": "Kharvok Lineage",
+      "name_pool": "kharvok",
+      "icon_prompt": "Centered single sci-fi species insignia, recognizable silhouette of massive broad-shouldered reptilian alien, extended armored crocodilian snout, slit-pupil amber eyes, rough scales, strong jaw with visible conical reptile teeth, reptile anatomy, polished alloy badge, neutral gray, no text"
+    },
+    "threxians": {
+      "id": "threxians",
+      "name": "Threxians",
+      "description": "distinctly nonhuman insectoid alien, hard segmented chitin exoskeleton, multi-faceted compound eyes, visibly articulated antennae, large angular mandibular mouthparts, no human nose or lips",
+      "theme": "Threxians biological or chassis heritage",
+      "color": "#eba638",
+      "bonus_stat": "initiative",
+      "bonus_two": 0.024,
+      "bonus_three": 0.037,
+      "bonus_four": 0.051,
+      "bonus_five": 0.064,
+      "set_id": "faction_threxians",
+      "set_name": "Threxians Lineage",
+      "name_pool": "threxians",
+      "icon_prompt": "Centered single sci-fi species insignia, recognizable silhouette of distinctly nonhuman insectoid alien, hard segmented chitin exoskeleton, multi-faceted compound eyes, visibly articulated antennae, large angular mandibular mouthparts, no human nose or lips, polished alloy badge, neutral gray, no text"
+    },
+    "nyxari": {
+      "id": "nyxari",
+      "name": "Nyxari",
+      "description": "dark alien skin with clear branching bioluminescent patterns, very large light-sensitive luminous eyes, swept pointed ears, elongated narrow face, subtly webbed fingers",
+      "theme": "Nyxari biological or chassis heritage",
+      "color": "#7c8bff",
+      "bonus_stat": "evasion",
+      "bonus_two": 0.024,
+      "bonus_three": 0.037,
+      "bonus_four": 0.051,
+      "bonus_five": 0.064,
+      "set_id": "faction_nyxari",
+      "set_name": "Nyxari Lineage",
+      "name_pool": "nyxari",
+      "icon_prompt": "Centered single sci-fi species insignia, recognizable silhouette of dark alien skin with clear branching bioluminescent patterns, very large light-sensitive luminous eyes, swept pointed ears, elongated narrow face, subtly webbed fingers, polished alloy badge, neutral gray, no text"
+    },
+    "orynth": {
+      "id": "orynth",
+      "name": "Orynth",
+      "description": "tall amphibian alien, broad moist amphibian face, pronounced gill slits along both sides of neck, large black webbed eyes and slick pale blue-green skin, webbed digits and translucent head fins",
+      "theme": "Orynth biological or chassis heritage",
+      "color": "#44c1c6",
+      "bonus_stat": "healing",
+      "bonus_two": 0.024,
+      "bonus_three": 0.037,
+      "bonus_four": 0.051,
+      "bonus_five": 0.064,
+      "set_id": "faction_orynth",
+      "set_name": "Orynth Lineage",
+      "name_pool": "orynth",
+      "icon_prompt": "Centered single sci-fi species insignia, recognizable silhouette of tall amphibian alien, broad moist amphibian face, pronounced gill slits along both sides of neck, large black webbed eyes and slick pale blue-green skin, webbed digits and translucent head fins, polished alloy badge, neutral gray, no text"
+    },
+    "gravari": {
+      "id": "gravari",
+      "name": "Gravari",
+      "description": "compact squat alien humanoid adapted to extreme gravity, barrel chest, extremely wide shoulders, powerful short neck, broad bony cheeks and thick leathery brow plates",
+      "theme": "Gravari biological or chassis heritage",
+      "color": "#b8a693",
+      "bonus_stat": "defense",
+      "bonus_two": 0.024,
+      "bonus_three": 0.037,
+      "bonus_four": 0.051,
+      "bonus_five": 0.064,
+      "set_id": "faction_gravari",
+      "set_name": "Gravari Lineage",
+      "name_pool": "gravari",
+      "icon_prompt": "Centered single sci-fi species insignia, recognizable silhouette of compact squat alien humanoid adapted to extreme gravity, barrel chest, extremely wide shoulders, powerful short neck, broad bony cheeks and thick leathery brow plates, polished alloy badge, neutral gray, no text"
+    },
+    "xelori": {
+      "id": "xelori",
+      "name": "Xelori",
+      "description": "nonhuman being formed from visibly luminous flowing energy lattice, floating faceted crystalline core at the center of head and chest, transparent segmented containment field, no material human facial anatomy",
+      "theme": "Xelori biological or chassis heritage",
+      "color": "#ffd06a",
+      "bonus_stat": "resistance",
+      "bonus_two": 0.024,
+      "bonus_three": 0.037,
+      "bonus_four": 0.051,
+      "bonus_five": 0.064,
+      "set_id": "faction_xelori",
+      "set_name": "Xelori Lineage",
+      "name_pool": "xelori",
+      "icon_prompt": "Centered single sci-fi species insignia, recognizable silhouette of nonhuman being formed from visibly luminous flowing energy lattice, floating faceted crystalline core at the center of head and chest, transparent segmented containment field, no material human facial anatomy, polished alloy badge, neutral gray, no text"
+    },
+    "mycelians": {
+      "id": "mycelians",
+      "name": "Mycelians",
+      "description": "nonhuman intelligent fungal organism, broad mushroom-like fleshy crown, intricate gilled structures, branching fibrous mycelium tendrils, spore-bearing organic texture, no human hair or nose",
+      "theme": "Mycelians biological or chassis heritage",
+      "color": "#a4cc88",
+      "bonus_stat": "healing",
+      "bonus_two": 0.024,
+      "bonus_three": 0.037,
+      "bonus_four": 0.051,
+      "bonus_five": 0.064,
+      "set_id": "faction_mycelians",
+      "set_name": "Mycelians Lineage",
+      "name_pool": "mycelians",
+      "icon_prompt": "Centered single sci-fi species insignia, recognizable silhouette of nonhuman intelligent fungal organism, broad mushroom-like fleshy crown, intricate gilled structures, branching fibrous mycelium tendrils, spore-bearing organic texture, no human hair or nose, polished alloy badge, neutral gray, no text"
+    },
+    "vortaxi": {
+      "id": "vortaxi",
+      "name": "Vortaxi",
+      "description": "heavy alien with overlapping segmented natural body armor, plate-armored broad wedge-shaped skull, recessed eyes, articulated neck rings and visible bony shoulder spikes",
+      "theme": "Vortaxi biological or chassis heritage",
+      "color": "#e49d76",
+      "bonus_stat": "defense",
+      "bonus_two": 0.024,
+      "bonus_three": 0.037,
+      "bonus_four": 0.051,
+      "bonus_five": 0.064,
+      "set_id": "faction_vortaxi",
+      "set_name": "Vortaxi Lineage",
+      "name_pool": "vortaxi",
+      "icon_prompt": "Centered single sci-fi species insignia, recognizable silhouette of heavy alien with overlapping segmented natural body armor, plate-armored broad wedge-shaped skull, recessed eyes, articulated neck rings and visible bony shoulder spikes, polished alloy badge, neutral gray, no text"
+    },
+    "serephids": {
+      "id": "serephids",
+      "name": "Serephids",
+      "description": "winged alien humanoid with two broad translucent veined membrane wings, featherless slender limbs, aerodynamic elongated ears, pale opaline skin and large mobile wing joints visible at the shoulders",
+      "theme": "Serephids biological or chassis heritage",
+      "color": "#8edaf1",
+      "bonus_stat": "initiative",
+      "bonus_two": 0.024,
+      "bonus_three": 0.037,
+      "bonus_four": 0.051,
+      "bonus_five": 0.064,
+      "set_id": "faction_serephids",
+      "set_name": "Serephids Lineage",
+      "name_pool": "serephids",
+      "icon_prompt": "Centered single sci-fi species insignia, recognizable silhouette of winged alien humanoid with two broad translucent veined membrane wings, featherless slender limbs, aerodynamic elongated ears, pale opaline skin and large mobile wing joints visible at the shoulders, polished alloy badge, neutral gray, no text"
+    },
+    "morvani": {
+      "id": "morvani",
+      "name": "Morvani",
+      "description": "nonhuman cephalopod alien with a rounded ridged mantle head, several unmistakable mobile facial tentacles, ringed eyes and smooth iridescent wet skin with chromatophore spots, no human mouth or nose",
+      "theme": "Morvani biological or chassis heritage",
+      "color": "#80b9b7",
+      "bonus_stat": "status_accuracy",
+      "bonus_two": 0.024,
+      "bonus_three": 0.037,
+      "bonus_four": 0.051,
+      "bonus_five": 0.064,
+      "set_id": "faction_morvani",
+      "set_name": "Morvani Lineage",
+      "name_pool": "morvani",
+      "icon_prompt": "Centered single sci-fi species insignia, recognizable silhouette of nonhuman cephalopod alien with a rounded ridged mantle head, several unmistakable mobile facial tentacles, ringed eyes and smooth iridescent wet skin with chromatophore spots, no human mouth or nose, polished alloy badge, neutral gray, no text"
+    },
+    "replicants": {
+      "id": "replicants",
+      "name": "Replicants",
+      "description": "bioengineered humanoid, visible symmetrical synthetic dermal markings across cheek and neck, luminous fine artificial seams around joints, unusual colored iris bands and precise organic features",
+      "theme": "Replicants biological or chassis heritage",
+      "color": "#c18cf1",
+      "bonus_stat": "status_resistance",
+      "bonus_two": 0.024,
+      "bonus_three": 0.037,
+      "bonus_four": 0.051,
+      "bonus_five": 0.064,
+      "set_id": "faction_replicants",
+      "set_name": "Replicants Lineage",
+      "name_pool": "replicants",
+      "icon_prompt": "Centered single sci-fi species insignia, recognizable silhouette of bioengineered humanoid, visible symmetrical synthetic dermal markings across cheek and neck, luminous fine artificial seams around joints, unusual colored iris bands and precise organic features, polished alloy badge, neutral gray, no text"
+    },
+    "voidborn": {
+      "id": "voidborn",
+      "name": "Voidborn",
+      "description": "exotic alien humanoid with visibly distorted outline warped by gravitational diffraction, translucent violet fissures in dark skin, floating fragments of crystalline matter around head and bright pupil-less eyes",
+      "theme": "Voidborn biological or chassis heritage",
+      "color": "#9574e6",
+      "bonus_stat": "crit",
+      "bonus_two": 0.024,
+      "bonus_three": 0.037,
+      "bonus_four": 0.051,
+      "bonus_five": 0.064,
+      "set_id": "faction_voidborn",
+      "set_name": "Voidborn Lineage",
+      "name_pool": "voidborn",
+      "icon_prompt": "Centered single sci-fi species insignia, recognizable silhouette of exotic alien humanoid with visibly distorted outline warped by gravitational diffraction, translucent violet fissures in dark skin, floating fragments of crystalline matter around head and bright pupil-less eyes, polished alloy badge, neutral gray, no text"
+    }
+  },
+  "sets": {
+    "faction_terrans": {
+      "name": "Terrans Lineage",
+      "theme": "Terrans technology and heritage",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "terrans"
+    },
+    "faction_synthari": {
+      "name": "Synthari Lineage",
+      "theme": "Synthari technology and heritage",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "synthari"
+    },
+    "faction_augmented": {
+      "name": "Augmented Lineage",
+      "theme": "Augmented technology and heritage",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "augmented"
+    },
+    "faction_veyrathi": {
+      "name": "Veyrathi Lineage",
+      "theme": "Veyrathi technology and heritage",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "veyrathi"
+    },
+    "faction_kharvok": {
+      "name": "Kharvok Lineage",
+      "theme": "Kharvok technology and heritage",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "kharvok"
+    },
+    "faction_threxians": {
+      "name": "Threxians Lineage",
+      "theme": "Threxians technology and heritage",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "threxians"
+    },
+    "faction_nyxari": {
+      "name": "Nyxari Lineage",
+      "theme": "Nyxari technology and heritage",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "nyxari"
+    },
+    "faction_orynth": {
+      "name": "Orynth Lineage",
+      "theme": "Orynth technology and heritage",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "orynth"
+    },
+    "faction_gravari": {
+      "name": "Gravari Lineage",
+      "theme": "Gravari technology and heritage",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "gravari"
+    },
+    "faction_xelori": {
+      "name": "Xelori Lineage",
+      "theme": "Xelori technology and heritage",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "xelori"
+    },
+    "faction_mycelians": {
+      "name": "Mycelians Lineage",
+      "theme": "Mycelians technology and heritage",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "mycelians"
+    },
+    "faction_vortaxi": {
+      "name": "Vortaxi Lineage",
+      "theme": "Vortaxi technology and heritage",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "vortaxi"
+    },
+    "faction_serephids": {
+      "name": "Serephids Lineage",
+      "theme": "Serephids technology and heritage",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "serephids"
+    },
+    "faction_morvani": {
+      "name": "Morvani Lineage",
+      "theme": "Morvani technology and heritage",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "morvani"
+    },
+    "faction_replicants": {
+      "name": "Replicants Lineage",
+      "theme": "Replicants technology and heritage",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "replicants"
+    },
+    "faction_voidborn": {
+      "name": "Voidborn Lineage",
+      "theme": "Voidborn technology and heritage",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "voidborn"
+    }
+  },
+  "tiers": [
+    [
+      0,
+      "Visitor"
+    ],
+    [
+      15,
+      "Associate"
+    ],
+    [
+      50,
+      "Ally"
+    ],
+    [
+      120,
+      "Envoy"
+    ],
+    [
+      250,
+      "Representative"
+    ],
+    [
+      450,
+      "Luminary"
+    ]
+  ],
+  "gear_tiers": [
+    [
+      1,
+      7,
+      1,
+      5
+    ],
+    [
+      2,
+      16,
+      2,
+      20
+    ],
+    [
+      3,
+      28,
+      3,
+      40
+    ],
+    [
+      4,
+      45,
+      4,
+      70
+    ],
+    [
+      5,
+      65,
+      5,
+      100
+    ]
+  ],
+  "contracts": {
+    "daily": {
+      "target": 2,
+      "reputation": 10,
+      "credits": 5
+    },
+    "weekly": {
+      "target": 8,
+      "reputation": 30,
+      "credits": 15
+    }
+  },
+  "assignment": "explicit",
+  "shop_supplies": {
+    "id": "supplies",
+    "name": "Habitat Supply Chest",
+    "tier": 1,
+    "cost": 4,
+    "kind": "materials",
+    "materials": {
+      "components": 6,
+      "alloy": 1,
+      "cores": 1
+    }
+  },
+  "label": "Species",
+  "label_plural": "Species",
+  "group_label": "Species",
+  "reputation_dimension": "government",
+  "reputation_factions": {
+    "terran_union": {
+      "id": "terran_union",
+      "name": "Terran Union",
+      "description": "Coalition of self-governing former human colonies open to all citizens.",
+      "theme": "Terran Union institutional crest",
+      "color": "#64b5df",
+      "bonus_stat": "attack",
+      "bonus_two": 0.022,
+      "bonus_three": 0.022,
+      "bonus_four": 0.022,
+      "bonus_five": 0.022,
+      "set_id": "power_terran_union",
+      "set_name": "Terran Union Issue",
+      "icon_prompt": "One original galactic political crest of Terran Union, Coalition of self-governing former human colonies open to all citizens. Centered isolated on gray."
+    },
+    "astral_directorate": {
+      "id": "astral_directorate",
+      "name": "Astral Directorate",
+      "description": "Technocratic power administered by autonomous research councils.",
+      "theme": "Astral Directorate institutional crest",
+      "color": "#aab8cf",
+      "bonus_stat": "accuracy",
+      "bonus_two": 0.022,
+      "bonus_three": 0.022,
+      "bonus_four": 0.022,
+      "bonus_five": 0.022,
+      "set_id": "power_astral_directorate",
+      "set_name": "Astral Directorate Issue",
+      "icon_prompt": "One original galactic political crest of Astral Directorate, Technocratic power administered by autonomous research councils. Centered isolated on gray."
+    },
+    "black_meridian": {
+      "id": "black_meridian",
+      "name": "Black Meridian",
+      "description": "Guild of mercenaries, navigators and independent contract hunters.",
+      "theme": "Black Meridian institutional crest",
+      "color": "#3aace0",
+      "bonus_stat": "crit",
+      "bonus_two": 0.022,
+      "bonus_three": 0.022,
+      "bonus_four": 0.022,
+      "bonus_five": 0.022,
+      "set_id": "power_black_meridian",
+      "set_name": "Black Meridian Issue",
+      "icon_prompt": "One original galactic political crest of Black Meridian, Guild of mercenaries, navigators and independent contract hunters. Centered isolated on gray."
+    },
+    "helix_consortium": {
+      "id": "helix_consortium",
+      "name": "Helix Consortium",
+      "description": "Consortium of biotech laboratories and habitat researchers.",
+      "theme": "Helix Consortium institutional crest",
+      "color": "#b9acff",
+      "bonus_stat": "healing",
+      "bonus_two": 0.022,
+      "bonus_three": 0.022,
+      "bonus_four": 0.022,
+      "bonus_five": 0.022,
+      "set_id": "power_helix_consortium",
+      "set_name": "Helix Consortium Issue",
+      "icon_prompt": "One original galactic political crest of Helix Consortium, Consortium of biotech laboratories and habitat researchers. Centered isolated on gray."
+    },
+    "free_systems_coalition": {
+      "id": "free_systems_coalition",
+      "name": "Free Systems Coalition",
+      "description": "Mutual defense and commerce pact among independent worlds.",
+      "theme": "Free Systems Coalition institutional crest",
+      "color": "#d79b5a",
+      "bonus_stat": "defense",
+      "bonus_two": 0.022,
+      "bonus_three": 0.022,
+      "bonus_four": 0.022,
+      "bonus_five": 0.022,
+      "set_id": "power_free_systems_coalition",
+      "set_name": "Free Systems Coalition Issue",
+      "icon_prompt": "One original galactic political crest of Free Systems Coalition, Mutual defense and commerce pact among independent worlds. Centered isolated on gray."
+    },
+    "iron_covenant": {
+      "id": "iron_covenant",
+      "name": "Iron Covenant",
+      "description": "Industrial civilization organized around shipyards and resource communes.",
+      "theme": "Iron Covenant institutional crest",
+      "color": "#eba638",
+      "bonus_stat": "defense",
+      "bonus_two": 0.022,
+      "bonus_three": 0.022,
+      "bonus_four": 0.022,
+      "bonus_five": 0.022,
+      "set_id": "power_iron_covenant",
+      "set_name": "Iron Covenant Issue",
+      "icon_prompt": "One original galactic political crest of Iron Covenant, Industrial civilization organized around shipyards and resource communes. Centered isolated on gray."
+    },
+    "synaptic_collective": {
+      "id": "synaptic_collective",
+      "name": "Synaptic Collective",
+      "description": "Network of artificial minds and allied biological ambassadors.",
+      "theme": "Synaptic Collective institutional crest",
+      "color": "#7c8bff",
+      "bonus_stat": "status_accuracy",
+      "bonus_two": 0.022,
+      "bonus_three": 0.022,
+      "bonus_four": 0.022,
+      "bonus_five": 0.022,
+      "set_id": "power_synaptic_collective",
+      "set_name": "Synaptic Collective Issue",
+      "icon_prompt": "One original galactic political crest of Synaptic Collective, Network of artificial minds and allied biological ambassadors. Centered isolated on gray."
+    },
+    "crimson_orbit": {
+      "id": "crimson_orbit",
+      "name": "Crimson Orbit",
+      "description": "Loose league of independent raiders, blockade runners and free traders.",
+      "theme": "Crimson Orbit institutional crest",
+      "color": "#44c1c6",
+      "bonus_stat": "initiative",
+      "bonus_two": 0.022,
+      "bonus_three": 0.022,
+      "bonus_four": 0.022,
+      "bonus_five": 0.022,
+      "set_id": "power_crimson_orbit",
+      "set_name": "Crimson Orbit Issue",
+      "icon_prompt": "One original galactic political crest of Crimson Orbit, Loose league of independent raiders, blockade runners and free traders. Centered isolated on gray."
+    },
+    "veiled_assembly": {
+      "id": "veiled_assembly",
+      "name": "The Veiled Assembly",
+      "description": "Reclusive diplomatic assembly decoding relics beneath the Pale Reach.",
+      "theme": "The Veiled Assembly institutional crest",
+      "color": "#b8a693",
+      "bonus_stat": "status_resistance",
+      "bonus_two": 0.022,
+      "bonus_three": 0.022,
+      "bonus_four": 0.022,
+      "bonus_five": 0.022,
+      "set_id": "power_veiled_assembly",
+      "set_name": "The Veiled Assembly Issue",
+      "icon_prompt": "One original galactic political crest of The Veiled Assembly, Reclusive diplomatic assembly decoding relics beneath the Pale Reach. Centered isolated on gray."
+    },
+    "frontier_alliance": {
+      "id": "frontier_alliance",
+      "name": "Frontier Alliance",
+      "description": "Association of pioneers, survey crews and frontier habitats.",
+      "theme": "Frontier Alliance institutional crest",
+      "color": "#ffd06a",
+      "bonus_stat": "healing",
+      "bonus_two": 0.022,
+      "bonus_three": 0.022,
+      "bonus_four": 0.022,
+      "bonus_five": 0.022,
+      "set_id": "power_frontier_alliance",
+      "set_name": "Frontier Alliance Issue",
+      "icon_prompt": "One original galactic political crest of Frontier Alliance, Association of pioneers, survey crews and frontier habitats. Centered isolated on gray."
+    },
+    "eclipse_syndicate": {
+      "id": "eclipse_syndicate",
+      "name": "Eclipse Syndicate",
+      "description": "Secretive interstellar trade network with divided loyalties.",
+      "theme": "Eclipse Syndicate institutional crest",
+      "color": "#a4cc88",
+      "bonus_stat": "evasion",
+      "bonus_two": 0.022,
+      "bonus_three": 0.022,
+      "bonus_four": 0.022,
+      "bonus_five": 0.022,
+      "set_id": "power_eclipse_syndicate",
+      "set_name": "Eclipse Syndicate Issue",
+      "icon_prompt": "One original galactic political crest of Eclipse Syndicate, Secretive interstellar trade network with divided loyalties. Centered isolated on gray."
+    },
+    "null_order": {
+      "id": "null_order",
+      "name": "The Null Order",
+      "description": "Order of explorers and philosophers investigating the mysterious Null lattice.",
+      "theme": "The Null Order institutional crest",
+      "color": "#e49d76",
+      "bonus_stat": "resistance",
+      "bonus_two": 0.022,
+      "bonus_three": 0.022,
+      "bonus_four": 0.022,
+      "bonus_five": 0.022,
+      "set_id": "power_null_order",
+      "set_name": "The Null Order Issue",
+      "icon_prompt": "One original galactic political crest of The Null Order, Order of explorers and philosophers investigating the mysterious Null lattice. Centered isolated on gray."
+    }
+  }
+}

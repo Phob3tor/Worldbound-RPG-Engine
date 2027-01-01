@@ -97,7 +97,8 @@ async def execute_avatar(id, owner, payload, result):
     """Resume a known prompt after a restart; never clear old art on failure."""
     try:
         settings = normalize_generation_settings(payload["settings"])
-        effective=image_settings(settings,"profile_picture")
+        size=min(int(settings.get("width") or 256),int(settings.get("height") or 256))
+        effective=image_settings({**settings,"width":size,"height":size},"profile_picture")
         cl=client(effective);cl.timeout=effective.get("request_timeout",600)
         profile, graph, digest = avatar_graph(settings, payload)
         result["metadata"]=graph_metadata(profile,graph,effective)

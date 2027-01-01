@@ -1,0 +1,832 @@
+{
+  "enabled": true,
+  "stages": [
+    {
+      "id": "latent",
+      "name": "Latent Potential",
+      "name_de": "Latentes Potenzial",
+      "description": "Your powers already work; no path investment is required.",
+      "description_de": "Deine Kräfte funktionieren bereits; keine Pfadinvestition erforderlich.",
+      "rank": 1,
+      "level": 1
+    },
+    {
+      "id": "awakening",
+      "name": "Awakening",
+      "name_de": "Erwachen",
+      "description": "Discover one compatible development path and its first additional power.",
+      "description_de": "Entdecke einen kompatiblen Entwicklungspfad und seine erste Zusatzkraft.",
+      "rank": 2,
+      "level": 30
+    },
+    {
+      "id": "mastery",
+      "name": "Mastery",
+      "name_de": "Meisterschaft",
+      "description": "Refine the chosen power, using existing talent points.",
+      "description_de": "Verfeinere die gewählte Kraft mit vorhandenen Talentpunkten.",
+      "rank": 3,
+      "level": 40
+    },
+    {
+      "id": "ascension",
+      "name": "Ascension",
+      "name_de": "Aufstieg",
+      "description": "Develop a specialized strength without losing all vulnerabilities.",
+      "description_de": "Entwickle eine besondere Stärke, ohne alle Verwundbarkeiten zu verlieren.",
+      "rank": 4,
+      "level": 65
+    },
+    {
+      "id": "transcendence",
+      "name": "Transcendence",
+      "name_de": "Transzendenz",
+      "description": "An optional final expression of the chosen specialization.",
+      "description_de": "Eine optionale Vollendung der gewählten Spezialisierung.",
+      "rank": 6,
+      "level": 110
+    }
+  ],
+  "paths": [
+    {
+      "id": "titan_adamant",
+      "class_id": "titan",
+      "tree_id": "aw_titan",
+      "name": "Adamant Guardian",
+      "name_de": "Adamantwächter",
+      "description": "Withstands direct physical pressure and supports the front line.",
+      "description_de": "Widersteht physischem Druck und stützt die Front.",
+      "milestones": {
+        "awakening": "aw_titan_adamant_awakening",
+        "mastery": "aw_titan_adamant_mastery",
+        "ascension": "aw_titan_adamant_ascension",
+        "transcendence": "aw_titan_adamant_transcendence"
+      }
+    },
+    {
+      "id": "titan_meteor",
+      "class_id": "titan",
+      "tree_id": "aw_titan",
+      "name": "Meteor Vanguard",
+      "name_de": "Meteor-Vorhut",
+      "description": "Channels raw strength into decisive kinetic impacts.",
+      "description_de": "Bündelt rohe Stärke in entschlossenen kinetischen Impakten.",
+      "milestones": {
+        "awakening": "aw_titan_meteor_awakening",
+        "mastery": "aw_titan_meteor_mastery",
+        "ascension": "aw_titan_meteor_ascension",
+        "transcendence": "aw_titan_meteor_transcendence"
+      }
+    },
+    {
+      "id": "speedster_velocity",
+      "class_id": "speedster",
+      "tree_id": "aw_speedster",
+      "name": "Velocity Master",
+      "name_de": "Geschwindigkeitsmeister",
+      "description": "Controls tempo through rapid movement and action timing.",
+      "description_de": "Kontrolliert das Tempo durch schnelle Bewegung und Aktionsrhythmus.",
+      "milestones": {
+        "awakening": "aw_speedster_velocity_awakening",
+        "mastery": "aw_speedster_velocity_mastery",
+        "ascension": "aw_speedster_velocity_ascension",
+        "transcendence": "aw_speedster_velocity_transcendence"
+      }
+    },
+    {
+      "id": "speedster_kinetic",
+      "class_id": "speedster",
+      "tree_id": "aw_speedster",
+      "name": "Kinetic Striker",
+      "name_de": "Kinetischer Angreifer",
+      "description": "Transforms motion into concentrated single-target force.",
+      "description_de": "Verwandelt Bewegung in konzentrierte Einzelzielkraft.",
+      "milestones": {
+        "awakening": "aw_speedster_kinetic_awakening",
+        "mastery": "aw_speedster_kinetic_mastery",
+        "ascension": "aw_speedster_kinetic_ascension",
+        "transcendence": "aw_speedster_kinetic_transcendence"
+      }
+    },
+    {
+      "id": "speedster_temporal",
+      "class_id": "speedster",
+      "tree_id": "aw_speedster",
+      "name": "Temporal Runner",
+      "name_de": "Temporaler Läufer",
+      "description": "Uses timing and turn-order disruptions rather than brute force.",
+      "description_de": "Setzt auf Zeit- und Initiativestörungen statt rohe Gewalt.",
+      "milestones": {
+        "awakening": "aw_speedster_temporal_awakening",
+        "mastery": "aw_speedster_temporal_mastery",
+        "ascension": "aw_speedster_temporal_ascension",
+        "transcendence": "aw_speedster_temporal_transcendence"
+      }
+    },
+    {
+      "id": "speedster_phantom",
+      "class_id": "speedster",
+      "tree_id": "aw_speedster",
+      "name": "Evasive Phantom",
+      "name_de": "Ausweichphantom",
+      "description": "Survives by evasive movement and precise counterplay.",
+      "description_de": "Überlebt durch ausweichende Bewegung und präzises Gegenspiel.",
+      "milestones": {
+        "awakening": "aw_speedster_phantom_awakening",
+        "mastery": "aw_speedster_phantom_mastery",
+        "ascension": "aw_speedster_phantom_ascension",
+        "transcendence": "aw_speedster_phantom_transcendence"
+      }
+    },
+    {
+      "id": "telepath_controller",
+      "class_id": "telepath",
+      "tree_id": "aw_telepath",
+      "name": "Mind Controller",
+      "name_de": "Gedankenkontrolleur",
+      "description": "Focuses on disruption and precise mental effects.",
+      "description_de": "Konzentriert sich auf Störung und präzise mentale Effekte.",
+      "milestones": {
+        "awakening": "aw_telepath_controller_awakening",
+        "mastery": "aw_telepath_controller_mastery",
+        "ascension": "aw_telepath_controller_ascension",
+        "transcendence": "aw_telepath_controller_transcendence"
+      }
+    },
+    {
+      "id": "telepath_destroyer",
+      "class_id": "telepath",
+      "tree_id": "aw_telepath",
+      "name": "Psychic Destroyer",
+      "name_de": "Psychischer Zerstörer",
+      "description": "Turns thought into concentrated psychic force.",
+      "description_de": "Verwandelt Gedanken in konzentrierte psychische Kraft.",
+      "milestones": {
+        "awakening": "aw_telepath_destroyer_awakening",
+        "mastery": "aw_telepath_destroyer_mastery",
+        "ascension": "aw_telepath_destroyer_ascension",
+        "transcendence": "aw_telepath_destroyer_transcendence"
+      }
+    },
+    {
+      "id": "telepath_guardian",
+      "class_id": "telepath",
+      "tree_id": "aw_telepath",
+      "name": "Mental Guardian",
+      "name_de": "Mentaler Wächter",
+      "description": "Reinforces mental defenses and protects threatened allies.",
+      "description_de": "Stärkt mentale Verteidigung und schützt bedrohte Gefährten.",
+      "milestones": {
+        "awakening": "aw_telepath_guardian_awakening",
+        "mastery": "aw_telepath_guardian_mastery",
+        "ascension": "aw_telepath_guardian_ascension",
+        "transcendence": "aw_telepath_guardian_transcendence"
+      }
+    },
+    {
+      "id": "telepath_neural",
+      "class_id": "telepath",
+      "tree_id": "aw_telepath",
+      "name": "Neural Support",
+      "name_de": "Neuronale Unterstützung",
+      "description": "Coordinates and reinforces allied concentration.",
+      "description_de": "Koordiniert und stärkt die Konzentration Verbündeter.",
+      "milestones": {
+        "awakening": "aw_telepath_neural_awakening",
+        "mastery": "aw_telepath_neural_mastery",
+        "ascension": "aw_telepath_neural_ascension",
+        "transcendence": "aw_telepath_neural_transcendence"
+      }
+    },
+    {
+      "id": "telekinetic_grasp",
+      "class_id": "telekinetic",
+      "tree_id": "aw_telekinetic",
+      "name": "Vector Grasp",
+      "name_de": "Vektorgriff",
+      "description": "Refines precise telekinetic control over moving targets.",
+      "description_de": "Verfeinert präzise telekinetische Kontrolle beweglicher Ziele.",
+      "milestones": {
+        "awakening": "aw_telekinetic_grasp_awakening",
+        "mastery": "aw_telekinetic_grasp_mastery",
+        "ascension": "aw_telekinetic_grasp_ascension",
+        "transcendence": "aw_telekinetic_grasp_transcendence"
+      }
+    },
+    {
+      "id": "telekinetic_bastion",
+      "class_id": "telekinetic",
+      "tree_id": "aw_telekinetic",
+      "name": "Floating Bastion",
+      "name_de": "Schwebendes Bollwerk",
+      "description": "Coheres protective force around allies.",
+      "description_de": "Bündelt schützende Kraft um Verbündete.",
+      "milestones": {
+        "awakening": "aw_telekinetic_bastion_awakening",
+        "mastery": "aw_telekinetic_bastion_mastery",
+        "ascension": "aw_telekinetic_bastion_ascension",
+        "transcendence": "aw_telekinetic_bastion_transcendence"
+      }
+    },
+    {
+      "id": "shapeshifter_adaptive",
+      "class_id": "shapeshifter",
+      "tree_id": "aw_shapeshifter",
+      "name": "Adaptive Flesh",
+      "name_de": "Adaptives Gewebe",
+      "description": "Adapts physical reserves to changing combat strain.",
+      "description_de": "Passt körperliche Reserven an wechselnden Kampfdruck an.",
+      "milestones": {
+        "awakening": "aw_shapeshifter_adaptive_awakening",
+        "mastery": "aw_shapeshifter_adaptive_mastery",
+        "ascension": "aw_shapeshifter_adaptive_ascension",
+        "transcendence": "aw_shapeshifter_adaptive_transcendence"
+      }
+    },
+    {
+      "id": "shapeshifter_predator",
+      "class_id": "shapeshifter",
+      "tree_id": "aw_shapeshifter",
+      "name": "Predator Form",
+      "name_de": "Raubtierform",
+      "description": "Shapes rapid physical actions into focused offense.",
+      "description_de": "Formt schnelle körperliche Aktionen zu konzentriertem Angriff.",
+      "milestones": {
+        "awakening": "aw_shapeshifter_predator_awakening",
+        "mastery": "aw_shapeshifter_predator_mastery",
+        "ascension": "aw_shapeshifter_predator_ascension",
+        "transcendence": "aw_shapeshifter_predator_transcendence"
+      }
+    },
+    {
+      "id": "pyrokinetic_plasma",
+      "class_id": "pyrokinetic",
+      "tree_id": "aw_pyrokinetic",
+      "name": "Plasma Architect",
+      "name_de": "Plasmaarchitekt",
+      "description": "Shapes directed plasma and pursues the Solar Flare expression.",
+      "description_de": "Formt gerichtetes Plasma und verfolgt die Sonnenfackel-Ausprägung.",
+      "milestones": {
+        "awakening": "aw_pyrokinetic_plasma_awakening",
+        "mastery": "aw_pyrokinetic_plasma_mastery",
+        "ascension": "aw_pyrokinetic_plasma_ascension",
+        "transcendence": "aw_pyrokinetic_plasma_transcendence"
+      }
+    },
+    {
+      "id": "pyrokinetic_inferno",
+      "class_id": "pyrokinetic",
+      "tree_id": "aw_pyrokinetic",
+      "name": "Living Inferno",
+      "name_de": "Lebendes Inferno",
+      "description": "Develops controlled flame with bounded heat resilience.",
+      "description_de": "Entwickelt kontrollierte Flammen mit begrenzter Hitzebeständigkeit.",
+      "milestones": {
+        "awakening": "aw_pyrokinetic_inferno_awakening",
+        "mastery": "aw_pyrokinetic_inferno_mastery",
+        "ascension": "aw_pyrokinetic_inferno_ascension",
+        "transcendence": "aw_pyrokinetic_inferno_transcendence"
+      }
+    },
+    {
+      "id": "cryokinetic_prison",
+      "class_id": "cryokinetic",
+      "tree_id": "aw_cryokinetic",
+      "name": "Arctic Prison",
+      "name_de": "Arktisches Gefängnis",
+      "description": "Shapes frost through precise delays and battlefield control.",
+      "description_de": "Formt Frost durch präzise Verzögerungen und Kontrolle.",
+      "milestones": {
+        "awakening": "aw_cryokinetic_prison_awakening",
+        "mastery": "aw_cryokinetic_prison_mastery",
+        "ascension": "aw_cryokinetic_prison_ascension",
+        "transcendence": "aw_cryokinetic_prison_transcendence"
+      }
+    },
+    {
+      "id": "cryokinetic_glacier",
+      "class_id": "cryokinetic",
+      "tree_id": "aw_cryokinetic",
+      "name": "Glacial Bastion",
+      "name_de": "Gletscherbollwerk",
+      "description": "Turns cold into durable barriers and frost resilience.",
+      "description_de": "Verwandelt Kälte in robuste Barrieren und Frostresistenz.",
+      "milestones": {
+        "awakening": "aw_cryokinetic_glacier_awakening",
+        "mastery": "aw_cryokinetic_glacier_mastery",
+        "ascension": "aw_cryokinetic_glacier_ascension",
+        "transcendence": "aw_cryokinetic_glacier_transcendence"
+      }
+    },
+    {
+      "id": "electromancer_discharge",
+      "class_id": "electromancer",
+      "tree_id": "aw_electromancer",
+      "name": "Chain Discharge",
+      "name_de": "Kettenentladung",
+      "description": "Directs electrical arcs into branching offensive expressions.",
+      "description_de": "Lenkt elektrische Bögen in verzweigte offensive Ausprägungen.",
+      "milestones": {
+        "awakening": "aw_electromancer_discharge_awakening",
+        "mastery": "aw_electromancer_discharge_mastery",
+        "ascension": "aw_electromancer_discharge_ascension",
+        "transcendence": "aw_electromancer_discharge_transcendence"
+      }
+    },
+    {
+      "id": "electromancer_conductor",
+      "class_id": "electromancer",
+      "tree_id": "aw_electromancer",
+      "name": "Storm Conductor",
+      "name_de": "Sturmleiter",
+      "description": "Channels unstable energy toward precise disruption.",
+      "description_de": "Lenkt instabile Energie auf präzise Störung.",
+      "milestones": {
+        "awakening": "aw_electromancer_conductor_awakening",
+        "mastery": "aw_electromancer_conductor_mastery",
+        "ascension": "aw_electromancer_conductor_ascension",
+        "transcendence": "aw_electromancer_conductor_transcendence"
+      }
+    },
+    {
+      "id": "geokinetic_boulder",
+      "class_id": "geokinetic",
+      "tree_id": "aw_geokinetic",
+      "name": "Bedrock Guardian",
+      "name_de": "Grundfelswächter",
+      "description": "Anchors a defensive mineral shell.",
+      "description_de": "Verankert einen defensiven Mineralpanzer.",
+      "milestones": {
+        "awakening": "aw_geokinetic_boulder_awakening",
+        "mastery": "aw_geokinetic_boulder_mastery",
+        "ascension": "aw_geokinetic_boulder_ascension",
+        "transcendence": "aw_geokinetic_boulder_transcendence"
+      }
+    },
+    {
+      "id": "geokinetic_eruption",
+      "class_id": "geokinetic",
+      "tree_id": "aw_geokinetic",
+      "name": "Seismic Architect",
+      "name_de": "Seismischer Architekt",
+      "description": "Directs controlled ground resonance into offense.",
+      "description_de": "Lenkt kontrollierte Bodenresonanz in Angriffe.",
+      "milestones": {
+        "awakening": "aw_geokinetic_eruption_awakening",
+        "mastery": "aw_geokinetic_eruption_mastery",
+        "ascension": "aw_geokinetic_eruption_ascension",
+        "transcendence": "aw_geokinetic_eruption_transcendence"
+      }
+    },
+    {
+      "id": "energy_projector_beam",
+      "class_id": "energy_projector",
+      "tree_id": "aw_energy_projector",
+      "name": "Radiant Vector",
+      "name_de": "Strahlender Vektor",
+      "description": "Concentrates energy for precise offensive output.",
+      "description_de": "Bündelt Energie für präzise offensive Wirkung.",
+      "milestones": {
+        "awakening": "aw_energy_projector_beam_awakening",
+        "mastery": "aw_energy_projector_beam_mastery",
+        "ascension": "aw_energy_projector_beam_ascension",
+        "transcendence": "aw_energy_projector_beam_transcendence"
+      }
+    },
+    {
+      "id": "energy_projector_aegis",
+      "class_id": "energy_projector",
+      "tree_id": "aw_energy_projector",
+      "name": "Prismatic Aegis",
+      "name_de": "Prismatischer Aegis",
+      "description": "Shapes emitted energy into protective patterns.",
+      "description_de": "Formt ausgestrahlte Energie zu schützenden Mustern.",
+      "milestones": {
+        "awakening": "aw_energy_projector_aegis_awakening",
+        "mastery": "aw_energy_projector_aegis_mastery",
+        "ascension": "aw_energy_projector_aegis_ascension",
+        "transcendence": "aw_energy_projector_aegis_transcendence"
+      }
+    },
+    {
+      "id": "gravity_manipulator_gravity_well",
+      "class_id": "gravity_manipulator",
+      "tree_id": "aw_gravity_manipulator",
+      "name": "Gravity Well",
+      "name_de": "Gravitationstrichter",
+      "description": "Refines initiative manipulation and gravitational control.",
+      "description_de": "Verfeinert Initiativemanipulation und Gravitationskontrolle.",
+      "milestones": {
+        "awakening": "aw_gravity_manipulator_gravity_well_awakening",
+        "mastery": "aw_gravity_manipulator_gravity_well_mastery",
+        "ascension": "aw_gravity_manipulator_gravity_well_ascension",
+        "transcendence": "aw_gravity_manipulator_gravity_well_transcendence"
+      }
+    },
+    {
+      "id": "gravity_manipulator_singularity",
+      "class_id": "gravity_manipulator",
+      "tree_id": "aw_gravity_manipulator",
+      "name": "Singularity Vector",
+      "name_de": "Singularitätsvektor",
+      "description": "Focuses gravitational force into distinct offensive output.",
+      "description_de": "Bündelt Gravitationskraft in klaren offensiven Ertrag.",
+      "milestones": {
+        "awakening": "aw_gravity_manipulator_singularity_awakening",
+        "mastery": "aw_gravity_manipulator_singularity_mastery",
+        "ascension": "aw_gravity_manipulator_singularity_ascension",
+        "transcendence": "aw_gravity_manipulator_singularity_transcendence"
+      }
+    },
+    {
+      "id": "shieldbearer_citadel",
+      "class_id": "shieldbearer",
+      "tree_id": "aw_shieldbearer",
+      "name": "Citadel Protector",
+      "name_de": "Zitadellenbeschützer",
+      "description": "Prioritizes enduring defensive barriers over personal attack.",
+      "description_de": "Priorisiert dauerhafte defensive Barrieren statt Eigenangriff.",
+      "milestones": {
+        "awakening": "aw_shieldbearer_citadel_awakening",
+        "mastery": "aw_shieldbearer_citadel_mastery",
+        "ascension": "aw_shieldbearer_citadel_ascension",
+        "transcendence": "aw_shieldbearer_citadel_transcendence"
+      }
+    },
+    {
+      "id": "shieldbearer_rally",
+      "class_id": "shieldbearer",
+      "tree_id": "aw_shieldbearer",
+      "name": "Rallying Shield",
+      "name_de": "Versammlungsschild",
+      "description": "Combines protection with cooperative team rhythm.",
+      "description_de": "Verbindet Schutz mit dem Rhythmus eines kooperativen Teams.",
+      "milestones": {
+        "awakening": "aw_shieldbearer_rally_awakening",
+        "mastery": "aw_shieldbearer_rally_mastery",
+        "ascension": "aw_shieldbearer_rally_ascension",
+        "transcendence": "aw_shieldbearer_rally_transcendence"
+      }
+    },
+    {
+      "id": "regenerator_vital",
+      "class_id": "regenerator",
+      "tree_id": "aw_regenerator",
+      "name": "Vital Bloom",
+      "name_de": "Vitalblüte",
+      "description": "Specializes in restoring the vitality of allied characters.",
+      "description_de": "Spezialisiert sich auf die Wiederherstellung der Vitalität Verbündeter.",
+      "milestones": {
+        "awakening": "aw_regenerator_vital_awakening",
+        "mastery": "aw_regenerator_vital_mastery",
+        "ascension": "aw_regenerator_vital_ascension",
+        "transcendence": "aw_regenerator_vital_transcendence"
+      }
+    },
+    {
+      "id": "regenerator_survivor",
+      "class_id": "regenerator",
+      "tree_id": "aw_regenerator",
+      "name": "Renewal Body",
+      "name_de": "Körper der Erneuerung",
+      "description": "Develops personal endurance and supportive recovery.",
+      "description_de": "Entwickelt Eigenausdauer und unterstützende Erholung.",
+      "milestones": {
+        "awakening": "aw_regenerator_survivor_awakening",
+        "mastery": "aw_regenerator_survivor_mastery",
+        "ascension": "aw_regenerator_survivor_ascension",
+        "transcendence": "aw_regenerator_survivor_transcendence"
+      }
+    },
+    {
+      "id": "martial_artist_precision",
+      "class_id": "martial_artist",
+      "tree_id": "aw_martial_artist",
+      "name": "Precision Adept",
+      "name_de": "Präzisionsadept",
+      "description": "Studies exact timing and controlled physical force.",
+      "description_de": "Studiert exaktes Timing und kontrollierte Körperkraft.",
+      "milestones": {
+        "awakening": "aw_martial_artist_precision_awakening",
+        "mastery": "aw_martial_artist_precision_mastery",
+        "ascension": "aw_martial_artist_precision_ascension",
+        "transcendence": "aw_martial_artist_precision_transcendence"
+      }
+    },
+    {
+      "id": "martial_artist_deflection",
+      "class_id": "martial_artist",
+      "tree_id": "aw_martial_artist",
+      "name": "Deflection Adept",
+      "name_de": "Ablenkungsadept",
+      "description": "Refines defensive movement and controlled reactions.",
+      "description_de": "Verfeinert defensive Bewegung und kontrollierte Reaktionen.",
+      "milestones": {
+        "awakening": "aw_martial_artist_deflection_awakening",
+        "mastery": "aw_martial_artist_deflection_mastery",
+        "ascension": "aw_martial_artist_deflection_ascension",
+        "transcendence": "aw_martial_artist_deflection_transcendence"
+      }
+    },
+    {
+      "id": "gadgeteer_analyst",
+      "class_id": "gadgeteer",
+      "tree_id": "aw_gadgeteer",
+      "name": "Field Analyst",
+      "name_de": "Feldanalyst",
+      "description": "Uses original utility inventions to disrupt coordination.",
+      "description_de": "Nutzt originale Hilfserfindungen zur Störung von Koordination.",
+      "milestones": {
+        "awakening": "aw_gadgeteer_analyst_awakening",
+        "mastery": "aw_gadgeteer_analyst_mastery",
+        "ascension": "aw_gadgeteer_analyst_ascension",
+        "transcendence": "aw_gadgeteer_analyst_transcendence"
+      }
+    },
+    {
+      "id": "gadgeteer_technician",
+      "class_id": "gadgeteer",
+      "tree_id": "aw_gadgeteer",
+      "name": "Support Architect",
+      "name_de": "Unterstützungsarchitekt",
+      "description": "Refines protective and recovery devices for the team.",
+      "description_de": "Verfeinert Schutz- und Erholungsgeräte für das Team.",
+      "milestones": {
+        "awakening": "aw_gadgeteer_technician_awakening",
+        "mastery": "aw_gadgeteer_technician_mastery",
+        "ascension": "aw_gadgeteer_technician_ascension",
+        "transcendence": "aw_gadgeteer_technician_transcendence"
+      }
+    },
+    {
+      "id": "power_armor_specialist_fortress",
+      "class_id": "power_armor_specialist",
+      "tree_id": "aw_power_armor_specialist",
+      "name": "Armored Fortress",
+      "name_de": "Gepanzerte Festung",
+      "description": "Develops armor integrity and resistance to kinetic pressure.",
+      "description_de": "Entwickelt Panzerintegrität und Resistenz gegen kinetischen Druck.",
+      "milestones": {
+        "awakening": "aw_power_armor_specialist_fortress_awakening",
+        "mastery": "aw_power_armor_specialist_fortress_mastery",
+        "ascension": "aw_power_armor_specialist_fortress_ascension",
+        "transcendence": "aw_power_armor_specialist_fortress_transcendence"
+      }
+    },
+    {
+      "id": "power_armor_specialist_reactor",
+      "class_id": "power_armor_specialist",
+      "tree_id": "aw_power_armor_specialist",
+      "name": "Reactor Surge",
+      "name_de": "Reaktorschub",
+      "description": "Channels fictional armor energy into focused offensive power.",
+      "description_de": "Bündelt fiktive Panzerenergie in konzentrierte offensive Kraft.",
+      "milestones": {
+        "awakening": "aw_power_armor_specialist_reactor_awakening",
+        "mastery": "aw_power_armor_specialist_reactor_mastery",
+        "ascension": "aw_power_armor_specialist_reactor_ascension",
+        "transcendence": "aw_power_armor_specialist_reactor_transcendence"
+      }
+    },
+    {
+      "id": "illusionist_mirage",
+      "class_id": "illusionist",
+      "tree_id": "aw_illusionist",
+      "name": "Prismatic Mirage",
+      "name_de": "Prismatische Fata Morgana",
+      "description": "Specializes in disorientation and precise illusions.",
+      "description_de": "Spezialisiert sich auf Desorientierung und präzise Illusionen.",
+      "milestones": {
+        "awakening": "aw_illusionist_mirage_awakening",
+        "mastery": "aw_illusionist_mirage_mastery",
+        "ascension": "aw_illusionist_mirage_ascension",
+        "transcendence": "aw_illusionist_mirage_transcendence"
+      }
+    },
+    {
+      "id": "illusionist_veil",
+      "class_id": "illusionist",
+      "tree_id": "aw_illusionist",
+      "name": "Veil Keeper",
+      "name_de": "Schleierhüter",
+      "description": "Supports allies through defensive and distracting illusionary forms.",
+      "description_de": "Unterstützt Gefährten durch defensive und ablenkende Illusionsformen.",
+      "milestones": {
+        "awakening": "aw_illusionist_veil_awakening",
+        "mastery": "aw_illusionist_veil_mastery",
+        "ascension": "aw_illusionist_veil_ascension",
+        "transcendence": "aw_illusionist_veil_transcendence"
+      }
+    },
+    {
+      "id": "time_manipulator_tempo",
+      "class_id": "time_manipulator",
+      "tree_id": "aw_time_manipulator",
+      "name": "Tempo Weaver",
+      "name_de": "Tempoweber",
+      "description": "Refines timing effects without guaranteed denial of enemy turns.",
+      "description_de": "Verfeinert Zeiteffekte ohne garantierte gegnerische Zugverhinderung.",
+      "milestones": {
+        "awakening": "aw_time_manipulator_tempo_awakening",
+        "mastery": "aw_time_manipulator_tempo_mastery",
+        "ascension": "aw_time_manipulator_tempo_ascension",
+        "transcendence": "aw_time_manipulator_tempo_transcendence"
+      }
+    },
+    {
+      "id": "time_manipulator_anchor",
+      "class_id": "time_manipulator",
+      "tree_id": "aw_time_manipulator",
+      "name": "Temporal Anchor",
+      "name_de": "Temporaler Anker",
+      "description": "Uses controlled temporal patterns for stability and friendly support.",
+      "description_de": "Nutzt kontrollierte Zeitmuster für Stabilität und verbündete Unterstützung.",
+      "milestones": {
+        "awakening": "aw_time_manipulator_anchor_awakening",
+        "mastery": "aw_time_manipulator_anchor_mastery",
+        "ascension": "aw_time_manipulator_anchor_ascension",
+        "transcendence": "aw_time_manipulator_anchor_transcendence"
+      }
+    },
+    {
+      "id": "voidwalker_rift",
+      "class_id": "voidwalker",
+      "tree_id": "aw_voidwalker",
+      "name": "Rift Architect",
+      "name_de": "Riftarchitekt",
+      "description": "Projects disciplined void energy into offensive spatial distortions.",
+      "description_de": "Projiziert disziplinierte Leerenenergie in offensive Raumverzerrungen.",
+      "milestones": {
+        "awakening": "aw_voidwalker_rift_awakening",
+        "mastery": "aw_voidwalker_rift_mastery",
+        "ascension": "aw_voidwalker_rift_ascension",
+        "transcendence": "aw_voidwalker_rift_transcendence"
+      }
+    },
+    {
+      "id": "voidwalker_threshold",
+      "class_id": "voidwalker",
+      "tree_id": "aw_voidwalker",
+      "name": "Threshold Guardian",
+      "name_de": "Schwellenwächter",
+      "description": "Specializes in protective boundary geometry.",
+      "description_de": "Spezialisiert sich auf defensive Grenzgeometrie.",
+      "milestones": {
+        "awakening": "aw_voidwalker_threshold_awakening",
+        "mastery": "aw_voidwalker_threshold_mastery",
+        "ascension": "aw_voidwalker_threshold_ascension",
+        "transcendence": "aw_voidwalker_threshold_transcendence"
+      }
+    },
+    {
+      "id": "biomancer_bloom",
+      "class_id": "biomancer",
+      "tree_id": "aw_biomancer",
+      "name": "Bioluminous Bloom",
+      "name_de": "Biolumineszente Blüte",
+      "description": "Focuses on supportive regeneration and recovery.",
+      "description_de": "Konzentriert sich auf regenerative Unterstützung und Erholung.",
+      "milestones": {
+        "awakening": "aw_biomancer_bloom_awakening",
+        "mastery": "aw_biomancer_bloom_mastery",
+        "ascension": "aw_biomancer_bloom_ascension",
+        "transcendence": "aw_biomancer_bloom_transcendence"
+      }
+    },
+    {
+      "id": "biomancer_spore",
+      "class_id": "biomancer",
+      "tree_id": "aw_biomancer",
+      "name": "Adaptive Spore",
+      "name_de": "Adaptive Spore",
+      "description": "Uses biological resonance for precise disruption.",
+      "description_de": "Nutzt biologische Resonanz für präzise Störung.",
+      "milestones": {
+        "awakening": "aw_biomancer_spore_awakening",
+        "mastery": "aw_biomancer_spore_mastery",
+        "ascension": "aw_biomancer_spore_ascension",
+        "transcendence": "aw_biomancer_spore_transcendence"
+      }
+    },
+    {
+      "id": "summoner_keeper",
+      "class_id": "summoner",
+      "tree_id": "aw_summoner",
+      "name": "Companion Keeper",
+      "name_de": "Gefährtenhüter",
+      "description": "Prioritizes reliable protective expression and allied support.",
+      "description_de": "Priorisiert verlässliche Schutzausprägung und verbündete Unterstützung.",
+      "milestones": {
+        "awakening": "aw_summoner_keeper_awakening",
+        "mastery": "aw_summoner_keeper_mastery",
+        "ascension": "aw_summoner_keeper_ascension",
+        "transcendence": "aw_summoner_keeper_transcendence"
+      }
+    },
+    {
+      "id": "summoner_conjurer",
+      "class_id": "summoner",
+      "tree_id": "aw_summoner",
+      "name": "Astral Conjurer",
+      "name_de": "Astraler Beschwörer",
+      "description": "Shapes arcane forces toward offensive summoned expressions.",
+      "description_de": "Formt arkane Kräfte zu offensiven Beschwörungsausprägungen.",
+      "milestones": {
+        "awakening": "aw_summoner_conjurer_awakening",
+        "mastery": "aw_summoner_conjurer_mastery",
+        "ascension": "aw_summoner_conjurer_ascension",
+        "transcendence": "aw_summoner_conjurer_transcendence"
+      }
+    },
+    {
+      "id": "sonic_resonance",
+      "class_id": "sonic",
+      "tree_id": "aw_sonic",
+      "name": "Resonance Master",
+      "name_de": "Resonanzmeister",
+      "description": "Directs sound resonance toward controlled disturbances.",
+      "description_de": "Lenkt Schallresonanz auf kontrollierte Störungen.",
+      "milestones": {
+        "awakening": "aw_sonic_resonance_awakening",
+        "mastery": "aw_sonic_resonance_mastery",
+        "ascension": "aw_sonic_resonance_ascension",
+        "transcendence": "aw_sonic_resonance_transcendence"
+      }
+    },
+    {
+      "id": "sonic_amplitude",
+      "class_id": "sonic",
+      "tree_id": "aw_sonic",
+      "name": "Amplitude Striker",
+      "name_de": "Amplitudenangreifer",
+      "description": "Concentrates sonic expression into decisive damage.",
+      "description_de": "Bündelt Schallausprägung in entscheidenden Schaden.",
+      "milestones": {
+        "awakening": "aw_sonic_amplitude_awakening",
+        "mastery": "aw_sonic_amplitude_mastery",
+        "ascension": "aw_sonic_amplitude_ascension",
+        "transcendence": "aw_sonic_amplitude_transcendence"
+      }
+    },
+    {
+      "id": "power_nullifier_null",
+      "class_id": "power_nullifier",
+      "tree_id": "aw_power_nullifier",
+      "name": "Null Field",
+      "name_de": "Nullfeld",
+      "description": "Applies precise bounded suppression, never permanent helplessness.",
+      "description_de": "Wendet präzise begrenzte Unterdrückung an, nie dauerhafte Hilflosigkeit.",
+      "milestones": {
+        "awakening": "aw_power_nullifier_null_awakening",
+        "mastery": "aw_power_nullifier_null_mastery",
+        "ascension": "aw_power_nullifier_null_ascension",
+        "transcendence": "aw_power_nullifier_null_transcendence"
+      }
+    },
+    {
+      "id": "power_nullifier_grounded",
+      "class_id": "power_nullifier",
+      "tree_id": "aw_power_nullifier",
+      "name": "Grounded Sentinel",
+      "name_de": "Geerdeter Wächter",
+      "description": "Improves defensive resistance and stabilizing null fields.",
+      "description_de": "Verbessert defensive Resistenz und stabilisierende Nullfelder.",
+      "milestones": {
+        "awakening": "aw_power_nullifier_grounded_awakening",
+        "mastery": "aw_power_nullifier_grounded_mastery",
+        "ascension": "aw_power_nullifier_grounded_ascension",
+        "transcendence": "aw_power_nullifier_grounded_transcendence"
+      }
+    },
+    {
+      "id": "mimic_echo",
+      "class_id": "mimic",
+      "tree_id": "aw_mimic",
+      "name": "Adaptive Echo",
+      "name_de": "Adaptives Echo",
+      "description": "Refines the precision of temporary copied power expressions.",
+      "description_de": "Verfeinert die Präzision temporär kopierter Kraftausprägungen.",
+      "milestones": {
+        "awakening": "aw_mimic_echo_awakening",
+        "mastery": "aw_mimic_echo_mastery",
+        "ascension": "aw_mimic_echo_ascension",
+        "transcendence": "aw_mimic_echo_transcendence"
+      }
+    },
+    {
+      "id": "mimic_reflection",
+      "class_id": "mimic",
+      "tree_id": "aw_mimic",
+      "name": "Protective Reflection",
+      "name_de": "Schützende Reflexion",
+      "description": "Uses adaptive power expressions to protect and coordinate allies.",
+      "description_de": "Nutzt adaptive Kraftausprägungen zum Schutz und zur Koordination Verbündeter.",
+      "milestones": {
+        "awakening": "aw_mimic_reflection_awakening",
+        "mastery": "aw_mimic_reflection_mastery",
+        "ascension": "aw_mimic_reflection_ascension",
+        "transcendence": "aw_mimic_reflection_transcendence"
+      }
+    }
+  ]
+}

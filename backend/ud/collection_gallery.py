@@ -1,8 +1,9 @@
 """Owner-local, evidence-based collection and loot chronicle. No rewards or stats."""
-from collections import Counter
+from collections import Counter,OrderedDict
+from weakref import WeakKeyDictionary
 import copy
 import math
-from sqlalchemy import select,event,or_
+from sqlalchemy import select,event,or_,func
 from sqlalchemy.orm import Session as OrmSession
 from fastapi import APIRouter,Depends,Query
 from .db import Entry,Character,Battle,Media,Account,get_db,now,uid
@@ -180,6 +181,19 @@ def sync_owner(db,owner):
         db.flush()
     finally:db.info.pop("collection_sync",None)
 
+# Only remembers completion of the idempotent legacy backfill. All responses
+# still query current owner data, and before_flush captures every gameplay
+# transaction. A new process/new DB or portable import runs the full backfill.
+_backfilled=WeakKeyDictionary()
+def ensure_synced(db,owner):
+    engine=db.get_bind()
+    owners=_backfilled.setdefault(engine,OrderedDict())
+    if owner in owners:
+        owners.move_to_end(owner);return
+    sync_owner(db,owner);db.commit()
+    owners[owner]=True
+    if len(owners)>1024:owners.popitem(last=False)
+
 def _owned(db,owner):
     return {e.id:e.data for e in db.scalars(select(Entry).where(Entry.owner==owner,Entry.kind=="gear"))}
 def _history(db,owner):
@@ -188,40 +202,73 @@ def _history(db,owner):
 @router.get("")
 def gallery(db=Depends(get_db),a:Account=Depends(account)):
     with gear_lock:
-        sync_owner(db,a.id);db.commit()
-        owned=_owned(db,a.id);history=_history(db,a.id)
+        ensure_synced(db,a.id)
         record=db.scalar(select(Entry).where(Entry.owner==a.id,Entry.kind==DISCOVERY))
         discovered=record.data if record else blank_discovery()
-        chars=list(db.scalars(select(Character).where(Character.owner==a.id,Character.enemy==False,Character.deleted==False)))
-        fa=Counter(faction_for(c.state) for c in chars)
-        ab=Counter(k for c in chars for k in c.state.get("abilities",{}))
+        fa=Counter();ab=Counter();faction_cfg=read("factions")
+        state=Character.state
+        # The gallery needs only discovered ability IDs and faction assignment,
+        # not biographies, equipment or full combat state for every character.
+        chars=db.execute(select(state["faction_id"].as_string(),state["seed"].as_integer(),state["compatibility_version"].as_integer(),state["side"].as_string(),state["abilities"]).where(Character.owner==a.id,Character.enemy==False,Character.deleted==False).execution_options(yield_per=250))
+        for faction,seed,version,side,learned in chars:
+            fa[faction_for({"faction_id":faction,"seed":seed,"compatibility_version":version,"side":side},faction_cfg)]+=1
+            ab.update((learned or {}).keys())
         rules=read("gear_rules");definitions=equipment_types(rules)
         acquired={"type_id":{},"set_id":{}};current={"type_id":{},"set_id":{}}
-        for item in history:
-            for k in acquired:acquired[k].setdefault(item.get(k),[]).append(item)
-        for item in owned.values():
-            current["type_id"].setdefault(type_key(item,rules,definitions),[]).append(item)
-            current["set_id"].setdefault(item.get("set_id"),[]).append(item)
-        by_slot=Counter((x.get("set_id"),x.get("slot")) for x in owned.values())
-        observed_slots={(x.get("set_id"),x.get("slot")) for x in history}
+        observed_slots=set();by_slot=Counter();history_count=0
+        data=Entry.data
+        def add(bucket,key,cat,image):
+            row=bucket[key].setdefault(cat,[0,None]);row[0]+=1
+            if row[1] is None and image:row[1]=image
+        history=db.execute(select(data["type_id"].as_string(),data["set_id"].as_string(),data["slot"].as_string(),data["image"].as_string()).where(Entry.owner==a.id,Entry.kind==LOOT).execution_options(yield_per=250))
+        for kind,set_id,slot,image in history:
+            history_count+=1;add(acquired,"type_id",kind,image);add(acquired,"set_id",set_id,image);observed_slots.add((set_id,slot))
+        own=db.execute(select(data["base_id"].as_string(),data["type_id"].as_string(),data["name"].as_string(),data["slot"].as_string(),data["set_id"].as_string(),data["image"].as_string()).where(Entry.owner==a.id,Entry.kind=="gear").execution_options(yield_per=250))
+        for base,kind,name,slot,set_id,image in own:
+            logical=type_key({"base_id":base,"type_id":kind,"name":name or "","slot":slot},rules,definitions)
+            add(current,"type_id",logical,image);add(current,"set_id",set_id,image);by_slot[set_id,slot]+=1
         def aggregate(key,cat):
-            seen=acquired[key].get(cat,[]);active=current[key].get(cat,[])
-            image=next((x["image"] for x in active+seen if x.get("image")),None)
-            return {"owned":len(active),"discovered":bool(seen or active),"acquisitions":len(seen),"image":image}
+            seen,old_image=acquired[key].get(cat,(0,None));active,image=current[key].get(cat,(0,None))
+            return {"owned":active,"discovered":bool(seen or active),"acquisitions":seen,"image":image or old_image}
         types=[{**v,**aggregate("type_id",k)} for k,v in definitions.items()]
         sets=[{"id":k,**v,**aggregate("set_id",k),"slots":[{"id":slot,"owned":by_slot[k,slot],"discovered":(k,slot) in observed_slots} for slot in rules["slots"]]} for k,v in rules["sets"].items()]
         factions=[{**v,"owned":fa[k],"discovered":k in discovered["factions"] or bool(fa[k])} for k,v in FACTIONS.items()]
         ability_rows=[{"id":k,"name":v["name"],"category":v["category"],"description":v.get("description",""),"owned":ab[k],"unlocked":k in discovered["unlocked"] or bool(ab[k]),"observed":k in discovered["observed"],"discovered":k in discovered["unlocked"] or k in discovered["observed"] or bool(ab[k])} for k,v in abilities().items()]
         out={"types":types,"sets":sets,"factions":factions,"abilities":ability_rows}
-        return {**out,"completion":{k:{"discovered":sum(x["discovered"] for x in rows),"owned":sum(bool(x["owned"]) for x in rows),"total":len(rows)} for k,rows in out.items()},"history_count":len(history)}
+        return {**out,"completion":{k:{"discovered":sum(x["discovered"] for x in rows),"owned":sum(bool(x["owned"]) for x in rows),"total":len(rows)} for k,rows in out.items()},"history_count":history_count}
 
 @router.get("/loot")
 def loot(rarity:int|None=Query(None,ge=1,le=40),source:str="",set_id:str="",slot:str="",query:str="",page:int=Query(1,ge=1),limit:int=Query(30,ge=1,le=100),db=Depends(get_db),a:Account=Depends(account)):
     with gear_lock:
-        sync_owner(db,a.id);db.commit()
-        owned=_owned(db,a.id);history=_history(db,a.id)
-        owned_origins={origin_key(x) for x in owned.values()}
-        sources=sorted({x.get("source",{}).get("mode") or "unknown" for x in history})
-        found=[{**x,"owned":x["item_id"] in owned or x["origin"] in owned_origins} for x in history if (not rarity or x["rarity"]==rarity) and (not source or (x.get("source",{}).get("mode") or "unknown")==source) and (not set_id or (x.get("set_id") or "none")==set_id) and (not slot or x["slot"]==slot) and (not query or query.casefold() in x["name"].casefold())]
-        found.sort(key=lambda x:(x.get("acquired") or 0,x["origin"]),reverse=True)
-        return {"items":found[(page-1)*limit:page*limit],"total":len(found),"sources":sources,"sets":[{"id":k,"name":v["name"]} for k,v in SETS.items()]}
+        ensure_synced(db,a.id)
+        # Exact owner-local SQL predicates, total and window before materializing
+        # records. Unicode search keeps Python casefold for legacy semantics.
+        data=Entry.data
+        base=select(Entry).where(Entry.owner==a.id,Entry.kind==LOOT)
+        source_expr=func.coalesce(data["source"]["mode"].as_string(),"unknown")
+        source_expr=func.coalesce(func.nullif(source_expr,""),"unknown")
+        sources=sorted(db.scalars(base.with_only_columns(source_expr).distinct()))
+        stmt=base
+        if rarity:stmt=stmt.where(data["rarity"].as_integer()==rarity)
+        if source:stmt=stmt.where(source_expr==source)
+        if set_id:stmt=stmt.where(func.coalesce(func.nullif(data["set_id"].as_string(),""),"none")==set_id)
+        if slot:stmt=stmt.where(data["slot"].as_string()==slot)
+        ordered=stmt.order_by(func.coalesce(data["acquired"].as_float(),0).desc(),data["origin"].as_string().desc())
+        skip=(page-1)*limit;end=skip+limit
+        if query:
+            q=query.casefold();rows=[];total=0
+            for row in db.scalars(ordered.execution_options(yield_per=250)):
+                if q not in row.data["name"].casefold():continue
+                if skip<=total<end:rows.append(row)
+                total+=1
+        else:
+            total=db.scalar(select(func.count()).select_from(stmt.subquery()))
+            rows=db.scalars(ordered.offset(skip).limit(limit)).all()
+        # Ownership is evaluated live, including an imported lineage, with
+        # just the identifiers of current equipment (not the full inventory).
+        own_rows=db.execute(select(Entry.id,Entry.data["collection_origin"].as_string()).where(Entry.owner==a.id,Entry.kind=="gear"))
+        owned=set();owned_origins=set()
+        for id,origin in own_rows:
+            owned.add(id);owned_origins.add(origin if _id(origin) else id)
+        found=[{**r.data,"owned":r.data["item_id"] in owned or r.data["origin"] in owned_origins} for r in rows]
+        return {"items":found,"total":total,"sources":sources,"sets":[{"id":k,"name":v["name"]} for k,v in SETS.items()]}

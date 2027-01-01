@@ -1,0 +1,722 @@
+{
+  "factions": {
+    "humans": {
+      "id": "humans",
+      "name": "Humans",
+      "description": "Natural adult human anatomy, ordinary skin and eyes, absolutely no visible cybernetic parts or electronic markings",
+      "theme": "Humans",
+      "color": "#8de1c9",
+      "bonus_stat": "resistance",
+      "bonus_two": 0.01,
+      "bonus_three": 0.015,
+      "bonus_four": 0.02,
+      "bonus_five": 0.025,
+      "set_id": "form_humans",
+      "set_name": "Humans Collection",
+      "name_pool": "humans",
+      "icon_prompt": "Centered original neon emblem of Humans construction, neutral gray, no text or logo."
+    },
+    "lightly_augmented_humans": {
+      "id": "lightly_augmented_humans",
+      "name": "Lightly Augmented Humans",
+      "description": "Predominantly organic adult with precisely one small inherent technological accent chosen by subtype, no other inferred modifications",
+      "theme": "Lightly Augmented Humans",
+      "color": "#a8e0f0",
+      "bonus_stat": "accuracy",
+      "bonus_two": 0.01,
+      "bonus_three": 0.015,
+      "bonus_four": 0.02,
+      "bonus_five": 0.025,
+      "set_id": "form_lightly_augmented_humans",
+      "set_name": "Lightly Augmented Humans Collection",
+      "name_pool": "lightly_augmented_humans",
+      "icon_prompt": "Centered original neon emblem of Lightly Augmented Humans construction, neutral gray, no text or logo."
+    },
+    "cyborgs": {
+      "id": "cyborgs",
+      "name": "Cyborgs",
+      "description": "Partially organic adult with selected inherent mechanical structure; retain natural face and organic tissue, never a full robot",
+      "theme": "Cyborgs",
+      "color": "#c6bdff",
+      "bonus_stat": "attack",
+      "bonus_two": 0.01,
+      "bonus_three": 0.015,
+      "bonus_four": 0.02,
+      "bonus_five": 0.025,
+      "set_id": "form_cyborgs",
+      "set_name": "Cyborgs Collection",
+      "name_pool": "cyborgs",
+      "icon_prompt": "Centered original neon emblem of Cyborgs construction, neutral gray, no text or logo."
+    },
+    "full_conversion_cyborgs": {
+      "id": "full_conversion_cyborgs",
+      "name": "Full Conversion Cyborgs",
+      "description": "Predominantly artificial body housing a former human consciousness, unmistakable engineered shell with only explicitly specified human features",
+      "theme": "Full Conversion Cyborgs",
+      "color": "#f2d6a5",
+      "bonus_stat": "defense",
+      "bonus_two": 0.01,
+      "bonus_three": 0.015,
+      "bonus_four": 0.02,
+      "bonus_five": 0.025,
+      "set_id": "form_full_conversion_cyborgs",
+      "set_name": "Full Conversion Cyborgs Collection",
+      "name_pool": "full_conversion_cyborgs",
+      "icon_prompt": "Centered original neon emblem of Full Conversion Cyborgs construction, neutral gray, no text or logo."
+    },
+    "androids": {
+      "id": "androids",
+      "name": "Androids",
+      "description": "Entirely synthetic humanoid person, individually authored artificial construction rather than actual organic tissue or a generic human",
+      "theme": "Androids",
+      "color": "#8de1c9",
+      "bonus_stat": "accuracy",
+      "bonus_two": 0.01,
+      "bonus_three": 0.015,
+      "bonus_four": 0.02,
+      "bonus_five": 0.025,
+      "set_id": "form_androids",
+      "set_name": "Androids Collection",
+      "name_pool": "androids",
+      "icon_prompt": "Centered original neon emblem of Androids construction, neutral gray, no text or logo."
+    },
+    "synthetic_organisms": {
+      "id": "synthetic_organisms",
+      "name": "Synthetic Organisms",
+      "description": "Artificially created biomechanical organism, clearly distinct living engineered tissues and nonmetallic construction unless specified",
+      "theme": "Synthetic Organisms",
+      "color": "#a8e0f0",
+      "bonus_stat": "healing",
+      "bonus_two": 0.01,
+      "bonus_three": 0.015,
+      "bonus_four": 0.02,
+      "bonus_five": 0.025,
+      "set_id": "form_synthetic_organisms",
+      "set_name": "Synthetic Organisms Collection",
+      "name_pool": "synthetic_organisms",
+      "icon_prompt": "Centered original neon emblem of Synthetic Organisms construction, neutral gray, no text or logo."
+    },
+    "bioengineered_humans": {
+      "id": "bioengineered_humans",
+      "name": "Bioengineered Humans",
+      "description": "Adult organic human with precisely authored biological modifications, no mechanical implants, no shining circuitry",
+      "theme": "Bioengineered Humans",
+      "color": "#c6bdff",
+      "bonus_stat": "hp",
+      "bonus_two": 0.01,
+      "bonus_three": 0.015,
+      "bonus_four": 0.02,
+      "bonus_five": 0.025,
+      "set_id": "form_bioengineered_humans",
+      "set_name": "Bioengineered Humans Collection",
+      "name_pool": "bioengineered_humans",
+      "icon_prompt": "Centered original neon emblem of Bioengineered Humans construction, neutral gray, no text or logo."
+    },
+    "clones": {
+      "id": "clones",
+      "name": "Clones",
+      "description": "Individual natural adult organic human with unique features, not an identical copy of any existing person, no visible implants",
+      "theme": "Clones",
+      "color": "#f2d6a5",
+      "bonus_stat": "initiative",
+      "bonus_two": 0.01,
+      "bonus_three": 0.015,
+      "bonus_four": 0.02,
+      "bonus_five": 0.025,
+      "set_id": "form_clones",
+      "set_name": "Clones Collection",
+      "name_pool": "clones",
+      "icon_prompt": "Centered original neon emblem of Clones construction, neutral gray, no text or logo."
+    },
+    "transferred_minds": {
+      "id": "transferred_minds",
+      "name": "Transferred Minds",
+      "description": "A distinct formerly embodied consciousness living in a selected engineered shell, no assumption of present organic flesh",
+      "theme": "Transferred Minds",
+      "color": "#8de1c9",
+      "bonus_stat": "status_resistance",
+      "bonus_two": 0.01,
+      "bonus_three": 0.015,
+      "bonus_four": 0.02,
+      "bonus_five": 0.025,
+      "set_id": "form_transferred_minds",
+      "set_name": "Transferred Minds Collection",
+      "name_pool": "transferred_minds",
+      "icon_prompt": "Centered original neon emblem of Transferred Minds construction, neutral gray, no text or logo."
+    },
+    "digital_entities": {
+      "id": "digital_entities",
+      "name": "Digital Entities",
+      "description": "Entirely fictional digital consciousness rendered as a nonhumanoid abstract visible signal, no human skin, no real interface code",
+      "theme": "Digital Entities",
+      "color": "#a8e0f0",
+      "bonus_stat": "status_accuracy",
+      "bonus_two": 0.01,
+      "bonus_three": 0.015,
+      "bonus_four": 0.02,
+      "bonus_five": 0.025,
+      "set_id": "form_digital_entities",
+      "set_name": "Digital Entities Collection",
+      "name_pool": "digital_entities",
+      "icon_prompt": "Centered original neon emblem of Digital Entities construction, neutral gray, no text or logo."
+    },
+    "holographic_beings": {
+      "id": "holographic_beings",
+      "name": "Holographic Beings",
+      "description": "Clearly nonphysical holographic projection with translucent visible light planes, no actual human skin or mechanical body",
+      "theme": "Holographic Beings",
+      "color": "#c6bdff",
+      "bonus_stat": "evasion",
+      "bonus_two": 0.01,
+      "bonus_three": 0.015,
+      "bonus_four": 0.02,
+      "bonus_five": 0.025,
+      "set_id": "form_holographic_beings",
+      "set_name": "Holographic Beings Collection",
+      "name_pool": "holographic_beings",
+      "icon_prompt": "Centered original neon emblem of Holographic Beings construction, neutral gray, no text or logo."
+    },
+    "autonomous_machines": {
+      "id": "autonomous_machines",
+      "name": "Autonomous Machines",
+      "description": "Distinct intelligent nonhumanoid artificial machine, visibly engineered independent mechanical form, never a human in costume",
+      "theme": "Autonomous Machines",
+      "color": "#f2d6a5",
+      "bonus_stat": "defense",
+      "bonus_two": 0.01,
+      "bonus_three": 0.015,
+      "bonus_four": 0.02,
+      "bonus_five": 0.025,
+      "set_id": "form_autonomous_machines",
+      "set_name": "Autonomous Machines Collection",
+      "name_pool": "autonomous_machines",
+      "icon_prompt": "Centered original neon emblem of Autonomous Machines construction, neutral gray, no text or logo."
+    }
+  },
+  "sets": {
+    "form_humans": {
+      "name": "Humans Collection",
+      "theme": "Humans anatomy",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "humans"
+    },
+    "form_lightly_augmented_humans": {
+      "name": "Lightly Augmented Humans Collection",
+      "theme": "Lightly Augmented Humans anatomy",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "lightly_augmented_humans"
+    },
+    "form_cyborgs": {
+      "name": "Cyborgs Collection",
+      "theme": "Cyborgs anatomy",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "cyborgs"
+    },
+    "form_full_conversion_cyborgs": {
+      "name": "Full Conversion Cyborgs Collection",
+      "theme": "Full Conversion Cyborgs anatomy",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "full_conversion_cyborgs"
+    },
+    "form_androids": {
+      "name": "Androids Collection",
+      "theme": "Androids anatomy",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "androids"
+    },
+    "form_synthetic_organisms": {
+      "name": "Synthetic Organisms Collection",
+      "theme": "Synthetic Organisms anatomy",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "synthetic_organisms"
+    },
+    "form_bioengineered_humans": {
+      "name": "Bioengineered Humans Collection",
+      "theme": "Bioengineered Humans anatomy",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "bioengineered_humans"
+    },
+    "form_clones": {
+      "name": "Clones Collection",
+      "theme": "Clones anatomy",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "clones"
+    },
+    "form_transferred_minds": {
+      "name": "Transferred Minds Collection",
+      "theme": "Transferred Minds anatomy",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "transferred_minds"
+    },
+    "form_digital_entities": {
+      "name": "Digital Entities Collection",
+      "theme": "Digital Entities anatomy",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "digital_entities"
+    },
+    "form_holographic_beings": {
+      "name": "Holographic Beings Collection",
+      "theme": "Holographic Beings anatomy",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "holographic_beings"
+    },
+    "form_autonomous_machines": {
+      "name": "Autonomous Machines Collection",
+      "theme": "Autonomous Machines anatomy",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "autonomous_machines"
+    }
+  },
+  "tiers": [
+    [
+      0,
+      "Visitor"
+    ],
+    [
+      15,
+      "Contact"
+    ],
+    [
+      50,
+      "Associate"
+    ],
+    [
+      120,
+      "Trusted Ally"
+    ],
+    [
+      250,
+      "Community Leader"
+    ],
+    [
+      450,
+      "Neon Legend"
+    ]
+  ],
+  "gear_tiers": [
+    [
+      1,
+      7,
+      1,
+      5
+    ],
+    [
+      2,
+      16,
+      2,
+      20
+    ],
+    [
+      3,
+      28,
+      3,
+      40
+    ],
+    [
+      4,
+      45,
+      4,
+      70
+    ],
+    [
+      5,
+      65,
+      5,
+      100
+    ]
+  ],
+  "contracts": {
+    "daily": {
+      "target": 2,
+      "reputation": 10,
+      "credits": 5
+    },
+    "weekly": {
+      "target": 8,
+      "reputation": 30,
+      "credits": 15
+    }
+  },
+  "assignment": "explicit",
+  "shop_supplies": {
+    "id": "supplies",
+    "name": "Community Supply Case",
+    "tier": 1,
+    "cost": 4,
+    "kind": "materials",
+    "materials": {
+      "technical_components": 4,
+      "biotech_resources": 3,
+      "smart_fabric": 3,
+      "polymer": 2
+    }
+  },
+  "label": "Body form",
+  "label_plural": "Body forms",
+  "group_label": "Body form",
+  "reputation_dimension": "affiliation",
+  "reputation_factions": {
+    "megacorporations": {
+      "id": "megacorporations",
+      "name": "Megacorporations",
+      "description": "Research, resources and corporate influence",
+      "theme": "blue vertical glass emblem",
+      "color": "#64d6ea",
+      "bonus_stat": "resistance",
+      "bonus_two": 0.022,
+      "bonus_three": 0.029,
+      "bonus_four": 0.036,
+      "bonus_five": 0.043,
+      "set_id": "affiliation_megacorporations",
+      "set_name": "Megacorporations Collection",
+      "icon_prompt": "A single centered original invented future insignia: blue vertical glass emblem. Neutral gray, no text, brands or existing logos.",
+      "relations": {
+        "street_syndicates": "Temporary fictional neighborhood agreements.",
+        "black_market_federation": "Different visions of the future."
+      }
+    },
+    "street_syndicates": {
+      "id": "street_syndicates",
+      "name": "Street Syndicates",
+      "description": "Flexible tactics and improvised fictional technology",
+      "theme": "rust orange angular street emblem",
+      "color": "#adc1ff",
+      "bonus_stat": "initiative",
+      "bonus_two": 0.022,
+      "bonus_three": 0.029,
+      "bonus_four": 0.036,
+      "bonus_five": 0.043,
+      "set_id": "affiliation_street_syndicates",
+      "set_name": "Street Syndicates Collection",
+      "icon_prompt": "A single centered original invented future insignia: rust orange angular street emblem. Neutral gray, no text, brands or existing logos.",
+      "relations": {
+        "ghost_network": "Temporary fictional neighborhood agreements.",
+        "neon_nomads": "Different visions of the future."
+      }
+    },
+    "ghost_network": {
+      "id": "ghost_network",
+      "name": "Ghost Network",
+      "description": "Fictional signal artistry and digital resilience",
+      "theme": "teal spectral wave emblem",
+      "color": "#adfac8",
+      "bonus_stat": "status_accuracy",
+      "bonus_two": 0.022,
+      "bonus_three": 0.029,
+      "bonus_four": 0.036,
+      "bonus_five": 0.043,
+      "set_id": "affiliation_ghost_network",
+      "set_name": "Ghost Network Collection",
+      "icon_prompt": "A single centered original invented future insignia: teal spectral wave emblem. Neutral gray, no text, brands or existing logos.",
+      "relations": {
+        "chrome_legion": "Temporary fictional neighborhood agreements.",
+        "biotech_consortium": "Different visions of the future."
+      }
+    },
+    "chrome_legion": {
+      "id": "chrome_legion",
+      "name": "Chrome Legion",
+      "description": "Engineered forms and mechanical resilience",
+      "theme": "silver segmented chrome emblem",
+      "color": "#e3c1ff",
+      "bonus_stat": "defense",
+      "bonus_two": 0.022,
+      "bonus_three": 0.029,
+      "bonus_four": 0.036,
+      "bonus_five": 0.043,
+      "set_id": "affiliation_chrome_legion",
+      "set_name": "Chrome Legion Collection",
+      "icon_prompt": "A single centered original invented future insignia: silver segmented chrome emblem. Neutral gray, no text, brands or existing logos.",
+      "relations": {
+        "organic_resistance": "Temporary fictional neighborhood agreements.",
+        "corporate_security": "Different visions of the future."
+      }
+    },
+    "organic_resistance": {
+      "id": "organic_resistance",
+      "name": "Organic Resistance",
+      "description": "Organic independence and biological adaptation",
+      "theme": "green unfurling leaf emblem",
+      "color": "#64d6ea",
+      "bonus_stat": "resistance",
+      "bonus_two": 0.022,
+      "bonus_three": 0.029,
+      "bonus_four": 0.036,
+      "bonus_five": 0.043,
+      "set_id": "affiliation_organic_resistance",
+      "set_name": "Organic Resistance Collection",
+      "icon_prompt": "A single centered original invented future insignia: green unfurling leaf emblem. Neutral gray, no text, brands or existing logos.",
+      "relations": {
+        "synthetic_collective": "Temporary fictional neighborhood agreements.",
+        "underground_clinics": "Different visions of the future."
+      }
+    },
+    "synthetic_collective": {
+      "id": "synthetic_collective",
+      "name": "Synthetic Collective",
+      "description": "Artificial life, mutual care and coordination",
+      "theme": "violet geometric collective emblem",
+      "color": "#adc1ff",
+      "bonus_stat": "healing",
+      "bonus_two": 0.022,
+      "bonus_three": 0.029,
+      "bonus_four": 0.036,
+      "bonus_five": 0.043,
+      "set_id": "affiliation_synthetic_collective",
+      "set_name": "Synthetic Collective Collection",
+      "icon_prompt": "A single centered original invented future insignia: violet geometric collective emblem. Neutral gray, no text, brands or existing logos.",
+      "relations": {
+        "black_market_federation": "Temporary fictional neighborhood agreements.",
+        "digital_ascendants": "Different visions of the future."
+      }
+    },
+    "black_market_federation": {
+      "id": "black_market_federation",
+      "name": "Black Market Federation",
+      "description": "Unusual experimental fictional designs",
+      "theme": "amber abstract mosaic emblem",
+      "color": "#adfac8",
+      "bonus_stat": "accuracy",
+      "bonus_two": 0.022,
+      "bonus_three": 0.029,
+      "bonus_four": 0.036,
+      "bonus_five": 0.043,
+      "set_id": "affiliation_black_market_federation",
+      "set_name": "Black Market Federation Collection",
+      "icon_prompt": "A single centered original invented future insignia: amber abstract mosaic emblem. Neutral gray, no text, brands or existing logos.",
+      "relations": {
+        "neon_nomads": "Temporary fictional neighborhood agreements.",
+        "megacorporations": "Different visions of the future."
+      }
+    },
+    "neon_nomads": {
+      "id": "neon_nomads",
+      "name": "Neon Nomads",
+      "description": "Mobility and community independence",
+      "theme": "magenta cyan travel emblem",
+      "color": "#e3c1ff",
+      "bonus_stat": "evasion",
+      "bonus_two": 0.022,
+      "bonus_three": 0.029,
+      "bonus_four": 0.036,
+      "bonus_five": 0.043,
+      "set_id": "affiliation_neon_nomads",
+      "set_name": "Neon Nomads Collection",
+      "icon_prompt": "A single centered original invented future insignia: magenta cyan travel emblem. Neutral gray, no text, brands or existing logos.",
+      "relations": {
+        "biotech_consortium": "Temporary fictional neighborhood agreements.",
+        "street_syndicates": "Different visions of the future."
+      }
+    },
+    "biotech_consortium": {
+      "id": "biotech_consortium",
+      "name": "Biotech Consortium",
+      "description": "Biological care and fictional adaptations",
+      "theme": "green and gold branching emblem",
+      "color": "#64d6ea",
+      "bonus_stat": "healing",
+      "bonus_two": 0.022,
+      "bonus_three": 0.029,
+      "bonus_four": 0.036,
+      "bonus_five": 0.043,
+      "set_id": "affiliation_biotech_consortium",
+      "set_name": "Biotech Consortium Collection",
+      "icon_prompt": "A single centered original invented future insignia: green and gold branching emblem. Neutral gray, no text, brands or existing logos.",
+      "relations": {
+        "corporate_security": "Temporary fictional neighborhood agreements.",
+        "ghost_network": "Different visions of the future."
+      }
+    },
+    "corporate_security": {
+      "id": "corporate_security",
+      "name": "Corporate Security",
+      "description": "Protection and coordinated teamwork",
+      "theme": "navy geometric shield emblem",
+      "color": "#adc1ff",
+      "bonus_stat": "defense",
+      "bonus_two": 0.022,
+      "bonus_three": 0.029,
+      "bonus_four": 0.036,
+      "bonus_five": 0.043,
+      "set_id": "affiliation_corporate_security",
+      "set_name": "Corporate Security Collection",
+      "icon_prompt": "A single centered original invented future insignia: navy geometric shield emblem. Neutral gray, no text, brands or existing logos.",
+      "relations": {
+        "underground_clinics": "Temporary fictional neighborhood agreements.",
+        "chrome_legion": "Different visions of the future."
+      }
+    },
+    "underground_clinics": {
+      "id": "underground_clinics",
+      "name": "Underground Clinics",
+      "description": "Medicine and responsible technical care",
+      "theme": "warm white circular care emblem",
+      "color": "#adfac8",
+      "bonus_stat": "healing",
+      "bonus_two": 0.022,
+      "bonus_three": 0.029,
+      "bonus_four": 0.036,
+      "bonus_five": 0.043,
+      "set_id": "affiliation_underground_clinics",
+      "set_name": "Underground Clinics Collection",
+      "icon_prompt": "A single centered original invented future insignia: warm white circular care emblem. Neutral gray, no text, brands or existing logos.",
+      "relations": {
+        "digital_ascendants": "Temporary fictional neighborhood agreements.",
+        "organic_resistance": "Different visions of the future."
+      }
+    },
+    "digital_ascendants": {
+      "id": "digital_ascendants",
+      "name": "Digital Ascendants",
+      "description": "Digital consciousness and fictional manifestations",
+      "theme": "purple luminous ascending rings",
+      "color": "#e3c1ff",
+      "bonus_stat": "status_resistance",
+      "bonus_two": 0.022,
+      "bonus_three": 0.029,
+      "bonus_four": 0.036,
+      "bonus_five": 0.043,
+      "set_id": "affiliation_digital_ascendants",
+      "set_name": "Digital Ascendants Collection",
+      "icon_prompt": "A single centered original invented future insignia: purple luminous ascending rings. Neutral gray, no text, brands or existing logos.",
+      "relations": {
+        "megacorporations": "Temporary fictional neighborhood agreements.",
+        "synthetic_collective": "Different visions of the future."
+      }
+    }
+  },
+  "weights": {
+    "humans": 4,
+    "lightly_augmented_humans": 1,
+    "cyborgs": 1,
+    "full_conversion_cyborgs": 1,
+    "androids": 1,
+    "synthetic_organisms": 1,
+    "bioengineered_humans": 1,
+    "clones": 1,
+    "transferred_minds": 1,
+    "digital_entities": 1,
+    "holographic_beings": 1,
+    "autonomous_machines": 1
+  }
+}

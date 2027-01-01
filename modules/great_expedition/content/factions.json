@@ -1,0 +1,722 @@
+{
+  "factions": {
+    "humans": {
+      "id": "humans",
+      "name": "Humans",
+      "description": "Ordinary adult human anatomy, natural individual facial structure and diverse natural complexion independent of origin or profession",
+      "theme": "Humans",
+      "color": "#c5ad84",
+      "bonus_stat": "accuracy",
+      "bonus_two": 0.016,
+      "bonus_three": 0.025,
+      "bonus_four": 0.033,
+      "bonus_five": 0.042,
+      "set_id": "lineage_humans",
+      "set_name": "Humans Aspect",
+      "name_pool": "humans",
+      "icon_prompt": "A single centered original icon representing Ordinary adult human anatomy, natural individual facial structure and diverse natural complexion independent of origin or profession, medium neutral gray, no text"
+    },
+    "mummies": {
+      "id": "mummies",
+      "name": "Mummies",
+      "description": "Clearly desiccated non-graphic ancient magical mummy, visibly dry ancient facial features, weathered funerary wrappings over skeletal contours, subtle supernatural eyes, no ordinary living flesh; fictional funerary aesthetics",
+      "theme": "Mummies",
+      "color": "#b7a08a",
+      "bonus_stat": "status_accuracy",
+      "bonus_two": 0.016,
+      "bonus_three": 0.025,
+      "bonus_four": 0.033,
+      "bonus_five": 0.042,
+      "set_id": "lineage_mummies",
+      "set_name": "Mummies Aspect",
+      "name_pool": "mummies",
+      "icon_prompt": "A single centered original icon representing Clearly desiccated non-graphic ancient magical mummy, visibly dry ancient facial features, weathered funerary wrappings over skeletal contours, subtle supernatural eyes, no ordinary living flesh; fictional funerary aesthetics, medium neutral gray, no text"
+    },
+    "revenants": {
+      "id": "revenants",
+      "name": "Revenants",
+      "description": "Clearly supernatural returning figure, translucent portions and dim internal light through weathered skinlike surfaces, no gore, an unmistakably nonliving magical apparition with individually sculpted features",
+      "theme": "Revenants",
+      "color": "#95a99d",
+      "bonus_stat": "healing",
+      "bonus_two": 0.016,
+      "bonus_three": 0.025,
+      "bonus_four": 0.033,
+      "bonus_five": 0.042,
+      "set_id": "lineage_revenants",
+      "set_name": "Revenants Aspect",
+      "name_pool": "revenants",
+      "icon_prompt": "A single centered original icon representing Clearly supernatural returning figure, translucent portions and dim internal light through weathered skinlike surfaces, no gore, an unmistakably nonliving magical apparition with individually sculpted features, medium neutral gray, no text"
+    },
+    "immortals": {
+      "id": "immortals",
+      "name": "Immortals",
+      "description": "Adult humanlike supernatural immortal, realistic features with visible time-like golden or silver fissures around temples and iris, nonhuman luminous veins distinct from living skin, elegant invented period attire",
+      "theme": "Immortals",
+      "color": "#d5b66b",
+      "bonus_stat": "defense",
+      "bonus_two": 0.016,
+      "bonus_three": 0.025,
+      "bonus_four": 0.033,
+      "bonus_five": 0.042,
+      "set_id": "lineage_immortals",
+      "set_name": "Immortals Aspect",
+      "name_pool": "immortals",
+      "icon_prompt": "A single centered original icon representing Adult humanlike supernatural immortal, realistic features with visible time-like golden or silver fissures around temples and iris, nonhuman luminous veins distinct from living skin, elegant invented period attire, medium neutral gray, no text"
+    },
+    "stone_guardians": {
+      "id": "stone_guardians",
+      "name": "Stone Guardians",
+      "description": "Massive fully sculpted living stone entity with carved face and torso, cracked mineral joints, glowing geometric engraved lines, no human skin or costume, entirely lithic body",
+      "theme": "Stone Guardians",
+      "color": "#b1a09a",
+      "bonus_stat": "evasion",
+      "bonus_two": 0.016,
+      "bonus_three": 0.025,
+      "bonus_four": 0.033,
+      "bonus_five": 0.042,
+      "set_id": "lineage_stone_guardians",
+      "set_name": "Stone Guardians Aspect",
+      "name_pool": "stone_guardians",
+      "icon_prompt": "A single centered original icon representing Massive fully sculpted living stone entity with carved face and torso, cracked mineral joints, glowing geometric engraved lines, no human skin or costume, entirely lithic body, medium neutral gray, no text"
+    },
+    "living_statues": {
+      "id": "living_statues",
+      "name": "Living Statues",
+      "description": "Entirely sculpted animated original fantastical statue, visible hard material with polished patina or carved surface, nonhuman solid eyes and articulated sculpture joints, no biological hair or skin",
+      "theme": "Living Statues",
+      "color": "#97a8af",
+      "bonus_stat": "initiative",
+      "bonus_two": 0.016,
+      "bonus_three": 0.025,
+      "bonus_four": 0.033,
+      "bonus_five": 0.042,
+      "set_id": "lineage_living_statues",
+      "set_name": "Living Statues Aspect",
+      "name_pool": "living_statues",
+      "icon_prompt": "A single centered original icon representing Entirely sculpted animated original fantastical statue, visible hard material with polished patina or carved surface, nonhuman solid eyes and articulated sculpture joints, no biological hair or skin, medium neutral gray, no text"
+    },
+    "spectral_ancients": {
+      "id": "spectral_ancients",
+      "name": "Spectral Ancients",
+      "description": "Entirely translucent floating spectral entity composed of layered light, mist, clearly incomplete nonphysical silhouette, no ordinary flesh or clothing except ethereal outlines",
+      "theme": "Spectral Ancients",
+      "color": "#c7b191",
+      "bonus_stat": "status_resistance",
+      "bonus_two": 0.016,
+      "bonus_three": 0.025,
+      "bonus_four": 0.033,
+      "bonus_five": 0.042,
+      "set_id": "lineage_spectral_ancients",
+      "set_name": "Spectral Ancients Aspect",
+      "name_pool": "spectral_ancients",
+      "icon_prompt": "A single centered original icon representing Entirely translucent floating spectral entity composed of layered light, mist, clearly incomplete nonphysical silhouette, no ordinary flesh or clothing except ethereal outlines, medium neutral gray, no text"
+    },
+    "sandborn": {
+      "id": "sandborn",
+      "name": "Sandborn",
+      "description": "Living elemental mass of visible airborne sand grains and flowing dust contours, nonbiological bodiless sand silhouette, shifting glowing core, no human skin or clothes",
+      "theme": "Sandborn",
+      "color": "#c6a37b",
+      "bonus_stat": "attack",
+      "bonus_two": 0.016,
+      "bonus_three": 0.025,
+      "bonus_four": 0.033,
+      "bonus_five": 0.042,
+      "set_id": "lineage_sandborn",
+      "set_name": "Sandborn Aspect",
+      "name_pool": "sandborn",
+      "icon_prompt": "A single centered original icon representing Living elemental mass of visible airborne sand grains and flowing dust contours, nonbiological bodiless sand silhouette, shifting glowing core, no human skin or clothes, medium neutral gray, no text"
+    },
+    "serpent_kin": {
+      "id": "serpent_kin",
+      "name": "Serpent Kin",
+      "description": "Entirely invented supernatural serpent entity with obvious scaled serpentine anatomy and nonhuman head; full elongated coils and original ornamental geometry, not a human person or any real human culture",
+      "theme": "Serpent Kin",
+      "color": "#a1b29d",
+      "bonus_stat": "accuracy",
+      "bonus_two": 0.016,
+      "bonus_three": 0.025,
+      "bonus_four": 0.033,
+      "bonus_five": 0.042,
+      "set_id": "lineage_serpent_kin",
+      "set_name": "Serpent Kin Aspect",
+      "name_pool": "serpent_kin",
+      "icon_prompt": "A single centered original icon representing Entirely invented supernatural serpent entity with obvious scaled serpentine anatomy and nonhuman head; full elongated coils and original ornamental geometry, not a human person or any real human culture, medium neutral gray, no text"
+    },
+    "cursed_ones": {
+      "id": "cursed_ones",
+      "name": "Cursed Ones",
+      "description": "Original fantasy humanoid visibly transformed by a fictional relic, geometric luminous markings and mineral or ghostly sections on skin, unmistakable supernatural features; non-graphic",
+      "theme": "Cursed Ones",
+      "color": "#b08f91",
+      "bonus_stat": "status_accuracy",
+      "bonus_two": 0.016,
+      "bonus_three": 0.025,
+      "bonus_four": 0.033,
+      "bonus_five": 0.042,
+      "set_id": "lineage_cursed_ones",
+      "set_name": "Cursed Ones Aspect",
+      "name_pool": "cursed_ones",
+      "icon_prompt": "A single centered original icon representing Original fantasy humanoid visibly transformed by a fictional relic, geometric luminous markings and mineral or ghostly sections on skin, unmistakable supernatural features; non-graphic, medium neutral gray, no text"
+    },
+    "elemental_guardians": {
+      "id": "elemental_guardians",
+      "name": "Elemental Guardians",
+      "description": "Nonbiological fantastical elemental entity whose complete nonhuman morphology consists of visible weather or animated material, no ordinary skin, hair, human anatomy or clothes",
+      "theme": "Elemental Guardians",
+      "color": "#8fadb7",
+      "bonus_stat": "healing",
+      "bonus_two": 0.016,
+      "bonus_three": 0.025,
+      "bonus_four": 0.033,
+      "bonus_five": 0.042,
+      "set_id": "lineage_elemental_guardians",
+      "set_name": "Elemental Guardians Aspect",
+      "name_pool": "elemental_guardians",
+      "icon_prompt": "A single centered original icon representing Nonbiological fantastical elemental entity whose complete nonhuman morphology consists of visible weather or animated material, no ordinary skin, hair, human anatomy or clothes, medium neutral gray, no text"
+    },
+    "lost_descendants": {
+      "id": "lost_descendants",
+      "name": "Lost Descendants",
+      "description": "Entirely fictional humanlike magical descendants from invented places, natural individually varied adult humanlike features plus distinctive shimmering mineral motifs and luminous eyes, no resemblance to any named living culture or ethnicity",
+      "theme": "Lost Descendants",
+      "color": "#c2ad92",
+      "bonus_stat": "defense",
+      "bonus_two": 0.016,
+      "bonus_three": 0.025,
+      "bonus_four": 0.033,
+      "bonus_five": 0.042,
+      "set_id": "lineage_lost_descendants",
+      "set_name": "Lost Descendants Aspect",
+      "name_pool": "lost_descendants",
+      "icon_prompt": "A single centered original icon representing Entirely fictional humanlike magical descendants from invented places, natural individually varied adult humanlike features plus distinctive shimmering mineral motifs and luminous eyes, no resemblance to any named living culture or ethnicity, medium neutral gray, no text"
+    }
+  },
+  "sets": {
+    "lineage_humans": {
+      "name": "Humans Aspect",
+      "theme": "Ordinary adult human anatomy, natural individual facial structure and diverse natural complexion independent of origin or profession",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "humans"
+    },
+    "lineage_mummies": {
+      "name": "Mummies Aspect",
+      "theme": "Clearly desiccated non-graphic ancient magical mummy, visibly dry ancient facial features, weathered funerary wrappings over skeletal contours, subtle supernatural eyes, no or",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "mummies"
+    },
+    "lineage_revenants": {
+      "name": "Revenants Aspect",
+      "theme": "Clearly supernatural returning figure, translucent portions and dim internal light through weathered skinlike surfaces, no gore, an unmistakably nonliving magical apparition w",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "revenants"
+    },
+    "lineage_immortals": {
+      "name": "Immortals Aspect",
+      "theme": "Adult humanlike supernatural immortal, realistic features with visible time-like golden or silver fissures around temples and iris, nonhuman luminous veins distinct from livin",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "immortals"
+    },
+    "lineage_stone_guardians": {
+      "name": "Stone Guardians Aspect",
+      "theme": "Massive fully sculpted living stone entity with carved face and torso, cracked mineral joints, glowing geometric engraved lines, no human skin or costume, entirely lithic body",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "stone_guardians"
+    },
+    "lineage_living_statues": {
+      "name": "Living Statues Aspect",
+      "theme": "Entirely sculpted animated original fantastical statue, visible hard material with polished patina or carved surface, nonhuman solid eyes and articulated sculpture joints, no ",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "living_statues"
+    },
+    "lineage_spectral_ancients": {
+      "name": "Spectral Ancients Aspect",
+      "theme": "Entirely translucent floating spectral entity composed of layered light, mist, clearly incomplete nonphysical silhouette, no ordinary flesh or clothing except ethereal outline",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "spectral_ancients"
+    },
+    "lineage_sandborn": {
+      "name": "Sandborn Aspect",
+      "theme": "Living elemental mass of visible airborne sand grains and flowing dust contours, nonbiological bodiless sand silhouette, shifting glowing core, no human skin or clothes",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "sandborn"
+    },
+    "lineage_serpent_kin": {
+      "name": "Serpent Kin Aspect",
+      "theme": "Entirely invented supernatural serpent entity with obvious scaled serpentine anatomy and nonhuman head; full elongated coils and original ornamental geometry, not a human pers",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "serpent_kin"
+    },
+    "lineage_cursed_ones": {
+      "name": "Cursed Ones Aspect",
+      "theme": "Original fantasy humanoid visibly transformed by a fictional relic, geometric luminous markings and mineral or ghostly sections on skin, unmistakable supernatural features; no",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "cursed_ones"
+    },
+    "lineage_elemental_guardians": {
+      "name": "Elemental Guardians Aspect",
+      "theme": "Nonbiological fantastical elemental entity whose complete nonhuman morphology consists of visible weather or animated material, no ordinary skin, hair, human anatomy or clothe",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "elemental_guardians"
+    },
+    "lineage_lost_descendants": {
+      "name": "Lost Descendants Aspect",
+      "theme": "Entirely fictional humanlike magical descendants from invented places, natural individually varied adult humanlike features plus distinctive shimmering mineral motifs and lumi",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "lost_descendants"
+    }
+  },
+  "tiers": [
+    [
+      0,
+      "Visitor"
+    ],
+    [
+      15,
+      "Member"
+    ],
+    [
+      50,
+      "Associate"
+    ],
+    [
+      120,
+      "Trusted"
+    ],
+    [
+      250,
+      "Recognized"
+    ],
+    [
+      450,
+      "Distinguished Explorer"
+    ]
+  ],
+  "gear_tiers": [
+    [
+      1,
+      7,
+      1,
+      5
+    ],
+    [
+      2,
+      16,
+      2,
+      20
+    ],
+    [
+      3,
+      28,
+      3,
+      40
+    ],
+    [
+      4,
+      45,
+      4,
+      70
+    ],
+    [
+      5,
+      65,
+      5,
+      100
+    ]
+  ],
+  "contracts": {
+    "daily": {
+      "target": 2,
+      "reputation": 10,
+      "credits": 5
+    },
+    "weekly": {
+      "target": 8,
+      "reputation": 30,
+      "credits": 15
+    }
+  },
+  "assignment": "explicit",
+  "shop_supplies": {
+    "id": "supplies",
+    "name": "Research Supply Case",
+    "tier": 1,
+    "cost": 4,
+    "kind": "materials",
+    "materials": {
+      "cloth": 5,
+      "leather": 4,
+      "paper": 2,
+      "brass": 1
+    }
+  },
+  "label": "Species",
+  "label_plural": "Species",
+  "group_label": "Species",
+  "reputation_dimension": "expedition_society",
+  "reputation_factions": {
+    "royal_antiquarian_society": {
+      "id": "royal_antiquarian_society",
+      "name": "Royal Antiquarian Society",
+      "description": "A fictional expedition society specializing in archaeology and diplomatic research. Membership does not determine moral character.",
+      "theme": "amber horizon compass",
+      "color": "#c5ad84",
+      "bonus_stat": "status_accuracy",
+      "bonus_two": 0.022,
+      "bonus_three": 0.028,
+      "bonus_four": 0.035,
+      "bonus_five": 0.042,
+      "set_id": "society_royal_antiquarian_society",
+      "set_name": "Royal Antiquarian Society Collection",
+      "relations": {
+        "independent_adventurers": "Shares research and documentation.",
+        "society_of_forgotten_languages": "Disagrees on conservation and discovery priorities."
+      },
+      "icon_prompt": "Single centered fictional amber horizon compass, medium neutral gray, no writing"
+    },
+    "geographical_explorers_guild": {
+      "id": "geographical_explorers_guild",
+      "name": "Geographical Explorers Guild",
+      "description": "A fictional expedition society specializing in mapping and discovery. Membership does not determine moral character.",
+      "theme": "contour map",
+      "color": "#b7a08a",
+      "bonus_stat": "initiative",
+      "bonus_two": 0.022,
+      "bonus_three": 0.028,
+      "bonus_four": 0.035,
+      "bonus_five": 0.042,
+      "set_id": "society_geographical_explorers_guild",
+      "set_name": "Geographical Explorers Guild Collection",
+      "relations": {
+        "keepers_of_antiquity": "Shares research and documentation.",
+        "wild_frontier_company": "Disagrees on conservation and discovery priorities."
+      },
+      "icon_prompt": "Single centered fictional contour map, medium neutral gray, no writing"
+    },
+    "order_of_the_obsidian_sun": {
+      "id": "order_of_the_obsidian_sun",
+      "name": "Order of the Obsidian Sun",
+      "description": "A fictional expedition society specializing in research into invented supernatural phenomena. Membership does not determine moral character.",
+      "theme": "abstract obsidian sun",
+      "color": "#95a99d",
+      "bonus_stat": "status_resistance",
+      "bonus_two": 0.022,
+      "bonus_three": 0.028,
+      "bonus_four": 0.035,
+      "bonus_five": 0.042,
+      "set_id": "society_order_of_the_obsidian_sun",
+      "set_name": "Order of the Obsidian Sun Collection",
+      "relations": {
+        "black_compass_syndicate": "Shares research and documentation.",
+        "eternal_guardians": "Disagrees on conservation and discovery priorities."
+      },
+      "icon_prompt": "Single centered fictional abstract obsidian sun, medium neutral gray, no writing"
+    },
+    "independent_adventurers": {
+      "id": "independent_adventurers",
+      "name": "Independent Adventurers",
+      "description": "A fictional expedition society specializing in travel and flexibility. Membership does not determine moral character.",
+      "theme": "knotted trail ribbon",
+      "color": "#d5b66b",
+      "bonus_stat": "evasion",
+      "bonus_two": 0.022,
+      "bonus_three": 0.028,
+      "bonus_four": 0.035,
+      "bonus_five": 0.042,
+      "set_id": "society_independent_adventurers",
+      "set_name": "Independent Adventurers Collection",
+      "relations": {
+        "international_scientific_society": "Shares research and documentation.",
+        "veiled_brotherhood": "Disagrees on conservation and discovery priorities."
+      },
+      "icon_prompt": "Single centered fictional knotted trail ribbon, medium neutral gray, no writing"
+    },
+    "keepers_of_antiquity": {
+      "id": "keepers_of_antiquity",
+      "name": "Keepers of Antiquity",
+      "description": "A fictional expedition society specializing in conservation and protecting cultural heritage. Membership does not determine moral character.",
+      "theme": "conservation arch",
+      "color": "#b1a09a",
+      "bonus_stat": "defense",
+      "bonus_two": 0.022,
+      "bonus_three": 0.028,
+      "bonus_four": 0.035,
+      "bonus_five": 0.042,
+      "set_id": "society_keepers_of_antiquity",
+      "set_name": "Keepers of Antiquity Collection",
+      "relations": {
+        "society_of_forgotten_languages": "Shares research and documentation.",
+        "awakened_ancients": "Disagrees on conservation and discovery priorities."
+      },
+      "icon_prompt": "Single centered fictional conservation arch, medium neutral gray, no writing"
+    },
+    "black_compass_syndicate": {
+      "id": "black_compass_syndicate",
+      "name": "Black Compass Syndicate",
+      "description": "A fictional expedition society specializing in fictional rivalry and commerce. Membership does not determine moral character.",
+      "theme": "dark compass",
+      "color": "#97a8af",
+      "bonus_stat": "accuracy",
+      "bonus_two": 0.022,
+      "bonus_three": 0.028,
+      "bonus_four": 0.035,
+      "bonus_five": 0.042,
+      "set_id": "society_black_compass_syndicate",
+      "set_name": "Black Compass Syndicate Collection",
+      "relations": {
+        "wild_frontier_company": "Shares research and documentation.",
+        "royal_antiquarian_society": "Disagrees on conservation and discovery priorities."
+      },
+      "icon_prompt": "Single centered fictional dark compass, medium neutral gray, no writing"
+    },
+    "international_scientific_society": {
+      "id": "international_scientific_society",
+      "name": "International Scientific Society",
+      "description": "A fictional expedition society specializing in scientific discovery and medicine. Membership does not determine moral character.",
+      "theme": "abstract microscope outline",
+      "color": "#c7b191",
+      "bonus_stat": "healing",
+      "bonus_two": 0.022,
+      "bonus_three": 0.028,
+      "bonus_four": 0.035,
+      "bonus_five": 0.042,
+      "set_id": "society_international_scientific_society",
+      "set_name": "International Scientific Society Collection",
+      "relations": {
+        "eternal_guardians": "Shares research and documentation.",
+        "geographical_explorers_guild": "Disagrees on conservation and discovery priorities."
+      },
+      "icon_prompt": "Single centered fictional abstract microscope outline, medium neutral gray, no writing"
+    },
+    "society_of_forgotten_languages": {
+      "id": "society_of_forgotten_languages",
+      "name": "Society of Forgotten Languages",
+      "description": "A fictional expedition society specializing in linguistic research of invented scripts. Membership does not determine moral character.",
+      "theme": "geometric glyphs",
+      "color": "#c6a37b",
+      "bonus_stat": "status_accuracy",
+      "bonus_two": 0.022,
+      "bonus_three": 0.028,
+      "bonus_four": 0.035,
+      "bonus_five": 0.042,
+      "set_id": "society_society_of_forgotten_languages",
+      "set_name": "Society of Forgotten Languages Collection",
+      "relations": {
+        "veiled_brotherhood": "Shares research and documentation.",
+        "order_of_the_obsidian_sun": "Disagrees on conservation and discovery priorities."
+      },
+      "icon_prompt": "Single centered fictional geometric glyphs, medium neutral gray, no writing"
+    },
+    "wild_frontier_company": {
+      "id": "wild_frontier_company",
+      "name": "Wild Frontier Company",
+      "description": "A fictional expedition society specializing in environmental expertise and exploration. Membership does not determine moral character.",
+      "theme": "mountain silhouette",
+      "color": "#a1b29d",
+      "bonus_stat": "resistance",
+      "bonus_two": 0.022,
+      "bonus_three": 0.028,
+      "bonus_four": 0.035,
+      "bonus_five": 0.042,
+      "set_id": "society_wild_frontier_company",
+      "set_name": "Wild Frontier Company Collection",
+      "relations": {
+        "awakened_ancients": "Shares research and documentation.",
+        "independent_adventurers": "Disagrees on conservation and discovery priorities."
+      },
+      "icon_prompt": "Single centered fictional mountain silhouette, medium neutral gray, no writing"
+    },
+    "eternal_guardians": {
+      "id": "eternal_guardians",
+      "name": "Eternal Guardians",
+      "description": "A fictional expedition society specializing in protecting fictional ancient secrets. Membership does not determine moral character.",
+      "theme": "stone spiral",
+      "color": "#b08f91",
+      "bonus_stat": "defense",
+      "bonus_two": 0.022,
+      "bonus_three": 0.028,
+      "bonus_four": 0.035,
+      "bonus_five": 0.042,
+      "set_id": "society_eternal_guardians",
+      "set_name": "Eternal Guardians Collection",
+      "relations": {
+        "royal_antiquarian_society": "Shares research and documentation.",
+        "keepers_of_antiquity": "Disagrees on conservation and discovery priorities."
+      },
+      "icon_prompt": "Single centered fictional stone spiral, medium neutral gray, no writing"
+    },
+    "veiled_brotherhood": {
+      "id": "veiled_brotherhood",
+      "name": "Veiled Brotherhood",
+      "description": "A fictional expedition society specializing in debate over hidden fictional knowledge. Membership does not determine moral character.",
+      "theme": "veiled crescent",
+      "color": "#8fadb7",
+      "bonus_stat": "status_resistance",
+      "bonus_two": 0.022,
+      "bonus_three": 0.028,
+      "bonus_four": 0.035,
+      "bonus_five": 0.042,
+      "set_id": "society_veiled_brotherhood",
+      "set_name": "Veiled Brotherhood Collection",
+      "relations": {
+        "geographical_explorers_guild": "Shares research and documentation.",
+        "black_compass_syndicate": "Disagrees on conservation and discovery priorities."
+      },
+      "icon_prompt": "Single centered fictional veiled crescent, medium neutral gray, no writing"
+    },
+    "awakened_ancients": {
+      "id": "awakened_ancients",
+      "name": "Awakened Ancients",
+      "description": "A fictional expedition society specializing in renewed fictional ancient knowledge. Membership does not determine moral character.",
+      "theme": "golden carved disk",
+      "color": "#c2ad92",
+      "bonus_stat": "healing",
+      "bonus_two": 0.022,
+      "bonus_three": 0.028,
+      "bonus_four": 0.035,
+      "bonus_five": 0.042,
+      "set_id": "society_awakened_ancients",
+      "set_name": "Awakened Ancients Collection",
+      "relations": {
+        "order_of_the_obsidian_sun": "Shares research and documentation.",
+        "international_scientific_society": "Disagrees on conservation and discovery priorities."
+      },
+      "icon_prompt": "Single centered fictional golden carved disk, medium neutral gray, no writing"
+    }
+  },
+  "weights": {
+    "humans": 4,
+    "mummies": 1,
+    "revenants": 1,
+    "immortals": 1,
+    "stone_guardians": 1,
+    "living_statues": 1,
+    "spectral_ancients": 1,
+    "sandborn": 1,
+    "serpent_kin": 1,
+    "cursed_ones": 1,
+    "elemental_guardians": 1,
+    "lost_descendants": 1
+  }
+}

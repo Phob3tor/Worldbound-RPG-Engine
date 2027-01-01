@@ -1,0 +1,572 @@
+{
+  "enabled": true,
+  "types": {
+    "humanoid": {
+      "name": "Humanoid / upright primate",
+      "allowed_movements": [
+        "run",
+        "jump",
+        "climb",
+        "swim",
+        "crawl"
+      ],
+      "allowed_slots": [
+        "teeth",
+        "claws",
+        "fur",
+        "skin",
+        "horns",
+        "venom",
+        "muscles",
+        "senses",
+        "metabolism",
+        "reflexes",
+        "resilience"
+      ]
+    },
+    "quadruped": {
+      "name": "Quadruped",
+      "allowed_movements": [
+        "run",
+        "jump",
+        "climb",
+        "swim",
+        "burrow",
+        "crawl"
+      ],
+      "allowed_slots": [
+        "teeth",
+        "claws",
+        "fur",
+        "skin",
+        "scales",
+        "horns",
+        "antlers",
+        "carapace",
+        "venom",
+        "muscles",
+        "senses",
+        "metabolism",
+        "reflexes",
+        "resilience"
+      ]
+    },
+    "bipedal_animal": {
+      "name": "Bipedal animal",
+      "allowed_movements": [
+        "run",
+        "jump",
+        "climb",
+        "swim",
+        "burrow",
+        "crawl"
+      ],
+      "allowed_slots": [
+        "teeth",
+        "claws",
+        "fur",
+        "skin",
+        "horns",
+        "scales",
+        "venom",
+        "muscles",
+        "senses",
+        "metabolism",
+        "reflexes",
+        "resilience",
+        "beak",
+        "feathers"
+      ]
+    },
+    "avian": {
+      "name": "Avian",
+      "allowed_movements": [
+        "run",
+        "jump",
+        "fly",
+        "climb",
+        "swim",
+        "burrow",
+        "crawl"
+      ],
+      "allowed_slots": [
+        "beak",
+        "claws",
+        "feathers",
+        "skin",
+        "scales",
+        "venom",
+        "muscles",
+        "senses",
+        "metabolism",
+        "reflexes",
+        "resilience"
+      ]
+    },
+    "serpentine": {
+      "name": "Serpentine",
+      "allowed_movements": [
+        "crawl",
+        "swim",
+        "climb",
+        "burrow"
+      ],
+      "allowed_slots": [
+        "teeth",
+        "scales",
+        "skin",
+        "venom",
+        "muscles",
+        "senses",
+        "metabolism",
+        "reflexes",
+        "resilience"
+      ]
+    },
+    "insectoid": {
+      "name": "Insectoid",
+      "allowed_movements": [
+        "run",
+        "jump",
+        "fly",
+        "climb",
+        "swim",
+        "burrow",
+        "crawl"
+      ],
+      "allowed_slots": [
+        "claws",
+        "teeth",
+        "carapace",
+        "venom",
+        "skin",
+        "muscles",
+        "senses",
+        "metabolism",
+        "reflexes",
+        "resilience"
+      ]
+    },
+    "arachnid": {
+      "name": "Arachnid",
+      "allowed_movements": [
+        "run",
+        "jump",
+        "climb",
+        "swim",
+        "burrow",
+        "crawl"
+      ],
+      "allowed_slots": [
+        "claws",
+        "teeth",
+        "carapace",
+        "venom",
+        "skin",
+        "muscles",
+        "senses",
+        "metabolism",
+        "reflexes",
+        "resilience"
+      ]
+    },
+    "amphibian": {
+      "name": "Amphibian",
+      "allowed_movements": [
+        "run",
+        "jump",
+        "climb",
+        "swim",
+        "burrow",
+        "crawl"
+      ],
+      "allowed_slots": [
+        "teeth",
+        "claws",
+        "skin",
+        "venom",
+        "scales",
+        "muscles",
+        "senses",
+        "metabolism",
+        "reflexes",
+        "resilience"
+      ]
+    },
+    "semi_aquatic_quadruped": {
+      "name": "Semi-aquatic quadruped",
+      "allowed_movements": [
+        "run",
+        "jump",
+        "climb",
+        "swim",
+        "burrow",
+        "crawl"
+      ],
+      "allowed_slots": [
+        "teeth",
+        "claws",
+        "fur",
+        "skin",
+        "scales",
+        "horns",
+        "antlers",
+        "carapace",
+        "venom",
+        "muscles",
+        "senses",
+        "metabolism",
+        "reflexes",
+        "resilience"
+      ]
+    },
+    "multi_legged": {
+      "name": "Multi-legged",
+      "allowed_movements": [
+        "run",
+        "jump",
+        "climb",
+        "swim",
+        "burrow",
+        "crawl"
+      ],
+      "allowed_slots": [
+        "claws",
+        "teeth",
+        "carapace",
+        "venom",
+        "skin",
+        "scales",
+        "muscles",
+        "senses",
+        "metabolism",
+        "reflexes",
+        "resilience"
+      ]
+    }
+  },
+  "sizes": {
+    "tiny": {
+      "name": "Tiny",
+      "modifiers": {
+        "initiative": 0.1,
+        "evasion": 0.04,
+        "defense": -0.06,
+        "status_resistance": -0.015
+      }
+    },
+    "small": {
+      "name": "Small",
+      "modifiers": {
+        "initiative": 0.065,
+        "evasion": 0.026,
+        "defense": -0.035
+      }
+    },
+    "medium": {
+      "name": "Medium",
+      "modifiers": {}
+    },
+    "large": {
+      "name": "Large",
+      "modifiers": {
+        "initiative": -0.025,
+        "evasion": -0.008,
+        "defense": 0.04,
+        "status_resistance": 0.025
+      }
+    },
+    "huge": {
+      "name": "Huge",
+      "modifiers": {
+        "initiative": -0.055,
+        "evasion": -0.018,
+        "defense": 0.075,
+        "status_resistance": 0.045
+      }
+    },
+    "colossal": {
+      "name": "Colossal",
+      "modifiers": {
+        "initiative": -0.085,
+        "evasion": -0.025,
+        "defense": 0.1,
+        "status_resistance": 0.065
+      }
+    }
+  },
+  "movements": {
+    "run": {
+      "name": "Run",
+      "modifiers": {
+        "initiative": 0.025
+      }
+    },
+    "jump": {
+      "name": "Jump",
+      "modifiers": {
+        "evasion": 0.008
+      }
+    },
+    "fly": {
+      "name": "Fly",
+      "modifiers": {
+        "initiative": 0.035,
+        "evasion": 0.015
+      },
+      "ground_mitigation": 0.22
+    },
+    "climb": {
+      "name": "Climb",
+      "modifiers": {
+        "evasion": 0.01
+      }
+    },
+    "swim": {
+      "name": "Swim",
+      "modifiers": {
+        "status_resistance": 0.01
+      }
+    },
+    "burrow": {
+      "name": "Burrow",
+      "modifiers": {
+        "defense": 0.015
+      },
+      "withdraw_status": "burrowed"
+    },
+    "crawl": {
+      "name": "Crawl",
+      "modifiers": {
+        "evasion": 0.005
+      }
+    }
+  },
+  "habitats": {
+    "savanna": {
+      "name": "Savanna",
+      "scene_ids": [
+        "savanna",
+        "acacia_grove",
+        "waterhole"
+      ],
+      "matched_modifiers": {
+        "initiative": 0.035
+      },
+      "movement_bonuses": {
+        "run": {
+          "initiative": 0.015
+        }
+      }
+    },
+    "tropical_rainforest": {
+      "name": "Tropical rainforest",
+      "scene_ids": [
+        "tropical_rainforest",
+        "canopy",
+        "forest_floor"
+      ],
+      "matched_modifiers": {
+        "evasion": 0.02
+      },
+      "movement_bonuses": {
+        "climb": {
+          "initiative": 0.025
+        }
+      }
+    },
+    "tundra": {
+      "name": "Tundra",
+      "scene_ids": [
+        "tundra",
+        "ice_edge",
+        "snowfield"
+      ],
+      "matched_modifiers": {
+        "status_resistance": 0.035
+      },
+      "movement_bonuses": {
+        "run": {
+          "initiative": 0.015
+        }
+      }
+    },
+    "desert": {
+      "name": "Desert",
+      "scene_ids": [
+        "desert",
+        "dune_basin",
+        "rocky_wadi"
+      ],
+      "matched_modifiers": {
+        "resistance": 0.02
+      },
+      "movement_bonuses": {
+        "burrow": {
+          "defense": 0.025
+        }
+      }
+    },
+    "deciduous_forest": {
+      "name": "Deciduous forest",
+      "scene_ids": [
+        "deciduous_forest",
+        "woodland_clearing",
+        "oak_glade"
+      ],
+      "matched_modifiers": {
+        "initiative": 0.02,
+        "evasion": 0.012
+      },
+      "movement_bonuses": {
+        "climb": {
+          "evasion": 0.01
+        }
+      }
+    },
+    "coniferous_forest": {
+      "name": "Coniferous forest",
+      "scene_ids": [
+        "coniferous_forest",
+        "pine_ridge",
+        "needle_floor"
+      ],
+      "matched_modifiers": {
+        "defense": 0.03
+      },
+      "movement_bonuses": {
+        "climb": {
+          "initiative": 0.02
+        }
+      }
+    },
+    "mountains": {
+      "name": "Mountains",
+      "scene_ids": [
+        "mountains",
+        "alpine_meadow",
+        "rocky_pass"
+      ],
+      "matched_modifiers": {
+        "status_resistance": 0.025
+      },
+      "movement_bonuses": {
+        "climb": {
+          "initiative": 0.035
+        },
+        "fly": {
+          "evasion": 0.015
+        }
+      }
+    },
+    "marsh": {
+      "name": "Marsh",
+      "scene_ids": [
+        "marsh",
+        "reedbed",
+        "wetland_pool"
+      ],
+      "matched_modifiers": {
+        "defense": 0.02
+      },
+      "movement_bonuses": {
+        "swim": {
+          "initiative": 0.03,
+          "evasion": 0.008
+        }
+      }
+    },
+    "river": {
+      "name": "River landscape",
+      "scene_ids": [
+        "river",
+        "riverbank",
+        "river_island"
+      ],
+      "matched_modifiers": {
+        "evasion": 0.015
+      },
+      "movement_bonuses": {
+        "swim": {
+          "initiative": 0.035,
+          "defense": 0.02
+        }
+      }
+    },
+    "grassland": {
+      "name": "Grassland",
+      "scene_ids": [
+        "grassland",
+        "meadow",
+        "grassland_edge"
+      ],
+      "matched_modifiers": {
+        "initiative": 0.035
+      },
+      "movement_bonuses": {
+        "run": {
+          "initiative": 0.018
+        },
+        "jump": {
+          "evasion": 0.008
+        }
+      }
+    },
+    "coast": {
+      "name": "Coastal region",
+      "scene_ids": [
+        "coast",
+        "tidal_pool",
+        "coastal_cliff"
+      ],
+      "matched_modifiers": {
+        "status_resistance": 0.025
+      },
+      "movement_bonuses": {
+        "swim": {
+          "initiative": 0.025
+        },
+        "fly": {
+          "initiative": 0.02
+        }
+      }
+    },
+    "caves": {
+      "name": "Cave system",
+      "scene_ids": [
+        "caves",
+        "limestone_cave",
+        "burrow_entrance"
+      ],
+      "matched_modifiers": {
+        "defense": 0.025
+      },
+      "movement_bonuses": {
+        "crawl": {
+          "evasion": 0.012
+        },
+        "burrow": {
+          "defense": 0.025
+        }
+      }
+    }
+  },
+  "class_requirements": {
+    "aerial_hunter": {
+      "movements": [
+        "fly"
+      ]
+    },
+    "burrower": {
+      "movements": [
+        "burrow"
+      ]
+    },
+    "constrictor": {
+      "anatomies": [
+        "serpentine"
+      ]
+    }
+  },
+  "origin_from_habitat": true
+}

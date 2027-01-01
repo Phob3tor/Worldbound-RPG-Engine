@@ -1,0 +1,111 @@
+{
+  "traits_enabled": true,
+  "potential_enabled": true,
+  "traits": [
+    {
+      "id": "ae_crowd_favorite",
+      "name": "Crowd Favorite",
+      "name_de": "Publikumsliebling",
+      "description": "Responds confidently to the roar of the arena.",
+      "description_de": "Reagiert selbstbewusst auf den Jubel der Arena.",
+      "kind": "positive",
+      "effects": {
+        "crit": 0.025,
+        "team_synergy": 0.015
+      },
+      "weight": 1
+    },
+    {
+      "id": "ae_veteran",
+      "name": "Arena Veteran",
+      "name_de": "Arenaveteran",
+      "description": "Years of contests have honed discipline.",
+      "description_de": "Jahrelange Wettkämpfe haben die Disziplin geschärft.",
+      "kind": "positive",
+      "effects": {
+        "defense": 0.04,
+        "status_resistance": 0.015
+      },
+      "weight": 1
+    },
+    {
+      "id": "ae_duelist",
+      "name": "Duelling Pride",
+      "name_de": "Duellstolz",
+      "description": "Wins personal contests but neglects the group.",
+      "description_de": "Glänzt im Duell, vernachlässigt aber die Gruppe.",
+      "kind": "mixed",
+      "effects": {
+        "crit": 0.03,
+        "team_synergy": -0.035
+      },
+      "weight": 1
+    },
+    {
+      "id": "ae_heat_weary",
+      "name": "Heat Weary",
+      "name_de": "Hitzeerschöpft",
+      "description": "Struggles to maintain a demanding pace.",
+      "description_de": "Hat Mühe, ein anstrengendes Tempo zu halten.",
+      "kind": "negative",
+      "effects": {
+        "resource_regen": -0.1,
+        "initiative": -0.025
+      },
+      "weight": 1
+    },
+    {
+      "id": "ae_healers_eye",
+      "name": "Healer’s Eye",
+      "name_de": "Heilerblick",
+      "description": "Notices injuries before they become disabling.",
+      "description_de": "Erkennt Verletzungen frühzeitig.",
+      "kind": "positive",
+      "effects": {
+        "support_healing": 0.07
+      },
+      "weight": 1,
+      "classes": [
+        "medicus"
+      ]
+    },
+    {
+      "id": "ae_steady_foot",
+      "name": "Steady Foot",
+      "name_de": "Sicherer Stand",
+      "description": "Stays balanced under pressure.",
+      "description_de": "Bleibt unter Druck standfest.",
+      "kind": "positive",
+      "effects": {
+        "evasion": 0.025,
+        "status_resistance": 0.015
+      },
+      "weight": 1
+    },
+    {
+      "id": "ae_theatrical",
+      "name": "Theatrical",
+      "name_de": "Theatralisch",
+      "description": "Takes dramatic risks to impress the audience.",
+      "description_de": "Geht dramatische Risiken ein, um das Publikum zu beeindrucken.",
+      "kind": "mixed",
+      "effects": {
+        "attack": 0.04,
+        "defense": -0.04
+      },
+      "weight": 1
+    },
+    {
+      "id": "ae_old_injury",
+      "name": "Old Injury",
+      "name_de": "Alte Verletzung",
+      "description": "An old injury limits movement.",
+      "description_de": "Eine alte Verletzung schränkt Beweglichkeit ein.",
+      "kind": "negative",
+      "effects": {
+        "initiative": -0.04
+      },
+      "weight": 1
+    }
+  ]
+}

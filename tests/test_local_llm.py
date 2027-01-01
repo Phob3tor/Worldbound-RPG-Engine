@@ -92,6 +92,15 @@ def test_real_node_signature_matches_shipped_graph(local_node):
     assert calls[0]["messages"][1]["content"]=="fictional test"
     assert calls[2]["max_new_tokens"]==1024
 
+def test_title_only_biography_can_cross_comfy_boundary(local_node):
+    mod,_,_,_=local_node
+    text='{"first_name":"The Last Passenger","last_name":"","personality":"quiet","biography":"A fictional dream entity.","motivation":"Find a door."}'
+    import json
+    parsed=json.loads(mod._json_text(text))
+    assert parsed["first_name"]=="The Last Passenger" and parsed["last_name"]==""
+    with pytest.raises(RuntimeError):
+        mod._json_text(text.replace('"personality":"quiet"','"personality":""'))
+
 def test_cache_cpu_gpu_and_bad_model(local_node):
     mod,instances,calls,model=local_node
     _,g,_=profile_graph("local_gguf",params={"llm_gpu_layers":0});kw=g["1"]["inputs"]
@@ -163,3 +172,10 @@ def test_advanced_node_moves_parameters_and_returns_raw_metrics(local_node):
     assert mod._cached_model is None
     response=mod.UDTextDiagnosticOutput().output(raw,metrics)["ui"]
     assert extract_output({"2":response},p)==raw
+
+def test_legacy_node_description_contract_and_duplicate_keys(local_node):
+    mod,_,_,_=local_node
+    import json
+    assert json.loads(mod._json_text('{"description":"An original fictional device."}')) == {"description":"An original fictional device."}
+    with pytest.raises(RuntimeError):
+        mod._json_text('{"description":"one","description":"two"}')

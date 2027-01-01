@@ -1,0 +1,470 @@
+{
+  "traits_enabled": true,
+  "potential_enabled": true,
+  "include_biography": true,
+  "traits": [
+    {
+      "id": "as_natural_hero",
+      "name": "Natural Hero",
+      "name_de": "Geborener Held",
+      "description": "Positive instinct for helping teammates, independent of formal alignment.",
+      "description_de": "Positiver Instinkt für Teamunterstützung, unabhängig von Gesinnung.",
+      "kind": "positive",
+      "weight": 1,
+      "classes": [],
+      "species": [],
+      "subtypes": [],
+      "factions": [],
+      "excludes": [],
+      "groups": {},
+      "effects": {
+        "team_support": 0.025,
+        "status_resistance": 0.018
+      }
+    },
+    {
+      "id": "as_unstable_powers",
+      "name": "Unstable Powers",
+      "name_de": "Instabile Kräfte",
+      "description": "Great bursts of force come with difficulty maintaining focus.",
+      "description_de": "Starke Kraftentfaltung erschwert Konzentration.",
+      "kind": "mixed",
+      "weight": 1,
+      "classes": [],
+      "species": [],
+      "subtypes": [],
+      "factions": [],
+      "excludes": [],
+      "groups": {
+        "power_origin": [
+          "mutants",
+          "experiments",
+          "cosmic_beings"
+        ]
+      },
+      "effects": {
+        "attack": 0.045,
+        "status_resistance": -0.025
+      }
+    },
+    {
+      "id": "as_legendary_willpower",
+      "name": "Legendary Willpower",
+      "name_de": "Legendäre Willenskraft",
+      "description": "Tenacious composure under pressure.",
+      "description_de": "Standhafte Fassung unter Druck.",
+      "kind": "positive",
+      "weight": 1,
+      "classes": [],
+      "species": [],
+      "subtypes": [],
+      "factions": [],
+      "excludes": [],
+      "groups": {},
+      "effects": {
+        "status_resistance": 0.028,
+        "attribute:willpower": 0.025
+      }
+    },
+    {
+      "id": "as_cosmic_affinity",
+      "name": "Cosmic Affinity",
+      "name_de": "Kosmische Affinität",
+      "description": "Steady resonance with cosmic forces.",
+      "description_de": "Stetige Resonanz mit kosmischen Kräften.",
+      "kind": "positive",
+      "weight": 1,
+      "classes": [],
+      "species": [],
+      "subtypes": [],
+      "factions": [],
+      "excludes": [],
+      "groups": {
+        "power_origin": [
+          "cosmic_beings"
+        ]
+      },
+      "effects": {
+        "resistance:cosmic": 0.1,
+        "status_accuracy": 0.012
+      }
+    },
+    {
+      "id": "as_technological_genius",
+      "name": "Technological Genius",
+      "name_de": "Technologisches Genie",
+      "description": "Naturally intuitive fictional systems expertise.",
+      "description_de": "Intuitive Beherrschung fiktiver Systeme.",
+      "kind": "positive",
+      "weight": 1,
+      "classes": [],
+      "species": [],
+      "subtypes": [],
+      "factions": [],
+      "excludes": [],
+      "groups": {
+        "power_origin": [
+          "technologists"
+        ]
+      },
+      "effects": {
+        "attribute:intelligence": 0.04,
+        "resource_regen": 0.07
+      }
+    },
+    {
+      "id": "as_tactical_prodigy",
+      "name": "Tactical Prodigy",
+      "name_de": "Taktisches Wunderkind",
+      "description": "Rapid situational judgment through training.",
+      "description_de": "Schnelles Lageverständnis durch Training.",
+      "kind": "positive",
+      "weight": 1,
+      "classes": [],
+      "species": [],
+      "subtypes": [],
+      "factions": [],
+      "excludes": [],
+      "groups": {
+        "power_origin": [
+          "vigilantes"
+        ]
+      },
+      "effects": {
+        "accuracy": 0.023,
+        "initiative": 0.035
+      }
+    },
+    {
+      "id": "as_mutation_instability",
+      "name": "Mutation Instability",
+      "name_de": "Mutationsinstabilität",
+      "description": "Fluctuating mutations make the body difficult to stabilize.",
+      "description_de": "Schwankende Mutationen erschweren körperliche Stabilität.",
+      "kind": "negative",
+      "weight": 1,
+      "classes": [],
+      "species": [],
+      "subtypes": [],
+      "factions": [],
+      "excludes": [],
+      "groups": {
+        "power_origin": [
+          "mutants"
+        ]
+      },
+      "effects": {
+        "hp": -0.045,
+        "status_resistance": -0.022
+      }
+    },
+    {
+      "id": "as_superior_reflexes",
+      "name": "Superior Reflexes",
+      "name_de": "Überlegene Reflexe",
+      "description": "Unusually responsive motion and intuition.",
+      "description_de": "Ungewöhnlich schnelle Reaktion und Intuition.",
+      "kind": "positive",
+      "weight": 1,
+      "classes": [],
+      "species": [],
+      "subtypes": [],
+      "factions": [],
+      "excludes": [],
+      "groups": {},
+      "effects": {
+        "initiative": 0.045,
+        "evasion": 0.015
+      }
+    },
+    {
+      "id": "as_psychic_resistance",
+      "name": "Psychic Resistance",
+      "name_de": "Psychische Resistenz",
+      "description": "Resilient mental boundaries.",
+      "description_de": "Widerstandsfähige mentale Grenzen.",
+      "kind": "positive",
+      "weight": 1,
+      "classes": [],
+      "species": [],
+      "subtypes": [],
+      "factions": [],
+      "excludes": [],
+      "groups": {
+        "power_origin": [
+          "psionic_awakened"
+        ]
+      },
+      "effects": {
+        "resistance:psychic": 0.1,
+        "status_resistance": 0.018
+      }
+    },
+    {
+      "id": "as_energy_sensitive",
+      "name": "Energy Sensitive",
+      "name_de": "Energieempfindlich",
+      "description": "Powerful resonance accompanied by increased energy susceptibility.",
+      "description_de": "Starke Resonanz mit erhöhter Energieanfälligkeit.",
+      "kind": "mixed",
+      "weight": 1,
+      "classes": [],
+      "species": [],
+      "subtypes": [],
+      "factions": [],
+      "excludes": [],
+      "groups": {
+        "power_origin": [
+          "elemental_avatars",
+          "cosmic_beings"
+        ]
+      },
+      "effects": {
+        "status_accuracy": 0.025,
+        "resistance:energy": -0.08
+      }
+    },
+    {
+      "id": "as_relentless_protector",
+      "name": "Relentless Protector",
+      "name_de": "Unerbittlicher Beschützer",
+      "description": "Protective determination in tense team situations.",
+      "description_de": "Beschützende Entschlossenheit in angespannten Teamsituationen.",
+      "kind": "positive",
+      "weight": 1,
+      "classes": [],
+      "species": [],
+      "subtypes": [],
+      "factions": [],
+      "excludes": [],
+      "groups": {},
+      "effects": {
+        "defense": 0.04,
+        "team_support": 0.02
+      }
+    },
+    {
+      "id": "as_experimental_body",
+      "name": "Experimental Body",
+      "name_de": "Experimenteller Körper",
+      "description": "Fictional experimentation gives durable tissue but unstable energy reactions.",
+      "description_de": "Fiktive Experimente schaffen robustes Gewebe, aber instabile Energiereaktionen.",
+      "kind": "mixed",
+      "weight": 1,
+      "classes": [],
+      "species": [],
+      "subtypes": [],
+      "factions": [],
+      "excludes": [],
+      "groups": {
+        "power_origin": [
+          "experiments"
+        ]
+      },
+      "effects": {
+        "hp": 0.05,
+        "resistance:radiation": 0.05,
+        "resistance:energy": -0.07
+      }
+    },
+    {
+      "id": "as_power_addiction",
+      "name": "Power Addiction",
+      "name_de": "Kraftsucht",
+      "description": "Craving power causes wasteful recovery patterns.",
+      "description_de": "Drang nach Macht verschlechtert die Erholung.",
+      "kind": "negative",
+      "weight": 1,
+      "classes": [],
+      "species": [],
+      "subtypes": [],
+      "factions": [],
+      "excludes": [],
+      "groups": {},
+      "effects": {
+        "resource_regen": -0.12,
+        "status_resistance": -0.018
+      }
+    },
+    {
+      "id": "as_secretive",
+      "name": "Secretive",
+      "name_de": "Verschwiegen",
+      "description": "Guarded habits conceal intentions but complicate teamwork.",
+      "description_de": "Vorsichtige Gewohnheiten verbergen Absichten, erschweren aber Zusammenarbeit.",
+      "kind": "mixed",
+      "weight": 1,
+      "classes": [],
+      "species": [],
+      "subtypes": [],
+      "factions": [],
+      "excludes": [],
+      "groups": {},
+      "effects": {
+        "evasion": 0.022,
+        "team_synergy": -0.035
+      }
+    },
+    {
+      "id": "as_arcane_attunement",
+      "name": "Arcane Attunement",
+      "name_de": "Arkane Abstimmung",
+      "description": "Mystic practice strengthens resilience to ritual effects.",
+      "description_de": "Mystische Übung stärkt Widerstand gegen Rituale.",
+      "kind": "positive",
+      "weight": 1,
+      "classes": [],
+      "species": [],
+      "subtypes": [],
+      "factions": [],
+      "excludes": [],
+      "groups": {
+        "power_origin": [
+          "mystics"
+        ]
+      },
+      "effects": {
+        "resistance:arcane": 0.095,
+        "attribute:willpower": 0.025
+      }
+    },
+    {
+      "id": "as_synthetic_processing",
+      "name": "Synthetic Processing",
+      "name_de": "Synthetische Verarbeitung",
+      "description": "Artificial mental organization aids consistency.",
+      "description_de": "Künstliche mentale Organisation verbessert Zuverlässigkeit.",
+      "kind": "positive",
+      "weight": 1,
+      "classes": [],
+      "species": [],
+      "subtypes": [],
+      "factions": [],
+      "excludes": [],
+      "groups": {
+        "power_origin": [
+          "artificial_lifeforms"
+        ]
+      },
+      "effects": {
+        "resource_regen": 0.09,
+        "accuracy": 0.018
+      }
+    },
+    {
+      "id": "as_extraterrestrial_adaptation",
+      "name": "Extraterrestrial Adaptation",
+      "name_de": "Außerirdische Anpassung",
+      "description": "An unusual physiological adaptation to cosmic radiation.",
+      "description_de": "Ungewöhnliche physiologische Anpassung an kosmische Strahlung.",
+      "kind": "positive",
+      "weight": 1,
+      "classes": [],
+      "species": [],
+      "subtypes": [],
+      "factions": [],
+      "excludes": [],
+      "groups": {
+        "power_origin": [
+          "extraterrestrials"
+        ]
+      },
+      "effects": {
+        "resistance:radiation": 0.095,
+        "attribute:endurance": 0.022
+      }
+    },
+    {
+      "id": "as_divine_resonance",
+      "name": "Divine Resonance",
+      "name_de": "Göttliche Resonanz",
+      "description": "Inherited celestial resonance encourages composure.",
+      "description_de": "Ererbte himmlische Resonanz stärkt Fassung.",
+      "kind": "positive",
+      "weight": 1,
+      "classes": [],
+      "species": [],
+      "subtypes": [],
+      "factions": [],
+      "excludes": [],
+      "groups": {
+        "power_origin": [
+          "divine_descendants"
+        ]
+      },
+      "effects": {
+        "resistance:arcane": 0.085,
+        "status_resistance": 0.018
+      }
+    },
+    {
+      "id": "as_elemental_harmony",
+      "name": "Elemental Harmony",
+      "name_de": "Elementare Harmonie",
+      "description": "Balanced awareness of natural energies.",
+      "description_de": "Ausgewogenes Gespür für natürliche Energien.",
+      "kind": "positive",
+      "weight": 1,
+      "classes": [],
+      "species": [],
+      "subtypes": [],
+      "factions": [],
+      "excludes": [],
+      "groups": {
+        "power_origin": [
+          "elemental_avatars"
+        ]
+      },
+      "effects": {
+        "resource_regen": 0.07,
+        "resistance:energy": 0.075
+      }
+    },
+    {
+      "id": "as_symbiotic_balance",
+      "name": "Symbiotic Balance",
+      "name_de": "Symbiotisches Gleichgewicht",
+      "description": "A stable fictional symbiotic bond supports resilience.",
+      "description_de": "Ein stabiler fiktiver symbiotischer Bund stärkt Widerstandskraft.",
+      "kind": "positive",
+      "weight": 1,
+      "classes": [],
+      "species": [],
+      "subtypes": [],
+      "factions": [],
+      "excludes": [],
+      "groups": {
+        "power_origin": [
+          "symbiotic_hosts"
+        ]
+      },
+      "effects": {
+        "hp": 0.04,
+        "low_hp_healing": 0.07
+      }
+    },
+    {
+      "id": "as_psychic_overload",
+      "name": "Psychic Overload",
+      "name_de": "Psychische Überlastung",
+      "description": "Excessive mental resonance impairs composure.",
+      "description_de": "Übermäßige mentale Resonanz beeinträchtigt Fassung.",
+      "kind": "negative",
+      "weight": 1,
+      "classes": [],
+      "species": [],
+      "subtypes": [],
+      "factions": [],
+      "excludes": [],
+      "groups": {
+        "power_origin": [
+          "psionic_awakened"
+        ]
+      },
+      "effects": {
+        "status_resistance": -0.025,
+        "resistance:sonic": -0.065
+      }
+    }
+  ]
+}

@@ -1,0 +1,434 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "title": "Worldbound 1.5 optional world_rules.expedition_vehicles section (engine validates cross-references)",
+  "properties": {
+    "enabled": {
+      "type": "boolean"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2000
+    },
+    "singular": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2000
+    },
+    "max_level": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100
+    },
+    "max_owned": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 20
+    },
+    "starter_type": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]{0,95}$"
+    },
+    "stats_labels": {
+      "type": "object",
+      "properties": {
+        "durability": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000
+        },
+        "speed": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000
+        },
+        "maneuver": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000
+        },
+        "cargo": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000
+        },
+        "crew": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000
+        },
+        "armament": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000
+        }
+      },
+      "additionalProperties": false
+    },
+    "types": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "description",
+          "portrait_prompt",
+          "quality",
+          "stats"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]{0,95}$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "portrait_prompt": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "quality": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 6
+          },
+          "min_level": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100
+          },
+          "cost": {
+            "type": "object",
+            "properties": {
+              "promotion": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 100000
+              },
+              "materials": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 100000
+                }
+              }
+            },
+            "additionalProperties": false
+          },
+          "stats": {
+            "type": "object",
+            "required": [
+              "durability",
+              "speed",
+              "maneuver",
+              "cargo",
+              "crew",
+              "armament"
+            ],
+            "properties": {
+              "durability": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 100
+              },
+              "speed": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 100
+              },
+              "maneuver": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 100
+              },
+              "cargo": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 100
+              },
+              "crew": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 9
+              },
+              "armament": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 100
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "minItems": 1,
+      "maxItems": 40
+    },
+    "slots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]{0,95}$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          }
+        }
+      },
+      "minItems": 1,
+      "maxItems": 20
+    },
+    "equipment": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "slot",
+          "description",
+          "bonuses"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]{0,95}$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "slot": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]{0,95}$"
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "cost": {
+            "type": "object",
+            "properties": {
+              "promotion": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 100000
+              },
+              "materials": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 100000
+                }
+              }
+            },
+            "additionalProperties": false
+          },
+          "min_level": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100
+          },
+          "bonuses": {
+            "type": "object",
+            "minProperties": 1,
+            "properties": {
+              "durability": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 30
+              },
+              "speed": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 30
+              },
+              "maneuver": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 30
+              },
+              "cargo": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 30
+              },
+              "armament": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 30
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "minItems": 1,
+      "maxItems": 200
+    },
+    "roles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "attributes",
+          "benefit",
+          "weight"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]{0,95}$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "attributes": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_]{0,95}$"
+            },
+            "uniqueItems": true,
+            "maxItems": 300
+          },
+          "classes": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_]{0,95}$"
+            },
+            "uniqueItems": true,
+            "maxItems": 300
+          },
+          "benefit": {
+            "enum": [
+              "duration",
+              "reward",
+              "materials",
+              "success",
+              "event"
+            ]
+          },
+          "weight": {
+            "type": "number",
+            "minimum": 0.01,
+            "maximum": 0.2
+          }
+        }
+      },
+      "minItems": 1,
+      "maxItems": 9
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "description",
+          "kind"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]{0,95}$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "kind": {
+            "enum": [
+              "bonus",
+              "hazard",
+              "neutral"
+            ]
+          },
+          "reward_bonus": {
+            "type": "number",
+            "minimum": -0.3,
+            "maximum": 0.4
+          },
+          "material_bonus": {
+            "type": "number",
+            "minimum": -0.3,
+            "maximum": 0.4
+          },
+          "success_bonus": {
+            "type": "number",
+            "minimum": -0.3,
+            "maximum": 0.4
+          },
+          "weight": {
+            "type": "number",
+            "minimum": 0.01,
+            "maximum": 100
+          }
+        }
+      },
+      "minItems": 1,
+      "maxItems": 100
+    }
+  },
+  "required": [
+    "enabled"
+  ],
+  "if": {
+    "properties": {
+      "enabled": {
+        "const": true
+      }
+    }
+  },
+  "then": {
+    "required": [
+      "name",
+      "singular",
+      "starter_type",
+      "types",
+      "slots",
+      "equipment",
+      "roles",
+      "events"
+    ]
+  },
+  "else": {
+    "maxProperties": 1
+  }
+}

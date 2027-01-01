@@ -1,0 +1,18 @@
+.rival-gallery,.rival-stages{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr));gap:.8rem;margin-block:1rem}
+.rival-card{display:flex;text-align:left;gap:12px;min-width:0;align-items:center}
+.rival-card>div:first-child,.rival-scene{flex:0 0 64px;width:64px;height:76px;overflow:hidden;border-radius:8px;background:var(--panel)}
+.rival-card small,.rival-card b{display:block;overflow-wrap:anywhere}
+.rival-selected{outline:2px solid var(--accent,#79a8ed);outline-offset:-2px}
+.rival-detail{min-width:0}
+.rival-identity{display:grid;grid-template-columns:minmax(100px,200px) minmax(0,1fr);gap:1.2rem}
+.rival-identity>div:first-child{width:100%;height:auto;max-height:250px;aspect-ratio:1/1}
+.rival-history{padding:.55rem;border-bottom:1px solid #8795a833;overflow-wrap:anywhere}
+.rival-story{border-left:3px solid var(--accent,#79a8ed);padding:1rem;white-space:pre-wrap}
+.rival-detail details{margin-block:1rem}
+.rival-detail textarea{width:100%}
+.rival-reward{margin-block:.8rem}
+.rival-stages article{min-height:145px;margin:0}
+@media(max-width:680px){.rival-identity{grid-template-columns:1fr}.rival-identity>div:first-child{max-width:180px}.rival-stages{grid-template-columns:1fr}}
+.rival-stage-boss{float:right;width:60px;height:60px;object-fit:cover;border-radius:8px;margin:0 0 .4rem .4rem}
+.rival-card>.portrait{width:64px;height:76px;flex:0 0 64px;object-fit:cover}
+.rival-identity>.portrait{width:100%;height:auto;max-height:250px;object-fit:cover;aspect-ratio:1/1}

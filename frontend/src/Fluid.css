@@ -1,0 +1,147 @@
+/* Fluid Experience: presentation-only layout, scoped to existing app shell. */
+.fluid-nav-tools{flex-shrink:0;margin:0 0 .45rem}
+.app aside .fluid-nav-toggle{width:100%;border:1px solid var(--line);border-radius:5px;min-height:38px;gap:.45rem;padding:.45rem;color:var(--wb-text,#eee);font-size:.77rem}
+.fluid-navigation{min-height:0;min-width:0}
+.fluid-nav-group{min-width:0}
+.fluid-nav-group>div{display:grid;gap:var(--wb-nav-gap,2px)}
+.app nav .fluid-group-toggle{min-height:34px;padding:.35rem .4rem;color:var(--wb-muted,var(--wb-text,#eee));font-weight:700;font-size:.73rem;letter-spacing:.04em}
+.fluid-nav-group>div>button{width:100%;min-height:var(--wb-nav-row,36px);padding-inline:.5rem}
+.app.fluid-nav-collapsed{grid-template-columns:72px minmax(0,1fr)}
+.app.fluid-nav-collapsed aside{padding:.45rem}
+.app.fluid-nav-collapsed .module-brand-name,.app.fluid-nav-collapsed .fluid-nav-toggle span,.app.fluid-nav-collapsed .nav-label{display:none}
+.app.fluid-nav-collapsed aside>button{font-size:0;justify-content:center}
+.app.fluid-nav-collapsed .brand{justify-content:center;margin:.45rem 0 .7rem}
+.app.fluid-nav-collapsed .module-brand-logo{max-width:38px}
+.app.fluid-nav-collapsed .fluid-nav-group{border-top:1px solid var(--line);padding:.2rem 0}
+.app.fluid-nav-collapsed .fluid-nav-group button,.app.fluid-nav-collapsed .fluid-nav-toggle{justify-content:center;padding:.5rem}
+.fluid-pref-error{overflow-wrap:anywhere;line-height:1.35}
+.fluid-search-button{display:inline-flex!important;align-items:center;gap:.35rem;min-height:34px;white-space:nowrap;letter-spacing:normal}
+.fluid-search-button kbd{font:inherit;font-size:.65rem;opacity:.8;border:1px solid var(--line);border-radius:4px;padding:.1rem .25rem}
+.fluid-search-dialog{position:fixed;inset:auto;top:50%;left:50%;transform:translate(-50%,-50%);width:min(720px,calc(100vw - 24px));max-width:100%;max-height:min(85dvh,780px);margin:0;padding:1rem;background:var(--panel);color:var(--wb-text,#eee);border:1px solid var(--line);border-radius:10px;overflow:auto;overscroll-behavior:contain}
+.fluid-search-dialog::backdrop{background:rgba(0,0,0,.68)}
+.fluid-search-dialog h2{display:flex;align-items:center;gap:.45rem;margin:.25rem 0}
+.fluid-search-dialog label{margin:.8rem 0;gap:.45rem}
+.fluid-search-dialog input{width:100%;min-height:44px}
+.fluid-search-status{padding:.2rem 0}
+.fluid-search-results{display:grid;gap:.5rem}
+.fluid-search-results section{min-width:0}
+.fluid-search-results section h3{margin:.6rem 0 .35rem;font-size:.85rem;color:var(--gold)}
+.fluid-search-hit{width:100%;display:flex;align-items:center;gap:.6rem;justify-content:space-between;text-align:left;margin:.3rem 0;min-height:50px}
+.fluid-search-hit>div{min-width:0;flex:1}
+.fluid-search-hit b,.fluid-search-hit small{display:block;overflow-wrap:anywhere;white-space:normal}
+.fluid-search-hit small{font-size:.78rem;line-height:1.4;margin-top:.25rem;font-weight:400}
+.fluid-search-hit .badge{white-space:normal;text-align:center;max-width:35%;flex-shrink:0}
+.fluid-dashboard-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:.9rem;align-items:start}
+.fluid-widget{min-width:0;overflow-wrap:anywhere}
+.fluid-widget-wide{grid-column:1/-1}
+.fluid-widget h3{margin-bottom:.65rem}
+.fluid-dashboard-list{display:grid;gap:.4rem}
+.fluid-dashboard-row{display:flex;gap:.6rem;align-items:center;justify-content:flex-start;text-align:left;width:100%;min-height:48px}
+.fluid-dashboard-row span{min-width:0}
+.fluid-dashboard-row b,.fluid-dashboard-row small{display:block;overflow-wrap:anywhere;line-height:1.35}
+.fluid-dashboard-row svg{flex-shrink:0}
+.fluid-wallet{display:flex;gap:.6rem;flex-wrap:wrap;margin:.6rem 0}
+.fluid-wallet>span{display:inline-flex;gap:.3rem;align-items:center;background:var(--wb-bg);padding:.35rem .5rem;border:1px solid var(--line);border-radius:5px;font-size:.85rem}
+.fluid-widget-editor{display:grid;gap:.4rem}
+.fluid-widget-row{display:flex;justify-content:space-between;align-items:center;gap:.45rem;border-bottom:1px solid var(--line);padding:.35rem 0}
+.fluid-widget-row label{flex-direction:row;align-items:center}
+.fluid-widget-row input[type=checkbox]{width:18px;height:18px}
+.fluid-widget-row button{padding:.35rem;min-height:36px}
+.fluid-dashboard progress{display:block;width:100%;margin:.45rem 0;accent-color:var(--gold)}
+.fluid-preferences input[type=checkbox]{min-width:18px;min-height:18px;accent-color:var(--gold);vertical-align:middle}
+.fluid-preferences select{min-height:42px}
+.app :where(button,input,select,textarea,a,[tabindex]):focus-visible,.fluid-search-dialog :where(button,input):focus-visible{outline:2px solid var(--wb-focus,var(--gold));outline-offset:3px}
+.app :where(button[disabled],input[disabled],select[disabled]){cursor:not-allowed;opacity:.62}
+.app :where(.badge,.rank-stars,.card-text,.history-row,.modal,.panel,.form-grid,.fighter,.turn,.gear-card){min-width:0;overflow-wrap:anywhere}
+.app :where(.grid,.two,.three,.form-grid,.ability-grid,.battle-side,.report-team-totals)>*{min-width:0}
+.app :where(.panel,.modal) :where(img,svg){max-width:100%}
+.app .workspace header{min-height:64px;height:auto;gap:.5rem;flex-wrap:wrap;padding-top:.45rem;padding-bottom:.45rem}
+.app .workspace header>div{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:.35rem;min-width:0}
+.app .workspace header>span{min-width:0;overflow-wrap:anywhere}
+.app .workspace>main{max-width:100%;min-width:0}
+.app :where(.table-scroll,.report-table-wrap){max-width:100%;overflow:auto}
+.app .modal{max-width:calc(100vw - 20px);max-height:calc(100dvh - 20px);overflow:auto;overscroll-behavior:contain}
+.app .modal-back{padding:10px}
+[data-roster-view=small]{--fluid-card-width:125px;--fluid-card-text:.79rem}
+[data-roster-view=medium]{--fluid-card-width:170px}
+[data-roster-view=large]{--fluid-card-width:235px;--fluid-card-text:.96rem}
+[data-roster-view=compact]{--fluid-card-width:112px;--fluid-card-text:.74rem;gap:.35rem!important}
+[data-roster-view=small],[data-roster-view=medium],[data-roster-view=large],[data-roster-view=compact]{grid-template-columns:repeat(auto-fill,minmax(min(100%,var(--fluid-card-width)),1fr))!important}
+[data-roster-view] .card-text{font-size:var(--fluid-card-text,inherit)}
+[data-roster-view=list]{grid-template-columns:1fr!important}
+[data-roster-view=list] .card{display:grid;grid-template-columns:minmax(76px,110px) minmax(0,1fr);align-items:center;text-align:left}
+[data-roster-view=list] .card .card-text{padding:.65rem;min-width:0}
+[data-roster-view=list] .card .portrait{max-height:100px;object-fit:cover}
+[data-roster-details=false] .fluid-extra-character-info{display:none!important}
+[data-inventory-view=compact]{grid-template-columns:repeat(auto-fill,minmax(min(100%,145px),1fr))!important;gap:.4rem!important}
+[data-inventory-view=detailed]{grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr))!important}
+[data-inventory-view=list]{grid-template-columns:1fr!important}
+[data-inventory-view=list] .gear-card{display:grid;grid-template-columns:minmax(86px,125px) minmax(0,1fr);align-items:center;gap:.55rem}
+[data-inventory-density=dense] .gear-card{padding:.35rem;font-size:.8rem}
+[data-inventory-density=dense] .gear-card :where(p,small){margin:.18rem 0;line-height:1.3}
+.fluid-battle-focus{position:fixed;inset:0;z-index:2000;overflow:auto;overscroll-behavior:contain;background:var(--wb-bg);padding:clamp(.65rem,2vw,1.5rem)}
+.fluid-combat:fullscreen{overflow:auto;background:var(--wb-bg);padding:clamp(.65rem,2vw,1.5rem)}
+.fluid-combat .fighter .effect-chip{font-size:.68rem;line-height:1.25;overflow-wrap:anywhere;text-align:center;max-width:100%}
+.fluid-combat .fighter .fluid-cooldowns{display:flex;gap:.2rem;flex-wrap:wrap;justify-content:center}
+.fluid-combat .fighter .fluid-cooldowns span{font-size:.65rem;line-height:1.3}
+.fluid-combat .fighter .fluid-summon-tag{font-size:.67rem}
+.fluid-combat .combat-log>div{display:grid;grid-template-columns:auto minmax(60px,.35fr) minmax(0,1fr);gap:.45rem;overflow-wrap:anywhere}
+.fluid-combat .combat-log b{width:auto;min-width:0}
+.fluid-combat .combat-log .fluid-log-detail{min-width:0}
+.fluid-combat .fluid-combat-tools{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+.fluid-combat .fluid-combat-tools button{display:inline-flex;align-items:center;gap:.4rem}
+.fluid-combat .fluid-combat-tools label{flex-direction:row;align-items:center}
+.fluid-combat .fluid-log-panel summary{cursor:pointer;font-size:1.05rem;font-weight:700;padding:.5rem 0}
+.fluid-combat .fighter b{white-space:normal;line-height:1.2}
+@media(max-width:980px){
+ .app,.app.fluid-nav-collapsed{display:grid;grid-template-columns:minmax(0,1fr)}
+ .app aside{position:relative;top:auto;width:100%;height:auto;max-height:50dvh;padding:.65rem;overflow:hidden}
+ .app .brand{margin:.1rem 0 .35rem}
+ .app aside .fluid-nav-toggle{width:auto}
+ .app aside nav{max-height:30dvh}
+ .app.fluid-nav-collapsed aside{max-height:none;display:flex;flex-direction:row;align-items:center;gap:.6rem;overflow:visible}
+ .app.fluid-nav-collapsed .brand{min-width:0;flex:1;justify-content:flex-start;margin:0}
+ .app.fluid-nav-collapsed .module-brand-name{display:block;font-size:.8rem}
+ .app.fluid-nav-collapsed aside nav{display:none}
+ .app.fluid-nav-collapsed aside>button,.app.fluid-nav-collapsed .fluid-nav-toggle{font-size:.78rem;margin:0}
+ .app.fluid-nav-collapsed .fluid-nav-toggle span{display:inline}
+ .app.fluid-nav-collapsed .fluid-nav-tools{margin:0}
+ .app .workspace header{padding:.45rem .6rem!important}
+ .app .workspace header>div{justify-content:flex-start;width:100%}
+ .app .workspace>main{padding:clamp(.6rem,2vw,1rem)!important}
+}
+@media(max-width:600px){
+ .fluid-search-button kbd{display:none}
+ .fluid-search-dialog{padding:.7rem;max-height:90dvh}
+ .fluid-search-hit{gap:.35rem}
+ .fluid-search-hit .badge{display:none}
+ .app :where(.form-grid,.two,.three,.ability-grid,.report-team-totals){grid-template-columns:minmax(0,1fr)!important}
+ .app .dossier{grid-template-columns:minmax(0,1fr)!important}
+ .app .dossier-pic{width:min(220px,100%);margin:auto}
+ .app .battle-teams{grid-template-columns:minmax(0,1fr);gap:.5rem}
+ .app .versus{min-height:24px}
+ .app .battle-side{grid-template-columns:repeat(auto-fit,minmax(min(100%,98px),1fr))}
+ .app .battle-stage{padding:.5rem}
+ .app .modal-back{padding:4px}
+ .app .modal{max-width:calc(100vw - 8px);max-height:calc(100dvh - 8px);padding:.65rem}
+ .app :where(button,select,input[type=file]){min-height:40px}
+ .app h1{font-size:clamp(1.7rem,7vw,2.4rem)}
+ .app .row>*{min-width:0}
+}
+@media(prefers-reduced-motion:reduce){.app :where(button,.fighter,.battle-ability,.fluid-search-hit){transition:none!important}.app .float-number{animation-duration:.01ms!important}}
+[data-roster-view=list] .character-card{display:grid!important;grid-template-columns:minmax(76px,110px) minmax(0,1fr);align-items:center;text-align:left;width:100%}
+[data-roster-view=list] .character-card .portrait{max-height:100px;object-fit:cover}
+[data-roster-view=list] .character-card .card-text{padding:.65rem;min-width:0}
+[data-roster-view=list]>.card-shell{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.45rem;align-items:center}
+[data-roster-view=list] .card-shell .select-card{position:static}
+.fluid-search-highlight{outline:2px solid var(--gold);outline-offset:3px}
+.fluid-combat .fluid-log-detail{color:inherit;min-width:0}
+.fluid-combat .fluid-log-detail span{color:inherit;min-width:0}
+[data-roster-details=false] .character-card .card-text>:not(b):not(span:first-of-type):not(small:last-child){display:none!important}
+/* Preserve narrow viewports without hiding controls: intrinsically wide legacy
+   setting panels scroll locally instead of widening the whole document. */
+@media(max-width:980px){
+ .app .workspace{min-width:0;max-width:100%;overflow-x:auto}
+ .app .workspace main .panel{min-width:0;max-width:100%;overflow-wrap:anywhere}
+ .app .workspace main .panel :where(input:not([type=checkbox]):not([type=radio]),select,textarea){min-width:0;max-width:100%}
+}

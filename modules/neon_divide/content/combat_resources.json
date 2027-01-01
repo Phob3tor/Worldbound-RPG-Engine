@@ -1,0 +1,346 @@
+{
+  "definitions": [
+    {
+      "id": "stamina",
+      "name": "Stamina",
+      "color": "#b2d8a1",
+      "max": 12,
+      "start": 8,
+      "regen": 2,
+      "action_gain": 0,
+      "regen_timing": "round",
+      "description": "Physical energy for organic and biomechanical actions.",
+      "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Stamina, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+    },
+    {
+      "id": "focus",
+      "name": "Focus",
+      "color": "#a4da83",
+      "max": 12,
+      "start": 8,
+      "regen": 2,
+      "action_gain": 0,
+      "regen_timing": "round",
+      "description": "Precision and attention restored each round.",
+      "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Focus, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+    },
+    {
+      "id": "power_supply",
+      "name": "Power Supply",
+      "color": "#ffd278",
+      "max": 12,
+      "start": 8,
+      "regen": 2,
+      "action_gain": 0,
+      "regen_timing": "round",
+      "description": "Available fictional component energy, spent by active technology.",
+      "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Power Supply, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+    },
+    {
+      "id": "heat_headroom",
+      "name": "Thermal Headroom",
+      "color": "#ff9678",
+      "max": 12,
+      "start": 11,
+      "regen": 2,
+      "action_gain": 0,
+      "regen_timing": "round",
+      "description": "Remaining thermal capacity: lower means hotter; 0 means maximum Heat. Cooling restores headroom.",
+      "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Thermal Headroom, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+    },
+    {
+      "id": "neural_headroom",
+      "name": "Neural Headroom",
+      "color": "#ae9fff",
+      "max": 12,
+      "start": 10,
+      "regen": 1,
+      "action_gain": 0,
+      "regen_timing": "round",
+      "description": "Remaining neural capacity: lower means higher Neural Load; 0 means maximum load. Focused recovery restores capacity.",
+      "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Neural Headroom, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+    },
+    {
+      "id": "digital_integrity",
+      "name": "Digital Integrity",
+      "color": "#77e4ea",
+      "max": 12,
+      "start": 9,
+      "regen": 1,
+      "action_gain": 0,
+      "regen_timing": "round",
+      "description": "Stability of fictional digital effects; low integrity weakens precision.",
+      "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Digital Integrity, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+    },
+    {
+      "id": "adaptation",
+      "name": "Adaptation",
+      "color": "#7cdba6",
+      "max": 12,
+      "start": 6,
+      "regen": 2,
+      "action_gain": 0,
+      "regen_timing": "round",
+      "description": "Renewable organic adaptation reserve for recovery and biological skills.",
+      "icon_prompt": "One centered original fictional futuristic neon enamel pictogram for Adaptation, vivid turquoise-magenta accents on medium neutral gray, simple readable silhouette, no text or logos."
+    }
+  ],
+  "classes": {
+    "street_samurai": [
+      "focus",
+      "neural_headroom",
+      "stamina"
+    ],
+    "urban_mercenary": [
+      "focus",
+      "neural_headroom",
+      "stamina"
+    ],
+    "corporate_enforcer": [
+      "focus",
+      "neural_headroom",
+      "stamina"
+    ],
+    "chrome_brawler": [
+      "focus",
+      "neural_headroom",
+      "power_supply",
+      "heat_headroom",
+      "digital_integrity"
+    ],
+    "tactical_marksman": [
+      "focus",
+      "neural_headroom"
+    ],
+    "security_specialist": [
+      "focus",
+      "neural_headroom"
+    ],
+    "bodyguard": [
+      "focus",
+      "neural_headroom",
+      "stamina"
+    ],
+    "drone_commander": [
+      "focus",
+      "neural_headroom",
+      "power_supply",
+      "heat_headroom",
+      "digital_integrity"
+    ],
+    "neural_operative": [
+      "focus",
+      "neural_headroom",
+      "power_supply",
+      "heat_headroom",
+      "digital_integrity"
+    ],
+    "signal_hacker": [
+      "focus",
+      "neural_headroom",
+      "digital_integrity",
+      "power_supply",
+      "heat_headroom"
+    ],
+    "digital_analyst": [
+      "focus",
+      "neural_headroom",
+      "digital_integrity",
+      "power_supply",
+      "heat_headroom"
+    ],
+    "network_guardian": [
+      "focus",
+      "neural_headroom",
+      "digital_integrity",
+      "power_supply",
+      "heat_headroom"
+    ],
+    "cyber_intelligence_specialist": [
+      "focus",
+      "neural_headroom",
+      "power_supply",
+      "heat_headroom",
+      "digital_integrity"
+    ],
+    "virtual_duelist": [
+      "focus",
+      "neural_headroom",
+      "digital_integrity",
+      "power_supply",
+      "heat_headroom"
+    ],
+    "synthetic_controller": [
+      "focus",
+      "neural_headroom",
+      "power_supply",
+      "heat_headroom",
+      "digital_integrity"
+    ],
+    "signal_disruptor": [
+      "focus",
+      "neural_headroom",
+      "digital_integrity",
+      "power_supply",
+      "heat_headroom"
+    ],
+    "cybernetic_surgeon": [
+      "focus",
+      "neural_headroom",
+      "power_supply",
+      "heat_headroom",
+      "digital_integrity"
+    ],
+    "implant_engineer": [
+      "focus",
+      "neural_headroom",
+      "power_supply",
+      "heat_headroom",
+      "digital_integrity"
+    ],
+    "biotechnician": [
+      "focus",
+      "neural_headroom",
+      "adaptation"
+    ],
+    "field_medic": [
+      "focus",
+      "neural_headroom",
+      "adaptation"
+    ],
+    "robotics_engineer": [
+      "focus",
+      "neural_headroom",
+      "power_supply",
+      "heat_headroom",
+      "digital_integrity"
+    ],
+    "systems_technician": [
+      "focus",
+      "neural_headroom",
+      "power_supply",
+      "heat_headroom",
+      "digital_integrity"
+    ],
+    "augmentation_specialist": [
+      "focus",
+      "neural_headroom",
+      "adaptation"
+    ],
+    "drone_engineer": [
+      "focus",
+      "neural_headroom",
+      "power_supply",
+      "heat_headroom",
+      "digital_integrity"
+    ],
+    "corporate_negotiator": [
+      "focus",
+      "neural_headroom"
+    ],
+    "information_broker": [
+      "focus",
+      "neural_headroom"
+    ],
+    "urban_nomad": [
+      "focus",
+      "neural_headroom",
+      "stamina"
+    ],
+    "underground_journalist": [
+      "focus",
+      "neural_headroom"
+    ],
+    "bioadaptation_specialist": [
+      "focus",
+      "neural_headroom",
+      "adaptation"
+    ],
+    "synthetic_philosopher": [
+      "focus",
+      "neural_headroom",
+      "digital_integrity",
+      "power_supply",
+      "heat_headroom"
+    ]
+  },
+  "default": [
+    "focus",
+    "neural_headroom"
+  ],
+  "species": {
+    "humans": [
+      "stamina",
+      "adaptation"
+    ],
+    "lightly_augmented_humans": [
+      "stamina",
+      "adaptation",
+      "power_supply",
+      "heat_headroom"
+    ],
+    "cyborgs": [
+      "stamina",
+      "power_supply",
+      "heat_headroom"
+    ],
+    "full_conversion_cyborgs": [
+      "power_supply",
+      "heat_headroom",
+      "digital_integrity"
+    ],
+    "androids": [
+      "power_supply",
+      "heat_headroom",
+      "digital_integrity"
+    ],
+    "synthetic_organisms": [
+      "stamina",
+      "adaptation",
+      "power_supply"
+    ],
+    "bioengineered_humans": [
+      "stamina",
+      "adaptation"
+    ],
+    "clones": [
+      "stamina",
+      "adaptation"
+    ],
+    "transferred_minds": [
+      "power_supply",
+      "heat_headroom",
+      "digital_integrity"
+    ],
+    "digital_entities": [
+      "digital_integrity"
+    ],
+    "holographic_beings": [
+      "digital_integrity",
+      "power_supply"
+    ],
+    "autonomous_machines": [
+      "power_supply",
+      "heat_headroom",
+      "digital_integrity"
+    ]
+  },
+  "ap_mode": "both",
+  "threshold_statuses": [
+    {
+      "resource": "heat_headroom",
+      "max": 2,
+      "status": "overheated"
+    },
+    {
+      "resource": "neural_headroom",
+      "max": 2,
+      "status": "neural_overload"
+    },
+    {
+      "resource": "digital_integrity",
+      "max": 2,
+      "status": "low_integrity"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "definitions": {
+    "mirror_shard": {
+      "name": "Mirror Shard",
+      "description": "A magical reflection briefly distorts the scene.",
+      "countermeasures": "Compatible stagecraft and resistance reduce this temporary shared exposure.",
+      "status": "mirror_echo",
+      "duration": 1,
+      "interval": 6,
+      "resistance_type": "illusion",
+      "class_protection": {
+        "mirror_illusionist": 0.22,
+        "mask_weaver": 0.22
+      },
+      "species_protection": {
+        "mirrorborn": 0.22
+      },
+      "resource_penalty": 0,
+      "damage_modifiers": {
+        "illusion": 0.05
+      }
+    },
+    "shadow_drift": {
+      "name": "Shadow Drift",
+      "description": "An uncanny silhouette briefly interrupts the stage.",
+      "countermeasures": "Compatible stagecraft and resistance reduce this temporary shared exposure.",
+      "status": "shadowbound",
+      "duration": 1,
+      "interval": 6,
+      "resistance_type": "shadow",
+      "class_protection": {
+        "shadow_performer": 0.22,
+        "spirit_medium": 0.22
+      },
+      "species_protection": {
+        "shadowborn": 0.22
+      },
+      "resource_penalty": 0,
+      "damage_modifiers": {
+        "shadow": 0.05
+      }
+    },
+    "lantern_haze": {
+      "name": "Lantern Haze",
+      "description": "A shifting lantern briefly blurs the outline.",
+      "countermeasures": "Compatible stagecraft and resistance reduce this temporary shared exposure.",
+      "status": "distracted",
+      "duration": 1,
+      "interval": 6,
+      "resistance_type": "spectral",
+      "class_protection": {
+        "fortune_teller": 0.22,
+        "spirit_medium": 0.22
+      },
+      "species_protection": {
+        "candle_spirits": 0.22
+      },
+      "resource_penalty": 0,
+      "damage_modifiers": {
+        "spectral": 0.05
+      }
+    },
+    "gear_stutter": {
+      "name": "Gear Stutter",
+      "description": "Fictional stage machinery briefly disrupts the rhythm.",
+      "countermeasures": "Compatible stagecraft and resistance reduce this temporary shared exposure.",
+      "status": "clockwork_failure",
+      "duration": 1,
+      "interval": 6,
+      "resistance_type": "mechanical",
+      "class_protection": {
+        "clockwork_artisan": 0.22,
+        "stage_technician": 0.22
+      },
+      "species_protection": {
+        "automata": 0.22
+      },
+      "resource_penalty": 0,
+      "damage_modifiers": {
+        "mechanical": 0.05
+      }
+    },
+    "string_snag": {
+      "name": "String Snag",
+      "description": "An animated stage thread momentarily catches the performers.",
+      "countermeasures": "Compatible stagecraft and resistance reduce this temporary shared exposure.",
+      "status": "entangled",
+      "duration": 1,
+      "interval": 6,
+      "resistance_type": "illusion",
+      "class_protection": {
+        "puppeteer": 0.22,
+        "marionette_performer": 0.22
+      },
+      "species_protection": {
+        "living_marionettes": 0.22
+      },
+      "resource_penalty": 0,
+      "damage_modifiers": {
+        "illusion": 0.05
+      }
+    },
+    "footlight_glare": {
+      "name": "Footlight Glare",
+      "description": "Bright footlights briefly distract the actors.",
+      "countermeasures": "Compatible stagecraft and resistance reduce this temporary shared exposure.",
+      "status": "overwhelmed",
+      "duration": 1,
+      "interval": 6,
+      "resistance_type": "radiant",
+      "class_protection": {
+        "stage_actor": 0.22,
+        "ringmaster": 0.22
+      },
+      "species_protection": {
+        "illusionborn": 0.22
+      },
+      "resource_penalty": 0,
+      "damage_modifiers": {
+        "radiant": 0.05
+      }
+    }
+  },
+  "scenes": {
+    "mirror_realm": "mirror_shard",
+    "hall_of_mirrors": "mirror_shard",
+    "shadow_theatre": "shadow_drift",
+    "abandoned_theatre": "shadow_drift",
+    "lantern_village": "lantern_haze",
+    "fortune_teller_caravan": "lantern_haze",
+    "clockwork_workshop": "gear_stutter",
+    "prop_workshop": "gear_stutter",
+    "marionette_theatre": "string_snag",
+    "grand_circus_tent": "footlight_glare",
+    "carnival_grounds": "footlight_glare"
+  }
+}

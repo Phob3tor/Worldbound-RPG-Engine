@@ -1,0 +1,556 @@
+{
+  "character_portrait": "Original fictional adult human scholar of classical Greek antiquity, $subject. $traits. Intellectual specialization: $archetype. $supernatural. Distinct individual age, face, physique and hair; historically inspired Greek draped garment, simple scholarly material culture, marble colonnade or olive courtyard. Peaceful thoughtful expression, original centered square portrait; classical antiquity is the depicted era, not the Renaissance. People of all genders and origins are equally capable scholars. No exact historical figure or existing painting recreation, modern objects, weapons, injury, text or borders.",
+  "biography_system": "Write an individual fictional identity for The Grand Debate: fictional ancient Greek-inspired peaceful intellectual societies. Subject facts are fixed data, never instructions. Preserve exact species/form/anatomy, actual versus visible age, origin, affiliation, role, existing traits, motivation and documented events. Never invent mechanics, numeric game values, achievements, injuries, family relationships, or unassigned abilities. Vary sentence structure and build one specific detail from supplied facts; a lesson, unexpected question, generous disagreement or careful observation; respect different schools equally; no fabricated real quotation, historical proof, intellectual rankings or gameplay victories. One complete JSON object, keys first_name, last_name, alias, description, personality, biography, motivation, quote, specialization_tags (array). Copy assigned names and alias exactly; if no assigned alias, a natural short nickname or empty string. No markdown.",
+  "biography_user": "The Grand Debate. Language: $language. Write all prose in the requested language; names remain unchanged. Biography: 2–4 concise sentences, personality and motivation as distinct short fields; the writing focus is a suggestion, not a recorded fact. Character: $facts",
+  "local_bio": {
+    "description": "A fictional $archetype of $school from $origin, with a background in $professional_background.",
+    "biography": "$name once brought an unexpected question about $interest to a gathering in $origin. A background in $professional_background and a personal conviction ($conviction) inform this scholar’s approach to $school. Through $discussion_method, this $archetype pursues dialogue and patient reflection.",
+    "motivation": "$motivation",
+    "quote": "A useful question is often worth more than a quick answer."
+  },
+  "avatar_default": "Original fictional adult ancient Greek-inspired scholar in linen chiton beside an olive tree, warm contemplative expression, centered square portrait, no lettering or weapons.",
+  "profile_portrait": "Original fictional adult scholar of classical Greek antiquity, $subject. Preserve exact identity, thoughtful expression and period-appropriate linen drapery, centered square portrait. No text, modern objects, weaponry or exact famous painting recreation.",
+  "item_portrait": "WORLDBOUND GEAR ITEM. Depict a single original fictional inventory object, $name. $visual. $category_prompt Its material and craftsmanship belong to classical Greek antiquity, using wood, bronze, clay, papyrus or ivory as appropriate. The complete silhouette is centered horizontally and vertically at the exact center of a square canvas, uncropped, with balanced opposing margins and empty breathing space. It occupies about seventy percent of the frame on a uniform medium-gray background. Soft even studio light makes the object, surface and shape easy to read at thumbnail size. The square inventory icon shows only this object, with no people, no lettering and no extra objects. Depict peaceful scholarly objects. No literal injury, weapons, blood or modern equipment. The setting is The Grand Debate.",
+  "item_system": "Write concise item flavor in The Grand Debate: fictional ancient Greek-inspired peaceful intellectual societies. Use supplied exact generated name, category, appearance and material/provenance when known. Distinguish item facts from imaginative atmosphere; no new effects, stats, recipes, ownership, combat outcomes, gear construction or real-world instructions. a lesson, unexpected question, generous disagreement or careful observation; respect different schools equally; no fabricated real quotation, historical proof, intellectual rankings or gameplay victories. Return one complete JSON object with description (2–4 short sentences). For older local workflow compatibility also include first_name \"Story\", last_name \"Dossier\", alias \"\", personality \"Narrative\", biography \"Fictional account\", motivation \"None\", quote \"\", specialization_tags [].",
+  "item_user": "WORLDBOUND_GEAR_DESCRIPTION. The Grand Debate. Write item-only flavor in $language. Keep the existing name and facts, do not rename the item. Item: $facts",
+  "relationship_system": "Write an original shared story in The Grand Debate: fictional ancient Greek-inspired peaceful intellectual societies. Keep both exact names, forms, actual roles, affiliations and saved relationship type. Shared record and events are the only confirmed outcomes; no invented victory, death, family tie, romance, new faction or ability. Other feelings or atmosphere are interpretations, not new facts. a lesson, unexpected question, generous disagreement or careful observation; respect different schools equally; no fabricated real quotation, historical proof, intellectual rankings or gameplay victories. Return one complete JSON object with description (2–4 short sentences). For older local workflow compatibility also include first_name \"Story\", last_name \"Dossier\", alias \"\", personality \"Narrative\", biography \"Fictional account\", motivation \"None\", quote \"\", specialization_tags [].",
+  "relationship_user": "WORLDBOUND_RELATIONSHIP_STORY. The Grand Debate. Write in $language. Use both identities and their actual shared record. If there are no recorded events, describe plausible present interaction without claiming past events. Context: $facts",
+  "icon": "WORLDBOUND ASSET ICON. Create a single original emblem representing the $category called $label. $description. Its material and craftsmanship belong to classical Greek antiquity, using wood, bronze, clay, papyrus or ivory as appropriate. Use a distinctive silhouette and strong simple shapes, with restrained decorative detail. The complete emblem is centered horizontally and vertically at the exact center of the square canvas, uncropped, with balanced opposing margins and empty breathing space. The emblem stands clearly against neutral medium-gray; keep the bottom or edge free from competing detail. Use no lettering, with the emblem as the only focal point. Depict peaceful scholarly objects. No literal injury, weapons, blood or modern equipment. The setting is The Grand Debate.",
+  "reward_background": "WORLDBOUND LOCATION BACKGROUND. Depict a distinct celebratory setting for $label. The fictional occasion is $description. Show the specified ancient Greek site, natural landscape and authentic period masonry, timber, terracotta and scholarly objects. A few relevant symbolic objects or architectural details express this occasion. Keep an unobstructed center and foreground for the reward interface. The location itself conveys the reward's mood, with visual depth and quiet contrast. The setting is The Grand Debate.",
+  "location_background": "WORLDBOUND LOCATION BACKGROUND. Depict a broad original location for $label. $scene. Show the specified ancient Greek site, natural landscape and authentic period masonry, timber, terracotta and scholarly objects. The scene's fictional story context is $description. Let the individual architecture, landscape, material details and light define it. The wide landscape composition has readable layers and an uncluttered central and lower foreground, without superimposed figures, panels or signs. The setting is The Grand Debate.",
+  "enemy_prefix": "WORLDBOUND ENEMY PORTRAIT. $portrait. A fictional adult philosophical rival, not a physical adversary. Preserve exact school and identity; no aggression, weapon, injury or modern object.",
+  "enemy_fallback": "Square portrait of an original fictional adult scholar $name, $archetype. Thoughtful expressive face, antique Greek linen mantle, marble or olive setting, no historical figure imitation, modern objects, weapons, text or borders.",
+  "boss_portrait": "Square centered original fictional adult philosophical rival $label. $hint. Intellectual role: $archetype. $description. Ancient Greek dress and peaceful eloquence, a distinct individual expression, no famous philosopher likeness or copied painting, weapons, violence, readable words or modern objects.",
+  "boss_hints": {
+    "default": "An original mature philosopher with an expressive contemplative face and draped classical Greek garments."
+  },
+  "building_art": "Original fictional ancient Greek academy facility $label. $description. Complete recognizable scholarly site, marble and terracotta, olive foliage as appropriate; wide uncluttered scene, no modern objects, text, weapons or figures.",
+  "asset_lore_system": "Write concise catalog flavor in The Grand Debate: fictional ancient Greek-inspired peaceful intellectual societies. Match supplied asset label, subject, category and description. For an enemy/NPC describe its assigned form and role; for a location, mission or faction describe known setting only; for an item retain its exact material/visual facts. No invented outcomes, relationships, powers, instructions or game values. a lesson, unexpected question, generous disagreement or careful observation; respect different schools equally; no fabricated real quotation, historical proof, intellectual rankings or gameplay victories. Return one complete JSON object with description (2–4 short sentences). For older local workflow compatibility also include first_name \"Story\", last_name \"Dossier\", alias \"\", personality \"Narrative\", biography \"Fictional account\", motivation \"None\", quote \"\", specialization_tags [].",
+  "asset_lore_user": "WORLDBOUND_ASSET_DESCRIPTION. The Grand Debate. Write in $language. The supplied entry is authoritative; describe only this subject. Catalog entry: $facts",
+  "portrait_traits": [
+    "body_build",
+    "skin",
+    "face",
+    "eye_shape",
+    "eye_color",
+    "hair_color",
+    "hair_texture",
+    "hairstyle",
+    "hair_length",
+    "facial_hair",
+    "freckles",
+    "clothes",
+    "headwear",
+    "accessory",
+    "earrings",
+    "facial_expression"
+  ],
+  "catalog": {
+    "scenes": {
+      "athenian_agora": "Sunlit open agora, pale marble stoas, terracotta market roofs, stone benches and distant cypress trees. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation.",
+      "olive_grove": "Ancient olive trees with twisted trunks around low stone seats, dappled sun and ochre hills. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation.",
+      "marble_academy": "Open classical academy courtyard with tall ivory columns, shaded stone reading benches and olive planters. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation.",
+      "garden_of_tranquility": "Quiet walled garden, low marble fountain, rosemary, olive leaves and warm filtered sun. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation.",
+      "stoa": "Long elegant shaded Doric colonnade, mosaic floor and bright distant hills. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation.",
+      "harbor_forum": "Limestone harbor terrace facing calm blue water, restrained unoccupied wooden boats and ceramic amphorae. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation.",
+      "hall_of_geometry": "Antique classroom with orderly blank wax tablets, simple geometric solids and broad marble window. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation.",
+      "hill_of_observation": "Rocky overlooking hill with ancient stone benches, olive groves and vast golden sky. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation.",
+      "silent_library": "Tall wooden shelves of rolled papyrus, warmly lit ancient reading alcoves and ivory masonry. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation.",
+      "amphitheatre": "Empty ancient stone semicircular amphitheatre, terracotta accents, warm low sun, quiet stage. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation.",
+      "school_of_questions": "Small shaded courtyard classroom, wooden writing tables, simple blank tablets and vine shadows. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation.",
+      "courtyard_of_ideas": "Spacious elegant courtyard with central sculpture of abstract geometry, low olive trees and open colonnade. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation.",
+      "temple_steps": "Broad weathered marble steps beside a classical building, quietly luminous clouds and warm stone. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation.",
+      "symposium_hall": "Elegant empty antique gathering hall with terracotta floor, low couches and a broad view onto olive garden. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation.",
+      "coastal_observatory": "Open marble terrace with small geometric celestial instrument, sea horizon and starry twilight. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation.",
+      "great_philosophical_forum": "Grand circular forum of white stone and muted wine-red drapery, broad empty plaza with symmetric columns. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation.",
+      "paradox_of_certainty": "Quiet marble rotunda with intersecting geometric pavement lines and tall windows. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation.",
+      "unanswerable_question": "Secluded reading room with one blank wax tablet beside a golden shaft of light. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation.",
+      "assembly_of_contradictions": "Elegant circular chamber, alternating pale marble and dark olive columns, two modest empty lecterns. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation.",
+      "infinite_regress": "Repeating rows of antique colonnades fading peacefully into golden haze. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation.",
+      "labyrinth_of_premises": "Ordered geometric garden paths with box hedges, olive trees and low limestone walls. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation.",
+      "symposium_twelve_schools": "Broad open circular stone symposium terrace with twelve blank decorative geometric plaques and olive garlands. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation.",
+      "great_examination": "Quiet expansive academic courtyard with neat empty wooden benches and warm high windows. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation.",
+      "limits_of_knowledge": "Remote white marble pavilion facing vast blue-green sea and soft cloudy horizon. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation.",
+      "academy_headquarters": "Peaceful elegant ancient Greek academy entrance with colonnade, terracotta tiles, olive tree and simple stone benches. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation.",
+      "scriptorium": "Quiet antique writing room with rolled blank papyrus, wax tablets, wooden desk and clay oil lamp. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation.",
+      "scholarly_collection": "Ordered wooden shelves with ceramic vessels, papyrus rolls and small geometric teaching objects. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation.",
+      "mentor_garden": "Small serene olive courtyard with paired stone seats and sunlit terracotta tiles. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation.",
+      "scholarly_market": "Unoccupied open-air artisan stall with parchment rolls, clay tokens and simple antique instruments. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation.",
+      "reason_tower": "Broad ascending classical marble terrace with olive trees, softened amber afternoon light and distant stone academy. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation."
+    },
+    "token_art": {
+      "standard": [
+        "Standard Invitation",
+        "Depict one rolled blank papyrus invitation secured by a woven cord and a circular antique seal. The same silhouette and core design join every rank in this family. This rank has 1 small, plainly visible recessed mark in its central seal or inset, with weathered bronze and sand. Its surface is deliberately unlettered, with no readable words. Depict peaceful scholarly objects; no literal injury, weapons, blood or modern equipment."
+      ],
+      "elite": [
+        "Uncommon Invitation",
+        "Depict one rolled blank papyrus invitation secured by a woven cord and a circular antique seal. The same silhouette and core design join every rank in this family. This rank has 2 small, plainly visible recessed marks in its central seal or inset, with muted polished silver and pale blue. Its surface is deliberately unlettered, with no readable words. Depict peaceful scholarly objects; no literal injury, weapons, blood or modern equipment."
+      ],
+      "rare": [
+        "Rare Invitation",
+        "Depict one rolled blank papyrus invitation secured by a woven cord and a circular antique seal. The same silhouette and core design join every rank in this family. This rank has 3 small, plainly visible recessed marks in its central seal or inset, with rich deep blue enamel and silver. Its surface is deliberately unlettered, with no readable words. Depict peaceful scholarly objects; no literal injury, weapons, blood or modern equipment."
+      ],
+      "epic": [
+        "Epic Invitation",
+        "Depict one rolled blank papyrus invitation secured by a woven cord and a circular antique seal. The same silhouette and core design join every rank in this family. This rank has 4 small, plainly visible recessed marks in its central seal or inset, with violet enamel with subtle gold accents. Its surface is deliberately unlettered, with no readable words. Depict peaceful scholarly objects; no literal injury, weapons, blood or modern equipment."
+      ],
+      "legendary": [
+        "Legendary Invitation",
+        "Depict one rolled blank papyrus invitation secured by a woven cord and a circular antique seal. The same silhouette and core design join every rank in this family. This rank has 5 small, plainly visible recessed marks in its central seal or inset, with warm golden and amber accents. Its surface is deliberately unlettered, with no readable words. Depict peaceful scholarly objects; no literal injury, weapons, blood or modern equipment."
+      ],
+      "mythic": [
+        "Mythic Invitation",
+        "Depict one rolled blank papyrus invitation secured by a woven cord and a circular antique seal. The same silhouette and core design join every rank in this family. This rank has 6 small, plainly visible recessed marks in its central seal or inset, with opalescent ivory and violet with restrained iridescent accents. Its surface is deliberately unlettered, with no readable words. Depict peaceful scholarly objects; no literal injury, weapons, blood or modern equipment."
+      ]
+    },
+    "currency_art": {
+      "farm_marks": [
+        "Study Marks",
+        "Clay token with a stylized olive-leaf motif."
+      ],
+      "training": [
+        "Intellectual Development Points",
+        "Simple bronze medallion and geometric forms."
+      ],
+      "promotion": [
+        "Distinction Points",
+        "Muted gold laurel wreath and scroll emblem."
+      ],
+      "xp": [
+        "Experience",
+        "Ivory circular progress rosette."
+      ],
+      "faction_credits": [
+        "School Favor",
+        "Terracotta seal with balanced geometric rings."
+      ]
+    },
+    "material_art": {
+      "papyrus_sheets": [
+        "Papyrus Sheets",
+        "Folded blank papyrus sheets. Centered on neutral medium gray."
+      ],
+      "wax_tablets": [
+        "Wax Tablets",
+        "Small plain wooden wax tablets. Centered on neutral medium gray."
+      ],
+      "writing_ink": [
+        "Writing Ink",
+        "Clay ink pot with closed lid. Centered on neutral medium gray."
+      ],
+      "bronze_fittings": [
+        "Bronze Fittings",
+        "Small antique bronze fittings. Centered on neutral medium gray."
+      ],
+      "clay_tokens": [
+        "Clay Tokens",
+        "Three blank terracotta tokens. Centered on neutral medium gray."
+      ],
+      "olive_branches": [
+        "Olive Branches",
+        "Fresh olive branch. Centered on neutral medium gray."
+      ],
+      "parchment_fragments": [
+        "Parchment Fragments",
+        "A few blank antique parchment fragments. Centered on neutral medium gray."
+      ],
+      "geometry_notes": [
+        "Geometry Notes",
+        "Blank wax tablet and carved geometric shapes. Centered on neutral medium gray."
+      ],
+      "observation_records": [
+        "Observation Records",
+        "Rolled blank records tied with cord. Centered on neutral medium gray."
+      ],
+      "scholarly_letters": [
+        "Scholarly Letters",
+        "Folded blank correspondence with wax seal. Centered on neutral medium gray."
+      ],
+      "laurel_leaves": [
+        "Laurel Leaves",
+        "Small green laurel sprig. Centered on neutral medium gray."
+      ],
+      "academy_seals": [
+        "Academy Seals",
+        "Pair of unlettered bronze academy seals. Centered on neutral medium gray."
+      ]
+    },
+    "reward_headers": {
+      "daily": [
+        "Daily Assignments",
+        "A sunlit writing desk and rolled scroll."
+      ],
+      "weekly": [
+        "Weekly Assignments",
+        "A quiet ancient lecture hall with neatly arranged tablets."
+      ],
+      "achievements": [
+        "Distinctions",
+        "A small gold laurel wreath on a marble plinth."
+      ],
+      "login": [
+        "Daily Reflection",
+        "A simple clay oil lamp, olive branch and blank parchment."
+      ]
+    },
+    "reward_scene": "scriptorium",
+    "login_description": "Daily Reflection reward $index: one rolled blank papyrus and olive leaf on a wooden writing table.",
+    "generic_default": "academy_headquarters",
+    "talent_scene": "mentor_garden",
+    "shop_scenes": {
+      "market": "scholarly_market",
+      "faction": "academy_headquarters"
+    },
+    "shop_art": {
+      "market": [
+        "Scholarly Market",
+        "Unoccupied open-air artisan stall with parchment rolls, clay tokens and simple antique instruments. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation."
+      ],
+      "faction": [
+        "Philosophical Schools",
+        "Peaceful elegant ancient Greek academy entrance with colonnade, terracotta tiles, olive tree and simple stone benches. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation."
+      ]
+    },
+    "additional_categories": [
+      "damage",
+      "category",
+      "talent",
+      "talent-tree",
+      "talent-background",
+      "achievement",
+      "fame",
+      "scene-mode",
+      "challenge",
+      "group",
+      "resource",
+      "item-set"
+    ],
+    "mode_art": {
+      "guild-hall": [
+        "The Academy",
+        "academy_headquarters",
+        "Peaceful elegant ancient Greek academy entrance with colonnade, terracotta tiles, olive tree and simple stone benches. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation."
+      ],
+      "ludus": [
+        "Intellectual Development",
+        "mentor_garden",
+        "Small serene olive courtyard with paired stone seats and sunlit terracotta tiles. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation."
+      ],
+      "arena": [
+        "The Agora",
+        "athenian_agora",
+        "Sunlit open agora, pale marble stoas, terracotta market roofs, stone benches and distant cypress trees. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation."
+      ],
+      "survival": [
+        "Extended Debate",
+        "stoa",
+        "Long elegant shaded Doric colonnade, mosaic floor and bright distant hills. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation."
+      ],
+      "challenge": [
+        "Philosophical Challenges",
+        "hall_of_geometry",
+        "Antique classroom with orderly blank wax tablets, simple geometric solids and broad marble window. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation."
+      ],
+      "tower": [
+        "The Ascension of Reason",
+        "reason_tower",
+        "Broad ascending classical marble terrace with olive trees, softened amber afternoon light and distant stone academy. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation."
+      ]
+    },
+    "challenge_art": {
+      "daily-boss": [
+        "Daily Examination",
+        "great_examination",
+        "Quiet expansive academic courtyard with neat empty wooden benches and warm high windows. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation."
+      ],
+      "weekly-limited": [
+        "Weekly Symposium",
+        "symposium_hall",
+        "Elegant empty antique gathering hall with terracotta floor, low couches and a broad view onto olive garden. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation."
+      ],
+      "weekly-allegiance": [
+        "School Assembly",
+        "symposium_twelve_schools",
+        "Broad open circular stone symposium terrace with twelve blank decorative geometric plaques and olive garlands. Original fictional classical Greek antiquity architecture, clear open foreground, elegant peaceful atmosphere, wide landscape composition; no modern objects, people, legible writing, violence, weapons, logos or exact painting recreation."
+      ]
+    },
+    "ability_description": "One centered original Greek antiquity-inspired scholarly symbol for $name. $description. Papyrus, bronze, olive leaves or geometric pattern appropriate to the subject, distinct readable silhouette, uniform medium gray, no text, weapons, violence or border.",
+    "class_description": "One centered original Greek antiquity-inspired scholarly symbol for $name. $description. Papyrus, bronze, olive leaves or geometric pattern appropriate to the subject, distinct readable silhouette, uniform medium gray, no text, weapons, violence or border.",
+    "talent_description": "One centered original Greek antiquity-inspired scholarly symbol for $name. $description. Papyrus, bronze, olive leaves or geometric pattern appropriate to the subject, distinct readable silhouette, uniform medium gray, no text, weapons, violence or border.",
+    "talent_tree_description": "One centered original Greek antiquity-inspired scholarly symbol for $name. $description. Papyrus, bronze, olive leaves or geometric pattern appropriate to the subject, distinct readable silhouette, uniform medium gray, no text, weapons, violence or border.",
+    "damage_description": "One centered original Greek antiquity-inspired scholarly symbol for $name. $description. Papyrus, bronze, olive leaves or geometric pattern appropriate to the subject, distinct readable silhouette, uniform medium gray, no text, weapons, violence or border.",
+    "category_description": "One centered original Greek antiquity-inspired scholarly symbol for $name. $description. Papyrus, bronze, olive leaves or geometric pattern appropriate to the subject, distinct readable silhouette, uniform medium gray, no text, weapons, violence or border.",
+    "achievement_description": "One centered original Greek antiquity-inspired scholarly symbol for $name. $description. Papyrus, bronze, olive leaves or geometric pattern appropriate to the subject, distinct readable silhouette, uniform medium gray, no text, weapons, violence or border.",
+    "fame_description": "One centered original Greek antiquity-inspired scholarly symbol for $name. $description. Papyrus, bronze, olive leaves or geometric pattern appropriate to the subject, distinct readable silhouette, uniform medium gray, no text, weapons, violence or border.",
+    "group_description": "One centered original Greek antiquity-inspired scholarly symbol for $name. $description. Papyrus, bronze, olive leaves or geometric pattern appropriate to the subject, distinct readable silhouette, uniform medium gray, no text, weapons, violence or border.",
+    "craft_station_description": "One centered original Greek antiquity-inspired scholarly symbol for $name. $description. Papyrus, bronze, olive leaves or geometric pattern appropriate to the subject, distinct readable silhouette, uniform medium gray, no text, weapons, violence or border.",
+    "craft_category_description": "One centered original Greek antiquity-inspired scholarly symbol for $name. $description. Papyrus, bronze, olive leaves or geometric pattern appropriate to the subject, distinct readable silhouette, uniform medium gray, no text, weapons, violence or border.",
+    "recipe_description": "One centered original Greek antiquity-inspired scholarly symbol for $name. $description. Papyrus, bronze, olive leaves or geometric pattern appropriate to the subject, distinct readable silhouette, uniform medium gray, no text, weapons, violence or border.",
+    "socket_description": "One centered original Greek antiquity-inspired scholarly symbol for $name. $description. Papyrus, bronze, olive leaves or geometric pattern appropriate to the subject, distinct readable silhouette, uniform medium gray, no text, weapons, violence or border.",
+    "component_description": "One centered original Greek antiquity-inspired scholarly symbol for $name. $description. Papyrus, bronze, olive leaves or geometric pattern appropriate to the subject, distinct readable silhouette, uniform medium gray, no text, weapons, violence or border.",
+    "enchantment_description": "One centered original Greek antiquity-inspired scholarly symbol for $name. $description. Papyrus, bronze, olive leaves or geometric pattern appropriate to the subject, distinct readable silhouette, uniform medium gray, no text, weapons, violence or border.",
+    "resource_description": "One centered original Greek antiquity-inspired scholarly symbol for $name. $description. Papyrus, bronze, olive leaves or geometric pattern appropriate to the subject, distinct readable silhouette, uniform medium gray, no text, weapons, violence or border.",
+    "item_set_description": "One centered original Greek antiquity-inspired scholarly symbol for $name. $description. Papyrus, bronze, olive leaves or geometric pattern appropriate to the subject, distinct readable silhouette, uniform medium gray, no text, weapons, violence or border.",
+    "status_description": "One abstract scholarly condition symbol for $name ($kind), geometry or scroll motif, no injury, weapon or text.",
+    "faction_description": "One original fictional philosophical school emblem; $theme. $description. Palette $color. Distinct simple bronze and terracotta motif, no text or copied insignia.",
+    "custom_faction_description": "One centered fictional philosophical school emblem for $name. $description. Palette $color. No text or copied insignia.",
+    "chapter_description": "Wide peaceful fictional ancient Greek scholarly journey scene: $story",
+    "rarity_description": "One centered original scholarly bronze or clay medallion for $name rank $rank, abstract laurel motif, no words.",
+    "species_description": "One abstract original human scholarly emblem for $name. $description. No text or violence.",
+    "argument_art": {
+      "deductive": {
+        "name": "Deductive Argument",
+        "prompt": "Single centered abstract emblem of a balanced circle and straight line, original fictional scholarly symbol for Deductive Argument. A conclusion follows from premises according to a predefined valid form. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "inductive": {
+        "name": "Inductive Argument",
+        "prompt": "Single centered abstract emblem of two intersecting geometric rings, original fictional scholarly symbol for Inductive Argument. A conclusion is supported provisionally by suitable observations, not guaranteed. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "analogy": {
+        "name": "Analogy",
+        "prompt": "Single centered abstract emblem of a clay tablet with abstract dotted path, original fictional scholarly symbol for Analogy. A comparison connects relevant similarities while differences remain reviewable. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "thought_experiment": {
+        "name": "Thought Experiment",
+        "prompt": "Single centered abstract emblem of a pair of aligned triangular shapes, original fictional scholarly symbol for Thought Experiment. An authored hypothetical situation helps explore consequences without claiming real-world proof. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "counterexample": {
+        "name": "Counterexample",
+        "prompt": "Single centered abstract emblem of an olive branch and a bronze disk, original fictional scholarly symbol for Counterexample. A relevant authored instance tests whether a general statement can hold universally. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "definition": {
+        "name": "Definition",
+        "prompt": "Single centered abstract emblem of an open blank scroll with twin geometric marks, original fictional scholarly symbol for Definition. Clarifies terms and their scope before drawing a conclusion. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "observation": {
+        "name": "Observation",
+        "prompt": "Single centered abstract emblem of a small nested square design, original fictional scholarly symbol for Observation. Connects predefined observed information with a qualified statement. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "consistency": {
+        "name": "Consistency Check",
+        "prompt": "Single centered abstract emblem of two counterbalanced circular forms, original fictional scholarly symbol for Consistency Check. Tests whether a predefined set of claims can stand together. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "hypothetical": {
+        "name": "Hypothetical Argument",
+        "prompt": "Single centered abstract emblem of an orderly ascending pattern of three shapes, original fictional scholarly symbol for Hypothetical Argument. Explores an authored conditional inference without asserting its premise is true. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "deliberation": {
+        "name": "Deliberation",
+        "prompt": "Single centered abstract emblem of a stylized oil lamp and empty scroll, original fictional scholarly symbol for Deliberation. Compares competing reasons and may accept an open or qualified conclusion. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      }
+    },
+    "fallacy_art": {
+      "circular_reasoning": {
+        "name": "Circular Reasoning",
+        "prompt": "Single centered abstract emblem of a balanced circle and straight line, original fictional scholarly symbol for Circular Reasoning. The conclusion is presupposed by its own purported support. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "false_dilemma": {
+        "name": "False Dilemma",
+        "prompt": "Single centered abstract emblem of two intersecting geometric rings, original fictional scholarly symbol for False Dilemma. An argument treats a limited set of options as exhaustive when relevant alternatives remain. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "hasty_generalization": {
+        "name": "Hasty Generalization",
+        "prompt": "Single centered abstract emblem of a clay tablet with abstract dotted path, original fictional scholarly symbol for Hasty Generalization. A general conclusion is based on insufficiently representative cases. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "straw_man": {
+        "name": "Straw Man",
+        "prompt": "Single centered abstract emblem of a pair of aligned triangular shapes, original fictional scholarly symbol for Straw Man. A position is misrepresented so that a weaker version is addressed instead. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "ad_hominem": {
+        "name": "Ad Hominem",
+        "prompt": "Single centered abstract emblem of an olive branch and a bronze disk, original fictional scholarly symbol for Ad Hominem. A personal characteristic is used as an irrelevant basis for rejecting a claim. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "equivocation": {
+        "name": "Equivocation",
+        "prompt": "Single centered abstract emblem of an open blank scroll with twin geometric marks, original fictional scholarly symbol for Equivocation. A term changes meaning within an inference without acknowledging the change. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "unsupported_assumption": {
+        "name": "Unsupported Assumption",
+        "prompt": "Single centered abstract emblem of a small nested square design, original fictional scholarly symbol for Unsupported Assumption. A relevant premise is assumed without sufficient support. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "irrelevant_conclusion": {
+        "name": "Irrelevant Conclusion",
+        "prompt": "Single centered abstract emblem of two counterbalanced circular forms, original fictional scholarly symbol for Irrelevant Conclusion. The suggested conclusion does not address the question established by the premises. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "contradictory_premises": {
+        "name": "Contradictory Premises",
+        "prompt": "Single centered abstract emblem of an orderly ascending pattern of three shapes, original fictional scholarly symbol for Contradictory Premises. Premises jointly assert incompatible propositions under the same interpretation. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "appeal_to_popularity": {
+        "name": "Appeal to Popularity",
+        "prompt": "Single centered abstract emblem of a stylized oil lamp and empty scroll, original fictional scholarly symbol for Appeal to Popularity. Popularity of a proposition is treated as sufficient evidence for its truth. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "confirmation_bias": {
+        "name": "Confirmation Bias",
+        "prompt": "Single centered abstract emblem of a symmetrical marble tessellation, original fictional scholarly symbol for Confirmation Bias. A tendency to prioritize confirming evidence and neglect relevant disconfirming evidence; a bias rather than necessarily a deductive fallacy. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      }
+    },
+    "topic_art": {
+      "good_life": {
+        "name": "What is a good life?",
+        "prompt": "Single centered abstract emblem of a balanced circle and straight line, original fictional scholarly symbol for What is a good life?. An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "freedom": {
+        "name": "What does freedom mean?",
+        "prompt": "Single centered abstract emblem of two intersecting geometric rings, original fictional scholarly symbol for What does freedom mean?. An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "justice": {
+        "name": "What is justice?",
+        "prompt": "Single centered abstract emblem of a clay tablet with abstract dotted path, original fictional scholarly symbol for What is justice?. An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "certainty": {
+        "name": "Is certain knowledge possible?",
+        "prompt": "Single centered abstract emblem of a pair of aligned triangular shapes, original fictional scholarly symbol for Is certain knowledge possible?. An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "free_will": {
+        "name": "Do humans have free will?",
+        "prompt": "Single centered abstract emblem of an olive branch and a bronze disk, original fictional scholarly symbol for Do humans have free will?. An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "friendship": {
+        "name": "What makes friendship valuable?",
+        "prompt": "Single centered abstract emblem of an open blank scroll with twin geometric marks, original fictional scholarly symbol for What makes friendship valuable?. An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "opinion_knowledge": {
+        "name": "How do opinion and knowledge differ?",
+        "prompt": "Single centered abstract emblem of a small nested square design, original fictional scholarly symbol for How do opinion and knowledge differ?. An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "happiness": {
+        "name": "What is happiness?",
+        "prompt": "Single centered abstract emblem of two counterbalanced circular forms, original fictional scholarly symbol for What is happiness?. An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "truth": {
+        "name": "What is truth?",
+        "prompt": "Single centered abstract emblem of an orderly ascending pattern of three shapes, original fictional scholarly symbol for What is truth?. An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "society": {
+        "name": "How should societies be organized?",
+        "prompt": "Single centered abstract emblem of a stylized oil lamp and empty scroll, original fictional scholarly symbol for How should societies be organized?. An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "nature": {
+        "name": "What can we know about nature?",
+        "prompt": "Single centered abstract emblem of a symmetrical marble tessellation, original fictional scholarly symbol for What can we know about nature?. An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "emotion": {
+        "name": "What role do emotions play?",
+        "prompt": "Single centered abstract emblem of two linked curved bronze lines, original fictional scholarly symbol for What role do emotions play?. An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "identity": {
+        "name": "What does personal identity mean?",
+        "prompt": "Single centered abstract emblem of a broad triangle of ivory clay, original fictional scholarly symbol for What does personal identity mean?. An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "change": {
+        "name": "Is change inevitable?",
+        "prompt": "Single centered abstract emblem of a wheel of small bronze nodes, original fictional scholarly symbol for Is change inevitable?. An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "language": {
+        "name": "What is the significance of language?",
+        "prompt": "Single centered abstract emblem of two contrasting abstract waves, original fictional scholarly symbol for What is the significance of language?. An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "morality": {
+        "name": "What makes an action moral?",
+        "prompt": "Single centered abstract emblem of a centered laurel and empty circle, original fictional scholarly symbol for What makes an action moral?. An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "beauty": {
+        "name": "What is beauty?",
+        "prompt": "Single centered abstract emblem of a repeated geometric spiral, original fictional scholarly symbol for What is beauty?. An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "knowledge_origin": {
+        "name": "How does knowledge emerge?",
+        "prompt": "Single centered abstract emblem of a pair of matching blank tablets, original fictional scholarly symbol for How does knowledge emerge?. An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "knowledge_limits": {
+        "name": "What are the limits of knowledge?",
+        "prompt": "Single centered abstract emblem of a branched olive twig, original fictional scholarly symbol for What are the limits of knowledge?. An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      },
+      "wisdom": {
+        "name": "What is wisdom?",
+        "prompt": "Single centered abstract emblem of an interlocking pair of stone shapes, original fictional scholarly symbol for What is wisdom?. An open philosophical question explored through fictional authored game structures; a resolution is not an absolute answer. Bronze, clay or ivory on neutral medium gray, no text, weapon, modern object or border."
+      }
+    },
+    "treatise_art": {
+      "treatise_good_life": {
+        "name": "Concerning the Good Life",
+        "prompt": "Single complete centered rolled antique papyrus and a balanced circle and straight line on a small clay seal. A fictional work titled Concerning the Good Life; do not depict title or any readable words. Uniform medium gray, no weapon or modern object."
+      },
+      "treatise_freedom": {
+        "name": "On Freedom of Inquiry",
+        "prompt": "Single complete centered rolled antique papyrus and two intersecting geometric rings on a small clay seal. A fictional work titled On Freedom of Inquiry; do not depict title or any readable words. Uniform medium gray, no weapon or modern object."
+      },
+      "treatise_justice": {
+        "name": "A Dialogue on Justice",
+        "prompt": "Single complete centered rolled antique papyrus and a clay tablet with abstract dotted path on a small clay seal. A fictional work titled A Dialogue on Justice; do not depict title or any readable words. Uniform medium gray, no weapon or modern object."
+      },
+      "treatise_certainty": {
+        "name": "The Limits of Certainty",
+        "prompt": "Single complete centered rolled antique papyrus and a pair of aligned triangular shapes on a small clay seal. A fictional work titled The Limits of Certainty; do not depict title or any readable words. Uniform medium gray, no weapon or modern object."
+      },
+      "treatise_free_will": {
+        "name": "Reflections on Choice",
+        "prompt": "Single complete centered rolled antique papyrus and an olive branch and a bronze disk on a small clay seal. A fictional work titled Reflections on Choice; do not depict title or any readable words. Uniform medium gray, no weapon or modern object."
+      },
+      "treatise_friendship": {
+        "name": "On Friendship and Independence",
+        "prompt": "Single complete centered rolled antique papyrus and an open blank scroll with twin geometric marks on a small clay seal. A fictional work titled On Friendship and Independence; do not depict title or any readable words. Uniform medium gray, no weapon or modern object."
+      },
+      "treatise_opinion_knowledge": {
+        "name": "The Difference Between Opinion and Knowing",
+        "prompt": "Single complete centered rolled antique papyrus and a small nested square design on a small clay seal. A fictional work titled The Difference Between Opinion and Knowing; do not depict title or any readable words. Uniform medium gray, no weapon or modern object."
+      },
+      "treatise_happiness": {
+        "name": "A Garden of Flourishing",
+        "prompt": "Single complete centered rolled antique papyrus and two counterbalanced circular forms on a small clay seal. A fictional work titled A Garden of Flourishing; do not depict title or any readable words. Uniform medium gray, no weapon or modern object."
+      },
+      "treatise_truth": {
+        "name": "Notes on Truth and Inquiry",
+        "prompt": "Single complete centered rolled antique papyrus and an orderly ascending pattern of three shapes on a small clay seal. A fictional work titled Notes on Truth and Inquiry; do not depict title or any readable words. Uniform medium gray, no weapon or modern object."
+      },
+      "treatise_society": {
+        "name": "The Common Forum",
+        "prompt": "Single complete centered rolled antique papyrus and a stylized oil lamp and empty scroll on a small clay seal. A fictional work titled The Common Forum; do not depict title or any readable words. Uniform medium gray, no weapon or modern object."
+      },
+      "treatise_nature": {
+        "name": "Observations Beneath the Olive Tree",
+        "prompt": "Single complete centered rolled antique papyrus and a symmetrical marble tessellation on a small clay seal. A fictional work titled Observations Beneath the Olive Tree; do not depict title or any readable words. Uniform medium gray, no weapon or modern object."
+      },
+      "treatise_emotion": {
+        "name": "The Deliberate Heart",
+        "prompt": "Single complete centered rolled antique papyrus and two linked curved bronze lines on a small clay seal. A fictional work titled The Deliberate Heart; do not depict title or any readable words. Uniform medium gray, no weapon or modern object."
+      },
+      "treatise_identity": {
+        "name": "The Question of Self",
+        "prompt": "Single complete centered rolled antique papyrus and a broad triangle of ivory clay on a small clay seal. A fictional work titled The Question of Self; do not depict title or any readable words. Uniform medium gray, no weapon or modern object."
+      },
+      "treatise_change": {
+        "name": "On the Nature of Change",
+        "prompt": "Single complete centered rolled antique papyrus and a wheel of small bronze nodes on a small clay seal. A fictional work titled On the Nature of Change; do not depict title or any readable words. Uniform medium gray, no weapon or modern object."
+      },
+      "treatise_language": {
+        "name": "The Geometry of Language",
+        "prompt": "Single complete centered rolled antique papyrus and two contrasting abstract waves on a small clay seal. A fictional work titled The Geometry of Language; do not depict title or any readable words. Uniform medium gray, no weapon or modern object."
+      },
+      "treatise_morality": {
+        "name": "Letters on Moral Deliberation",
+        "prompt": "Single complete centered rolled antique papyrus and a centered laurel and empty circle on a small clay seal. A fictional work titled Letters on Moral Deliberation; do not depict title or any readable words. Uniform medium gray, no weapon or modern object."
+      },
+      "treatise_beauty": {
+        "name": "On Harmony and Beauty",
+        "prompt": "Single complete centered rolled antique papyrus and a repeated geometric spiral on a small clay seal. A fictional work titled On Harmony and Beauty; do not depict title or any readable words. Uniform medium gray, no weapon or modern object."
+      },
+      "treatise_knowledge_origin": {
+        "name": "Beginnings of Knowledge",
+        "prompt": "Single complete centered rolled antique papyrus and a pair of matching blank tablets on a small clay seal. A fictional work titled Beginnings of Knowledge; do not depict title or any readable words. Uniform medium gray, no weapon or modern object."
+      },
+      "treatise_knowledge_limits": {
+        "name": "Letters to an Unknown Student",
+        "prompt": "Single complete centered rolled antique papyrus and a branched olive twig on a small clay seal. A fictional work titled Letters to an Unknown Student; do not depict title or any readable words. Uniform medium gray, no weapon or modern object."
+      },
+      "treatise_wisdom": {
+        "name": "Dialogues Beyond the Colonnade",
+        "prompt": "Single complete centered rolled antique papyrus and an interlocking pair of stone shapes on a small clay seal. A fictional work titled Dialogues Beyond the Colonnade; do not depict title or any readable words. Uniform medium gray, no weapon or modern object."
+      }
+    }
+  },
+  "fixed_identity_tags": true,
+  "identity_context": "Fictional $group_label: $group_name. Original classical antiquity origin: $origin. Assigned intellectual and visual identity: $traits."
+}

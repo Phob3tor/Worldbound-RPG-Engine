@@ -30,7 +30,7 @@ def test_all_arcane_peoples_and_distinct_construct_elemental_portraits():
                 assert "Arcane Realms" in text and profile["name"] in text
                 assert subtype["portrait_hint"] in text and profile["portrait_hint"] in text
                 if profile.get("biological") is False:
-                    assert "nonbiological humanoid" in text and "apparent age" not in text
+                    assert "apparent age" not in text and "years old" not in text and profile["visual"]["anatomy"].rstrip(".") in text
                     facts=json.loads(biography_prompt(base,"en").split("Character: ",1)[1])
                     assert facts["nonbiological"] and "gender" not in facts and facts["identity_presentation"]=="female"
                     assert "hair_color" not in facts and facts["subtype"]==sid

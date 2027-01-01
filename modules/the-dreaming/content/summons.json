@@ -1,0 +1,276 @@
+{
+  "max_per_team": 3,
+  "max_per_owner": 1,
+  "max_total_per_team": 9,
+  "max_total_per_owner": 3,
+  "lifetime": "rounds",
+  "templates": [
+    {
+      "id": "familiar_stranger",
+      "name": "Familiar Stranger",
+      "description": "a faceless soft-edged translucent silhouette carrying a moonlit paper lantern",
+      "portrait_hint": "a faceless soft-edged translucent silhouette carrying a moonlit paper lantern",
+      "animation": "dream",
+      "archetype": "dream_shepherd",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.3,
+        "attack": 0.32,
+        "defense": 0.56,
+        "initiative": 0.85
+      },
+      "damage_type": "dream",
+      "basic_action": "heal",
+      "basic_power": 0.085,
+      "abilities": [],
+      "ai_priority": "healing",
+      "skills": [
+        {
+          "id": "summon_skill_dream_familiar_stranger",
+          "name": "Familiar Stranger Echo",
+          "description": "Bounded support from an ephemeral dream entity.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "dream",
+          "effects": [
+            {
+              "op": "heal",
+              "power": 0.085
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reflection_double",
+      "name": "Reflection Double",
+      "description": "a faceted floating mirror duplicate with visible transparent reflections",
+      "portrait_hint": "a faceted floating mirror duplicate with visible transparent reflections",
+      "animation": "reflection",
+      "archetype": "illusionist",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.3,
+        "attack": 0.32,
+        "defense": 0.56,
+        "initiative": 0.85
+      },
+      "damage_type": "reflection",
+      "basic_action": "damage",
+      "basic_power": 0.45,
+      "abilities": [],
+      "ai_priority": "control",
+      "skills": [
+        {
+          "id": "summon_skill_dream_reflection_double",
+          "name": "Reflection Double Echo",
+          "description": "Bounded support from an ephemeral dream entity.",
+          "target": "enemy",
+          "category": "direct",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "reflection",
+          "effects": [
+            {
+              "op": "damage",
+              "power": 0.45,
+              "type": "reflection"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "imaginary_friend",
+      "name": "Imaginary Friend",
+      "description": "an original folded-paper creature held together by luminous ribbons",
+      "portrait_hint": "an original folded-paper creature held together by luminous ribbons",
+      "animation": "emotion",
+      "archetype": "imaginary_companion",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.3,
+        "attack": 0.32,
+        "defense": 0.56,
+        "initiative": 0.85
+      },
+      "damage_type": "emotion",
+      "basic_action": "heal",
+      "basic_power": 0.085,
+      "abilities": [],
+      "ai_priority": "healing",
+      "skills": [
+        {
+          "id": "summon_skill_dream_imaginary_friend",
+          "name": "Imaginary Friend Echo",
+          "description": "Bounded support from an ephemeral dream entity.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "emotion",
+          "effects": [
+            {
+              "op": "heal",
+              "power": 0.085
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "echo_bird",
+      "name": "Echo Bird",
+      "description": "a small flock-shaped apparition composed of aged photograph fragments",
+      "portrait_hint": "a small flock-shaped apparition composed of aged photograph fragments",
+      "animation": "memory",
+      "archetype": "echo_collector",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.3,
+        "attack": 0.32,
+        "defense": 0.56,
+        "initiative": 0.85
+      },
+      "damage_type": "memory",
+      "basic_action": "damage",
+      "basic_power": 0.45,
+      "abilities": [],
+      "ai_priority": "control",
+      "skills": [
+        {
+          "id": "summon_skill_dream_echo_bird",
+          "name": "Echo Bird Echo",
+          "description": "Bounded support from an ephemeral dream entity.",
+          "target": "enemy",
+          "category": "direct",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "memory",
+          "effects": [
+            {
+              "op": "damage",
+              "power": 0.45,
+              "type": "memory"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nightmare_mote",
+      "name": "Nightmare Mote",
+      "description": "an original small folded shadow creature with no identifiable human face",
+      "portrait_hint": "an original small folded shadow creature with no identifiable human face",
+      "animation": "nightmare",
+      "archetype": "nightmare_weaver",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.3,
+        "attack": 0.32,
+        "defense": 0.56,
+        "initiative": 0.85
+      },
+      "damage_type": "nightmare",
+      "basic_action": "damage",
+      "basic_power": 0.45,
+      "abilities": [],
+      "ai_priority": "control",
+      "skills": [
+        {
+          "id": "summon_skill_dream_nightmare_mote",
+          "name": "Nightmare Mote Echo",
+          "description": "Bounded support from an ephemeral dream entity.",
+          "target": "enemy",
+          "category": "direct",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "nightmare",
+          "effects": [
+            {
+              "op": "damage",
+              "power": 0.45,
+              "type": "nightmare"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "symbolic_key",
+      "name": "Symbolic Key",
+      "description": "a luminous nonhumanoid floating key encircled by broken rings",
+      "portrait_hint": "a luminous nonhumanoid floating key encircled by broken rings",
+      "animation": "symbolic",
+      "archetype": "symbolist",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.3,
+        "attack": 0.32,
+        "defense": 0.56,
+        "initiative": 0.85
+      },
+      "damage_type": "symbolic",
+      "basic_action": "shield",
+      "basic_power": 0.085,
+      "abilities": [],
+      "ai_priority": "protection",
+      "skills": [
+        {
+          "id": "summon_skill_dream_symbolic_key",
+          "name": "Symbolic Key Echo",
+          "description": "Bounded support from an ephemeral dream entity.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "symbolic",
+          "effects": [
+            {
+              "op": "shield",
+              "power": 0.085
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

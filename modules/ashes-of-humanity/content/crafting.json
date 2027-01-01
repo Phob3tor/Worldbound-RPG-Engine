@@ -1,0 +1,2623 @@
+{
+  "enabled": true,
+  "max_queue": 8,
+  "stations": {
+    "blacksmith": {
+      "id": "blacksmith",
+      "name": "Salvage Fabricator",
+      "description": "Salvage Fabricator: modular equipment workstation in the Salvage Workshop.",
+      "icon_prompt": "Centered clean rugged workshop icon of Salvage Fabricator, neutral gray",
+      "background_prompt": "Wide empty reclaimed industrial workshop containing a Salvage Fabricator, warm practical lighting"
+    },
+    "weaver": {
+      "id": "weaver",
+      "name": "Protective Fabric Bench",
+      "description": "Protective Fabric Bench: modular equipment workstation in the Salvage Workshop.",
+      "icon_prompt": "Centered clean rugged workshop icon of Protective Fabric Bench, neutral gray",
+      "background_prompt": "Wide empty reclaimed industrial workshop containing a Protective Fabric Bench, warm practical lighting"
+    },
+    "woodshop": {
+      "id": "woodshop",
+      "name": "Scrap Workshop",
+      "description": "Scrap Workshop: modular equipment workstation in the Salvage Workshop.",
+      "icon_prompt": "Centered clean rugged workshop icon of Scrap Workshop, neutral gray",
+      "background_prompt": "Wide empty reclaimed industrial workshop containing a Scrap Workshop, warm practical lighting"
+    },
+    "chemist": {
+      "id": "chemist",
+      "name": "Field Medical Lab",
+      "description": "Field Medical Lab: modular equipment workstation in the Salvage Workshop.",
+      "icon_prompt": "Centered clean rugged workshop icon of Field Medical Lab, neutral gray",
+      "background_prompt": "Wide empty reclaimed industrial workshop containing a Field Medical Lab, warm practical lighting"
+    },
+    "enchanter": {
+      "id": "enchanter",
+      "name": "Electronics Bench",
+      "description": "Electronics Bench: modular equipment workstation in the Salvage Workshop.",
+      "icon_prompt": "Centered clean rugged workshop icon of Electronics Bench, neutral gray",
+      "background_prompt": "Wide empty reclaimed industrial workshop containing a Electronics Bench, warm practical lighting"
+    },
+    "jeweler": {
+      "id": "jeweler",
+      "name": "Sensor Calibration Bench",
+      "description": "Sensor Calibration Bench: modular equipment workstation in the Salvage Workshop.",
+      "icon_prompt": "Centered clean rugged workshop icon of Sensor Calibration Bench, neutral gray",
+      "background_prompt": "Wide empty reclaimed industrial workshop containing a Sensor Calibration Bench, warm practical lighting"
+    }
+  },
+  "categories": {
+    "blacksmithing": {
+      "id": "blacksmithing",
+      "name": "Metal Fabrication",
+      "description": "Metal Fabrication, a specialized salvage discipline.",
+      "icon_prompt": "Centered Metal Fabrication workstation emblem, neutral gray"
+    },
+    "tailoring": {
+      "id": "tailoring",
+      "name": "Protective Fabrication",
+      "description": "Protective Fabrication, a specialized salvage discipline.",
+      "icon_prompt": "Centered Protective Fabrication workstation emblem, neutral gray"
+    },
+    "leatherworking": {
+      "id": "leatherworking",
+      "name": "Leather Repair",
+      "description": "Leather Repair, a specialized salvage discipline.",
+      "icon_prompt": "Centered Leather Repair workstation emblem, neutral gray"
+    },
+    "woodworking": {
+      "id": "woodworking",
+      "name": "Device Fabrication",
+      "description": "Device Fabrication, a specialized salvage discipline.",
+      "icon_prompt": "Centered Device Fabrication workstation emblem, neutral gray"
+    },
+    "alchemy": {
+      "id": "alchemy",
+      "name": "Biotechnology",
+      "description": "Biotechnology, a specialized salvage discipline.",
+      "icon_prompt": "Centered Biotechnology workstation emblem, neutral gray"
+    },
+    "jewelcrafting": {
+      "id": "jewelcrafting",
+      "name": "Sensor Calibration",
+      "description": "Sensor Calibration, a specialized salvage discipline.",
+      "icon_prompt": "Centered Sensor Calibration workstation emblem, neutral gray"
+    },
+    "enchanting": {
+      "id": "enchanting",
+      "name": "Equipment Modification",
+      "description": "Equipment Modification, a specialized salvage discipline.",
+      "icon_prompt": "Centered Equipment Modification workstation emblem, neutral gray"
+    },
+    "runecrafting": {
+      "id": "runecrafting",
+      "name": "Electronics Recovery",
+      "description": "Electronics Recovery, a specialized salvage discipline.",
+      "icon_prompt": "Centered Electronics Recovery workstation emblem, neutral gray"
+    }
+  },
+  "recipes": {
+    "craft_0_0": {
+      "id": "craft_0_0",
+      "name": "Basic Equipment Assembly",
+      "description": "Basic Equipment Assembly: workshop equipment fabrication using recovered resources.",
+      "station": "blacksmith",
+      "category": "blacksmithing",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "components": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:steel_sword",
+          "main_hand:moon_sword",
+          "main_hand:iron_greatsword",
+          "main_hand:runed_greatsword",
+          "main_hand:iron_axe",
+          "main_hand:silver_axe",
+          "main_hand:double_axe",
+          "main_hand:war_mace",
+          "main_hand:stone_hammer",
+          "off_hand:steel_sword",
+          "off_hand:iron_axe",
+          "off_hand:war_mace"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Basic Equipment Assembly, uniform medium gray",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_0_1": {
+      "id": "craft_0_1",
+      "name": "Repaired Equipment Assembly",
+      "description": "Repaired Equipment Assembly: workshop equipment fabrication using recovered resources.",
+      "station": "blacksmith",
+      "category": "blacksmithing",
+      "cost": {
+        "training": 13,
+        "promotion": 0,
+        "materials": {
+          "components": 6,
+          "metal": 3
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:steel_sword",
+          "main_hand:moon_sword",
+          "main_hand:iron_greatsword",
+          "main_hand:runed_greatsword",
+          "main_hand:iron_axe",
+          "main_hand:silver_axe",
+          "main_hand:double_axe",
+          "main_hand:war_mace",
+          "main_hand:stone_hammer",
+          "off_hand:steel_sword",
+          "off_hand:iron_axe",
+          "off_hand:war_mace"
+        ],
+        "rarity_weights": {
+          "2": 5,
+          "3": 5
+        },
+        "level": 16,
+        "amount": 1
+      },
+      "duration": 12,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Repaired Equipment Assembly, uniform medium gray",
+      "unlocks": {
+        "min_level": 8
+      }
+    },
+    "craft_0_2": {
+      "id": "craft_0_2",
+      "name": "Advanced Equipment Assembly",
+      "description": "Advanced Equipment Assembly: workshop equipment fabrication using recovered resources.",
+      "station": "blacksmith",
+      "category": "blacksmithing",
+      "cost": {
+        "training": 18,
+        "promotion": 0,
+        "materials": {
+          "components": 8,
+          "rare_alloys": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:steel_sword",
+          "main_hand:moon_sword",
+          "main_hand:iron_greatsword",
+          "main_hand:runed_greatsword",
+          "main_hand:iron_axe",
+          "main_hand:silver_axe",
+          "main_hand:double_axe",
+          "main_hand:war_mace",
+          "main_hand:stone_hammer",
+          "off_hand:steel_sword",
+          "off_hand:iron_axe",
+          "off_hand:war_mace"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 5,
+          "5": 1
+        },
+        "level": 35,
+        "amount": 1
+      },
+      "duration": 24,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Advanced Equipment Assembly, uniform medium gray",
+      "unlocks": {
+        "min_level": 18
+      }
+    },
+    "craft_0_3": {
+      "id": "craft_0_3",
+      "name": "Prototype Equipment Assembly",
+      "description": "Prototype Equipment Assembly: workshop equipment fabrication using recovered resources.",
+      "station": "blacksmith",
+      "category": "blacksmithing",
+      "cost": {
+        "training": 23,
+        "promotion": 0,
+        "materials": {
+          "components": 10,
+          "scrap": 5
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:steel_sword",
+          "main_hand:moon_sword",
+          "main_hand:iron_greatsword",
+          "main_hand:runed_greatsword",
+          "main_hand:iron_axe",
+          "main_hand:silver_axe",
+          "main_hand:double_axe",
+          "main_hand:war_mace",
+          "main_hand:stone_hammer",
+          "off_hand:steel_sword",
+          "off_hand:iron_axe",
+          "off_hand:war_mace"
+        ],
+        "rarity_weights": {
+          "4": 4,
+          "5": 5,
+          "6": 1
+        },
+        "level": 65,
+        "amount": 1
+      },
+      "duration": 36,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Prototype Equipment Assembly, uniform medium gray",
+      "unlocks": {
+        "min_level": 35
+      }
+    },
+    "craft_1_0": {
+      "id": "craft_1_0",
+      "name": "Basic Armor Assembly",
+      "description": "Basic Armor Assembly: workshop equipment fabrication using recovered resources.",
+      "station": "blacksmith",
+      "category": "blacksmithing",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "components": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:wood_shield",
+          "off_hand:rune_shield",
+          "head:steel_helm",
+          "head:rune_helm",
+          "head:dragon_helm",
+          "body_armor:chain_tunic",
+          "body_armor:scale_jerkin",
+          "body_armor:plate_cuirass",
+          "body_armor:mithril_cuirass",
+          "arm_guards:bronze_bracer",
+          "arm_guards:rune_bracer",
+          "arm_guards:leather_bracer",
+          "leg_guards:iron_greaves",
+          "leg_guards:silk_leggings",
+          "leg_guards:mithril_greaves"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Basic Armor Assembly, uniform medium gray",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_1_1": {
+      "id": "craft_1_1",
+      "name": "Repaired Armor Assembly",
+      "description": "Repaired Armor Assembly: workshop equipment fabrication using recovered resources.",
+      "station": "blacksmith",
+      "category": "blacksmithing",
+      "cost": {
+        "training": 13,
+        "promotion": 0,
+        "materials": {
+          "components": 6,
+          "scrap": 3
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:wood_shield",
+          "off_hand:rune_shield",
+          "head:steel_helm",
+          "head:rune_helm",
+          "head:dragon_helm",
+          "body_armor:chain_tunic",
+          "body_armor:scale_jerkin",
+          "body_armor:plate_cuirass",
+          "body_armor:mithril_cuirass",
+          "arm_guards:bronze_bracer",
+          "arm_guards:rune_bracer",
+          "arm_guards:leather_bracer",
+          "leg_guards:iron_greaves",
+          "leg_guards:silk_leggings",
+          "leg_guards:mithril_greaves"
+        ],
+        "rarity_weights": {
+          "2": 5,
+          "3": 5
+        },
+        "level": 16,
+        "amount": 1
+      },
+      "duration": 12,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Repaired Armor Assembly, uniform medium gray",
+      "unlocks": {
+        "min_level": 8
+      }
+    },
+    "craft_1_2": {
+      "id": "craft_1_2",
+      "name": "Advanced Armor Assembly",
+      "description": "Advanced Armor Assembly: workshop equipment fabrication using recovered resources.",
+      "station": "blacksmith",
+      "category": "blacksmithing",
+      "cost": {
+        "training": 18,
+        "promotion": 0,
+        "materials": {
+          "components": 8,
+          "rare_alloys": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:wood_shield",
+          "off_hand:rune_shield",
+          "head:steel_helm",
+          "head:rune_helm",
+          "head:dragon_helm",
+          "body_armor:chain_tunic",
+          "body_armor:scale_jerkin",
+          "body_armor:plate_cuirass",
+          "body_armor:mithril_cuirass",
+          "arm_guards:bronze_bracer",
+          "arm_guards:rune_bracer",
+          "arm_guards:leather_bracer",
+          "leg_guards:iron_greaves",
+          "leg_guards:silk_leggings",
+          "leg_guards:mithril_greaves"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 5,
+          "5": 1
+        },
+        "level": 35,
+        "amount": 1
+      },
+      "duration": 24,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Advanced Armor Assembly, uniform medium gray",
+      "unlocks": {
+        "min_level": 18
+      }
+    },
+    "craft_1_3": {
+      "id": "craft_1_3",
+      "name": "Prototype Armor Assembly",
+      "description": "Prototype Armor Assembly: workshop equipment fabrication using recovered resources.",
+      "station": "blacksmith",
+      "category": "blacksmithing",
+      "cost": {
+        "training": 23,
+        "promotion": 0,
+        "materials": {
+          "components": 10,
+          "biomass": 5
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:wood_shield",
+          "off_hand:rune_shield",
+          "head:steel_helm",
+          "head:rune_helm",
+          "head:dragon_helm",
+          "body_armor:chain_tunic",
+          "body_armor:scale_jerkin",
+          "body_armor:plate_cuirass",
+          "body_armor:mithril_cuirass",
+          "arm_guards:bronze_bracer",
+          "arm_guards:rune_bracer",
+          "arm_guards:leather_bracer",
+          "leg_guards:iron_greaves",
+          "leg_guards:silk_leggings",
+          "leg_guards:mithril_greaves"
+        ],
+        "rarity_weights": {
+          "4": 4,
+          "5": 5,
+          "6": 1
+        },
+        "level": 65,
+        "amount": 1
+      },
+      "duration": 36,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Prototype Armor Assembly, uniform medium gray",
+      "unlocks": {
+        "min_level": 35
+      }
+    },
+    "craft_2_0": {
+      "id": "craft_2_0",
+      "name": "Basic Protective Suit",
+      "description": "Basic Protective Suit: workshop equipment fabrication using recovered resources.",
+      "station": "weaver",
+      "category": "tailoring",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "components": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "head:shadow_hood",
+          "head:silk_hood",
+          "head:forest_hood",
+          "body_armor:arcane_robe",
+          "body_armor:grove_robe",
+          "body_armor:ember_robe",
+          "gloves:leather_gloves",
+          "gloves:woven_gloves",
+          "gloves:scale_gloves",
+          "cloak:wayfarer_cloak",
+          "cloak:shadow_cloak",
+          "cloak:woodland_cloak",
+          "cloak:star_cloak"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Basic Protective Suit, uniform medium gray",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_2_1": {
+      "id": "craft_2_1",
+      "name": "Repaired Protective Suit",
+      "description": "Repaired Protective Suit: workshop equipment fabrication using recovered resources.",
+      "station": "weaver",
+      "category": "tailoring",
+      "cost": {
+        "training": 13,
+        "promotion": 0,
+        "materials": {
+          "components": 6,
+          "medical_supplies": 3
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "head:shadow_hood",
+          "head:silk_hood",
+          "head:forest_hood",
+          "body_armor:arcane_robe",
+          "body_armor:grove_robe",
+          "body_armor:ember_robe",
+          "gloves:leather_gloves",
+          "gloves:woven_gloves",
+          "gloves:scale_gloves",
+          "cloak:wayfarer_cloak",
+          "cloak:shadow_cloak",
+          "cloak:woodland_cloak",
+          "cloak:star_cloak"
+        ],
+        "rarity_weights": {
+          "2": 5,
+          "3": 5
+        },
+        "level": 16,
+        "amount": 1
+      },
+      "duration": 12,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Repaired Protective Suit, uniform medium gray",
+      "unlocks": {
+        "min_level": 8
+      }
+    },
+    "craft_2_2": {
+      "id": "craft_2_2",
+      "name": "Advanced Protective Suit",
+      "description": "Advanced Protective Suit: workshop equipment fabrication using recovered resources.",
+      "station": "weaver",
+      "category": "tailoring",
+      "cost": {
+        "training": 18,
+        "promotion": 0,
+        "materials": {
+          "components": 8,
+          "energy_cells": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "head:shadow_hood",
+          "head:silk_hood",
+          "head:forest_hood",
+          "body_armor:arcane_robe",
+          "body_armor:grove_robe",
+          "body_armor:ember_robe",
+          "gloves:leather_gloves",
+          "gloves:woven_gloves",
+          "gloves:scale_gloves",
+          "cloak:wayfarer_cloak",
+          "cloak:shadow_cloak",
+          "cloak:woodland_cloak",
+          "cloak:star_cloak"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 5,
+          "5": 1
+        },
+        "level": 35,
+        "amount": 1
+      },
+      "duration": 24,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Advanced Protective Suit, uniform medium gray",
+      "unlocks": {
+        "min_level": 18
+      }
+    },
+    "craft_2_3": {
+      "id": "craft_2_3",
+      "name": "Prototype Protective Suit",
+      "description": "Prototype Protective Suit: workshop equipment fabrication using recovered resources.",
+      "station": "weaver",
+      "category": "tailoring",
+      "cost": {
+        "training": 23,
+        "promotion": 0,
+        "materials": {
+          "components": 10,
+          "electronics": 5
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "head:shadow_hood",
+          "head:silk_hood",
+          "head:forest_hood",
+          "body_armor:arcane_robe",
+          "body_armor:grove_robe",
+          "body_armor:ember_robe",
+          "gloves:leather_gloves",
+          "gloves:woven_gloves",
+          "gloves:scale_gloves",
+          "cloak:wayfarer_cloak",
+          "cloak:shadow_cloak",
+          "cloak:woodland_cloak",
+          "cloak:star_cloak"
+        ],
+        "rarity_weights": {
+          "4": 4,
+          "5": 5,
+          "6": 1
+        },
+        "level": 65,
+        "amount": 1
+      },
+      "duration": 36,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Prototype Protective Suit, uniform medium gray",
+      "unlocks": {
+        "min_level": 35
+      }
+    },
+    "craft_3_0": {
+      "id": "craft_3_0",
+      "name": "Basic Leather Vest",
+      "description": "Basic Leather Vest: workshop equipment fabrication using recovered resources.",
+      "station": "weaver",
+      "category": "leatherworking",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "scrap": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "body_armor:leather_jerkin",
+          "body_armor:silk_vest",
+          "arm_guards:bronze_bracer",
+          "arm_guards:rune_bracer",
+          "arm_guards:leather_bracer",
+          "gloves:leather_gloves",
+          "gloves:woven_gloves",
+          "gloves:scale_gloves",
+          "footwear:travel_boots",
+          "footwear:rune_boots",
+          "footwear:forest_boots"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Basic Leather Vest, uniform medium gray",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_3_1": {
+      "id": "craft_3_1",
+      "name": "Repaired Leather Vest",
+      "description": "Repaired Leather Vest: workshop equipment fabrication using recovered resources.",
+      "station": "weaver",
+      "category": "leatherworking",
+      "cost": {
+        "training": 13,
+        "promotion": 0,
+        "materials": {
+          "scrap": 6,
+          "components": 3
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "body_armor:leather_jerkin",
+          "body_armor:silk_vest",
+          "arm_guards:bronze_bracer",
+          "arm_guards:rune_bracer",
+          "arm_guards:leather_bracer",
+          "gloves:leather_gloves",
+          "gloves:woven_gloves",
+          "gloves:scale_gloves",
+          "footwear:travel_boots",
+          "footwear:rune_boots",
+          "footwear:forest_boots"
+        ],
+        "rarity_weights": {
+          "2": 5,
+          "3": 5
+        },
+        "level": 16,
+        "amount": 1
+      },
+      "duration": 12,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Repaired Leather Vest, uniform medium gray",
+      "unlocks": {
+        "min_level": 8
+      }
+    },
+    "craft_3_2": {
+      "id": "craft_3_2",
+      "name": "Advanced Leather Vest",
+      "description": "Advanced Leather Vest: workshop equipment fabrication using recovered resources.",
+      "station": "weaver",
+      "category": "leatherworking",
+      "cost": {
+        "training": 18,
+        "promotion": 0,
+        "materials": {
+          "scrap": 8,
+          "metal": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "body_armor:leather_jerkin",
+          "body_armor:silk_vest",
+          "arm_guards:bronze_bracer",
+          "arm_guards:rune_bracer",
+          "arm_guards:leather_bracer",
+          "gloves:leather_gloves",
+          "gloves:woven_gloves",
+          "gloves:scale_gloves",
+          "footwear:travel_boots",
+          "footwear:rune_boots",
+          "footwear:forest_boots"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 5,
+          "5": 1
+        },
+        "level": 35,
+        "amount": 1
+      },
+      "duration": 24,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Advanced Leather Vest, uniform medium gray",
+      "unlocks": {
+        "min_level": 18
+      }
+    },
+    "craft_3_3": {
+      "id": "craft_3_3",
+      "name": "Prototype Leather Vest",
+      "description": "Prototype Leather Vest: workshop equipment fabrication using recovered resources.",
+      "station": "weaver",
+      "category": "leatherworking",
+      "cost": {
+        "training": 23,
+        "promotion": 0,
+        "materials": {
+          "scrap": 10,
+          "biomass": 5
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "body_armor:leather_jerkin",
+          "body_armor:silk_vest",
+          "arm_guards:bronze_bracer",
+          "arm_guards:rune_bracer",
+          "arm_guards:leather_bracer",
+          "gloves:leather_gloves",
+          "gloves:woven_gloves",
+          "gloves:scale_gloves",
+          "footwear:travel_boots",
+          "footwear:rune_boots",
+          "footwear:forest_boots"
+        ],
+        "rarity_weights": {
+          "4": 4,
+          "5": 5,
+          "6": 1
+        },
+        "level": 65,
+        "amount": 1
+      },
+      "duration": 36,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Prototype Leather Vest, uniform medium gray",
+      "unlocks": {
+        "min_level": 35
+      }
+    },
+    "craft_4_0": {
+      "id": "craft_4_0",
+      "name": "Basic Survey Device",
+      "description": "Basic Survey Device: workshop equipment fabrication using recovered resources.",
+      "station": "woodshop",
+      "category": "woodworking",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "scrap": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:guard_spear",
+          "main_hand:thorn_halberd",
+          "main_hand:woodland_bow",
+          "main_hand:moon_bow",
+          "main_hand:oak_crossbow",
+          "main_hand:crystal_staff",
+          "main_hand:root_staff",
+          "main_hand:silver_wand",
+          "main_hand:ember_wand",
+          "off_hand:silver_wand",
+          "main_hand:abyss_trident"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Basic Survey Device, uniform medium gray",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_4_1": {
+      "id": "craft_4_1",
+      "name": "Repaired Survey Device",
+      "description": "Repaired Survey Device: workshop equipment fabrication using recovered resources.",
+      "station": "woodshop",
+      "category": "woodworking",
+      "cost": {
+        "training": 13,
+        "promotion": 0,
+        "materials": {
+          "scrap": 9
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:guard_spear",
+          "main_hand:thorn_halberd",
+          "main_hand:woodland_bow",
+          "main_hand:moon_bow",
+          "main_hand:oak_crossbow",
+          "main_hand:crystal_staff",
+          "main_hand:root_staff",
+          "main_hand:silver_wand",
+          "main_hand:ember_wand",
+          "off_hand:silver_wand",
+          "main_hand:abyss_trident"
+        ],
+        "rarity_weights": {
+          "2": 5,
+          "3": 5
+        },
+        "level": 16,
+        "amount": 1
+      },
+      "duration": 12,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Repaired Survey Device, uniform medium gray",
+      "unlocks": {
+        "min_level": 8
+      }
+    },
+    "craft_4_2": {
+      "id": "craft_4_2",
+      "name": "Advanced Survey Device",
+      "description": "Advanced Survey Device: workshop equipment fabrication using recovered resources.",
+      "station": "woodshop",
+      "category": "woodworking",
+      "cost": {
+        "training": 18,
+        "promotion": 0,
+        "materials": {
+          "scrap": 8,
+          "metal": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:guard_spear",
+          "main_hand:thorn_halberd",
+          "main_hand:woodland_bow",
+          "main_hand:moon_bow",
+          "main_hand:oak_crossbow",
+          "main_hand:crystal_staff",
+          "main_hand:root_staff",
+          "main_hand:silver_wand",
+          "main_hand:ember_wand",
+          "off_hand:silver_wand",
+          "main_hand:abyss_trident"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 5,
+          "5": 1
+        },
+        "level": 35,
+        "amount": 1
+      },
+      "duration": 24,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Advanced Survey Device, uniform medium gray",
+      "unlocks": {
+        "min_level": 18
+      }
+    },
+    "craft_4_3": {
+      "id": "craft_4_3",
+      "name": "Prototype Survey Device",
+      "description": "Prototype Survey Device: workshop equipment fabrication using recovered resources.",
+      "station": "woodshop",
+      "category": "woodworking",
+      "cost": {
+        "training": 23,
+        "promotion": 0,
+        "materials": {
+          "scrap": 10,
+          "rare_alloys": 5
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:guard_spear",
+          "main_hand:thorn_halberd",
+          "main_hand:woodland_bow",
+          "main_hand:moon_bow",
+          "main_hand:oak_crossbow",
+          "main_hand:crystal_staff",
+          "main_hand:root_staff",
+          "main_hand:silver_wand",
+          "main_hand:ember_wand",
+          "off_hand:silver_wand",
+          "main_hand:abyss_trident"
+        ],
+        "rarity_weights": {
+          "4": 4,
+          "5": 5,
+          "6": 1
+        },
+        "level": 65,
+        "amount": 1
+      },
+      "duration": 36,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Prototype Survey Device, uniform medium gray",
+      "unlocks": {
+        "min_level": 35
+      }
+    },
+    "craft_5_0": {
+      "id": "craft_5_0",
+      "name": "Basic Implant Fabrication",
+      "description": "Basic Implant Fabrication: workshop equipment fabrication using recovered resources.",
+      "station": "jeweler",
+      "category": "jewelcrafting",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "rare_alloys": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:crystal_focus",
+          "off_hand:amber_focus",
+          "off_hand:ancient_relic",
+          "ring_left:silver_ring",
+          "ring_left:ruby_ring",
+          "ring_left:moonstone_ring",
+          "ring_right:silver_ring",
+          "ring_right:emerald_ring",
+          "ring_right:obsidian_ring",
+          "amulet:laurel_pendant",
+          "amulet:moon_talisman",
+          "amulet:sun_medallion",
+          "amulet:crystal_relic",
+          "ring_left:neural_sync",
+          "ring_right:impact_brace",
+          "ring_right:biotic_catalyst"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Basic Implant Fabrication, uniform medium gray",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_5_1": {
+      "id": "craft_5_1",
+      "name": "Repaired Implant Fabrication",
+      "description": "Repaired Implant Fabrication: workshop equipment fabrication using recovered resources.",
+      "station": "jeweler",
+      "category": "jewelcrafting",
+      "cost": {
+        "training": 13,
+        "promotion": 0,
+        "materials": {
+          "rare_alloys": 6,
+          "metal": 3
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:crystal_focus",
+          "off_hand:amber_focus",
+          "off_hand:ancient_relic",
+          "ring_left:silver_ring",
+          "ring_left:ruby_ring",
+          "ring_left:moonstone_ring",
+          "ring_right:silver_ring",
+          "ring_right:emerald_ring",
+          "ring_right:obsidian_ring",
+          "amulet:laurel_pendant",
+          "amulet:moon_talisman",
+          "amulet:sun_medallion",
+          "amulet:crystal_relic",
+          "ring_left:neural_sync",
+          "ring_right:impact_brace",
+          "ring_right:biotic_catalyst"
+        ],
+        "rarity_weights": {
+          "2": 5,
+          "3": 5
+        },
+        "level": 16,
+        "amount": 1
+      },
+      "duration": 12,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Repaired Implant Fabrication, uniform medium gray",
+      "unlocks": {
+        "min_level": 8
+      }
+    },
+    "craft_5_2": {
+      "id": "craft_5_2",
+      "name": "Advanced Implant Fabrication",
+      "description": "Advanced Implant Fabrication: workshop equipment fabrication using recovered resources.",
+      "station": "jeweler",
+      "category": "jewelcrafting",
+      "cost": {
+        "training": 18,
+        "promotion": 0,
+        "materials": {
+          "rare_alloys": 8,
+          "energy_cells": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:crystal_focus",
+          "off_hand:amber_focus",
+          "off_hand:ancient_relic",
+          "ring_left:silver_ring",
+          "ring_left:ruby_ring",
+          "ring_left:moonstone_ring",
+          "ring_right:silver_ring",
+          "ring_right:emerald_ring",
+          "ring_right:obsidian_ring",
+          "amulet:laurel_pendant",
+          "amulet:moon_talisman",
+          "amulet:sun_medallion",
+          "amulet:crystal_relic",
+          "ring_left:neural_sync",
+          "ring_right:impact_brace",
+          "ring_right:biotic_catalyst"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 5,
+          "5": 1
+        },
+        "level": 35,
+        "amount": 1
+      },
+      "duration": 24,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Advanced Implant Fabrication, uniform medium gray",
+      "unlocks": {
+        "min_level": 18
+      }
+    },
+    "craft_5_3": {
+      "id": "craft_5_3",
+      "name": "Prototype Implant Fabrication",
+      "description": "Prototype Implant Fabrication: workshop equipment fabrication using recovered resources.",
+      "station": "jeweler",
+      "category": "jewelcrafting",
+      "cost": {
+        "training": 23,
+        "promotion": 0,
+        "materials": {
+          "rare_alloys": 10,
+          "electronics": 5
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:crystal_focus",
+          "off_hand:amber_focus",
+          "off_hand:ancient_relic",
+          "ring_left:silver_ring",
+          "ring_left:ruby_ring",
+          "ring_left:moonstone_ring",
+          "ring_right:silver_ring",
+          "ring_right:emerald_ring",
+          "ring_right:obsidian_ring",
+          "amulet:laurel_pendant",
+          "amulet:moon_talisman",
+          "amulet:sun_medallion",
+          "amulet:crystal_relic",
+          "ring_left:neural_sync",
+          "ring_right:impact_brace",
+          "ring_right:biotic_catalyst"
+        ],
+        "rarity_weights": {
+          "4": 4,
+          "5": 5,
+          "6": 1
+        },
+        "level": 65,
+        "amount": 1
+      },
+      "duration": 36,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Prototype Implant Fabrication, uniform medium gray",
+      "unlocks": {
+        "min_level": 35
+      }
+    },
+    "craft_6_0": {
+      "id": "craft_6_0",
+      "name": "Basic Interface Module",
+      "description": "Basic Interface Module: workshop equipment fabrication using recovered resources.",
+      "station": "enchanter",
+      "category": "runecrafting",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "scrap": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:crystal_focus",
+          "off_hand:amber_focus",
+          "off_hand:wild_totem",
+          "off_hand:arcane_grimoire",
+          "off_hand:ancient_relic",
+          "amulet:grove_totem",
+          "amulet:crystal_relic",
+          "amulet:medical_reservoir",
+          "amulet:radiation_loop",
+          "off_hand:salvage_panel"
+        ],
+        "rarity_weights": {
+          "1": 8,
+          "2": 2
+        },
+        "level": 4,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Basic Interface Module, uniform medium gray",
+      "unlocks": {
+        "min_level": 1
+      }
+    },
+    "craft_6_1": {
+      "id": "craft_6_1",
+      "name": "Repaired Interface Module",
+      "description": "Repaired Interface Module: workshop equipment fabrication using recovered resources.",
+      "station": "enchanter",
+      "category": "runecrafting",
+      "cost": {
+        "training": 13,
+        "promotion": 0,
+        "materials": {
+          "scrap": 6,
+          "energy_cells": 3
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:crystal_focus",
+          "off_hand:amber_focus",
+          "off_hand:wild_totem",
+          "off_hand:arcane_grimoire",
+          "off_hand:ancient_relic",
+          "amulet:grove_totem",
+          "amulet:crystal_relic",
+          "amulet:medical_reservoir",
+          "amulet:radiation_loop",
+          "off_hand:salvage_panel"
+        ],
+        "rarity_weights": {
+          "2": 5,
+          "3": 5
+        },
+        "level": 16,
+        "amount": 1
+      },
+      "duration": 12,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Repaired Interface Module, uniform medium gray",
+      "unlocks": {
+        "min_level": 8
+      }
+    },
+    "craft_6_2": {
+      "id": "craft_6_2",
+      "name": "Advanced Interface Module",
+      "description": "Advanced Interface Module: workshop equipment fabrication using recovered resources.",
+      "station": "enchanter",
+      "category": "runecrafting",
+      "cost": {
+        "training": 18,
+        "promotion": 0,
+        "materials": {
+          "scrap": 8,
+          "electronics": 4
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:crystal_focus",
+          "off_hand:amber_focus",
+          "off_hand:wild_totem",
+          "off_hand:arcane_grimoire",
+          "off_hand:ancient_relic",
+          "amulet:grove_totem",
+          "amulet:crystal_relic",
+          "amulet:medical_reservoir",
+          "amulet:radiation_loop",
+          "off_hand:salvage_panel"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 5,
+          "5": 1
+        },
+        "level": 35,
+        "amount": 1
+      },
+      "duration": 24,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Advanced Interface Module, uniform medium gray",
+      "unlocks": {
+        "min_level": 18
+      }
+    },
+    "craft_6_3": {
+      "id": "craft_6_3",
+      "name": "Prototype Interface Module",
+      "description": "Prototype Interface Module: workshop equipment fabrication using recovered resources.",
+      "station": "enchanter",
+      "category": "runecrafting",
+      "cost": {
+        "training": 23,
+        "promotion": 0,
+        "materials": {
+          "scrap": 10,
+          "fuel": 5
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "off_hand:crystal_focus",
+          "off_hand:amber_focus",
+          "off_hand:wild_totem",
+          "off_hand:arcane_grimoire",
+          "off_hand:ancient_relic",
+          "amulet:grove_totem",
+          "amulet:crystal_relic",
+          "amulet:medical_reservoir",
+          "amulet:radiation_loop",
+          "off_hand:salvage_panel"
+        ],
+        "rarity_weights": {
+          "4": 4,
+          "5": 5,
+          "6": 1
+        },
+        "level": 65,
+        "amount": 1
+      },
+      "duration": 36,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Prototype Interface Module, uniform medium gray",
+      "unlocks": {
+        "min_level": 35
+      }
+    },
+    "forge_steel_sword": {
+      "id": "forge_steel_sword",
+      "name": "Assemble Sanctuary Scrap Blade",
+      "description": "Assemble Sanctuary Scrap Blade: workshop equipment fabrication using recovered resources.",
+      "station": "blacksmith",
+      "category": "blacksmithing",
+      "cost": {
+        "training": 10,
+        "promotion": 0,
+        "materials": {
+          "components": 7,
+          "scrap": 2
+        }
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "main_hand:steel_sword"
+        ],
+        "rarity_weights": {
+          "1": 1
+        },
+        "level": 5,
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Assemble Sanctuary Scrap Blade, uniform medium gray"
+    },
+    "weave_apprentice_cloak": {
+      "id": "weave_apprentice_cloak",
+      "name": "Repair Dustwalker Mantle",
+      "description": "Repair Dustwalker Mantle: workshop equipment fabrication using recovered resources.",
+      "station": "weaver",
+      "category": "tailoring",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "components": 5
+        }
+      },
+      "result": {
+        "kind": "catalog",
+        "item_id": "catalog_cloak_wayfarer_cloak",
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Repair Dustwalker Mantle, uniform medium gray"
+    },
+    "craft_ruby_shard": {
+      "id": "craft_ruby_shard",
+      "name": "Fabricate Crimson Optical Chip",
+      "description": "Fabricate Crimson Optical Chip: workshop equipment fabrication using recovered resources.",
+      "station": "jeweler",
+      "category": "jewelcrafting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "rare_alloys": 2,
+          "metal": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "ruby_shard",
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Fabricate Crimson Optical Chip, uniform medium gray"
+    },
+    "craft_sapphire_shard": {
+      "id": "craft_sapphire_shard",
+      "name": "Fabricate Azure Targeting Chip",
+      "description": "Fabricate Azure Targeting Chip: workshop equipment fabrication using recovered resources.",
+      "station": "jeweler",
+      "category": "jewelcrafting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "rare_alloys": 2,
+          "metal": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "sapphire_shard",
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Fabricate Azure Targeting Chip, uniform medium gray"
+    },
+    "craft_emerald_shard": {
+      "id": "craft_emerald_shard",
+      "name": "Fabricate Verdant Tissue Node",
+      "description": "Fabricate Verdant Tissue Node: workshop equipment fabrication using recovered resources.",
+      "station": "jeweler",
+      "category": "jewelcrafting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "rare_alloys": 2,
+          "metal": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "emerald_shard",
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Fabricate Verdant Tissue Node, uniform medium gray"
+    },
+    "craft_garnet_shard": {
+      "id": "craft_garnet_shard",
+      "name": "Fabricate Precision Sensor Chip",
+      "description": "Fabricate Precision Sensor Chip: workshop equipment fabrication using recovered resources.",
+      "station": "jeweler",
+      "category": "jewelcrafting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "rare_alloys": 2,
+          "metal": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "garnet_shard",
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Fabricate Precision Sensor Chip, uniform medium gray"
+    },
+    "craft_moonstone_gem": {
+      "id": "craft_moonstone_gem",
+      "name": "Fabricate Adaptive Sensor Chip",
+      "description": "Fabricate Adaptive Sensor Chip: workshop equipment fabrication using recovered resources.",
+      "station": "jeweler",
+      "category": "jewelcrafting",
+      "cost": {
+        "training": 9,
+        "promotion": 0,
+        "materials": {
+          "rare_alloys": 2,
+          "metal": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "moonstone_gem",
+        "amount": 1
+      },
+      "duration": 0,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Fabricate Adaptive Sensor Chip, uniform medium gray"
+    },
+    "craft_ward_rune": {
+      "id": "craft_ward_rune",
+      "name": "Fabricate Guard Circuit",
+      "description": "Fabricate Guard Circuit: workshop equipment fabrication using recovered resources.",
+      "station": "enchanter",
+      "category": "runecrafting",
+      "cost": {
+        "training": 9,
+        "promotion": 0,
+        "materials": {
+          "energy_cells": 2,
+          "rare_alloys": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "ward_rune",
+        "amount": 1
+      },
+      "duration": 8,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Fabricate Guard Circuit, uniform medium gray"
+    },
+    "craft_focus_rune": {
+      "id": "craft_focus_rune",
+      "name": "Fabricate Survey Circuit",
+      "description": "Fabricate Survey Circuit: workshop equipment fabrication using recovered resources.",
+      "station": "enchanter",
+      "category": "runecrafting",
+      "cost": {
+        "training": 9,
+        "promotion": 0,
+        "materials": {
+          "energy_cells": 2,
+          "rare_alloys": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "focus_rune",
+        "amount": 1
+      },
+      "duration": 8,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Fabricate Survey Circuit, uniform medium gray"
+    },
+    "craft_swift_rune": {
+      "id": "craft_swift_rune",
+      "name": "Fabricate Servo Circuit",
+      "description": "Fabricate Servo Circuit: workshop equipment fabrication using recovered resources.",
+      "station": "enchanter",
+      "category": "runecrafting",
+      "cost": {
+        "training": 9,
+        "promotion": 0,
+        "materials": {
+          "energy_cells": 2,
+          "rare_alloys": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "swift_rune",
+        "amount": 1
+      },
+      "duration": 8,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Fabricate Servo Circuit, uniform medium gray"
+    },
+    "craft_resolute_rune": {
+      "id": "craft_resolute_rune",
+      "name": "Fabricate Resilience Circuit",
+      "description": "Fabricate Resilience Circuit: workshop equipment fabrication using recovered resources.",
+      "station": "enchanter",
+      "category": "runecrafting",
+      "cost": {
+        "training": 12,
+        "promotion": 0,
+        "materials": {
+          "energy_cells": 2,
+          "rare_alloys": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "resolute_rune",
+        "amount": 1
+      },
+      "duration": 8,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Fabricate Resilience Circuit, uniform medium gray"
+    },
+    "craft_mana_rune": {
+      "id": "craft_mana_rune",
+      "name": "Fabricate Energy Circuit",
+      "description": "Fabricate Energy Circuit: workshop equipment fabrication using recovered resources.",
+      "station": "enchanter",
+      "category": "runecrafting",
+      "cost": {
+        "training": 12,
+        "promotion": 0,
+        "materials": {
+          "energy_cells": 2,
+          "rare_alloys": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "mana_rune",
+        "amount": 1
+      },
+      "duration": 8,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Fabricate Energy Circuit, uniform medium gray"
+    },
+    "craft_vital_essence": {
+      "id": "craft_vital_essence",
+      "name": "Fabricate Medical Nano Core",
+      "description": "Fabricate Medical Nano Core: workshop equipment fabrication using recovered resources.",
+      "station": "chemist",
+      "category": "alchemy",
+      "cost": {
+        "training": 12,
+        "promotion": 0,
+        "materials": {
+          "fuel": 2,
+          "medical_supplies": 2
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "vital_essence",
+        "amount": 1
+      },
+      "duration": 16,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Fabricate Medical Nano Core, uniform medium gray"
+    },
+    "craft_ember_essence": {
+      "id": "craft_ember_essence",
+      "name": "Fabricate Thermal Module",
+      "description": "Fabricate Thermal Module: workshop equipment fabrication using recovered resources.",
+      "station": "chemist",
+      "category": "alchemy",
+      "cost": {
+        "training": 12,
+        "promotion": 0,
+        "materials": {
+          "fuel": 2,
+          "medical_supplies": 2
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "ember_essence",
+        "amount": 1
+      },
+      "duration": 16,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Fabricate Thermal Module, uniform medium gray"
+    },
+    "craft_frost_essence": {
+      "id": "craft_frost_essence",
+      "name": "Fabricate Insulation Module",
+      "description": "Fabricate Insulation Module: workshop equipment fabrication using recovered resources.",
+      "station": "chemist",
+      "category": "alchemy",
+      "cost": {
+        "training": 15,
+        "promotion": 0,
+        "materials": {
+          "fuel": 2,
+          "medical_supplies": 2
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "frost_essence",
+        "amount": 1
+      },
+      "duration": 16,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Fabricate Insulation Module, uniform medium gray"
+    },
+    "craft_arcane_essence": {
+      "id": "craft_arcane_essence",
+      "name": "Fabricate Radiation Conductor",
+      "description": "Fabricate Radiation Conductor: workshop equipment fabrication using recovered resources.",
+      "station": "chemist",
+      "category": "alchemy",
+      "cost": {
+        "training": 15,
+        "promotion": 0,
+        "materials": {
+          "fuel": 2,
+          "medical_supplies": 2
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "arcane_essence",
+        "amount": 1
+      },
+      "duration": 16,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Fabricate Radiation Conductor, uniform medium gray"
+    },
+    "inscribe_flame_inscription": {
+      "id": "inscribe_flame_inscription",
+      "name": "Fabricate Thermal Blueprint",
+      "description": "Fabricate Thermal Blueprint: workshop equipment fabrication using recovered resources.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "energy_cells": 2,
+          "electronics": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "flame_inscription",
+        "amount": 1
+      },
+      "duration": 4,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Fabricate Thermal Blueprint, uniform medium gray"
+    },
+    "inscribe_frost_inscription": {
+      "id": "inscribe_frost_inscription",
+      "name": "Fabricate Insulation Blueprint",
+      "description": "Fabricate Insulation Blueprint: workshop equipment fabrication using recovered resources.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "energy_cells": 2,
+          "electronics": 1,
+          "fuel": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "frost_inscription",
+        "amount": 1
+      },
+      "duration": 5,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Fabricate Insulation Blueprint, uniform medium gray"
+    },
+    "inscribe_precision_inscription": {
+      "id": "inscribe_precision_inscription",
+      "name": "Fabricate Calibration Blueprint",
+      "description": "Fabricate Calibration Blueprint: workshop equipment fabrication using recovered resources.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "energy_cells": 2,
+          "electronics": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "precision_inscription",
+        "amount": 1
+      },
+      "duration": 6,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Fabricate Calibration Blueprint, uniform medium gray"
+    },
+    "inscribe_blood_inscription": {
+      "id": "inscribe_blood_inscription",
+      "name": "Fabricate Bioactive Blueprint",
+      "description": "Fabricate Bioactive Blueprint: workshop equipment fabrication using recovered resources.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "energy_cells": 2,
+          "electronics": 1,
+          "fuel": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "blood_inscription",
+        "amount": 1
+      },
+      "duration": 7,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Fabricate Bioactive Blueprint, uniform medium gray"
+    },
+    "inscribe_divine_inscription": {
+      "id": "inscribe_divine_inscription",
+      "name": "Fabricate Barrier Blueprint",
+      "description": "Fabricate Barrier Blueprint: workshop equipment fabrication using recovered resources.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "energy_cells": 2,
+          "electronics": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "divine_inscription",
+        "amount": 1
+      },
+      "duration": 8,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Fabricate Barrier Blueprint, uniform medium gray"
+    },
+    "inscribe_ward_inscription": {
+      "id": "inscribe_ward_inscription",
+      "name": "Fabricate Armor Blueprint",
+      "description": "Fabricate Armor Blueprint: workshop equipment fabrication using recovered resources.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "energy_cells": 2,
+          "electronics": 1,
+          "fuel": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "ward_inscription",
+        "amount": 1
+      },
+      "duration": 9,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Fabricate Armor Blueprint, uniform medium gray"
+    },
+    "inscribe_shadow_inscription": {
+      "id": "inscribe_shadow_inscription",
+      "name": "Fabricate Adaptive Blueprint",
+      "description": "Fabricate Adaptive Blueprint: workshop equipment fabrication using recovered resources.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "energy_cells": 2,
+          "electronics": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "shadow_inscription",
+        "amount": 1
+      },
+      "duration": 10,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Fabricate Adaptive Blueprint, uniform medium gray"
+    },
+    "inscribe_elemental_inscription": {
+      "id": "inscribe_elemental_inscription",
+      "name": "Fabricate Environmental Blueprint",
+      "description": "Fabricate Environmental Blueprint: workshop equipment fabrication using recovered resources.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "energy_cells": 2,
+          "electronics": 1,
+          "fuel": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "elemental_inscription",
+        "amount": 1
+      },
+      "duration": 11,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Fabricate Environmental Blueprint, uniform medium gray"
+    },
+    "inscribe_mana_inscription": {
+      "id": "inscribe_mana_inscription",
+      "name": "Fabricate Energy Blueprint",
+      "description": "Fabricate Energy Blueprint: workshop equipment fabrication using recovered resources.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "energy_cells": 2,
+          "electronics": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "mana_inscription",
+        "amount": 1
+      },
+      "duration": 12,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Fabricate Energy Blueprint, uniform medium gray"
+    },
+    "inscribe_vital_inscription": {
+      "id": "inscribe_vital_inscription",
+      "name": "Fabricate Vitality Blueprint",
+      "description": "Fabricate Vitality Blueprint: workshop equipment fabrication using recovered resources.",
+      "station": "enchanter",
+      "category": "enchanting",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "energy_cells": 2,
+          "electronics": 1,
+          "fuel": 1
+        }
+      },
+      "result": {
+        "kind": "material",
+        "material_id": "vital_inscription",
+        "amount": 1
+      },
+      "duration": 13,
+      "icon_prompt": "Centered original rugged workshop emblem depicting Fabricate Vitality Blueprint, uniform medium gray"
+    }
+  },
+  "socket_types": {
+    "gem": {
+      "id": "gem",
+      "name": "Optic Socket",
+      "description": "A removable socket for compatible optic socket components.",
+      "icon_prompt": "Centered rugged workshop schematic of Optic Socket, neutral gray",
+      "removable": true,
+      "return_component": true,
+      "install_cost": {
+        "training": 1,
+        "promotion": 0,
+        "materials": {}
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      }
+    },
+    "rune": {
+      "id": "rune",
+      "name": "Circuit Socket",
+      "description": "A removable socket for compatible circuit socket components.",
+      "icon_prompt": "Centered rugged workshop schematic of Circuit Socket, neutral gray",
+      "removable": true,
+      "return_component": true,
+      "install_cost": {
+        "training": 1,
+        "promotion": 0,
+        "materials": {}
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      }
+    },
+    "essence": {
+      "id": "essence",
+      "name": "Module Socket",
+      "description": "A removable socket for compatible module socket components.",
+      "icon_prompt": "Centered rugged workshop schematic of Module Socket, neutral gray",
+      "removable": true,
+      "return_component": true,
+      "install_cost": {
+        "training": 1,
+        "promotion": 0,
+        "materials": {}
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      }
+    }
+  },
+  "components": {
+    "ruby_shard": {
+      "id": "ruby_shard",
+      "name": "Crimson Optical Chip",
+      "description": "Crimson Optical Chip: socket module providing bounded equipment adjustments.",
+      "type": "gem",
+      "material_id": "ruby_shard",
+      "rarity": 2,
+      "bonuses": {
+        "attack": 1.5
+      },
+      "icon_prompt": "One centered Crimson Optical Chip, modular recovered component, neutral gray"
+    },
+    "sapphire_shard": {
+      "id": "sapphire_shard",
+      "name": "Azure Targeting Chip",
+      "description": "Azure Targeting Chip: socket module providing bounded equipment adjustments.",
+      "type": "gem",
+      "material_id": "sapphire_shard",
+      "rarity": 2,
+      "bonuses": {
+        "accuracy": 0.008
+      },
+      "icon_prompt": "One centered Azure Targeting Chip, modular recovered component, neutral gray"
+    },
+    "emerald_shard": {
+      "id": "emerald_shard",
+      "name": "Verdant Tissue Node",
+      "description": "Verdant Tissue Node: socket module providing bounded equipment adjustments.",
+      "type": "gem",
+      "material_id": "emerald_shard",
+      "rarity": 2,
+      "bonuses": {
+        "hp": 10
+      },
+      "icon_prompt": "One centered Verdant Tissue Node, modular recovered component, neutral gray"
+    },
+    "garnet_shard": {
+      "id": "garnet_shard",
+      "name": "Precision Sensor Chip",
+      "description": "Precision Sensor Chip: socket module providing bounded equipment adjustments.",
+      "type": "gem",
+      "material_id": "garnet_shard",
+      "rarity": 3,
+      "bonuses": {
+        "crit": 0.009
+      },
+      "icon_prompt": "One centered Precision Sensor Chip, modular recovered component, neutral gray"
+    },
+    "moonstone_gem": {
+      "id": "moonstone_gem",
+      "name": "Adaptive Sensor Chip",
+      "description": "Adaptive Sensor Chip: socket module providing bounded equipment adjustments.",
+      "type": "gem",
+      "material_id": "moonstone_gem",
+      "rarity": 3,
+      "bonuses": {
+        "evasion": 0.009
+      },
+      "icon_prompt": "One centered Adaptive Sensor Chip, modular recovered component, neutral gray"
+    },
+    "ward_rune": {
+      "id": "ward_rune",
+      "name": "Guard Circuit",
+      "description": "Guard Circuit: socket module providing bounded equipment adjustments.",
+      "type": "rune",
+      "material_id": "ward_rune",
+      "rarity": 3,
+      "bonuses": {
+        "defense": 1.5
+      },
+      "icon_prompt": "One centered Guard Circuit, modular recovered component, neutral gray"
+    },
+    "focus_rune": {
+      "id": "focus_rune",
+      "name": "Survey Circuit",
+      "description": "Survey Circuit: socket module providing bounded equipment adjustments.",
+      "type": "rune",
+      "material_id": "focus_rune",
+      "rarity": 3,
+      "bonuses": {
+        "status_accuracy": 0.01
+      },
+      "icon_prompt": "One centered Survey Circuit, modular recovered component, neutral gray"
+    },
+    "swift_rune": {
+      "id": "swift_rune",
+      "name": "Servo Circuit",
+      "description": "Servo Circuit: socket module providing bounded equipment adjustments.",
+      "type": "rune",
+      "material_id": "swift_rune",
+      "rarity": 4,
+      "bonuses": {
+        "initiative": 1.5
+      },
+      "icon_prompt": "One centered Servo Circuit, modular recovered component, neutral gray"
+    },
+    "resolute_rune": {
+      "id": "resolute_rune",
+      "name": "Resilience Circuit",
+      "description": "Resilience Circuit: socket module providing bounded equipment adjustments.",
+      "type": "rune",
+      "material_id": "resolute_rune",
+      "rarity": 4,
+      "bonuses": {
+        "status_resistance": 0.012
+      },
+      "icon_prompt": "One centered Resilience Circuit, modular recovered component, neutral gray"
+    },
+    "mana_rune": {
+      "id": "mana_rune",
+      "name": "Energy Circuit",
+      "description": "Energy Circuit: socket module providing bounded equipment adjustments.",
+      "type": "rune",
+      "material_id": "mana_rune",
+      "rarity": 4,
+      "bonuses": {
+        "resource_max:charge": 1
+      },
+      "icon_prompt": "One centered Energy Circuit, modular recovered component, neutral gray",
+      "requirements": {
+        "classes": [
+          "saboteur",
+          "survivalist",
+          "chemist",
+          "engineer",
+          "beast_handler",
+          "combat_medic"
+        ]
+      }
+    },
+    "vital_essence": {
+      "id": "vital_essence",
+      "name": "Medical Nano Core",
+      "description": "Medical Nano Core: socket module providing bounded equipment adjustments.",
+      "type": "essence",
+      "material_id": "vital_essence",
+      "rarity": 5,
+      "bonuses": {
+        "hp": 14
+      },
+      "icon_prompt": "One centered Medical Nano Core, modular recovered component, neutral gray",
+      "passive_effects": [
+        {
+          "op": "round_heal",
+          "power": 0.004
+        }
+      ]
+    },
+    "ember_essence": {
+      "id": "ember_essence",
+      "name": "Thermal Module",
+      "description": "Thermal Module: socket module providing bounded equipment adjustments.",
+      "type": "essence",
+      "material_id": "ember_essence",
+      "rarity": 5,
+      "bonuses": {},
+      "icon_prompt": "One centered Thermal Module, modular recovered component, neutral gray",
+      "resistances": {
+        "fire": 0.03
+      }
+    },
+    "frost_essence": {
+      "id": "frost_essence",
+      "name": "Insulation Module",
+      "description": "Insulation Module: socket module providing bounded equipment adjustments.",
+      "type": "essence",
+      "material_id": "frost_essence",
+      "rarity": 5,
+      "bonuses": {},
+      "icon_prompt": "One centered Insulation Module, modular recovered component, neutral gray",
+      "resistances": {
+        "chemical": 0.03
+      }
+    },
+    "arcane_essence": {
+      "id": "arcane_essence",
+      "name": "Radiation Conductor",
+      "description": "Radiation Conductor: socket module providing bounded equipment adjustments.",
+      "type": "essence",
+      "material_id": "arcane_essence",
+      "rarity": 6,
+      "bonuses": {},
+      "icon_prompt": "One centered Radiation Conductor, modular recovered component, neutral gray",
+      "resistances": {
+        "radiation": 0.025
+      },
+      "passive_effects": [
+        {
+          "op": "passive_type",
+          "type": "radiation",
+          "power": 0.012
+        }
+      ]
+    }
+  },
+  "enchantments": {
+    "flaming_weapon": {
+      "id": "flaming_weapon",
+      "name": "Thermal Coating",
+      "description": "Thermal Coating: compatible equipment modification with bounded effects.",
+      "rarity": 3,
+      "bonuses": {
+        "attack": 1
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "One centered original rugged icon of Thermal Coating, neutral gray",
+      "categories": [
+        "sword",
+        "greatsword",
+        "axe",
+        "greataxe",
+        "staff",
+        "wand"
+      ],
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "flame_inscription": 1,
+          "energy_cells": 1
+        }
+      },
+      "passive_effects": [
+        {
+          "op": "passive_type",
+          "type": "fire",
+          "power": 0.015
+        }
+      ]
+    },
+    "frostbound": {
+      "id": "frostbound",
+      "name": "Chemical Insulation",
+      "description": "Chemical Insulation: compatible equipment modification with bounded effects.",
+      "rarity": 3,
+      "bonuses": {},
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "One centered original rugged icon of Chemical Insulation, neutral gray",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "frost_inscription": 1,
+          "energy_cells": 1
+        }
+      },
+      "resistances": {
+        "chemical": 0.025
+      }
+    },
+    "arcane_precision": {
+      "id": "arcane_precision",
+      "name": "Optic Calibration",
+      "description": "Optic Calibration: compatible equipment modification with bounded effects.",
+      "rarity": 2,
+      "bonuses": {
+        "accuracy": 0.006
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "One centered original rugged icon of Optic Calibration, neutral gray",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "precision_inscription": 1,
+          "metal": 1
+        }
+      }
+    },
+    "vampiric_edge": {
+      "id": "vampiric_edge",
+      "name": "Bioactive Module",
+      "description": "Bioactive Module: compatible equipment modification with bounded effects.",
+      "rarity": 4,
+      "bonuses": {},
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "One centered original rugged icon of Bioactive Module, neutral gray",
+      "categories": [
+        "sword",
+        "greatsword",
+        "dagger",
+        "axe",
+        "greataxe"
+      ],
+      "cost": {
+        "training": 12,
+        "promotion": 0,
+        "materials": {
+          "blood_inscription": 1,
+          "research_data": 1
+        }
+      },
+      "passive_effects": [
+        {
+          "op": "round_heal",
+          "power": 0.004
+        }
+      ]
+    },
+    "divine_protection": {
+      "id": "divine_protection",
+      "name": "Protection Tuning",
+      "description": "Protection Tuning: compatible equipment modification with bounded effects.",
+      "rarity": 4,
+      "bonuses": {
+        "defense": 1
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "One centered original rugged icon of Protection Tuning, neutral gray",
+      "cost": {
+        "training": 10,
+        "promotion": 0,
+        "materials": {
+          "divine_inscription": 1,
+          "fuel": 1
+        }
+      },
+      "passive_effects": [
+        {
+          "op": "opening_shield",
+          "power": 0.015
+        }
+      ]
+    },
+    "runic_fortification": {
+      "id": "runic_fortification",
+      "name": "Reinforced Frame",
+      "description": "Reinforced Frame: compatible equipment modification with bounded effects.",
+      "rarity": 3,
+      "bonuses": {
+        "hp": 8,
+        "defense": 1
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "One centered original rugged icon of Reinforced Frame, neutral gray",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "ward_inscription": 1,
+          "rare_alloys": 1
+        }
+      }
+    },
+    "shadow_infusion": {
+      "id": "shadow_infusion",
+      "name": "Adaptive Weave",
+      "description": "Adaptive Weave: compatible equipment modification with bounded effects.",
+      "rarity": 3,
+      "bonuses": {
+        "evasion": 0.006
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "One centered original rugged icon of Adaptive Weave, neutral gray",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "shadow_inscription": 1,
+          "scrap": 1
+        }
+      },
+      "passive_effects": [
+        {
+          "op": "passive_type",
+          "type": "corrosive",
+          "power": 0.012
+        }
+      ]
+    },
+    "elemental_resistance": {
+      "id": "elemental_resistance",
+      "name": "Environmental Insulation",
+      "description": "Environmental Insulation: compatible equipment modification with bounded effects.",
+      "rarity": 4,
+      "bonuses": {},
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "One centered original rugged icon of Environmental Insulation, neutral gray",
+      "cost": {
+        "training": 12,
+        "promotion": 0,
+        "materials": {
+          "elemental_inscription": 1,
+          "fuel": 1
+        }
+      },
+      "resistances": {
+        "fire": 0.015,
+        "chemical": 0.015,
+        "electrical": 0.015
+      }
+    },
+    "mana_conduit": {
+      "id": "mana_conduit",
+      "name": "Energy Conduit",
+      "description": "Energy Conduit: compatible equipment modification with bounded effects.",
+      "rarity": 5,
+      "bonuses": {
+        "resource_max:charge": 1
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "One centered original rugged icon of Energy Conduit, neutral gray",
+      "categories": [
+        "staff",
+        "wand",
+        "focus",
+        "grimoire",
+        "robe"
+      ],
+      "cost": {
+        "training": 15,
+        "promotion": 0,
+        "materials": {
+          "mana_inscription": 1,
+          "electronics": 1
+        }
+      },
+      "requirements": {
+        "classes": [
+          "chemist",
+          "engineer",
+          "survivalist",
+          "saboteur",
+          "beast_handler",
+          "combat_medic"
+        ]
+      }
+    },
+    "blessing_vitality": {
+      "id": "blessing_vitality",
+      "name": "Medical Support Module",
+      "description": "Medical Support Module: compatible equipment modification with bounded effects.",
+      "rarity": 2,
+      "bonuses": {
+        "hp": 10
+      },
+      "max_level": 2,
+      "removable": true,
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "icon_prompt": "One centered original rugged icon of Medical Support Module, neutral gray",
+      "cost": {
+        "training": 6,
+        "promotion": 0,
+        "materials": {
+          "vital_inscription": 1,
+          "medical_supplies": 1
+        }
+      }
+    }
+  },
+  "socket_rules": [
+    {
+      "min_rarity": 2,
+      "types": [
+        "gem"
+      ]
+    },
+    {
+      "min_rarity": 4,
+      "types": [
+        "gem",
+        "rune"
+      ]
+    },
+    {
+      "min_rarity": 6,
+      "types": [
+        "gem",
+        "rune",
+        "essence"
+      ]
+    },
+    {
+      "min_rarity": 3,
+      "categories": [
+        "ring",
+        "amulet"
+      ],
+      "types": [
+        "gem"
+      ]
+    },
+    {
+      "min_rarity": 5,
+      "categories": [
+        "ring",
+        "amulet"
+      ],
+      "types": [
+        "gem",
+        "gem"
+      ]
+    }
+  ],
+  "enchant_limit": 1,
+  "bonus_caps": {
+    "hp": 50,
+    "attack": 6,
+    "defense": 7,
+    "initiative": 4,
+    "crit": 0.04,
+    "accuracy": 0.04,
+    "status_accuracy": 0.04,
+    "status_resistance": 0.04,
+    "resource_max:charge": 2
+  },
+  "salvage": {
+    "sockets": "return",
+    "enchantments": "destroy",
+    "training_multiplier": 1,
+    "material_multiplier": 1,
+    "upgrade_bonus": 0.025,
+    "category_materials": {
+      "robe": {
+        "components": 1
+      },
+      "light_armor": {
+        "scrap": 1
+      },
+      "staff": {
+        "scrap": 1
+      },
+      "ring": {
+        "rare_alloys": 1
+      },
+      "focus": {
+        "electronics": 1
+      },
+      "heavy_armor": {
+        "metal": 1
+      }
+    }
+  },
+  "combat_materials": [
+    {
+      "min_rank": 1,
+      "rolls": 2,
+      "chance": 0.92,
+      "amount": [
+        1,
+        2
+      ],
+      "weights": {
+        "components": 7,
+        "scrap": 7,
+        "medical_supplies": 4,
+        "metal": 2,
+        "rare_alloys": 1,
+        "water": 2,
+        "food": 2,
+        "fuel": 1
+      }
+    },
+    {
+      "min_rank": 3,
+      "rolls": 3,
+      "chance": 0.94,
+      "amount": [
+        1,
+        3
+      ],
+      "weights": {
+        "components": 6,
+        "metal": 4,
+        "rare_alloys": 3,
+        "scrap": 6,
+        "energy_cells": 2,
+        "fuel": 2,
+        "electronics": 2,
+        "medical_supplies": 3,
+        "water": 2,
+        "food": 2,
+        "research_data": 2,
+        "biomass": 1
+      }
+    },
+    {
+      "min_rank": 5,
+      "rolls": 4,
+      "chance": 1,
+      "amount": [
+        1,
+        4
+      ],
+      "weights": {
+        "rare_alloys": 7,
+        "energy_cells": 4,
+        "scrap": 3,
+        "fuel": 4,
+        "research_data": 3,
+        "biomass": 2,
+        "electronics": 4,
+        "components": 2,
+        "metal": 2,
+        "medical_supplies": 2,
+        "water": 2,
+        "food": 2
+      }
+    }
+  ]
+}

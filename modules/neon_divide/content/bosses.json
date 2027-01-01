@@ -1,0 +1,1204 @@
+[
+  {
+    "id": "boss_concrete_sentinel",
+    "name": "The Concrete Sentinel",
+    "description": "A former community guardian rotates between shielding, pulse and renewal game states.",
+    "background": "lower_city",
+    "color": "#b5d3c7",
+    "faction_id": "humans",
+    "archetype": "bodyguard",
+    "subtype": "humans_market_resident",
+    "form": "Market Resident — original body",
+    "groups": {
+      "affiliation": "organic_resistance"
+    },
+    "gender": "female",
+    "minion_faction_id": "humans",
+    "minion_archetype": "chrome_brawler",
+    "minion_subtype": "humans_garden_resident",
+    "minion_form": "Garden Resident — original body",
+    "minion_groups": {
+      "affiliation": "organic_resistance"
+    },
+    "minion_gender": "male",
+    "rank": 2,
+    "level": 6,
+    "hp_factor": 1.42,
+    "attack_factor": 0.9,
+    "portrait_hint": "An original fictional near-future citizen called The Concrete Sentinel. practical urban wear. The scene evokes Lower City. Preserve the specified body form and anatomy, no unauthorized implants, recognizable real person, weapons or technical schematics.",
+    "set_id": "boss_concrete_sentinel_set",
+    "set_name": "The Concrete Sentinel District Collection",
+    "resistances": {
+      "kinetic": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Protective State",
+        "description": "A symbolic game shield appears for a bounded phase.",
+        "telegraph": "A symbolic game shield appears for a bounded phase.",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "entry_shield": 0.06
+      },
+      {
+        "name": "Changing State",
+        "description": "A finite game-wide pulse changes the encounter rhythm.",
+        "telegraph": "A finite game-wide pulse changes the encounter rhythm.",
+        "threshold": 0.62,
+        "mechanic": "pulse",
+        "power": 0.065,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "damage_type": "kinetic"
+      },
+      {
+        "name": "Renewal State",
+        "description": "A modest fictional recovery occurs.",
+        "telegraph": "A modest fictional recovery occurs.",
+        "threshold": 0.28,
+        "mechanic": "repair",
+        "power": 0.05,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04
+      }
+    ]
+  },
+  {
+    "id": "boss_chrome_architect",
+    "name": "The Chrome Architect",
+    "description": "A modified designer shifts among four symbolic implant states: shield, reserve shift, interference and renewal.",
+    "background": "chrome_quarter",
+    "color": "#95aecb",
+    "faction_id": "cyborgs",
+    "archetype": "implant_engineer",
+    "subtype": "cyborgs_leg_assembly",
+    "form": "Leg Assembly — original body",
+    "groups": {
+      "affiliation": "chrome_legion"
+    },
+    "gender": "male",
+    "minion_faction_id": "androids",
+    "minion_archetype": "neural_operative",
+    "minion_subtype": "androids_polymer_android",
+    "minion_form": "Polymer Android — original body",
+    "minion_groups": {
+      "affiliation": "chrome_legion"
+    },
+    "minion_gender": "female",
+    "rank": 2,
+    "level": 13,
+    "hp_factor": 1.46,
+    "attack_factor": 0.94,
+    "portrait_hint": "An original fictional near-future citizen called The Chrome Architect. one visible articulated mechanical lower limb. The scene evokes Chrome Quarter. Preserve the specified body form and anatomy, no unauthorized implants, recognizable real person, weapons or technical schematics.",
+    "set_id": "boss_chrome_architect_set",
+    "set_name": "The Chrome Architect District Collection",
+    "resistances": {
+      "electrical": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Protective State",
+        "description": "A symbolic game shield appears for a bounded phase.",
+        "telegraph": "A symbolic game shield appears for a bounded phase.",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "entry_shield": 0.06
+      },
+      {
+        "name": "Reserve Shift",
+        "description": "An imaginary bounded resource briefly changes.",
+        "telegraph": "An imaginary bounded resource briefly changes.",
+        "threshold": 0.73,
+        "mechanic": "resource_drain",
+        "power": 2,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "resource": "neural_headroom"
+      },
+      {
+        "name": "Uncertain State",
+        "description": "A symbolic temporary condition accompanies a game pulse.",
+        "telegraph": "A symbolic temporary condition accompanies a game pulse.",
+        "threshold": 0.46,
+        "mechanic": "pulse_debuff",
+        "power": 0.065,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "damage_type": "electrical",
+        "status": "signal_disrupted"
+      },
+      {
+        "name": "Renewal State",
+        "description": "A modest fictional recovery occurs.",
+        "telegraph": "A modest fictional recovery occurs.",
+        "threshold": 0.24,
+        "mechanic": "repair",
+        "power": 0.05,
+        "defense": 0.95,
+        "attack": 1.09,
+        "initiative": 1.06
+      }
+    ]
+  },
+  {
+    "id": "boss_neural_sovereign",
+    "name": "Neural Sovereign",
+    "description": "A digital consciousness changes game manifestation, briefly calls a projection, shifts reserves and shields itself before the final pulse.",
+    "background": "signal_district",
+    "color": "#a4cafa",
+    "faction_id": "digital_entities",
+    "archetype": "virtual_duelist",
+    "subtype": "digital_entities_prism_signal",
+    "form": "Prism Signal — original body",
+    "groups": {
+      "affiliation": "ghost_network"
+    },
+    "gender": "female",
+    "minion_faction_id": "autonomous_machines",
+    "minion_archetype": "implant_engineer",
+    "minion_subtype": "autonomous_machines_hover_companion",
+    "minion_form": "Hover Companion — original body",
+    "minion_groups": {
+      "affiliation": "ghost_network"
+    },
+    "minion_gender": "male",
+    "rank": 2,
+    "level": 20,
+    "hp_factor": 1.5,
+    "attack_factor": 0.97,
+    "portrait_hint": "An original fictional near-future citizen called Neural Sovereign. floating facets of translucent signal geometry. The scene evokes Signal District. Preserve the specified body form and anatomy, no unauthorized implants, recognizable real person, weapons or technical schematics.",
+    "set_id": "boss_neural_sovereign_set",
+    "set_name": "Neural Sovereign District Collection",
+    "resistances": {
+      "digital": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Temporary Manifestation",
+        "description": "An auxiliary fictional companion appears for a limited number of rounds.",
+        "telegraph": "An auxiliary fictional companion appears for a limited number of rounds.",
+        "threshold": 1,
+        "mechanic": "summon",
+        "power": 1,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "summon": "neon_projection"
+      },
+      {
+        "name": "Reserve Shift",
+        "description": "An imaginary bounded resource briefly changes.",
+        "telegraph": "An imaginary bounded resource briefly changes.",
+        "threshold": 0.73,
+        "mechanic": "resource_drain",
+        "power": 2,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "resource": "stamina"
+      },
+      {
+        "name": "Protective State",
+        "description": "A symbolic game shield appears for a bounded phase.",
+        "telegraph": "A symbolic game shield appears for a bounded phase.",
+        "threshold": 0.46,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "entry_shield": 0.06
+      },
+      {
+        "name": "Changing State",
+        "description": "A finite game-wide pulse changes the encounter rhythm.",
+        "telegraph": "A finite game-wide pulse changes the encounter rhythm.",
+        "threshold": 0.24,
+        "mechanic": "pulse",
+        "power": 0.065,
+        "defense": 0.95,
+        "attack": 1.09,
+        "initiative": 1.06,
+        "damage_type": "digital"
+      }
+    ]
+  },
+  {
+    "id": "boss_glass_arbiter",
+    "name": "The Glass Arbiter",
+    "description": "A public simulation host introduces conflicting conditions, clears them and presents a protected final state.",
+    "background": "glass_district",
+    "color": "#c7e8f4",
+    "faction_id": "humans",
+    "archetype": "corporate_negotiator",
+    "subtype": "humans_garden_resident",
+    "form": "Garden Resident — original body",
+    "groups": {
+      "affiliation": "megacorporations"
+    },
+    "gender": "male",
+    "minion_faction_id": "bioengineered_humans",
+    "minion_archetype": "cyber_intelligence_specialist",
+    "minion_subtype": "bioengineered_humans_dermal_adaptation",
+    "minion_form": "Dermal Adaptation — original body",
+    "minion_groups": {
+      "affiliation": "megacorporations"
+    },
+    "minion_gender": "female",
+    "rank": 3,
+    "level": 27,
+    "hp_factor": 1.54,
+    "attack_factor": 1.01,
+    "portrait_hint": "An original fictional near-future citizen called The Glass Arbiter. plant-inspired fabrics. The scene evokes Glass District. Preserve the specified body form and anatomy, no unauthorized implants, recognizable real person, weapons or technical schematics.",
+    "set_id": "boss_glass_arbiter_set",
+    "set_name": "The Glass Arbiter District Collection",
+    "resistances": {
+      "energy": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Conflicting State",
+        "description": "A short-lived symbolic status changes a participant’s game statistics.",
+        "telegraph": "A short-lived symbolic status changes a participant’s game statistics.",
+        "threshold": 1,
+        "mechanic": "debuff",
+        "power": 1,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "status": "neural_fatigue"
+      },
+      {
+        "name": "Clear State",
+        "description": "The encounter clears a bounded fictional status.",
+        "telegraph": "The encounter clears a bounded fictional status.",
+        "threshold": 0.62,
+        "mechanic": "purge",
+        "power": 1,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02
+      },
+      {
+        "name": "Protective State",
+        "description": "A symbolic game shield appears for a bounded phase.",
+        "telegraph": "A symbolic game shield appears for a bounded phase.",
+        "threshold": 0.28,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "entry_shield": 0.06
+      }
+    ]
+  },
+  {
+    "id": "boss_helix_prototype",
+    "name": "Helix Prototype",
+    "description": "An experimental biomechanical citizen changes symbolic adaptation phases: renewal, interference, cleansing and protection.",
+    "background": "biosector",
+    "color": "#b9d1ad",
+    "faction_id": "synthetic_organisms",
+    "archetype": "bioadaptation_specialist",
+    "subtype": "synthetic_organisms_mycelial_organism",
+    "form": "Mycelial Organism — original body",
+    "groups": {
+      "affiliation": "biotech_consortium"
+    },
+    "gender": "female",
+    "minion_faction_id": "bioengineered_humans",
+    "minion_archetype": "field_medic",
+    "minion_subtype": "bioengineered_humans_fiber_adaptation",
+    "minion_form": "Fiber Adaptation — original body",
+    "minion_groups": {
+      "affiliation": "biotech_consortium"
+    },
+    "minion_gender": "male",
+    "rank": 3,
+    "level": 34,
+    "hp_factor": 1.42,
+    "attack_factor": 0.9,
+    "portrait_hint": "An original fictional near-future citizen called Helix Prototype. fine filamentous surface. The scene evokes Biosector. Preserve the specified body form and anatomy, no unauthorized implants, recognizable real person, weapons or technical schematics.",
+    "set_id": "boss_helix_prototype_set",
+    "set_name": "Helix Prototype District Collection",
+    "resistances": {
+      "biological": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Renewal State",
+        "description": "A modest fictional recovery occurs.",
+        "telegraph": "A modest fictional recovery occurs.",
+        "threshold": 1,
+        "mechanic": "repair",
+        "power": 0.05,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0
+      },
+      {
+        "name": "Uncertain State",
+        "description": "A symbolic temporary condition accompanies a game pulse.",
+        "telegraph": "A symbolic temporary condition accompanies a game pulse.",
+        "threshold": 0.73,
+        "mechanic": "pulse_debuff",
+        "power": 0.065,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "damage_type": "biological",
+        "status": "thermal_stress"
+      },
+      {
+        "name": "Clear State",
+        "description": "The encounter clears a bounded fictional status.",
+        "telegraph": "The encounter clears a bounded fictional status.",
+        "threshold": 0.46,
+        "mechanic": "purge",
+        "power": 1,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04
+      },
+      {
+        "name": "Protective State",
+        "description": "A symbolic game shield appears for a bounded phase.",
+        "telegraph": "A symbolic game shield appears for a bounded phase.",
+        "threshold": 0.24,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 0.95,
+        "attack": 1.09,
+        "initiative": 1.06,
+        "entry_shield": 0.06
+      }
+    ]
+  },
+  {
+    "id": "boss_absent_witness",
+    "name": "The Absent Witness",
+    "description": "A holographic witness briefly manifests a separate companion, then shields and changes symbolic conditions.",
+    "background": "signal_district",
+    "color": "#a4cafa",
+    "faction_id": "holographic_beings",
+    "archetype": "synthetic_philosopher",
+    "subtype": "holographic_beings_orb_projection",
+    "form": "Orb Projection — original body",
+    "groups": {
+      "affiliation": "ghost_network"
+    },
+    "gender": "male",
+    "minion_faction_id": "cyborgs",
+    "minion_archetype": "digital_analyst",
+    "minion_subtype": "cyborgs_leg_assembly",
+    "minion_form": "Leg Assembly — original body",
+    "minion_groups": {
+      "affiliation": "ghost_network"
+    },
+    "minion_gender": "female",
+    "rank": 3,
+    "level": 41,
+    "hp_factor": 1.46,
+    "attack_factor": 0.94,
+    "portrait_hint": "An original fictional near-future citizen called The Absent Witness. softly pulsing translucent sphere. The scene evokes Signal District. Preserve the specified body form and anatomy, no unauthorized implants, recognizable real person, weapons or technical schematics.",
+    "set_id": "boss_absent_witness_set",
+    "set_name": "The Absent Witness District Collection",
+    "resistances": {
+      "digital": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Temporary Manifestation",
+        "description": "An auxiliary fictional companion appears for a limited number of rounds.",
+        "telegraph": "An auxiliary fictional companion appears for a limited number of rounds.",
+        "threshold": 1,
+        "mechanic": "summon",
+        "power": 1,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "summon": "neon_support_drone"
+      },
+      {
+        "name": "Protective State",
+        "description": "A symbolic game shield appears for a bounded phase.",
+        "telegraph": "A symbolic game shield appears for a bounded phase.",
+        "threshold": 0.62,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "entry_shield": 0.06
+      },
+      {
+        "name": "Conflicting State",
+        "description": "A short-lived symbolic status changes a participant’s game statistics.",
+        "telegraph": "A short-lived symbolic status changes a participant’s game statistics.",
+        "threshold": 0.28,
+        "mechanic": "debuff",
+        "power": 1,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "status": "system_glitch"
+      }
+    ]
+  },
+  {
+    "id": "boss_silent_core",
+    "name": "The Silent Core",
+    "description": "An autonomous machine alternates four defensive and offensive game states: shield, pulse, reserve shift and repair.",
+    "background": "industrial_basin",
+    "color": "#bbc0cb",
+    "faction_id": "autonomous_machines",
+    "archetype": "systems_technician",
+    "subtype": "autonomous_machines_utility_crawler",
+    "form": "Utility Crawler — original body",
+    "groups": {
+      "affiliation": "corporate_security"
+    },
+    "gender": "female",
+    "minion_faction_id": "digital_entities",
+    "minion_archetype": "drone_engineer",
+    "minion_subtype": "digital_entities_pixel_swarm",
+    "minion_form": "Pixel Swarm — original body",
+    "minion_groups": {
+      "affiliation": "corporate_security"
+    },
+    "minion_gender": "male",
+    "rank": 4,
+    "level": 48,
+    "hp_factor": 1.5,
+    "attack_factor": 0.97,
+    "portrait_hint": "An original fictional near-future citizen called The Silent Core. compact nonhumanoid tracked structure. The scene evokes Industrial Basin. Preserve the specified body form and anatomy, no unauthorized implants, recognizable real person, weapons or technical schematics.",
+    "set_id": "boss_silent_core_set",
+    "set_name": "The Silent Core District Collection",
+    "resistances": {
+      "energy": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Protective State",
+        "description": "A symbolic game shield appears for a bounded phase.",
+        "telegraph": "A symbolic game shield appears for a bounded phase.",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "entry_shield": 0.06
+      },
+      {
+        "name": "Changing State",
+        "description": "A finite game-wide pulse changes the encounter rhythm.",
+        "telegraph": "A finite game-wide pulse changes the encounter rhythm.",
+        "threshold": 0.73,
+        "mechanic": "pulse",
+        "power": 0.065,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "damage_type": "energy"
+      },
+      {
+        "name": "Reserve Shift",
+        "description": "An imaginary bounded resource briefly changes.",
+        "telegraph": "An imaginary bounded resource briefly changes.",
+        "threshold": 0.46,
+        "mechanic": "resource_drain",
+        "power": 2,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "resource": "focus"
+      },
+      {
+        "name": "Renewal State",
+        "description": "A modest fictional recovery occurs.",
+        "telegraph": "A modest fictional recovery occurs.",
+        "threshold": 0.24,
+        "mechanic": "repair",
+        "power": 0.05,
+        "defense": 0.95,
+        "attack": 1.09,
+        "initiative": 1.06
+      }
+    ]
+  },
+  {
+    "id": "boss_platform_custodian",
+    "name": "The Platform Custodian",
+    "description": "A retired transport guardian presents protection, fading reserves and reflected momentum in a historical simulation.",
+    "background": "old_metro",
+    "color": "#d5a77c",
+    "faction_id": "full_conversion_cyborgs",
+    "archetype": "security_specialist",
+    "subtype": "full_conversion_cyborgs_alloy_frame",
+    "form": "Alloy Frame — original body",
+    "groups": {
+      "affiliation": "street_syndicates"
+    },
+    "gender": "male",
+    "minion_faction_id": "full_conversion_cyborgs",
+    "minion_archetype": "cybernetic_surgeon",
+    "minion_subtype": "full_conversion_cyborgs_alloy_frame",
+    "minion_form": "Alloy Frame — original body",
+    "minion_groups": {
+      "affiliation": "street_syndicates"
+    },
+    "minion_gender": "female",
+    "rank": 4,
+    "level": 55,
+    "hp_factor": 1.54,
+    "attack_factor": 1.01,
+    "portrait_hint": "An original fictional near-future citizen called The Platform Custodian. layered metallic articulated silhouette. The scene evokes Old Metro. Preserve the specified body form and anatomy, no unauthorized implants, recognizable real person, weapons or technical schematics.",
+    "set_id": "boss_platform_custodian_set",
+    "set_name": "The Platform Custodian District Collection",
+    "resistances": {
+      "physical": 0.15,
+      "energy": -0.08
+    },
+    "phases": [
+      {
+        "name": "Protective State",
+        "description": "A symbolic game shield appears for a bounded phase.",
+        "telegraph": "A symbolic game shield appears for a bounded phase.",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "entry_shield": 0.06
+      },
+      {
+        "name": "Fading Reserve",
+        "description": "A fictional reserve decreases temporarily.",
+        "telegraph": "A fictional reserve decreases temporarily.",
+        "threshold": 0.62,
+        "mechanic": "drain",
+        "power": 1,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02
+      },
+      {
+        "name": "Reflection State",
+        "description": "A bounded game effect reflects the contest’s momentum.",
+        "telegraph": "A bounded game effect reflects the contest’s momentum.",
+        "threshold": 0.28,
+        "mechanic": "feedback",
+        "power": 0.065,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "damage_type": "physical"
+      }
+    ]
+  },
+  {
+    "id": "boss_city_echo",
+    "name": "The City’s Echo",
+    "description": "A civic hologram displays a fleeting companion and changing symbolic city conditions.",
+    "background": "entertainment_mile",
+    "color": "#e1b5df",
+    "faction_id": "holographic_beings",
+    "archetype": "neural_operative",
+    "subtype": "holographic_beings_kinetic_prism",
+    "form": "Kinetic Prism — original body",
+    "groups": {
+      "affiliation": "underground_clinics"
+    },
+    "gender": "female",
+    "minion_faction_id": "holographic_beings",
+    "minion_archetype": "underground_journalist",
+    "minion_subtype": "holographic_beings_ribbon_projection",
+    "minion_form": "Ribbon Projection — original body",
+    "minion_groups": {
+      "affiliation": "underground_clinics"
+    },
+    "minion_gender": "male",
+    "rank": 4,
+    "level": 62,
+    "hp_factor": 1.56,
+    "attack_factor": 0.9,
+    "portrait_hint": "An original fictional near-future citizen called The City’s Echo. floating intersecting transparent facets. The scene evokes Entertainment Mile. Preserve the specified body form and anatomy, no unauthorized implants, recognizable real person, weapons or technical schematics.",
+    "set_id": "boss_city_echo_set",
+    "set_name": "The City’s Echo District Collection",
+    "resistances": {
+      "energy": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Temporary Manifestation",
+        "description": "An auxiliary fictional companion appears for a limited number of rounds.",
+        "telegraph": "An auxiliary fictional companion appears for a limited number of rounds.",
+        "threshold": 1,
+        "mechanic": "summon",
+        "power": 1,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "summon": "neon_support_drone"
+      },
+      {
+        "name": "Changing State",
+        "description": "A finite game-wide pulse changes the encounter rhythm.",
+        "telegraph": "A finite game-wide pulse changes the encounter rhythm.",
+        "threshold": 0.62,
+        "mechanic": "pulse",
+        "power": 0.065,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "damage_type": "energy"
+      },
+      {
+        "name": "Reserve Shift",
+        "description": "An imaginary bounded resource briefly changes.",
+        "telegraph": "An imaginary bounded resource briefly changes.",
+        "threshold": 0.28,
+        "mechanic": "resource_drain",
+        "power": 2,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "resource": "stamina"
+      }
+    ]
+  },
+  {
+    "id": "boss_market_chorus",
+    "name": "The Market Chorus",
+    "description": "An information broker tests how the team adapts to conflicting, clear and changing game states.",
+    "background": "neon_market",
+    "color": "#e8a9d2",
+    "faction_id": "lightly_augmented_humans",
+    "archetype": "information_broker",
+    "subtype": "lightly_augmented_humans_ear_interface",
+    "form": "Ear Interface — original body",
+    "groups": {
+      "affiliation": "black_market_federation"
+    },
+    "gender": "male",
+    "minion_faction_id": "humans",
+    "minion_archetype": "bodyguard",
+    "minion_subtype": "humans_highrise_resident",
+    "minion_form": "Highrise Resident — original body",
+    "minion_groups": {
+      "affiliation": "black_market_federation"
+    },
+    "minion_gender": "female",
+    "rank": 5,
+    "level": 69,
+    "hp_factor": 1.6,
+    "attack_factor": 0.94,
+    "portrait_hint": "An original fictional near-future citizen called The Market Chorus. compact external ear interface. The scene evokes Neon Market. Preserve the specified body form and anatomy, no unauthorized implants, recognizable real person, weapons or technical schematics.",
+    "set_id": "boss_market_chorus_set",
+    "set_name": "The Market Chorus District Collection",
+    "resistances": {
+      "digital": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Conflicting State",
+        "description": "A short-lived symbolic status changes a participant’s game statistics.",
+        "telegraph": "A short-lived symbolic status changes a participant’s game statistics.",
+        "threshold": 1,
+        "mechanic": "debuff",
+        "power": 1,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "status": "thermal_stress"
+      },
+      {
+        "name": "Clear State",
+        "description": "The encounter clears a bounded fictional status.",
+        "telegraph": "The encounter clears a bounded fictional status.",
+        "threshold": 0.62,
+        "mechanic": "purge",
+        "power": 1,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02
+      },
+      {
+        "name": "Changing State",
+        "description": "A finite game-wide pulse changes the encounter rhythm.",
+        "telegraph": "A finite game-wide pulse changes the encounter rhythm.",
+        "threshold": 0.28,
+        "mechanic": "pulse",
+        "power": 0.065,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "damage_type": "digital"
+      }
+    ]
+  },
+  {
+    "id": "boss_orchard_keeper",
+    "name": "The Orchard Keeper",
+    "description": "A gardener protects a symbolic botanical exhibit through recovery and pulse phases.",
+    "background": "synthetic_gardens",
+    "color": "#a6dfb0",
+    "faction_id": "bioengineered_humans",
+    "archetype": "biotechnician",
+    "subtype": "bioengineered_humans_thermal_adaptation",
+    "form": "Thermal Adaptation — original body",
+    "groups": {
+      "affiliation": "megacorporations"
+    },
+    "gender": "female",
+    "minion_faction_id": "autonomous_machines",
+    "minion_archetype": "virtual_duelist",
+    "minion_subtype": "autonomous_machines_service_platform",
+    "minion_form": "Service Platform — original body",
+    "minion_groups": {
+      "affiliation": "synthetic_collective"
+    },
+    "minion_gender": "male",
+    "rank": 5,
+    "level": 76,
+    "hp_factor": 1.64,
+    "attack_factor": 0.97,
+    "portrait_hint": "An original fictional near-future citizen called The Orchard Keeper. natural dense hair and subtle organic skin detail. The scene evokes Synthetic Gardens. Preserve the specified body form and anatomy, no unauthorized implants, recognizable real person, weapons or technical schematics.",
+    "set_id": "boss_orchard_keeper_set",
+    "set_name": "The Orchard Keeper District Collection",
+    "resistances": {
+      "biological": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Renewal State",
+        "description": "A modest fictional recovery occurs.",
+        "telegraph": "A modest fictional recovery occurs.",
+        "threshold": 1,
+        "mechanic": "repair",
+        "power": 0.05,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0
+      },
+      {
+        "name": "Protective State",
+        "description": "A symbolic game shield appears for a bounded phase.",
+        "telegraph": "A symbolic game shield appears for a bounded phase.",
+        "threshold": 0.62,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "entry_shield": 0.06
+      },
+      {
+        "name": "Changing State",
+        "description": "A finite game-wide pulse changes the encounter rhythm.",
+        "telegraph": "A finite game-wide pulse changes the encounter rhythm.",
+        "threshold": 0.28,
+        "mechanic": "pulse",
+        "power": 0.065,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "damage_type": "biological"
+      }
+    ]
+  },
+  {
+    "id": "boss_perimeter_envoy",
+    "name": "The Perimeter Envoy",
+    "description": "A traveller changes symbolic reserves and finishes with a protective state.",
+    "background": "nomad_perimeter",
+    "color": "#e3c697",
+    "faction_id": "clones",
+    "archetype": "urban_nomad",
+    "subtype": "clones_nomad_clone",
+    "form": "Nomad Clone — original body",
+    "groups": {
+      "affiliation": "neon_nomads"
+    },
+    "gender": "male",
+    "minion_faction_id": "synthetic_organisms",
+    "minion_archetype": "corporate_negotiator",
+    "minion_subtype": "synthetic_organisms_silicate_organism",
+    "minion_form": "Silicate Organism — original body",
+    "minion_groups": {
+      "affiliation": "neon_nomads"
+    },
+    "minion_gender": "female",
+    "rank": 5,
+    "level": 83,
+    "hp_factor": 1.68,
+    "attack_factor": 1.01,
+    "portrait_hint": "An original fictional near-future citizen called The Perimeter Envoy. layered functional outdoor attire. The scene evokes Nomad Perimeter. Preserve the specified body form and anatomy, no unauthorized implants, recognizable real person, weapons or technical schematics.",
+    "set_id": "boss_perimeter_envoy_set",
+    "set_name": "The Perimeter Envoy District Collection",
+    "resistances": {
+      "kinetic": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Clear State",
+        "description": "The encounter clears a bounded fictional status.",
+        "telegraph": "The encounter clears a bounded fictional status.",
+        "threshold": 1,
+        "mechanic": "purge",
+        "power": 1,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0
+      },
+      {
+        "name": "Fading Reserve",
+        "description": "A fictional reserve decreases temporarily.",
+        "telegraph": "A fictional reserve decreases temporarily.",
+        "threshold": 0.62,
+        "mechanic": "drain",
+        "power": 1,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02
+      },
+      {
+        "name": "Protective State",
+        "description": "A symbolic game shield appears for a bounded phase.",
+        "telegraph": "A symbolic game shield appears for a bounded phase.",
+        "threshold": 0.28,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "entry_shield": 0.06
+      }
+    ]
+  },
+  {
+    "id": "boss_clinic_curator",
+    "name": "The Clinic Curator",
+    "description": "A clinic volunteer tests fictional renewal, cleansing and temporary conditions.",
+    "background": "underground_clinic",
+    "color": "#b5d3c7",
+    "faction_id": "humans",
+    "archetype": "cybernetic_surgeon",
+    "subtype": "humans_market_resident",
+    "form": "Market Resident — original body",
+    "groups": {
+      "affiliation": "organic_resistance"
+    },
+    "gender": "female",
+    "minion_faction_id": "humans",
+    "minion_archetype": "drone_commander",
+    "minion_subtype": "humans_highrise_resident",
+    "minion_form": "Highrise Resident — original body",
+    "minion_groups": {
+      "affiliation": "organic_resistance"
+    },
+    "minion_gender": "male",
+    "rank": 6,
+    "level": 90,
+    "hp_factor": 1.56,
+    "attack_factor": 0.9,
+    "portrait_hint": "An original fictional near-future citizen called The Clinic Curator. practical urban wear. The scene evokes Lower City. Preserve the specified body form and anatomy, no unauthorized implants, recognizable real person, weapons or technical schematics.",
+    "set_id": "boss_clinic_curator_set",
+    "set_name": "The Clinic Curator District Collection",
+    "resistances": {
+      "energy": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Renewal State",
+        "description": "A modest fictional recovery occurs.",
+        "telegraph": "A modest fictional recovery occurs.",
+        "threshold": 1,
+        "mechanic": "repair",
+        "power": 0.05,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0
+      },
+      {
+        "name": "Clear State",
+        "description": "The encounter clears a bounded fictional status.",
+        "telegraph": "The encounter clears a bounded fictional status.",
+        "threshold": 0.62,
+        "mechanic": "purge",
+        "power": 1,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02
+      },
+      {
+        "name": "Conflicting State",
+        "description": "A short-lived symbolic status changes a participant’s game statistics.",
+        "telegraph": "A short-lived symbolic status changes a participant’s game statistics.",
+        "threshold": 0.28,
+        "mechanic": "debuff",
+        "power": 1,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "status": "weakened"
+      }
+    ]
+  },
+  {
+    "id": "boss_prism_director",
+    "name": "The Prism Director",
+    "description": "A director cycles through shielding and interference before a reflective game state.",
+    "background": "glass_district",
+    "color": "#c7e8f4",
+    "faction_id": "androids",
+    "archetype": "corporate_enforcer",
+    "subtype": "androids_alloy_android",
+    "form": "Alloy Android — original body",
+    "groups": {
+      "affiliation": "megacorporations"
+    },
+    "gender": "male",
+    "minion_faction_id": "androids",
+    "minion_archetype": "bodyguard",
+    "minion_subtype": "androids_polymer_android",
+    "minion_form": "Polymer Android — original body",
+    "minion_groups": {
+      "affiliation": "megacorporations"
+    },
+    "minion_gender": "female",
+    "rank": 6,
+    "level": 97,
+    "hp_factor": 1.6,
+    "attack_factor": 0.94,
+    "portrait_hint": "An original fictional near-future citizen called The Prism Director. brushed alloy sculptural limbs. The scene evokes Glass District. Preserve the specified body form and anatomy, no unauthorized implants, recognizable real person, weapons or technical schematics.",
+    "set_id": "boss_prism_director_set",
+    "set_name": "The Prism Director District Collection",
+    "resistances": {
+      "electrical": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Protective State",
+        "description": "A symbolic game shield appears for a bounded phase.",
+        "telegraph": "A symbolic game shield appears for a bounded phase.",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "entry_shield": 0.06
+      },
+      {
+        "name": "Uncertain State",
+        "description": "A symbolic temporary condition accompanies a game pulse.",
+        "telegraph": "A symbolic temporary condition accompanies a game pulse.",
+        "threshold": 0.62,
+        "mechanic": "pulse_debuff",
+        "power": 0.065,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "damage_type": "electrical",
+        "status": "neural_fatigue"
+      },
+      {
+        "name": "Reflection State",
+        "description": "A bounded game effect reflects the contest’s momentum.",
+        "telegraph": "A bounded game effect reflects the contest’s momentum.",
+        "threshold": 0.28,
+        "mechanic": "feedback",
+        "power": 0.065,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "damage_type": "electrical"
+      }
+    ]
+  },
+  {
+    "id": "boss_gentle_engine",
+    "name": "The Gentle Engine",
+    "description": "A transferred mind calls a temporary repair companion before adopting renewal and protection states.",
+    "background": "industrial_basin",
+    "color": "#bbc0cb",
+    "faction_id": "transferred_minds",
+    "archetype": "drone_engineer",
+    "subtype": "transferred_minds_articulated_vessel",
+    "form": "Articulated Vessel — original body",
+    "groups": {
+      "affiliation": "corporate_security"
+    },
+    "gender": "female",
+    "minion_faction_id": "autonomous_machines",
+    "minion_archetype": "implant_engineer",
+    "minion_subtype": "autonomous_machines_articulated_walker",
+    "minion_form": "Articulated Walker — original body",
+    "minion_groups": {
+      "affiliation": "corporate_security"
+    },
+    "minion_gender": "male",
+    "rank": 6,
+    "level": 104,
+    "hp_factor": 1.64,
+    "attack_factor": 0.97,
+    "portrait_hint": "An original fictional near-future citizen called The Gentle Engine. engineered humanoid with clearly separated joints. The scene evokes Industrial Basin. Preserve the specified body form and anatomy, no unauthorized implants, recognizable real person, weapons or technical schematics.",
+    "set_id": "boss_gentle_engine_set",
+    "set_name": "The Gentle Engine District Collection",
+    "resistances": {
+      "thermal": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Temporary Manifestation",
+        "description": "An auxiliary fictional companion appears for a limited number of rounds.",
+        "telegraph": "An auxiliary fictional companion appears for a limited number of rounds.",
+        "threshold": 1,
+        "mechanic": "summon",
+        "power": 1,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "summon": "neon_repair_drone"
+      },
+      {
+        "name": "Renewal State",
+        "description": "A modest fictional recovery occurs.",
+        "telegraph": "A modest fictional recovery occurs.",
+        "threshold": 0.62,
+        "mechanic": "repair",
+        "power": 0.05,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02
+      },
+      {
+        "name": "Protective State",
+        "description": "A symbolic game shield appears for a bounded phase.",
+        "telegraph": "A symbolic game shield appears for a bounded phase.",
+        "threshold": 0.28,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "entry_shield": 0.06
+      }
+    ]
+  },
+  {
+    "id": "boss_divided_mind",
+    "name": "The Divided Mind",
+    "description": "Competing digital manifestations appear as a bounded decoy and projection, separated by interference and reserve shifts.",
+    "background": "null_zone",
+    "color": "#aab4ea",
+    "faction_id": "digital_entities",
+    "archetype": "synthetic_controller",
+    "subtype": "digital_entities_wave_entity",
+    "form": "Wave Entity — original body",
+    "groups": {
+      "affiliation": "digital_ascendants"
+    },
+    "gender": "male",
+    "minion_faction_id": "holographic_beings",
+    "minion_archetype": "corporate_negotiator",
+    "minion_subtype": "holographic_beings_projected_figure",
+    "minion_form": "Projected Figure — original body",
+    "minion_groups": {
+      "affiliation": "digital_ascendants"
+    },
+    "minion_gender": "female",
+    "rank": 6,
+    "level": 111,
+    "hp_factor": 1.68,
+    "attack_factor": 1.01,
+    "portrait_hint": "An original fictional near-future citizen called The Divided Mind. parallel curved glowing waveforms. The scene evokes Null Zone. Preserve the specified body form and anatomy, no unauthorized implants, recognizable real person, weapons or technical schematics.",
+    "set_id": "boss_divided_mind_set",
+    "set_name": "The Divided Mind District Collection",
+    "resistances": {
+      "digital": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Temporary Manifestation",
+        "description": "An auxiliary fictional companion appears for a limited number of rounds.",
+        "telegraph": "An auxiliary fictional companion appears for a limited number of rounds.",
+        "threshold": 1,
+        "mechanic": "summon",
+        "power": 1,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "summon": "neon_decoy"
+      },
+      {
+        "name": "Uncertain State",
+        "description": "A symbolic temporary condition accompanies a game pulse.",
+        "telegraph": "A symbolic temporary condition accompanies a game pulse.",
+        "threshold": 0.73,
+        "mechanic": "pulse_debuff",
+        "power": 0.065,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "damage_type": "digital",
+        "status": "system_glitch"
+      },
+      {
+        "name": "Reserve Shift",
+        "description": "An imaginary bounded resource briefly changes.",
+        "telegraph": "An imaginary bounded resource briefly changes.",
+        "threshold": 0.46,
+        "mechanic": "resource_drain",
+        "power": 2,
+        "defense": 1.01,
+        "attack": 1.05,
+        "initiative": 1.04,
+        "resource": "focus"
+      },
+      {
+        "name": "Temporary Manifestation",
+        "description": "An auxiliary fictional companion appears for a limited number of rounds.",
+        "telegraph": "An auxiliary fictional companion appears for a limited number of rounds.",
+        "threshold": 0.24,
+        "mechanic": "summon",
+        "power": 1,
+        "defense": 0.95,
+        "attack": 1.09,
+        "initiative": 1.06,
+        "summon": "neon_projection"
+      }
+    ]
+  }
+]

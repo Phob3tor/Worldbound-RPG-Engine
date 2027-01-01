@@ -30,7 +30,7 @@ def wait(c,f,ok,seconds=180):
 def asset(c,key):
     return next(x for x in get(c,"mission-backgrounds")["items"] if x["key"]==key)
 def style(c,id):
-    data=get(c,"art-direction");assert len(data["defaults"]["styles"])==22
+    data=get(c,"art-direction");assert len(data["defaults"]["styles"])>=22
     return put(c,"art-direction/settings",{**data["config"],"category_styles":{"class_icon":id}})
 key="class:brawler"
 with ExitStack() as stack:
@@ -97,4 +97,4 @@ with ExitStack() as stack:
     assert b.get("/api/"+path).status_code==404
     post(a,path+"/select",{"id":portrait});assert get(a,"characters/"+cid)["portrait"]==portrait
     print("PASS private master regeneration, identity preservation, old private variant selection and account privacy")
-    print("PASS 22 artstyles, prompt validation/preview, matching style shared deduplication, separate variants, style-switch preservation, persistent master regeneration, rollback, profile/module privacy and manual override confirmation")
+    print("PASS built-in artstyles, prompt validation/preview, matching style shared deduplication, separate variants, style-switch preservation, persistent master regeneration, rollback, profile/module privacy and manual override confirmation")

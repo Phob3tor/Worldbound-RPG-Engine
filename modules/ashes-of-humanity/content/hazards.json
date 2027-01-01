@@ -1,0 +1,207 @@
+{
+  "definitions": {
+    "radiation_zone": {
+      "name": "Radiation Zone",
+      "description": "Periodic exposure briefly weakens exposed combatants. Both teams encounter the same radiation field.",
+      "countermeasures": "Radiation resistance, protective equipment, adaptation and medical support reduce or remove exposure.",
+      "status": "irradiated",
+      "duration": 2,
+      "interval": 4,
+      "resistance_type": "radiation",
+      "class_protection": {
+        "biohazard_specialist": 0.35,
+        "chemist": 0.15
+      },
+      "species_protection": {
+        "radborn": 0.35,
+        "synthetics": 0.35
+      }
+    },
+    "dust_storm": {
+      "name": "Dust Storm",
+      "description": "Dust periodically reduces visibility and attack accuracy for exposed combatants.",
+      "countermeasures": "Scout reconnaissance, survival training, physical resistance and cleansing shorten exposure.",
+      "status": "dust_blind",
+      "duration": 2,
+      "interval": 4,
+      "resistance_type": "physical",
+      "class_protection": {
+        "scout": 0.35,
+        "wasteland_ranger": 0.25,
+        "survivalist": 0.2
+      },
+      "species_protection": {
+        "synthetics": 0.15
+      }
+    },
+    "toxic_atmosphere": {
+      "name": "Toxic Atmosphere",
+      "description": "The atmosphere periodically contaminates susceptible combatants.",
+      "countermeasures": "Toxic resistance, filtration, adapted biology and combat medics mitigate exposure.",
+      "status": "contaminated",
+      "duration": 2,
+      "interval": 4,
+      "resistance_type": "toxic",
+      "class_protection": {
+        "biohazard_specialist": 0.35,
+        "chemist": 0.25
+      },
+      "species_protection": {
+        "synthetics": 0.4,
+        "sporebound": 0.2
+      }
+    },
+    "extreme_heat": {
+      "name": "Extreme Heat",
+      "description": "Periodic dehydration hinders exposed units: natural AP and each resource regeneration can lose one point while exposed.",
+      "countermeasures": "Heat/chemical tolerance, survival training, shielding and cleansing maintain resource recovery.",
+      "status": "dehydrated",
+      "duration": 2,
+      "interval": 4,
+      "resistance_type": "chemical",
+      "class_protection": {
+        "survivalist": 0.35,
+        "chemist": 0.15
+      },
+      "species_protection": {
+        "synthetics": 0.2
+      },
+      "resource_penalty": 1
+    },
+    "extreme_cold": {
+      "name": "Extreme Cold",
+      "description": "Chilled units temporarily lose initiative as the freezing environment slows movement.",
+      "countermeasures": "Physical resistance, suitable equipment, survivalists and adapted species reduce exposure.",
+      "status": "chilled",
+      "duration": 2,
+      "interval": 4,
+      "resistance_type": "physical",
+      "class_protection": {
+        "survivalist": 0.35,
+        "outrider": 0.2
+      },
+      "species_protection": {
+        "radborn": 0.15,
+        "synthetics": 0.15
+      }
+    },
+    "spore_infestation": {
+      "name": "Spore Infestation",
+      "description": "Periodic biological exposure applies a transient spore infection to susceptible units; no permanent mutation occurs.",
+      "countermeasures": "Biological resistance, adapted species and cleansing/medical support reduce or prevent infection.",
+      "status": "spore_infection",
+      "duration": 2,
+      "interval": 4,
+      "resistance_type": "biological",
+      "class_protection": {
+        "biohazard_specialist": 0.3,
+        "combat_medic": 0.15
+      },
+      "species_protection": {
+        "sporebound": 0.45,
+        "synthetics": 0.35
+      }
+    },
+    "electromagnetic_storm": {
+      "name": "Electromagnetic Storm",
+      "description": "Periodic interference causes temporary overheating; mechanical groups face exposure but tech specialists are trained to mitigate it.",
+      "countermeasures": "Electrical resistance, repair-support abilities and engineering expertise reduce exposure.",
+      "status": "overheated",
+      "duration": 2,
+      "interval": 4,
+      "resistance_type": "electrical",
+      "class_protection": {
+        "mechanic": 0.3,
+        "engineer": 0.3,
+        "tech_hunter": 0.2
+      },
+      "species_protection": {
+        "humans": 0.2,
+        "mutants": 0.2,
+        "feral_strains": 0.2
+      },
+      "resource_penalty": 1
+    },
+    "flooded_ruins": {
+      "name": "Flooded Ruins",
+      "description": "Wet ruins periodically affect exposed units. Direct electrical damage is +15% and direct fire damage -15% for both sides.",
+      "countermeasures": "Electrical resistance, physical protection and survivalist adaptation reduce risks; choose appropriate damage types.",
+      "status": "wet",
+      "duration": 2,
+      "interval": 4,
+      "resistance_type": "physical",
+      "class_protection": {
+        "survivalist": 0.25,
+        "outrider": 0.15
+      },
+      "species_protection": {
+        "synthetics": 0.1
+      },
+      "damage_modifiers": {
+        "electrical": 0.15,
+        "fire": -0.15
+      }
+    },
+    "darkness": {
+      "name": "Darkness",
+      "description": "Low visibility periodically reduces attack accuracy. Scouts and night-adapted groups resist the disruption.",
+      "countermeasures": "Reconnaissance, enhanced vision, defensive gear and cleansing mitigate low visibility.",
+      "status": "low_visibility",
+      "duration": 2,
+      "interval": 4,
+      "resistance_type": "physical",
+      "class_protection": {
+        "scout": 0.4,
+        "wasteland_ranger": 0.25,
+        "saboteur": 0.15
+      },
+      "species_protection": {
+        "feral_strains": 0.2,
+        "synthetics": 0.25
+      }
+    },
+    "safe_zone": {
+      "name": "Safe Zone",
+      "description": "The area has no additional environmental combat effects.",
+      "countermeasures": "No special protection is required."
+    }
+  },
+  "scenes": {
+    "sanctuary": "safe_zone",
+    "settlement_gate": "safe_zone",
+    "market": "safe_zone",
+    "greenhouse": "safe_zone",
+    "water_station": "safe_zone",
+    "training_yard": "safe_zone",
+    "garage": "safe_zone",
+    "iron_bastion": "safe_zone",
+    "last_frontier": "safe_zone",
+    "dust_road": "dust_storm",
+    "collapsed_highway": "dust_storm",
+    "ghost_town": "dust_storm",
+    "military_ruins": "dust_storm",
+    "abandoned_metro": "darkness",
+    "forgotten_bunker": "darkness",
+    "underground_city": "darkness",
+    "abandoned_station": "darkness",
+    "lost_data_center": "darkness",
+    "hollow_observatory": "darkness",
+    "toxic_forest": "toxic_atmosphere",
+    "helix_lab": "toxic_atmosphere",
+    "ruined_factory": "toxic_atmosphere",
+    "irradiated_quarry": "radiation_zone",
+    "contaminated_complex": "radiation_zone",
+    "snowy_ridge": "extreme_cold",
+    "frozen_checkpoint": "extreme_cold",
+    "flooded_city": "flooded_ruins",
+    "ruined_port": "flooded_ruins",
+    "spore_grove": "spore_infestation",
+    "overgrown_city": "spore_infestation",
+    "overgrown_hospital": "spore_infestation",
+    "machine_factory": "electromagnetic_storm",
+    "machine_graveyard": "electromagnetic_storm",
+    "launch_complex": "electromagnetic_storm",
+    "ash_desert": "extreme_heat",
+    "scrapyard": "extreme_heat"
+  }
+}

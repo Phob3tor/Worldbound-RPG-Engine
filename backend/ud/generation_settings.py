@@ -6,7 +6,7 @@ DEFAULT_BIO_PROFILE = "local_gguf"
 def default_generation_settings():
     """New profile defaults for Patrick's local RTX 4090 setup."""
     defaults = {
-        "language": "en", "bio_language": "en", "comfy_mode": "live",
+        "language": "en", "bio_language": "en", "bio_include_traits": True, "comfy_mode": "live",
         "comfy_url": "http://host.docker.internal:8188", "portrait_profile": "flux_gguf",
         "model": "flux1-schnell-Q6_K.gguf", "clip_l": "clip_l.safetensors",
         "t5": "t5xxl_fp8_e4m3fn.safetensors", "vae": "ae.safetensors",

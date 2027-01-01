@@ -9,7 +9,8 @@ def char(seed,rank=3,level=1):
 def test_seed_and_distribution():
     assert foundation(123)==foundation(123)
     counts=Counter(foundation(i)["rank"] for i in range(1000));assert sum(counts.values())==1000
-    assert 350<counts[1]<550 and 0<counts[6]<20
+    assert 590<counts[1]<710 and 245<counts[2]<355 and 20<counts[3]<80
+    assert counts[4]==counts[5]==counts[6]==0
     print(dict(counts))
 def test_random_gender_distribution_and_overrides():
     counts=Counter(foundation(i)["gender"] for i in range(10000))

@@ -1,3 +1,4 @@
+from typing import Literal
 import asyncio,copy,os,secrets,time,json
 from threading import RLock
 from fastapi import APIRouter,Depends,HTTPException,Query
@@ -11,7 +12,7 @@ from .comfy import ComfyClient,load_profiles,profile_graph,validate_graph,extrac
 from .rpg import foundation,image_prompt,biography_prompt,biography_system_prompt,_fiction_facts,restrict_generated_alias,finalize,local_bio,TOKEN_TYPES
 from . import llm_management as llm
 from .media import store_image
-from .content import current_pack,module_scope,active_module_id
+from .content import current_pack,module_scope,active_module_id,read
 from .names import choose_name,name_key,name_text
 from .progression import is_progression,TOKENS,spend
 from .gear_rules import gear_lock
@@ -45,15 +46,23 @@ def settings_params(s,base,kind,attempt=0,truncated=False):
         p={k:s.get(k) for k in ("model","clip_l","t5","vae","width","height","steps","guidance","lora","lora_strength")}
         p.update(prompt=image_prompt(base),seed=base["seed"])
     else:
-        p=llm.llm_params(s,biography_system_prompt(),biography_prompt(base,s.get("bio_language","en")),base["seed"]%2147483647,
-                         template_id="biography",values={"language":s.get("bio_language","en"),"facts":_fiction_facts(base)},attempt=attempt,truncated=truncated)
+        include_traits=s.get("bio_include_traits",True) is not False
+        from .rpg import narrative_biography_facts
+        from .narrative_text import language_token
+        from .prompts import render
+        language=language_token(s.get("bio_language","en"));facts=narrative_biography_facts(base,include_traits=include_traits)
+        user=render("biography_user",language=language,facts=json.dumps(facts,ensure_ascii=False,separators=(',',':')))
+        p=llm.llm_params(s,biography_system_prompt(),user,base["seed"]%2147483647,
+                         template_id="biography",values={"language":language,"facts":facts},attempt=attempt,truncated=truncated)
     return p
 def graph_for(s,base,kind,attempt=0,truncated=False):
     s=normalize_generation_settings(s)
     if kind=="portrait":
         from .art_direction import image_settings,compose_prompt
         from .flux import image_graph
-        effective=image_settings(s,"character_portrait")
+        seed_override=s.get("_portrait_seed_override")
+        override={"seed_mode":"fixed","seed":seed_override} if type(seed_override) is int else None
+        effective=image_settings(s,"character_portrait",overrides=override,subject=base)
         composed=compose_prompt(effective,"character_portrait",image_prompt(base))
         effective={**effective,"negative_prompt":" ".join(x for x in (effective.get("negative_prompt"),composed.get("negative_prompt")) if x)}
         return image_graph(effective,composed["prompt"],base["seed"],composed=True)
@@ -93,12 +102,27 @@ async def _execute_job(id):
         j=db.get(Job,id)
         if not j:return
         payload=copy.deepcopy(j.payload);result=copy.deepcopy(j.result);owner=j.owner
+    if payload.get("personal_story"):
+        from .personal_background import execute_story
+        return await execute_story(id,owner,payload,result)
+    if payload.get("chronicle_lore"):
+        from .chronicle import execute_job as execute_chronicle
+        return await execute_chronicle(id,owner,payload,result)
+    if payload.get("rivalry_art"):
+        from .rivalries import execute_art
+        return await execute_art(id,owner,payload,result)
+    if payload.get("vehicle_art"):
+        from .expedition_vehicles import execute_vehicle_art
+        return await execute_vehicle_art(id,owner,payload,result)
+    if payload.get("costume_art"):
+        from .costumes import execute_costume_art
+        return await execute_costume_art(id,owner,payload,result)
     if payload.get("private_art_plan"):
         from .private_art import execute_private
         return await execute_private(id,owner,payload,result)
     if payload.get("llm_lab"):
         return await llm.execute_lab(id,owner,payload,result)
-    if payload.get("flux_test"):
+    if payload.get("flux_test") or payload.get("asset_preview"):
         from .flux import execute_test
         return await execute_test(id,owner,payload,result)
     if payload.get("profile_avatar"):
@@ -115,6 +139,10 @@ async def _execute_job(id):
     base=payload["base"];cl=client(s)
     mode=payload.get("generation","full");target=payload.get("target")
     try:
+        from .career_identity import bind_number
+        if bind_number(base,target or id):
+            with Session() as db:
+                j=db.get(Job,id);j.payload=copy.deepcopy(payload);db.commit()
         # Assign names for legacy unfinished jobs once; jobs already completed
         # on an older release retain their names and portrait.
         if not base.get("assigned_name") and not result.get("identity") and mode in ("full","bio"):
@@ -126,6 +154,15 @@ async def _execute_job(id):
                 else:
                     base["assigned_name"]=choose_name(base,set() if payload.get("test") else reserved_names(db,owner,id))
                 j=db.get(Job,id);j.payload=copy.deepcopy(payload);db.commit()
+        from .identity_rules import enabled as identity_enabled,allocate_alias
+        if identity_enabled() and "assigned_alias" not in base and not result.get("identity") and mode in ("full","bio"):
+            with queue_lock,gear_lock,Session() as db:
+                if target:
+                    c=db.get(Character,target)
+                    if not c or c.owner!=owner:raise WorkflowError("Character no longer exists")
+                    base["assigned_alias"]=c.state.get("identity",{}).get("alias","")
+                else:allocate_alias(db,owner,base,set() if payload.get("test") else None,exclude_job=id)
+                j=db.get(Job,id);j.payload=copy.deepcopy(payload);db.commit()
         # Keep each completed stage durable; resuming a known prompt does not resubmit it.
         for kind in ("portrait","bio"):
             if mode not in ("full",kind):continue
@@ -134,7 +171,7 @@ async def _execute_job(id):
             if kind=="portrait":
                 from .flux import graph_metadata,image_client,release_after_image,download_image,wait_image
                 from .art_direction import image_settings
-                image_s=image_settings(s,"character_portrait")
+                image_s=image_settings(s,"character_portrait",subject=base)
                 cl=image_client(image_s)
                 art_metadata=graph_metadata(p,g,image_s);params=art_metadata["parameters"]
             else:
@@ -158,6 +195,8 @@ async def _execute_job(id):
                 await release_after_image(cl,image_s)
                 result["portrait_seconds"]=round(time.monotonic()-started,3);update(id,step="portrait: complete",result=result)
                 continue
+            from .generation_timing import begin_phase
+            begin_phase("text",s)
             attempts=llm.retry_count(s)
             for attempt in range(attempts):
                 started=time.monotonic();pid=result.get(kind+"_prompt_id")
@@ -177,14 +216,19 @@ async def _execute_job(id):
                 data=extract_output(outputs,p)
                 metrics=llm.extract_metrics(outputs,p)
                 result["bio_metrics"]=metrics
-                try:result["identity"]=restrict_generated_alias(base,llm.biography_result(data,base.get("assigned_name")))
+                try:
+                    candidate=restrict_generated_alias(base,llm.biography_result(data,base.get("assigned_name")))
+                    if read("prompts",{}).get("fixed_identity_tags"):candidate["specialization_tags"]=[]
+                    from .narrative_text import validate_biography
+                    result["identity"]=validate_biography(base,candidate,s.get("bio_language","en"))
                 except Exception as e:
                     result["invalid_bio"]=str(e)[:800];result["raw_bio"]=str(data)[:32000]
                     result["bio_truncated"]=llm.likely_truncated(data,metrics)
                     result.pop("bio_prompt_id",None);update(id,result=result,step="bio: invalid JSON, retrying")
                     if attempt==attempts-1:
                         if llm.fallback_enabled(s):
-                            result["identity"]=local_bio(base);result["metadata"][kind]["fallback"]="local template"
+                            from .narrative_text import fallback_biography
+                            result["identity"]=fallback_biography(base,s.get("bio_language","en"));result["metadata"][kind]["fallback"]="local template"
                         else:raise WorkflowError("LLM output did not match biography schema: "+str(e)[:500])
                     else:continue
                 result[kind+"_seconds"]=round(time.monotonic()-started,3);update(id,step=f"{kind}: complete",result=result)
@@ -200,18 +244,27 @@ async def _execute_job(id):
                 c=db.get(Character,target)
                 if not c or c.owner!=owner:raise WorkflowError("Character no longer exists")
                 st=copy.deepcopy(c.state)
-                if result.get("portrait"):
-                    c.portrait=result["portrait"];st.pop("private_art_manual",None);st.pop("private_art_current",None)
+                if result.get("portrait") and ("source_image" not in payload or c.portrait==payload["source_image"]):
+                    # Respect a concurrent manual upload; keep any previous image
+                    # as an independently selectable private variant.
+                    from .private_art import _apply
+                    _apply(c,"private_character",{"id":result["portrait"],"metadata":result.get("metadata",{}).get("portrait",{}),"created":now()})
+                    st=copy.deepcopy(c.state)
+                elif result.get("portrait"):
+                    result["portrait_skipped"]=True
                 if result.get("identity"):
                     # A biography regeneration never renames an existing character.
-                    st["identity"]={**result["identity"],**target_name(st)}
+                    st["identity"]={**result["identity"],**target_name(st),**({"alias":st["identity"].get("alias","")} if identity_enabled() else {})}
                     result["identity"]=st["identity"]
-                st.setdefault("generation",{}).update(result.get("metadata",{}));c.state=st;result["character"]=c.id
+                st.setdefault("generation",{}).update({k:v for k,v in result.get("metadata",{}).items() if k!="portrait" or not result.get("portrait_skipped")});c.state=st;result["character"]=c.id
             else:
                 c=db.get(Character,id)
                 if not c:
-                    st=finalize(base,result["identity"]);st["generation"]=result.get("metadata",{});st["generated_at"]=now()
-                    c=Character(id=id,owner=owner,name=st["identity"]["first_name"]+" "+st["identity"]["last_name"],rank=st["rank"],archetype=st["archetype"],level=st["level"],state=st,portrait=result.get("portrait"),enemy=payload.get("enemy",False));db.add(c)
+                    st=finalize(base,result["identity"]);bind_number(st,id);st["generation"]=result.get("metadata",{});st["generated_at"]=now()
+                    c=Character(id=id,owner=owner,name=(st["identity"]["first_name"]+" "+st["identity"]["last_name"]).strip(),rank=st["rank"],archetype=st["archetype"],level=st["level"],state=st,portrait=result.get("portrait"),enemy=payload.get("enemy",False));db.add(c)
+                    if not c.enemy:
+                        from .frontier_systems import record_character
+                        record_character(db.get(Account,owner),st)
                 result["character"]=id
             j.result=copy.deepcopy(result);j.status="complete";j.step="complete";j.error=None;j.updated=now();db.commit()
     except asyncio.CancelledError:raise
@@ -220,6 +273,7 @@ async def worker():
     # One shared worker for recruits and all background art/lore queues.
     # After three recruits, let a background job run. Rotate all queues.
     # background work whenever both queues have entries.
+    from .generation_timing import execute as timed_execute
     from .gear_generation import resume_gear_jobs, claim_gear, execute_gear
     from .enemy_portraits import resume_enemy_portraits, claim_enemy_portrait, execute_enemy_portrait
     from .mission_backgrounds import resume_backgrounds, claim_background, execute_background
@@ -228,8 +282,14 @@ async def worker():
         for j in db.scalars(select(Job).where(Job.status=="running")):j.status="queued";j.step="resuming"
         db.commit()
     resume_gear_jobs();resume_enemy_portraits();resume_backgrounds();resume_relationship_jobs()
+    from .global_art import resume_global,claim_global,execute_global
+    resume_global()
+    from .discovery_museum import resume_jobs as resume_museum, claim_job as claim_museum, execute_job as execute_museum
+    resume_museum()
+    from .implants import resume_jobs as resume_implants,claim_job as claim_implants,execute_job as execute_implants
+    resume_implants()
     recruit_streak=0;turn=0
-    background=((claim_gear,execute_gear),(claim_enemy_portrait,execute_enemy_portrait),(claim_background,execute_background),(claim_relationship,execute_relationship))
+    background=((claim_gear,execute_gear),(claim_enemy_portrait,execute_enemy_portrait),(claim_background,execute_background),(claim_relationship,execute_relationship),(claim_global,execute_global),(claim_museum,execute_museum),(claim_implants,execute_implants))
     async def background_once():
         nonlocal turn
         for offset in range(len(background)):
@@ -237,12 +297,14 @@ async def worker():
             claim,execute=background[index];id=claim()
             if id:
                 turn=(index+1)%len(background)
-                await execute(id)
+                if claim==claim_global:await execute(id)
+                else:await timed_execute(id,execute,is_job=False)
                 return True
         return False
     while True:
         from .art_direction import fill_private_plan
-        fill_private_plan()
+        from .asset_previews import fill_preview_plan
+        fill_private_plan();fill_preview_plan()
         id=None
         if recruit_streak>=3 and await background_once():
             recruit_streak=0
@@ -252,14 +314,14 @@ async def worker():
             if j:j.status="running";j.updated=now();id=j.id;db.commit()
         if id:
             recruit_streak=min(3,recruit_streak+1)
-            await execute_job(id)
+            await timed_execute(id,execute_job)
             continue
         if await background_once():recruit_streak=0
         else:
             recruit_streak=0
             await asyncio.sleep(.35)
 class Config(BaseModel):
-    language:str|None=None;bio_language:str|None=None;comfy_mode:str|None=None;comfy_url:str|None=None
+    language:str|None=None;bio_language:str|None=None;bio_include_traits:bool|None=Field(default=None,strict=True);comfy_mode:str|None=None;comfy_url:str|None=None
     portrait_profile:str|None=None;bio_profile:str|None=None;width:int|None=Field(default=None,ge=64,le=1536,multiple_of=16)
     height:int|None=Field(default=None,ge=64,le=1536,multiple_of=16);steps:int|None=Field(default=None,ge=1,le=100)
     guidance:float|None=Field(default=None,ge=0,le=20);model:str|None=None;clip_l:str|None=None;t5:str|None=None;vae:str|None=None;lora:str|None=None
@@ -313,6 +375,7 @@ class Recruit(BaseModel):
     generation:str="full"
     target:str|None=None
     enemy:bool=False
+    seed_mode:Literal["original","new"]|None=None
 @router.post("/jobs")
 def recruit(c:Recruit,db=Depends(get_db),a:Account=Depends(account)):
     with queue_lock,gear_lock:
@@ -332,23 +395,74 @@ def _recruit(c,db,a):
         if not target or target.owner!=a.id or target.deleted:raise HTTPException(404,"Character not found")
         if c.count!=1:raise HTTPException(422,"One regeneration per request")
     paid=is_progression(a) and not c.test and not target
+    rarity_policy=None
+    if not target and c.token in TOKENS:
+        from .recruitment import policy
+        try:rarity_policy=policy(a)
+        except (ValueError,KeyError,TypeError) as e:raise HTTPException(422,str(e)[:800])
+        if not c.test and not paid and c.overrides.get("rank") not in (None,""):
+            raise HTTPException(422,"Rank token rarity cannot be overridden; use a Custom Sandbox recruit")
     if paid:
         if c.token not in TOKENS or c.overrides or c.seed is not None or c.enemy:
             raise HTTPException(403,"Progression recruitment requires earned rank tokens and random characters")
         spend(a,c.token,c.count)
+    custom_recruitment=None
+    if paid and a.game_mode=="custom":
+        from .custom_game import snapshot as game_snapshot
+        snap=game_snapshot(a)
+        custom_recruitment={"revision":snap["revision"],"schema_version":1,
+                            "rule":copy.deepcopy(snap["rules"]["recruitment"]["pity"][c.token]),
+                            "probabilities":copy.deepcopy(snap["rules"]["recruitment"]["rarity_probabilities"][c.token]),
+                            "starter_grant":False,"token":c.token}
     ids=[]
     used=set() if c.test or target else reserved_names(db,a.id)
+    from .identity_rules import enabled as identity_enabled,reserved_aliases,allocate_alias
+    aliases=set() if c.test or target or not identity_enabled() else reserved_aliases(db,a.id)
     for i in range(c.count):
+        job_id=uid()
         try:
             forced=False
             seed=(c.seed+i)%2147483648 if c.seed is not None else secrets.randbelow(2147483648)
             if paid:
-                from .pity import roll as pity_roll
-                base,forced=pity_roll(a,seed,c.token)
-            else:base=copy.deepcopy(target.state) if target else foundation(seed,c.token,c.overrides)
+                from .pity import roll as pity_roll,counters as pity_counters,enabled as pity_enabled
+                if custom_recruitment is not None:
+                    recruitment_snapshot={**custom_recruitment,"protection_active":pity_enabled(a) and rarity_policy[c.token].pity_enabled,
+                        "misses_before":pity_counters(a,rarity_policy).get(c.token,0)}
+                base,forced=pity_roll(a,seed,c.token,rarity_policy)
+                if custom_recruitment is not None:
+                    recruitment_snapshot.update(misses_after=pity_counters(a,rarity_policy).get(c.token,0),rank=base["rank"],pity_guaranteed=forced)
+            else:base=copy.deepcopy(target.state) if target else foundation(seed,"custom" if c.test and c.overrides.get("rank") not in (None,"") and rarity_policy is not None else c.token,c.overrides,rarity_policy=rarity_policy)
+            if not target and not c.test and rarity_policy is not None and (not rarity_policy[c.token].allowed(base["rank"]) or base["original_rank"]!=base["rank"]):
+                raise ValueError("Recruitment rank outside configured token range")
             base["assigned_name"]=target_name(target.state) if target else choose_name(base,used)
+            from .intellectual_identity import academy_snapshot
+            if target and c.generation in ("full","bio"):
+                from .narrative_text import relationship_snapshot as narrative_relationships
+                existing_relationships=narrative_relationships(db,a,target)
+                if existing_relationships:base["_narrative_relationship_context"]=existing_relationships
+                academic=academy_snapshot(db,a,target)
+                if academic:base["_intellectual_academy_context"]=academic
+                from .personal_background import relationship_snapshot
+                related=relationship_snapshot(db,a,target)
+                from .expedition_identity import config as expedition_config,biography_snapshot
+                if expedition_config():
+                    if related:base["_expedition_relationship_context"]=related
+                    recorded=biography_snapshot(target)
+                    if recorded:base["_expedition_discovery_context"]=recorded
+                elif related:base["_personal_relationship_context"]=related
+            from .career_identity import bind_number
+            bind_number(base,target.id if target else job_id)
+            if identity_enabled():
+                if target:base["assigned_alias"]=target.state.get("identity",{}).get("alias","")
+                else:allocate_alias(db,a.id,base,aliases)
         except Exception as e:raise HTTPException(422,str(e))
-        j=Job(id=uid(),owner=a.id,payload={"base":base,"module_id":active_module_id(),"settings":{**copy.deepcopy(normalize_generation_settings(a.settings)),"_random_image_seed":secrets.randbelow(2147483648)},"test":c.test,"generation":c.generation,"target":c.target,"enemy":c.enemy,"content_pack":current_pack(),**({"recruit_token":c.token} if not c.test and not target and not c.enemy else {}),**({"paid_token":c.token,"pity_guaranteed":forced} if paid else {})},result={});db.add(j);ids.append(j.id)
+        from .art_direction import freeze_policy
+        job_settings={**freeze_policy(normalize_generation_settings(a.settings)),"_random_image_seed":secrets.randbelow(2147483648)}
+        job_settings.pop("custom_game",None)
+        if target and c.seed_mode:
+            from .private_art import selected_seed
+            job_settings["_portrait_seed_override"]=selected_seed(db,a,target,c.seed_mode)
+        j=Job(id=job_id,owner=a.id,payload={"base":base,"module_id":active_module_id(),"settings":job_settings,**({"source_image":target.portrait} if target else {}),"test":c.test,"generation":c.generation,"target":c.target,"enemy":c.enemy,"content_pack":current_pack(),**({"recruit_token":c.token} if not c.test and not target and not c.enemy else {}),**({"paid_token":c.token,"pity_guaranteed":forced} if paid else {}),**({"custom_recruitment":recruitment_snapshot} if custom_recruitment is not None else {})},result={});db.add(j);ids.append(j.id)
     db.commit();return {"ids":ids}
 @router.get("/jobs")
 def jobs(limit:int=Query(100,ge=1,le=200),db=Depends(get_db),a:Account=Depends(account)):
@@ -390,7 +504,10 @@ def _retry(id,options,db,a):
     r=copy.deepcopy(j.result)
     options=options or {}
     if options.get("use_current_settings") or j.step=="imported":
-        j.payload={**j.payload,"settings":{**copy.deepcopy(normalize_generation_settings(a.settings)),"_random_image_seed":j.payload.get("settings",{}).get("_random_image_seed",secrets.randbelow(2147483648))}}
+        from .art_direction import freeze_policy
+        settings={**freeze_policy(normalize_generation_settings(a.settings)),"_random_image_seed":j.payload.get("settings",{}).get("_random_image_seed",secrets.randbelow(2147483648))}
+        settings.pop("custom_game",None)
+        j.payload={**j.payload,"settings":settings}
     if options.get("use_current_settings") or options.get("restart_unfinished") or j.step=="imported" or "node execution error" in (j.error or "") or "rejected" in (j.error or ""):
         for k in ("portrait","bio"):
             if not r.get("portrait" if k=="portrait" else "identity"):r.pop(k+"_prompt_id",None)
@@ -403,5 +520,6 @@ def _retry(id,options,db,a):
 def cancel(id:str,db=Depends(get_db),a:Account=Depends(account)):
     with queue_lock:
         j=own(db,id,a.id)
+        if j.payload.get("asset_preview"):raise HTTPException(409,"Control preview jobs from the Asset Preview Gallery")
         if j.status!="queued":raise HTTPException(409,"Only queued jobs can be cancelled (shared Comfy server not interrupted)")
         j.status="cancelled";j.step="cancelled";db.commit();return serialize(j)

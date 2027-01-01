@@ -1,0 +1,275 @@
+{
+  "max_per_team": 3,
+  "max_per_owner": 1,
+  "max_total_per_team": 8,
+  "max_total_per_owner": 2,
+  "lifetime": "rounds",
+  "templates": [
+    {
+      "id": "broadcast_camera_bot",
+      "name": "Camera Bot",
+      "description": "A rolling miniature studio camera with mechanical feet.",
+      "portrait_hint": "A rolling miniature studio camera with mechanical feet.",
+      "animation": "signal",
+      "archetype": "broadcast_technician",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.25,
+        "attack": 0.3,
+        "defense": 0.52,
+        "initiative": 0.84
+      },
+      "damage_type": "signal",
+      "basic_action": "shield",
+      "basic_power": 0.08,
+      "abilities": [],
+      "ai_priority": "balanced",
+      "skills": [
+        {
+          "id": "summon_skill_broadcast_camera_bot",
+          "name": "Camera Bot Segment",
+          "description": "A bounded temporary guest performance.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "signal",
+          "effects": [
+            {
+              "op": "shield",
+              "power": 0.08
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "broadcast_cartoon_guest",
+      "name": "Cartoon Guest",
+      "description": "A hand-drawn original tiny elastic creature with ink outlines.",
+      "portrait_hint": "A hand-drawn original tiny elastic creature with ink outlines.",
+      "animation": "cartoon",
+      "archetype": "cartoon_inventor",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.25,
+        "attack": 0.3,
+        "defense": 0.52,
+        "initiative": 0.84
+      },
+      "damage_type": "cartoon",
+      "basic_action": "damage",
+      "basic_power": 0.45,
+      "abilities": [],
+      "ai_priority": "balanced",
+      "skills": [
+        {
+          "id": "summon_skill_broadcast_cartoon_guest",
+          "name": "Cartoon Guest Segment",
+          "description": "A bounded temporary guest performance.",
+          "target": "enemy",
+          "category": "direct",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "cartoon",
+          "effects": [
+            {
+              "op": "damage",
+              "power": 0.45,
+              "type": "cartoon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "broadcast_puppet_guest",
+      "name": "Puppet Guest",
+      "description": "A living fabric puppet with stitched face and felt clothing.",
+      "portrait_hint": "A living fabric puppet with stitched face and felt clothing.",
+      "animation": "dramatic",
+      "archetype": "spectral_performer",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.25,
+        "attack": 0.3,
+        "defense": 0.52,
+        "initiative": 0.84
+      },
+      "damage_type": "dramatic",
+      "basic_action": "heal",
+      "basic_power": 0.08,
+      "abilities": [],
+      "ai_priority": "balanced",
+      "skills": [
+        {
+          "id": "summon_skill_broadcast_puppet_guest",
+          "name": "Puppet Guest Segment",
+          "description": "A bounded temporary guest performance.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "dramatic",
+          "effects": [
+            {
+              "op": "heal",
+              "power": 0.08
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "broadcast_static_sprite",
+      "name": "Static Sprite",
+      "description": "A floating cluster of monochrome television noise with a distinct outline.",
+      "portrait_hint": "A floating cluster of monochrome television noise with a distinct outline.",
+      "animation": "interference",
+      "archetype": "signal_manipulator",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.25,
+        "attack": 0.3,
+        "defense": 0.52,
+        "initiative": 0.84
+      },
+      "damage_type": "interference",
+      "basic_action": "damage",
+      "basic_power": 0.45,
+      "abilities": [],
+      "ai_priority": "balanced",
+      "skills": [
+        {
+          "id": "summon_skill_broadcast_static_sprite",
+          "name": "Static Sprite Segment",
+          "description": "A bounded temporary guest performance.",
+          "target": "enemy",
+          "category": "direct",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "interference",
+          "effects": [
+            {
+              "op": "damage",
+              "power": 0.45,
+              "type": "interference"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "broadcast_spotlight_sprite",
+      "name": "Spotlight Sprite",
+      "description": "A bright animated theater spotlight on tiny stylized legs.",
+      "portrait_hint": "A bright animated theater spotlight on tiny stylized legs.",
+      "animation": "electrical",
+      "archetype": "music_performer",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.25,
+        "attack": 0.3,
+        "defense": 0.52,
+        "initiative": 0.84
+      },
+      "damage_type": "electrical",
+      "basic_action": "heal",
+      "basic_power": 0.08,
+      "abilities": [],
+      "ai_priority": "balanced",
+      "skills": [
+        {
+          "id": "summon_skill_broadcast_spotlight_sprite",
+          "name": "Spotlight Sprite Segment",
+          "description": "A bounded temporary guest performance.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "electrical",
+          "effects": [
+            {
+              "op": "heal",
+              "power": 0.08
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "broadcast_mascot_guest",
+      "name": "Mascot Guest",
+      "description": "A small handmade costume mascot with oversized fabric features.",
+      "portrait_hint": "A small handmade costume mascot with oversized fabric features.",
+      "animation": "cartoon",
+      "archetype": "product_mascot",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.25,
+        "attack": 0.3,
+        "defense": 0.52,
+        "initiative": 0.84
+      },
+      "damage_type": "cartoon",
+      "basic_action": "shield",
+      "basic_power": 0.08,
+      "abilities": [],
+      "ai_priority": "balanced",
+      "skills": [
+        {
+          "id": "summon_skill_broadcast_mascot_guest",
+          "name": "Mascot Guest Segment",
+          "description": "A bounded temporary guest performance.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "cartoon",
+          "effects": [
+            {
+              "op": "shield",
+              "power": 0.08
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

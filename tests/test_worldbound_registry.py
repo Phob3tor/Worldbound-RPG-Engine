@@ -29,7 +29,7 @@ def installations(tmp_path,monkeypatch):
 
 def test_discovery_and_invalid_schema(installations):
     found=registry.discover()
-    assert {id for id,m in found.items() if m["valid"]}=={"modern-horror","underworld-dynasty","lantern-frontier","arena-of-empires","arcane-realms","legends-of-olympus"}
+    assert {id for id,m in found.items() if m["valid"]}=={"modern-horror","underworld-dynasty","lantern-frontier","arena-of-empires","arcane-realms","legends-of-olympus","galactic-dominion","tides-of-fortune","ascendant","ashes-of-humanity","wild-dominion","microcosmos","dead-mans-frontier","the-dreaming","midnight-society","celestial-bureaucracy","the-grand-debate","embers_of_resistance","great_expedition","last_broadcast","carnival_of_shadows"}
     assert "path" in " ".join(found["broken-world"]["errors"]).lower()
     assert not found["missing-manifest"]["valid"]
     base=found["modern-horror"]["data"]
@@ -72,7 +72,7 @@ def test_accounts_module_isolation_import_template_and_missing_module(installati
     with d:
         catalog=d.get("/api/modules").json()
         assert catalog["default_module"]=="underworld-dynasty"
-        assert sum(m["valid"] for m in catalog["modules"])==6
+        assert sum(m["valid"] for m in catalog["modules"])==21
         assert d.get("/api/modules/modern-horror/assets/logo.svg").headers["content-type"]=="image/svg+xml"
         assert d.post("/api/auth/register",json={"username":"bad-world","password":"module-test-password","module_id":"broken-world"}).status_code==422
         a=register(d,"wb-ud-account","underworld-dynasty")
@@ -96,7 +96,7 @@ def test_accounts_module_isolation_import_template_and_missing_module(installati
         assert t.get("/api/campaign").json()["chapters"][0]["id"]=="lantern_chapter"
         # Transfer within the same world is allowed, cross-world transfer is not.
         export=send(h,"POST","/portable/export",json={"kind":"profile"}).content
-        m,_=unpack(export);assert m["module_id"]=="modern-horror" and m["engine_version"]=="1.3.0"
+        m,_=unpack(export);assert m["module_id"]=="modern-horror" and m["engine_version"]==__import__("ud").__version__
         assert d.post("/api/portable/import",files={"file":("horror.zip",export,"application/zip")}).status_code==422
         assert h2.post("/api/portable/import",files={"file":("horror.zip",export,"application/zip")}).status_code==422 # mode binding
         s=TestClient(app);register(s,"wb-mh-restored","modern-horror")

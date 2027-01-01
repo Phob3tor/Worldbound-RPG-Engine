@@ -1,0 +1,55 @@
+import {chromium} from '../.browsers/node_modules/playwright-core/index.mjs';
+import serverChromium from '../.browsers/node_modules/@sparticuz/chromium/build/index.js';
+import assert from 'node:assert/strict';
+const url=process.env.UD_ASSETS_URL??'http://127.0.0.1:18088';
+const browser=await chromium.launch({executablePath:process.env.CHROMIUM || await serverChromium.executablePath(),args:['--no-sandbox','--disable-dev-shm-usage','--disable-gpu']});
+const page=await browser.newPage({viewport:{width:1440,height:1000}});
+page.setDefaultTimeout(180000);
+page.on('dialog',d=>d.accept());
+const errors=[],external=[];
+page.on('pageerror',e=>errors.push(e.message));
+page.on('request',r=>{if(!r.url().startsWith(url+'/')&&!r.url().startsWith('data:')&&!r.url().startsWith('blob:'))external.push(r.url())});
+const nav=name=>page.locator('nav').getByRole('button',{name,exact:true});
+const button=(name,scope=page)=>scope.getByRole('button',{name,exact:true});
+const api=(path,method='GET',body)=>page.evaluate(async({path,method,body})=>{
+ const profile=(await (await fetch('/api/auth/me')).json()).id;
+ const headers={'X-UD-Profile':profile};if(body!==undefined)headers['Content-Type']='application/json';
+ const response=await fetch('/api'+path,{method,headers,body:body===undefined?undefined:JSON.stringify(body)});
+ return {status:response.status,body:await response.json()};
+},{path,method,body});
+const ok=async(...args)=>{const r=await api(...args);assert.ok(r.status<400,JSON.stringify(r));return r.body};
+const waitFor=async(fn,test,timeout=90000)=>{let r;for(const end=Date.now()+timeout;Date.now()<end;){r=await fn();if(test(r))return r;await page.waitForTimeout(300)}throw new Error('Timed out: '+JSON.stringify(r).slice(0,500))};
+const assets=async keys=>waitFor(()=>ok('/mission-backgrounds/map'),r=>keys.every(k=>r.assets[k]));
+try{
+ await page.goto(url,{waitUntil:'networkidle'});
+ await page.getByLabel('Username').fill('bulk-browser');await page.getByLabel('Password',{exact:true}).fill('test-password-123');
+ await page.getByLabel('Game mode').selectOption('sandbox');await button('Create account').click();await nav('Headquarters').waitFor();
+ await nav('Settings').click();
+ await page.locator('select').filter({has:page.locator('option[value="mock"]')}).selectOption('mock');
+ await button('Save settings').click();await waitFor(()=>ok('/auth/me'),r=>r.settings.comfy_mode==='mock');
+ await ok('/flux','PATCH',{parameters:{queue_limit:1}});
+ const manager=page.locator('.asset-manager');await manager.waitFor();
+ await manager.getByLabel('Asset category').selectOption('token');
+ const count=(await ok('/mission-backgrounds')).items.filter(i=>i.category==='token'&&i.status==='missing').length;assert.ok(count>1);
+ await manager.getByRole('button',{name:/Generate missing in selection/}).click();
+ let status=await waitFor(()=>ok('/mission-backgrounds'),r=>r.bulk_plan?.total===count);
+ await manager.getByText('Persistent generation plan:',{exact:false}).waitFor();
+ await nav('Headquarters').click(); // leave generation screen, no browser scheduling involved
+ status=await waitFor(()=>ok('/mission-backgrounds'),r=>r.bulk_plan?.status==='complete',180000);
+ assert.equal(status.bulk_plan.complete,count);assert.equal(status.bulk_plan.remaining,0);assert.equal(status.bulk_plan.failed,0);
+ await nav('Settings').click();const enemy=page.locator('.enemy-portraits');await enemy.waitFor();
+ await enemy.getByRole('button',{name:'Generate all missing enemy portraits',exact:true}).click();
+ status=await waitFor(()=>ok('/enemy-portraits'),r=>r.bulk_plan?.total>1);
+ assert.ok(status.bulk_plan.remaining>0);
+ await enemy.getByRole('button',{name:'Pause queue',exact:true}).click();
+ status=await waitFor(()=>ok('/enemy-portraits'),r=>r.bulk_plan?.status==='paused');
+ assert.ok(status.bulk_plan.remaining>0);
+ await enemy.getByRole('button',{name:'Resume queue',exact:true}).click();
+ await waitFor(()=>ok('/enemy-portraits'),r=>r.bulk_plan?.status!=='paused');
+ await enemy.getByRole('button',{name:'Cancel waiting portraits',exact:true}).click();
+ status=await waitFor(()=>ok('/enemy-portraits'),r=>r.bulk_plan?.status==='cancelled');
+ assert.ok(status.bulk_plan.cancelled_remaining>0);assert.equal(status.bulk_plan.remaining,0);
+ assert.deepEqual(errors,[]);assert.deepEqual(external,[]);
+ await page.screenshot({path:'test-output/1150/bulk-browser.png'});
+ console.log('PASS actual Chromium: token selection spans multiple waves at queue_limit=1 and completes away from Settings; enemy bulk spans multiple waves, displays persistent progress, pause/resume/cancel works; no external requests or JS errors.');
+}catch(e){console.error(errors,external);await page.screenshot({path:'test-output/1150/bulk-browser-failure.png'}).catch(()=>{});throw e}finally{await browser.close()}

@@ -1,0 +1,606 @@
+[
+  {
+    "id": "stunned",
+    "name": "Frozen Frame",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "cartoon",
+    "description": "Frozen Frame: The effect is temporary and uses bounded engine rules.",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Frozen Frame. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos.",
+    "stun": true
+  },
+  {
+    "id": "silenced",
+    "name": "Muted",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "signal",
+    "description": "Muted: The effect is temporary and uses bounded engine rules.",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Muted. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos.",
+    "silence": true
+  },
+  {
+    "id": "weakened",
+    "name": "Weakened",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Weakened: attack -12%",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Weakened. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "exposed",
+    "name": "Exposed",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "dramatic",
+    "description": "Exposed: defense -12%",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Exposed. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "marked",
+    "name": "Camera Mark",
+    "kind": "negative",
+    "mods": {
+      "damage_taken": 0.09
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "signal",
+    "description": "Camera Mark: damage taken +9%",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Camera Mark. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "slowed",
+    "name": "Slow Motion",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "kinetic",
+    "description": "Slow Motion: initiative -12%",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Slow Motion. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "guarded",
+    "name": "Guarded",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.13
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Guarded: defense +13%",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Guarded. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "inspired",
+    "name": "Inspired",
+    "kind": "positive",
+    "mods": {
+      "accuracy": 0.04,
+      "status_resistance": 0.07
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "dramatic",
+    "description": "Inspired: accuracy +4%; status resistance +7%",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Inspired. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "protected",
+    "name": "Protected",
+    "kind": "positive",
+    "mods": {
+      "damage_taken": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "signal",
+    "description": "Protected: damage taken -10%",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Protected. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "focused",
+    "name": "Focused",
+    "kind": "positive",
+    "mods": {
+      "accuracy": 0.09,
+      "crit": 0.04
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "signal",
+    "description": "Focused: accuracy +9%; crit +4%",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Focused. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "haste",
+    "name": "Fast Forward",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "kinetic",
+    "description": "Fast Forward: initiative +12%",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Fast Forward. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "counterattack",
+    "name": "Reaction Shot",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Reaction Shot: The effect is temporary and uses bounded engine rules.",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Reaction Shot. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos.",
+    "counter": true
+  },
+  {
+    "id": "temporary_immunity",
+    "name": "Continuity Shield",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "signal",
+    "description": "Continuity Shield: The effect is temporary and uses bounded engine rules.",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Continuity Shield. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos.",
+    "immunity": true
+  },
+  {
+    "id": "signal_loss",
+    "name": "Signal Loss",
+    "kind": "negative",
+    "mods": {
+      "status_resistance": -0.12
+    },
+    "dot": 0.008,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "signal",
+    "description": "Signal Loss: status resistance -12%",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Signal Loss. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "static_interference",
+    "name": "Static Interference",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.1
+    },
+    "dot": 0.012,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "interference",
+    "description": "Static Interference: accuracy -10%",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Static Interference. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "out_of_sync",
+    "name": "Out of Sync",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.1,
+      "evasion": -0.04
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "signal",
+    "description": "Out of Sync: initiative -10%; evasion -4%",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Out of Sync. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "glitched",
+    "name": "Glitched",
+    "kind": "negative",
+    "mods": {
+      "status_accuracy": -0.1
+    },
+    "dot": 0.014,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "interference",
+    "description": "Glitched: status accuracy -10%",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Glitched. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "off_air",
+    "name": "Off Air",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.08,
+      "accuracy": -0.05
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "signal",
+    "description": "Off Air: attack -8%; accuracy -5%",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Off Air. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos.",
+    "suppress_tags": [
+      "broadcast_complex"
+    ]
+  },
+  {
+    "id": "overexposed",
+    "name": "Overexposed",
+    "kind": "negative",
+    "mods": {
+      "damage_taken": 0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "dramatic",
+    "description": "Overexposed: damage taken +10%",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Overexposed. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "dramatically_enhanced",
+    "name": "Dramatically Enhanced",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.11,
+      "crit": 0.035
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "dramatic",
+    "description": "Dramatically Enhanced: attack +11%; crit +4%",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Dramatically Enhanced. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "commercial_boost",
+    "name": "Commercial Boost",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.07
+    },
+    "dot": 0,
+    "hot": 0.018,
+    "stack": 1,
+    "damage_type": "dramatic",
+    "description": "Commercial Boost: defense +7%",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Commercial Boost. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "audience_fatigue",
+    "name": "Audience Fatigue",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.06,
+      "healing": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "psychological",
+    "description": "Audience Fatigue: attack -6%; healing -8%",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Audience Fatigue. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "rewinding",
+    "name": "Rewinding",
+    "kind": "positive",
+    "mods": {
+      "evasion": 0.055
+    },
+    "dot": 0,
+    "hot": 0.025,
+    "stack": 1,
+    "damage_type": "signal",
+    "description": "Rewinding: evasion +6%",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Rewinding. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "distorted",
+    "name": "Distorted",
+    "kind": "negative",
+    "mods": {
+      "status_resistance": -0.08,
+      "defense": -0.055
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "interference",
+    "description": "Distorted: status resistance -8%; defense -6%",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Distorted. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "plot_protected",
+    "name": "Plot Protected",
+    "kind": "positive",
+    "mods": {
+      "damage_taken": -0.1,
+      "defense": 0.045
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "dramatic",
+    "description": "Plot Protected: damage taken -10%; defense +4%",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Plot Protected. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "interrupted",
+    "name": "Interrupted",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.055,
+      "status_accuracy": -0.055
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "signal",
+    "description": "Interrupted: accuracy -6%; status accuracy -6%",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Interrupted. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "genre_shifted",
+    "name": "Genre Shifted",
+    "kind": "negative",
+    "mods": {
+      "evasion": -0.08,
+      "status_resistance": -0.05
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "signal",
+    "description": "Genre Shifted: evasion -8%; status resistance -5%",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Genre Shifted. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "laugh_track",
+    "name": "Laugh Track",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.07,
+      "attack": -0.04
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "psychological",
+    "description": "Laugh Track: accuracy -7%; attack -4%",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Laugh Track. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "applause",
+    "name": "Applause",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.07,
+      "accuracy": 0.035
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "dramatic",
+    "description": "Applause: initiative +7%; accuracy +4%",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Applause. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "regenerating",
+    "name": "Recovery Reel",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0.026,
+    "stack": 1,
+    "damage_type": "signal",
+    "description": "Recovery Reel: The effect is temporary and uses bounded engine rules.",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Recovery Reel. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "cloaked",
+    "name": "Off Camera",
+    "kind": "positive",
+    "mods": {
+      "evasion": 0.11
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "spectral",
+    "description": "Off Camera: evasion +11%",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Off Camera. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "burning",
+    "name": "Hot Spotlight",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.018,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "electrical",
+    "description": "Hot Spotlight: The effect is temporary and uses bounded engine rules.",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Hot Spotlight. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "bleeding",
+    "name": "Continuity Tear",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.013,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Continuity Tear: The effect is temporary and uses bounded engine rules.",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Continuity Tear. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "poisoned",
+    "name": "Color Bleed",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.017,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "interference",
+    "description": "Color Bleed: The effect is temporary and uses bounded engine rules.",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Color Bleed. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "frozen",
+    "name": "Paused Image",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.1
+    },
+    "dot": 0.008,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "signal",
+    "description": "Paused Image: initiative -10%",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Paused Image. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "disarmed",
+    "name": "Prop Misplaced",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Prop Misplaced: The effect is temporary and uses bounded engine rules.",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Prop Misplaced. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos.",
+    "disarm": true
+  },
+  {
+    "id": "warded",
+    "name": "Signal Ward",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "signal",
+    "description": "Signal Ward: status resistance +12%",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Signal Ward. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "fortified",
+    "name": "Stage Fortified",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.14
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Stage Fortified: defense +14%",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Stage Fortified. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "coordinated",
+    "name": "Cue Synced",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.08,
+      "evasion": 0.03
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "signal",
+    "description": "Cue Synced: initiative +8%; evasion +3%",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Cue Synced. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "low_signal",
+    "name": "Weak Signal",
+    "kind": "negative",
+    "mods": {
+      "status_accuracy": -0.09
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "signal",
+    "description": "Weak Signal: status accuracy -9%",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Weak Signal. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos.",
+    "resource_condition": {
+      "resource": "signal_strength",
+      "min": 0,
+      "max": 3
+    }
+  },
+  {
+    "id": "high_signal",
+    "name": "Clean Signal",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "signal",
+    "description": "Clean Signal: status resistance +8%",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Clean Signal. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos.",
+    "resource_condition": {
+      "resource": "signal_strength",
+      "min": 8
+    }
+  },
+  {
+    "id": "interference_echo",
+    "name": "Interference Echo",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.07
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "interference",
+    "description": "Interference Echo: attack -7%",
+    "icon_prompt": "A single centered original 1980s television control-panel pictogram symbolizing Interference Echo. Render it in clean cyan and orange enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos.",
+    "resource_condition": {
+      "resource": "interference",
+      "min": 6
+    }
+  }
+]

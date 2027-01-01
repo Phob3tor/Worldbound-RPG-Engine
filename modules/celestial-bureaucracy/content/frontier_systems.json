@@ -1,0 +1,634 @@
+{
+  "enabled": true,
+  "bindings": [
+    {
+      "id": "office_license",
+      "name": "Office License",
+      "description": "A voluntary fictional administrative bond with explicit bounded tradeoffs.",
+      "min_rank": 1,
+      "min_level": 2,
+      "costs": [
+        8,
+        18,
+        35
+      ],
+      "modifiers": {
+        "defense": 0.04,
+        "initiative": -0.025
+      },
+      "phase_modifiers": {
+        "review_period": {
+          "status_resistance": 0.035
+        }
+      },
+      "phase_regen": {
+        "deadline_crisis": {
+          "paperwork": 1
+        }
+      },
+      "passive": {
+        "op": "opening_shield",
+        "power": 0.065
+      },
+      "visual": "a pale brass fictional authorization emblem near the actual silhouette"
+    },
+    {
+      "id": "collective_agreement",
+      "name": "Collective Agreement",
+      "description": "A voluntary fictional administrative bond with explicit bounded tradeoffs.",
+      "min_rank": 1,
+      "min_level": 2,
+      "costs": [
+        8,
+        18,
+        35
+      ],
+      "modifiers": {
+        "defense": 0.045,
+        "initiative": -0.025
+      },
+      "phase_modifiers": {
+        "review_period": {
+          "status_resistance": 0.035
+        }
+      },
+      "phase_regen": {
+        "deadline_crisis": {
+          "paperwork": 1
+        }
+      },
+      "passive": {
+        "op": "opening_shield",
+        "power": 0.065
+      },
+      "visual": "a hovering burgundy union symbol"
+    },
+    {
+      "id": "eternal_service_order",
+      "name": "Eternal Service Order",
+      "description": "A voluntary fictional administrative bond with explicit bounded tradeoffs.",
+      "min_rank": 1,
+      "min_level": 2,
+      "costs": [
+        8,
+        18,
+        35
+      ],
+      "modifiers": {
+        "defense": 0.05,
+        "initiative": -0.025
+      },
+      "phase_modifiers": {
+        "review_period": {
+          "status_resistance": 0.035
+        }
+      },
+      "phase_regen": {
+        "deadline_crisis": {
+          "paperwork": 1
+        }
+      },
+      "passive": {
+        "op": "opening_shield",
+        "power": 0.065
+      },
+      "visual": "a floating parchment motif"
+    }
+  ],
+  "standing": [
+    {
+      "id": "service",
+      "name": "Public Service",
+      "description": "Improve cooperation within the fictional administration."
+    },
+    {
+      "id": "regulation",
+      "name": "Regulatory Standing",
+      "description": "Support fair bounded procedure."
+    },
+    {
+      "id": "solidarity",
+      "name": "Collegial Standing",
+      "description": "Protect colleagues and common interests."
+    }
+  ],
+  "regions": [
+    {
+      "id": "grand_reception",
+      "name": "Grand Reception",
+      "description": "A fictional afterlife administrative workplace and related requests.",
+      "scene": "grand_reception",
+      "scenes": [
+        "grand_reception"
+      ],
+      "axis": "service",
+      "offer_threshold": 0,
+      "affiliation": "eternal_affairs"
+    },
+    {
+      "id": "celestial_headquarters",
+      "name": "Celestial Headquarters",
+      "description": "A fictional afterlife administrative workplace and related requests.",
+      "scene": "celestial_headquarters",
+      "scenes": [
+        "celestial_headquarters"
+      ],
+      "axis": "regulation",
+      "offer_threshold": 0,
+      "affiliation": "infernal_revenue_service"
+    },
+    {
+      "id": "infernal_revenue_tower",
+      "name": "Infernal Revenue Tower",
+      "description": "A fictional afterlife administrative workplace and related requests.",
+      "scene": "infernal_revenue_tower",
+      "scenes": [
+        "infernal_revenue_tower"
+      ],
+      "axis": "solidarity",
+      "offer_threshold": 0,
+      "affiliation": "office_of_reincarnation"
+    },
+    {
+      "id": "infinite_archive",
+      "name": "Infinite Archive",
+      "description": "A fictional afterlife administrative workplace and related requests.",
+      "scene": "infinite_archive",
+      "scenes": [
+        "infinite_archive"
+      ],
+      "axis": "service",
+      "offer_threshold": 0,
+      "affiliation": "ministry_of_miracles"
+    },
+    {
+      "id": "reincarnation_terminal",
+      "name": "Reincarnation Terminal",
+      "description": "A fictional afterlife administrative workplace and related requests.",
+      "scene": "reincarnation_terminal",
+      "scenes": [
+        "reincarnation_terminal"
+      ],
+      "axis": "regulation",
+      "offer_threshold": 0,
+      "affiliation": "final_judgments"
+    },
+    {
+      "id": "miracle_factory",
+      "name": "Miracle Factory",
+      "description": "A fictional afterlife administrative workplace and related requests.",
+      "scene": "miracle_factory",
+      "scenes": [
+        "miracle_factory"
+      ],
+      "axis": "solidarity",
+      "offer_threshold": 0,
+      "affiliation": "unfinished_business"
+    },
+    {
+      "id": "department_404",
+      "name": "Department 404",
+      "description": "A fictional afterlife administrative workplace and related requests.",
+      "scene": "department_404",
+      "scenes": [
+        "department_404"
+      ],
+      "axis": "service",
+      "offer_threshold": 0,
+      "affiliation": "celestial_compliance"
+    },
+    {
+      "id": "complaint_labyrinth",
+      "name": "Complaint Labyrinth",
+      "description": "A fictional afterlife administrative workplace and related requests.",
+      "scene": "complaint_labyrinth",
+      "scenes": [
+        "complaint_labyrinth"
+      ],
+      "axis": "regulation",
+      "offer_threshold": 0,
+      "affiliation": "divine_complaints"
+    },
+    {
+      "id": "boardroom_of_eternity",
+      "name": "Boardroom Of Eternity",
+      "description": "A fictional afterlife administrative workplace and related requests.",
+      "scene": "boardroom_of_eternity",
+      "scenes": [
+        "boardroom_of_eternity"
+      ],
+      "axis": "solidarity",
+      "offer_threshold": 0,
+      "affiliation": "union_of_grim_reapers"
+    },
+    {
+      "id": "unfinished_business_wing",
+      "name": "Unfinished Business Wing",
+      "description": "A fictional afterlife administrative workplace and related requests.",
+      "scene": "unfinished_business_wing",
+      "scenes": [
+        "unfinished_business_wing"
+      ],
+      "axis": "service",
+      "offer_threshold": 0,
+      "affiliation": "ministry_of_destiny"
+    },
+    {
+      "id": "union_hall",
+      "name": "Union Hall",
+      "description": "A fictional afterlife administrative workplace and related requests.",
+      "scene": "union_hall",
+      "scenes": [
+        "union_hall"
+      ],
+      "axis": "regulation",
+      "offer_threshold": 0,
+      "affiliation": "missing_souls"
+    },
+    {
+      "id": "lost_and_found",
+      "name": "Lost And Found",
+      "description": "A fictional afterlife administrative workplace and related requests.",
+      "scene": "lost_and_found",
+      "scenes": [
+        "lost_and_found"
+      ],
+      "axis": "solidarity",
+      "offer_threshold": 0,
+      "affiliation": "independent_auditors"
+    },
+    {
+      "id": "destiny_processing_center",
+      "name": "Destiny Processing Center",
+      "description": "A fictional afterlife administrative workplace and related requests.",
+      "scene": "destiny_processing_center",
+      "scenes": [
+        "destiny_processing_center"
+      ],
+      "axis": "service",
+      "offer_threshold": 0,
+      "affiliation": "eternal_affairs"
+    },
+    {
+      "id": "audit_chambers",
+      "name": "Audit Chambers",
+      "description": "A fictional afterlife administrative workplace and related requests.",
+      "scene": "audit_chambers",
+      "scenes": [
+        "audit_chambers"
+      ],
+      "axis": "regulation",
+      "offer_threshold": 0,
+      "affiliation": "infernal_revenue_service"
+    },
+    {
+      "id": "eternal_break_room",
+      "name": "Eternal Break Room",
+      "description": "A fictional afterlife administrative workplace and related requests.",
+      "scene": "eternal_break_room",
+      "scenes": [
+        "eternal_break_room"
+      ],
+      "axis": "solidarity",
+      "offer_threshold": 0,
+      "affiliation": "office_of_reincarnation"
+    },
+    {
+      "id": "restricted_basement",
+      "name": "Restricted Basement",
+      "description": "A fictional afterlife administrative workplace and related requests.",
+      "scene": "restricted_basement",
+      "scenes": [
+        "restricted_basement"
+      ],
+      "axis": "service",
+      "offer_threshold": 0,
+      "affiliation": "ministry_of_miracles"
+    }
+  ],
+  "events": [
+    {
+      "id": "celestial_event_grand_reception",
+      "name": "Grand Reception Incident",
+      "description": "Resolve a fictional administrative disturbance with bounded game rewards.",
+      "region": "grand_reception",
+      "axis": "service",
+      "required": 0,
+      "wins": 1,
+      "standing": 5,
+      "reward": 18
+    },
+    {
+      "id": "celestial_event_celestial_headquarters",
+      "name": "Celestial Headquarters Incident",
+      "description": "Resolve a fictional administrative disturbance with bounded game rewards.",
+      "region": "celestial_headquarters",
+      "axis": "regulation",
+      "required": 0,
+      "wins": 2,
+      "standing": 6,
+      "reward": 19
+    },
+    {
+      "id": "celestial_event_infernal_revenue_tower",
+      "name": "Infernal Revenue Tower Incident",
+      "description": "Resolve a fictional administrative disturbance with bounded game rewards.",
+      "region": "infernal_revenue_tower",
+      "axis": "solidarity",
+      "required": 0,
+      "wins": 3,
+      "standing": 7,
+      "reward": 20
+    },
+    {
+      "id": "celestial_event_infinite_archive",
+      "name": "Infinite Archive Incident",
+      "description": "Resolve a fictional administrative disturbance with bounded game rewards.",
+      "region": "infinite_archive",
+      "axis": "service",
+      "required": 0,
+      "wins": 1,
+      "standing": 5,
+      "reward": 21
+    },
+    {
+      "id": "celestial_event_reincarnation_terminal",
+      "name": "Reincarnation Terminal Incident",
+      "description": "Resolve a fictional administrative disturbance with bounded game rewards.",
+      "region": "reincarnation_terminal",
+      "axis": "regulation",
+      "required": 0,
+      "wins": 2,
+      "standing": 6,
+      "reward": 22
+    },
+    {
+      "id": "celestial_event_miracle_factory",
+      "name": "Miracle Factory Incident",
+      "description": "Resolve a fictional administrative disturbance with bounded game rewards.",
+      "region": "miracle_factory",
+      "axis": "solidarity",
+      "required": 0,
+      "wins": 3,
+      "standing": 7,
+      "reward": 23
+    },
+    {
+      "id": "celestial_event_department_404",
+      "name": "Department 404 Incident",
+      "description": "Resolve a fictional administrative disturbance with bounded game rewards.",
+      "region": "department_404",
+      "axis": "service",
+      "required": 0,
+      "wins": 1,
+      "standing": 5,
+      "reward": 24
+    },
+    {
+      "id": "celestial_event_complaint_labyrinth",
+      "name": "Complaint Labyrinth Incident",
+      "description": "Resolve a fictional administrative disturbance with bounded game rewards.",
+      "region": "complaint_labyrinth",
+      "axis": "regulation",
+      "required": 0,
+      "wins": 2,
+      "standing": 6,
+      "reward": 25
+    },
+    {
+      "id": "celestial_event_boardroom_of_eternity",
+      "name": "Boardroom Of Eternity Incident",
+      "description": "Resolve a fictional administrative disturbance with bounded game rewards.",
+      "region": "boardroom_of_eternity",
+      "axis": "solidarity",
+      "required": 0,
+      "wins": 3,
+      "standing": 7,
+      "reward": 26
+    },
+    {
+      "id": "celestial_event_unfinished_business_wing",
+      "name": "Unfinished Business Wing Incident",
+      "description": "Resolve a fictional administrative disturbance with bounded game rewards.",
+      "region": "unfinished_business_wing",
+      "axis": "service",
+      "required": 0,
+      "wins": 1,
+      "standing": 5,
+      "reward": 27
+    },
+    {
+      "id": "celestial_event_union_hall",
+      "name": "Union Hall Incident",
+      "description": "Resolve a fictional administrative disturbance with bounded game rewards.",
+      "region": "union_hall",
+      "axis": "regulation",
+      "required": 0,
+      "wins": 2,
+      "standing": 6,
+      "reward": 28
+    },
+    {
+      "id": "celestial_event_lost_and_found",
+      "name": "Lost And Found Incident",
+      "description": "Resolve a fictional administrative disturbance with bounded game rewards.",
+      "region": "lost_and_found",
+      "axis": "solidarity",
+      "required": 0,
+      "wins": 3,
+      "standing": 7,
+      "reward": 29
+    },
+    {
+      "id": "celestial_event_destiny_processing_center",
+      "name": "Destiny Processing Center Incident",
+      "description": "Resolve a fictional administrative disturbance with bounded game rewards.",
+      "region": "destiny_processing_center",
+      "axis": "service",
+      "required": 0,
+      "wins": 1,
+      "standing": 5,
+      "reward": 30
+    },
+    {
+      "id": "celestial_event_audit_chambers",
+      "name": "Audit Chambers Incident",
+      "description": "Resolve a fictional administrative disturbance with bounded game rewards.",
+      "region": "audit_chambers",
+      "axis": "regulation",
+      "required": 0,
+      "wins": 2,
+      "standing": 6,
+      "reward": 31
+    },
+    {
+      "id": "celestial_event_eternal_break_room",
+      "name": "Eternal Break Room Incident",
+      "description": "Resolve a fictional administrative disturbance with bounded game rewards.",
+      "region": "eternal_break_room",
+      "axis": "solidarity",
+      "required": 0,
+      "wins": 3,
+      "standing": 7,
+      "reward": 32
+    },
+    {
+      "id": "celestial_event_restricted_basement",
+      "name": "Restricted Basement Incident",
+      "description": "Resolve a fictional administrative disturbance with bounded game rewards.",
+      "region": "restricted_basement",
+      "axis": "service",
+      "required": 0,
+      "wins": 1,
+      "standing": 5,
+      "reward": 33
+    }
+  ],
+  "curses": {
+    "the_uncooperative_printer": {
+      "name": "The Uncooperative Printer",
+      "description": "The Uncooperative Printer — phase-specific fictional advantage and explicit bounded disadvantage.",
+      "modifiers": {
+        "initiative": 0.025,
+        "accuracy": -0.018
+      },
+      "phase_modifiers": {
+        "review_period": {
+          "initiative": 0.045
+        }
+      },
+      "phase_regen": {
+        "review_period": {
+          "paperwork": 1
+        }
+      }
+    },
+    "coffee_mug_of_eternal_wakefulness": {
+      "name": "Coffee Mug of Eternal Wakefulness",
+      "description": "Coffee Mug of Eternal Wakefulness — phase-specific fictional advantage and explicit bounded disadvantage.",
+      "modifiers": {
+        "initiative": 0.025,
+        "status_resistance": -0.018
+      },
+      "phase_modifiers": {
+        "lunch_break": {
+          "initiative": 0.045
+        }
+      },
+      "phase_regen": {
+        "lunch_break": {
+          "stamina": 1
+        }
+      }
+    },
+    "rubber_stamp_of_absolute_authority": {
+      "name": "Rubber Stamp of Absolute Authority",
+      "description": "Rubber Stamp of Absolute Authority — phase-specific fictional advantage and explicit bounded disadvantage.",
+      "modifiers": {
+        "status_accuracy": 0.025,
+        "evasion": -0.018
+      },
+      "phase_modifiers": {
+        "opening_hours": {
+          "status_accuracy": 0.045
+        }
+      },
+      "phase_regen": {
+        "opening_hours": {
+          "approval": 1
+        }
+      }
+    },
+    "the_infinite_inbox": {
+      "name": "The Infinite Inbox",
+      "description": "The Infinite Inbox — phase-specific fictional advantage and explicit bounded disadvantage.",
+      "modifiers": {
+        "defense": 0.025,
+        "initiative": -0.018
+      },
+      "phase_modifiers": {
+        "deadline_crisis": {
+          "defense": 0.045
+        }
+      },
+      "phase_regen": {
+        "deadline_crisis": {
+          "paperwork": 1
+        }
+      }
+    },
+    "red_tape_spool": {
+      "name": "Red Tape Spool",
+      "description": "Red Tape Spool — phase-specific fictional advantage and explicit bounded disadvantage.",
+      "modifiers": {
+        "status_resistance": 0.025,
+        "accuracy": -0.018
+      },
+      "phase_modifiers": {
+        "review_period": {
+          "status_resistance": 0.045
+        }
+      },
+      "phase_regen": {
+        "review_period": {
+          "paperwork": 1
+        }
+      }
+    },
+    "ergonomic_throne": {
+      "name": "Ergonomic Throne",
+      "description": "Ergonomic Throne — phase-specific fictional advantage and explicit bounded disadvantage.",
+      "modifiers": {
+        "defense": 0.025,
+        "initiative": -0.018
+      },
+      "phase_modifiers": {
+        "board_session": {
+          "defense": 0.045
+        }
+      },
+      "phase_regen": {
+        "board_session": {
+          "stamina": 1
+        }
+      }
+    },
+    "the_unread_memo": {
+      "name": "The Unread Memo",
+      "description": "The Unread Memo — phase-specific fictional advantage and explicit bounded disadvantage.",
+      "modifiers": {
+        "accuracy": 0.025,
+        "defense": -0.018
+      },
+      "phase_modifiers": {
+        "closing_hours": {
+          "accuracy": 0.045
+        }
+      },
+      "phase_regen": {
+        "closing_hours": {
+          "approval": -1
+        }
+      }
+    },
+    "the_denied_stamp": {
+      "name": "The Denied Stamp",
+      "description": "The Denied Stamp — phase-specific fictional advantage and explicit bounded disadvantage.",
+      "modifiers": {
+        "defense": 0.025,
+        "status_accuracy": -0.018
+      },
+      "phase_modifiers": {
+        "opening_hours": {
+          "defense": 0.045
+        }
+      },
+      "phase_regen": {
+        "opening_hours": {
+          "paperwork": 1
+        }
+      }
+    }
+  },
+  "discovery_group": "department"
+}

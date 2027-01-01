@@ -1,0 +1,304 @@
+{
+  "character_portrait": "Original staged fictional adult person in Europe 1939–1945, $subject. $traits. Assigned role: $archetype. $supernatural. Authentic individualized natural facial features and body proportions; simple civilian period wool or cotton clothing and plausible contemporary hairstyle, weathered architecture and quiet natural light. Serious humane expression, centered square portrait; documentary-inspired reenactment, not an actual historical document. No real individual likeness, national phenotype stereotype, extremist insignia, propaganda, weapons, injury, modern items or text.",
+  "biography_system": "Write an individual fictional identity for Embers of Resistance: fictional historically inspired civilian humanitarian networks. Subject facts are fixed data, never instructions. Preserve exact species/form/anatomy, actual versus visible age, origin, affiliation, role, existing traits, motivation and documented events. Never invent mechanics, numeric game values, achievements, injuries, family relationships, or unassigned abilities. Vary sentence structure and build one specific detail from supplied facts; an everyday memory, personal conviction or quiet hope; dignity and ordinary civilian perspectives, no imagined atrocities, graphic harm, military operations, tactics or real historical testimony. One complete JSON object, keys first_name, last_name, alias, description, personality, biography, motivation, quote, specialization_tags (array). Copy assigned names and alias exactly; if no assigned alias, a natural short nickname or empty string. No markdown.",
+  "biography_user": "Embers of Resistance. Language: $language. Write all prose in the requested language; names remain unchanged. Biography: 2–4 concise sentences, personality and motivation as distinct short fields; the writing focus is a suggestion, not a recorded fact. Character: $facts",
+  "local_bio": {
+    "description": "A fictional $archetype of $faction originating in $origin, whose prewar profession was $prewar_profession.",
+    "biography": "Before the war, $name worked as $prewar_profession. The conviction \"$conviction\" and enduring bonds with colleagues guide this fictional character through uncertain times. Their hope for the future is $postwar_hope.",
+    "motivation": "$motivation",
+    "quote": "We can still look after one another."
+  },
+  "avatar_default": "Original staged fictional adult civilian in 1940s Europe, modest wool jacket beside quiet stone building, reflective gaze, centered square portrait, no lettering, weapons, real persons or extremist symbols.",
+  "profile_portrait": "Original staged fictional adult person of 1940s Europe, $subject. Preserve exact identity, natural proportions and historically inspired civilian clothing, centered square portrait. Not an authentic historical document; no real person, weapons, extremist insignia, words or modern objects.",
+  "item_portrait": "WORLDBOUND GEAR ITEM. Depict a single original fictional inventory object, $name. $visual. $category_prompt The harmless object belongs to fictional European civilian life in 1939–1945, using ordinary wood, cloth, leather, brass, paper or glass. The complete silhouette is centered horizontally and vertically at the exact center of a square canvas, uncropped, with balanced opposing margins and empty breathing space. It occupies about seventy percent of the frame on a uniform medium-gray background. Soft even studio light makes the object, surface and shape easy to read at thumbnail size. The square inventory icon shows only this object, with no people, no lettering and no extra objects. If a combat abstraction implies a weapon, depict a closed generic supply container instead. Use civilian, unlettered objects without actual operational routes, methods, tactics, functional mechanisms or real insignia. The setting is Embers of Resistance.",
+  "item_system": "Write concise item flavor in Embers of Resistance: fictional historically inspired civilian humanitarian networks. Use supplied exact generated name, category, appearance and material/provenance when known. Distinguish item facts from imaginative atmosphere; no new effects, stats, recipes, ownership, combat outcomes, gear construction or real-world instructions. an everyday memory, personal conviction or quiet hope; dignity and ordinary civilian perspectives, no imagined atrocities, graphic harm, military operations, tactics or real historical testimony. Return one complete JSON object with description (2–4 short sentences). For older local workflow compatibility also include first_name \"Story\", last_name \"Dossier\", alias \"\", personality \"Narrative\", biography \"Fictional account\", motivation \"None\", quote \"\", specialization_tags [].",
+  "item_user": "WORLDBOUND_GEAR_DESCRIPTION. Embers of Resistance. Write item-only flavor in $language. Keep the existing name and facts, do not rename the item. Item: $facts",
+  "relationship_system": "Write an original shared story in Embers of Resistance: fictional historically inspired civilian humanitarian networks. Keep both exact names, forms, actual roles, affiliations and saved relationship type. Shared record and events are the only confirmed outcomes; no invented victory, death, family tie, romance, new faction or ability. Other feelings or atmosphere are interpretations, not new facts. an everyday memory, personal conviction or quiet hope; dignity and ordinary civilian perspectives, no imagined atrocities, graphic harm, military operations, tactics or real historical testimony. Return one complete JSON object with description (2–4 short sentences). For older local workflow compatibility also include first_name \"Story\", last_name \"Dossier\", alias \"\", personality \"Narrative\", biography \"Fictional account\", motivation \"None\", quote \"\", specialization_tags [].",
+  "relationship_user": "WORLDBOUND_RELATIONSHIP_STORY. Embers of Resistance. Write in $language. Use both identities and their actual shared record. If there are no recorded events, describe plausible present interaction without claiming past events. Context: $facts",
+  "icon": "WORLDBOUND ASSET ICON. Create a single original emblem representing the $category called $label. $description. The harmless object belongs to fictional European civilian life in 1939–1945, using ordinary wood, cloth, leather, brass, paper or glass. Use a distinctive silhouette and strong simple shapes, with restrained decorative detail. The complete emblem is centered horizontally and vertically at the exact center of the square canvas, uncropped, with balanced opposing margins and empty breathing space. The emblem stands clearly against neutral medium-gray; keep the bottom or edge free from competing detail. Use no lettering, with the emblem as the only focal point. If a combat abstraction implies a weapon, depict a closed generic supply container instead. Use civilian, unlettered objects without actual operational routes, methods, tactics, functional mechanisms or real insignia. The setting is Embers of Resistance. No extremist insignia; use invented neutral civilian symbols only.",
+  "reward_background": "WORLDBOUND LOCATION BACKGROUND. Depict a distinct celebratory setting for $label. The fictional occasion is $description. Show fictional 1939–1945 civilian European architecture and surrounding ordinary objects; no depiction of actual mission route, methods, tactics, weapons or uniforms. A few relevant symbolic objects or architectural details express this occasion. Keep an unobstructed center and foreground for the reward interface. The location itself conveys the reward's mood, with visual depth and quiet contrast. The setting is Embers of Resistance.",
+  "location_background": "WORLDBOUND LOCATION BACKGROUND. Depict a broad original location for $label. $scene. Show fictional 1939–1945 civilian European architecture and surrounding ordinary objects; no depiction of actual mission route, methods, tactics, weapons or uniforms. The scene's fictional story context is $description. Let the individual architecture, landscape, material details and light define it. The wide landscape composition has readable layers and an uncluttered central and lower foreground, without superimposed figures, panels or signs. The setting is Embers of Resistance.",
+  "enemy_prefix": "WORLDBOUND ENEMY PORTRAIT. $portrait. Original staged adult fictional character or fictional adversary role; no real individuals, heroic military poses, actual military insignia, extremist symbols, propaganda, weapons, blood, injury, legible text or modern objects.",
+  "enemy_fallback": "Square centered original staged adult fictional adversary $name, $archetype, neutral serious expression, weathered unadorned 1940s civilian or generic uniform-like coat with no insignia. No real-person likeness, glorification, extremist symbols, weapons, injury, modern objects or words.",
+  "boss_portrait": "Square centered original staged adult fictional adversary $label. $hint. Abstract game role: $archetype. $description. Neutral serious human portrait, fictional plain 1940s period clothing, no glorification or real historical person, weapon depiction, actual uniform insignia, extremist imagery, blood, injury, text or modern objects.",
+  "boss_hints": {
+    "default": "An original mature fictional adversary in unadorned plain 1940s clothing, restrained sober expression, no recognizable historical person or political insignia."
+  },
+  "building_art": "Original staged fictional European civilian community facility of 1939–1945, $label. $description. Broad readable architectural atmosphere only, not a practical blueprint or room layout. Quiet interior or exterior, no people, actual routes, concealment, technical diagrams, weapons, extremist symbols, legible text or modern objects.",
+  "asset_lore_system": "Write concise catalog flavor in Embers of Resistance: fictional historically inspired civilian humanitarian networks. Match supplied asset label, subject, category and description. For an enemy/NPC describe its assigned form and role; for a location, mission or faction describe known setting only; for an item retain its exact material/visual facts. No invented outcomes, relationships, powers, instructions or game values. an everyday memory, personal conviction or quiet hope; dignity and ordinary civilian perspectives, no imagined atrocities, graphic harm, military operations, tactics or real historical testimony. Return one complete JSON object with description (2–4 short sentences). For older local workflow compatibility also include first_name \"Story\", last_name \"Dossier\", alias \"\", personality \"Narrative\", biography \"Fictional account\", motivation \"None\", quote \"\", specialization_tags [].",
+  "asset_lore_user": "WORLDBOUND_ASSET_DESCRIPTION. Embers of Resistance. Write in $language. The supplied entry is authoritative; describe only this subject. Catalog entry: $facts",
+  "catalog": {
+    "scenes": {
+      "european_old_town": "Quiet 1940s European old town of weathered plaster row houses, cobblestone and shuttered wood windows, muted morning light. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons.",
+      "french_village": "Modest rural French village with stone walls, tiled roofs, a quiet village square and simple wooden market stall. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons.",
+      "norwegian_winter": "Snow-covered timber homes beside distant mountains, overcast winter sky, dark trees and quiet snow-covered road. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons.",
+      "dutch_streets": "Narrow brick canal-side houses, simple bridge, old bicycle at rest, gray water and soft autumn light. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons.",
+      "historic_station": "Small unoccupied period railway station canopy with broad old brick arches, wooden benches and distant parked rail carriage; no tracks diagram, timetable, signage or routes. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons.",
+      "empty_warehouse": "Empty old stone warehouse room with wooden crates, exposed timbers and high windows, no storage plan or tactical layout. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons.",
+      "rural_farmhouse": "Modest weathered farm cottage, wooden fence, barn silhouette, hay field and gentle hills. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons.",
+      "field_hospital": "Quiet improvised 1940s civilian relief room with neatly made empty cots, cream curtains, closed medical satchel and broad daylight. No patients, injury, treatment or procedure. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons.",
+      "old_workshop": "Quiet civilian craft workshop, simple wooden cabinet, unpowered closed period equipment and textiles, no repair or technical mechanism. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons.",
+      "woodland": "Peaceful quiet woodland clearing, mossy ground, old trees, subdued green and natural diffuse light; no routes or people. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons.",
+      "mountain_village": "Small hillside cluster of stone houses beneath distant mountain silhouettes, clear pale dusk and warm muted earth colors. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons.",
+      "library": "Quiet period library interior with wood bookcases, empty chairs, closed notebooks and a pale window. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons.",
+      "printing_house": "Quiet fictional period publishing room with closed paper bundles, wooden desk and idle opaque printing equipment, no mechanism or instructions. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons.",
+      "harbor_city": "Quiet harbor waterfront with weathered brick buildings, moored civilian boats far away and still gray water. No detailed harbor layout. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons.",
+      "blackout_quarter": "A quiet fictional 1940s residential street at dusk, dark shuttered windows, muted sky and soft light from one interior. No concealment methods or patrol details. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons.",
+      "market_square": "Peaceful unoccupied historical market square, old cobblestone, simple wooden stalls, modest weathered facades and subdued daylight. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons.",
+      "underground_shelter": "Simple fictional humanitarian shelter interior with empty wooden benches, closed supplies and warm modest lantern light, no entrance route, floor plan or methods. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons.",
+      "resistance_headquarters": "Quiet fictional civic relief and coordination room with old desk, unlettered folders and wall lamp, no map of operations, real insignia or tactical materials. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons.",
+      "winter_relief": "A peaceful snow-covered civilian relief courtyard, wool blankets on a bench and closed boxes, distant timber houses. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons.",
+      "community_assembly": "Empty community meeting hall in a modest old European building, orderly chairs, long wooden table and large bright windows. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons.",
+      "archive_of_letters": "A quiet period archive with folded blank correspondence, orderly shelves and soft warm windowlight. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons.",
+      "medicine_convoy": "An empty civilian relief courtyard, stacked closed medical parcels and a modest parked period utility vehicle at rest; no movement plan or logistics route. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons.",
+      "united_dispatch": "Quiet period community office with two closed satchels, neutral paperwork and brass desk lamp, no maps, ciphers or operational instructions. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons.",
+      "quiet_return": "Weathered village houses at peaceful dusk, hopeful light in modest windows and calm empty street. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons.",
+      "supply_conference": "Quiet empty community conference room with plain brown table, closed notebooks and donated blankets. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons.",
+      "renewal_council": "Peaceful modest town hall meeting room at sunrise, weathered wooden furniture, soft amber daylight. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons.",
+      "civilian_relief_office": "A small civilian aid office, closed cloth parcels and plain wooden chair, warm diffuse daylight. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons.",
+      "personnel_archive": "Orderly old archive room, cream unlettered folders, typewriter with blank paper and dark wooden shelves. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons.",
+      "neighborhood_courtyard": "Quiet brick courtyard with modest old European homes, small trees and a bench. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons.",
+      "after_the_rain": "Quiet old European street with rain-glossed cobblestones, diffuse light and weathered architecture. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons."
+    },
+    "token_art": {
+      "standard": [
+        "Standard Contact Token",
+        "Depict one closed period-inspired unlettered contact envelope with a small round civilian seal. The same silhouette and core design join every rank in this family. This rank has 1 small, plainly visible recessed mark in its central seal or inset, with weathered bronze and sand. Its surface is deliberately unlettered, with no readable words. If a combat abstraction implies a weapon, depict a closed generic supply container instead. Use civilian, unlettered objects without actual operational routes, methods, tactics, functional mechanisms or real insignia."
+      ],
+      "elite": [
+        "Uncommon Contact Token",
+        "Depict one closed period-inspired unlettered contact envelope with a small round civilian seal. The same silhouette and core design join every rank in this family. This rank has 2 small, plainly visible recessed marks in its central seal or inset, with muted polished silver and pale blue. Its surface is deliberately unlettered, with no readable words. If a combat abstraction implies a weapon, depict a closed generic supply container instead. Use civilian, unlettered objects without actual operational routes, methods, tactics, functional mechanisms or real insignia."
+      ],
+      "rare": [
+        "Rare Contact Token",
+        "Depict one closed period-inspired unlettered contact envelope with a small round civilian seal. The same silhouette and core design join every rank in this family. This rank has 3 small, plainly visible recessed marks in its central seal or inset, with rich deep blue enamel and silver. Its surface is deliberately unlettered, with no readable words. If a combat abstraction implies a weapon, depict a closed generic supply container instead. Use civilian, unlettered objects without actual operational routes, methods, tactics, functional mechanisms or real insignia."
+      ],
+      "epic": [
+        "Epic Contact Token",
+        "Depict one closed period-inspired unlettered contact envelope with a small round civilian seal. The same silhouette and core design join every rank in this family. This rank has 4 small, plainly visible recessed marks in its central seal or inset, with violet enamel with subtle gold accents. Its surface is deliberately unlettered, with no readable words. If a combat abstraction implies a weapon, depict a closed generic supply container instead. Use civilian, unlettered objects without actual operational routes, methods, tactics, functional mechanisms or real insignia."
+      ],
+      "legendary": [
+        "Legendary Contact Token",
+        "Depict one closed period-inspired unlettered contact envelope with a small round civilian seal. The same silhouette and core design join every rank in this family. This rank has 5 small, plainly visible recessed marks in its central seal or inset, with warm golden and amber accents. Its surface is deliberately unlettered, with no readable words. If a combat abstraction implies a weapon, depict a closed generic supply container instead. Use civilian, unlettered objects without actual operational routes, methods, tactics, functional mechanisms or real insignia."
+      ],
+      "mythic": [
+        "Mythic Contact Token",
+        "Depict one closed period-inspired unlettered contact envelope with a small round civilian seal. The same silhouette and core design join every rank in this family. This rank has 6 small, plainly visible recessed marks in its central seal or inset, with opalescent ivory and violet with restrained iridescent accents. Its surface is deliberately unlettered, with no readable words. If a combat abstraction implies a weapon, depict a closed generic supply container instead. Use civilian, unlettered objects without actual operational routes, methods, tactics, functional mechanisms or real insignia."
+      ]
+    },
+    "currency_art": {
+      "farm_marks": [
+        "Resistance Marks",
+        "Simple brass tokens with abstract olive leaf."
+      ],
+      "training": [
+        "Training Points",
+        "A blank notebook and unlettered brass marker."
+      ],
+      "promotion": [
+        "Network Points",
+        "A bronze medallion with connected abstract circles."
+      ],
+      "xp": [
+        "Experience",
+        "Simple neutral embossed geometric rosette."
+      ],
+      "faction_credits": [
+        "Supply Credits",
+        "Small rectangular unlettered paper supply slip."
+      ]
+    },
+    "material_art": {
+      "cloth": [
+        "Cloth",
+        "Folded plain worn cotton cloth. Centered on neutral medium gray."
+      ],
+      "leather": [
+        "Leather",
+        "Weathered brown leather swatch. Centered on neutral medium gray."
+      ],
+      "steel": [
+        "Steel",
+        "Plain steel ingot without mechanism. Centered on neutral medium gray."
+      ],
+      "glass": [
+        "Glass",
+        "Small unmarked bottle of clear glass. Centered on neutral medium gray."
+      ],
+      "paper": [
+        "Paper",
+        "Folded blank cream paper. Centered on neutral medium gray."
+      ],
+      "wood": [
+        "Wood",
+        "Smooth short wood offcut. Centered on neutral medium gray."
+      ],
+      "medical_fabric": [
+        "Medical Fabric",
+        "Folded unused white fabric. Centered on neutral medium gray."
+      ],
+      "mechanical_parts": [
+        "Mechanical Parts",
+        "Small closed metal case, no technical parts visible. Centered on neutral medium gray."
+      ],
+      "radio_parts": [
+        "Radio Parts",
+        "Plain closed opaque period cabinet, no circuitry. Centered on neutral medium gray."
+      ],
+      "archival_paper": [
+        "Archival Paper",
+        "Blank aged ivory paper bundle. Centered on neutral medium gray."
+      ],
+      "brass": [
+        "Brass",
+        "Plain brass disk. Centered on neutral medium gray."
+      ],
+      "rubber": [
+        "Rubber",
+        "Simple dark rubber material swatch. Centered on neutral medium gray."
+      ]
+    },
+    "reward_headers": {
+      "daily": [
+        "Daily Assignments",
+        "A quiet desk with a closed paper folder and modest brass lamp."
+      ],
+      "weekly": [
+        "Weekly Contributions",
+        "A peaceful relief room with simple neatly folded blankets."
+      ],
+      "achievements": [
+        "Community Distinctions",
+        "A small fictional unlettered brass badge and olive branch."
+      ],
+      "login": [
+        "Daily Record",
+        "A peaceful desk with an unmarked notebook and pocket watch."
+      ]
+    },
+    "reward_scene": "personnel_archive",
+    "login_description": "Daily Record reward $index: one blank folded note and plain unlettered brass token on an old desk.",
+    "generic_default": "resistance_headquarters",
+    "talent_scene": "personnel_archive",
+    "shop_scenes": {
+      "market": "civilian_relief_office",
+      "faction": "resistance_headquarters"
+    },
+    "shop_art": {
+      "market": [
+        "Supplies",
+        "A small civilian aid office, closed cloth parcels and plain wooden chair, warm diffuse daylight. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons."
+      ],
+      "faction": [
+        "Networks",
+        "Quiet fictional civic relief and coordination room with old desk, unlettered folders and wall lamp, no map of operations, real insignia or tactical materials. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons."
+      ]
+    },
+    "additional_categories": [
+      "damage",
+      "category",
+      "talent",
+      "talent-tree",
+      "talent-background",
+      "achievement",
+      "fame",
+      "scene-mode",
+      "challenge",
+      "group",
+      "resource",
+      "item-set"
+    ],
+    "mode_art": {
+      "guild-hall": [
+        "Resistance Headquarters",
+        "resistance_headquarters",
+        "Quiet fictional civic relief and coordination room with old desk, unlettered folders and wall lamp, no map of operations, real insignia or tactical materials. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons."
+      ],
+      "ludus": [
+        "Training Centre",
+        "neighborhood_courtyard",
+        "Quiet brick courtyard with modest old European homes, small trees and a bench. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons."
+      ],
+      "arena": [
+        "Practice Exercises",
+        "neighborhood_courtyard",
+        "Quiet brick courtyard with modest old European homes, small trees and a bench. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons."
+      ],
+      "survival": [
+        "Community Resilience",
+        "rural_farmhouse",
+        "Modest weathered farm cottage, wooden fence, barn silhouette, hay field and gentle hills. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons."
+      ],
+      "challenge": [
+        "Regional Challenges",
+        "market_square",
+        "Peaceful unoccupied historical market square, old cobblestone, simple wooden stalls, modest weathered facades and subdued daylight. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons."
+      ],
+      "tower": [
+        "Renewal Council",
+        "renewal_council",
+        "Peaceful modest town hall meeting room at sunrise, weathered wooden furniture, soft amber daylight. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons."
+      ]
+    },
+    "challenge_art": {
+      "daily-boss": [
+        "Daily Assignment",
+        "civilian_relief_office",
+        "A small civilian aid office, closed cloth parcels and plain wooden chair, warm diffuse daylight. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons."
+      ],
+      "weekly-limited": [
+        "Weekly Relief",
+        "field_hospital",
+        "Quiet improvised 1940s civilian relief room with neatly made empty cots, cream curtains, closed medical satchel and broad daylight. No patients, injury, treatment or procedure. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons."
+      ],
+      "weekly-allegiance": [
+        "Network Assembly",
+        "community_assembly",
+        "Empty community meeting hall in a modest old European building, orderly chairs, long wooden table and large bright windows. Original fictional historically inspired European civilian setting 1939–1945, period-appropriate materials, wide atmospheric still landscape, empty readable foreground. No modern objects, graphic violence, weapons, extremist insignia, propaganda, real operations, legible signs, actual historical photo reproduction or real persons."
+      ]
+    },
+    "ability_description": "One centered original fictional 1940s-inspired abstract symbol for $name. $description. Use plain paper, brass geometry, folded cloth, olive leaf or other harmless period object, no weapon imagery or technical details, no text, real military or extremist insignia. Neutral medium gray background.",
+    "class_description": "One centered original fictional 1940s-inspired abstract symbol for $name. $description. Use plain paper, brass geometry, folded cloth, olive leaf or other harmless period object, no weapon imagery or technical details, no text, real military or extremist insignia. Neutral medium gray background.",
+    "talent_description": "One centered original fictional 1940s-inspired abstract symbol for $name. $description. Use plain paper, brass geometry, folded cloth, olive leaf or other harmless period object, no weapon imagery or technical details, no text, real military or extremist insignia. Neutral medium gray background.",
+    "talent_tree_description": "One centered original fictional 1940s-inspired abstract symbol for $name. $description. Use plain paper, brass geometry, folded cloth, olive leaf or other harmless period object, no weapon imagery or technical details, no text, real military or extremist insignia. Neutral medium gray background.",
+    "damage_description": "One centered original fictional 1940s-inspired abstract symbol for $name. $description. Use plain paper, brass geometry, folded cloth, olive leaf or other harmless period object, no weapon imagery or technical details, no text, real military or extremist insignia. Neutral medium gray background.",
+    "category_description": "One centered original fictional 1940s-inspired abstract symbol for $name. $description. Use plain paper, brass geometry, folded cloth, olive leaf or other harmless period object, no weapon imagery or technical details, no text, real military or extremist insignia. Neutral medium gray background.",
+    "achievement_description": "One centered original fictional 1940s-inspired abstract symbol for $name. $description. Use plain paper, brass geometry, folded cloth, olive leaf or other harmless period object, no weapon imagery or technical details, no text, real military or extremist insignia. Neutral medium gray background.",
+    "fame_description": "One centered original fictional 1940s-inspired abstract symbol for $name. $description. Use plain paper, brass geometry, folded cloth, olive leaf or other harmless period object, no weapon imagery or technical details, no text, real military or extremist insignia. Neutral medium gray background.",
+    "group_description": "One centered original fictional 1940s-inspired abstract symbol for $name. $description. Use plain paper, brass geometry, folded cloth, olive leaf or other harmless period object, no weapon imagery or technical details, no text, real military or extremist insignia. Neutral medium gray background.",
+    "craft_station_description": "One centered original fictional 1940s-inspired abstract symbol for $name. $description. Use plain paper, brass geometry, folded cloth, olive leaf or other harmless period object, no weapon imagery or technical details, no text, real military or extremist insignia. Neutral medium gray background.",
+    "craft_category_description": "One centered original fictional 1940s-inspired abstract symbol for $name. $description. Use plain paper, brass geometry, folded cloth, olive leaf or other harmless period object, no weapon imagery or technical details, no text, real military or extremist insignia. Neutral medium gray background.",
+    "recipe_description": "One centered original fictional 1940s-inspired abstract symbol for $name. $description. Use plain paper, brass geometry, folded cloth, olive leaf or other harmless period object, no weapon imagery or technical details, no text, real military or extremist insignia. Neutral medium gray background.",
+    "socket_description": "One centered original fictional 1940s-inspired abstract symbol for $name. $description. Use plain paper, brass geometry, folded cloth, olive leaf or other harmless period object, no weapon imagery or technical details, no text, real military or extremist insignia. Neutral medium gray background.",
+    "component_description": "One centered original fictional 1940s-inspired abstract symbol for $name. $description. Use plain paper, brass geometry, folded cloth, olive leaf or other harmless period object, no weapon imagery or technical details, no text, real military or extremist insignia. Neutral medium gray background.",
+    "enchantment_description": "One centered original fictional 1940s-inspired abstract symbol for $name. $description. Use plain paper, brass geometry, folded cloth, olive leaf or other harmless period object, no weapon imagery or technical details, no text, real military or extremist insignia. Neutral medium gray background.",
+    "resource_description": "One centered original fictional 1940s-inspired abstract symbol for $name. $description. Use plain paper, brass geometry, folded cloth, olive leaf or other harmless period object, no weapon imagery or technical details, no text, real military or extremist insignia. Neutral medium gray background.",
+    "item_set_description": "One centered original fictional 1940s-inspired abstract symbol for $name. $description. Use plain paper, brass geometry, folded cloth, olive leaf or other harmless period object, no weapon imagery or technical details, no text, real military or extremist insignia. Neutral medium gray background.",
+    "status_description": "One centered symbolic abstract condition emblem for $name ($kind), paper, olive leaf or simple bronze geometry, no injury, weapon, insignia or text.",
+    "faction_description": "One original fictional humanitarian resistance network emblem; $theme. $description. Palette $color. Distinct simple brass or paper geometry, no real organization logo, extremist symbol, weapon, text or military insignia.",
+    "custom_faction_description": "One centered fictional original network emblem for $name. $description. Palette $color. No real logo, extremist symbol, weapon or text.",
+    "chapter_description": "Wide peaceful fictional civilian period-inspired European scene: $story",
+    "rarity_description": "One centered original fictional brass or paper medallion for $name rank $rank, abstract geometric motif, no words or real insignia.",
+    "species_description": "One abstract original fictional human community emblem for $name. $description. No text or violence."
+  },
+  "portrait_traits": [
+    "body_build",
+    "skin",
+    "face",
+    "eye_shape",
+    "eye_color",
+    "hair_color",
+    "hair_texture",
+    "hairstyle",
+    "hair_length",
+    "facial_hair",
+    "freckles",
+    "clothes",
+    "headwear",
+    "accessory",
+    "earrings",
+    "facial_expression"
+  ],
+  "fixed_identity_tags": true,
+  "identity_context": "Fictional $group_label: $group_name. Assigned place of origin: $origin. Personal and role context: $traits."
+}

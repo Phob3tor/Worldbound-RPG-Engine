@@ -1,0 +1,2347 @@
+{
+  "default_scene": "woodland_clearing",
+  "legacy_campaign_anchor": "first_footprints",
+  "legacy_campaign_expansion": "open_horizons",
+  "boss_tiers": {
+    "street": {
+      "label": "Local Encounter",
+      "rank_bonus": 0,
+      "level_bonus": 0,
+      "minions": 1,
+      "hp": 1.0,
+      "attack": 1.0,
+      "reward": 28
+    },
+    "elite": {
+      "label": "Experienced Encounter",
+      "rank_bonus": 1,
+      "level_bonus": 15,
+      "minions": 2,
+      "hp": 1.15,
+      "attack": 1.03,
+      "reward": 55
+    },
+    "legendary": {
+      "label": "Apex Encounter",
+      "rank_bonus": 2,
+      "level_bonus": 35,
+      "minions": 3,
+      "hp": 1.3,
+      "attack": 1.07,
+      "reward": 95
+    }
+  },
+  "raid_modifiers": {
+    "reinforced": {
+      "name": "Steady Posture",
+      "description": "All opponents start with 12% additional defense.",
+      "stat": "defense",
+      "side": "B",
+      "factor": 1.12
+    },
+    "fortified": {
+      "name": "Protective Stance",
+      "description": "All opponents start with a barrier worth 10% of maximum health.",
+      "shield": 0.1,
+      "side": "B"
+    },
+    "fast_enemy": {
+      "name": "Alert Response",
+      "description": "Opponent initiative is increased by 15%.",
+      "stat": "initiative",
+      "side": "B",
+      "factor": 1.15
+    },
+    "pressure": {
+      "name": "Territory Pressure",
+      "description": "Opponent attack is increased by 10%.",
+      "stat": "attack",
+      "side": "B",
+      "factor": 1.1
+    },
+    "charged": {
+      "name": "Coordinated Instinct",
+      "description": "Challengers begin focused for two turns.",
+      "status": "focused",
+      "side": "A"
+    },
+    "drained": {
+      "name": "Tiring Terrain",
+      "description": "Challengers lose 1 opening action point.",
+      "ap": -1,
+      "side": "A"
+    },
+    "supply": {
+      "name": "Defensive Position",
+      "description": "Challengers gain a barrier worth 10% of maximum health.",
+      "shield": 0.1,
+      "side": "A"
+    },
+    "slow_field": {
+      "name": "Uneven Terrain",
+      "description": "Challenger initiative is reduced by 10%.",
+      "stat": "initiative",
+      "side": "A",
+      "factor": 0.9
+    },
+    "toxic_haze": {
+      "name": "Natural Irritant",
+      "description": "Challengers begin poisoned for two turns.",
+      "status": "poisoned",
+      "side": "A"
+    },
+    "exposed_enemy": {
+      "name": "Exposed Position",
+      "description": "Opponents begin exposed for two turns.",
+      "status": "exposed",
+      "side": "B"
+    }
+  },
+  "tower": {
+    "total": 40,
+    "set_id": "apex_trials_set",
+    "set_name": "Apex Adaptation",
+    "bands": [
+      [
+        "Woodland Clearing Trial",
+        "Cross Woodland Clearing in a series of progressively harder animal contests.",
+        2,
+        6,
+        4,
+        3,
+        "normal",
+        "woodland_clearing"
+      ],
+      [
+        "Forest Floor Trial",
+        "Cross Forest Floor in a series of progressively harder animal contests.",
+        3,
+        24,
+        5,
+        4,
+        "normal",
+        "forest_floor"
+      ],
+      [
+        "Savanna Trial",
+        "Cross Savanna in a series of progressively harder animal contests.",
+        4,
+        45,
+        6,
+        4,
+        "hard",
+        "savanna"
+      ],
+      [
+        "Coniferous Forest Trial",
+        "Cross Coniferous Forest in a series of progressively harder animal contests.",
+        5,
+        70,
+        6,
+        5,
+        "hard",
+        "coniferous_forest"
+      ],
+      [
+        "Desert Trial",
+        "Cross Desert in a series of progressively harder animal contests.",
+        6,
+        96,
+        7,
+        5,
+        "hard",
+        "desert"
+      ],
+      [
+        "Reedbed Trial",
+        "Cross Reedbed in a series of progressively harder animal contests.",
+        6,
+        126,
+        6,
+        5,
+        "expert",
+        "reedbed"
+      ],
+      [
+        "Pine Ridge Trial",
+        "Cross Pine Ridge in a series of progressively harder animal contests.",
+        6,
+        150,
+        0,
+        5,
+        "expert",
+        "pine_ridge"
+      ],
+      [
+        "Grassland Edge Trial",
+        "Cross Grassland Edge in a series of progressively harder animal contests.",
+        6,
+        150,
+        0,
+        5,
+        "expert",
+        "grassland_edge"
+      ]
+    ],
+    "compositions": [
+      [
+        "guardian",
+        "pack_hunter",
+        "scout",
+        "alpha",
+        "endurance_hunter"
+      ],
+      [
+        "ambusher",
+        "aerial_hunter",
+        "opportunist",
+        "trickster",
+        "disruptor"
+      ],
+      [
+        "juggernaut",
+        "territorial_defender",
+        "berserker",
+        "survivor",
+        "scavenger"
+      ],
+      [
+        "venomous",
+        "constrictor",
+        "swarm_fighter",
+        "burrower",
+        "disruptor"
+      ],
+      [
+        "apex_predator",
+        "alpha",
+        "scout",
+        "survivor",
+        "endurance_hunter"
+      ]
+    ],
+    "milestone_tokens": {
+      "5": "elite",
+      "10": "rare",
+      "15": "epic",
+      "20": "legendary",
+      "25": "legendary",
+      "30": "mythic",
+      "35": "mythic",
+      "40": "mythic"
+    },
+    "scaling": {
+      "after_floor": 30,
+      "step": 0.035,
+      "round_limit": 55,
+      "late_after": 25,
+      "late_round_limit": 70,
+      "promotion_base": 10,
+      "promotion_per_floor": 2,
+      "milestone_bonus": 20,
+      "milestone_per_floor": 1,
+      "training_bonus": 8,
+      "xp_base": 90,
+      "xp_per_floor": 5,
+      "milestone_xp": 80,
+      "early_gear_count": 1,
+      "late_gear_count": 2,
+      "gear_after_floor": 20
+    }
+  },
+  "bounty": {
+    "set_id": "range_watcher_set",
+    "set_name": "Range Watcher",
+    "tiers": {
+      "street": {
+        "label": "Local Territory",
+        "description": "Test a local gathering in a nonlethal territorial encounter.",
+        "rank": [
+          2,
+          3
+        ],
+        "level": [
+          10,
+          22
+        ],
+        "size": 3,
+        "difficulty": "normal",
+        "multiplier": 1.06,
+        "round_limit": 50,
+        "promotion": 35,
+        "training": 45,
+        "xp": 180,
+        "gear_count": 1,
+        "token": "standard"
+      },
+      "veteran": {
+        "label": "Experienced Range",
+        "description": "Meet a coordinated group with experienced animals.",
+        "rank": [
+          4,
+          5
+        ],
+        "level": [
+          35,
+          58
+        ],
+        "size": 4,
+        "difficulty": "hard",
+        "multiplier": 1.1,
+        "round_limit": 60,
+        "promotion": 75,
+        "training": 95,
+        "xp": 340,
+        "gear_count": 2,
+        "token": "elite"
+      },
+      "legendary": {
+        "label": "Legendary Range",
+        "description": "Overcome a diverse gathering of exceptionally adapted animals.",
+        "rank": [
+          6,
+          6
+        ],
+        "level": [
+          82,
+          120
+        ],
+        "size": 5,
+        "difficulty": "expert",
+        "multiplier": 1.18,
+        "round_limit": 70,
+        "promotion": 140,
+        "training": 170,
+        "xp": 650,
+        "gear_count": 2,
+        "token": "rare"
+      }
+    },
+    "adjectives": [
+      "Dawn",
+      "Stone",
+      "Silent",
+      "Reed",
+      "Frost",
+      "Leaf",
+      "Cloud",
+      "River"
+    ],
+    "nouns": [
+      "Watch",
+      "Pack",
+      "Traces",
+      "Range",
+      "Circle",
+      "Gathering",
+      "Tracks",
+      "Path"
+    ],
+    "backgrounds": [
+      "savanna",
+      "acacia_grove",
+      "waterhole",
+      "tropical_rainforest",
+      "canopy",
+      "forest_floor",
+      "tundra",
+      "ice_edge",
+      "snowfield",
+      "desert",
+      "dune_basin",
+      "rocky_wadi",
+      "deciduous_forest",
+      "woodland_clearing",
+      "oak_glade",
+      "coniferous_forest",
+      "pine_ridge",
+      "needle_floor",
+      "mountains",
+      "alpine_meadow",
+      "rocky_pass",
+      "marsh",
+      "reedbed",
+      "wetland_pool",
+      "river",
+      "riverbank",
+      "river_island",
+      "grassland",
+      "meadow",
+      "grassland_edge",
+      "coast",
+      "tidal_pool",
+      "coastal_cliff",
+      "caves",
+      "limestone_cave",
+      "burrow_entrance"
+    ],
+    "lead_classes": [
+      "guardian",
+      "territorial_defender",
+      "pack_hunter",
+      "scout",
+      "apex_predator"
+    ]
+  },
+  "expeditions": [
+    {
+      "id": "woodland_trails",
+      "name": "Woodland Trails",
+      "description": "Follow quiet tracks and discover sheltered resting places.",
+      "background": "woodland_clearing",
+      "kind": "woodland_trails",
+      "seconds": 600,
+      "rank": 1,
+      "level": 1,
+      "size": 1,
+      "reward": {
+        "promotion": 3,
+        "training": 5,
+        "materials": {
+          "forage": 2,
+          "trace": 2,
+          "rest": 2
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "savanna_route",
+      "name": "Savanna Route",
+      "description": "Explore open plains between scattered shade and water.",
+      "background": "savanna",
+      "kind": "savanna_route",
+      "seconds": 1200,
+      "rank": 1,
+      "level": 5,
+      "size": 2,
+      "reward": {
+        "promotion": 5,
+        "training": 9,
+        "materials": {
+          "water": 2,
+          "shelter": 2,
+          "reserve": 2
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "grassland_migration",
+      "name": "Grassland Migration",
+      "description": "Follow seasonal animal trails across the meadow and plain.",
+      "background": "grassland",
+      "kind": "grassland_migration",
+      "seconds": 1800,
+      "rank": 1,
+      "level": 8,
+      "size": 2,
+      "reward": {
+        "promotion": 7,
+        "training": 13,
+        "materials": {
+          "trace": 3,
+          "coordination": 3,
+          "forage": 3
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "rainforest_path",
+      "name": "Rainforest Paths",
+      "description": "Explore lush vegetation and become familiar with its many cues.",
+      "background": "tropical_rainforest",
+      "kind": "rainforest_path",
+      "seconds": 2400,
+      "rank": 2,
+      "level": 12,
+      "size": 2,
+      "reward": {
+        "promotion": 9,
+        "training": 17,
+        "materials": {
+          "scent": 3,
+          "memory": 3,
+          "focus": 3
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "marsh_exploration",
+      "name": "Marsh Exploration",
+      "description": "Follow safe routes along the edges of deep pools and reeds.",
+      "background": "marsh",
+      "kind": "marsh_exploration",
+      "seconds": 3600,
+      "rank": 2,
+      "level": 18,
+      "size": 2,
+      "reward": {
+        "promotion": 11,
+        "training": 21,
+        "materials": {
+          "water": 4,
+          "memory": 4,
+          "rest": 4
+        },
+        "tokens": {
+          "standard": 1
+        }
+      }
+    },
+    {
+      "id": "river_exploration",
+      "name": "River Exploration",
+      "description": "Observe currents, safe banks and available resting areas.",
+      "background": "riverbank",
+      "kind": "river_exploration",
+      "seconds": 4800,
+      "rank": 2,
+      "level": 22,
+      "size": 3,
+      "reward": {
+        "promotion": 13,
+        "training": 25,
+        "materials": {
+          "water": 4,
+          "trace": 4,
+          "shelter": 4
+        },
+        "tokens": {
+          "standard": 1
+        }
+      }
+    },
+    {
+      "id": "pine_exploration",
+      "name": "Pine Exploration",
+      "description": "Explore shaded paths among tall evergreens.",
+      "background": "coniferous_forest",
+      "kind": "pine_exploration",
+      "seconds": 5400,
+      "rank": 3,
+      "level": 28,
+      "size": 3,
+      "reward": {
+        "promotion": 15,
+        "training": 29,
+        "materials": {
+          "scent": 5,
+          "forage": 5,
+          "resilience": 5
+        },
+        "tokens": {
+          "standard": 1
+        }
+      }
+    },
+    {
+      "id": "desert_exploration",
+      "name": "Desert Exploration",
+      "description": "Trace a sheltered route through dunes and rocky hollows.",
+      "background": "rocky_wadi",
+      "kind": "desert_exploration",
+      "seconds": 7200,
+      "rank": 3,
+      "level": 35,
+      "size": 3,
+      "reward": {
+        "promotion": 17,
+        "training": 33,
+        "materials": {
+          "reserve": 5,
+          "water": 5,
+          "adaptation": 5
+        },
+        "tokens": {
+          "standard": 1
+        }
+      }
+    },
+    {
+      "id": "coastal_exploration",
+      "name": "Coastal Exploration",
+      "description": "Explore the edge of sea and land in the cooler hours.",
+      "background": "coast",
+      "kind": "coastal_exploration",
+      "seconds": 9000,
+      "rank": 4,
+      "level": 45,
+      "size": 3,
+      "reward": {
+        "promotion": 19,
+        "training": 37,
+        "materials": {
+          "memory": 6,
+          "adaptation": 6,
+          "focus": 6
+        },
+        "tokens": {
+          "elite": 1
+        }
+      }
+    },
+    {
+      "id": "cave_exploration",
+      "name": "Cave Exploration",
+      "description": "Observe natural shelters and quiet cavern entrances.",
+      "background": "caves",
+      "kind": "cave_exploration",
+      "seconds": 10800,
+      "rank": 4,
+      "level": 55,
+      "size": 3,
+      "reward": {
+        "promotion": 21,
+        "training": 41,
+        "materials": {
+          "shelter": 6,
+          "focus": 6,
+          "resilience": 6
+        },
+        "tokens": {
+          "elite": 1
+        }
+      }
+    },
+    {
+      "id": "tundra_exploration",
+      "name": "Tundra Exploration",
+      "description": "Explore low vegetation and sheltered hollows on a northern plain.",
+      "background": "tundra",
+      "kind": "tundra_exploration",
+      "seconds": 14400,
+      "rank": 5,
+      "level": 70,
+      "size": 3,
+      "reward": {
+        "promotion": 23,
+        "training": 45,
+        "materials": {
+          "reserve": 7,
+          "rest": 7,
+          "adaptation": 7
+        },
+        "tokens": {
+          "rare": 1
+        }
+      }
+    },
+    {
+      "id": "mountain_exploration",
+      "name": "Mountain Exploration",
+      "description": "Discover stable resting places and alternative natural trails near high ridges.",
+      "background": "mountains",
+      "kind": "mountain_exploration",
+      "seconds": 21600,
+      "rank": 6,
+      "level": 90,
+      "size": 3,
+      "reward": {
+        "promotion": 25,
+        "training": 49,
+        "materials": {
+          "coordination": 7,
+          "resilience": 7,
+          "adaptation": 7
+        },
+        "tokens": {
+          "rare": 1
+        }
+      }
+    }
+  ],
+  "challenges": {
+    "limited_name": "Adaptability Trial",
+    "limited_description": "Win a contest without animals above four stars.",
+    "allegiance_name": "Animal Group Trial",
+    "allegiance_description": "Include at least two individuals from the featured animal group.",
+    "daily": {
+      "rank": 4,
+      "level": 40,
+      "size": 3,
+      "difficulty": "hard",
+      "round_limit": 65,
+      "strong_resistance": 0.52,
+      "weak_resistance": -0.22,
+      "reward": {
+        "promotion": 85,
+        "training": 105,
+        "xp": 350,
+        "gear_count": 2,
+        "tokens": {
+          "elite": 1
+        },
+        "materials": {
+          "scent": 4,
+          "trace": 3,
+          "water": 4
+        }
+      }
+    },
+    "weekly": {
+      "limited": {
+        "rank": 3,
+        "level": 28,
+        "size": 4,
+        "difficulty": "hard",
+        "restriction": {
+          "max_rank": 4
+        }
+      },
+      "allegiance": {
+        "rank": 4,
+        "level": 42,
+        "size": 4,
+        "difficulty": "hard",
+        "restriction": {
+          "min_faction": 2
+        }
+      },
+      "round_limit": 70,
+      "reward": {
+        "promotion": 110,
+        "training": 145,
+        "xp": 550,
+        "gear_count": 2,
+        "tokens": {
+          "rare": 1
+        },
+        "materials": {
+          "reserve": 5,
+          "resilience": 5,
+          "coordination": 4
+        }
+      },
+      "rotations": {
+        "limited": [
+          {
+            "name": "Young Instincts",
+            "description": "Win with animals no higher than four stars.",
+            "restriction": {
+              "max_rank": 4
+            }
+          },
+          {
+            "name": "Steady Ground",
+            "description": "Win without the Aerial Hunter class.",
+            "restriction": {
+              "excluded_classes": [
+                "aerial_hunter"
+              ]
+            }
+          },
+          {
+            "name": "Bare Instinct",
+            "description": "Win without resilience adaptations.",
+            "restriction": {
+              "excluded_gear_categories": [
+                "resilience"
+              ]
+            }
+          },
+          {
+            "name": "The Watchful",
+            "description": "Include at least one Scout.",
+            "restriction": {
+              "required_classes": [
+                "scout"
+              ]
+            }
+          }
+        ],
+        "allegiance": [
+          {
+            "name": "Shared Roots",
+            "description": "Include two animals of the featured group.",
+            "restriction": {
+              "min_faction": 2,
+              "featured_faction": true
+            }
+          },
+          {
+            "name": "Kindred Instinct",
+            "description": "All participants belong to the featured animal group.",
+            "restriction": {
+              "only_faction": true,
+              "featured_faction": true
+            }
+          },
+          {
+            "name": "Many Forms",
+            "description": "Include at least three different animal groups.",
+            "restriction": {
+              "min_distinct_factions": 3
+            }
+          }
+        ]
+      }
+    }
+  },
+  "quests": {
+    "daily_groups": [
+      [
+        {
+          "id": "d_victories",
+          "name": "Wildlife Goal: Rewarded contests won",
+          "metric": "wins",
+          "target": 2,
+          "label": "Rewarded contests won",
+          "reward": {
+            "training": 5,
+            "promotion": 0,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {
+              "focus": 1,
+              "forage": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_arena",
+          "name": "Wildlife Goal: Wildlife Arena victories",
+          "metric": "arena",
+          "target": 2,
+          "label": "Wildlife Arena victories",
+          "reward": {
+            "training": 6,
+            "promotion": 0,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {
+              "focus": 1,
+              "forage": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_campaign",
+          "name": "Wildlife Goal: Wilderness Campaign victories",
+          "metric": "campaign",
+          "target": 1,
+          "label": "Wilderness Campaign victories",
+          "reward": {
+            "training": 6,
+            "promotion": 2,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {
+              "focus": 1,
+              "forage": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ],
+      [
+        {
+          "id": "d_kills",
+          "name": "Wildlife Goal: Opponents that yielded",
+          "metric": "kills",
+          "target": 4,
+          "label": "Opponents that yielded",
+          "reward": {
+            "training": 6,
+            "promotion": 0,
+            "tokens": {},
+            "materials": {
+              "rest": 4,
+              "water": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_damage",
+          "name": "Wildlife Goal: Abstract contest damage",
+          "metric": "damage",
+          "target": 700,
+          "label": "Abstract contest damage",
+          "reward": {
+            "training": 7,
+            "promotion": 0,
+            "tokens": {},
+            "materials": {
+              "rest": 3,
+              "water": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_uses",
+          "name": "Wildlife Goal: Instinct activations",
+          "metric": "uses",
+          "target": 10,
+          "label": "Instinct activations",
+          "reward": {
+            "training": 6,
+            "promotion": 0,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {
+              "water": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ],
+      [
+        {
+          "id": "d_loot",
+          "name": "Wildlife Goal: Adaptations earned",
+          "metric": "loot",
+          "target": 2,
+          "label": "Adaptations earned",
+          "reward": {
+            "training": 3,
+            "promotion": 0,
+            "tokens": {},
+            "materials": {
+              "rest": 5,
+              "coordination": 1,
+              "forage": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_survival",
+          "name": "Wildlife Goal: Endurance contest victories",
+          "metric": "survival",
+          "target": 1,
+          "label": "Endurance contest victories",
+          "reward": {
+            "training": 6,
+            "promotion": 0,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {
+              "forage": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_hard",
+          "name": "Wildlife Goal: Hard or Expert victories",
+          "metric": "hard",
+          "target": 1,
+          "label": "Hard or Expert victories",
+          "reward": {
+            "training": 5,
+            "promotion": 3,
+            "tokens": {},
+            "materials": {
+              "rest": 4,
+              "forage": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ]
+    ],
+    "weekly_groups": [
+      [
+        {
+          "id": "w_victories",
+          "name": "Wildlife Goal: Rewarded contests won",
+          "metric": "wins",
+          "target": 10,
+          "label": "Rewarded contests won",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "rest": 8,
+              "water": 4
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_arena",
+          "name": "Wildlife Goal: Wildlife Arena victories",
+          "metric": "arena",
+          "target": 7,
+          "label": "Wildlife Arena victories",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "rest": 8,
+              "water": 4
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_campaign",
+          "name": "Wildlife Goal: Wilderness Campaign victories",
+          "metric": "campaign",
+          "target": 5,
+          "label": "Wilderness Campaign victories",
+          "reward": {
+            "training": 18,
+            "promotion": 6,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "rest": 3,
+              "water": 4
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        }
+      ],
+      [
+        {
+          "id": "w_kills",
+          "name": "Wildlife Goal: Opponents that yielded",
+          "metric": "kills",
+          "target": 20,
+          "label": "Opponents that yielded",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "standard": 2
+            },
+            "materials": {
+              "coordination": 3,
+              "scent": 3,
+              "forage": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_damage",
+          "name": "Wildlife Goal: Abstract contest damage",
+          "metric": "damage",
+          "target": 5000,
+          "label": "Abstract contest damage",
+          "reward": {
+            "training": 20,
+            "promotion": 0,
+            "tokens": {
+              "standard": 2
+            },
+            "materials": {
+              "rest": 6,
+              "scent": 3,
+              "forage": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_uses",
+          "name": "Wildlife Goal: Instinct activations",
+          "metric": "uses",
+          "target": 50,
+          "label": "Instinct activations",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "scent": 3,
+              "forage": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        }
+      ],
+      [
+        {
+          "id": "w_loot",
+          "name": "Wildlife Goal: Adaptations earned",
+          "metric": "loot",
+          "target": 10,
+          "label": "Adaptations earned",
+          "reward": {
+            "training": 12,
+            "promotion": 0,
+            "tokens": {},
+            "materials": {
+              "rest": 10,
+              "coordination": 3,
+              "focus": 5,
+              "trace": 2
+            },
+            "gear_specs": [
+              {
+                "rank": 2,
+                "level": 1
+              }
+            ],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_survival",
+          "name": "Wildlife Goal: Endurance contest victories",
+          "metric": "survival",
+          "target": 3,
+          "label": "Endurance contest victories",
+          "reward": {
+            "training": 15,
+            "promotion": 0,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "focus": 5,
+              "trace": 2
+            },
+            "gear_specs": [
+              {
+                "rank": 2,
+                "level": 1
+              }
+            ],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_hard",
+          "name": "Wildlife Goal: Hard or Expert victories",
+          "metric": "hard",
+          "target": 3,
+          "label": "Hard or Expert victories",
+          "reward": {
+            "training": 16,
+            "promotion": 5,
+            "tokens": {},
+            "materials": {
+              "rest": 8,
+              "coordination": 2,
+              "focus": 5,
+              "trace": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        }
+      ],
+      [
+        {
+          "id": "w_boss",
+          "name": "Wildlife Goal: Apex encounter victories",
+          "metric": "boss",
+          "target": 1,
+          "label": "Apex encounter victories",
+          "reward": {
+            "training": 15,
+            "promotion": 0,
+            "tokens": {
+              "rare": 1
+            },
+            "materials": {
+              "coordination": 4,
+              "reserve": 3,
+              "resilience": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_raid",
+          "name": "Wildlife Goal: Cooperative challenge victories",
+          "metric": "raid",
+          "target": 1,
+          "label": "Cooperative challenge victories",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "rare": 1
+            },
+            "materials": {
+              "adaptation": 1,
+              "reserve": 3,
+              "resilience": 2,
+              "coordination": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_tower",
+          "name": "Wildlife Goal: Apex Trials first clears",
+          "metric": "tower",
+          "target": 3,
+          "label": "Apex Trials first clears",
+          "reward": {
+            "training": 16,
+            "promotion": 0,
+            "tokens": {
+              "rare": 1
+            },
+            "materials": {
+              "coordination": 4,
+              "reserve": 3,
+              "resilience": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_extra",
+          "name": "Wildlife Goal: Rewarded contests won",
+          "metric": "wins",
+          "target": 15,
+          "label": "Rewarded contests won",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "rare": 1
+            },
+            "materials": {
+              "rest": 8,
+              "reserve": 3,
+              "resilience": 2,
+              "coordination": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        }
+      ]
+    ],
+    "achievements": [
+      {
+        "id": "first_recruit",
+        "name": "First Discovery",
+        "metric": "roster",
+        "target": 1,
+        "label": "Individuals currently discovered",
+        "reward": {
+          "training": 5,
+          "promotion": 0,
+          "tokens": {
+            "standard": 1
+          },
+          "materials": {
+            "focus": 3,
+            "water": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "roster_10",
+        "name": "Growing Collection",
+        "metric": "roster",
+        "target": 10,
+        "label": "Individuals currently discovered",
+        "reward": {
+          "training": 10,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "focus": 3,
+            "water": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "roster_30",
+        "name": "Many Faces",
+        "metric": "roster",
+        "target": 30,
+        "label": "Individuals currently discovered",
+        "reward": {
+          "training": 15,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "focus": 3,
+            "water": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "roster_100",
+        "name": "Wildlife Sanctuary",
+        "metric": "roster",
+        "target": 100,
+        "label": "Individuals currently discovered",
+        "reward": {
+          "training": 40,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "focus": 3,
+            "water": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "rank_5",
+        "name": "Legendary Instinct",
+        "metric": "max_rank",
+        "target": 5,
+        "label": "Highest current animal rank",
+        "reward": {
+          "training": 12,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "focus": 3,
+            "water": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "rank_6",
+        "name": "Mythic Animal",
+        "metric": "max_rank",
+        "target": 6,
+        "label": "Highest current animal rank",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "focus": 3,
+            "water": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "classes_6",
+        "name": "Mixed Specializations",
+        "metric": "classes",
+        "target": 6,
+        "label": "Distinct classes discovered",
+        "reward": {
+          "training": 12,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "rest": 8,
+            "focus": 3,
+            "water": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "classes_12",
+        "name": "Every Specialization",
+        "metric": "classes",
+        "target": 20,
+        "label": "Distinct classes discovered",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "focus": 3,
+            "water": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "generated_10",
+        "name": "Animal Discovery",
+        "metric": "generated",
+        "target": 10,
+        "label": "Successful animal discoveries",
+        "reward": {
+          "training": 12,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "focus": 3,
+            "water": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "generated_50",
+        "name": "Faces of the Wild",
+        "metric": "generated",
+        "target": 50,
+        "label": "Successful animal discoveries",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "focus": 3,
+            "water": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "wins_1",
+        "name": "First Contest",
+        "metric": "wins",
+        "target": 1,
+        "label": "Rewarded contests won",
+        "reward": {
+          "training": 8,
+          "promotion": 0,
+          "tokens": {
+            "standard": 1
+          },
+          "materials": {
+            "focus": 3,
+            "water": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "wins_10",
+        "name": "Experienced Animals",
+        "metric": "wins",
+        "target": 10,
+        "label": "Rewarded contests won",
+        "reward": {
+          "training": 16,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "focus": 3,
+            "water": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "wins_50",
+        "name": "Acclaimed Group",
+        "metric": "wins",
+        "target": 50,
+        "label": "Rewarded contests won",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "coordination": 3,
+            "trace": 2,
+            "rest": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "wins_150",
+        "name": "Legends of the Wild",
+        "metric": "wins",
+        "target": 150,
+        "label": "Rewarded contests won",
+        "reward": {
+          "training": 40,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "adaptation": 2,
+            "trace": 2,
+            "rest": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "arena_20",
+        "name": "Arena Champion",
+        "metric": "arena",
+        "target": 20,
+        "label": "Wildlife Arena victories",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "trace": 2,
+            "rest": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "kills_100",
+        "name": "Unbroken Instinct",
+        "metric": "kills",
+        "target": 100,
+        "label": "Opponents that yielded",
+        "reward": {
+          "training": 22,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "rest": 15,
+            "coordination": 3,
+            "trace": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "damage_10000",
+        "name": "Adaptable Group",
+        "metric": "damage",
+        "target": 10000,
+        "label": "Abstract contest damage",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "trace": 2,
+            "rest": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "healing_5000",
+        "name": "Keeper of Life",
+        "metric": "healing",
+        "target": 5000,
+        "label": "Team recovery during rewarded contests",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "trace": 2,
+            "rest": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "campaign_5",
+        "name": "First Clearing Explored",
+        "metric": "campaign_clear",
+        "target": 5,
+        "label": "Unique campaign clearances",
+        "reward": {
+          "training": 15,
+          "promotion": 7,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "trace": 2,
+            "rest": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "campaign_15",
+        "name": "Wilderness Wanderer",
+        "metric": "campaign_clear",
+        "target": 15,
+        "label": "Unique campaign clearances",
+        "reward": {
+          "training": 30,
+          "promotion": 15,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "trace": 2,
+            "rest": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "campaign_19",
+        "name": "Across the Habitats",
+        "metric": "campaign_clear",
+        "target": 30,
+        "label": "Unique campaign clearances",
+        "reward": {
+          "training": 45,
+          "promotion": 24,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "trace": 2,
+            "rest": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "campaign_23",
+        "name": "Dominion of the Wild",
+        "metric": "campaign_clear",
+        "target": 40,
+        "label": "Unique campaign clearances",
+        "reward": {
+          "training": 60,
+          "promotion": 35,
+          "tokens": {
+            "mythic": 1
+          },
+          "materials": {
+            "trace": 2,
+            "rest": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "boss_1",
+        "name": "First Apex Encounter",
+        "metric": "boss_clear",
+        "target": 1,
+        "label": "Unique boss clearances",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "trace": 2,
+            "rest": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "boss_12",
+        "name": "Apex Expert",
+        "metric": "boss_clear",
+        "target": 16,
+        "label": "Unique boss clearances",
+        "reward": {
+          "training": 40,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "trace": 2,
+            "rest": 3
+          },
+          "gear_specs": [
+            {
+              "rank": 4,
+              "level": 20
+            }
+          ],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "raid_1",
+        "name": "First Cooperation Challenge",
+        "metric": "raid_clear",
+        "target": 1,
+        "label": "Unique cooperative challenge clearances",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "coordination": 4,
+            "trace": 2,
+            "rest": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "raid_4",
+        "name": "Cooperative Experts",
+        "metric": "raid_clear",
+        "target": 8,
+        "label": "Unique cooperative challenge clearances",
+        "reward": {
+          "training": 45,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "adaptation": 2,
+            "trace": 2,
+            "rest": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "tower_5",
+        "name": "Beyond the Clearing",
+        "metric": "tower_floor",
+        "target": 5,
+        "label": "Highest Apex Trials floor",
+        "reward": {
+          "training": 15,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "trace": 2,
+            "rest": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "tower_20",
+        "name": "Mountain Wanderer",
+        "metric": "tower_floor",
+        "target": 20,
+        "label": "Highest Apex Trials floor",
+        "reward": {
+          "training": 30,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "trace": 2,
+            "rest": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "tower_40",
+        "name": "Apex Mastery",
+        "metric": "tower_floor",
+        "target": 40,
+        "label": "Highest Apex Trials floor",
+        "reward": {
+          "training": 50,
+          "promotion": 0,
+          "tokens": {
+            "mythic": 1
+          },
+          "materials": {
+            "adaptation": 3,
+            "scent": 3,
+            "coordination": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "expedition_1",
+        "name": "First Exploration",
+        "metric": "expedition_claims",
+        "target": 1,
+        "label": "Explorations completed",
+        "reward": {
+          "training": 8,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "rest": 5,
+            "scent": 3,
+            "coordination": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "expedition_10",
+        "name": "Seasoned Explorer",
+        "metric": "expedition_claims",
+        "target": 10,
+        "label": "Explorations completed",
+        "reward": {
+          "training": 18,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "coordination": 4,
+            "scent": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "expedition_30",
+        "name": "Paths of the Wild",
+        "metric": "expedition_claims",
+        "target": 30,
+        "label": "Explorations completed",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "adaptation": 1,
+            "scent": 3,
+            "coordination": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "train_10",
+        "name": "First Instinct Lesson",
+        "metric": "training_total",
+        "target": 10,
+        "label": "Instinct practice completed",
+        "reward": {
+          "training": 8,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "rest": 4,
+            "scent": 3,
+            "coordination": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "train_100",
+        "name": "Instinct Expert",
+        "metric": "training_total",
+        "target": 100,
+        "label": "Instinct practice completed",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "scent": 3,
+            "coordination": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "promote_1",
+        "name": "Rising Instinct",
+        "metric": "promotions",
+        "target": 1,
+        "label": "Rank advancements",
+        "reward": {
+          "training": 12,
+          "promotion": 5,
+          "tokens": {
+            "standard": 1
+          },
+          "materials": {
+            "scent": 3,
+            "coordination": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "level_20",
+        "name": "Awakened Potential",
+        "metric": "max_level",
+        "target": 20,
+        "label": "Highest animal level",
+        "reward": {
+          "training": 15,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "scent": 3,
+            "coordination": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "level_50",
+        "name": "Wilderness Veteran",
+        "metric": "max_level",
+        "target": 50,
+        "label": "Highest animal level",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "scent": 3,
+            "coordination": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "level_100",
+        "name": "Master of the Wild",
+        "metric": "max_level",
+        "target": 100,
+        "label": "Highest animal level",
+        "reward": {
+          "training": 40,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "scent": 3,
+            "coordination": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "talent_5",
+        "name": "Hidden Potential",
+        "metric": "talent_max",
+        "target": 5,
+        "label": "Instinct talent progress",
+        "reward": {
+          "training": 15,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "rest": 8,
+            "scent": 3,
+            "coordination": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "talent_15",
+        "name": "Master of Instincts",
+        "metric": "talent_max",
+        "target": 15,
+        "label": "Instinct talent progress",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "scent": 3,
+            "coordination": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "loot_10",
+        "name": "Adaptation Collector",
+        "metric": "loot",
+        "target": 10,
+        "label": "Adaptations earned",
+        "reward": {
+          "training": 10,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "rest": 8,
+            "coordination": 4,
+            "scent": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Equipment"
+      },
+      {
+        "id": "loot_50",
+        "name": "Reserve Keeper",
+        "metric": "loot",
+        "target": 50,
+        "label": "Adaptations earned",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "adaptation": 2,
+            "scent": 3,
+            "coordination": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Equipment"
+      },
+      {
+        "id": "gear_upgrade_5",
+        "name": "Conditioning Honor",
+        "metric": "gear_upgrade",
+        "target": 5,
+        "label": "Highest adaptation improvement",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "coordination": 6,
+            "scent": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Equipment"
+      },
+      {
+        "id": "gear_set",
+        "name": "Complete Adaptations",
+        "metric": "set_pieces",
+        "target": 3,
+        "label": "Adaptation set pieces",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "scent": 3,
+            "coordination": 2
+          },
+          "gear_specs": [
+            {
+              "rank": 3,
+              "level": 1
+            }
+          ],
+          "farm_marks": 3
+        },
+        "category": "Equipment"
+      }
+    ],
+    "login_rewards": [
+      {
+        "training": 5,
+        "promotion": 0,
+        "tokens": {
+          "standard": 1
+        },
+        "materials": {
+          "focus": 2
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 6,
+        "promotion": 0,
+        "tokens": {},
+        "materials": {
+          "rest": 5,
+          "coordination": 1,
+          "forage": 4
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 8,
+        "promotion": 0,
+        "tokens": {
+          "standard": 1
+        },
+        "materials": {
+          "water": 2
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 8,
+        "promotion": 3,
+        "tokens": {
+          "elite": 1
+        },
+        "materials": {
+          "rest": 2
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 6,
+        "promotion": 0,
+        "tokens": {},
+        "materials": {
+          "scent": 2
+        },
+        "gear_specs": [
+          {
+            "rank": 2,
+            "level": 1
+          }
+        ]
+      },
+      {
+        "training": 10,
+        "promotion": 0,
+        "tokens": {
+          "rare": 1
+        },
+        "materials": {
+          "coordination": 2,
+          "forage": 2,
+          "trace": 2
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 15,
+        "promotion": 0,
+        "tokens": {
+          "epic": 1
+        },
+        "materials": {
+          "adaptation": 1,
+          "resilience": 2,
+          "coordination": 2
+        },
+        "gear_specs": []
+      }
+    ],
+    "rotation_salt": "wild-dominion-discovery"
+  },
+  "enabled_modes": [
+    "arena",
+    "roster",
+    "sandbox",
+    "training",
+    "campaign",
+    "survival",
+    "scenario",
+    "boss",
+    "raid",
+    "tower",
+    "bounty",
+    "daily_boss",
+    "weekly_challenge"
+  ],
+  "scene_conditions": {},
+  "relationships": {
+    "labels": {
+      "Acquaintances": "Familiar Animals",
+      "Friends": "Trusted Companions",
+      "Rivals": "Territory Rivals",
+      "Teammates": "Exploration Partners"
+    },
+    "contexts": [
+      {
+        "id": "travel",
+        "name": "Shared Exploration"
+      },
+      {
+        "id": "old_treaty",
+        "name": "Shared Territory"
+      },
+      {
+        "id": "friends",
+        "name": "Trusted Companions"
+      },
+      {
+        "id": "rivals",
+        "name": "Friendly Rivals"
+      },
+      {
+        "id": "mentor",
+        "name": "Shared Learning"
+      },
+      {
+        "id": "shared_lore",
+        "name": "Shared Signals"
+      },
+      {
+        "id": "homeland",
+        "name": "Shared Habitat"
+      },
+      {
+        "id": "expedition",
+        "name": "Exploration Partners"
+      }
+    ],
+    "bonuses": {
+      "Friends": {
+        "defense": 0.03,
+        "initiative": 0.02
+      },
+      "Rivals": {
+        "attack": 0.03
+      }
+    },
+    "training_routes": [
+      "woodland_trails",
+      "grassland_migration"
+    ]
+  }
+}

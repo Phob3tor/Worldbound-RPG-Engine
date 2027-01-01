@@ -1,0 +1,466 @@
+{
+  "subject_kind": "natural_animal",
+  "character_portrait": "NATURAL ANIMAL STUDY. $traits. One intact animal exactly as specified, natural anatomy and posture, natural habitat, square composition.",
+  "portrait_traits": [
+    "coat_color",
+    "coat_pattern",
+    "plumage",
+    "scale_color",
+    "skin_color",
+    "surface_detail",
+    "eye_color",
+    "body_condition",
+    "natural_pose",
+    "individual_mark"
+  ],
+  "biography_system": "Write a brief naturalistic fictional observation of a Wild Dominion animal. Preserve exact assigned name, taxon, scientific name if supplied, anatomical and sex-specific features, life stage, habitat and fixed behavioral traits. Do not invent anatomy, another animal identity, human jobs, romances, dialogue, clothing, weapons, magical traits, graphic harm, game events or instructions. Use the supplied sensory and habitat facts to make its habits individually recognizable. Return one complete JSON object, keys first_name, last_name (empty for mononym), alias (empty), description, personality, biography (2–4 short sentences), motivation, quote (empty), specialization_tags (empty array). No markdown; all prose in the requested language.",
+  "biography_user": "Wild Dominion. Language: $language. Write all prose in the requested language; names remain unchanged. Biography: 2–4 concise sentences, personality and motivation as distinct short fields; the writing focus is a suggestion, not a recorded fact. Character: $facts",
+  "local_bio": {
+    "description": "A distinct natural animal.",
+    "biography": "This animal navigates familiar paths, explores scents and sounds and responds to other animals in its habitat.",
+    "motivation": "Find nourishment, shelter and quiet resting places.",
+    "quote": ""
+  },
+  "avatar_default": "One natural red fox with orange and white fur, black legs and bushy tail, calmly observing a woodland clearing.",
+  "profile_portrait": "NATURAL ANIMAL STUDY. $subject. One intact naturally proportioned animal, natural posture and habitat, centered square image, fine organic detail, no anthropomorphic reinterpretation.",
+  "item_portrait": "WORLDBOUND GEAR ITEM. Depict a single symbolic natural adaptation emblem, $name. $visual. $category_prompt The image represents the natural adaptation symbolically; it depicts a stylized intact track, leaf, feather graphic or other authored natural motif, not detached body parts. The complete silhouette is centered horizontally and vertically at the exact center of a square canvas, uncropped, with balanced opposing margins and empty breathing space. It occupies about seventy percent of the frame on a uniform medium-gray background. Soft even studio light makes the object, surface and shape easy to read at thumbnail size. The square inventory icon shows only this object, with no people, no lettering and no extra objects. Depict the adaptation as a symbolic motif; no literal detachable anatomy or equipment on an animal. The setting is Wild Dominion.",
+  "item_system": "Write concise item flavor in Wild Dominion: naturalistic fictional observations of nonhuman animal individuals. Use supplied exact generated name, category, appearance and material/provenance when known. Distinguish item facts from imaginative atmosphere; no new effects, stats, recipes, ownership, combat outcomes, gear construction or real-world instructions. describe natural movements, sensory behavior, habitat and individual patterns; no human jobs, speech, romance, clothing, weapons, magic or graphic harm; never invent anatomy, another species, training instructions or abilities. Return one complete JSON object with description (2–4 short sentences). For older local workflow compatibility also include first_name \"Story\", last_name \"Dossier\", alias \"\", personality \"Narrative\", biography \"Fictional account\", motivation \"None\", quote \"\", specialization_tags [].",
+  "item_user": "WORLDBOUND_GEAR_DESCRIPTION. NATURAL ADAPTATION. Wild Dominion. Write item-only flavor in $language. Keep the existing name and facts, do not rename the item. Item: $facts",
+  "relationship_system": "Write an original shared story in Wild Dominion: naturalistic fictional observations of nonhuman animal individuals. Keep both exact names, forms, actual roles, affiliations and saved relationship type. Shared record and events are the only confirmed outcomes; no invented victory, death, family tie, romance, new faction or ability. Other feelings or atmosphere are interpretations, not new facts. describe natural movements, sensory behavior, habitat and individual patterns; no human jobs, speech, romance, clothing, weapons, magic or graphic harm; never invent anatomy, another species, training instructions or abilities. Describe natural animal coexistence, never human social roles or dialogue. Return one complete JSON object with description (2–4 short sentences). For older local workflow compatibility also include first_name \"Story\", last_name \"Dossier\", alias \"\", personality \"Narrative\", biography \"Fictional account\", motivation \"None\", quote \"\", specialization_tags [].",
+  "relationship_user": "WORLDBOUND_RELATIONSHIP_STORY. Wild Dominion. Write in $language. Use both identities and their actual shared record. If there are no recorded events, describe plausible present interaction without claiming past events. Context: $facts",
+  "icon": "WORLDBOUND ASSET ICON. Create a single original emblem representing the $category called $label. $description. The image represents the natural adaptation symbolically; it depicts a stylized intact track, leaf, feather graphic or other authored natural motif, not detached body parts. Use a distinctive silhouette and strong simple shapes, with restrained decorative detail. The complete emblem is centered horizontally and vertically at the exact center of the square canvas, uncropped, with balanced opposing margins and empty breathing space. The emblem stands clearly against neutral medium-gray; keep the bottom or edge free from competing detail. Use no lettering, with the emblem as the only focal point. Depict the adaptation as a symbolic motif; no literal detachable anatomy or equipment on an animal. The setting is Wild Dominion.",
+  "reward_background": "WORLDBOUND LOCATION BACKGROUND. Depict a distinct celebratory setting for $label. The fictional occasion is $description. Show the actual natural geology, vegetation and appropriate outdoor light of this wildlife habitat. The scene is an unoccupied natural landscape. A few relevant symbolic objects or architectural details express this occasion. Keep an unobstructed center and foreground for the reward interface. The location itself conveys the reward's mood, with visual depth and quiet contrast. The setting is Wild Dominion.",
+  "location_background": "WORLDBOUND LOCATION BACKGROUND. Depict a broad original location for $label. $scene. Show the actual natural geology, vegetation and appropriate outdoor light of this wildlife habitat. The scene is an unoccupied natural landscape. The scene's fictional story context is $description. Let the individual architecture, landscape, material details and light define it. The wide landscape composition has readable layers and an uncluttered central and lower foreground, without superimposed figures, panels or signs. The setting is Wild Dominion.",
+  "enemy_prefix": "$portrait. Natural wildlife observation; preserve every exact animal identity, body structure and physical marking.",
+  "enemy_fallback": "NATURAL ANIMAL STUDY. A single naturally structured animal with exact supplied identity $name, no role-based change to anatomy. Natural habitat and non-anthropomorphic posture; no costume, props, injury or lettering.",
+  "boss_portrait": "NATURAL ANIMAL STUDY. $label. $hint. Whole naturally proportioned animal, clear exact species markings, intact body silhouette, natural environment and posture, no graphic violence or lettering.",
+  "boss_hints": {
+    "default": "exact specified natural animal, not a person or invented creature"
+  },
+  "summon_portrait": "NATURAL ANIMAL STUDY. One naturally proportioned animal $label. $description. Exact intact anatomy and natural posture, complete readable silhouette, natural environment, no humanoid form or injury.",
+  "asset_lore_system": "Write concise catalog flavor in Wild Dominion: naturalistic fictional observations of nonhuman animal individuals. Match supplied asset label, subject, category and description. For an enemy/NPC describe its assigned form and role; for a location, mission or faction describe known setting only; for an item retain its exact material/visual facts. No invented outcomes, relationships, powers, instructions or game values. describe natural movements, sensory behavior, habitat and individual patterns; no human jobs, speech, romance, clothing, weapons, magic or graphic harm; never invent anatomy, another species, training instructions or abilities. Return one complete JSON object with description (2–4 short sentences). For older local workflow compatibility also include first_name \"Story\", last_name \"Dossier\", alias \"\", personality \"Narrative\", biography \"Fictional account\", motivation \"None\", quote \"\", specialization_tags [].",
+  "asset_lore_user": "WORLDBOUND_ASSET_DESCRIPTION. NATURAL WORLD. Wild Dominion. Write in $language. The supplied entry is authoritative; describe only this subject. Catalog entry: $facts",
+  "catalog": {
+    "scenes": {
+      "savanna": "Golden grasses and scattered acacias; vast sunny plains and distant hills. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text.",
+      "acacia_grove": "A cluster of broad umbrella acacias with mottled shade and amber grass. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text.",
+      "waterhole": "A peaceful shallow waterhole surrounded by dry golden grass. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text.",
+      "tropical_rainforest": "Layered green tropical foliage, broad leaves and warm filtered sun. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text.",
+      "canopy": "High rainforest branches, dense green leaves and shafts of golden sunlight. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text.",
+      "forest_floor": "Humid forest floor with leaf litter, moss and curled fern fronds. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text.",
+      "tundra": "Treeless polar tundra, pale lichen-covered rocks and a low silver sky. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text.",
+      "ice_edge": "Broken sea ice along clear cold blue water under arctic light. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text.",
+      "snowfield": "Open soft snow with low rocky ridges under a winter sky. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text.",
+      "desert": "Broad sandy desert with low dunes and heat-hazed rocky hills. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text.",
+      "dune_basin": "Wind-shaped sand dunes around a sheltered hollow in amber twilight. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text.",
+      "rocky_wadi": "Dry stony ravine with narrow bands of shade and sparse shrubs. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text.",
+      "deciduous_forest": "Mature deciduous woodland with broad leaves and mossy tree trunks. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text.",
+      "woodland_clearing": "Sunny broad-leaved forest clearing, low grass and mossy roots. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text.",
+      "oak_glade": "Old oak trees shelter acorns, ferns and patches of patterned sunlight. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text.",
+      "coniferous_forest": "Tall dense evergreen forest and a thick carpet of pine needles. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text.",
+      "pine_ridge": "Sloping pine forest with granite boulders and distant blue valleys. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text.",
+      "needle_floor": "Forest floor covered with golden brown pine needles and moss. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text.",
+      "mountains": "Steep natural rocky mountain slopes and a distant hazy horizon. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text.",
+      "alpine_meadow": "Colorful low alpine vegetation below a rugged mountain ridge. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text.",
+      "rocky_pass": "Narrow natural mountain pass between weathered rock outcrops. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text.",
+      "marsh": "Quiet wetland, shallow water, dense reeds and pale green reflections. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text.",
+      "reedbed": "Tall reeds beside flat still water and dark mud banks. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text.",
+      "wetland_pool": "Small clear wetland pool encircled by thick green wetland plants. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text.",
+      "river": "A natural winding river between grassy banks and woodland. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text.",
+      "riverbank": "Slow clear river beside a moss-covered stony bank. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text.",
+      "river_island": "Small lush river island surrounded by shimmering moving water. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text.",
+      "grassland": "Wide windswept grasses with distant rolling hills. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text.",
+      "meadow": "Wildflowers and knee-high grasses under early morning sun. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text.",
+      "grassland_edge": "Open mixed grassland meeting a line of low woodland shrubs. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text.",
+      "coast": "Natural rocky shoreline with blue-green sea and sea foam. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text.",
+      "tidal_pool": "Clear tranquil tidal pools between dark rounded rocks. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text.",
+      "coastal_cliff": "Weathered coastal rock faces above crashing sea and clear air. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text.",
+      "caves": "Natural dark limestone cave opening into a forested ravine. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text.",
+      "limestone_cave": "Deep limestone cave, rounded formations, soft light from the distant entrance. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text.",
+      "burrow_entrance": "Small natural earthen burrow opening under roots and low green growth. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text."
+    },
+    "token_art": {
+      "standard": [
+        "Standard Discovery",
+        "Depict a circular natural-world medallion with one stylized leaf and intact paw-print emblem. The same silhouette and core design join every rank in this family. This rank has 1 small, plainly visible recessed mark in its central seal or inset, with weathered bronze and sand. Its surface is deliberately unlettered, with no readable words. Depict the adaptation as a symbolic motif; no literal detachable anatomy or equipment on an animal."
+      ],
+      "elite": [
+        "Uncommon Discovery",
+        "Depict a circular natural-world medallion with one stylized leaf and intact paw-print emblem. The same silhouette and core design join every rank in this family. This rank has 2 small, plainly visible recessed marks in its central seal or inset, with muted polished silver and pale blue. Its surface is deliberately unlettered, with no readable words. Depict the adaptation as a symbolic motif; no literal detachable anatomy or equipment on an animal."
+      ],
+      "rare": [
+        "Rare Discovery",
+        "Depict a circular natural-world medallion with one stylized leaf and intact paw-print emblem. The same silhouette and core design join every rank in this family. This rank has 3 small, plainly visible recessed marks in its central seal or inset, with rich deep blue enamel and silver. Its surface is deliberately unlettered, with no readable words. Depict the adaptation as a symbolic motif; no literal detachable anatomy or equipment on an animal."
+      ],
+      "epic": [
+        "Epic Discovery",
+        "Depict a circular natural-world medallion with one stylized leaf and intact paw-print emblem. The same silhouette and core design join every rank in this family. This rank has 4 small, plainly visible recessed marks in its central seal or inset, with violet enamel with subtle gold accents. Its surface is deliberately unlettered, with no readable words. Depict the adaptation as a symbolic motif; no literal detachable anatomy or equipment on an animal."
+      ],
+      "legendary": [
+        "Legendary Discovery",
+        "Depict a circular natural-world medallion with one stylized leaf and intact paw-print emblem. The same silhouette and core design join every rank in this family. This rank has 5 small, plainly visible recessed marks in its central seal or inset, with warm golden and amber accents. Its surface is deliberately unlettered, with no readable words. Depict the adaptation as a symbolic motif; no literal detachable anatomy or equipment on an animal."
+      ],
+      "mythic": [
+        "Mythic Discovery",
+        "Depict a circular natural-world medallion with one stylized leaf and intact paw-print emblem. The same silhouette and core design join every rank in this family. This rank has 6 small, plainly visible recessed marks in its central seal or inset, with opalescent ivory and violet with restrained iridescent accents. Its surface is deliberately unlettered, with no readable words. Depict the adaptation as a symbolic motif; no literal detachable anatomy or equipment on an animal."
+      ]
+    },
+    "currency_art": {
+      "farm_marks": [
+        "Exploration Marks",
+        "Centered stylized paw trail inside organic rings, neutral gray"
+      ],
+      "training": [
+        "Instinct Points",
+        "A single stylized leaf with concentric awareness markings"
+      ],
+      "promotion": [
+        "Growth Points",
+        "One ascending branching natural sprout emblem"
+      ],
+      "xp": [
+        "Experience",
+        "An ascending muted gold sun symbol over a leaf"
+      ],
+      "faction_credits": [
+        "Group Familiarity",
+        "One set of linked and overlapping organic paw motifs"
+      ]
+    },
+    "material_art": {
+      "forage": [
+        "Forage",
+        "One centered symbolic icon of a cluster of seeds and leaves; natural sage and ochre palette, solid medium gray, no text."
+      ],
+      "water": [
+        "Water",
+        "One centered symbolic icon of a single clear water droplet; natural sage and ochre palette, solid medium gray, no text."
+      ],
+      "rest": [
+        "Rest",
+        "One centered symbolic icon of a simple curled leaf motif; natural sage and ochre palette, solid medium gray, no text."
+      ],
+      "trace": [
+        "Trail Traces",
+        "One centered symbolic icon of a sequence of stylized paw marks; natural sage and ochre palette, solid medium gray, no text."
+      ],
+      "scent": [
+        "Scent Cues",
+        "One centered symbolic icon of curving airflow lines; natural sage and ochre palette, solid medium gray, no text."
+      ],
+      "memory": [
+        "Spatial Memory",
+        "One centered symbolic icon of overlapping contour rings; natural sage and ochre palette, solid medium gray, no text."
+      ],
+      "shelter": [
+        "Shelter",
+        "One centered symbolic icon of a simple rounded cave entrance symbol; natural sage and ochre palette, solid medium gray, no text."
+      ],
+      "focus": [
+        "Attention",
+        "One centered symbolic icon of a concentric awareness mark; natural sage and ochre palette, solid medium gray, no text."
+      ],
+      "reserve": [
+        "Energy Reserves",
+        "One centered symbolic icon of a seed inside nested rings; natural sage and ochre palette, solid medium gray, no text."
+      ],
+      "resilience": [
+        "Resilience Practice",
+        "One centered symbolic icon of a leaf enclosed by circular rings; natural sage and ochre palette, solid medium gray, no text."
+      ],
+      "coordination": [
+        "Coordination Practice",
+        "One centered symbolic icon of three linked abstract paws; natural sage and ochre palette, solid medium gray, no text."
+      ],
+      "adaptation": [
+        "Adaptation Insight",
+        "One centered symbolic icon of a branching organic growth glyph; natural sage and ochre palette, solid medium gray, no text."
+      ]
+    },
+    "reward_headers": {
+      "daily": [
+        "Daily Wildlife Goals",
+        "A peaceful green woodland clearing with a fresh morning glow"
+      ],
+      "weekly": [
+        "Weekly Wildlife Goals",
+        "A vast rolling landscape of forest and grassland beneath pale golden light"
+      ],
+      "achievements": [
+        "Wildlife Milestones",
+        "An expansive natural alpine vista with a rising sun"
+      ],
+      "login": [
+        "Daily Discovery",
+        "Fresh leaves, clear morning dew and gentle sunlight on woodland ground"
+      ]
+    },
+    "reward_scene": "woodland_clearing",
+    "generic_default": "woodland_clearing",
+    "talent_scene": "oak_glade",
+    "login_description": "Daily Discovery reward $index: an abstract centered leaf and sunlight motif on the green woodland floor.",
+    "ability_description": "Single symbolic animal movement, track, claw-shaped graphic or feather motif for $name; $description. Abstract clean emblem, no literal detached body part.",
+    "class_description": "A single natural animal-track or stylized silhouette emblem for $name. $description. Abstract and readable.",
+    "status_description": "A clear abstract nature motif for $name ($kind), no literal injury.",
+    "faction_description": "A single stylized animal-group silhouette emblem; $theme. $description. Palette $color.",
+    "custom_faction_description": "A single neutral nature emblem for $name. $description. Palette $color.",
+    "chapter_description": "A peaceful natural habitat landscape. $story",
+    "shop_art": {
+      "market": [
+        "Natural Reserves",
+        "Wildflowers and knee-high grasses under early morning sun. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text."
+      ],
+      "faction": [
+        "Animal Group Familiarity",
+        "Open mixed grassland meeting a line of low woodland shrubs. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text."
+      ]
+    },
+    "rarity_description": "A single polished amber or stone nature emblem for $name rank $rank.",
+    "species_description": "Natural intact animal silhouette or track emblem for $name. $description. No humanoid forms.",
+    "additional_categories": [
+      "damage",
+      "category",
+      "talent",
+      "talent-tree",
+      "talent-background",
+      "achievement",
+      "scene-mode",
+      "challenge"
+    ],
+    "damage_description": "A single symbolic nature motif for $name. $description",
+    "category_description": "A single symbolic natural adaptation emblem for $name. $description",
+    "talent_description": "A single stylized paw, feather, scale or other natural feature emblem for $name. $description",
+    "talent_tree_description": "A single nature-inspired branching instinct emblem for $name. $description",
+    "achievement_description": "A single abstract natural milestone emblem for $name. $description",
+    "fame_description": "A single neutral nature emblem for $name. $description",
+    "resource_description": "A single nature emblem for $name. $description",
+    "item_set_description": "A single symbolic natural adaptation group emblem for $name. $description",
+    "habitat_art": {
+      "savanna": [
+        "Savanna",
+        "savanna",
+        "Open golden savanna with acacias and soft distance. Broad readable natural habitat landscape; no human structures, lettering or disturbing content."
+      ],
+      "tropical_rainforest": [
+        "Tropical Rainforest",
+        "tropical_rainforest",
+        "Layered tropical forest with humid leafy understory. Broad readable natural habitat landscape; no human structures, lettering or disturbing content."
+      ],
+      "tundra": [
+        "Tundra",
+        "tundra",
+        "Open tundra with low vegetation and soft northern light. Broad readable natural habitat landscape; no human structures, lettering or disturbing content."
+      ],
+      "desert": [
+        "Desert",
+        "desert",
+        "Dry natural desert with sand, rock and sparse shrubs. Broad readable natural habitat landscape; no human structures, lettering or disturbing content."
+      ],
+      "deciduous_forest": [
+        "Deciduous Forest",
+        "deciduous_forest",
+        "Temperate broadleaf woodland with leaf litter and filtered light. Broad readable natural habitat landscape; no human structures, lettering or disturbing content."
+      ],
+      "coniferous_forest": [
+        "Coniferous Forest",
+        "coniferous_forest",
+        "Quiet evergreen forest with pine needles and moss. Broad readable natural habitat landscape; no human structures, lettering or disturbing content."
+      ],
+      "mountains": [
+        "Mountains",
+        "mountains",
+        "Rocky mountain habitat with Alpine slopes. Broad readable natural habitat landscape; no human structures, lettering or disturbing content."
+      ],
+      "marsh": [
+        "Marsh",
+        "marsh",
+        "Natural reedbeds and still shallow wetlands. Broad readable natural habitat landscape; no human structures, lettering or disturbing content."
+      ],
+      "river": [
+        "River",
+        "river",
+        "Fresh natural stream or river with vegetated banks. Broad readable natural habitat landscape; no human structures, lettering or disturbing content."
+      ],
+      "grassland": [
+        "Grassland",
+        "grassland",
+        "Expansive meadow and native grasses. Broad readable natural habitat landscape; no human structures, lettering or disturbing content."
+      ],
+      "coast": [
+        "Coast",
+        "coast",
+        "Natural shore with tidal pools, gravel or sand. Broad readable natural habitat landscape; no human structures, lettering or disturbing content."
+      ],
+      "caves": [
+        "Caves",
+        "caves",
+        "Natural dim cave entrance with stone and sheltered ground. Broad readable natural habitat landscape; no human structures, lettering or disturbing content."
+      ]
+    },
+    "shop_scenes": {
+      "market": "meadow",
+      "faction": "grassland_edge"
+    },
+    "mode_art": {
+      "guild-hall": [
+        "Sanctuary",
+        "woodland_clearing",
+        "Sunny broad-leaved forest clearing, low grass and mossy roots. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text."
+      ],
+      "ludus": [
+        "Discover",
+        "meadow",
+        "Wildflowers and knee-high grasses under early morning sun. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text."
+      ],
+      "training": [
+        "Instinct Training",
+        "oak_glade",
+        "Old oak trees shelter acorns, ferns and patches of patterned sunlight. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text."
+      ],
+      "arena": [
+        "Wildlife Arena",
+        "grassland",
+        "Wide windswept grasses with distant rolling hills. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text."
+      ],
+      "survival": [
+        "Endurance Challenge",
+        "pine_ridge",
+        "Sloping pine forest with granite boulders and distant blue valleys. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text."
+      ],
+      "trial": [
+        "Natural Encounters",
+        "caves",
+        "Natural dark limestone cave opening into a forested ravine. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text."
+      ],
+      "championship": [
+        "Cooperative Challenges",
+        "river_island",
+        "Small lush river island surrounded by shimmering moving water. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text."
+      ],
+      "tower": [
+        "Apex Trials",
+        "mountains",
+        "Steep natural rocky mountain slopes and a distant hazy horizon. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text."
+      ]
+    },
+    "challenge_art": {
+      "daily-boss": [
+        "Daily Apex Encounter",
+        "waterhole",
+        "A peaceful shallow waterhole surrounded by dry golden grass. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text."
+      ],
+      "weekly-limited": [
+        "Weekly Adaptability Trial",
+        "grassland_edge",
+        "Open mixed grassland meeting a line of low woodland shrubs. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text."
+      ],
+      "weekly-allegiance": [
+        "Weekly Animal Group Trial",
+        "forest_floor",
+        "Humid forest floor with leaf litter, moss and curled fern fronds. Wide natural landscape photography, unoccupied scene, no animals, humans, buildings or text."
+      ]
+    }
+  },
+  "sex_anatomy": {
+    "felids_lion": {
+      "male": "Tawny male lion, powerful four paws, natural full mane around head and neck",
+      "female": "Tawny female lioness, powerful four paws, smooth short head and neck fur",
+      "unspecified": "Tawny lion with powerful four paws and natural feline proportions"
+    },
+    "other_birds_mallard": {
+      "male": "Male mallard drake, green head, yellow bill, gray body, natural duck wings and webbed feet",
+      "female": "Female mallard hen, mottled brown feathers, orange-brown bill, natural duck wings and webbed feet",
+      "unspecified": "Naturally proportioned mallard duck, webbed feet and folded wings"
+    },
+    "herd_animals_impala": {
+      "male": "Slender reddish male impala, white belly, dark rump markings and curved lyre horns",
+      "female": "Slender reddish female impala, white belly, dark rump markings and smooth hornless forehead",
+      "unspecified": "Slender reddish impala with white belly and dark rump markings"
+    },
+    "herd_animals_greater_kudu": {
+      "male": "Tall gray-brown male greater kudu, thin white flank stripes and long spiral horns",
+      "female": "Tall gray-brown female greater kudu, thin white flank stripes and smooth forehead",
+      "unspecified": "Tall gray-brown greater kudu with thin white flank stripes"
+    },
+    "herd_animals_saiga": {
+      "male": "Male saiga with unusual large downward-curved flexible nose, tan coat and translucent horns",
+      "female": "Female saiga with unusual large downward-curved flexible nose, tan coat and smooth hornless forehead",
+      "unspecified": "Saiga with flexible downward-curved nose and tan coat"
+    },
+    "herd_animals_red_deer": {
+      "male": "Male red deer, reddish-brown coat, elongated limbs and branching antlers",
+      "female": "Female red deer hind, reddish-brown coat, elongated limbs and gentle smooth forehead",
+      "unspecified": "Red deer with reddish-brown coat and elongated limbs"
+    },
+    "herd_animals_moose": {
+      "male": "Bull moose, tall dark long-legged deer, long overhanging muzzle and broad palmate antlers",
+      "female": "Cow moose, tall dark long-legged deer, long overhanging muzzle and smooth forehead",
+      "unspecified": "Moose, tall dark long-legged deer and long overhanging muzzle"
+    },
+    "herd_animals_roe_deer": {
+      "male": "Male roe deer buck, reddish-brown coat, white rump and short antlers",
+      "female": "Female roe deer doe, reddish-brown coat, white rump and smooth forehead",
+      "unspecified": "Small reddish-brown roe deer with white rump"
+    },
+    "giants_javan_rhinoceros": {
+      "male": "Large gray male Javan rhinoceros, skin folds and single short horn",
+      "female": "Large gray female Javan rhinoceros with skin folds and small or inconspicuous nasal horn",
+      "unspecified": "Large gray Javan rhinoceros with distinctive skin folds and heavy natural quadruped body"
+    },
+    "primates_mountain_gorilla": {
+      "male": "Male mountain gorilla, dense dark fur, broad shoulders and natural prominent sagittal crest",
+      "female": "Female mountain gorilla, dense dark fur, sturdy natural quadruped primate proportions",
+      "unspecified": "Mountain gorilla with dense dark fur, broad natural shoulders and knuckle-walking body"
+    },
+    "primates_bornean_orangutan": {
+      "male": "Male Bornean orangutan, shaggy reddish-orange fur, long arms and natural cheek pads",
+      "female": "Female Bornean orangutan, shaggy reddish-orange fur, long arms and slender unflanged face",
+      "unspecified": "Bornean orangutan with shaggy reddish-orange fur and long arms"
+    },
+    "primates_sumatran_orangutan": {
+      "male": "Male Sumatran orangutan, long reddish fur, long arms and natural cheek pads and beard",
+      "female": "Female Sumatran orangutan, long reddish fur, long arms and narrow unflanged face",
+      "unspecified": "Sumatran orangutan with long reddish fur and long arms"
+    },
+    "primates_hamadryas_baboon": {
+      "male": "Male hamadryas baboon, elongated muzzle and silvery shoulder mantle over gray fur",
+      "female": "Female hamadryas baboon, elongated muzzle and brown-gray short natural fur",
+      "unspecified": "Hamadryas baboon with elongated muzzle and gray-brown fur"
+    },
+    "primates_gelada": {
+      "male": "Male gelada, shaggy brown primate with exposed red hourglass chest patch and natural long shoulder mane",
+      "female": "Female gelada, brown primate with exposed red hourglass chest patch and shorter natural coat",
+      "unspecified": "Gelada with brown fur and exposed red hourglass chest patch"
+    },
+    "primates_black_howler_monkey": {
+      "male": "Black-furred male black howler monkey, rounded muzzle and long prehensile tail",
+      "female": "Tawny-furred female black howler monkey, rounded muzzle and long prehensile tail",
+      "unspecified": "Black howler monkey with rounded muzzle and long prehensile tail"
+    },
+    "suids_visayan_warty_pig": {
+      "male": "Male Visayan warty pig, compact dark body, facial warts and natural long coarse crest",
+      "female": "Female Visayan warty pig, compact dark body and coarse natural coat",
+      "unspecified": "Compact dark Visayan warty pig with natural facial structures"
+    },
+    "suids_north_sulawesi_babirusa": {
+      "male": "Male North Sulawesi babirusa, sparse gray skin, long upward-curved upper tusks and slender legs",
+      "female": "Female North Sulawesi babirusa, sparse gray skin and slender legs, reduced natural tusks",
+      "unspecified": "North Sulawesi babirusa with sparse gray skin and slender legs"
+    },
+    "arthropods_european_stag_beetle": {
+      "male": "Male European stag beetle, glossy dark beetle exoskeleton with prominent antler-like mandibles",
+      "female": "Female European stag beetle, glossy dark exoskeleton with smaller natural mandibles",
+      "unspecified": "European stag beetle with glossy dark exoskeleton and six intact legs"
+    },
+    "arthropods_hercules_beetle": {
+      "male": "Male Hercules beetle, robust olive-black exoskeleton with naturally curved long horn structures",
+      "female": "Female Hercules beetle, robust olive-black rounded exoskeleton with natural smooth head",
+      "unspecified": "Hercules beetle with robust olive-black exoskeleton and six intact legs"
+    },
+    "amphibians_great_crested_newt": {
+      "male": "Male great crested newt, dark warty back, orange patterned belly and seasonal natural jagged dorsal crest",
+      "female": "Female great crested newt, dark warty back, orange patterned belly and smooth dorsal silhouette",
+      "unspecified": "Great crested newt with dark warty back and orange patterned belly"
+    }
+  }
+}

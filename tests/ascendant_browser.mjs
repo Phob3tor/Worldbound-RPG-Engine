@@ -1,0 +1,76 @@
+import {chromium} from '../.browsers/node_modules/playwright-core/index.mjs';
+import serverChromium from '../.browsers/node_modules/@sparticuz/chromium/build/index.js';
+import assert from 'node:assert/strict';
+const url=process.env.WB_BROWSER_URL??'http://127.0.0.1:18696';
+const browser=await chromium.launch({executablePath:process.env.CHROMIUM || await serverChromium.executablePath(),args:['--no-sandbox','--disable-dev-shm-usage','--disable-gpu']});
+const page=await browser.newPage({viewport:{width:1440,height:900}});
+page.setDefaultTimeout(45000);
+page.on('dialog',d=>d.accept());
+const errors=[],external=[];
+page.on('pageerror',e=>{errors.push(e.message);console.error(e.stack??e.message)});
+page.on('request',r=>{if(!r.url().startsWith(url+'/')&&!r.url().startsWith('data:')&&!r.url().startsWith('blob:'))external.push(r.url())});
+const nav=name=>page.locator('nav').getByRole('button',{name,exact:true});
+const button=(name,scope=page)=>scope.getByRole('button',{name,exact:true});
+const api=(path,method='GET',body)=>page.evaluate(async({path,method,body})=>{
+ const profile=(await (await fetch('/api/auth/me')).json()).id;
+ const headers={'X-UD-Profile':profile};if(body!==undefined)headers['Content-Type']='application/json';
+ const response=await fetch('/api'+path,{method,headers,body:body===undefined?undefined:JSON.stringify(body)});
+ return {status:response.status,body:await response.json()};
+},{path,method,body});
+const ok=async(...args)=>{const r=await api(...args);assert.ok(r.status<400,JSON.stringify(r));return r.body};
+const waitFor=async(fn,test,timeout=90000)=>{let r;for(const end=Date.now()+timeout;Date.now()<end;){r=await fn();if(test(r))return r;await page.waitForTimeout(300)}throw new Error('Timed out: '+JSON.stringify(r).slice(0,600))};
+async function register(username,moduleId){
+ await page.getByLabel('Username').waitFor();
+ if(await button('Create an account').isVisible())await button('Create an account').click();
+ await page.locator('.module-card-grid').waitFor();
+ await page.locator('input[name=module_id][value="'+moduleId+'"]').check();
+ await page.getByLabel('Username').fill(username);await page.getByLabel('Password',{exact:true}).fill('test-password-123');
+ await page.getByLabel('Game mode').selectOption('sandbox');await button('Create account').click();
+ await page.locator('nav').waitFor();
+}
+try{
+ await page.goto(url,{waitUntil:'networkidle'});
+ await page.locator('.module-card-grid').waitFor();
+ assert.equal(await page.locator('.module-option').count(),9);
+ await register('wb-ascendant-browser','ascendant');
+ assert.equal((await ok('/auth/me')).module_id,'ascendant');
+ await ok('/settings','PATCH',{comfy_mode:'mock',bio_language:'en'});
+ const catalog=await ok('/content');
+ assert.equal(catalog.classes.length,24);assert.ok(catalog.abilities.length>=500);
+ assert.ok(catalog.identity_rules.enabled&&catalog.awakening_enabled&&catalog.chronicle_enabled);
+ const hero=await ok('/characters','POST',{seed:44823,overrides:{rank:6,faction_id:'humans',archetype:'titan',groups:{power_origin:'mutants',alignment:'hero',organization:'aegis_initiative'}}});
+ assert.ok(hero.state.identity.alias);
+ const possible=await page.locator('nav button').allTextContents();
+ console.log('Navigation:',possible.join(' | '));
+ await page.locator('nav button').filter({hasText:/Roster|Heroes|Superhuman Registry/i}).first().click();
+ await page.locator('.character-card').filter({hasText:hero.name}).click();
+ const identity=page.locator('[data-testid="identity-costume-panel"]');await identity.waitFor();
+ assert.match(await identity.innerText(),/Mutants/i);
+ assert.match(await identity.innerText(),/Aegis Initiative/i);
+ await identity.getByLabel('Costume preset').selectOption('tactical');
+ await identity.getByRole('button',{name:'Generate costume variant'}).click();
+ const getCostume=()=>ok('/characters/'+hero.id+'/costumes');
+ let costume=await waitFor(getCostume,x=>x.variants?.length>0||x.jobs?.some(j=>j.status==='failed'),180000);
+ if(!costume.variants?.length){console.log('Costume first attempt:',JSON.stringify(costume.jobs));await identity.getByRole('button',{name:'Retry',exact:true}).click();costume=await waitFor(getCostume,x=>x.variants?.length>0,180000);}
+ assert.ok(costume.variants.some(x=>x.costume));
+ await page.screenshot({path:'test-output/160/ascendant-dossier.png'});
+ await button('Talents',page.locator('.modal')).click();
+ await page.locator('[data-testid="awakening-panel"]').waitFor();
+ await button('History',page.locator('.modal')).click();
+ await page.locator('[data-testid="character-chronicle"]').waitFor();
+ await page.locator('[data-testid="character-chronicle"]').getByText(/First recruitment/i).first().waitFor({timeout:90000});
+ await button('Close',page.locator('.modal')).click();
+ await page.locator('nav button').filter({hasText:/Nemeses|Nemesis|Rivals/i}).first().click();
+ await button('Discover rival').click();
+ await page.locator('.rival-detail').waitFor();assert.ok((await ok('/nemeses')).rivals.length===1);
+ await page.screenshot({path:'test-output/160/ascendant-rival.png'});
+ await page.locator('nav button').filter({hasText:/Crisis|Crises/i}).first().click();
+ await button('Start crisis').click();
+ await page.locator('.rival-detail').waitFor();assert.ok((await ok('/crises')).runs.length===1);
+ await page.screenshot({path:'test-output/160/ascendant-crisis.png'});
+ await page.setViewportSize({width:425,height:840});
+ await page.screenshot({path:'test-output/160/ascendant-crisis-mobile.png'});
+ assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+3));
+ assert.deepEqual(errors,[]);assert.deepEqual(external,[]);
+ console.log('PASS Ascendant Chromium: identity, variant generation via mock, awakening, chronicle, rival discovery, crisis start, mobile layout and offline requests.');
+}finally{await browser.close()}

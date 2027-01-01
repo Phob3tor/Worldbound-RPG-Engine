@@ -1,0 +1,4 @@
+# Celestial Bureaucracy · localization
+The module declares all five existing Worldbound interface languages (English, German, French, Spanish and Italian) and uses the existing localization layer. Authored translations cover the main navigation, professions, departments, existence forms and subtypes, equipment slots, resources, Paperwork levels, application and process states, combat statuses, jurisdiction and rule labels, personality traits, career labels, campaign titles and location names.
+
+Long-form authored satirical prose, some individually titled abilities, item names and original character names may use an English fallback. The local ComfyUI biography workflow accepts the selected language. All supernatural administration, karma and religious imagery are invented game fiction, not assertions about real faith or morality.

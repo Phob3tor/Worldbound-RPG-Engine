@@ -1,0 +1,115 @@
+{
+  "traits_enabled": true,
+  "potential_enabled": true,
+  "traits": [
+    {
+      "id": "lo_favored_gods",
+      "name": "Favored by the Gods",
+      "name_de": "Von den Göttern begünstigt",
+      "description": "Fortune sometimes smiles upon this hero.",
+      "description_de": "Das Schicksal lächelt diesem Helden gelegentlich zu.",
+      "kind": "positive",
+      "effects": {
+        "crit": 0.025,
+        "expedition_reward": 0.04
+      },
+      "weight": 1
+    },
+    {
+      "id": "lo_prophetic_dreams",
+      "name": "Prophetic Dreams",
+      "name_de": "Prophetische Träume",
+      "description": "Dreams hint at approaching difficulties.",
+      "description_de": "Träume deuten auf nahende Schwierigkeiten hin.",
+      "kind": "positive",
+      "effects": {
+        "initiative": 0.03,
+        "accuracy": 0.02
+      },
+      "weight": 1
+    },
+    {
+      "id": "lo_titanic_strength",
+      "name": "Titanic Strength",
+      "name_de": "Titanische Stärke",
+      "description": "An imposing figure bears a trace of primordial might.",
+      "description_de": "Eine imposante Gestalt trägt eine Spur urzeitlicher Macht.",
+      "kind": "positive",
+      "effects": {
+        "attribute:strength": 0.05
+      },
+      "weight": 1,
+      "species": [
+        "titanborn",
+        "cyclopes"
+      ]
+    },
+    {
+      "id": "lo_divine_disfavor",
+      "name": "Divine Disfavor",
+      "name_de": "Göttliche Ungnade",
+      "description": "A troubling omen weakens confidence.",
+      "description_de": "Ein beunruhigendes Omen schwächt das Selbstvertrauen.",
+      "kind": "negative",
+      "effects": {
+        "status_resistance": -0.035,
+        "crit": -0.015
+      },
+      "weight": 1
+    },
+    {
+      "id": "lo_heroic_hubris",
+      "name": "Heroic Hubris",
+      "name_de": "Heroische Hybris",
+      "description": "Audacity drives heroic feats and risky mistakes.",
+      "description_de": "Kühnheit treibt zu Heldentaten und riskanten Fehlern.",
+      "kind": "mixed",
+      "effects": {
+        "attack": 0.055,
+        "defense": -0.045
+      },
+      "weight": 1
+    },
+    {
+      "id": "lo_sacred_guest",
+      "name": "Sacred Guest",
+      "name_de": "Heiliger Gast",
+      "description": "Honors the promises of hospitality.",
+      "description_de": "Ehrt die Versprechen der Gastfreundschaft.",
+      "kind": "positive",
+      "effects": {
+        "team_synergy": 0.03,
+        "support_healing": 0.05
+      },
+      "weight": 1
+    },
+    {
+      "id": "lo_bronze_fatigue",
+      "name": "Bronze Fatigue",
+      "name_de": "Bronzeermüdung",
+      "description": "Ancient protective metal has become brittle.",
+      "description_de": "Uraltes schützendes Metall ist spröde geworden.",
+      "kind": "negative",
+      "effects": {
+        "defense": -0.06
+      },
+      "weight": 1,
+      "species": [
+        "divine_automata"
+      ]
+    },
+    {
+      "id": "lo_last_epic",
+      "name": "Last Epic",
+      "name_de": "Letztes Epos",
+      "description": "Fights most fiercely when songs seem about to end.",
+      "description_de": "Kämpft am heftigsten, wenn die Lieder zu enden scheinen.",
+      "kind": "mixed",
+      "effects": {
+        "last_ally_damage": 0.1,
+        "hp": -0.025
+      },
+      "weight": 1
+    }
+  ]
+}

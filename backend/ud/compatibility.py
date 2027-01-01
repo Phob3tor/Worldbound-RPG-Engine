@@ -23,10 +23,13 @@ def facts(state, faction=None):
     f=faction if faction is not None else faction_for(state,_peek("factions",{}))
     out={'faction':f,'species':state.get('species'),'subtype':state.get('subtype'),'class':state.get('archetype'),'group:faction':f}
     out.update({'group:'+k:v for k,v in state.get('groups',{}).items() if k!='faction'})
+    from .anatomy import definition_for
+    v=definition_for(state)
+    if v:out.update(anatomy=v['anatomy_id'],size=v['size_id'],movement=v['movement_ids'],habitat=v['habitat_ids'],taxon=v['taxon_id'],variant_kind=v['variant_kind'])
     return out
 
 def matching(when,identity):
-    return all(identity.get(field) in values for field,values in when.items())
+    return all(bool(set(identity.get(field))&set(values)) if isinstance(identity.get(field),list) else identity.get(field) in values for field,values in when.items())
 
 def evaluate(identity,target,identifiers,cfg):
     ids={identifiers} if isinstance(identifiers,str) else {x for x in identifiers if isinstance(x,str)}
@@ -50,15 +53,25 @@ def legal_group_choice(identity,cl,cfg,dimensions,supplied=None,seed=None):
     rules=[r for r in cfg.get("rules",[]) if r["target"]=="class"]
     involved={k[6:] for r in rules for k in r.get("when",{}) if k.startswith("group:") and k!="group:faction"}
     # Supplied groups also constrain selection according to member class lists.
-    dims=[d for d in dimensions if d["id"] in involved or d["id"] in supplied]
+    dims=[d for d in dimensions if d["id"] in involved or d["id"] in supplied or any(m.get("species") for m in d["members"])]
+    # Include predecessor dimensions of constrained axes; ordinary random
+    # groups remain assigned by groupings.groups_for, without Cartesian search.
+    need={d["id"] for d in dims}
+    while True:
+        prev=set(need)
+        for d in dimensions:
+            if d["id"] in need:need.update(d.get("distinct_from",[]))
+        if prev==need:break
+    dims=[d for d in dimensions if d["id"] in need]
+    from .groupings import member_eligible
     choices=[]
     for d in dims:
-        key=d["id"];members=[m for m in d["members"] if (not m.get("classes") or cl in m["classes"]) and (key in supplied and supplied[key]==m["id"] or key not in supplied and m.get("weight",1)>0)]
+        key=d["id"];members=[m for m in d["members"] if member_eligible(m,cl,identity.get("faction"),identity.get("species")) and (key in supplied and supplied[key]==m["id"] or key not in supplied and m.get("weight",1)>0)]
         if not members:return None
         if seed is not None:
             rng=random.Random(str(seed)+":"+key+":compatibility")
             members.sort(key=lambda m:rng.random()**(1/max(.001,m.get("weight",1))),reverse=True)
-        choices.append((key,[m["id"] for m in members]))
+        choices.append((key,[m["id"] for m in members],d.get("distinct_from",[])))
     attempts=0
     def visit(i,fact,g):
         nonlocal attempts
@@ -70,8 +83,9 @@ def legal_group_choice(identity,cl,cfg,dimensions,supplied=None,seed=None):
             for rule in rules:
                 if matching(rule.get("when",{}),fact):w*=rule.get("weights",{}).get(cl,1)
             return (g,min(w,1e9)) if w>0 else None
-        key,vals=choices[i]
+        key,vals,distinct=choices[i]
         for v in vals:
+            if any(v==g.get(k,fact.get("group:"+k)) for k in distinct):continue
             res=visit(i+1,{**fact,"group:"+key:v},{**g,key:v})
             if res is not None:return res
         return None
@@ -82,25 +96,35 @@ def group_choice(state,overrides):
     dims=_peek("groupings",[])
     if not dims:return {}
     f=faction_for(state,_peek("factions",{}))
-    identity={"faction":f,"group:faction":f,"species":state.get("species"),"subtype":state.get("subtype"),"class":state["archetype"]}
+    identity=facts(state,f)
     v=legal_group_choice(identity,state["archetype"],cfg,dims,overrides.get("groups",{}),state.get("seed"))
     if v is None:raise ValueError("No compatible secondary grouping")
     return v[0]
 
-def candidates(faction,subtype=None,*,data=None,groups=None):
-    if data is None:data={k:_peek(k,{} if k!='classes' else []) for k in ('classes','species','compatibility','groupings')}
+def candidates(faction,subtype=None,*,data=None,groups=None,only_class=None):
+    if data is None:data={k:_peek(k,{} if k!='classes' else []) for k in ('classes','species','compatibility','groupings','anatomy')}
     profiles=data.get('species',{});p=profiles.get(faction,{})
     base=p.get('allowed_classes',[x['id'] for x in data['classes']])
     cfg=data.get('compatibility',{});out={}
-    for cl in base:
+    from .anatomy import allowed_class,variant,config as anatomy_config
+    v=variant(faction,subtype,data) if anatomy_config(data) else None
+    static={"faction":faction,"species":p.get("species"),"subtype":subtype,"group:faction":faction}
+    if v:static.update(anatomy=v["anatomy_id"],size=v["size_id"],movement=v["movement_ids"],habitat=v["habitat_ids"],taxon=v["taxon_id"],variant_kind=v["variant_kind"])
+    # Avoid scanning unrelated subtype rules for every candidate. Conditions
+    # on class and not-yet-selected secondary groupings are still evaluated
+    # by the existing bounded group solver.
+    cfg={**cfg,"rules":[r for r in cfg.get("rules",[]) if r["target"]=="class" and matching({k:vals for k,vals in r.get("when",{}).items() if k in static},static)]}
+    for cl in ([only_class] if only_class is not None and only_class in base else [] if only_class is not None else base):
+        if not allowed_class(faction,subtype,cl,data):continue
         identity={'faction':faction,'species':p.get('species'),'subtype':subtype,'class':cl,'group:faction':faction}
+        if v:identity.update(anatomy=v['anatomy_id'],size=v['size_id'],movement=v['movement_ids'],habitat=v['habitat_ids'],taxon=v['taxon_id'],variant_kind=v['variant_kind'])
         identity.update({'group:'+k:v for k,v in (groups or {}).items() if k!='faction'})
         selection=legal_group_choice(identity,cl,cfg,data.get("groupings",[]),groups)
         if selection is not None:out[cl]=selection[1]
     return out
 
 def matrix(data=None):
-    if data is None:data={k:_peek(k,{} if k!='classes' else []) for k in ('classes','factions','species','compatibility','groupings')}
+    if data is None:data={k:_peek(k,{} if k!='classes' else []) for k in ('classes','factions','species','compatibility','groupings','anatomy')}
     result={}
     for f in data['factions']['factions']:
         p=data.get('species',{}).get(f,{})
@@ -112,7 +136,7 @@ def matrix(data=None):
     return result
 
 def state_class_allowed(state,cl=None):
-    f=faction_for(state,_peek("factions",{}));return (cl or state['archetype']) in candidates(f,state.get('subtype'),groups=state.get('groups'))
+    f=faction_for(state,_peek("factions",{}));wanted=cl or state['archetype'];return wanted in candidates(f,state.get('subtype'),groups=state.get('groups'),only_class=wanted)
 
 def legacy_state(state):
     return not state.get('compatibility_version')
@@ -143,6 +167,9 @@ def validate(data):
     cl={x['id'] for x in data['classes']};ab={x['id'] for x in data['abilities']}
     profiles=data.get('species',{})
     known={'class':cl,'faction':set(data['factions']['factions']),'species':{p['species'] for p in profiles.values()},'subtype':{s['id'] for p in profiles.values() for s in p['subtypes']},**groups}
+    from .anatomy import known_requirements
+    anatomy_known=known_requirements(data)
+    if anatomy_known:known.update(anatomy=anatomy_known['anatomies'],size=anatomy_known['sizes'],movement=anatomy_known['movements'],habitat=anatomy_known['habitats'],taxon=anatomy_known['taxa'],variant_kind={'species','subspecies','breed'})
     gear=data.get('gear_rules',{});bases=gear.get('bases',{});base_ids=(set(bases)|{v for k,rows in bases.items() for x in rows for v in (x['id'],k+':'+x['id'])}) if isinstance(bases,dict) else {x['id'] for x in bases}
     graph=data['talents'];trees=graph.get('trees',[]) if graph.get('format')=='graph' else [dict(id=cls+'_'+x['id']) for cls,rows in graph.items() for x in rows]
     sm=data.get('summons',{});templates=sm.get('templates',{});summons=set(templates) if isinstance(templates,dict) else {x['id'] for x in templates}
@@ -167,10 +194,14 @@ def validate(data):
             for cls in ids:
                 profile=profiles.get(f,{})
                 fact={'class':cls,'faction':f,'group:faction':f,'species':profile.get('species'),'subtype':sub}
+                from .anatomy import variant,ability_allowed
+                av=variant(f,sub,data) if anatomy_known else None
+                if av:fact.update(anatomy=av['anatomy_id'],size=av['size_id'],movement=av['movement_ids'],habitat=av['habitat_ids'],taxon=av['taxon_id'],variant_kind=av['variant_kind'])
                 def eligible(a):
+                    if a['category']=='passive' or a['rank']!=1 or a['level']!=1:return False
                     for key,v in (('classes',cls),('factions',f),('species',profile.get('species')),('subtypes',sub)):
                         if a.get(key) and v not in a[key]:return False
-                    return a['category']!='passive' and a['rank']==1 and a['level']==1 and evaluate(fact,'ability',a['id'],cfg)
+                    return ability_allowed({'faction_id':f,'subtype':sub},a,data) and evaluate(fact,'ability',a['id'],cfg)
                 require(any(eligible(a) for a in data['abilities']),'No starting ability for '+f+'/'+cls)
     def walk(v):
         if isinstance(v,dict):

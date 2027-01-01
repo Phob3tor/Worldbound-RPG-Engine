@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Worldbound recruitment configuration within progression.json",
+  "type": "object",
+  "required": ["rarity_probabilities"],
+  "properties": {
+    "rarity_probabilities": {
+      "description": "One row per declared token type, one numeric weight per defined rarity rank. Engine validates total 100 and legal positive ranks.",
+      "type": "object",
+      "minProperties": 1,
+      "maxProperties": 40,
+      "additionalProperties": {
+        "type": "object",
+        "minProperties": 1,
+        "maxProperties": 40,
+        "propertyNames": {"pattern": "^[1-9][0-9]*$"},
+        "additionalProperties": {"type": "number", "minimum": 0, "maximum": 100, "multipleOf": 0.000000001}
+      }
+    },
+    "notes": {
+      "type": "array",
+      "maxItems": 20,
+      "items": {"type": "string", "minLength": 1, "maxLength": 500}
+    }
+  },
+  "additionalProperties": false
+}

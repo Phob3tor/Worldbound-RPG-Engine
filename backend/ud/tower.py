@@ -85,7 +85,7 @@ def opponents(info):
         cl=pattern[i%len(pattern)]
         b=foundation((seed+7919*i)%2147483648,"custom",{"rank":info["rank"],"archetype":cl})
         b["level"]=info["level"];state=finalize(b,local_bio(b));equip_enemy(state)
-        name=state["identity"]["first_name"]+" "+state["identity"]["last_name"]
+        name=(state["identity"]["first_name"]+" "+state["identity"]["last_name"]).strip()
         rows.append({"id":None,"name":name,"state":state,"portrait":None})
     return rows
 

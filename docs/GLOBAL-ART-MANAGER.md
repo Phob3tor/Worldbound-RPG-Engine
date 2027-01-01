@@ -1,0 +1,20 @@
+# Global installation art manager (Worldbound 2.0)
+
+[Artstyle Rule Manager (1.18)](ARTSTYLE-RULES.md)
+
+The world-selection screen can generate canonical world art before any game account exists. It uses the installation's operator settings, not a profile. No profile, token balance, roster, personal media or account preferences are created or queried by this manager.
+
+## Default access and optional protection
+By default, the manager is accessible on the login screen without a profile or key. Everyone who can reach the application can manage shared artwork, so keep an open installation on a trusted local network. To opt in to protection, set **WB_ART_REQUIRE_OPERATOR_KEY=true** and a strong **WB_ART_OPERATOR_KEY** (at least 12 characters) in the installation environment, then recreate the Docker service. A strong existing UD_SETUP_KEY is an alternative if the separate operator key is unset. A key alone does not enable protection. The protected operator login uses an HttpOnly, SameSite=Strict, short-lived signed cookie and never uses a game login cookie. Mutating API requests require the existing custom header in both modes. A changed operator key invalidates previous protected sessions.
+
+Open **Global image management** on world selection, unlock only if optional protection is enabled, choose the installation-approved local ComfyUI connection and test it. Available choices are Docker host, managed ComfyUI container, same-host loopback, and explicitly labeled mock (no inference). A trusted installer can additionally set WB_ART_COMFY_URL to a specific approved ComfyUI endpoint. The web API cannot set arbitrary remote URLs or endpoints.
+
+## Generate
+Select one or multiple worlds and categories: preview covers, enemy/boss portraits, backgrounds, icons, or all. Missing-only is the default. Existing module illustrations remain on disk and generated replacements are never requested implicitly. The explicit replacement checkbox and confirmation permit changing canonical generated art; old immutable image variants remain available to existing profile/battle snapshots. If another queue changes an asset while the operator job is running, the operator job skips that asset safely.
+
+Choose per-world style overrides (or inherit each module's default) and the installation's image model/resolution. Configuration is independent of every account. Unconfigured profiles inherit the canonical installation art; explicit pinned/profile style selections retain their own variants. The normal account Asset Manager remains available.
+
+The global queue persists in the installation data folder's global-art.json. It runs in the same serial background worker as ordinary account image queues, uses actual workflow validation and JPEG storage, is restartable, and persists known ComfyUI prompt IDs before waiting. A lost or ambiguous submission is not silently repeated; retry it explicitly. Closing the window does not stop the queue. Pause waits for the current asset, cancellation does not interrupt a shared ComfyUI server, and replacement checks the original source again before publishing. ETA is measured from completed images rather than invented, and remains unknown before enough information exists. Retry normally retains the plan's snapped settings; API callers can set use_current_settings explicitly when retrying failed jobs. Large plans can be split by world and category (limit 60,000 canonical targets per plan). The public API returns only the current module-cover image; other artwork inventory/image routes follow the configured global manager access policy.
+
+## Verification
+`PYTHONPATH=backend .venv/bin/pytest -q tests/test_global_art.py` tests immutable canonical variants, concurrent modification and restart semantics. `bash tests/run_global_art_http.sh` exercises the actual application and independent mock ComfyUI against a temporary copy of the modules. Mock output is visibly labeled and not genuine inference. No real GPU or generated live artwork is included.

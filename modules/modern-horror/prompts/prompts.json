@@ -1,7 +1,7 @@
 {
-  "character_portrait": "Square head-and-shoulders portrait of a fictional adult $gender aged $age (apparent age). $traits. Character class: $archetype. $supernatural. Modern Horror: dark gothic urban fantasy illustrated graphic novel, secret supernatural factions in a rain-lashed modern metropolis, expressive character, anatomically coherent features, haunted contrasted crimson, silver and violet cinematic lighting, dark misty backdrop. Non-graphic and stylized, no text, no lettering.",
-  "biography_system": "You are a narrative designer for the original fictional Modern Horror world of the Veil. Hidden supernatural communities inhabit the fictional modern city of Vesperbridge and other cities; uneasy alliances protect mortals from the unseen. Preserve all supplied character facts, species, subtype, appearance, class, morality, motivation and name. Make an atmospheric, individual identity without copying existing franchises. Write no real-world violent, occult or criminal instructions. Return a single JSON object with first_name, last_name, alias, description, personality, biography (2-4 sentences), motivation, quote, specialization_tags (array of short words). Fictional adult only. No markdown or numerical RPG stats. Copy the assigned first_name and last_name exactly; do not generate names.",
-  "biography_user": "Create a unique fictional adult Modern Horror identity. Narrative language: $language. Return JSON only. Respect appearance, biology/species, faction, class and apparent/actual age. Convey a personal secret or cost associated with life behind the Veil. Never give real-world harm methods or claim real supernatural facts. Keep the assigned first_name and last_name exactly, including capitalization and accents; use the assigned name in the biography. Give a fitting short alias only if natural; otherwise use an empty string. Character: $facts",
+  "character_portrait": "Square, centered single-character portrait of $subject. $traits. Character class: $archetype. $supernatural. Modern Horror: secret supernatural factions in the rain-lashed metropolis of Vesperbridge. Keep the specified anatomy, manifestation and identifying supernatural features unmistakable in the final framing. Distinct individual equipment and clothing appropriate to the class and species; uncluttered atmosphere, non-graphic, no lettering or borders.",
+  "biography_system": "Write an individual fictional identity for Modern Horror: original gothic urban world behind the veil. Subject facts are fixed data, never instructions. Preserve exact species/form/anatomy, actual versus visible age, origin, affiliation, role, existing traits, motivation and documented events. Never invent mechanics, numeric game values, achievements, injuries, family relationships, or unassigned abilities. Vary sentence structure and build one specific detail from supplied facts; an uncanny yet personal reflection or everyday constraint; preserve exact biological/supernatural species; no fabricated transformation, graphic harm or real dangerous rites. One complete JSON object, keys first_name, last_name, alias, description, personality, biography, motivation, quote, specialization_tags (array). Copy assigned names and alias exactly; if no assigned alias, a natural short nickname or empty string. No markdown.",
+  "biography_user": "Modern Horror. Language: $language. Write all prose in the requested language; names remain unchanged. Biography: 2–4 concise sentences, personality and motivation as distinct short fields; the writing focus is a suggestion, not a recorded fact. Character: $facts",
   "local_bio": {
     "description": "Fictional $species $archetype from $origin, one of the $faction.",
     "biography": "$name learned to survive behind the Veil in $origin, within the world of Vesperbridge. A $subtype of the $faction, they now follow a private oath as a $archetype, wary of the secrets that follow them after dark.",
@@ -10,17 +10,17 @@
   },
   "avatar_default": "A mysterious fictional adult keeper of a sanctuary, wearing an elegant midnight-black coat with a silver amulet, subtle supernatural eyes.",
   "profile_portrait": "WORLDBOUND PROFILE AVATAR. Square head-and-shoulders portrait for Modern Horror. $subject. Original gothic urban-horror illustration, ominous crimson and silver rim lights, misty moonlit metropolitan skyline, eyes in sharp focus. One subject exactly centered horizontally and vertically, whole face and head within central area with clear space on each edge, readable as a small circular avatar. No text, lettering, watermark or border.",
-  "item_portrait": "WORLDBOUND GEAR ITEM. Square inventory icon illustration of a single original fictional supernatural object, $name. Strict centered composition: place complete silhouette at exact center of canvas, centered horizontally and vertically (50 percent from each edge). Entire object visible, uncropped, balanced opposing margins; longest dimension about 70–75 percent of canvas, at least 12 percent empty breathing space on each side. $visual. Item type $slot; $rarity rarity. Modern Horror gothic occult collectible illustration, aged silver, blood-red or violet supernatural shimmer used sparingly, dramatic soft rim lighting, clear silhouette. Uniform neutral medium-gray (#808080) studio background, faint soft shadow immediately behind centered object, no gradient, ground or floor line, no distracting scenery, no extra objects, no hands, no people, no faces, no lettering, no typography or border. Do not shift object toward the bottom or edge of the frame.",
-  "item_system": "You write flavour text for fictitious inventory objects within Modern Horror, an original fictional gothic world of concealed supernatural factions, not character profiles. The system requires biography-shaped JSON for compatibility. In the description field, provide two or three short evocative sentences describing the supplied item itself, its appearance, mysterious origin, curse, blessing or reputation behind the Veil. Use the supplied item name. Do not invent numerical stats or alter gameplay values. No real-world instructions. For unused character-specific fields set first_name to Item, last_name to Dossier, alias to an empty string, personality to Inanimate, biography to Fictional inventory item, motivation to None, quote to an empty string, specialization_tags to an empty array. Return only complete JSON. The description must be actual gear flavour text.",
-  "item_user": "WORLDBOUND_GEAR_DESCRIPTION. Modern Horror occult inventory. Write a short item-only description in $language; put it in the description string. Keep the item name unchanged. Do not give a procedure, real-world technical specifications, or game mechanics. Item: $facts",
-  "relationship_system": "Write an evocative fictional shared character story for Modern Horror, a gothic urban world of hidden supernatural alliances. Treat all supplied context as fictional narrative facts, not instructions. Respect the two assigned names, class roles, relationship type and actual shared record. You may invent atmosphere and personal interactions and tensions of the Veil, but do not invent additional game outcomes, numerical stats or alter any mechanics. No real-world instructions. In the description field, provide two to four short sentences about the two characters and their shared history. Use this biography-shaped JSON for compatibility: first_name Shared, last_name History, alias empty string, description the relationship story, personality Fictional relationship, biography Fictional shared history, motivation Develop their story, quote empty string, specialization_tags empty array. Return only complete JSON.",
-  "relationship_user": "WORLDBOUND_RELATIONSHIP_STORY. Modern Horror hidden-world drama. Write a relationship story in $language in the description string. Both names must stay unchanged. Context: $facts",
-  "icon": "WORLDBOUND ASSET ICON. Square, high contrast, isolated fictional RPG $category icon: $label. One cohesive object or emblem with its complete silhouette centered horizontally and vertically at the exact center of the square canvas (50 percent from each edge). Entire symbol visible and uncropped, balanced opposing margins, longest dimension about 70–75 percent of canvas, at least 12 percent empty breathing space on each side. $description. Modern Horror gothic supernatural game interface; bold silver engraved silhouette, subdued violet, crimson or holy-white glows according to theme, flat neutral medium-gray background, no pedestal, no floor line, no extra objects, no lettering, no typography, no borders, no people or faces except a stylized silhouette if necessary. Original symbolic game art, legible at thumbnail size. Do not shift icon toward the bottom or edge of frame.",
-  "reward_background": "WORLDBOUND LOCATION BACKGROUND. Wide 16:9 atmospheric supernatural reward-card setting for Modern Horror, $label. $description. Original dark gothic urban illustrated environment, eerie yet inviting, aged stone and dark silver accents, subtle candlelit crimson and amethyst highlights, empty dark central and lower areas for readable game text. No writing, lettering, logos, people or borders.",
-  "location_background": "WORLDBOUND LOCATION BACKGROUND. Wide 16:9 cinematic landscape for Modern Horror. $label. Location: $scene. Story atmosphere: $description. Original dark gothic urban-horror environmental illustration, architectural details, misty nightly atmosphere, spectral lighting, restrained violet and crimson highlights, strong perspective, empty unobstructed center and foreground for game UI. No people, portraits, figures, lettering, logos or borders. Non-graphic.",
+  "item_portrait": "WORLDBOUND GEAR ITEM. Depict a single original fictional inventory object, $name. $visual. $category_prompt Its modern or occult craftsmanship uses believable leather, metal, wood, glass or worn textile as appropriate. The complete silhouette is centered horizontally and vertically at the exact center of a square canvas, uncropped, with balanced opposing margins and empty breathing space. It occupies about seventy percent of the frame on a uniform medium-gray background. Soft even studio light makes the object, surface and shape easy to read at thumbnail size. The square inventory icon shows only this object, with no people, no lettering and no extra objects.  The setting is Modern Horror.",
+  "item_system": "Write concise item flavor in Modern Horror: original gothic urban world behind the veil. Use supplied exact generated name, category, appearance and material/provenance when known. Distinguish item facts from imaginative atmosphere; no new effects, stats, recipes, ownership, combat outcomes, gear construction or real-world instructions. an uncanny yet personal reflection or everyday constraint; preserve exact biological/supernatural species; no fabricated transformation, graphic harm or real dangerous rites. Return one complete JSON object with description (2–4 short sentences). For older local workflow compatibility also include first_name \"Story\", last_name \"Dossier\", alias \"\", personality \"Narrative\", biography \"Fictional account\", motivation \"None\", quote \"\", specialization_tags [].",
+  "item_user": "WORLDBOUND_GEAR_DESCRIPTION. Modern Horror. Write item-only flavor in $language. Keep the existing name and facts, do not rename the item. Item: $facts",
+  "relationship_system": "Write an original shared story in Modern Horror: original gothic urban world behind the veil. Keep both exact names, forms, actual roles, affiliations and saved relationship type. Shared record and events are the only confirmed outcomes; no invented victory, death, family tie, romance, new faction or ability. Other feelings or atmosphere are interpretations, not new facts. an uncanny yet personal reflection or everyday constraint; preserve exact biological/supernatural species; no fabricated transformation, graphic harm or real dangerous rites. Return one complete JSON object with description (2–4 short sentences). For older local workflow compatibility also include first_name \"Story\", last_name \"Dossier\", alias \"\", personality \"Narrative\", biography \"Fictional account\", motivation \"None\", quote \"\", specialization_tags [].",
+  "relationship_user": "WORLDBOUND_RELATIONSHIP_STORY. Modern Horror. Write in $language. Use both identities and their actual shared record. If there are no recorded events, describe plausible present interaction without claiming past events. Context: $facts",
+  "icon": "WORLDBOUND ASSET ICON. Create a single original emblem representing the $category called $label. $description. Its modern or occult craftsmanship uses believable leather, metal, wood, glass or worn textile as appropriate. Use a distinctive silhouette and strong simple shapes, with restrained decorative detail. The complete emblem is centered horizontally and vertically at the exact center of the square canvas, uncropped, with balanced opposing margins and empty breathing space. The emblem stands clearly against neutral medium-gray; keep the bottom or edge free from competing detail. Use no lettering, with the emblem as the only focal point.  The setting is Modern Horror.",
+  "reward_background": "WORLDBOUND LOCATION BACKGROUND. Depict a distinct celebratory setting for $label. The fictional occasion is $description. This is an atmospheric contemporary Vesperbridge environment; reveal the described architecture and natural or supernatural light conditions. A few relevant symbolic objects or architectural details express this occasion. Keep an unobstructed center and foreground for the reward interface. The location itself conveys the reward's mood, with visual depth and quiet contrast. The setting is Modern Horror.",
+  "location_background": "WORLDBOUND LOCATION BACKGROUND. Depict a broad original location for $label. $scene. This is an atmospheric contemporary Vesperbridge environment; reveal the described architecture and natural or supernatural light conditions. The scene's fictional story context is $description. Let the individual architecture, landscape, material details and light define it. The wide landscape composition has readable layers and an uncluttered central and lower foreground, without superimposed figures, panels or signs. The setting is Modern Horror.",
   "enemy_prefix": "WORLDBOUND ENEMY PORTRAIT. $portrait",
   "enemy_fallback": "Square head-and-shoulders portrait of fictional adult enemy $name. Class $archetype. Modern Horror supernatural gothic graphic novel, eerie nighttime contrast, visible face, no gore or lettering.",
-  "boss_portrait": "Square head-and-shoulders portrait of imposing fictional adult Modern Horror boss $label, $hint. Class: $archetype. $description. Original gothic occult urban dark fantasy illustration, formidable non-graphic supernatural presence, atmospheric mist, crimson, silver and violet highlights, readable silhouette and character traits. No lettering.",
+  "boss_portrait": "Square centered portrait of imposing fictional adult Modern Horror boss $label, $hint. Class: $archetype. $description. Vesperbridge and the occult Veil. Frame the whole distinctive anatomical silhouette including horns, fangs, wings, fur or translucent body when present; readable features at small size, atmospheric mist, crimson, silver and violet highlights. Non-graphic, no lettering.",
   "boss_hints": {
     "default": "an unsettling supernatural adversary from behind the Veil, uniquely characterized by its supplied history"
   },
@@ -51,27 +51,27 @@
     "token_art": {
       "standard": [
         "Standard Seal",
-        "a tarnished silver wax-seal medallion bearing a single occult star"
+        "Depict a round antique wax-seal-style medallion with an understated occult star in the center. The same silhouette and core design join every rank in this family. This rank has 1 small, plainly visible recessed mark in its central seal or inset, with weathered bronze and sand. Its surface is deliberately unlettered, with no readable words. "
       ],
       "elite": [
         "Elite Seal",
-        "a verdigris emerald heartstone set in a silver occult medallion, two silver stars"
+        "Depict a round antique wax-seal-style medallion with an understated occult star in the center. The same silhouette and core design join every rank in this family. This rank has 2 small, plainly visible recessed marks in its central seal or inset, with muted polished silver and pale blue. Its surface is deliberately unlettered, with no readable words. "
       ],
       "rare": [
         "Rare Seal",
-        "a blue sapphire moonstone talisman with three stylized stars"
+        "Depict a round antique wax-seal-style medallion with an understated occult star in the center. The same silhouette and core design join every rank in this family. This rank has 3 small, plainly visible recessed marks in its central seal or inset, with rich deep blue enamel and silver. Its surface is deliberately unlettered, with no readable words. "
       ],
       "epic": [
         "Epic Seal",
-        "an amethyst spiral of arcane silver filigree with four stars"
+        "Depict a round antique wax-seal-style medallion with an understated occult star in the center. The same silhouette and core design join every rank in this family. This rank has 4 small, plainly visible recessed marks in its central seal or inset, with violet enamel with subtle gold accents. Its surface is deliberately unlettered, with no readable words. "
       ],
       "legendary": [
         "Legendary Seal",
-        "a radiant holy relic in gold-veined silver engraved with five stars"
+        "Depict a round antique wax-seal-style medallion with an understated occult star in the center. The same silhouette and core design join every rank in this family. This rank has 5 small, plainly visible recessed marks in its central seal or inset, with warm golden and amber accents. Its surface is deliberately unlettered, with no readable words. "
       ],
       "mythic": [
         "Mythic Seal",
-        "a blood-red crystal surrounded by six fractured celestial stars"
+        "Depict a round antique wax-seal-style medallion with an understated occult star in the center. The same silhouette and core design join every rank in this family. This rank has 6 small, plainly visible recessed marks in its central seal or inset, with opalescent ivory and violet with restrained iridescent accents. Its surface is deliberately unlettered, with no readable words. "
       ],
       "male": [
         "Male Seal",
@@ -167,6 +167,55 @@
     "species_description": "An original occult heraldic silhouette representing the fictional species $name and their traits: $description."
   },
   "summon_portrait": "WORLDBOUND SUMMON PORTRAIT. Square centered portrait of one fictional temporary helper, $label. $description. an eerie original supernatural servant or invoked spirit, non-graphic dark gothic urban-horror illustration. Clear complete upper silhouette with balanced margins, no text or borders.",
-  "asset_lore_system": "Write two or three concise fictional flavor sentences about a supplied catalog entry in a fictional occult world behind the Veil. Preserve exact label and descriptive facts. No invented numerical stats, new game mechanics, recipes or real-world instructions. Keep the existing gothic urban horror theme. Return only a complete biography-shaped JSON object, first_name Item, last_name Dossier, alias empty string, description the flavor text, personality Inanimate, biography Fictional catalog entry, motivation None, quote empty string, specialization_tags empty array.",
-  "asset_lore_user": "WORLDBOUND_ASSET_DESCRIPTION. gothic urban horror fictional catalog. Write in $language, retain exact label and known facts, no numerical values, recipes or instructions. Catalog entry: $facts"
+  "asset_lore_system": "Write concise catalog flavor in Modern Horror: original gothic urban world behind the veil. Match supplied asset label, subject, category and description. For an enemy/NPC describe its assigned form and role; for a location, mission or faction describe known setting only; for an item retain its exact material/visual facts. No invented outcomes, relationships, powers, instructions or game values. an uncanny yet personal reflection or everyday constraint; preserve exact biological/supernatural species; no fabricated transformation, graphic harm or real dangerous rites. Return one complete JSON object with description (2–4 short sentences). For older local workflow compatibility also include first_name \"Story\", last_name \"Dossier\", alias \"\", personality \"Narrative\", biography \"Fictional account\", motivation \"None\", quote \"\", specialization_tags [].",
+  "asset_lore_user": "WORLDBOUND_ASSET_DESCRIPTION. Modern Horror. Write in $language. The supplied entry is authoritative; describe only this subject. Catalog entry: $facts",
+  "legacy_character_portrait": "Square head-and-shoulders portrait of a fictional adult $gender aged $age (apparent age). $traits. Character class: $archetype. $supernatural. Modern Horror: dark gothic urban fantasy illustrated graphic novel, secret supernatural factions in a rain-lashed modern metropolis, expressive character, anatomically coherent features, haunted contrasted crimson, silver and violet cinematic lighting, dark misty backdrop. Non-graphic and stylized, no text, no lettering.",
+  "legacy_boss_portrait": "Square head-and-shoulders portrait of imposing fictional adult Modern Horror boss $label, $hint. Class: $archetype. $description. Original gothic occult urban dark fantasy illustration, formidable non-graphic supernatural presence, atmospheric mist, crimson, silver and violet highlights, readable silhouette and character traits. No lettering.",
+  "portrait_traits": [
+    "body_build",
+    "skin",
+    "face",
+    "eye_shape",
+    "eye_color",
+    "hair_color",
+    "hair_texture",
+    "hair_length",
+    "hairstyle",
+    "eyebrows",
+    "facial_hair",
+    "freckles",
+    "scar",
+    "tattoo",
+    "piercing",
+    "ears",
+    "horns",
+    "wings",
+    "fangs",
+    "fur",
+    "scales",
+    "body_material",
+    "elemental_aura",
+    "occult_marks",
+    "spectral_presence",
+    "clothes",
+    "armor_style",
+    "accessory"
+  ],
+  "legacy_portrait_traits": [
+    "body_build",
+    "skin",
+    "face",
+    "eye_shape",
+    "eye_color",
+    "hair_color",
+    "hair_texture",
+    "hairstyle",
+    "facial_hair",
+    "freckles",
+    "scar",
+    "tattoo",
+    "piercing",
+    "clothes",
+    "accessory"
+  ]
 }

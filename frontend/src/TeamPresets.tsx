@@ -5,7 +5,7 @@ import {t as tr} from './i18n';
 import './TeamPresets.css';
 
 export type SavedTeam={
- id:string,name:string,power:number,
+ id:string,name:string,power:number,favorite?:boolean,unavailable?:{id:string,name?:string,reason:string}[],
  data:{members:string[],formation:Record<string,string>,description?:string,strategy?:string,image?:string},
  characters:{id:string,name:string,archived?:boolean,deleted?:boolean,enemy?:boolean}[]
 };
@@ -19,7 +19,7 @@ const normalizedFormation=(formation:Record<string,string>,members:string[])=>Ob
 
 function available(t:SavedTeam,exclude:string[]){
  const ids=t.data.members;
- return ids.length>=1&&ids.length<=5&&new Set(ids).size===ids.length&&!ids.some(id=>exclude.includes(id))&&t.characters.length===ids.length&&
+ return !t.unavailable?.length&&ids.length>=1&&ids.length<=5&&new Set(ids).size===ids.length&&!ids.some(id=>exclude.includes(id))&&t.characters.length===ids.length&&
   ids.every(id=>t.characters.some(c=>c.id===id&&!c.archived&&!c.deleted&&!c.enemy));
 }
 export function TeamPresets({selected,names,exclude,options}:{selected:string[],names:Record<string,string>,exclude:string[],options:PresetOptions}){
@@ -55,7 +55,7 @@ export function TeamPresets({selected,names,exclude,options}:{selected:string[],
   <div className="team-preset-controls">
    <label>{tr('Load team preset')}<select aria-label={tr('Load team preset')} value={current?loaded:''} onChange={e=>select(e.target.value)} disabled={busy}>
     <option value="">{tr('Select a preset')}</option>
-    {teams.map(t=><option key={t.id} value={t.id} disabled={!available(t,exclude)}>{t.name} · {t.data.members.length}/5{!available(t,exclude)?' · '+tr('Unavailable'):''}</option>)}
+    {teams.map(t=><option key={t.id} value={t.id} disabled={!available(t,exclude)}>{t.favorite?"★ ":""}{t.name} · {t.data.members.length}/5 · {tr("Power")} {t.power}{!available(t,exclude)?' · '+tr('Unavailable'):''}</option>)}
    </select></label>
    {canSave&&<label>{tr('Preset name')}<input aria-label={tr('Preset name')} value={name} onChange={e=>N(e.target.value)} maxLength={100} disabled={busy}/></label>}
   </div>

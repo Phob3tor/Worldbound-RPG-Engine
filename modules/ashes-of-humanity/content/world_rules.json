@@ -1,0 +1,4375 @@
+{
+  "default_scene": "settlement_gate",
+  "legacy_campaign_anchor": null,
+  "legacy_campaign_expansion": null,
+  "boss_tiers": {
+    "street": {
+      "label": "Local Threat",
+      "rank_bonus": 0,
+      "level_bonus": 0,
+      "minions": 1,
+      "hp": 1.0,
+      "attack": 1.0,
+      "reward": 28
+    },
+    "elite": {
+      "label": "Elite Threat",
+      "rank_bonus": 1,
+      "level_bonus": 15,
+      "minions": 2,
+      "hp": 1.15,
+      "attack": 1.03,
+      "reward": 55
+    },
+    "legendary": {
+      "label": "Extinction Threat",
+      "rank_bonus": 2,
+      "level_bonus": 35,
+      "minions": 3,
+      "hp": 1.3,
+      "attack": 1.07,
+      "reward": 95
+    }
+  },
+  "raid_modifiers": {
+    "reinforced": {
+      "name": "Reinforced Scrap Armor",
+      "description": "All opponents start with 12% additional defense.",
+      "stat": "defense",
+      "side": "B",
+      "factor": 1.12
+    },
+    "fortified": {
+      "name": "Improvised Guard",
+      "description": "All opponents start with a barrier worth 10% of maximum health.",
+      "shield": 0.1,
+      "side": "B"
+    },
+    "fast_enemy": {
+      "name": "Alert Response",
+      "description": "Opponent initiative is increased by 15%.",
+      "stat": "initiative",
+      "side": "B",
+      "factor": 1.15
+    },
+    "pressure": {
+      "name": "Resource Pressure",
+      "description": "Opponent attack is increased by 10%.",
+      "stat": "attack",
+      "side": "B",
+      "factor": 1.1
+    },
+    "charged": {
+      "name": "Survivor Coordination",
+      "description": "Challengers begin inspired for two turns.",
+      "status": "inspired",
+      "side": "A"
+    },
+    "drained": {
+      "name": "Resource Interference",
+      "description": "Challengers lose 1 opening action point.",
+      "ap": -1,
+      "side": "A"
+    },
+    "supply": {
+      "name": "Emergency Barrier",
+      "description": "Challengers gain a barrier worth 10% of maximum health.",
+      "shield": 0.1,
+      "side": "A"
+    },
+    "slow_field": {
+      "name": "Difficult Terrain",
+      "description": "Challenger initiative is reduced by 10%.",
+      "stat": "initiative",
+      "side": "A",
+      "factor": 0.9
+    },
+    "toxic_haze": {
+      "name": "Toxic Haze",
+      "description": "Challengers begin poisoned for two turns.",
+      "status": "poisoned",
+      "side": "A"
+    },
+    "exposed_enemy": {
+      "name": "Exposed Defenses",
+      "description": "Opponents begin exposed for two turns.",
+      "status": "exposed",
+      "side": "B"
+    }
+  },
+  "tower": {
+    "total": 40,
+    "set_id": "last_frontier_set",
+    "set_name": "Last Frontier Equipment",
+    "bands": [
+      [
+        "Sanctuary Gate Trial",
+        "Cross Sanctuary Gate in a series of progressively harder survivor encounters.",
+        2,
+        6,
+        4,
+        3,
+        "normal",
+        "settlement_gate"
+      ],
+      [
+        "Dust Road Trial",
+        "Cross Dust Road in a series of progressively harder survivor encounters.",
+        3,
+        24,
+        5,
+        4,
+        "normal",
+        "dust_road"
+      ],
+      [
+        "Abandoned Metro Trial",
+        "Cross Abandoned Metro in a series of progressively harder survivor encounters.",
+        4,
+        45,
+        6,
+        4,
+        "hard",
+        "abandoned_metro"
+      ],
+      [
+        "Spore Grove Trial",
+        "Cross Spore Grove in a series of progressively harder survivor encounters.",
+        5,
+        70,
+        6,
+        5,
+        "hard",
+        "spore_grove"
+      ],
+      [
+        "Ruined Factory Trial",
+        "Cross Ruined Factory in a series of progressively harder survivor encounters.",
+        6,
+        96,
+        7,
+        5,
+        "hard",
+        "ruined_factory"
+      ],
+      [
+        "Helix Research Lab Trial",
+        "Cross Helix Research Lab in a series of progressively harder survivor encounters.",
+        6,
+        126,
+        6,
+        5,
+        "expert",
+        "helix_lab"
+      ],
+      [
+        "Machine Factory Trial",
+        "Cross Machine Factory in a series of progressively harder survivor encounters.",
+        6,
+        150,
+        0,
+        5,
+        "expert",
+        "machine_factory"
+      ],
+      [
+        "The Last Frontier Trial",
+        "Cross The Last Frontier in a series of progressively harder survivor encounters.",
+        6,
+        150,
+        0,
+        5,
+        "expert",
+        "last_frontier"
+      ]
+    ],
+    "compositions": [
+      [
+        "sentinel",
+        "gunslinger",
+        "combat_medic",
+        "field_commander",
+        "engineer"
+      ],
+      [
+        "mechanic",
+        "beast_handler",
+        "saboteur",
+        "chemist"
+      ],
+      [
+        "mutant_brawler",
+        "biohazard_specialist",
+        "marauder",
+        "tech_hunter",
+        "survivalist"
+      ],
+      [
+        "heavy_gunner",
+        "wasteland_ranger",
+        "sentinel",
+        "scout",
+        "combat_medic"
+      ],
+      [
+        "survivor",
+        "scavenger",
+        "outrider",
+        "wasteland_ranger"
+      ]
+    ],
+    "milestone_tokens": {
+      "5": "elite",
+      "10": "rare",
+      "15": "epic",
+      "20": "legendary",
+      "25": "legendary",
+      "30": "mythic",
+      "35": "mythic",
+      "40": "mythic"
+    },
+    "scaling": {
+      "after_floor": 30,
+      "step": 0.035,
+      "round_limit": 55,
+      "late_after": 25,
+      "late_round_limit": 70,
+      "promotion_base": 10,
+      "promotion_per_floor": 2,
+      "milestone_bonus": 20,
+      "milestone_per_floor": 1,
+      "training_bonus": 8,
+      "xp_base": 90,
+      "xp_per_floor": 5,
+      "milestone_xp": 80,
+      "early_gear_count": 1,
+      "late_gear_count": 2,
+      "gear_after_floor": 20
+    }
+  },
+  "bounty": {
+    "set_id": "wasteland_warrant_set",
+    "set_name": "Wasteland Warrant Gear",
+    "tiers": {
+      "street": {
+        "label": "Survival Warrant",
+        "description": "Challenge a local group disputing access to a recovered record.",
+        "rank": [
+          2,
+          3
+        ],
+        "level": [
+          10,
+          22
+        ],
+        "size": 3,
+        "difficulty": "normal",
+        "multiplier": 1.06,
+        "round_limit": 50,
+        "promotion": 35,
+        "training": 45,
+        "xp": 180,
+        "gear_count": 1,
+        "token": "standard"
+      },
+      "veteran": {
+        "label": "Frontier Warrant",
+        "description": "Challenge a coordinated crew with experienced survivors.",
+        "rank": [
+          4,
+          5
+        ],
+        "level": [
+          35,
+          58
+        ],
+        "size": 4,
+        "difficulty": "hard",
+        "multiplier": 1.1,
+        "round_limit": 60,
+        "promotion": 75,
+        "training": 95,
+        "xp": 340,
+        "gear_count": 2,
+        "token": "elite"
+      },
+      "legendary": {
+        "label": "Legendary Warrant",
+        "description": "Overcome a renowned coalition competing for rare archived records.",
+        "rank": [
+          6,
+          6
+        ],
+        "level": [
+          82,
+          120
+        ],
+        "size": 5,
+        "difficulty": "expert",
+        "multiplier": 1.18,
+        "round_limit": 70,
+        "promotion": 140,
+        "training": 170,
+        "xp": 650,
+        "gear_count": 2,
+        "token": "rare"
+      }
+    },
+    "adjectives": [
+      "Dust",
+      "Iron",
+      "Rust",
+      "Black",
+      "Frontier",
+      "Silent",
+      "Hollow",
+      "Ash"
+    ],
+    "nouns": [
+      "Scouts",
+      "Survivors",
+      "Wardens",
+      "Envoys",
+      "Surveyors",
+      "Couriers",
+      "Guardians",
+      "Seekers"
+    ],
+    "backgrounds": [
+      "sanctuary",
+      "settlement_gate",
+      "dust_road",
+      "collapsed_highway",
+      "abandoned_metro",
+      "overgrown_city",
+      "overgrown_hospital",
+      "toxic_forest",
+      "irradiated_quarry",
+      "snowy_ridge",
+      "flooded_city",
+      "ruined_port",
+      "launch_complex",
+      "helix_lab",
+      "military_ruins",
+      "ghost_town",
+      "abandoned_station",
+      "scrapyard",
+      "market",
+      "machine_factory"
+    ],
+    "lead_classes": [
+      "sentinel",
+      "marauder",
+      "wasteland_ranger",
+      "tech_hunter",
+      "field_commander"
+    ]
+  },
+  "expeditions": [
+    {
+      "id": "ruin_exploration",
+      "name": "Ruin Exploration",
+      "description": "Survey abandoned structures and return civic archive fragments.",
+      "background": "overgrown_city",
+      "kind": "ruin_exploration",
+      "seconds": 900,
+      "rank": 1,
+      "level": 1,
+      "size": 1,
+      "reward": {
+        "promotion": 3,
+        "training": 5,
+        "materials": {
+          "scrap": 2,
+          "metal": 2,
+          "components": 2
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "supply_run",
+      "name": "Supply Run",
+      "description": "Help independent settlements exchange essential supplies.",
+      "background": "market",
+      "kind": "supply_run",
+      "seconds": 2700,
+      "rank": 1,
+      "level": 5,
+      "size": 2,
+      "reward": {
+        "promotion": 4,
+        "training": 6,
+        "materials": {
+          "food": 3,
+          "water": 3,
+          "fuel": 3
+        },
+        "tokens": {}
+      },
+      "vehicle": {
+        "required_roles": [
+          "driver",
+          "quartermaster"
+        ],
+        "min_vehicle_level": 1,
+        "min_quality": 1,
+        "success_chance": 0.96,
+        "xp": 50,
+        "member_xp": 35,
+        "events": [
+          "survivors",
+          "abandoned_camp",
+          "dust_storm"
+        ]
+      }
+    },
+    {
+      "id": "salvage_operation",
+      "name": "Salvage Operation",
+      "description": "Recover usable materials from sorted industrial salvage.",
+      "background": "scrapyard",
+      "kind": "salvage_operation",
+      "seconds": 7200,
+      "rank": 2,
+      "level": 15,
+      "size": 2,
+      "reward": {
+        "promotion": 11,
+        "training": 16,
+        "materials": {
+          "scrap": 9,
+          "metal": 9,
+          "components": 9,
+          "electronics": 9
+        },
+        "tokens": {
+          "standard": 1
+        }
+      },
+      "vehicle": {
+        "required_roles": [
+          "driver",
+          "mechanic"
+        ],
+        "min_vehicle_level": 2,
+        "min_quality": 1,
+        "success_chance": 0.94,
+        "xp": 90,
+        "member_xp": 65,
+        "events": [
+          "technology",
+          "vehicle_damage",
+          "abandoned_camp"
+        ]
+      }
+    },
+    {
+      "id": "medical_recovery",
+      "name": "Medical Recovery",
+      "description": "Recover preserved medical records and sealed supplies.",
+      "background": "overgrown_hospital",
+      "kind": "medical_recovery",
+      "seconds": 10800,
+      "rank": 2,
+      "level": 20,
+      "size": 2,
+      "reward": {
+        "promotion": 16,
+        "training": 22,
+        "materials": {
+          "medical_supplies": 13,
+          "water": 13,
+          "food": 13
+        },
+        "tokens": {
+          "standard": 1
+        }
+      },
+      "vehicle": {
+        "required_roles": [
+          "driver",
+          "medic"
+        ],
+        "min_vehicle_level": 3,
+        "min_quality": 1,
+        "success_chance": 0.93,
+        "xp": 110,
+        "member_xp": 80,
+        "events": [
+          "survivors",
+          "abandoned_camp",
+          "biological"
+        ]
+      }
+    },
+    {
+      "id": "research_expedition",
+      "name": "Research Expedition",
+      "description": "Catalog samples and intact records with independent researchers.",
+      "background": "helix_lab",
+      "kind": "research_expedition",
+      "seconds": 14400,
+      "rank": 3,
+      "level": 25,
+      "size": 3,
+      "reward": {
+        "promotion": 20,
+        "training": 28,
+        "materials": {
+          "research_data": 16,
+          "biomass": 16,
+          "electronics": 16
+        },
+        "tokens": {
+          "standard": 1,
+          "elite": 1
+        }
+      },
+      "vehicle": {
+        "required_roles": [
+          "driver",
+          "researcher"
+        ],
+        "min_vehicle_level": 4,
+        "min_quality": 2,
+        "success_chance": 0.91,
+        "xp": 130,
+        "member_xp": 95,
+        "events": [
+          "technology",
+          "biological",
+          "underground_ruins"
+        ]
+      }
+    },
+    {
+      "id": "underground_exploration",
+      "name": "Underground Exploration",
+      "description": "Document old tunnels and recover archived supplies.",
+      "background": "underground_city",
+      "kind": "underground_exploration",
+      "seconds": 21600,
+      "rank": 3,
+      "level": 30,
+      "size": 3,
+      "reward": {
+        "promotion": 28,
+        "training": 39,
+        "materials": {
+          "scrap": 22,
+          "components": 22,
+          "rare_alloys": 22
+        },
+        "tokens": {
+          "standard": 1,
+          "elite": 1
+        }
+      },
+      "vehicle": {
+        "required_roles": [
+          "driver",
+          "scout"
+        ],
+        "min_vehicle_level": 5,
+        "min_quality": 2,
+        "success_chance": 0.9,
+        "xp": 150,
+        "member_xp": 110,
+        "events": [
+          "underground_ruins",
+          "abandoned_camp",
+          "vehicle_damage"
+        ]
+      }
+    },
+    {
+      "id": "abandoned_city_survey",
+      "name": "Abandoned City Survey",
+      "description": "Record surviving community infrastructure and material inventories.",
+      "background": "overgrown_city",
+      "kind": "abandoned_city_survey",
+      "seconds": 28800,
+      "rank": 3,
+      "level": 38,
+      "size": 3,
+      "reward": {
+        "promotion": 37,
+        "training": 51,
+        "materials": {
+          "research_data": 29,
+          "components": 29,
+          "electronics": 29
+        },
+        "tokens": {
+          "standard": 1,
+          "elite": 1
+        }
+      },
+      "vehicle": {
+        "required_roles": [
+          "driver",
+          "scout",
+          "researcher"
+        ],
+        "min_vehicle_level": 6,
+        "min_quality": 2,
+        "success_chance": 0.9,
+        "xp": 182,
+        "member_xp": 134,
+        "events": [
+          "survivors",
+          "technology",
+          "biological"
+        ]
+      }
+    },
+    {
+      "id": "convoy_escort",
+      "name": "Convoy Escort",
+      "description": "Support a peaceful supply convoy linking independent settlements.",
+      "background": "dust_road",
+      "kind": "convoy_escort",
+      "seconds": 43200,
+      "rank": 4,
+      "level": 45,
+      "size": 3,
+      "reward": {
+        "promotion": 51,
+        "training": 70,
+        "materials": {
+          "fuel": 39,
+          "food": 39,
+          "water": 39,
+          "metal": 39
+        },
+        "tokens": {
+          "standard": 1,
+          "elite": 1
+        }
+      },
+      "vehicle": {
+        "required_roles": [
+          "driver",
+          "quartermaster",
+          "commander"
+        ],
+        "min_vehicle_level": 8,
+        "min_quality": 3,
+        "success_chance": 0.89,
+        "xp": 210,
+        "member_xp": 155,
+        "events": [
+          "survivors",
+          "dust_storm",
+          "vehicle_damage"
+        ]
+      }
+    },
+    {
+      "id": "technology_recovery",
+      "name": "Technology Recovery",
+      "description": "Recover independent technical archives from a preserved old-world depot.",
+      "background": "lost_data_center",
+      "kind": "technology_recovery",
+      "seconds": 64800,
+      "rank": 4,
+      "level": 50,
+      "size": 3,
+      "reward": {
+        "promotion": 71,
+        "training": 97,
+        "materials": {
+          "research_data": 53,
+          "rare_alloys": 53,
+          "electronics": 53,
+          "energy_cells": 53
+        },
+        "tokens": {
+          "standard": 1,
+          "elite": 1,
+          "rare": 1
+        }
+      },
+      "vehicle": {
+        "required_roles": [
+          "driver",
+          "mechanic",
+          "researcher"
+        ],
+        "min_vehicle_level": 10,
+        "min_quality": 3,
+        "success_chance": 0.88,
+        "xp": 230,
+        "member_xp": 170,
+        "events": [
+          "technology",
+          "underground_ruins",
+          "vehicle_damage"
+        ]
+      },
+      "settlement_requirement": {
+        "building": "communications_tower",
+        "level": 2
+      }
+    },
+    {
+      "id": "rescue_mission",
+      "name": "Rescue Mission",
+      "description": "Assist isolated survivors in returning to a safe community.",
+      "background": "flooded_city",
+      "kind": "rescue_mission",
+      "seconds": 32400,
+      "rank": 3,
+      "level": 35,
+      "size": 3,
+      "reward": {
+        "promotion": 39,
+        "training": 54,
+        "materials": {
+          "food": 30,
+          "water": 30,
+          "medical_supplies": 30
+        },
+        "tokens": {
+          "standard": 1,
+          "elite": 1
+        }
+      },
+      "vehicle": {
+        "required_roles": [
+          "driver",
+          "medic",
+          "scout"
+        ],
+        "min_vehicle_level": 6,
+        "min_quality": 2,
+        "success_chance": 0.92,
+        "xp": 170,
+        "member_xp": 125,
+        "events": [
+          "survivors",
+          "vehicle_damage",
+          "abandoned_camp"
+        ]
+      }
+    },
+    {
+      "id": "settlement_contact",
+      "name": "Settlement Contact",
+      "description": "Exchange records with a remote settlement beyond the ridge.",
+      "background": "snowy_ridge",
+      "kind": "settlement_contact",
+      "seconds": 3600,
+      "rank": 1,
+      "level": 8,
+      "size": 2,
+      "reward": {
+        "promotion": 6,
+        "training": 8,
+        "materials": {
+          "food": 5,
+          "water": 5,
+          "components": 5
+        },
+        "tokens": {}
+      },
+      "vehicle": {
+        "required_roles": [
+          "driver",
+          "commander"
+        ],
+        "min_vehicle_level": 1,
+        "min_quality": 1,
+        "success_chance": 0.97,
+        "xp": 62,
+        "member_xp": 44,
+        "events": [
+          "survivors",
+          "abandoned_camp",
+          "dust_storm"
+        ]
+      }
+    },
+    {
+      "id": "contaminated_zone_survey",
+      "name": "Contaminated Zone Survey",
+      "description": "Study an altered environment from a safe research protocol and recover sealed samples.",
+      "background": "contaminated_complex",
+      "kind": "contaminated_zone_survey",
+      "seconds": 86400,
+      "rank": 4,
+      "level": 55,
+      "size": 3,
+      "reward": {
+        "promotion": 90,
+        "training": 124,
+        "materials": {
+          "biomass": 66,
+          "research_data": 66,
+          "rare_alloys": 66,
+          "medical_supplies": 66
+        },
+        "tokens": {
+          "standard": 1,
+          "elite": 1,
+          "rare": 1
+        }
+      },
+      "vehicle": {
+        "required_roles": [
+          "driver",
+          "researcher",
+          "medic"
+        ],
+        "min_vehicle_level": 12,
+        "min_quality": 4,
+        "success_chance": 0.86,
+        "xp": 250,
+        "member_xp": 185,
+        "events": [
+          "biological",
+          "technology",
+          "dust_storm",
+          "vehicle_damage"
+        ]
+      },
+      "settlement_requirement": {
+        "building": "communications_tower",
+        "level": 3
+      }
+    }
+  ],
+  "challenges": {
+    "limited_name": "Restricted Survival Trial",
+    "limited_description": "Win an exhibition with no recruit above four stars.",
+    "allegiance_name": "United Survivors",
+    "allegiance_description": "Include at least two recruits of the featured species.",
+    "daily": {
+      "rank": 4,
+      "level": 40,
+      "size": 3,
+      "difficulty": "hard",
+      "round_limit": 65,
+      "strong_resistance": 0.52,
+      "weak_resistance": -0.22,
+      "reward": {
+        "promotion": 85,
+        "training": 105,
+        "xp": 350,
+        "gear_count": 2,
+        "tokens": {
+          "elite": 1
+        },
+        "materials": {
+          "fuel": 4,
+          "electronics": 3,
+          "metal": 4
+        }
+      }
+    },
+    "weekly": {
+      "limited": {
+        "rank": 3,
+        "level": 28,
+        "size": 4,
+        "difficulty": "hard",
+        "restriction": {
+          "max_rank": 4
+        }
+      },
+      "allegiance": {
+        "rank": 4,
+        "level": 42,
+        "size": 4,
+        "difficulty": "hard",
+        "restriction": {
+          "min_faction": 2
+        }
+      },
+      "round_limit": 70,
+      "reward": {
+        "promotion": 110,
+        "training": 145,
+        "xp": 550,
+        "gear_count": 2,
+        "tokens": {
+          "rare": 1
+        },
+        "materials": {
+          "research_data": 5,
+          "biomass": 5,
+          "rare_alloys": 4
+        }
+      },
+      "rotations": {
+        "limited": [
+          {
+            "name": "Greenhorn Trial",
+            "description": "Win without recruits above four stars.",
+            "restriction": {
+              "max_rank": 4
+            }
+          },
+          {
+            "name": "Emergency Drill",
+            "description": "Complete a combat simulation without Combat Medics.",
+            "restriction": {
+              "excluded_classes": [
+                "combat_medic"
+              ]
+            }
+          },
+          {
+            "name": "Light Force",
+            "description": "Win without using heavy armor.",
+            "restriction": {
+              "excluded_gear_categories": [
+                "heavy_armor"
+              ]
+            }
+          },
+          {
+            "name": "Technical Support",
+            "description": "Include one Mechanic.",
+            "restriction": {
+              "required_classes": [
+                "mechanic"
+              ]
+            }
+          }
+        ],
+        "allegiance": [
+          {
+            "name": "Shared Heritage",
+            "description": "Include at least two recruits of the featured species.",
+            "restriction": {
+              "min_faction": 2,
+              "featured_faction": true
+            }
+          },
+          {
+            "name": "Species Specialist",
+            "description": "All recruits belong to the featured species.",
+            "restriction": {
+              "only_faction": true,
+              "featured_faction": true
+            }
+          },
+          {
+            "name": "United Communities",
+            "description": "Include at least three different species.",
+            "restriction": {
+              "min_distinct_factions": 3
+            }
+          }
+        ]
+      }
+    }
+  },
+  "quests": {
+    "daily_groups": [
+      [
+        {
+          "id": "d_victories",
+          "name": "Survival Order: Rewarded victories",
+          "metric": "wins",
+          "target": 2,
+          "label": "Rewarded victories",
+          "reward": {
+            "training": 5,
+            "promotion": 0,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {
+              "medical_supplies": 1,
+              "scrap": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_arena",
+          "name": "Survival Order: Survival Arena victories",
+          "metric": "arena",
+          "target": 2,
+          "label": "Survival Arena victories",
+          "reward": {
+            "training": 6,
+            "promotion": 0,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {
+              "medical_supplies": 1,
+              "scrap": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_campaign",
+          "name": "Survival Order: Wasteland Chronicles victories",
+          "metric": "campaign",
+          "target": 1,
+          "label": "Wasteland Chronicles victories",
+          "reward": {
+            "training": 6,
+            "promotion": 2,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {
+              "medical_supplies": 1,
+              "scrap": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ],
+      [
+        {
+          "id": "d_kills",
+          "name": "Survival Order: Enemies defeated in rewarded victories",
+          "metric": "kills",
+          "target": 4,
+          "label": "Enemies defeated in rewarded victories",
+          "reward": {
+            "training": 6,
+            "promotion": 0,
+            "tokens": {},
+            "materials": {
+              "components": 4,
+              "metal": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_damage",
+          "name": "Survival Order: Team damage in rewarded victories",
+          "metric": "damage",
+          "target": 700,
+          "label": "Team damage in rewarded victories",
+          "reward": {
+            "training": 7,
+            "promotion": 0,
+            "tokens": {},
+            "materials": {
+              "components": 3,
+              "metal": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_uses",
+          "name": "Survival Order: Ability activations in rewarded victories",
+          "metric": "uses",
+          "target": 10,
+          "label": "Ability activations in rewarded victories",
+          "reward": {
+            "training": 6,
+            "promotion": 0,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {
+              "metal": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ],
+      [
+        {
+          "id": "d_loot",
+          "name": "Survival Order: Combat loot items recovered",
+          "metric": "loot",
+          "target": 2,
+          "label": "Combat loot items recovered",
+          "reward": {
+            "training": 3,
+            "promotion": 0,
+            "tokens": {},
+            "materials": {
+              "components": 5,
+              "rare_alloys": 1,
+              "scrap": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_survival",
+          "name": "Survival Order: Survival victories",
+          "metric": "survival",
+          "target": 1,
+          "label": "Survival victories",
+          "reward": {
+            "training": 6,
+            "promotion": 0,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {
+              "scrap": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_hard",
+          "name": "Survival Order: Hard or Expert victories",
+          "metric": "hard",
+          "target": 1,
+          "label": "Hard or Expert victories",
+          "reward": {
+            "training": 5,
+            "promotion": 3,
+            "tokens": {},
+            "materials": {
+              "components": 4,
+              "scrap": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ]
+    ],
+    "weekly_groups": [
+      [
+        {
+          "id": "w_victories",
+          "name": "Survival Order: Rewarded victories",
+          "metric": "wins",
+          "target": 10,
+          "label": "Rewarded victories",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "components": 8,
+              "metal": 4
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_arena",
+          "name": "Survival Order: Survival Arena victories",
+          "metric": "arena",
+          "target": 7,
+          "label": "Survival Arena victories",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "components": 8,
+              "metal": 4
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_campaign",
+          "name": "Survival Order: Wasteland Chronicles victories",
+          "metric": "campaign",
+          "target": 5,
+          "label": "Wasteland Chronicles victories",
+          "reward": {
+            "training": 18,
+            "promotion": 6,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "components": 3,
+              "metal": 4
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        }
+      ],
+      [
+        {
+          "id": "w_kills",
+          "name": "Survival Order: Enemies defeated in rewarded victories",
+          "metric": "kills",
+          "target": 20,
+          "label": "Enemies defeated in rewarded victories",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "standard": 2
+            },
+            "materials": {
+              "rare_alloys": 3,
+              "fuel": 3,
+              "scrap": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_damage",
+          "name": "Survival Order: Team damage in rewarded victories",
+          "metric": "damage",
+          "target": 5000,
+          "label": "Team damage in rewarded victories",
+          "reward": {
+            "training": 20,
+            "promotion": 0,
+            "tokens": {
+              "standard": 2
+            },
+            "materials": {
+              "components": 6,
+              "fuel": 3,
+              "scrap": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_uses",
+          "name": "Survival Order: Ability activations in rewarded victories",
+          "metric": "uses",
+          "target": 50,
+          "label": "Ability activations in rewarded victories",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "fuel": 3,
+              "scrap": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        }
+      ],
+      [
+        {
+          "id": "w_loot",
+          "name": "Survival Order: Combat loot items recovered",
+          "metric": "loot",
+          "target": 10,
+          "label": "Combat loot items recovered",
+          "reward": {
+            "training": 12,
+            "promotion": 0,
+            "tokens": {},
+            "materials": {
+              "components": 10,
+              "rare_alloys": 3,
+              "medical_supplies": 5,
+              "electronics": 2
+            },
+            "gear_specs": [
+              {
+                "rank": 2,
+                "level": 1
+              }
+            ],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_survival",
+          "name": "Survival Order: Survival victories",
+          "metric": "survival",
+          "target": 3,
+          "label": "Survival victories",
+          "reward": {
+            "training": 15,
+            "promotion": 0,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "medical_supplies": 5,
+              "electronics": 2
+            },
+            "gear_specs": [
+              {
+                "rank": 2,
+                "level": 1
+              }
+            ],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_hard",
+          "name": "Survival Order: Hard or Expert victories",
+          "metric": "hard",
+          "target": 3,
+          "label": "Hard or Expert victories",
+          "reward": {
+            "training": 16,
+            "promotion": 5,
+            "tokens": {},
+            "materials": {
+              "components": 8,
+              "rare_alloys": 2,
+              "medical_supplies": 5,
+              "electronics": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        }
+      ],
+      [
+        {
+          "id": "w_boss",
+          "name": "Survival Order: Restricted Zone victories",
+          "metric": "boss",
+          "target": 1,
+          "label": "Restricted Zone victories",
+          "reward": {
+            "training": 15,
+            "promotion": 0,
+            "tokens": {
+              "rare": 1
+            },
+            "materials": {
+              "rare_alloys": 4,
+              "research_data": 3,
+              "biomass": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_raid",
+          "name": "Survival Order: Extinction Threat victories",
+          "metric": "raid",
+          "target": 1,
+          "label": "Extinction Threat victories",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "rare": 1
+            },
+            "materials": {
+              "energy_cells": 1,
+              "research_data": 3,
+              "biomass": 2,
+              "rare_alloys": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_tower",
+          "name": "Survival Order: Last Frontier first clears",
+          "metric": "tower",
+          "target": 3,
+          "label": "Last Frontier first clears",
+          "reward": {
+            "training": 16,
+            "promotion": 0,
+            "tokens": {
+              "rare": 1
+            },
+            "materials": {
+              "rare_alloys": 4,
+              "research_data": 3,
+              "biomass": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_extra",
+          "name": "Survival Order: Rewarded victories",
+          "metric": "wins",
+          "target": 15,
+          "label": "Rewarded victories",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "rare": 1
+            },
+            "materials": {
+              "components": 8,
+              "research_data": 3,
+              "biomass": 2,
+              "rare_alloys": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        }
+      ]
+    ],
+    "achievements": [
+      {
+        "id": "first_recruit",
+        "name": "First Survivor",
+        "metric": "roster",
+        "target": 1,
+        "label": "Recruits currently owned",
+        "reward": {
+          "training": 5,
+          "promotion": 0,
+          "tokens": {
+            "standard": 1
+          },
+          "materials": {
+            "medical_supplies": 3,
+            "metal": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "roster_10",
+        "name": "Growing Refuge",
+        "metric": "roster",
+        "target": 10,
+        "label": "Recruits currently owned",
+        "reward": {
+          "training": 10,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "medical_supplies": 3,
+            "metal": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "roster_30",
+        "name": "Full Registry",
+        "metric": "roster",
+        "target": 30,
+        "label": "Recruits currently owned",
+        "reward": {
+          "training": 15,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "medical_supplies": 3,
+            "metal": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "roster_100",
+        "name": "Sanctuary Defenders",
+        "metric": "roster",
+        "target": 100,
+        "label": "Recruits currently owned",
+        "reward": {
+          "training": 40,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "medical_supplies": 3,
+            "metal": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "rank_5",
+        "name": "Legendary Survivors",
+        "metric": "max_rank",
+        "target": 5,
+        "label": "Highest current recruit rank",
+        "reward": {
+          "training": 12,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "medical_supplies": 3,
+            "metal": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "rank_6",
+        "name": "Mythic Survivor",
+        "metric": "max_rank",
+        "target": 6,
+        "label": "Highest current recruit rank",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "medical_supplies": 3,
+            "metal": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "classes_6",
+        "name": "Mixed Disciplines",
+        "metric": "classes",
+        "target": 6,
+        "label": "Distinct recruit classes currently owned",
+        "reward": {
+          "training": 12,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "components": 8,
+            "medical_supplies": 3,
+            "metal": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "classes_12",
+        "name": "Every Discipline",
+        "metric": "classes",
+        "target": 20,
+        "label": "Distinct recruit classes currently owned",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "medical_supplies": 3,
+            "metal": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "generated_10",
+        "name": "Survivor Recruitment",
+        "metric": "generated",
+        "target": 10,
+        "label": "Successful recruit generations",
+        "reward": {
+          "training": 12,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "medical_supplies": 3,
+            "metal": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "generated_50",
+        "name": "Faces of the Wasteland",
+        "metric": "generated",
+        "target": 50,
+        "label": "Successful recruit generations",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "medical_supplies": 3,
+            "metal": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "wins_1",
+        "name": "First Response",
+        "metric": "wins",
+        "target": 1,
+        "label": "Rewarded victories",
+        "reward": {
+          "training": 8,
+          "promotion": 0,
+          "tokens": {
+            "standard": 1
+          },
+          "materials": {
+            "medical_supplies": 3,
+            "metal": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "wins_10",
+        "name": "Battle Veteran",
+        "metric": "wins",
+        "target": 10,
+        "label": "Rewarded victories",
+        "reward": {
+          "training": 16,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "medical_supplies": 3,
+            "metal": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "wins_50",
+        "name": "Acclaimed Community",
+        "metric": "wins",
+        "target": 50,
+        "label": "Rewarded victories",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "rare_alloys": 3,
+            "electronics": 2,
+            "components": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "wins_150",
+        "name": "Legends of Survival",
+        "metric": "wins",
+        "target": 150,
+        "label": "Rewarded victories",
+        "reward": {
+          "training": 40,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "energy_cells": 2,
+            "electronics": 2,
+            "components": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "arena_20",
+        "name": "Arena Champion",
+        "metric": "arena",
+        "target": 20,
+        "label": "Arena victories",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "electronics": 2,
+            "components": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "kills_100",
+        "name": "Unbroken Watch",
+        "metric": "kills",
+        "target": 100,
+        "label": "Enemies defeated in rewarded victories",
+        "reward": {
+          "training": 22,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "components": 15,
+            "rare_alloys": 3,
+            "electronics": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "damage_10000",
+        "name": "Frontier Force",
+        "metric": "damage",
+        "target": 10000,
+        "label": "Team damage in rewarded victories",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "electronics": 2,
+            "components": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "healing_5000",
+        "name": "Keeper of Life",
+        "metric": "healing",
+        "target": 5000,
+        "label": "Team healing in rewarded victories",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "electronics": 2,
+            "components": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "campaign_5",
+        "name": "First Shelter Solved",
+        "metric": "campaign_clear",
+        "target": 5,
+        "label": "Unique campaign missions cleared",
+        "reward": {
+          "training": 15,
+          "promotion": 7,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "electronics": 2,
+            "components": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "campaign_15",
+        "name": "Dust Road Investigation",
+        "metric": "campaign_clear",
+        "target": 15,
+        "label": "Unique campaign missions cleared",
+        "reward": {
+          "training": 30,
+          "promotion": 15,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "electronics": 2,
+            "components": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "campaign_19",
+        "name": "Across the Frontier",
+        "metric": "campaign_clear",
+        "target": 30,
+        "label": "Unique campaign missions cleared",
+        "reward": {
+          "training": 45,
+          "promotion": 24,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "electronics": 2,
+            "components": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "campaign_23",
+        "name": "A World Reborn",
+        "metric": "campaign_clear",
+        "target": 40,
+        "label": "Unique campaign missions cleared",
+        "reward": {
+          "training": 60,
+          "promotion": 35,
+          "tokens": {
+            "mythic": 1
+          },
+          "materials": {
+            "electronics": 2,
+            "components": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "boss_1",
+        "name": "First Restricted Zone",
+        "metric": "boss_clear",
+        "target": 1,
+        "label": "Boss tiers cleared",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "electronics": 2,
+            "components": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "boss_12",
+        "name": "Restricted Zone Specialist",
+        "metric": "boss_clear",
+        "target": 15,
+        "label": "Boss tiers cleared",
+        "reward": {
+          "training": 40,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "electronics": 2,
+            "components": 3
+          },
+          "gear_specs": [
+            {
+              "rank": 4,
+              "level": 20
+            }
+          ],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "raid_1",
+        "name": "First Extinction Threat",
+        "metric": "raid_clear",
+        "target": 1,
+        "label": "Unique raids cleared",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "rare_alloys": 4,
+            "electronics": 2,
+            "components": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "raid_4",
+        "name": "Extinction Threat Master",
+        "metric": "raid_clear",
+        "target": 8,
+        "label": "Unique raids cleared",
+        "reward": {
+          "training": 45,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "energy_cells": 2,
+            "electronics": 2,
+            "components": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "tower_5",
+        "name": "Beyond the Shelter",
+        "metric": "tower_floor",
+        "target": 5,
+        "label": "Highest Tower floor cleared",
+        "reward": {
+          "training": 15,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "electronics": 2,
+            "components": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "tower_20",
+        "name": "Frontier Traveler",
+        "metric": "tower_floor",
+        "target": 20,
+        "label": "Highest Tower floor cleared",
+        "reward": {
+          "training": 30,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "electronics": 2,
+            "components": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "tower_40",
+        "name": "The Final Frontier",
+        "metric": "tower_floor",
+        "target": 40,
+        "label": "Highest Tower floor cleared",
+        "reward": {
+          "training": 50,
+          "promotion": 0,
+          "tokens": {
+            "mythic": 1
+          },
+          "materials": {
+            "energy_cells": 3,
+            "fuel": 3,
+            "rare_alloys": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "expedition_1",
+        "name": "First Salvage Run",
+        "metric": "expedition_claims",
+        "target": 1,
+        "label": "Expeditions completed and claimed",
+        "reward": {
+          "training": 8,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "components": 5,
+            "fuel": 3,
+            "rare_alloys": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "expedition_10",
+        "name": "Seasoned Explorer",
+        "metric": "expedition_claims",
+        "target": 10,
+        "label": "Expeditions completed and claimed",
+        "reward": {
+          "training": 18,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "rare_alloys": 4,
+            "fuel": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "expedition_30",
+        "name": "The World's Paths",
+        "metric": "expedition_claims",
+        "target": 30,
+        "label": "Expeditions completed and claimed",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "energy_cells": 1,
+            "fuel": 3,
+            "rare_alloys": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "train_10",
+        "name": "First Survival Training",
+        "metric": "training_total",
+        "target": 10,
+        "label": "Training attribute allocations",
+        "reward": {
+          "training": 8,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "components": 4,
+            "fuel": 3,
+            "rare_alloys": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "train_100",
+        "name": "Training Expert",
+        "metric": "training_total",
+        "target": 100,
+        "label": "Training attribute allocations",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "fuel": 3,
+            "rare_alloys": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "promote_1",
+        "name": "Rising Survivor",
+        "metric": "promotions",
+        "target": 1,
+        "label": "Ranks gained through promotion",
+        "reward": {
+          "training": 12,
+          "promotion": 5,
+          "tokens": {
+            "standard": 1
+          },
+          "materials": {
+            "fuel": 3,
+            "rare_alloys": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "level_20",
+        "name": "Awakened Potential",
+        "metric": "max_level",
+        "target": 20,
+        "label": "Highest current recruit level",
+        "reward": {
+          "training": 15,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "fuel": 3,
+            "rare_alloys": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "level_50",
+        "name": "Wasteland Veteran",
+        "metric": "max_level",
+        "target": 50,
+        "label": "Highest current recruit level",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "fuel": 3,
+            "rare_alloys": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "level_100",
+        "name": "Master of the Sanctuary",
+        "metric": "max_level",
+        "target": 100,
+        "label": "Highest current recruit level",
+        "reward": {
+          "training": 40,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "fuel": 3,
+            "rare_alloys": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "talent_5",
+        "name": "Hidden Potential",
+        "metric": "talent_max",
+        "target": 5,
+        "label": "Talent points spent on one recruit",
+        "reward": {
+          "training": 15,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "components": 8,
+            "fuel": 3,
+            "rare_alloys": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "talent_15",
+        "name": "Master of Disciplines",
+        "metric": "talent_max",
+        "target": 15,
+        "label": "Talent points spent on one recruit",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "fuel": 3,
+            "rare_alloys": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "loot_10",
+        "name": "Salvage Collector",
+        "metric": "loot",
+        "target": 10,
+        "label": "Combat loot items recovered",
+        "reward": {
+          "training": 10,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "components": 8,
+            "rare_alloys": 4,
+            "fuel": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Equipment"
+      },
+      {
+        "id": "loot_50",
+        "name": "Stockpile Curator",
+        "metric": "loot",
+        "target": 50,
+        "label": "Combat loot items recovered",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "energy_cells": 2,
+            "fuel": 3,
+            "rare_alloys": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Equipment"
+      },
+      {
+        "id": "gear_upgrade_5",
+        "name": "Workshop Honor",
+        "metric": "gear_upgrade",
+        "target": 5,
+        "label": "Highest owned gear enhancement",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "rare_alloys": 6,
+            "fuel": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Equipment"
+      },
+      {
+        "id": "gear_set",
+        "name": "Complete Loadout",
+        "metric": "set_pieces",
+        "target": 3,
+        "label": "Matching set pieces equipped on one recruit",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "fuel": 3,
+            "rare_alloys": 2
+          },
+          "gear_specs": [
+            {
+              "rank": 3,
+              "level": 1
+            }
+          ],
+          "farm_marks": 3
+        },
+        "category": "Equipment"
+      }
+    ],
+    "login_rewards": [
+      {
+        "training": 5,
+        "promotion": 0,
+        "tokens": {
+          "standard": 1
+        },
+        "materials": {
+          "medical_supplies": 2
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 6,
+        "promotion": 0,
+        "tokens": {},
+        "materials": {
+          "components": 5,
+          "rare_alloys": 1,
+          "scrap": 4
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 8,
+        "promotion": 0,
+        "tokens": {
+          "standard": 1
+        },
+        "materials": {
+          "metal": 2
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 8,
+        "promotion": 3,
+        "tokens": {
+          "elite": 1
+        },
+        "materials": {
+          "components": 2
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 6,
+        "promotion": 0,
+        "tokens": {},
+        "materials": {
+          "fuel": 2
+        },
+        "gear_specs": [
+          {
+            "rank": 2,
+            "level": 1
+          }
+        ]
+      },
+      {
+        "training": 10,
+        "promotion": 0,
+        "tokens": {
+          "rare": 1
+        },
+        "materials": {
+          "rare_alloys": 2,
+          "scrap": 2,
+          "electronics": 2
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 15,
+        "promotion": 0,
+        "tokens": {
+          "epic": 1
+        },
+        "materials": {
+          "energy_cells": 1,
+          "biomass": 2,
+          "rare_alloys": 2
+        },
+        "gear_specs": []
+      }
+    ],
+    "rotation_salt": "ashes-of-humanity-survival"
+  },
+  "enabled_modes": [
+    "arena",
+    "roster",
+    "sandbox",
+    "training",
+    "campaign",
+    "survival",
+    "scenario",
+    "boss",
+    "raid",
+    "tower",
+    "bounty",
+    "daily_boss",
+    "weekly_challenge"
+  ],
+  "scene_conditions": {},
+  "relationships": {
+    "labels": {
+      "Acquaintances": "Settlement Acquaintances",
+      "Friends": "Trusted Survivors",
+      "Rivals": "Community Rivals",
+      "Teammates": "Expedition Team"
+    },
+    "contexts": [
+      {
+        "id": "travel",
+        "name": "Shared Expedition"
+      },
+      {
+        "id": "old_treaty",
+        "name": "Shared Settlement Accord"
+      },
+      {
+        "id": "friends",
+        "name": "Friends"
+      },
+      {
+        "id": "rivals",
+        "name": "Rivals"
+      },
+      {
+        "id": "mentor",
+        "name": "Mentor and Trainee"
+      },
+      {
+        "id": "shared_lore",
+        "name": "Shared Research"
+      },
+      {
+        "id": "homeland",
+        "name": "Shared Settlement"
+      },
+      {
+        "id": "expedition",
+        "name": "Fellow Explorers"
+      }
+    ],
+    "bonuses": {
+      "Friends": {
+        "defense": 0.03,
+        "initiative": 0.02
+      },
+      "Rivals": {
+        "attack": 0.03
+      }
+    },
+    "training_routes": [
+      "research_expedition",
+      "settlement_contact"
+    ]
+  },
+  "expedition_vehicles": {
+    "enabled": true,
+    "name": "Convoy Vehicles",
+    "singular": "Vehicle",
+    "starter_type": "wasteland_buggy",
+    "max_level": 30,
+    "max_owned": 10,
+    "stats_labels": {
+      "durability": "Frame Integrity",
+      "speed": "Speed",
+      "maneuver": "Mobility",
+      "cargo": "Cargo Capacity",
+      "crew": "Crew Capacity",
+      "armament": "Protection Rating"
+    },
+    "types": [
+      {
+        "id": "wasteland_buggy",
+        "name": "Wasteland Buggy",
+        "description": "A small repaired open transport suited to local salvage runs.",
+        "portrait_prompt": "Single complete fictional civilian wasteland buggy with patched panels, rugged tires, open cabin and dusty road, grounded side view",
+        "quality": 1,
+        "min_level": 1,
+        "cost": {
+          "promotion": 0,
+          "materials": {
+            "scrap": 0,
+            "metal": 0,
+            "components": 0,
+            "fuel": 0,
+            "electronics": 0
+          }
+        },
+        "stats": {
+          "durability": 30,
+          "speed": 70,
+          "maneuver": 78,
+          "cargo": 22,
+          "crew": 3,
+          "armament": 15
+        }
+      },
+      {
+        "id": "motorbike",
+        "name": "Motorbike",
+        "description": "A compact fast transport for a single scout and partner.",
+        "portrait_prompt": "Single complete rugged fictional motorbike with worn paint, salvaged luggage and muted color, no rider",
+        "quality": 2,
+        "min_level": 2,
+        "cost": {
+          "promotion": 15,
+          "materials": {
+            "scrap": 10,
+            "metal": 5,
+            "components": 3,
+            "fuel": 2,
+            "electronics": 1
+          }
+        },
+        "stats": {
+          "durability": 25,
+          "speed": 86,
+          "maneuver": 89,
+          "cargo": 14,
+          "crew": 2,
+          "armament": 10
+        }
+      },
+      {
+        "id": "reinforced_pickup",
+        "name": "Reinforced Pickup",
+        "description": "A versatile repaired transport with useful cargo capacity.",
+        "portrait_prompt": "Single complete refurbished pickup with practical protective panels, weathered gray steel body and empty cargo bed",
+        "quality": 2,
+        "min_level": 3,
+        "cost": {
+          "promotion": 25,
+          "materials": {
+            "scrap": 16,
+            "metal": 8,
+            "components": 5,
+            "fuel": 4,
+            "electronics": 2
+          }
+        },
+        "stats": {
+          "durability": 45,
+          "speed": 66,
+          "maneuver": 70,
+          "cargo": 45,
+          "crew": 4,
+          "armament": 22
+        }
+      },
+      {
+        "id": "armored_transport",
+        "name": "Armored Transport",
+        "description": "A heavy protected personnel transport for risky expeditions.",
+        "portrait_prompt": "Single complete fictional civilian armored carrier with repaired protective panels and enclosed passenger cabin, no weapon focus",
+        "quality": 3,
+        "min_level": 5,
+        "cost": {
+          "promotion": 55,
+          "materials": {
+            "scrap": 25,
+            "metal": 12,
+            "components": 8,
+            "fuel": 6,
+            "electronics": 3
+          }
+        },
+        "stats": {
+          "durability": 70,
+          "speed": 51,
+          "maneuver": 54,
+          "cargo": 45,
+          "crew": 5,
+          "armament": 38
+        }
+      },
+      {
+        "id": "scavenger_truck",
+        "name": "Scavenger Truck",
+        "description": "A spacious salvage vehicle with a large recovered-material hold.",
+        "portrait_prompt": "Single complete weathered salvage truck with modular cargo bed and tidy repaired storage bins",
+        "quality": 3,
+        "min_level": 7,
+        "cost": {
+          "promotion": 67,
+          "materials": {
+            "scrap": 31,
+            "metal": 15,
+            "components": 10,
+            "fuel": 7,
+            "electronics": 3
+          }
+        },
+        "stats": {
+          "durability": 65,
+          "speed": 57,
+          "maneuver": 51,
+          "cargo": 75,
+          "crew": 5,
+          "armament": 30
+        }
+      },
+      {
+        "id": "mobile_workshop",
+        "name": "Mobile Workshop",
+        "description": "A workshop vehicle with extra cargo organization for mechanical tasks.",
+        "portrait_prompt": "Single complete boxy fictional mobile workshop on wheels, weathered panels and small closed equipment hatches",
+        "quality": 3,
+        "min_level": 8,
+        "cost": {
+          "promotion": 90,
+          "materials": {
+            "scrap": 45,
+            "metal": 22,
+            "components": 15,
+            "fuel": 11,
+            "electronics": 5
+          }
+        },
+        "stats": {
+          "durability": 72,
+          "speed": 47,
+          "maneuver": 47,
+          "cargo": 82,
+          "crew": 6,
+          "armament": 34
+        }
+      },
+      {
+        "id": "research_vehicle",
+        "name": "Research Vehicle",
+        "description": "An enclosed survey carrier for demanding environmental expeditions.",
+        "portrait_prompt": "Single complete civilian research vehicle with reinforced weathered housing, observation windows and sealed modular sensor panels",
+        "quality": 4,
+        "min_level": 10,
+        "cost": {
+          "promotion": 115,
+          "materials": {
+            "scrap": 52,
+            "metal": 26,
+            "components": 17,
+            "fuel": 13,
+            "electronics": 6
+          }
+        },
+        "stats": {
+          "durability": 79,
+          "speed": 62,
+          "maneuver": 64,
+          "cargo": 70,
+          "crew": 6,
+          "armament": 40
+        }
+      },
+      {
+        "id": "heavy_convoy_truck",
+        "name": "Heavy Convoy Truck",
+        "description": "A large transport with exceptional cargo capacity and protected crew space.",
+        "portrait_prompt": "Single complete heavy civilian convoy truck with battered steel exterior, protected cabin and spacious sealed cargo hold",
+        "quality": 5,
+        "min_level": 13,
+        "cost": {
+          "promotion": 165,
+          "materials": {
+            "scrap": 75,
+            "metal": 37,
+            "components": 25,
+            "fuel": 18,
+            "electronics": 9
+          }
+        },
+        "stats": {
+          "durability": 91,
+          "speed": 45,
+          "maneuver": 43,
+          "cargo": 96,
+          "crew": 7,
+          "armament": 52
+        }
+      },
+      {
+        "id": "all_terrain_scout",
+        "name": "All-Terrain Scout",
+        "description": "A rugged agile vehicle for rough geographic environments.",
+        "portrait_prompt": "Single complete original all-terrain civilian survey rover with sturdy broad tires, repaired body and practical windows",
+        "quality": 4,
+        "min_level": 12,
+        "cost": {
+          "promotion": 145,
+          "materials": {
+            "scrap": 60,
+            "metal": 30,
+            "components": 20,
+            "fuel": 15,
+            "electronics": 7
+          }
+        },
+        "stats": {
+          "durability": 70,
+          "speed": 79,
+          "maneuver": 85,
+          "cargo": 50,
+          "crew": 5,
+          "armament": 36
+        }
+      },
+      {
+        "id": "command_vehicle",
+        "name": "Mobile Command Vehicle",
+        "description": "A mature convoy carrier coordinating larger independent missions.",
+        "portrait_prompt": "Single complete large civilian mobile command vehicle with original reclaimed modular enclosure, subtle amber status lights and broad panoramic windows",
+        "quality": 6,
+        "min_level": 18,
+        "cost": {
+          "promotion": 220,
+          "materials": {
+            "scrap": 95,
+            "metal": 47,
+            "components": 31,
+            "fuel": 23,
+            "electronics": 11
+          }
+        },
+        "stats": {
+          "durability": 94,
+          "speed": 58,
+          "maneuver": 57,
+          "cargo": 88,
+          "crew": 9,
+          "armament": 62
+        }
+      }
+    ],
+    "slots": [
+      {
+        "id": "frame",
+        "name": "Protective Frame"
+      },
+      {
+        "id": "drive",
+        "name": "Drive Unit"
+      },
+      {
+        "id": "tires",
+        "name": "Terrain Support"
+      },
+      {
+        "id": "sensors",
+        "name": "Sensor Array"
+      },
+      {
+        "id": "cargo",
+        "name": "Cargo Module"
+      },
+      {
+        "id": "tools",
+        "name": "Workshop Tools"
+      },
+      {
+        "id": "protection",
+        "name": "Protective Measures"
+      },
+      {
+        "id": "fuel_system",
+        "name": "Fuel Storage"
+      }
+    ],
+    "equipment": [
+      {
+        "id": "scrap_frame",
+        "name": "Scrap Frame",
+        "slot": "frame",
+        "description": "Repaired protective frame.",
+        "min_level": 1,
+        "cost": {
+          "promotion": 8,
+          "materials": {
+            "scrap": 4,
+            "metal": 2,
+            "components": 1,
+            "fuel": 0
+          }
+        },
+        "bonuses": {
+          "durability": 8
+        }
+      },
+      {
+        "id": "alloy_frame",
+        "name": "Alloy Frame",
+        "slot": "frame",
+        "description": "Reinforced recovered metal frame.",
+        "min_level": 7,
+        "cost": {
+          "promotion": 26,
+          "materials": {
+            "scrap": 10,
+            "metal": 5,
+            "components": 7,
+            "fuel": 2
+          }
+        },
+        "bonuses": {
+          "durability": 18
+        }
+      },
+      {
+        "id": "repaired_drive",
+        "name": "Repaired Drive Unit",
+        "slot": "drive",
+        "description": "Practical recovered transport component.",
+        "min_level": 1,
+        "cost": {
+          "promotion": 8,
+          "materials": {
+            "scrap": 4,
+            "metal": 2,
+            "components": 1,
+            "fuel": 0
+          }
+        },
+        "bonuses": {
+          "speed": 7,
+          "maneuver": 3
+        }
+      },
+      {
+        "id": "efficient_drive",
+        "name": "Efficient Drive Unit",
+        "slot": "drive",
+        "description": "Advanced abstract transport upgrade.",
+        "min_level": 8,
+        "cost": {
+          "promotion": 29,
+          "materials": {
+            "scrap": 11,
+            "metal": 6,
+            "components": 8,
+            "fuel": 2
+          }
+        },
+        "bonuses": {
+          "speed": 14,
+          "maneuver": 10
+        }
+      },
+      {
+        "id": "terrain_tires",
+        "name": "Terrain Tires",
+        "slot": "tires",
+        "description": "Repaired rugged terrain support.",
+        "min_level": 2,
+        "cost": {
+          "promotion": 11,
+          "materials": {
+            "scrap": 5,
+            "metal": 3,
+            "components": 2,
+            "fuel": 0
+          }
+        },
+        "bonuses": {
+          "maneuver": 9
+        }
+      },
+      {
+        "id": "terrain_module",
+        "name": "Terrain Module",
+        "slot": "tires",
+        "description": "Rare upgraded terrain-support unit.",
+        "min_level": 10,
+        "cost": {
+          "promotion": 35,
+          "materials": {
+            "scrap": 13,
+            "metal": 7,
+            "components": 10,
+            "fuel": 3
+          }
+        },
+        "bonuses": {
+          "maneuver": 17,
+          "speed": 5
+        }
+      },
+      {
+        "id": "survey_array",
+        "name": "Survey Array",
+        "slot": "sensors",
+        "description": "Repaired independent survey sensor suite.",
+        "min_level": 2,
+        "cost": {
+          "promotion": 11,
+          "materials": {
+            "scrap": 5,
+            "metal": 3,
+            "components": 2,
+            "fuel": 0
+          }
+        },
+        "bonuses": {
+          "maneuver": 5,
+          "speed": 5
+        }
+      },
+      {
+        "id": "research_array",
+        "name": "Research Array",
+        "slot": "sensors",
+        "description": "Advanced preserved research module.",
+        "min_level": 9,
+        "cost": {
+          "promotion": 32,
+          "materials": {
+            "scrap": 12,
+            "metal": 6,
+            "components": 9,
+            "fuel": 3
+          }
+        },
+        "bonuses": {
+          "maneuver": 13,
+          "speed": 8
+        }
+      },
+      {
+        "id": "storage_crate",
+        "name": "Storage Crates",
+        "slot": "cargo",
+        "description": "Modular storage containers.",
+        "min_level": 1,
+        "cost": {
+          "promotion": 8,
+          "materials": {
+            "scrap": 4,
+            "metal": 2,
+            "components": 1,
+            "fuel": 0
+          }
+        },
+        "bonuses": {
+          "cargo": 9
+        }
+      },
+      {
+        "id": "protected_hold",
+        "name": "Protected Hold",
+        "slot": "cargo",
+        "description": "Spacious enclosed resource storage.",
+        "min_level": 9,
+        "cost": {
+          "promotion": 32,
+          "materials": {
+            "scrap": 12,
+            "metal": 6,
+            "components": 9,
+            "fuel": 3
+          }
+        },
+        "bonuses": {
+          "cargo": 20
+        }
+      },
+      {
+        "id": "repair_case",
+        "name": "Repair Case",
+        "slot": "tools",
+        "description": "A bounded workshop support upgrade.",
+        "min_level": 2,
+        "cost": {
+          "promotion": 11,
+          "materials": {
+            "scrap": 5,
+            "metal": 3,
+            "components": 2,
+            "fuel": 0
+          }
+        },
+        "bonuses": {
+          "durability": 8
+        }
+      },
+      {
+        "id": "advanced_workbench",
+        "name": "Advanced Workbench",
+        "slot": "tools",
+        "description": "Mobile recovery workshop support.",
+        "min_level": 10,
+        "cost": {
+          "promotion": 35,
+          "materials": {
+            "scrap": 13,
+            "metal": 7,
+            "components": 10,
+            "fuel": 3
+          }
+        },
+        "bonuses": {
+          "durability": 14,
+          "cargo": 4
+        }
+      },
+      {
+        "id": "weather_guard",
+        "name": "Weather Guard",
+        "slot": "protection",
+        "description": "Practical protective fittings.",
+        "min_level": 2,
+        "cost": {
+          "promotion": 11,
+          "materials": {
+            "scrap": 5,
+            "metal": 3,
+            "components": 2,
+            "fuel": 0
+          }
+        },
+        "bonuses": {
+          "durability": 8,
+          "armament": 4
+        }
+      },
+      {
+        "id": "environmental_guard",
+        "name": "Environmental Guard",
+        "slot": "protection",
+        "description": "Fictional protective environment rating.",
+        "min_level": 11,
+        "cost": {
+          "promotion": 38,
+          "materials": {
+            "scrap": 14,
+            "metal": 7,
+            "components": 11,
+            "fuel": 3
+          }
+        },
+        "bonuses": {
+          "durability": 19,
+          "armament": 6
+        }
+      },
+      {
+        "id": "fuel_canisters",
+        "name": "Fuel Storage Module",
+        "slot": "fuel_system",
+        "description": "Abstract extended carrying capacity for supplies.",
+        "min_level": 1,
+        "cost": {
+          "promotion": 8,
+          "materials": {
+            "scrap": 4,
+            "metal": 2,
+            "components": 1,
+            "fuel": 0
+          }
+        },
+        "bonuses": {
+          "speed": 5,
+          "cargo": 4
+        }
+      },
+      {
+        "id": "reserve_cells",
+        "name": "Reserve Energy Cells",
+        "slot": "fuel_system",
+        "description": "Rare recovered vehicle energy support module.",
+        "min_level": 10,
+        "cost": {
+          "promotion": 35,
+          "materials": {
+            "scrap": 13,
+            "metal": 7,
+            "components": 10,
+            "fuel": 3
+          }
+        },
+        "bonuses": {
+          "speed": 13,
+          "cargo": 7
+        }
+      }
+    ],
+    "roles": [
+      {
+        "id": "driver",
+        "name": "Driver",
+        "attributes": [
+          "agility",
+          "perception"
+        ],
+        "classes": [
+          "outrider",
+          "scout",
+          "wasteland_ranger"
+        ],
+        "benefit": "duration",
+        "weight": 0.12
+      },
+      {
+        "id": "commander",
+        "name": "Convoy Commander",
+        "attributes": [
+          "charisma",
+          "willpower"
+        ],
+        "classes": [
+          "field_commander",
+          "sentinel"
+        ],
+        "benefit": "success",
+        "weight": 0.12
+      },
+      {
+        "id": "quartermaster",
+        "name": "Quartermaster",
+        "attributes": [
+          "intelligence",
+          "charisma"
+        ],
+        "classes": [
+          "scavenger",
+          "survivor"
+        ],
+        "benefit": "materials",
+        "weight": 0.12
+      },
+      {
+        "id": "mechanic",
+        "name": "Mechanic",
+        "attributes": [
+          "strength",
+          "intelligence"
+        ],
+        "classes": [
+          "mechanic",
+          "engineer"
+        ],
+        "benefit": "event",
+        "weight": 0.11
+      },
+      {
+        "id": "medic",
+        "name": "Medic",
+        "attributes": [
+          "intelligence",
+          "willpower"
+        ],
+        "classes": [
+          "combat_medic",
+          "chemist"
+        ],
+        "benefit": "success",
+        "weight": 0.1
+      },
+      {
+        "id": "scout",
+        "name": "Scout",
+        "attributes": [
+          "perception",
+          "agility"
+        ],
+        "classes": [
+          "scout",
+          "wasteland_ranger",
+          "survivalist"
+        ],
+        "benefit": "event",
+        "weight": 0.1
+      },
+      {
+        "id": "researcher",
+        "name": "Researcher",
+        "attributes": [
+          "intelligence",
+          "perception"
+        ],
+        "classes": [
+          "biohazard_specialist",
+          "chemist",
+          "tech_hunter"
+        ],
+        "benefit": "reward",
+        "weight": 0.1
+      },
+      {
+        "id": "guard",
+        "name": "Protection Crew",
+        "attributes": [
+          "strength",
+          "vitality"
+        ],
+        "classes": [
+          "sentinel",
+          "marauder",
+          "mutant_brawler"
+        ],
+        "benefit": "success",
+        "weight": 0.09
+      },
+      {
+        "id": "salvager",
+        "name": "Salvager",
+        "attributes": [
+          "dexterity",
+          "perception"
+        ],
+        "classes": [
+          "scavenger",
+          "engineer",
+          "tech_hunter"
+        ],
+        "benefit": "materials",
+        "weight": 0.1
+      }
+    ],
+    "events": [
+      {
+        "id": "abandoned_camp",
+        "name": "Abandoned Camp",
+        "description": "The convoy finds intact supplies in an abandoned camp.",
+        "kind": "bonus",
+        "reward_bonus": 0.14,
+        "material_bonus": 0.15,
+        "success_bonus": 0.02,
+        "weight": 6.0
+      },
+      {
+        "id": "technology",
+        "name": "Recovered Technology",
+        "description": "A preserved old device provides a useful additional discovery.",
+        "kind": "bonus",
+        "reward_bonus": 0.16,
+        "material_bonus": 0.17,
+        "success_bonus": 0.03,
+        "weight": 5.0
+      },
+      {
+        "id": "survivors",
+        "name": "Friendly Survivors",
+        "description": "A neutral independent group shares records and supplies.",
+        "kind": "bonus",
+        "reward_bonus": 0.12,
+        "material_bonus": 0.08,
+        "success_bonus": 0.08,
+        "weight": 7.0
+      },
+      {
+        "id": "vehicle_damage",
+        "name": "Vehicle Trouble",
+        "description": "A mechanical problem reduces the convoy's available supplies.",
+        "kind": "hazard",
+        "reward_bonus": -0.1,
+        "material_bonus": -0.1,
+        "success_bonus": -0.07,
+        "weight": 4.0
+      },
+      {
+        "id": "underground_ruins",
+        "name": "Underground Ruins",
+        "description": "The convoy discovers previously unrecorded underground structures.",
+        "kind": "bonus",
+        "reward_bonus": 0.18,
+        "material_bonus": 0.12,
+        "success_bonus": 0.02,
+        "weight": 4.0
+      },
+      {
+        "id": "biological",
+        "name": "Unusual Lifeforms",
+        "description": "A novel altered ecosystem offers additional research observations.",
+        "kind": "neutral",
+        "reward_bonus": 0.06,
+        "material_bonus": 0.11,
+        "success_bonus": -0.02,
+        "weight": 5.0
+      },
+      {
+        "id": "dust_storm",
+        "name": "Sudden Dust Storm",
+        "description": "A sudden weather event limits the convoy's progress.",
+        "kind": "hazard",
+        "reward_bonus": -0.1,
+        "material_bonus": -0.08,
+        "success_bonus": -0.09,
+        "weight": 5.0
+      }
+    ]
+  },
+  "nemesis": {
+    "enabled": true,
+    "max_rivals": 8,
+    "max_stage": 5,
+    "background": "dust_road",
+    "rank": 1,
+    "level": 1,
+    "stage_levels": 3,
+    "ally_count": 1,
+    "alias_prefixes": [
+      "Rust",
+      "Dust",
+      "Ash",
+      "Iron",
+      "Hollow",
+      "Black",
+      "Reed",
+      "Stone",
+      "Frost",
+      "Scar",
+      "Scrap",
+      "Riven"
+    ],
+    "alias_suffixes": [
+      "Walker",
+      "Warden",
+      "Nomad",
+      "Echo",
+      "Ranger",
+      "Trail",
+      "Forge",
+      "Scout",
+      "Shade",
+      "Road",
+      "Sentinel",
+      "Keeper"
+    ],
+    "reward": {
+      "promotion": 15,
+      "training": 20,
+      "xp": 70,
+      "materials": {
+        "scrap": 4,
+        "metal": 1,
+        "food": 1
+      },
+      "tokens": {}
+    },
+    "portrait_hint": "One original adult grounded wasteland rival with independently assigned anatomy, practical repaired clothing and faction insignia, cinematic realistic post-collapse illustration, visible face where appropriate, no magic",
+    "story_hint": "An independent wasteland rival disputing recovered knowledge or access to a shared resource, motivated by a personal conviction or competing loyalty rather than species prejudice."
+  },
+  "crises": {
+    "enabled": true,
+    "max_active": 3,
+    "max_stages": 5,
+    "templates": [
+      {
+        "id": "refuge_dispute",
+        "name": "Refuge Dispute",
+        "description": "Independent groups dispute access to the first settlement's shared records and resources.",
+        "stages": [
+          {
+            "id": "refuge_dispute_stage_1",
+            "name": "Refuge Dispute: Investigation",
+            "description": "Investigation: Independent groups dispute access to the first settlement's shared records and resources.",
+            "scenes": [
+              "sanctuary",
+              "settlement_gate"
+            ],
+            "rank": 1,
+            "level": 1,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 42,
+            "enemy_classes": [
+              "sentinel",
+              "survivor",
+              "field_commander"
+            ]
+          },
+          {
+            "id": "refuge_dispute_stage_2",
+            "name": "Refuge Dispute: Initial Encounter",
+            "description": "Initial Encounter: Independent groups dispute access to the first settlement's shared records and resources.",
+            "scenes": [
+              "settlement_gate",
+              "market"
+            ],
+            "rank": 1,
+            "level": 1,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 44,
+            "enemy_classes": [
+              "sentinel",
+              "survivor",
+              "field_commander"
+            ]
+          },
+          {
+            "id": "refuge_dispute_stage_3",
+            "name": "Refuge Dispute: Escalation",
+            "description": "Escalation: Independent groups dispute access to the first settlement's shared records and resources.",
+            "scenes": [
+              "market",
+              "sanctuary"
+            ],
+            "rank": 2,
+            "level": 3,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 46,
+            "enemy_classes": [
+              "sentinel",
+              "survivor",
+              "field_commander"
+            ]
+          },
+          {
+            "id": "refuge_dispute_stage_4",
+            "name": "Refuge Dispute: Final Confrontation",
+            "description": "Final Confrontation: Independent groups dispute access to the first settlement's shared records and resources.",
+            "scenes": [
+              "settlement_gate"
+            ],
+            "rank": 2,
+            "level": 6,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48,
+            "boss_ids": [
+              "restricted_zone_wasteland_tyrant"
+            ],
+            "boss_tier": "street"
+          }
+        ],
+        "reward": {
+          "promotion": 19,
+          "training": 26,
+          "xp": 112,
+          "materials": {
+            "scrap": 5,
+            "metal": 1,
+            "energy_cells": 0,
+            "food": 2
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "convoy_interruption",
+        "name": "Convoy Interruption",
+        "description": "A peaceful convoy is delayed while rival road custodians contest its charter.",
+        "stages": [
+          {
+            "id": "convoy_interruption_stage_1",
+            "name": "Convoy Interruption: Investigation",
+            "description": "Investigation: A peaceful convoy is delayed while rival road custodians contest its charter.",
+            "scenes": [
+              "collapsed_highway",
+              "iron_bastion"
+            ],
+            "rank": 1,
+            "level": 7,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 42,
+            "enemy_classes": [
+              "outrider",
+              "scout",
+              "wasteland_ranger"
+            ]
+          },
+          {
+            "id": "convoy_interruption_stage_2",
+            "name": "Convoy Interruption: Initial Encounter",
+            "description": "Initial Encounter: A peaceful convoy is delayed while rival road custodians contest its charter.",
+            "scenes": [
+              "iron_bastion",
+              "dust_road"
+            ],
+            "rank": 1,
+            "level": 10,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 44,
+            "enemy_classes": [
+              "outrider",
+              "scout",
+              "wasteland_ranger"
+            ]
+          },
+          {
+            "id": "convoy_interruption_stage_3",
+            "name": "Convoy Interruption: Escalation",
+            "description": "Escalation: A peaceful convoy is delayed while rival road custodians contest its charter.",
+            "scenes": [
+              "dust_road",
+              "collapsed_highway"
+            ],
+            "rank": 2,
+            "level": 13,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 46,
+            "enemy_classes": [
+              "outrider",
+              "scout",
+              "wasteland_ranger"
+            ]
+          },
+          {
+            "id": "convoy_interruption_stage_4",
+            "name": "Convoy Interruption: Final Confrontation",
+            "description": "Final Confrontation: A peaceful convoy is delayed while rival road custodians contest its charter.",
+            "scenes": [
+              "dust_road"
+            ],
+            "rank": 2,
+            "level": 16,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48,
+            "boss_ids": [
+              "restricted_zone_iron_nomad"
+            ],
+            "boss_tier": "street"
+          }
+        ],
+        "reward": {
+          "promotion": 21,
+          "training": 29,
+          "xp": 132,
+          "materials": {
+            "scrap": 6,
+            "metal": 1,
+            "energy_cells": 0,
+            "food": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "bunker_dispute",
+        "name": "Bunker Dispute",
+        "description": "Abandoned archive custodians prevent independent witnesses from retrieving their records.",
+        "stages": [
+          {
+            "id": "bunker_dispute_stage_1",
+            "name": "Bunker Dispute: Investigation",
+            "description": "Investigation: Abandoned archive custodians prevent independent witnesses from retrieving their records.",
+            "scenes": [
+              "underground_city",
+              "forgotten_bunker"
+            ],
+            "rank": 1,
+            "level": 17,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 42,
+            "enemy_classes": [
+              "sentinel",
+              "tech_hunter",
+              "survivor"
+            ]
+          },
+          {
+            "id": "bunker_dispute_stage_2",
+            "name": "Bunker Dispute: Initial Encounter",
+            "description": "Initial Encounter: Abandoned archive custodians prevent independent witnesses from retrieving their records.",
+            "scenes": [
+              "forgotten_bunker",
+              "abandoned_metro"
+            ],
+            "rank": 1,
+            "level": 20,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 44,
+            "enemy_classes": [
+              "sentinel",
+              "tech_hunter",
+              "survivor"
+            ]
+          },
+          {
+            "id": "bunker_dispute_stage_3",
+            "name": "Bunker Dispute: Escalation",
+            "description": "Escalation: Abandoned archive custodians prevent independent witnesses from retrieving their records.",
+            "scenes": [
+              "abandoned_metro",
+              "underground_city"
+            ],
+            "rank": 2,
+            "level": 23,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 46,
+            "enemy_classes": [
+              "sentinel",
+              "tech_hunter",
+              "survivor"
+            ]
+          },
+          {
+            "id": "bunker_dispute_stage_4",
+            "name": "Bunker Dispute: Final Confrontation",
+            "description": "Final Confrontation: Abandoned archive custodians prevent independent witnesses from retrieving their records.",
+            "scenes": [
+              "forgotten_bunker"
+            ],
+            "rank": 2,
+            "level": 26,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48,
+            "boss_ids": [
+              "restricted_zone_forgotten_general"
+            ],
+            "boss_tier": "street"
+          }
+        ],
+        "reward": {
+          "promotion": 23,
+          "training": 31,
+          "xp": 152,
+          "materials": {
+            "scrap": 7,
+            "metal": 2,
+            "energy_cells": 0,
+            "food": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "spore_infestation",
+        "name": "Spore Infestation",
+        "description": "A changing biological grove encroaches on a shared resource survey area.",
+        "stages": [
+          {
+            "id": "spore_infestation_stage_1",
+            "name": "Spore Infestation: Investigation",
+            "description": "Investigation: A changing biological grove encroaches on a shared resource survey area.",
+            "scenes": [
+              "spore_grove",
+              "toxic_forest"
+            ],
+            "rank": 2,
+            "level": 27,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 42,
+            "enemy_classes": [
+              "biohazard_specialist",
+              "chemist",
+              "beast_handler"
+            ]
+          },
+          {
+            "id": "spore_infestation_stage_2",
+            "name": "Spore Infestation: Initial Encounter",
+            "description": "Initial Encounter: A changing biological grove encroaches on a shared resource survey area.",
+            "scenes": [
+              "toxic_forest",
+              "overgrown_hospital"
+            ],
+            "rank": 2,
+            "level": 30,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 44,
+            "enemy_classes": [
+              "biohazard_specialist",
+              "chemist",
+              "beast_handler"
+            ]
+          },
+          {
+            "id": "spore_infestation_stage_3",
+            "name": "Spore Infestation: Escalation",
+            "description": "Escalation: A changing biological grove encroaches on a shared resource survey area.",
+            "scenes": [
+              "overgrown_hospital",
+              "spore_grove"
+            ],
+            "rank": 3,
+            "level": 33,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 46,
+            "enemy_classes": [
+              "biohazard_specialist",
+              "chemist",
+              "beast_handler"
+            ]
+          },
+          {
+            "id": "spore_infestation_stage_4",
+            "name": "Spore Infestation: Final Confrontation",
+            "description": "Final Confrontation: A changing biological grove encroaches on a shared resource survey area.",
+            "scenes": [
+              "spore_grove"
+            ],
+            "rank": 3,
+            "level": 36,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48,
+            "boss_ids": [
+              "restricted_zone_spore_mother"
+            ],
+            "boss_tier": "street"
+          }
+        ],
+        "reward": {
+          "promotion": 25,
+          "training": 34,
+          "xp": 172,
+          "materials": {
+            "scrap": 8,
+            "metal": 2,
+            "energy_cells": 0,
+            "food": 4
+          },
+          "tokens": {
+            "elite": 1
+          }
+        }
+      },
+      {
+        "id": "rust_colossus_alert",
+        "name": "Rust Colossus Alert",
+        "description": "An autonomous industrial construct disrupts independent salvage work.",
+        "stages": [
+          {
+            "id": "rust_colossus_alert_stage_1",
+            "name": "Rust Colossus Alert: Investigation",
+            "description": "Investigation: An autonomous industrial construct disrupts independent salvage work.",
+            "scenes": [
+              "ruined_factory",
+              "machine_graveyard"
+            ],
+            "rank": 2,
+            "level": 35,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 42,
+            "enemy_classes": [
+              "mechanic",
+              "engineer",
+              "tech_hunter"
+            ]
+          },
+          {
+            "id": "rust_colossus_alert_stage_2",
+            "name": "Rust Colossus Alert: Initial Encounter",
+            "description": "Initial Encounter: An autonomous industrial construct disrupts independent salvage work.",
+            "scenes": [
+              "machine_graveyard",
+              "scrapyard"
+            ],
+            "rank": 2,
+            "level": 35,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 44,
+            "enemy_classes": [
+              "mechanic",
+              "engineer",
+              "tech_hunter"
+            ]
+          },
+          {
+            "id": "rust_colossus_alert_stage_3",
+            "name": "Rust Colossus Alert: Escalation",
+            "description": "Escalation: An autonomous industrial construct disrupts independent salvage work.",
+            "scenes": [
+              "scrapyard",
+              "ruined_factory"
+            ],
+            "rank": 3,
+            "level": 43,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 46,
+            "enemy_classes": [
+              "mechanic",
+              "engineer",
+              "tech_hunter"
+            ]
+          },
+          {
+            "id": "rust_colossus_alert_stage_4",
+            "name": "Rust Colossus Alert: Final Confrontation",
+            "description": "Final Confrontation: An autonomous industrial construct disrupts independent salvage work.",
+            "scenes": [
+              "scrapyard"
+            ],
+            "rank": 3,
+            "level": 46,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48,
+            "boss_ids": [
+              "restricted_zone_rust_colossus"
+            ],
+            "boss_tier": "street"
+          }
+        ],
+        "reward": {
+          "promotion": 27,
+          "training": 36,
+          "xp": 192,
+          "materials": {
+            "scrap": 8,
+            "metal": 2,
+            "energy_cells": 1,
+            "food": 5
+          },
+          "tokens": {
+            "elite": 1
+          }
+        }
+      },
+      {
+        "id": "helix_emergency",
+        "name": "Helix Emergency",
+        "description": "An evolving sealed research archive destabilizes a long abandoned facility.",
+        "stages": [
+          {
+            "id": "helix_emergency_stage_1",
+            "name": "Helix Emergency: Investigation",
+            "description": "Investigation: An evolving sealed research archive destabilizes a long abandoned facility.",
+            "scenes": [
+              "toxic_forest",
+              "helix_lab"
+            ],
+            "rank": 2,
+            "level": 35,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 42,
+            "enemy_classes": [
+              "biohazard_specialist",
+              "chemist",
+              "combat_medic"
+            ]
+          },
+          {
+            "id": "helix_emergency_stage_2",
+            "name": "Helix Emergency: Initial Encounter",
+            "description": "Initial Encounter: An evolving sealed research archive destabilizes a long abandoned facility.",
+            "scenes": [
+              "helix_lab",
+              "contaminated_complex"
+            ],
+            "rank": 2,
+            "level": 35,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 44,
+            "enemy_classes": [
+              "biohazard_specialist",
+              "chemist",
+              "combat_medic"
+            ]
+          },
+          {
+            "id": "helix_emergency_stage_3",
+            "name": "Helix Emergency: Escalation",
+            "description": "Escalation: An evolving sealed research archive destabilizes a long abandoned facility.",
+            "scenes": [
+              "contaminated_complex",
+              "toxic_forest"
+            ],
+            "rank": 3,
+            "level": 47,
+            "size": 3,
+            "difficulty": "hard",
+            "round_limit": 46,
+            "enemy_classes": [
+              "biohazard_specialist",
+              "chemist",
+              "combat_medic"
+            ]
+          },
+          {
+            "id": "helix_emergency_stage_4",
+            "name": "Helix Emergency: Final Confrontation",
+            "description": "Final Confrontation: An evolving sealed research archive destabilizes a long abandoned facility.",
+            "scenes": [
+              "helix_lab"
+            ],
+            "rank": 3,
+            "level": 50,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 48,
+            "boss_ids": [
+              "restricted_zone_helix_zero"
+            ],
+            "boss_tier": "street"
+          }
+        ],
+        "reward": {
+          "promotion": 28,
+          "training": 37,
+          "xp": 200,
+          "materials": {
+            "scrap": 9,
+            "metal": 3,
+            "energy_cells": 1,
+            "food": 5
+          },
+          "tokens": {
+            "elite": 1
+          }
+        }
+      },
+      {
+        "id": "machine_dispute",
+        "name": "Machine Dispute",
+        "description": "An autonomous guardian refuses to release independent synthetic identities from its old registry.",
+        "stages": [
+          {
+            "id": "machine_dispute_stage_1",
+            "name": "Machine Dispute: Investigation",
+            "description": "Investigation: An autonomous guardian refuses to release independent synthetic identities from its old registry.",
+            "scenes": [
+              "machine_factory",
+              "machine_graveyard"
+            ],
+            "rank": 3,
+            "level": 50,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 42,
+            "enemy_classes": [
+              "engineer",
+              "tech_hunter",
+              "sentinel"
+            ]
+          },
+          {
+            "id": "machine_dispute_stage_2",
+            "name": "Machine Dispute: Initial Encounter",
+            "description": "Initial Encounter: An autonomous guardian refuses to release independent synthetic identities from its old registry.",
+            "scenes": [
+              "machine_graveyard",
+              "lost_data_center"
+            ],
+            "rank": 3,
+            "level": 50,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 44,
+            "enemy_classes": [
+              "engineer",
+              "tech_hunter",
+              "sentinel"
+            ]
+          },
+          {
+            "id": "machine_dispute_stage_3",
+            "name": "Machine Dispute: Escalation",
+            "description": "Escalation: An autonomous guardian refuses to release independent synthetic identities from its old registry.",
+            "scenes": [
+              "lost_data_center",
+              "machine_factory"
+            ],
+            "rank": 4,
+            "level": 63,
+            "size": 3,
+            "difficulty": "hard",
+            "round_limit": 46,
+            "enemy_classes": [
+              "engineer",
+              "tech_hunter",
+              "sentinel"
+            ]
+          },
+          {
+            "id": "machine_dispute_stage_4",
+            "name": "Machine Dispute: Final Confrontation",
+            "description": "Final Confrontation: An autonomous guardian refuses to release independent synthetic identities from its old registry.",
+            "scenes": [
+              "machine_factory"
+            ],
+            "rank": 4,
+            "level": 66,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 48,
+            "boss_ids": [
+              "restricted_zone_autonomous_guardian"
+            ],
+            "boss_tier": "street"
+          }
+        ],
+        "reward": {
+          "promotion": 31,
+          "training": 41,
+          "xp": 232,
+          "materials": {
+            "scrap": 10,
+            "metal": 3,
+            "energy_cells": 1,
+            "food": 6
+          },
+          "tokens": {
+            "elite": 1
+          }
+        }
+      },
+      {
+        "id": "radiation_survey",
+        "name": "Radiation Survey Emergency",
+        "description": "A large altered creature guards an area newly surveyed by independent researchers.",
+        "stages": [
+          {
+            "id": "radiation_survey_stage_1",
+            "name": "Radiation Survey Emergency: Investigation",
+            "description": "Investigation: A large altered creature guards an area newly surveyed by independent researchers.",
+            "scenes": [
+              "contaminated_complex",
+              "ash_desert"
+            ],
+            "rank": 3,
+            "level": 50,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 42,
+            "enemy_classes": [
+              "mutant_brawler",
+              "biohazard_specialist",
+              "scout"
+            ]
+          },
+          {
+            "id": "radiation_survey_stage_2",
+            "name": "Radiation Survey Emergency: Initial Encounter",
+            "description": "Initial Encounter: A large altered creature guards an area newly surveyed by independent researchers.",
+            "scenes": [
+              "ash_desert",
+              "irradiated_quarry"
+            ],
+            "rank": 3,
+            "level": 50,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 44,
+            "enemy_classes": [
+              "mutant_brawler",
+              "biohazard_specialist",
+              "scout"
+            ]
+          },
+          {
+            "id": "radiation_survey_stage_3",
+            "name": "Radiation Survey Emergency: Escalation",
+            "description": "Escalation: A large altered creature guards an area newly surveyed by independent researchers.",
+            "scenes": [
+              "irradiated_quarry",
+              "contaminated_complex"
+            ],
+            "rank": 4,
+            "level": 72,
+            "size": 3,
+            "difficulty": "hard",
+            "round_limit": 46,
+            "enemy_classes": [
+              "mutant_brawler",
+              "biohazard_specialist",
+              "scout"
+            ]
+          },
+          {
+            "id": "radiation_survey_stage_4",
+            "name": "Radiation Survey Emergency: Final Confrontation",
+            "description": "Final Confrontation: A large altered creature guards an area newly surveyed by independent researchers.",
+            "scenes": [
+              "irradiated_quarry"
+            ],
+            "rank": 4,
+            "level": 75,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 48,
+            "boss_ids": [
+              "restricted_zone_radiation_beast"
+            ],
+            "boss_tier": "street"
+          }
+        ],
+        "reward": {
+          "promotion": 33,
+          "training": 43,
+          "xp": 250,
+          "materials": {
+            "scrap": 11,
+            "metal": 4,
+            "energy_cells": 1,
+            "food": 7
+          },
+          "tokens": {
+            "elite": 1
+          }
+        }
+      },
+      {
+        "id": "settlement_dispute",
+        "name": "Settlement Dispute",
+        "description": "A group disputes ownership of an old community archive and shared resource agreement.",
+        "stages": [
+          {
+            "id": "settlement_dispute_stage_1",
+            "name": "Settlement Dispute: Investigation",
+            "description": "Investigation: A group disputes ownership of an old community archive and shared resource agreement.",
+            "scenes": [
+              "sanctuary",
+              "market"
+            ],
+            "rank": 3,
+            "level": 50,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 42,
+            "enemy_classes": [
+              "marauder",
+              "field_commander",
+              "survivalist"
+            ]
+          },
+          {
+            "id": "settlement_dispute_stage_2",
+            "name": "Settlement Dispute: Initial Encounter",
+            "description": "Initial Encounter: A group disputes ownership of an old community archive and shared resource agreement.",
+            "scenes": [
+              "market",
+              "underground_city"
+            ],
+            "rank": 3,
+            "level": 50,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 44,
+            "enemy_classes": [
+              "marauder",
+              "field_commander",
+              "survivalist"
+            ]
+          },
+          {
+            "id": "settlement_dispute_stage_3",
+            "name": "Settlement Dispute: Escalation",
+            "description": "Escalation: A group disputes ownership of an old community archive and shared resource agreement.",
+            "scenes": [
+              "underground_city",
+              "sanctuary"
+            ],
+            "rank": 4,
+            "level": 72,
+            "size": 3,
+            "difficulty": "hard",
+            "round_limit": 46,
+            "enemy_classes": [
+              "marauder",
+              "field_commander",
+              "survivalist"
+            ]
+          },
+          {
+            "id": "settlement_dispute_stage_4",
+            "name": "Settlement Dispute: Final Confrontation",
+            "description": "Final Confrontation: A group disputes ownership of an old community archive and shared resource agreement.",
+            "scenes": [
+              "lost_data_center"
+            ],
+            "rank": 4,
+            "level": 75,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 48,
+            "boss_ids": [
+              "restricted_zone_last_overseer"
+            ],
+            "boss_tier": "street"
+          }
+        ],
+        "reward": {
+          "promotion": 33,
+          "training": 43,
+          "xp": 250,
+          "materials": {
+            "scrap": 11,
+            "metal": 4,
+            "energy_cells": 1,
+            "food": 7
+          },
+          "tokens": {
+            "elite": 1
+          }
+        }
+      },
+      {
+        "id": "archive_conflict",
+        "name": "Archive Conflict",
+        "description": "A damaged autonomous registry refuses independent access to the surviving records.",
+        "stages": [
+          {
+            "id": "archive_conflict_stage_1",
+            "name": "Archive Conflict: Investigation",
+            "description": "Investigation: A damaged autonomous registry refuses independent access to the surviving records.",
+            "scenes": [
+              "forgotten_bunker",
+              "lost_data_center"
+            ],
+            "rank": 4,
+            "level": 75,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 42,
+            "enemy_classes": [
+              "mechanic",
+              "engineer",
+              "tech_hunter"
+            ]
+          },
+          {
+            "id": "archive_conflict_stage_2",
+            "name": "Archive Conflict: Initial Encounter",
+            "description": "Initial Encounter: A damaged autonomous registry refuses independent access to the surviving records.",
+            "scenes": [
+              "lost_data_center",
+              "machine_factory"
+            ],
+            "rank": 4,
+            "level": 75,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 44,
+            "enemy_classes": [
+              "mechanic",
+              "engineer",
+              "tech_hunter"
+            ]
+          },
+          {
+            "id": "archive_conflict_stage_3",
+            "name": "Archive Conflict: Escalation",
+            "description": "Escalation: A damaged autonomous registry refuses independent access to the surviving records.",
+            "scenes": [
+              "machine_factory",
+              "forgotten_bunker"
+            ],
+            "rank": 5,
+            "level": 93,
+            "size": 3,
+            "difficulty": "hard",
+            "round_limit": 46,
+            "enemy_classes": [
+              "mechanic",
+              "engineer",
+              "tech_hunter"
+            ]
+          },
+          {
+            "id": "archive_conflict_stage_4",
+            "name": "Archive Conflict: Final Confrontation",
+            "description": "Final Confrontation: A damaged autonomous registry refuses independent access to the surviving records.",
+            "scenes": [
+              "machine_graveyard"
+            ],
+            "rank": 5,
+            "level": 96,
+            "size": 2,
+            "difficulty": "hard",
+            "round_limit": 48,
+            "boss_ids": [
+              "restricted_zone_hollow_synthetic"
+            ],
+            "boss_tier": "street"
+          }
+        ],
+        "reward": {
+          "promotion": 37,
+          "training": 49,
+          "xp": 292,
+          "materials": {
+            "scrap": 13,
+            "metal": 4,
+            "energy_cells": 2,
+            "food": 8
+          },
+          "tokens": {
+            "elite": 1
+          }
+        }
+      }
+    ]
+  }
+}

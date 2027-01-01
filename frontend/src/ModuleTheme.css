@@ -82,14 +82,15 @@
 /* Avoid clipping the long engine name even in the narrower registration rail. */
 .login.engine-login .login-art{container-type:inline-size}
 .login.engine-login .login-art h1{font-size:clamp(2rem,11cqw,4.8rem);word-break:normal;overflow-wrap:anywhere;letter-spacing:-.055em}
-.login.engine-login.registering .login-art{position:sticky;top:0;height:100vh}
+/* The grid centres its form, but the viewport-height brand rail must start at the top. */
+.login.engine-login .login-art{align-self:start;position:sticky;top:0;height:100vh;height:100dvh}
 .login.engine-login.registering form{padding:1.15rem;gap:.65rem}
 .login.engine-login.registering form>label>svg{display:none}
 .login.engine-login.registering form>label{gap:.3rem}
 .login.engine-login.registering form>p{margin:.25rem 0}
 .login.engine-login.registering .module-card-visual{min-height:120px}
 .login.engine-login.registering .module-card-body p{margin:.35rem 0}
-@media(max-width:850px){.login.engine-login.registering .login-art{position:relative;height:auto;min-height:220px}.login.engine-login .login-art h1{font-size:clamp(2rem,10cqw,4rem)}}
+@media(max-width:850px){.login.engine-login .login-art{align-self:stretch;position:relative;height:auto;min-height:220px}.login.engine-login .login-art h1{font-size:clamp(2rem,10cqw,4rem)}}
 /* A classic world may opt into its own local heading font without changing layout. */
 :root[data-module] h1,:root[data-module] h2,:root[data-module] h3{font-family:var(--wb-heading,var(--wb-font))}
 [data-world-theme=custom] .recruit-hero{background-image:var(--wb-world-hero,radial-gradient(ellipse at 86% 30%,color-mix(in srgb,var(--wb-secondary) 80%,transparent) 0%,transparent 60%));background-size:cover;background-position:center}
@@ -97,3 +98,21 @@
 .fame-panel h3{margin:.5rem 0;color:var(--gold)}
 .fame-rewards{margin:.75rem 0}
 .compatibility-list{margin:.5rem 0;color:var(--wb-muted)}.compatibility-list summary{cursor:pointer;color:var(--wb-accent);margin-bottom:.4rem}
+
+/* Declarative archive theme preset. No module ID dependency and no external fonts.
+   Paper is a restrained border/edge treatment, never texture behind key text. */
+:root[data-theme-preset=archive] .workspace header{border-bottom:2px solid var(--wb-border)}
+:root[data-theme-preset=archive] .dossier-toolbar{border-bottom:1px dashed var(--wb-border);padding-bottom:.65rem;gap:.45rem;flex-wrap:wrap}
+:root[data-theme-preset=archive] .dossier{border:1px solid var(--wb-border);background:var(--wb-panel);padding:clamp(.65rem,2vw,1.3rem);border-radius:3px;box-shadow:inset 4px 0 0 color-mix(in srgb,var(--wb-accent) 78%,transparent)}
+:root[data-theme-preset=archive] .dossier .dossier-pic{padding:5px;background:#d9ccb0;border:1px solid #9a8d75;box-shadow:1px 3px 6px #0005;border-radius:2px;max-width:100%}
+:root[data-theme-preset=archive] .character-card .portrait-wrap{border-bottom:3px double var(--wb-border)}
+:root[data-theme-preset=archive] .modal .eyebrow,:root[data-theme-preset=archive] .badge,:root[data-theme-preset=archive] .mission .badge{font-family:ui-monospace,'Courier New',monospace;font-variant-numeric:tabular-nums;letter-spacing:.015em}
+:root[data-theme-preset=archive] .modal .panel,[data-theme-preset=archive] .agent-file,[data-theme-preset=archive] .mission{border-radius:3px;border-top:3px double var(--wb-border);box-shadow:0 3px 0 color-mix(in srgb,var(--wb-panel) 65%,var(--wb-bg))}
+:root[data-theme-preset=archive] .mission,:root[data-theme-preset=archive] .agent-file{position:relative;padding:.9rem;overflow-wrap:anywhere;min-width:0}
+:root[data-theme-preset=archive] .mission h2,:root[data-theme-preset=archive] .agent-file h3,:root[data-theme-preset=archive] .dossier h1{letter-spacing:.01em}
+:root[data-theme-preset=archive] .mission p,:root[data-theme-preset=archive] .agent-file p{background:color-mix(in srgb,var(--wb-panel) 92%,transparent);padding:.35rem .5rem;line-height:1.55;border-left:2px solid var(--wb-border)}
+:root[data-theme-preset=archive] .mission .badge,:root[data-theme-preset=archive] .agent-file .badge{border:1px solid var(--wb-border);border-radius:2px}
+:root[data-theme-preset=archive] .agent-photo{padding:3px;background:#d9ccb0;border:1px solid #9a8d75}
+:root[data-theme-preset=archive] .agent-heading{border-left:4px solid var(--wb-accent)}
+:root[data-theme-preset=archive] .dossier-wallet{max-width:100%;flex-wrap:wrap}
+@media(max-width:680px){:root[data-theme-preset=archive] .dossier{display:grid;grid-template-columns:1fr;padding:.6rem;gap:.6rem}:root[data-theme-preset=archive] .dossier .dossier-pic{width:min(200px,100%);margin-inline:auto}:root[data-theme-preset=archive] .mission,:root[data-theme-preset=archive] .agent-file{padding:.65rem}}

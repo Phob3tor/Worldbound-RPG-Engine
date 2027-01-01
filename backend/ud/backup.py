@@ -30,6 +30,13 @@ def create(path):
                 json_remove(data,'$.settings'),
                 '$.status','cancelled','$.remaining',json('[]'),'$.error','backup restoration: restart explicitly')
                 WHERE kind='art_generation_plan' AND json_extract(data,'$.status') IN ('dispatching','running','paused')""")
+            # Preserve finished review galleries/media but never dispatch
+            # unfinished previews automatically after restoring to another host.
+            dest.execute("""UPDATE entries SET data=json_set(data,
+                '$.status','cancelled','$.remaining',json('[]'),'$.error','backup restoration: restart explicitly')
+                WHERE kind='asset_preview_plan' AND json_extract(data,'$.status') IN ('dispatching','running','paused')""")
+            dest.execute("""UPDATE entries SET data=json_set(data,'$.status','cancelled')
+                WHERE kind='asset_preview_item' AND json_extract(data,'$.status') IN ('waiting','queued','running','paused')""")
             # Refund unused auto-farm marks in the snapshot; source runs continue unchanged.
             dest.execute("""UPDATE entries SET data=json_set(data,'$.balance',min(1000000000,
                 json_extract(data,'$.balance')+coalesce((SELECT sum(json_extract(f.data,'$.marks_reserved')) FROM entries f

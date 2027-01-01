@@ -1,0 +1,144 @@
+{
+  "traits_enabled": true,
+  "potential_enabled": true,
+  "traits": [
+    {
+      "id": "tof_born_sailor",
+      "name": "Born Sailor",
+      "name_de": "Geborener Seefahrer",
+      "description": "Feels at home on a moving deck and makes useful decisions during voyages.",
+      "description_de": "Fühlt sich auf schwankendem Deck zuhause und trifft nützliche Entscheidungen auf Seereisen.",
+      "kind": "positive",
+      "weight": 1,
+      "effects": {
+        "initiative": 0.025,
+        "expedition_reward": 0.07
+      },
+      "excludes": [
+        "tof_landlubber"
+      ]
+    },
+    {
+      "id": "tof_storm_veteran",
+      "name": "Storm Veteran",
+      "name_de": "Sturmerprobt",
+      "description": "Weathered countless rough voyages and keeps focus when the sea turns hostile.",
+      "description_de": "Hat zahlreiche raue Seereisen überstanden und bleibt konzentriert, wenn die See feindselig wird.",
+      "kind": "positive",
+      "weight": 1,
+      "effects": {
+        "status_resistance": 0.03,
+        "defense": 0.02
+      }
+    },
+    {
+      "id": "tof_treasure_sense",
+      "name": "Treasure Sense",
+      "name_de": "Schatzgespür",
+      "description": "Recognizes promising clues and useful finds during expeditions.",
+      "description_de": "Erkennt vielversprechende Hinweise und nützliche Funde auf Expeditionen.",
+      "kind": "positive",
+      "weight": 1,
+      "effects": {
+        "expedition_reward": 0.12
+      },
+      "classes": [
+        "treasure_hunter",
+        "navigator",
+        "smuggler",
+        "quartermaster",
+        "captain"
+      ]
+    },
+    {
+      "id": "tof_natural_navigator",
+      "name": "Natural Navigator",
+      "name_de": "Geborener Navigator",
+      "description": "Reads changing coastlines and currents intuitively; spends longer checking difficult routes.",
+      "description_de": "Liest wechselnde Küstenlinien und Strömungen intuitiv; prüft schwierige Routen dafür länger.",
+      "kind": "mixed",
+      "weight": 1,
+      "effects": {
+        "expedition_reward": 0.1,
+        "accuracy": 0.015,
+        "initiative": -0.025
+      },
+      "classes": [
+        "navigator",
+        "captain",
+        "first_mate",
+        "quartermaster"
+      ]
+    },
+    {
+      "id": "tof_landlubber",
+      "name": "Landlubber",
+      "name_de": "Landratte",
+      "description": "Feels uncomfortable on shifting decks and wastes effort in unfamiliar waters.",
+      "description_de": "Fühlt sich auf schwankendem Deck unwohl und verschwendet Kraft in unbekannten Gewässern.",
+      "kind": "negative",
+      "weight": 1,
+      "effects": {
+        "expedition_reward": -0.07,
+        "resource_regen": -0.05
+      },
+      "excludes": [
+        "tof_born_sailor",
+        "tof_sea_legs"
+      ]
+    },
+    {
+      "id": "tof_sea_legs",
+      "name": "Sea Legs",
+      "name_de": "Seebeine",
+      "description": "Moves naturally on rough decks and retains balance in unsettled conditions.",
+      "description_de": "Bewegt sich sicher auf rauen Decks und behält bei unruhigen Bedingungen das Gleichgewicht.",
+      "kind": "positive",
+      "weight": 1,
+      "effects": {
+        "evasion": 0.02,
+        "status_resistance": 0.012
+      },
+      "excludes": [
+        "tof_landlubber"
+      ]
+    },
+    {
+      "id": "tof_quartered_oath",
+      "name": "Quartered Oath",
+      "name_de": "Mannschaftseid",
+      "description": "Keeps the crew focused on shared goals but loses confidence when no companions remain.",
+      "description_de": "Hält die Mannschaft auf gemeinsame Ziele fokussiert, verliert allein aber Selbstvertrauen.",
+      "kind": "mixed",
+      "weight": 1,
+      "effects": {
+        "team_support": 0.025,
+        "team_synergy": 0.035,
+        "last_ally_damage": -0.05
+      },
+      "classes": [
+        "captain",
+        "first_mate",
+        "quartermaster",
+        "marine"
+      ]
+    },
+    {
+      "id": "tof_undertow_memory",
+      "name": "Undertow Memory",
+      "name_de": "Sog-Erinnerung",
+      "description": "An echo of the depths hardens resolve but slows recovery when grievously weakened.",
+      "description_de": "Ein Echo der Tiefe stärkt Entschlossenheit, verlangsamt aber Erholung bei schwerer Schwächung.",
+      "kind": "mixed",
+      "weight": 1,
+      "effects": {
+        "status_resistance": 0.035,
+        "low_hp_healing": -0.04
+      },
+      "factions": [
+        "drowned",
+        "sea_wraiths"
+      ]
+    }
+  ]
+}

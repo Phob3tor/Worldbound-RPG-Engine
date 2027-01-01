@@ -1,0 +1,44 @@
+/* Carnival module only: theatrical brasswork, velvet and subtle decorative trim.
+   Color and contrast remain controlled by the editable module theme. */
+:root[data-module="carnival_of_shadows"] .workspace>header {
+ border-bottom: 2px solid var(--line);
+ box-shadow: inset 0 -4px 0 -2px var(--gold);
+}
+:root[data-module="carnival_of_shadows"] .brand {
+ border-bottom: 1px solid var(--line);
+}
+:root[data-module="carnival_of_shadows"] .brand .module-brand-logo {
+ filter: drop-shadow(0 2px 6px rgba(181,141,81,.24));
+}
+:root[data-module="carnival_of_shadows"] main h1 {
+ letter-spacing: .018em;
+}
+:root[data-module="carnival_of_shadows"] .contract-hero,
+:root[data-module="carnival_of_shadows"] .card {
+ border-radius: 8px;
+}
+:root[data-module="carnival_of_shadows"] .broadcast-settings,
+:root[data-module="carnival_of_shadows"] main {
+ min-width: 0;
+}
+@media(max-width:600px){
+ :root[data-module="carnival_of_shadows"] .broadcast-settings {
+  width:100%;max-width:100%;overflow-wrap:anywhere;
+ }
+ :root[data-module="carnival_of_shadows"] .broadcast-settings :is(input,textarea,select,button,fieldset,details,section) {
+  min-width:0;max-width:100%;
+ }
+}
+@media (max-width: 700px) {
+ :root[data-module="carnival_of_shadows"] .workspace>header {
+  height:auto;min-height:64px;flex-direction:column;align-items:flex-start;
+  justify-content:center;gap:.4rem;padding:.65rem .8rem;
+ }
+ :root[data-module="carnival_of_shadows"] .workspace>header>span {
+  display:block;max-width:100%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;
+  font-size:.7rem;
+ }
+ :root[data-module="carnival_of_shadows"] .workspace>header>div {
+  min-width:0;width:100%;max-width:100%;line-height:1.75;overflow-wrap:anywhere;
+ }
+}

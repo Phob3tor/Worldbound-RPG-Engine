@@ -1,0 +1,1270 @@
+[
+  {
+    "id": "boss_sandstone_gate",
+    "name": "The Living Sandstone Gate",
+    "description": "An original living stone portal from the prism realm. A bounded defensive seal, reduced knowledge and an exposed phase remind scholars and guardians to work together.",
+    "background": "temple_hall",
+    "color": "#ab946b",
+    "faction_id": "stone_guardians",
+    "archetype": "ancient_guardian",
+    "subtype": "stone_guardians_sandstone_guardian",
+    "form": "Sandstone Guardian — ordinary manifestation",
+    "groups": {
+      "expedition_society": "eternal_guardians",
+      "origin_region": "sealed_vault"
+    },
+    "gender": "female",
+    "minion_faction_id": "immortals",
+    "minion_archetype": "anthropologist",
+    "minion_subtype": "immortals_undying_guardian",
+    "minion_form": "Undying Guardian — ordinary manifestation",
+    "minion_groups": {
+      "expedition_society": "society_of_forgotten_languages",
+      "origin_region": "hidden_sanctuary"
+    },
+    "minion_gender": "nonbinary",
+    "rank": 2,
+    "level": 6,
+    "hp_factor": 1.45,
+    "attack_factor": 0.9,
+    "portrait_hint": "Massive fully sculpted living stone entity with carved face and torso, cracked mineral joints, glowing geometric engraved lines, no human skin or costume, entirely lithic body; Massive fully sculpted living stone entity with carved face and torso, cracked mineral joints, glowing geometric engraved lines, no human skin or costume, entirely lithic body; yellow ochre layered sandstone blocks and rounded weathered edges; Sandstone Guardian — ordinary manifestation; The Living Sandstone Gate; An original living stone portal from the prism realm. A bounded defensive seal, reduced knowledge and an exposed phase remind scholars and guardians to work together.. Original fictional adventure character; clearly preserve preassigned anatomy. No recognizable historic person, actual sacred object, real ethnic stereotype or graphic harm; 1920s–1930s-inspired civilian context only where appropriate. No ordinary human face or clothes that override the stated anatomy.",
+    "set_id": "boss_sandstone_gate_set",
+    "set_name": "The Living Sandstone Gate Collection",
+    "resistances": {
+      "sand": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Awakened Seal",
+        "description": "A bounded protective reserve appears. The next phase exposes the guardian to new approaches.",
+        "telegraph": "A bounded protective reserve appears. The next phase exposes the guardian to new approaches.",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "entry_shield": 0.06
+      },
+      {
+        "name": "Reflected Manifestation",
+        "description": "A finite original prism manifestation appears briefly. It cannot recursively summon.",
+        "telegraph": "A finite original prism manifestation appears briefly. It cannot recursively summon.",
+        "threshold": 0.62,
+        "mechanic": "summon",
+        "power": 1,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "summon": "sandstone_sentinel"
+      },
+      {
+        "name": "A Changed Reflection",
+        "description": "A brief negative effect changes the encounter condition.",
+        "telegraph": "A brief negative effect changes the encounter condition.",
+        "threshold": 0.28,
+        "mechanic": "debuff",
+        "power": 1,
+        "defense": 1.0,
+        "attack": 1.06,
+        "initiative": 1.04,
+        "status": "exhausted"
+      }
+    ]
+  },
+  {
+    "id": "boss_archive_echo",
+    "name": "The Archive Echo",
+    "description": "An invented spectral memory defends uncertain records, then pauses and changes its argument.",
+    "background": "forgotten_library",
+    "color": "#957959",
+    "faction_id": "revenants",
+    "archetype": "historian",
+    "subtype": "revenants_restless_scholar",
+    "form": "Restless Scholar — ordinary manifestation",
+    "groups": {
+      "expedition_society": "society_of_forgotten_languages",
+      "origin_region": "forgotten_archive"
+    },
+    "gender": "male",
+    "minion_faction_id": "stone_guardians",
+    "minion_archetype": "linguist",
+    "minion_subtype": "stone_guardians_basalt_keeper",
+    "minion_form": "Basalt Keeper — ordinary manifestation",
+    "minion_groups": {
+      "expedition_society": "wild_frontier_company",
+      "origin_region": "echoing_ruins"
+    },
+    "minion_gender": "female",
+    "rank": 2,
+    "level": 11,
+    "hp_factor": 1.51,
+    "attack_factor": 0.93,
+    "portrait_hint": "Clearly supernatural returning figure, translucent portions and dim internal light through weathered skinlike surfaces, no gore, an unmistakably nonliving magical apparition with individually sculpted features; Clearly supernatural returning figure, translucent portions and dim internal light through weathered skinlike surfaces, no gore, an unmistakably nonliving magical apparition with individually sculpted features; translucent scholarly silhouette with spectral paper fragments; Restless Scholar — ordinary manifestation; The Archive Echo; An invented spectral memory defends uncertain records, then pauses and changes its argument.. Original fictional adventure character; clearly preserve preassigned anatomy. No recognizable historic person, actual sacred object, real ethnic stereotype or graphic harm; 1920s–1930s-inspired civilian context only where appropriate. No ordinary human face or clothes that override the stated anatomy.",
+    "set_id": "boss_archive_echo_set",
+    "set_name": "The Archive Echo Collection",
+    "resistances": {
+      "spectral": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "The Clearing Prism",
+        "description": "Temporary effects are cleared; permanent learning and possessions remain unchanged.",
+        "telegraph": "Temporary effects are cleared; permanent learning and possessions remain unchanged.",
+        "threshold": 1,
+        "mechanic": "purge",
+        "power": 1,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0
+      },
+      {
+        "name": "The Fading Reflection",
+        "description": "A small amount of Courage or Knowledge is drained; cheaper actions remain available.",
+        "telegraph": "A small amount of Courage or Knowledge is drained; cheaper actions remain available.",
+        "threshold": 0.62,
+        "mechanic": "resource_drain",
+        "power": 2,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "resource": "courage"
+      },
+      {
+        "name": "Remembered Form",
+        "description": "A small fraction of readiness returns. The restoration remains finite.",
+        "telegraph": "A small fraction of readiness returns. The restoration remains finite.",
+        "threshold": 0.28,
+        "mechanic": "repair",
+        "power": 0.05,
+        "defense": 1.0,
+        "attack": 1.06,
+        "initiative": 1.04
+      }
+    ]
+  },
+  {
+    "id": "boss_emerald_sentinel",
+    "name": "The Emerald Sentinel",
+    "description": "An imaginary sculpted guardian changes facets. It draws its design from no actual sacred site or cultural icon.",
+    "background": "rainforest",
+    "color": "#698263",
+    "faction_id": "living_statues",
+    "archetype": "ancient_guardian",
+    "subtype": "living_statues_golden_idol",
+    "form": "Golden Idol — ordinary manifestation",
+    "groups": {
+      "expedition_society": "keepers_of_antiquity",
+      "origin_region": "hidden_sanctuary"
+    },
+    "gender": "nonbinary",
+    "minion_faction_id": "living_statues",
+    "minion_archetype": "cryptographer",
+    "minion_subtype": "living_statues_terracotta_effigy",
+    "minion_form": "Terracotta Effigy — ordinary manifestation",
+    "minion_groups": {
+      "expedition_society": "eternal_guardians",
+      "origin_region": "elemental_threshold"
+    },
+    "minion_gender": "male",
+    "rank": 2,
+    "level": 16,
+    "hp_factor": 1.57,
+    "attack_factor": 0.96,
+    "portrait_hint": "Entirely sculpted animated original fantastical statue, visible hard material with polished patina or carved surface, nonhuman solid eyes and articulated sculpture joints, no biological hair or skin; Entirely sculpted animated original fantastical statue, visible hard material with polished patina or carved surface, nonhuman solid eyes and articulated sculpture joints, no biological hair or skin; aged gold metal sculpted geometric shapes; Golden Idol — ordinary manifestation; The Emerald Sentinel; An imaginary sculpted guardian changes facets. It draws its design from no actual sacred site or cultural icon.. Original fictional adventure character; clearly preserve preassigned anatomy. No recognizable historic person, actual sacred object, real ethnic stereotype or graphic harm; 1920s–1930s-inspired civilian context only where appropriate. No ordinary human face or clothes that override the stated anatomy.",
+    "set_id": "boss_emerald_sentinel_set",
+    "set_name": "The Emerald Sentinel Collection",
+    "resistances": {
+      "arcane": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Awakened Seal",
+        "description": "A bounded protective reserve appears. The next phase exposes the guardian to new approaches.",
+        "telegraph": "A bounded protective reserve appears. The next phase exposes the guardian to new approaches.",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "entry_shield": 0.06
+      },
+      {
+        "name": "Prism Feedback",
+        "description": "An abstract response temporarily reduces the current participant’s action opportunities.",
+        "telegraph": "An abstract response temporarily reduces the current participant’s action opportunities.",
+        "threshold": 0.62,
+        "mechanic": "feedback",
+        "power": 0.07,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "damage_type": "arcane"
+      },
+      {
+        "name": "The Clearing Prism",
+        "description": "Temporary effects are cleared; permanent learning and possessions remain unchanged.",
+        "telegraph": "Temporary effects are cleared; permanent learning and possessions remain unchanged.",
+        "threshold": 0.28,
+        "mechanic": "purge",
+        "power": 1,
+        "defense": 1.0,
+        "attack": 1.06,
+        "initiative": 1.04
+      }
+    ]
+  },
+  {
+    "id": "boss_frost_vault",
+    "name": "The Frost Vault Guardian",
+    "description": "A fantastic frost being changes resource pressure and shields, then sends a bounded elemental pulse.",
+    "background": "frozen_cave",
+    "color": "#8eaab8",
+    "faction_id": "elemental_guardians",
+    "archetype": "relic_channeler",
+    "subtype": "elemental_guardians_rain_guardian",
+    "form": "Rain Guardian — ordinary manifestation",
+    "groups": {
+      "expedition_society": "eternal_guardians",
+      "origin_region": "echoing_ruins"
+    },
+    "gender": "female",
+    "minion_faction_id": "spectral_ancients",
+    "minion_archetype": "naturalist",
+    "minion_subtype": "spectral_ancients_ocean_apparition",
+    "minion_form": "Ocean Apparition — ordinary manifestation",
+    "minion_groups": {
+      "expedition_society": "veiled_brotherhood",
+      "origin_region": "lost_isle"
+    },
+    "minion_gender": "female",
+    "rank": 3,
+    "level": 21,
+    "hp_factor": 1.63,
+    "attack_factor": 0.99,
+    "portrait_hint": "Nonbiological fantastical elemental entity whose complete nonhuman morphology consists of visible weather or animated material, no ordinary skin, hair, human anatomy or clothes; Nonbiological fantastical elemental entity whose complete nonhuman morphology consists of visible weather or animated material, no ordinary skin, hair, human anatomy or clothes; clear suspended water droplets and dark flowing contours; Rain Guardian — ordinary manifestation; The Frost Vault Guardian; A fantastic frost being changes resource pressure and shields, then sends a bounded elemental pulse.. Original fictional adventure character; clearly preserve preassigned anatomy. No recognizable historic person, actual sacred object, real ethnic stereotype or graphic harm; 1920s–1930s-inspired civilian context only where appropriate. No ordinary human face or clothes that override the stated anatomy.",
+    "set_id": "boss_frost_vault_set",
+    "set_name": "The Frost Vault Guardian Collection",
+    "resistances": {
+      "frost": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "The Fading Reflection",
+        "description": "A small amount of Courage or Knowledge is drained; cheaper actions remain available.",
+        "telegraph": "A small amount of Courage or Knowledge is drained; cheaper actions remain available.",
+        "threshold": 1,
+        "mechanic": "resource_drain",
+        "power": 2,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "resource": "courage"
+      },
+      {
+        "name": "Awakened Seal",
+        "description": "A bounded protective reserve appears. The next phase exposes the guardian to new approaches.",
+        "telegraph": "A bounded protective reserve appears. The next phase exposes the guardian to new approaches.",
+        "threshold": 0.62,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "entry_shield": 0.06
+      },
+      {
+        "name": "The Resonant Chamber",
+        "description": "The fictional chamber produces a bounded supernatural pulse.",
+        "telegraph": "The fictional chamber produces a bounded supernatural pulse.",
+        "threshold": 0.28,
+        "mechanic": "pulse",
+        "power": 0.07,
+        "defense": 1.0,
+        "attack": 1.06,
+        "initiative": 1.04,
+        "damage_type": "frost"
+      }
+    ]
+  },
+  {
+    "id": "boss_veiled_curator",
+    "name": "The Veiled Curator",
+    "description": "An original fictional rival curator competes over research credit; the controlled encounter concerns abstract game rules.",
+    "background": "historic_hotel",
+    "color": "#a58b73",
+    "faction_id": "humans",
+    "archetype": "relic_researcher",
+    "subtype": "humans_practical_specialist",
+    "form": "Practical Specialist — ordinary manifestation",
+    "groups": {
+      "expedition_society": "black_compass_syndicate",
+      "origin_region": "iberia"
+    },
+    "gender": "male",
+    "minion_faction_id": "sandborn",
+    "minion_archetype": "cartographer",
+    "minion_subtype": "sandborn_dust_walker",
+    "minion_form": "Dust Walker — awakened manifestation",
+    "minion_groups": {
+      "expedition_society": "awakened_ancients",
+      "origin_region": "sealed_vault"
+    },
+    "minion_gender": "male",
+    "rank": 3,
+    "level": 26,
+    "hp_factor": 1.45,
+    "attack_factor": 0.9,
+    "portrait_hint": "Ordinary adult human anatomy, natural individual facial structure and diverse natural complexion independent of origin or profession; Ordinary adult human anatomy, natural individual facial structure and diverse natural complexion independent of origin or profession; period work jacket and modest leather case; Practical Specialist — ordinary manifestation; The Veiled Curator; An original fictional rival curator competes over research credit; the controlled encounter concerns abstract game rules.. Original fictional adventure character; clearly preserve preassigned anatomy. No recognizable historic person, actual sacred object, real ethnic stereotype or graphic harm; 1920s–1930s-inspired civilian context only where appropriate. Individual adult human-looking face, never infer appearance from nationality; period civilian attire.",
+    "set_id": "boss_veiled_curator_set",
+    "set_name": "The Veiled Curator Collection",
+    "resistances": {
+      "physical": 0.15,
+      "arcane": -0.08
+    },
+    "phases": [
+      {
+        "name": "A Changed Reflection",
+        "description": "A brief negative effect changes the encounter condition.",
+        "telegraph": "A brief negative effect changes the encounter condition.",
+        "threshold": 1,
+        "mechanic": "debuff",
+        "power": 1,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "status": "terrified"
+      },
+      {
+        "name": "Remembered Form",
+        "description": "A small fraction of readiness returns. The restoration remains finite.",
+        "telegraph": "A small fraction of readiness returns. The restoration remains finite.",
+        "threshold": 0.62,
+        "mechanic": "repair",
+        "power": 0.05,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02
+      },
+      {
+        "name": "The Quiet Interval",
+        "description": "A short action-point delay leaves alternatives available.",
+        "telegraph": "A short action-point delay leaves alternatives available.",
+        "threshold": 0.28,
+        "mechanic": "drain",
+        "power": 1,
+        "defense": 1.0,
+        "attack": 1.06,
+        "initiative": 1.04
+      }
+    ]
+  },
+  {
+    "id": "boss_tidal_effigy",
+    "name": "The Tidal Effigy",
+    "description": "An impossible bronze statue responds to the prism’s reflected tides through finite protective and reactive phases.",
+    "background": "sunken_ruins",
+    "color": "#5c8c91",
+    "faction_id": "living_statues",
+    "archetype": "ancient_guardian",
+    "subtype": "living_statues_alabaster_figure",
+    "form": "Alabaster Figure — ordinary manifestation",
+    "groups": {
+      "expedition_society": "awakened_ancients",
+      "origin_region": "lost_isle"
+    },
+    "gender": "female",
+    "minion_faction_id": "serpent_kin",
+    "minion_archetype": "geologist",
+    "minion_subtype": "serpent_kin_viper_oracle",
+    "minion_form": "Viper Oracle — awakened manifestation",
+    "minion_groups": {
+      "expedition_society": "royal_antiquarian_society",
+      "origin_region": "forgotten_archive"
+    },
+    "minion_gender": "nonbinary",
+    "rank": 3,
+    "level": 31,
+    "hp_factor": 1.51,
+    "attack_factor": 0.93,
+    "portrait_hint": "Entirely sculpted animated original fantastical statue, visible hard material with polished patina or carved surface, nonhuman solid eyes and articulated sculpture joints, no biological hair or skin; Entirely sculpted animated original fantastical statue, visible hard material with polished patina or carved surface, nonhuman solid eyes and articulated sculpture joints, no biological hair or skin; luminous translucent creamy alabaster mineral surface; Alabaster Figure — ordinary manifestation; The Tidal Effigy; An impossible bronze statue responds to the prism’s reflected tides through finite protective and reactive phases.. Original fictional adventure character; clearly preserve preassigned anatomy. No recognizable historic person, actual sacred object, real ethnic stereotype or graphic harm; 1920s–1930s-inspired civilian context only where appropriate. No ordinary human face or clothes that override the stated anatomy.",
+    "set_id": "boss_tidal_effigy_set",
+    "set_name": "The Tidal Effigy Collection",
+    "resistances": {
+      "spectral": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Awakened Seal",
+        "description": "A bounded protective reserve appears. The next phase exposes the guardian to new approaches.",
+        "telegraph": "A bounded protective reserve appears. The next phase exposes the guardian to new approaches.",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "entry_shield": 0.06
+      },
+      {
+        "name": "A Flicker of the Unknown",
+        "description": "A brief bounded supernatural effect reaches active participants.",
+        "telegraph": "A brief bounded supernatural effect reaches active participants.",
+        "threshold": 0.62,
+        "mechanic": "pulse_debuff",
+        "power": 0.07,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "damage_type": "spectral",
+        "status": "cursed"
+      },
+      {
+        "name": "Prism Feedback",
+        "description": "An abstract response temporarily reduces the current participant’s action opportunities.",
+        "telegraph": "An abstract response temporarily reduces the current participant’s action opportunities.",
+        "threshold": 0.28,
+        "mechanic": "feedback",
+        "power": 0.07,
+        "defense": 1.0,
+        "attack": 1.06,
+        "initiative": 1.04,
+        "damage_type": "spectral"
+      }
+    ]
+  },
+  {
+    "id": "boss_stone_labyrinth",
+    "name": "The Labyrinth of Reflections",
+    "description": "An original modular stone entity tests adaptive team play rather than a real archaeological technique.",
+    "background": "ancient_complex",
+    "color": "#a08f6d",
+    "faction_id": "stone_guardians",
+    "archetype": "relic_channeler",
+    "subtype": "stone_guardians_sandstone_guardian",
+    "form": "Sandstone Guardian — awakened manifestation",
+    "groups": {
+      "expedition_society": "order_of_the_obsidian_sun",
+      "origin_region": "sealed_vault"
+    },
+    "gender": "male",
+    "minion_faction_id": "cursed_ones",
+    "minion_archetype": "relic_researcher",
+    "minion_subtype": "cursed_ones_hollow_vessel",
+    "minion_form": "Hollow Vessel — awakened manifestation",
+    "minion_groups": {
+      "expedition_society": "geographical_explorers_guild",
+      "origin_region": "hidden_sanctuary"
+    },
+    "minion_gender": "female",
+    "rank": 4,
+    "level": 36,
+    "hp_factor": 1.57,
+    "attack_factor": 0.96,
+    "portrait_hint": "Massive fully sculpted living stone entity with carved face and torso, cracked mineral joints, glowing geometric engraved lines, no human skin or costume, entirely lithic body; Massive fully sculpted living stone entity with carved face and torso, cracked mineral joints, glowing geometric engraved lines, no human skin or costume, entirely lithic body; yellow ochre layered sandstone blocks and rounded weathered edges; Sandstone Guardian — awakened manifestation; The Labyrinth of Reflections; An original modular stone entity tests adaptive team play rather than a real archaeological technique.. Original fictional adventure character; clearly preserve preassigned anatomy. No recognizable historic person, actual sacred object, real ethnic stereotype or graphic harm; 1920s–1930s-inspired civilian context only where appropriate. No ordinary human face or clothes that override the stated anatomy.",
+    "set_id": "boss_stone_labyrinth_set",
+    "set_name": "The Labyrinth of Reflections Collection",
+    "resistances": {
+      "arcane": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "The Clearing Prism",
+        "description": "Temporary effects are cleared; permanent learning and possessions remain unchanged.",
+        "telegraph": "Temporary effects are cleared; permanent learning and possessions remain unchanged.",
+        "threshold": 1,
+        "mechanic": "purge",
+        "power": 1,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0
+      },
+      {
+        "name": "Awakened Seal",
+        "description": "A bounded protective reserve appears. The next phase exposes the guardian to new approaches.",
+        "telegraph": "A bounded protective reserve appears. The next phase exposes the guardian to new approaches.",
+        "threshold": 0.62,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "entry_shield": 0.06
+      },
+      {
+        "name": "The Fading Reflection",
+        "description": "A small amount of Courage or Knowledge is drained; cheaper actions remain available.",
+        "telegraph": "A small amount of Courage or Knowledge is drained; cheaper actions remain available.",
+        "threshold": 0.28,
+        "mechanic": "resource_drain",
+        "power": 2,
+        "defense": 1.0,
+        "attack": 1.06,
+        "initiative": 1.04,
+        "resource": "knowledge"
+      }
+    ]
+  },
+  {
+    "id": "boss_last_observatory",
+    "name": "The Last Observatory Keeper",
+    "description": "A spectral custodian in an invented observatory alternates a bounded drain, recovery and an arcane pulse.",
+    "background": "observatory",
+    "color": "#8f8e82",
+    "faction_id": "spectral_ancients",
+    "archetype": "medium",
+    "subtype": "spectral_ancients_temple_apparition",
+    "form": "Temple Apparition — awakened manifestation",
+    "groups": {
+      "expedition_society": "eternal_guardians",
+      "origin_region": "forgotten_archive"
+    },
+    "gender": "nonbinary",
+    "minion_faction_id": "elemental_guardians",
+    "minion_archetype": "explorer",
+    "minion_subtype": "elemental_guardians_rain_guardian",
+    "minion_form": "Rain Guardian — awakened manifestation",
+    "minion_groups": {
+      "expedition_society": "order_of_the_obsidian_sun",
+      "origin_region": "echoing_ruins"
+    },
+    "minion_gender": "male",
+    "rank": 4,
+    "level": 41,
+    "hp_factor": 1.63,
+    "attack_factor": 0.99,
+    "portrait_hint": "Entirely translucent floating spectral entity composed of layered light, mist, clearly incomplete nonphysical silhouette, no ordinary flesh or clothing except ethereal outlines; Entirely translucent floating spectral entity composed of layered light, mist, clearly incomplete nonphysical silhouette, no ordinary flesh or clothing except ethereal outlines; warm luminous planes echoing imaginary stone arches; Temple Apparition — awakened manifestation; The Last Observatory Keeper; A spectral custodian in an invented observatory alternates a bounded drain, recovery and an arcane pulse.. Original fictional adventure character; clearly preserve preassigned anatomy. No recognizable historic person, actual sacred object, real ethnic stereotype or graphic harm; 1920s–1930s-inspired civilian context only where appropriate. No ordinary human face or clothes that override the stated anatomy.",
+    "set_id": "boss_last_observatory_set",
+    "set_name": "The Last Observatory Keeper Collection",
+    "resistances": {
+      "curse": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "The Quiet Interval",
+        "description": "A short action-point delay leaves alternatives available.",
+        "telegraph": "A short action-point delay leaves alternatives available.",
+        "threshold": 1,
+        "mechanic": "drain",
+        "power": 1,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0
+      },
+      {
+        "name": "Remembered Form",
+        "description": "A small fraction of readiness returns. The restoration remains finite.",
+        "telegraph": "A small fraction of readiness returns. The restoration remains finite.",
+        "threshold": 0.62,
+        "mechanic": "repair",
+        "power": 0.05,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02
+      },
+      {
+        "name": "The Resonant Chamber",
+        "description": "The fictional chamber produces a bounded supernatural pulse.",
+        "telegraph": "The fictional chamber produces a bounded supernatural pulse.",
+        "threshold": 0.28,
+        "mechanic": "pulse",
+        "power": 0.07,
+        "defense": 1.0,
+        "attack": 1.06,
+        "initiative": 1.04,
+        "damage_type": "curse"
+      }
+    ]
+  },
+  {
+    "id": "boss_dawn_compass",
+    "name": "The Silent Dawn Compass Keeper",
+    "description": "An imaginary sand spirit whose four phases change the balance of knowledge and defensive seals. No relation to actual desert peoples.",
+    "background": "egypt",
+    "color": "#b69a70",
+    "faction_id": "sandborn",
+    "archetype": "ancient_guardian",
+    "subtype": "sandborn_sand_wraith",
+    "form": "Sand Wraith — awakened manifestation",
+    "groups": {
+      "expedition_society": "eternal_guardians",
+      "origin_region": "hidden_sanctuary"
+    },
+    "gender": "female",
+    "minion_faction_id": "lost_descendants",
+    "minion_archetype": "expedition_leader",
+    "minion_subtype": "lost_descendants_frost_descendant",
+    "minion_form": "Frost Descendant — awakened manifestation",
+    "minion_groups": {
+      "expedition_society": "independent_adventurers",
+      "origin_region": "elemental_threshold"
+    },
+    "minion_gender": "female",
+    "rank": 4,
+    "level": 46,
+    "hp_factor": 1.65,
+    "attack_factor": 0.9,
+    "portrait_hint": "Living elemental mass of visible airborne sand grains and flowing dust contours, nonbiological bodiless sand silhouette, shifting glowing core, no human skin or clothes; Living elemental mass of visible airborne sand grains and flowing dust contours, nonbiological bodiless sand silhouette, shifting glowing core, no human skin or clothes; dark sand vortex and pale eyes made of light; Sand Wraith — awakened manifestation; The Silent Dawn Compass Keeper; An imaginary sand spirit whose four phases change the balance of knowledge and defensive seals. No relation to actual desert peoples.. Original fictional adventure character; clearly preserve preassigned anatomy. No recognizable historic person, actual sacred object, real ethnic stereotype or graphic harm; 1920s–1930s-inspired civilian context only where appropriate. No ordinary human face or clothes that override the stated anatomy.",
+    "set_id": "boss_dawn_compass_set",
+    "set_name": "The Silent Dawn Compass Keeper Collection",
+    "resistances": {
+      "sand": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Awakened Seal",
+        "description": "A bounded protective reserve appears. The next phase exposes the guardian to new approaches.",
+        "telegraph": "A bounded protective reserve appears. The next phase exposes the guardian to new approaches.",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "entry_shield": 0.06
+      },
+      {
+        "name": "The Fading Reflection",
+        "description": "A small amount of Courage or Knowledge is drained; cheaper actions remain available.",
+        "telegraph": "A small amount of Courage or Knowledge is drained; cheaper actions remain available.",
+        "threshold": 0.72,
+        "mechanic": "resource_drain",
+        "power": 2,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "resource": "knowledge"
+      },
+      {
+        "name": "A Flicker of the Unknown",
+        "description": "A brief bounded supernatural effect reaches active participants.",
+        "telegraph": "A brief bounded supernatural effect reaches active participants.",
+        "threshold": 0.44,
+        "mechanic": "pulse_debuff",
+        "power": 0.07,
+        "defense": 1.0,
+        "attack": 1.06,
+        "initiative": 1.04,
+        "damage_type": "sand",
+        "status": "exhausted"
+      },
+      {
+        "name": "The Clearing Prism",
+        "description": "Temporary effects are cleared; permanent learning and possessions remain unchanged.",
+        "telegraph": "Temporary effects are cleared; permanent learning and possessions remain unchanged.",
+        "threshold": 0.22,
+        "mechanic": "purge",
+        "power": 1,
+        "defense": 0.95,
+        "attack": 1.1,
+        "initiative": 1.06
+      }
+    ]
+  },
+  {
+    "id": "boss_seventh_horizon",
+    "name": "The Seventh Horizon Archivist",
+    "description": "An invented awakened scholar from a fantasy world, not a reconstruction of actual human remains or a historic burial ritual.",
+    "background": "mesopotamia",
+    "color": "#a48b65",
+    "faction_id": "mummies",
+    "archetype": "historian",
+    "subtype": "mummies_ivory_wrapped_mummy",
+    "form": "Ivory-Wrapped Mummy — awakened manifestation",
+    "groups": {
+      "expedition_society": "awakened_ancients",
+      "origin_region": "echoing_ruins"
+    },
+    "gender": "male",
+    "minion_faction_id": "humans",
+    "minion_archetype": "wilderness_guide",
+    "minion_subtype": "humans_field_naturalist",
+    "minion_form": "Field Naturalist — ordinary manifestation",
+    "minion_groups": {
+      "expedition_society": "keepers_of_antiquity",
+      "origin_region": "swahili_coast"
+    },
+    "minion_gender": "male",
+    "rank": 5,
+    "level": 51,
+    "hp_factor": 1.71,
+    "attack_factor": 0.93,
+    "portrait_hint": "Clearly desiccated non-graphic ancient magical mummy, visibly dry ancient facial features, weathered funerary wrappings over skeletal contours, subtle supernatural eyes, no ordinary living flesh; fictional funerary aesthetics; Clearly desiccated non-graphic ancient magical mummy, visibly dry ancient facial features, weathered funerary wrappings over skeletal contours, subtle supernatural eyes, no ordinary living flesh; fictional funerary aesthetics; ivory linen and fine dark threads distinctly layered; Ivory-Wrapped Mummy — awakened manifestation; The Seventh Horizon Archivist; An invented awakened scholar from a fantasy world, not a reconstruction of actual human remains or a historic burial ritual.. Original fictional adventure character; clearly preserve preassigned anatomy. No recognizable historic person, actual sacred object, real ethnic stereotype or graphic harm; 1920s–1930s-inspired civilian context only where appropriate. No ordinary human face or clothes that override the stated anatomy.",
+    "set_id": "boss_seventh_horizon_set",
+    "set_name": "The Seventh Horizon Archivist Collection",
+    "resistances": {
+      "curse": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Remembered Form",
+        "description": "A small fraction of readiness returns. The restoration remains finite.",
+        "telegraph": "A small fraction of readiness returns. The restoration remains finite.",
+        "threshold": 1,
+        "mechanic": "repair",
+        "power": 0.05,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0
+      },
+      {
+        "name": "The Clearing Prism",
+        "description": "Temporary effects are cleared; permanent learning and possessions remain unchanged.",
+        "telegraph": "Temporary effects are cleared; permanent learning and possessions remain unchanged.",
+        "threshold": 0.72,
+        "mechanic": "purge",
+        "power": 1,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02
+      },
+      {
+        "name": "The Fading Reflection",
+        "description": "A small amount of Courage or Knowledge is drained; cheaper actions remain available.",
+        "telegraph": "A small amount of Courage or Knowledge is drained; cheaper actions remain available.",
+        "threshold": 0.44,
+        "mechanic": "resource_drain",
+        "power": 2,
+        "defense": 1.0,
+        "attack": 1.06,
+        "initiative": 1.04,
+        "resource": "courage"
+      },
+      {
+        "name": "Prism Feedback",
+        "description": "An abstract response temporarily reduces the current participant’s action opportunities.",
+        "telegraph": "An abstract response temporarily reduces the current participant’s action opportunities.",
+        "threshold": 0.22,
+        "mechanic": "feedback",
+        "power": 0.07,
+        "defense": 0.95,
+        "attack": 1.1,
+        "initiative": 1.06,
+        "damage_type": "curse"
+      }
+    ]
+  },
+  {
+    "id": "boss_jade_mirror",
+    "name": "The Jade Reflection",
+    "description": "A purely fictional green mineral effigy, separate from contemporary rainforest cultures, changes its reflection across four phases.",
+    "background": "amazon_basin",
+    "color": "#607e61",
+    "faction_id": "living_statues",
+    "archetype": "relic_channeler",
+    "subtype": "living_statues_terracotta_effigy",
+    "form": "Terracotta Effigy — awakened manifestation",
+    "groups": {
+      "expedition_society": "keepers_of_antiquity",
+      "origin_region": "elemental_threshold"
+    },
+    "gender": "female",
+    "minion_faction_id": "mummies",
+    "minion_archetype": "mountaineer",
+    "minion_subtype": "mummies_royal_mummy",
+    "minion_form": "Royal Mummy — ordinary manifestation",
+    "minion_groups": {
+      "expedition_society": "black_compass_syndicate",
+      "origin_region": "sealed_vault"
+    },
+    "minion_gender": "nonbinary",
+    "rank": 5,
+    "level": 56,
+    "hp_factor": 1.77,
+    "attack_factor": 0.96,
+    "portrait_hint": "Entirely sculpted animated original fantastical statue, visible hard material with polished patina or carved surface, nonhuman solid eyes and articulated sculpture joints, no biological hair or skin; Entirely sculpted animated original fantastical statue, visible hard material with polished patina or carved surface, nonhuman solid eyes and articulated sculpture joints, no biological hair or skin; earthen terracotta orange kiln texture and clay joints; Terracotta Effigy — awakened manifestation; The Jade Reflection; A purely fictional green mineral effigy, separate from contemporary rainforest cultures, changes its reflection across four phases.. Original fictional adventure character; clearly preserve preassigned anatomy. No recognizable historic person, actual sacred object, real ethnic stereotype or graphic harm; 1920s–1930s-inspired civilian context only where appropriate. No ordinary human face or clothes that override the stated anatomy.",
+    "set_id": "boss_jade_mirror_set",
+    "set_name": "The Jade Reflection Collection",
+    "resistances": {
+      "arcane": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Awakened Seal",
+        "description": "A bounded protective reserve appears. The next phase exposes the guardian to new approaches.",
+        "telegraph": "A bounded protective reserve appears. The next phase exposes the guardian to new approaches.",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "entry_shield": 0.06
+      },
+      {
+        "name": "Prism Feedback",
+        "description": "An abstract response temporarily reduces the current participant’s action opportunities.",
+        "telegraph": "An abstract response temporarily reduces the current participant’s action opportunities.",
+        "threshold": 0.72,
+        "mechanic": "feedback",
+        "power": 0.07,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "damage_type": "arcane"
+      },
+      {
+        "name": "A Changed Reflection",
+        "description": "A brief negative effect changes the encounter condition.",
+        "telegraph": "A brief negative effect changes the encounter condition.",
+        "threshold": 0.44,
+        "mechanic": "debuff",
+        "power": 1,
+        "defense": 1.0,
+        "attack": 1.06,
+        "initiative": 1.04,
+        "status": "sandblinded"
+      },
+      {
+        "name": "The Resonant Chamber",
+        "description": "The fictional chamber produces a bounded supernatural pulse.",
+        "telegraph": "The fictional chamber produces a bounded supernatural pulse.",
+        "threshold": 0.22,
+        "mechanic": "pulse",
+        "power": 0.07,
+        "defense": 0.95,
+        "attack": 1.1,
+        "initiative": 1.06,
+        "damage_type": "arcane"
+      }
+    ]
+  },
+  {
+    "id": "boss_snowbound_bell",
+    "name": "The Snowbound Bell Keeper",
+    "description": "An impossible frost construct whose phases alternate protective reserves and bounded courage pressure.",
+    "background": "himalayas",
+    "color": "#80939c",
+    "faction_id": "elemental_guardians",
+    "archetype": "ancient_guardian",
+    "subtype": "elemental_guardians_crystal_guardian",
+    "form": "Crystal Guardian — awakened manifestation",
+    "groups": {
+      "expedition_society": "eternal_guardians",
+      "origin_region": "lost_isle"
+    },
+    "gender": "male",
+    "minion_faction_id": "revenants",
+    "minion_archetype": "navigator",
+    "minion_subtype": "revenants_restless_scholar",
+    "minion_form": "Restless Scholar — ordinary manifestation",
+    "minion_groups": {
+      "expedition_society": "international_scientific_society",
+      "origin_region": "forgotten_archive"
+    },
+    "minion_gender": "female",
+    "rank": 5,
+    "level": 61,
+    "hp_factor": 1.83,
+    "attack_factor": 0.99,
+    "portrait_hint": "Nonbiological fantastical elemental entity whose complete nonhuman morphology consists of visible weather or animated material, no ordinary skin, hair, human anatomy or clothes; Nonbiological fantastical elemental entity whose complete nonhuman morphology consists of visible weather or animated material, no ordinary skin, hair, human anatomy or clothes; faceted smoky crystal mineral clusters and refracted light; Crystal Guardian — awakened manifestation; The Snowbound Bell Keeper; An impossible frost construct whose phases alternate protective reserves and bounded courage pressure.. Original fictional adventure character; clearly preserve preassigned anatomy. No recognizable historic person, actual sacred object, real ethnic stereotype or graphic harm; 1920s–1930s-inspired civilian context only where appropriate. No ordinary human face or clothes that override the stated anatomy.",
+    "set_id": "boss_snowbound_bell_set",
+    "set_name": "The Snowbound Bell Keeper Collection",
+    "resistances": {
+      "frost": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "The Fading Reflection",
+        "description": "A small amount of Courage or Knowledge is drained; cheaper actions remain available.",
+        "telegraph": "A small amount of Courage or Knowledge is drained; cheaper actions remain available.",
+        "threshold": 1,
+        "mechanic": "resource_drain",
+        "power": 2,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "resource": "courage"
+      },
+      {
+        "name": "Awakened Seal",
+        "description": "A bounded protective reserve appears. The next phase exposes the guardian to new approaches.",
+        "telegraph": "A bounded protective reserve appears. The next phase exposes the guardian to new approaches.",
+        "threshold": 0.72,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "entry_shield": 0.06
+      },
+      {
+        "name": "Remembered Form",
+        "description": "A small fraction of readiness returns. The restoration remains finite.",
+        "telegraph": "A small fraction of readiness returns. The restoration remains finite.",
+        "threshold": 0.44,
+        "mechanic": "repair",
+        "power": 0.05,
+        "defense": 1.0,
+        "attack": 1.06,
+        "initiative": 1.04
+      },
+      {
+        "name": "A Flicker of the Unknown",
+        "description": "A brief bounded supernatural effect reaches active participants.",
+        "telegraph": "A brief bounded supernatural effect reaches active participants.",
+        "threshold": 0.22,
+        "mechanic": "pulse_debuff",
+        "power": 0.07,
+        "defense": 0.95,
+        "attack": 1.1,
+        "initiative": 1.06,
+        "damage_type": "frost",
+        "status": "weakened"
+      }
+    ]
+  },
+  {
+    "id": "boss_court_of_echoes",
+    "name": "The Court of Echoes",
+    "description": "An original supernatural serpent entity from the imaginary prism, not an image of any actual ethnic or spiritual group.",
+    "background": "volcanic_island",
+    "color": "#967c6a",
+    "faction_id": "serpent_kin",
+    "archetype": "medium",
+    "subtype": "serpent_kin_cobra_guardian",
+    "form": "Cobra Guardian — ordinary manifestation",
+    "groups": {
+      "expedition_society": "veiled_brotherhood",
+      "origin_region": "sealed_vault"
+    },
+    "gender": "nonbinary",
+    "minion_faction_id": "immortals",
+    "minion_archetype": "pilot",
+    "minion_subtype": "immortals_undying_guardian",
+    "minion_form": "Undying Guardian — ordinary manifestation",
+    "minion_groups": {
+      "expedition_society": "society_of_forgotten_languages",
+      "origin_region": "hidden_sanctuary"
+    },
+    "minion_gender": "male",
+    "rank": 6,
+    "level": 66,
+    "hp_factor": 1.65,
+    "attack_factor": 0.9,
+    "portrait_hint": "Entirely invented supernatural serpent entity with obvious scaled serpentine anatomy and nonhuman head; full elongated coils and original ornamental geometry, not a human person or any real human culture; Entirely invented supernatural serpent entity with obvious scaled serpentine anatomy and nonhuman head; full elongated coils and original ornamental geometry, not a human person or any real human culture; broad expanded hood and patterned gold scales; Cobra Guardian — ordinary manifestation; The Court of Echoes; An original supernatural serpent entity from the imaginary prism, not an image of any actual ethnic or spiritual group.. Original fictional adventure character; clearly preserve preassigned anatomy. No recognizable historic person, actual sacred object, real ethnic stereotype or graphic harm; 1920s–1930s-inspired civilian context only where appropriate. No ordinary human face or clothes that override the stated anatomy.",
+    "set_id": "boss_court_of_echoes_set",
+    "set_name": "The Court of Echoes Collection",
+    "resistances": {
+      "poison": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "A Flicker of the Unknown",
+        "description": "A brief bounded supernatural effect reaches active participants.",
+        "telegraph": "A brief bounded supernatural effect reaches active participants.",
+        "threshold": 1,
+        "mechanic": "pulse_debuff",
+        "power": 0.07,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "damage_type": "poison",
+        "status": "terrified"
+      },
+      {
+        "name": "The Quiet Interval",
+        "description": "A short action-point delay leaves alternatives available.",
+        "telegraph": "A short action-point delay leaves alternatives available.",
+        "threshold": 0.72,
+        "mechanic": "drain",
+        "power": 1,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02
+      },
+      {
+        "name": "The Clearing Prism",
+        "description": "Temporary effects are cleared; permanent learning and possessions remain unchanged.",
+        "telegraph": "Temporary effects are cleared; permanent learning and possessions remain unchanged.",
+        "threshold": 0.44,
+        "mechanic": "purge",
+        "power": 1,
+        "defense": 1.0,
+        "attack": 1.06,
+        "initiative": 1.04
+      },
+      {
+        "name": "Awakened Seal",
+        "description": "A bounded protective reserve appears. The next phase exposes the guardian to new approaches.",
+        "telegraph": "A bounded protective reserve appears. The next phase exposes the guardian to new approaches.",
+        "threshold": 0.22,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 0.95,
+        "attack": 1.1,
+        "initiative": 1.06,
+        "entry_shield": 0.06
+      }
+    ]
+  },
+  {
+    "id": "boss_submerged_lantern",
+    "name": "The Submerged Lantern Keeper",
+    "description": "A spectral guardian protects a fantasy submerged collection through four changing phases.",
+    "background": "atlantic_depths",
+    "color": "#578f94",
+    "faction_id": "spectral_ancients",
+    "archetype": "relic_channeler",
+    "subtype": "spectral_ancients_temple_apparition",
+    "form": "Temple Apparition — ordinary manifestation",
+    "groups": {
+      "expedition_society": "awakened_ancients",
+      "origin_region": "forgotten_archive"
+    },
+    "gender": "female",
+    "minion_faction_id": "stone_guardians",
+    "minion_archetype": "medium",
+    "minion_subtype": "stone_guardians_basalt_keeper",
+    "minion_form": "Basalt Keeper — ordinary manifestation",
+    "minion_groups": {
+      "expedition_society": "wild_frontier_company",
+      "origin_region": "echoing_ruins"
+    },
+    "minion_gender": "female",
+    "rank": 6,
+    "level": 71,
+    "hp_factor": 1.71,
+    "attack_factor": 0.93,
+    "portrait_hint": "Entirely translucent floating spectral entity composed of layered light, mist, clearly incomplete nonphysical silhouette, no ordinary flesh or clothing except ethereal outlines; Entirely translucent floating spectral entity composed of layered light, mist, clearly incomplete nonphysical silhouette, no ordinary flesh or clothing except ethereal outlines; warm luminous planes echoing imaginary stone arches; Temple Apparition — ordinary manifestation; The Submerged Lantern Keeper; A spectral guardian protects a fantasy submerged collection through four changing phases.. Original fictional adventure character; clearly preserve preassigned anatomy. No recognizable historic person, actual sacred object, real ethnic stereotype or graphic harm; 1920s–1930s-inspired civilian context only where appropriate. No ordinary human face or clothes that override the stated anatomy.",
+    "set_id": "boss_submerged_lantern_set",
+    "set_name": "The Submerged Lantern Keeper Collection",
+    "resistances": {
+      "spectral": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "Prism Feedback",
+        "description": "An abstract response temporarily reduces the current participant’s action opportunities.",
+        "telegraph": "An abstract response temporarily reduces the current participant’s action opportunities.",
+        "threshold": 1,
+        "mechanic": "feedback",
+        "power": 0.07,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "damage_type": "spectral"
+      },
+      {
+        "name": "Reflected Manifestation",
+        "description": "A finite original prism manifestation appears briefly. It cannot recursively summon.",
+        "telegraph": "A finite original prism manifestation appears briefly. It cannot recursively summon.",
+        "threshold": 0.72,
+        "mechanic": "summon",
+        "power": 1,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "summon": "lantern_wisp"
+      },
+      {
+        "name": "Remembered Form",
+        "description": "A small fraction of readiness returns. The restoration remains finite.",
+        "telegraph": "A small fraction of readiness returns. The restoration remains finite.",
+        "threshold": 0.44,
+        "mechanic": "repair",
+        "power": 0.05,
+        "defense": 1.0,
+        "attack": 1.06,
+        "initiative": 1.04
+      },
+      {
+        "name": "The Resonant Chamber",
+        "description": "The fictional chamber produces a bounded supernatural pulse.",
+        "telegraph": "The fictional chamber produces a bounded supernatural pulse.",
+        "threshold": 0.22,
+        "mechanic": "pulse",
+        "power": 0.07,
+        "defense": 0.95,
+        "attack": 1.1,
+        "initiative": 1.06,
+        "damage_type": "spectral"
+      }
+    ]
+  },
+  {
+    "id": "boss_awakened_archive",
+    "name": "The Awakened Archive",
+    "description": "A fictional artifact-bound individual has independent agency and challenges the party’s understanding of the archive.",
+    "background": "ancient_complex",
+    "color": "#a08f6d",
+    "faction_id": "cursed_ones",
+    "archetype": "occult_scholar",
+    "subtype": "cursed_ones_hollow_vessel",
+    "form": "Hollow Vessel — ordinary manifestation",
+    "groups": {
+      "expedition_society": "order_of_the_obsidian_sun",
+      "origin_region": "hidden_sanctuary"
+    },
+    "gender": "male",
+    "minion_faction_id": "living_statues",
+    "minion_archetype": "naturalist",
+    "minion_subtype": "living_statues_terracotta_effigy",
+    "minion_form": "Terracotta Effigy — ordinary manifestation",
+    "minion_groups": {
+      "expedition_society": "eternal_guardians",
+      "origin_region": "elemental_threshold"
+    },
+    "minion_gender": "male",
+    "rank": 6,
+    "level": 76,
+    "hp_factor": 1.77,
+    "attack_factor": 0.96,
+    "portrait_hint": "Original fantasy humanoid visibly transformed by a fictional relic, geometric luminous markings and mineral or ghostly sections on skin, unmistakable supernatural features; non-graphic; Original fantasy humanoid visibly transformed by a fictional relic, geometric luminous markings and mineral or ghostly sections on skin, unmistakable supernatural features; non-graphic; translucent silhouette with hollow golden core; Hollow Vessel — ordinary manifestation; The Awakened Archive; A fictional artifact-bound individual has independent agency and challenges the party’s understanding of the archive.. Original fictional adventure character; clearly preserve preassigned anatomy. No recognizable historic person, actual sacred object, real ethnic stereotype or graphic harm; 1920s–1930s-inspired civilian context only where appropriate. No ordinary human face or clothes that override the stated anatomy.",
+    "set_id": "boss_awakened_archive_set",
+    "set_name": "The Awakened Archive Collection",
+    "resistances": {
+      "curse": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "The Clearing Prism",
+        "description": "Temporary effects are cleared; permanent learning and possessions remain unchanged.",
+        "telegraph": "Temporary effects are cleared; permanent learning and possessions remain unchanged.",
+        "threshold": 1,
+        "mechanic": "purge",
+        "power": 1,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0
+      },
+      {
+        "name": "Awakened Seal",
+        "description": "A bounded protective reserve appears. The next phase exposes the guardian to new approaches.",
+        "telegraph": "A bounded protective reserve appears. The next phase exposes the guardian to new approaches.",
+        "threshold": 0.72,
+        "mechanic": "shield",
+        "power": 0.09,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "entry_shield": 0.06
+      },
+      {
+        "name": "The Fading Reflection",
+        "description": "A small amount of Courage or Knowledge is drained; cheaper actions remain available.",
+        "telegraph": "A small amount of Courage or Knowledge is drained; cheaper actions remain available.",
+        "threshold": 0.44,
+        "mechanic": "resource_drain",
+        "power": 2,
+        "defense": 1.0,
+        "attack": 1.06,
+        "initiative": 1.04,
+        "resource": "knowledge"
+      },
+      {
+        "name": "A Changed Reflection",
+        "description": "A brief negative effect changes the encounter condition.",
+        "telegraph": "A brief negative effect changes the encounter condition.",
+        "threshold": 0.22,
+        "mechanic": "debuff",
+        "power": 1,
+        "defense": 0.95,
+        "attack": 1.1,
+        "initiative": 1.06,
+        "status": "exposed"
+      }
+    ]
+  },
+  {
+    "id": "boss_final_horizon",
+    "name": "The Final Horizon Keeper",
+    "description": "A wholly imaginary independent sentinel protects the boundary of the prism’s realm. The final fictional trial tests multiple roles.",
+    "background": "unknown_territories",
+    "color": "#9a8b77",
+    "faction_id": "immortals",
+    "archetype": "ancient_guardian",
+    "subtype": "immortals_horizon_keeper",
+    "form": "Horizon Keeper — ordinary manifestation",
+    "groups": {
+      "expedition_society": "eternal_guardians",
+      "origin_region": "echoing_ruins"
+    },
+    "gender": "female",
+    "minion_faction_id": "spectral_ancients",
+    "minion_archetype": "photographer",
+    "minion_subtype": "spectral_ancients_ocean_apparition",
+    "minion_form": "Ocean Apparition — ordinary manifestation",
+    "minion_groups": {
+      "expedition_society": "veiled_brotherhood",
+      "origin_region": "lost_isle"
+    },
+    "minion_gender": "nonbinary",
+    "rank": 6,
+    "level": 81,
+    "hp_factor": 1.83,
+    "attack_factor": 0.99,
+    "portrait_hint": "Adult humanlike supernatural immortal, realistic features with visible time-like golden or silver fissures around temples and iris, nonhuman luminous veins distinct from living skin, elegant invented period attire; Adult humanlike supernatural immortal, realistic features with visible time-like golden or silver fissures around temples and iris, nonhuman luminous veins distinct from living skin, elegant invented period attire; two thin cyan luminous rings around eyes; Horizon Keeper — ordinary manifestation; The Final Horizon Keeper; A wholly imaginary independent sentinel protects the boundary of the prism’s realm. The final fictional trial tests multiple roles.. Original fictional adventure character; clearly preserve preassigned anatomy. No recognizable historic person, actual sacred object, real ethnic stereotype or graphic harm; 1920s–1930s-inspired civilian context only where appropriate. No ordinary human face or clothes that override the stated anatomy.",
+    "set_id": "boss_final_horizon_set",
+    "set_name": "The Final Horizon Keeper Collection",
+    "resistances": {
+      "arcane": 0.15,
+      "physical": -0.08
+    },
+    "phases": [
+      {
+        "name": "The Fading Reflection",
+        "description": "A small amount of Courage or Knowledge is drained; cheaper actions remain available.",
+        "telegraph": "A small amount of Courage or Knowledge is drained; cheaper actions remain available.",
+        "threshold": 1,
+        "mechanic": "resource_drain",
+        "power": 2,
+        "defense": 1.11,
+        "attack": 0.98,
+        "initiative": 1.0,
+        "resource": "courage"
+      },
+      {
+        "name": "A Flicker of the Unknown",
+        "description": "A brief bounded supernatural effect reaches active participants.",
+        "telegraph": "A brief bounded supernatural effect reaches active participants.",
+        "threshold": 0.72,
+        "mechanic": "pulse_debuff",
+        "power": 0.07,
+        "defense": 1.06,
+        "attack": 1.02,
+        "initiative": 1.02,
+        "damage_type": "arcane",
+        "status": "spirit_marked"
+      },
+      {
+        "name": "The Clearing Prism",
+        "description": "Temporary effects are cleared; permanent learning and possessions remain unchanged.",
+        "telegraph": "Temporary effects are cleared; permanent learning and possessions remain unchanged.",
+        "threshold": 0.44,
+        "mechanic": "purge",
+        "power": 1,
+        "defense": 1.0,
+        "attack": 1.06,
+        "initiative": 1.04
+      },
+      {
+        "name": "Prism Feedback",
+        "description": "An abstract response temporarily reduces the current participant’s action opportunities.",
+        "telegraph": "An abstract response temporarily reduces the current participant’s action opportunities.",
+        "threshold": 0.22,
+        "mechanic": "feedback",
+        "power": 0.07,
+        "defense": 0.95,
+        "attack": 1.1,
+        "initiative": 1.06,
+        "damage_type": "arcane"
+      }
+    ]
+  }
+]

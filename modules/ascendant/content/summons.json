@@ -1,0 +1,575 @@
+{
+  "max_per_team": 3,
+  "max_per_owner": 1,
+  "max_total_per_team": 14,
+  "templates": [
+    {
+      "id": "aegis_drone",
+      "name": "Aegis Drone",
+      "description": "compact original hovering defensive drone with cyan hexagonal shields, no lettering",
+      "portrait_hint": "compact original hovering defensive drone with cyan hexagonal shields, no lettering",
+      "animation": "energy",
+      "archetype": "gadgeteer",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.39,
+        "attack": 0.3,
+        "defense": 0.72,
+        "initiative": 0.85
+      },
+      "damage_type": "energy",
+      "basic_action": "shield",
+      "basic_power": 0.1,
+      "abilities": [],
+      "ai_priority": "protection",
+      "skills": [
+        {
+          "id": "summon_skill_as_aegis_drone",
+          "name": "Aegis Drone Action",
+          "description": "Temporary companion signature ability.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "energy",
+          "effects": [
+            {
+              "op": "shield",
+              "power": 0.16
+            },
+            {
+              "op": "status",
+              "status": "guarded",
+              "duration": 2,
+              "chance": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repair_nanites",
+      "name": "Repair Nanites",
+      "description": "visible cloud of shining fictional microscopic particles forming fluid metallic geometric patterns",
+      "portrait_hint": "visible cloud of shining fictional microscopic particles forming fluid metallic geometric patterns",
+      "animation": "energy",
+      "archetype": "regenerator",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.39,
+        "attack": 0.3,
+        "defense": 0.72,
+        "initiative": 0.85
+      },
+      "damage_type": "energy",
+      "basic_action": "heal",
+      "basic_power": 0.09,
+      "abilities": [],
+      "ai_priority": "healing",
+      "skills": [
+        {
+          "id": "summon_skill_as_repair_nanites",
+          "name": "Repair Nanites Action",
+          "description": "Temporary companion signature ability.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "energy",
+          "effects": [
+            {
+              "op": "heal",
+              "power": 0.16
+            },
+            {
+              "op": "cleanse",
+              "power": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "astral_echo",
+      "name": "Astral Echo",
+      "description": "translucent floating star-shaped celestial being with bright abstract luminous face",
+      "portrait_hint": "translucent floating star-shaped celestial being with bright abstract luminous face",
+      "animation": "cosmic",
+      "archetype": "summoner",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.33,
+        "attack": 0.42,
+        "defense": 0.64,
+        "initiative": 0.93
+      },
+      "damage_type": "cosmic",
+      "basic_action": "damage",
+      "basic_power": 0.68,
+      "abilities": [],
+      "ai_priority": "damage",
+      "skills": [
+        {
+          "id": "summon_skill_as_astral_echo",
+          "name": "Astral Echo Action",
+          "description": "Temporary companion signature ability.",
+          "target": "enemy",
+          "category": "direct",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "cosmic",
+          "effects": [
+            {
+              "op": "damage",
+              "type": "cosmic",
+              "power": 0.94
+            },
+            {
+              "op": "status",
+              "status": "energy_drain",
+              "duration": 2,
+              "chance": 0.55
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stone_guardian",
+      "name": "Stone Guardian",
+      "description": "small original living stone construct with geometric rock plates and luminous gem core",
+      "portrait_hint": "small original living stone construct with geometric rock plates and luminous gem core",
+      "animation": "physical",
+      "archetype": "geokinetic",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.39,
+        "attack": 0.3,
+        "defense": 0.72,
+        "initiative": 0.85
+      },
+      "damage_type": "physical",
+      "basic_action": "shield",
+      "basic_power": 0.09,
+      "abilities": [],
+      "ai_priority": "protection",
+      "skills": [
+        {
+          "id": "summon_skill_as_stone_guardian",
+          "name": "Stone Guardian Action",
+          "description": "Temporary companion signature ability.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "physical",
+          "effects": [
+            {
+              "op": "shield",
+              "power": 0.16
+            },
+            {
+              "op": "status",
+              "status": "guarded",
+              "duration": 2,
+              "chance": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frost_sprite",
+      "name": "Frost Sprite",
+      "description": "small translucent hovering crystalline creature with distinct sparkling icy structure and original face",
+      "portrait_hint": "small translucent hovering crystalline creature with distinct sparkling icy structure and original face",
+      "animation": "frost",
+      "archetype": "cryokinetic",
+      "duration": 2,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.33,
+        "attack": 0.42,
+        "defense": 0.64,
+        "initiative": 0.93
+      },
+      "damage_type": "frost",
+      "basic_action": "damage",
+      "basic_power": 0.58,
+      "abilities": [],
+      "ai_priority": "control",
+      "skills": [
+        {
+          "id": "summon_skill_as_frost_sprite",
+          "name": "Frost Sprite Action",
+          "description": "Temporary companion signature ability.",
+          "target": "all_enemies",
+          "category": "area",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "frost",
+          "effects": [
+            {
+              "op": "damage",
+              "type": "frost",
+              "power": 0.43
+            },
+            {
+              "op": "status",
+              "status": "slowed",
+              "duration": 2,
+              "chance": 0.58
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar_wisp",
+      "name": "Solar Wisp",
+      "description": "small bright luminous original flame-creature of solar filaments and incandescent energy without ordinary human body",
+      "portrait_hint": "small bright luminous original flame-creature of solar filaments and incandescent energy without ordinary human body",
+      "animation": "fire",
+      "archetype": "pyrokinetic",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.33,
+        "attack": 0.42,
+        "defense": 0.64,
+        "initiative": 0.93
+      },
+      "damage_type": "fire",
+      "basic_action": "damage",
+      "basic_power": 0.65,
+      "abilities": [],
+      "ai_priority": "damage",
+      "skills": [
+        {
+          "id": "summon_skill_as_solar_wisp",
+          "name": "Solar Wisp Action",
+          "description": "Temporary companion signature ability.",
+          "target": "enemy",
+          "category": "direct",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "fire",
+          "effects": [
+            {
+              "op": "damage",
+              "type": "fire",
+              "power": 0.68
+            },
+            {
+              "op": "status",
+              "status": "burning",
+              "duration": 2,
+              "chance": 0.58
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "storm_elemental",
+      "name": "Storm Elemental",
+      "description": "nonhuman hovering creature formed of electric arcs and cloud-like rings, clear luminous silhouette",
+      "portrait_hint": "nonhuman hovering creature formed of electric arcs and cloud-like rings, clear luminous silhouette",
+      "animation": "electrical",
+      "archetype": "electromancer",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.33,
+        "attack": 0.42,
+        "defense": 0.64,
+        "initiative": 0.93
+      },
+      "damage_type": "electrical",
+      "basic_action": "damage",
+      "basic_power": 0.62,
+      "abilities": [],
+      "ai_priority": "control",
+      "skills": [
+        {
+          "id": "summon_skill_as_storm_elemental",
+          "name": "Storm Elemental Action",
+          "description": "Temporary companion signature ability.",
+          "target": "enemy",
+          "category": "control",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "electrical",
+          "effects": [
+            {
+              "op": "damage",
+              "type": "electrical",
+              "power": 0.61
+            },
+            {
+              "op": "status",
+              "status": "ionized",
+              "duration": 2,
+              "chance": 0.66
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shadow_echo",
+      "name": "Shadow Echo",
+      "description": "translucent violet nonhuman illusion construct, refracting light and abstract floating fragments",
+      "portrait_hint": "translucent violet nonhuman illusion construct, refracting light and abstract floating fragments",
+      "animation": "psychic",
+      "archetype": "illusionist",
+      "duration": 2,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.33,
+        "attack": 0.42,
+        "defense": 0.64,
+        "initiative": 0.93
+      },
+      "damage_type": "psychic",
+      "basic_action": "damage",
+      "basic_power": 0.57,
+      "abilities": [],
+      "ai_priority": "control",
+      "skills": [
+        {
+          "id": "summon_skill_as_shadow_echo",
+          "name": "Shadow Echo Action",
+          "description": "Temporary companion signature ability.",
+          "target": "enemy",
+          "category": "control",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "psychic",
+          "effects": [
+            {
+              "op": "damage",
+              "type": "psychic",
+              "power": 0.53
+            },
+            {
+              "op": "status",
+              "status": "psychic_disruption",
+              "duration": 2,
+              "chance": 0.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotic_companion",
+      "name": "Biotic Companion",
+      "description": "living original bioluminescent organic companion with plant-like tendrils, clear distinct nonhuman anatomy",
+      "portrait_hint": "living original bioluminescent organic companion with plant-like tendrils, clear distinct nonhuman anatomy",
+      "animation": "toxic",
+      "archetype": "biomancer",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.39,
+        "attack": 0.3,
+        "defense": 0.72,
+        "initiative": 0.85
+      },
+      "damage_type": "toxic",
+      "basic_action": "heal",
+      "basic_power": 0.08,
+      "abilities": [],
+      "ai_priority": "healing",
+      "skills": [
+        {
+          "id": "summon_skill_as_biotic_companion",
+          "name": "Biotic Companion Action",
+          "description": "Temporary companion signature ability.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "toxic",
+          "effects": [
+            {
+              "op": "heal",
+              "power": 0.14
+            },
+            {
+              "op": "status",
+              "status": "regenerating",
+              "duration": 2,
+              "chance": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "psychic_construct",
+      "name": "Psychic Construct",
+      "description": "floating luminous concept made of concentric psionic geometry and solid-light facets",
+      "portrait_hint": "floating luminous concept made of concentric psionic geometry and solid-light facets",
+      "animation": "psychic",
+      "archetype": "telepath",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.39,
+        "attack": 0.3,
+        "defense": 0.72,
+        "initiative": 0.85
+      },
+      "damage_type": "psychic",
+      "basic_action": "shield",
+      "basic_power": 0.08,
+      "abilities": [],
+      "ai_priority": "protection",
+      "skills": [
+        {
+          "id": "summon_skill_as_psychic_construct",
+          "name": "Psychic Construct Action",
+          "description": "Temporary companion signature ability.",
+          "target": "all_allies",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "psychic",
+          "effects": [
+            {
+              "op": "shield",
+              "power": 0.09
+            },
+            {
+              "op": "status",
+              "status": "warded",
+              "duration": 2,
+              "chance": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guardian_familiar",
+      "name": "Guardian Familiar",
+      "description": "original small animal-shaped mystical protector with translucent arcane light and visible expressive eyes",
+      "portrait_hint": "original small animal-shaped mystical protector with translucent arcane light and visible expressive eyes",
+      "animation": "arcane",
+      "archetype": "summoner",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.39,
+        "attack": 0.3,
+        "defense": 0.72,
+        "initiative": 0.85
+      },
+      "damage_type": "arcane",
+      "basic_action": "heal",
+      "basic_power": 0.085,
+      "abilities": [],
+      "ai_priority": "healing",
+      "skills": [
+        {
+          "id": "summon_skill_as_guardian_familiar",
+          "name": "Guardian Familiar Action",
+          "description": "Temporary companion signature ability.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "arcane",
+          "effects": [
+            {
+              "op": "heal",
+              "power": 0.15
+            },
+            {
+              "op": "status",
+              "status": "regenerating",
+              "duration": 2,
+              "chance": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "void_sentinel",
+      "name": "Void Sentinel",
+      "description": "otherworldly floating guardian made of violet light and black crystalline geometric fragments",
+      "portrait_hint": "otherworldly floating guardian made of violet light and black crystalline geometric fragments",
+      "animation": "void",
+      "archetype": "voidwalker",
+      "duration": 2,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.33,
+        "attack": 0.42,
+        "defense": 0.64,
+        "initiative": 0.93
+      },
+      "damage_type": "void",
+      "basic_action": "damage",
+      "basic_power": 0.61,
+      "abilities": [],
+      "ai_priority": "control",
+      "skills": [
+        {
+          "id": "summon_skill_as_void_sentinel",
+          "name": "Void Sentinel Action",
+          "description": "Temporary companion signature ability.",
+          "target": "all_enemies",
+          "category": "area",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "void",
+          "effects": [
+            {
+              "op": "damage",
+              "type": "void",
+              "power": 0.42
+            },
+            {
+              "op": "status",
+              "status": "slowed",
+              "duration": 1,
+              "chance": 0.53
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

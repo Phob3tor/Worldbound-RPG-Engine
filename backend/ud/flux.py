@@ -17,7 +17,7 @@ from .gear_rules import gear_lock
 from .generation_settings import image_prompt_text
 
 router=APIRouter(prefix="/api/flux")
-CATEGORIES=("character_portrait","reusable_opponent","boss_portrait","equipment","item","material","ability_icon","class_icon","faction_icon","status_icon","token","currency","campaign_background","battle_background","dungeon_background","raid_background","module_cover","profile_picture","generic_icon")
+CATEGORIES=("character_portrait","reusable_opponent","boss_portrait","equipment","item","material","ability_icon","class_icon","faction_icon","status_icon","token","currency","campaign_background","battle_background","dungeon_background","raid_background","module_cover","profile_picture","generic_icon","vehicle_portrait","nemesis_portrait","crisis_background","building_background")
 LEGACY=("portrait_profile","model","clip_l","t5","vae","width","height","steps","guidance","lora","lora_strength","workflow_overrides","comfy_mode","comfy_url")
 DEFAULTS={"cfg":None,"seed_mode":"character","batch_size":1,"output_format":"jpeg","jpeg_quality":80,"image_compression":True,"request_timeout":600,"retry_count":1,"release_model":False,"queue_limit":1000}
 FLUX_FIELDS=("model","clip_l","t5","vae","width","height","steps","cfg","flux_guidance","sampler","scheduler","denoise","batch_size","model_precision","text_encoder_precision","negative_prompt")
@@ -104,13 +104,18 @@ class ConfigPatch(BaseModel):
 
 class TestRequest(BaseModel):
     model_config=ConfigDict(extra="forbid")
-    prompt:str=Field(min_length=1,max_length=10000)
+    prompt:str=Field(default="",max_length=16000)
     manual_prompt:str|None=Field(default=None,max_length=16000)
     category:str="character_portrait"
     artstyle:str|None=Field(default=None,max_length=80)
     module_id:str|None=Field(default=None,max_length=80)
     seed:int|None=Field(default=None,ge=0,le=2**53-1)
     overrides:Params=Field(default_factory=Params)
+    subject:dict|None=None
+    character_id:str|None=Field(default=None,max_length=100)
+    enemy_key:str|None=Field(default=None,max_length=400)
+    legacy_prompt:bool=False
+    rule_manager:bool=False
 
 def config_for(s):
     stored=s.get("flux_config")
@@ -240,7 +245,7 @@ def _anchors(p,g):
         sampler=m[0] if m and g[m[0]]["class_type"]=="KSampler" else None
     if text is None:
         m=_mapping(p,g,"prompt")
-        text=m[0] if m and g[m[0]]["class_type"]=="CLIPTextEncode" else None
+        text=m[0] if m and g[m[0]]["class_type"] in ("CLIPTextEncode","CLIPTextEncodeFlux") else None
     if sampler is not None:sampler=str(sampler)
     if text is not None:text=str(text)
     if sampler not in g or text not in g or "model" not in g[sampler]["inputs"] or "positive" not in g[sampler]["inputs"] or "clip" not in g[text]["inputs"]:
@@ -345,18 +350,41 @@ def image_graph(settings,prompt,seed,*,composed=False,lab=False):
         words=lora.get("trigger_words","")
         for word in words if isinstance(words,list) else [words]:
             if word.strip() and word.strip() not in triggers:triggers.append(word.strip())
-    if triggers:prompt += ", "+", ".join(triggers)
+    if triggers:
+        prompt += ", "+", ".join(triggers)
+        if "NATURAL ANIMAL STUDY." in prompt:
+            prompt += ". Keep the exact stated natural animal species, anatomy and proportions; rendering style only."
+        elif "FICTIONAL MICROFORM STUDY." in prompt:
+            prompt += ". Keep the exact authored fictional microform shape, faceless structures and optical proportions; rendering style only."
     _set(p,g,"prompt",prompt,required=True)
+    # FLUX's dual-encoder node has separate CLIP-L and T5 text inputs. A
+    # mapped positive prompt must reach both when the other input is literal;
+    # otherwise stale default text can defeat the authored species anatomy.
+    positive_location=_mapping(p,g,"prompt")
+    if positive_location:
+        node,field=positive_location
+        if g[node]["class_type"]=="CLIPTextEncodeFlux" and field in ("clip_l","t5xxl"):
+            other="t5xxl" if field=="clip_l" else "clip_l"
+            if isinstance(g[node]["inputs"].get(other),str):
+                g[node]["inputs"][other]=prompt;p["map"]["positive_"+other]=[node,other]
     negative=s.get("negative_prompt")
     if negative:
+        # FLUX native flow guidance is not classifier-free negative guidance.
+        # A custom mapped negative input is authoritative. Only a genuine
+        # KSampler with explicitly usable CFG can support the optional legacy
+        # dual-conditioning branch; never invent it for arbitrary FLUX nodes.
+        mapped_negative=_mapping(p,g,"negative_prompt")
+        if not mapped_negative:
+            if not sampler or not text or g[sampler].get("class_type") not in ("KSampler","KSamplerAdvanced"):
+                raise WorkflowError("This workflow cannot encode a negative prompt; select a mapped custom workflow")
+            if cfg is None or cfg<=1:raise WorkflowError("Negative prompt requires CFG above 1 in the provided KSampler workflows")
         if not _set(p,g,"negative_prompt",negative):
-            if not sampler or not text:raise WorkflowError("This workflow cannot encode a negative prompt")
             nid=_new_id(g);g[nid]={"class_type":"CLIPTextEncode","inputs":{"text":negative,"clip":copy.deepcopy(g[text]["inputs"]["clip"])}}
             old=g[sampler]["inputs"].get("negative")
             g[sampler]["inputs"]["negative"]=[nid,0]
             # Remove former zero-out branch if it has no other consumers.
             if _link(old,g) and g[old[0]]["class_type"]=="ConditioningZeroOut" and not any(_link(v,g) and v[0]==old[0] for n in g.values() for v in n["inputs"].values()):del g[old[0]]
-        if cfg is not None and cfg<=1:raise WorkflowError("Negative prompt requires CFG above 1 in the provided KSampler workflows")
+        if not mapped_negative and cfg is not None and cfg<=1:raise WorkflowError("Negative prompt requires CFG above 1 in the provided KSampler workflows")
     flux_guidance=s.get("flux_guidance")
     if flux_guidance is not None:
         if not _set(p,g,"flux_guidance",flux_guidance):
@@ -369,15 +397,16 @@ def image_graph(settings,prompt,seed,*,composed=False,lab=False):
     for k in p["map"]:
         m=_mapping(p,g,k)
         if m:effective[k]=copy.deepcopy(g[m[0]]["inputs"][m[1]])
-    effective.update(seed=seed,prompt=prompt,negative_prompt=negative or "",loras=copy.deepcopy(loras),flux_guidance=flux_guidance,cfg=cfg,category=s.get("_category"),artstyle=s.get("_artstyle"),output_format=s.get("output_format","jpeg"),jpeg_quality=s.get("jpeg_quality",80),image_compression=s.get("image_compression",True))
+    effective.update(prompt_version=s.get("_preview_prompt_version","1.20"),seed=seed,prompt=prompt,negative_prompt=negative or "",loras=copy.deepcopy(loras),flux_guidance=flux_guidance,cfg=cfg,category=s.get("_category"),artstyle=s.get("_artstyle"),output_format=s.get("output_format","jpeg"),jpeg_quality=s.get("jpeg_quality",80),image_compression=s.get("image_compression",True))
     # Record original file digest AND final graph hash incl all applied parameters.
     digest=hashlib.sha256((source_sha+json.dumps(g,sort_keys=True,ensure_ascii=False,separators=(",",":"))).encode()).hexdigest()
     p["_effective"]=effective;p["_source_sha256"]=source_sha;p["_graph_sha256"]=digest;p["_profile"]=name
     return name,p,g,digest
 
 def graph_metadata(p,g,s):
-    e=copy.deepcopy(p.get("_effective",{}))
-    return {"prompt":e.get("prompt"),"seed":e.get("seed"),"parameters":e,"loras":e.get("loras",[]),"artstyle":e.get("artstyle"),"category":e.get("category"),"module_id":active_module_id(),"profile":p.get("_profile"),"workflow_sha256":p.get("_source_sha256"),"graph_sha256":p.get("_graph_sha256"),"mode":s.get("comfy_mode","mock")}
+    from .portrait_visual import redact_workflow
+    e=redact_workflow(copy.deepcopy(p.get("_effective",{})))
+    return {**({"rule_decision":s["_art_direction_snapshot"]["rule_decision"]} if s.get("_art_direction_snapshot",{}).get("rule_decision") else {}),"prompt":e.get("prompt"),"prompt_version":e.get("prompt_version"),"seed":e.get("seed"),"parameters":e,"loras":e.get("loras",[]),"artstyle":e.get("artstyle"),"category":e.get("category"),"module_id":active_module_id(),"profile":p.get("_profile"),"workflow_sha256":p.get("_source_sha256"),"graph_sha256":p.get("_graph_sha256"),"mode":s.get("comfy_mode","mock")}
 
 def image_client(s):
     url=os.getenv("UD_MOCK_URL","http://127.0.0.1:8188") if s.get("comfy_mode","mock")=="mock" else s.get("comfy_url","http://host.docker.internal:8188")
@@ -389,6 +418,8 @@ async def wait_image(cl,graph,s,state,pid_key="portrait_prompt_id",persist=None,
     A network error or timeout may have an active server job; never duplicate
     that work automatically. Persist each transition before/after POST.
     """
+    from .generation_timing import begin_phase
+    begin_phase("image",s)
     submitting_key=pid_key+"_submitting"
     retry_key=pid_key+"_retries"
     retry_count=max(0,min(5,int(s.get("retry_count") or 0)))
@@ -514,22 +545,51 @@ async def catalog(a:Account=Depends(account)):
     except Exception as e:
         return {"models":{},"nodes":[],"stats":{},"profiles":profile_catalog(),"backend_error":str(e)[:800]}
 
-def lab_settings(a,c):
+def lab_context(a,c,db=None):
     from .art_direction import image_settings as art_settings, compose_prompt
-    # Art style overrides use the profile's stored style if none supplied.
+    from .portrait_visual import request_content
     raw=copy.deepcopy(a.settings)
     overrides=c.overrides.model_dump(exclude_none=True)
-    # Explicit request seed beats a fixed global seed for apples-to-apples lab comparisons.
-    seed=c.seed if c.seed is not None else secrets.randbelow(2147483648)
+    # Explicit request seed beats a fixed global seed for visual comparisons.
+    seed=c.seed if c.seed is not None else (overrides.get("seed") if overrides.get("seed_mode")=="fixed" else secrets.randbelow(2147483648))
     if c.seed is not None:overrides.update(seed=c.seed,seed_mode="fixed")
-    # art_direction wrapper takes category and overrides; style is explicitly
-    # selected via a private override if supplied.
     if c.artstyle is not None:overrides["style_id"]=c.artstyle
     if c.manual_prompt:overrides["manual_prompt"]=c.manual_prompt
+    if c.category not in CATEGORIES:raise ValueError("Unknown image category")
+    if (c.subject is not None or c.character_id or c.enemy_key) and c.category not in ("character_portrait","reusable_opponent","boss_portrait"):
+        raise ValueError("Structured species previews require a portrait category")
     s=art_settings(raw,c.category,overrides=overrides)
-    actual=compose_prompt(s,c.category,c.prompt)
-    if actual.get("negative_prompt") and not s.get("negative_prompt"):s["negative_prompt"]=actual["negative_prompt"]
+    # Persist a stable image seed, including random mode, for this preview/test.
+    if s.get("seed_mode")=="fixed" and type(s.get("seed")) is int:seed=s["seed"]
+    if s.get("seed_mode")=="random":s["_random_image_seed"]=seed
+    info=request_content(db,a,c.subject,c.character_id,c.enemy_key,c.prompt,seed,c.legacy_prompt)
+    if info.get("rule_subject"):
+        s=art_settings(raw,c.category,overrides=overrides,subject=info["rule_subject"])
+        if s.get("seed_mode")=="random":s["_random_image_seed"]=seed
+    if c.legacy_prompt:s["_preview_prompt_version"]="legacy-comparison"
+    actual=compose_prompt(s,c.category,info["content"])
+    if actual.get("negative_prompt"):
+        s["negative_prompt"]=" ".join(dict.fromkeys(x for x in (s.get("negative_prompt"),actual["negative_prompt"]) if x))
+    return s,actual,seed,info
+
+def lab_settings(a,c):
+    s,actual,seed,_=lab_context(a,c)
     return s,actual["prompt"],seed
+
+
+def lab_diagnostics(s,actual,seed,info,p,g):
+    from .art_direction import compose_prompt
+    from .portrait_visual import workflow_diagnostics,redact_workflow,diagnostic_warnings
+    meta=p.get("_effective",{});final=meta.get("prompt",actual["prompt"])
+    parts=list(actual["parts"])
+    if final!=actual["prompt"]:
+        parts.append({"label":"LoRA trigger words","text":final[len(actual["prompt"]):].lstrip(", ")})
+    original=compose_prompt(s,actual["category"],info["original_content"])["prompt"]
+    # The same style/prefix/suffix and LoRA words surround the legacy input.
+    if final.startswith(actual["prompt"]):original+=final[len(actual["prompt"]):]
+    result={**({"rule_decision":actual["rule_decision"]} if actual.get("rule_decision") else {}),"parts":parts,"subject_parts":info.get("subject_parts",[]),"visual_definition":info.get("visual_definition"),"subject":info.get("subject"),"prompt_version":meta.get("prompt_version","1.20"),**{k:info[k] for k in ("template_id","visible_age","actual_age","age_model","previous_prompt_version","age") if k in info},"content":info["content"],"original_content":info["original_content"],"original_prompt":original,"previous_prompt":info.get("previous_prompt"),"seed":meta.get("seed",seed),"visual_warnings":diagnostic_warnings(s,info),**workflow_diagnostics(p,g)}
+    # Avoid exposing credentials inside custom workflow values or diagnostic text.
+    return redact_workflow(result)
 
 def _lab_scope(a,c):
     from .module_registry import valid_module
@@ -537,18 +597,32 @@ def _lab_scope(a,c):
     if not valid_module(module):raise WorkflowError("Unknown or unavailable module")
     return module
 
+@router.get("/subjects")
+def subjects(module_id:str|None=None,a:Account=Depends(account)):
+    from .module_registry import valid_module
+    from .content import classes
+    from .character_rules import DEFAULT_GENDER
+    mid=module_id or a.module_id
+    if not valid_module(mid):raise HTTPException(422,"Unknown module")
+    with module_scope(mid):
+        from .compatibility import matrix
+        return {"species":read("species",{}),"factions":[{"id":k,**v} for k,v in read("factions").get("factions",{}).items()],"classes":list(classes().values()),"genders":list(read("character_rules",{}).get("gender_weights",DEFAULT_GENDER)),"compatibility_matrix":matrix(),"vehicles_enabled":bool(read("world_rules",{}).get("expedition_vehicles",{}).get("enabled"))}
+
 @router.post("/preview")
-async def preview(c:TestRequest,a:Account=Depends(account)):
+async def preview(c:TestRequest,a:Account=Depends(account),db=Depends(get_db)):
     try:
         with module_scope(_lab_scope(a,c)):
-            s,prompt,seed=lab_settings(a,c)
-            name,p,g,h=image_graph(s,prompt,seed,composed=True,lab=True)
-            m=graph_metadata(p,g,s);warnings=[]
+            if c.rule_manager:c.overrides.batch_size=1
+            s,actual,seed,info=lab_context(a,c,db)
+            name,p,g,h=image_graph(s,actual["prompt"],seed,composed=True,lab=True)
+            m=graph_metadata(p,g,s);diagnostic=lab_diagnostics(s,actual,seed,info,p,g);warnings=list(diagnostic.get("visual_warnings",[]))
             errors=[]
             try:errors=validate_graph(g,await image_client(s).objects())
             except Exception as exc:warnings.append("Could not check installed nodes: "+str(exc)[:300])
             if s.get("comfy_mode","mock")=="mock":warnings.append("Mock backend: no AI inference")
-            return {**m,"profile":name,"graph":g,"hash":h,"warnings":warnings,"errors":errors}
+            if diagnostic.get("workflow_redacted"):warnings.append("Credential-bearing inputs were redacted from export; generation itself uses the actual workflow.")
+            from .portrait_visual import redact_workflow
+            return {**m,**diagnostic,"profile":name,"graph":diagnostic["workflow"],"hash":h,"warnings":redact_workflow(warnings),"errors":redact_workflow(errors)}
     except (ValueError,TypeError) as e:raise HTTPException(422,str(e)[:1500])
 
 @router.post("/tests")
@@ -559,8 +633,9 @@ def start_test(c:TestRequest,db=Depends(get_db),a:Account=Depends(account)):
             db.refresh(a)
             pending=db.scalar(select(func.count(Job.id)).where(Job.owner==a.id,Job.status.in_(("queued","running"))))
             if pending>=queue_limit(a.settings):raise HTTPException(409,"Queue is full")
-            s,prompt,seed=lab_settings(a,c)
-            name,p,g,h=image_graph(s,prompt,seed,composed=True,lab=True)
+            if c.rule_manager:c.overrides.batch_size=1
+            s,actual,seed,info=lab_context(a,c,db)
+            name,p,g,h=image_graph(s,actual["prompt"],seed,composed=True,lab=True)
             # Snapshot actual graph and prompt, so changing a preset later
             # or restarting the engine does not mutate an accepted test.
             payload={"flux_test":True,"test":True,"queue_hidden":True,"module_id":active_module_id(),"settings":s,"graph":g,"profile":p,"hash":h,"base":{"seed":seed},"request":c.model_dump(exclude_none=True),"generation":"portrait"}
@@ -577,7 +652,50 @@ def _public_test(j):
 @router.get("/tests")
 def list_tests(limit:int=Query(50,ge=1,le=100),db=Depends(get_db),a:Account=Depends(account)):
     rows=db.scalars(select(Job).where(Job.owner==a.id,Job.payload["flux_test"].as_boolean().is_(True)).order_by(Job.created.desc()).limit(limit))
-    return {"tests":[_public_test(j) for j in rows]}
+    return {"tests":[_public_test(j) for j in rows if j.result.get("decision")!="discarded"]}
+
+class TestDecision(BaseModel):
+    decision:Literal["saved","discarded"]
+@router.post("/tests/{id}/decision")
+def decide_test(id:str,c:TestDecision,db=Depends(get_db),a:Account=Depends(account)):
+    """Save/discard a completed single-picture rule trial, never in the roster.
+
+    Unreferenced discarded test images are deleted. If the owner explicitly
+    attached an image elsewhere, keep it and report preservation.
+    """
+    from .jobs import queue_lock
+    from .db import Character,Entry,Media,Battle
+    from .config import MEDIA
+    from .media import media_lock
+    with queue_lock,gear_lock,media_lock:
+        j=db.get(Job,id)
+        if not j or j.owner!=a.id or not j.payload.get("flux_test") or not j.payload.get("request",{}).get("rule_manager"):raise HTTPException(404,"Rule test not found")
+        if j.status not in ("complete","failed","cancelled"):raise HTTPException(409,"Finish the test first")
+        if j.result.get("decision")=="discarded":raise HTTPException(409,"Test already discarded")
+        result=copy.deepcopy(j.result);result["decision"]=c.decision
+        removed=[];retained=[]
+        if c.decision=="discarded":
+            candidates=set(result.get("images") or [])
+            if result.get("portrait"):candidates.add(result["portrait"])
+            # Conservative exact-ID string scan across owner records; preserve
+            # any referenced media, including backups/gear/portrait variants.
+            records=[a.settings]
+            records.extend([x.state,x.portrait] for x in db.scalars(select(Character).where(Character.owner==a.id)))
+            records.extend(x.data for x in db.scalars(select(Entry).where(Entry.owner==a.id)))
+            records.extend(x.state for x in db.scalars(select(Battle).where(Battle.owner==a.id)))
+            records.extend([x.payload,x.result] for x in db.scalars(select(Job).where(Job.owner==a.id,Job.id!=j.id)))
+            serialized=json.dumps(records,default=str)
+            for mid in candidates:
+                m=db.get(Media,mid)
+                if not m or m.owner!=a.id or mid in serialized:retained.append(mid);continue
+                db.delete(m);removed.append(mid)
+            result.pop("images",None);result.pop("portrait",None)
+        j.result=result;db.commit()
+        for mid in removed:
+            if re.fullmatch(r"[a-f0-9]{32}",mid):
+                for suffix in (".jpg",".webp",".native.webp",".png",".thumb.jpg",".thumb.webp"):
+                    (MEDIA/a.id/(mid+suffix)).unlink(missing_ok=True)
+        return {"decision":c.decision,"removed":len(removed),"retained":len(retained)}
 
 @router.post("/tests/{id}/retry")
 def retry_test(id:str,db=Depends(get_db),a:Account=Depends(account)):

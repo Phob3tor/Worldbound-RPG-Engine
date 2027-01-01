@@ -28,9 +28,9 @@ KIND="mission_background"
 MAX_PENDING=600
 ICON_CATEGORIES=("token","currency","material","class","ability","status","faction","rarity","species")
 CATEGORIES=("generic","campaign","boss","raid","reward","chapter","expedition","tower","shop")+ICON_CATEGORIES
-EXTRA_ICON_CATEGORIES=("damage","category","talent","talent-tree","achievement","fame","group","item-set","craft-station","craft-category","recipe","socket","component","enchantment","resource","patron")
-EXTRA_BACKGROUNDS=("talent-background","scene-mode","challenge","craft-station-background","module-cover")
-PORTRAIT_TYPES=("summon",)
+EXTRA_ICON_CATEGORIES=("damage","category","talent","talent-tree","achievement","fame","group","item-set","craft-station","craft-category","recipe","socket","component","enchantment","resource","patron","adaptation","module-logo","mutation","colony","pact","relic","seal","form","jurisdiction","argument","fallacy","topic","treatise","mission-icon","implant")
+EXTRA_BACKGROUNDS=("talent-background","scene-mode","challenge","craft-station-background","module-cover","building","habitat","vehicle-type")
+PORTRAIT_TYPES=("summon","contact")
 ICON_TYPES=ICON_CATEGORIES+EXTRA_ICON_CATEGORIES
 SQUARE_TYPES=ICON_TYPES+PORTRAIT_TYPES
 ALL_CATEGORIES=CATEGORIES+EXTRA_ICON_CATEGORIES+EXTRA_BACKGROUNDS+PORTRAIT_TYPES
@@ -54,6 +54,27 @@ def _entry(category,label,scene_name,description="",lore_description=None,**spec
     return {"key":key,**data}
 
 
+def building_catalog():
+    """Only module-authored buildings, using the same stable IDs as settlement."""
+    config=read("settlement",{})
+    if not isinstance(config,dict) or not config.get("enabled"):return {}
+    result={}
+    for building in config.get("buildings",[]):
+        if not isinstance(building,dict) or not building.get("id"):continue
+        row=_entry("building",building.get("name",building["id"]),"building",
+                   building.get("art_prompt") or building.get("description",""),id=building["id"])
+        result[row["key"]]=row
+    return result
+
+
+def module_cover_spec(module_id=None):
+    """The canonical cover recipe without enumerating every world asset."""
+    from .module_registry import public_module
+    module=public_module(module_id or active_module_id())
+    default_scene=catalog_value("generic_default")
+    return _entry("module-cover",module["name"]+" · cover",default_scene,
+        read("generation",{}).get("module_cover_prompt") or f"Iconic world cover for {module['name']}. {module.get('long_description',module.get('description',''))}",id="cover")
+
 def catalog(db,a):
     # Late imports avoid cycles: the arena only reads cached media.
     from .arena import mission_list
@@ -64,9 +85,14 @@ def catalog(db,a):
         # Match the first mission ID considered by the arena if a custom
         # chapter contains a reused ID.
         items.setdefault(d["key"],d)
+    for building in building_catalog().values():add(building)
     scenes=catalog_value("scenes");default_scene=catalog_value("generic_default")
     reward_scene=catalog_value("reward_scene")
     for scene,desc in scenes.items():add(_entry("generic",scene.replace("_"," ").title(),scene,desc,scene=scene))
+    for id,row in catalog_value("habitat_art",{}).items():
+        label,scene,desc=row;add(_entry("habitat",label,scene,desc,id=id))
+
+    mission_icon_ids={m["id"] for c in read("campaign",[]) for m in c.get("missions",[])} if read("generation",{}).get("mission_icons") else set()
     for ch in mission_list(db,a):
         first=next(iter(ch.get("missions",[])),{})
         add(_entry("chapter",ch.get("name",ch["id"]),first.get("background",default_scene),
@@ -75,6 +101,9 @@ def catalog(db,a):
             mid=str(mission["id"]);scene=mission.get("background",default_scene)
             add(_entry("campaign",f"{ch.get('name','Campaign')} · {mission.get('name',mid)}",scene,
                        f"{mission.get('story','')} {ch.get('story','')}",mission_id=mid))
+            if mid in mission_icon_ids:
+                prompt=("One symbolic fictional period mission dossier badge for "+mission.get("name",mid)+". Abstract unlettered paper folder, olive ribbon or brass geometric medallion. No depiction of actual mission route, methods, weapons, logos or uniforms.")
+                add(_entry("mission-icon",mission.get("name",mid),"icon",prompt,id=mid))
     for b in boss_defs():
         bid=str(b["id"])
         add(_entry("boss",b["name"],b.get("background",default_scene),b.get("description",""),boss_id=bid))
@@ -129,10 +158,13 @@ def catalog(db,a):
     combat_rules=read("combat_rules",{})
     basic={**BASIC,"name":combat_rules.get("basic_name",BASIC["name"])}
     wait={**WAIT,"name":combat_rules.get("wait_name",WAIT["name"])}
+    from .asset_prompt_quality import ability_description,status_description
     for id,ab in {**abilities(),"basic":basic,"wait":wait}.items():
-        add(_entry("ability",ab["name"],"icon",ab.get("icon_prompt") or catalog_text("ability_description",name=ab["name"],category=ab.get("category",""),description=ab.get("description","")),id=id))
+        authored=ab.get("icon_prompt") or catalog_text("ability_description",name=ab["name"],category=ab.get("category",""),description=ab.get("description",""))
+        add(_entry("ability",ab["name"],"icon",ability_description(ab,authored),id=id))
     for st in read("status_effects"):
-        add(_entry("status",st["name"],"icon",st.get("icon_prompt") or catalog_text("status_description",name=st["name"],kind=st["kind"]),id=st["id"]))
+        authored=st.get("icon_prompt") or catalog_text("status_description",name=st["name"],kind=st["kind"])
+        add(_entry("status",st["name"],"icon",status_description(st,authored),id=st["id"]))
     for rank,r in ranks().items():add(_entry("rarity",r["name"],"icon",catalog_text("rarity_description",name=r["name"],rank=rank),id=str(rank)))
     species=read("species",{}) or {"human":{"name":"Human","species":"human","description":"An adult human character."}}
     for sp in species.values():
@@ -192,10 +224,11 @@ def catalog(db,a):
             add(_entry(category,label,scene,desc,id=identifier))
     if "group" in extras:
         from .groupings import definitions as group_defs
+        group_art=catalog_value("group_art",{})
         for dimension in group_defs()[1:]:
             for member in dimension["members"]:
                 name=member["name"]
-                add(_entry("group",f"{dimension['name']} · {name}","icon",member.get("icon_prompt") or icon_desc("group_description",name,member.get("description","")),id=dimension["id"]+":"+member["id"]))
+                add(_entry("group",f"{dimension['name']} · {name}","icon",member.get("icon_prompt") or group_art.get(dimension["id"],{}).get(member["id"]) or icon_desc("group_description",name,member.get("description","")),id=dimension["id"]+":"+member["id"]))
     # New shared crafting and combat art derives from actual declared mechanics.
     # No hardcoded IDs or setting branches.
     gear=read("gear_rules",{})
@@ -234,8 +267,53 @@ def catalog(db,a):
                 add(_entry("ability",skill_name,"icon",skill_prompt,id=skill["id"]))
     from .module_registry import public_module
     module=public_module(a.module_id)
-    add(_entry("module-cover",module["name"]+" · cover",default_scene,
-        read("generation",{}).get("module_cover_prompt") or f"Iconic world cover for {module['name']}. {module.get('long_description',module.get('description',''))}",id="cover"))
+    add(module_cover_spec(a.module_id))
+    generation=read("generation",{})
+    if generation.get("module_logo_prompt"):
+        add(_entry("module-logo",module["name"]+" · emblem","icon",generation["module_logo_prompt"],id="logo"))
+    # Authored network contacts and generic fleet classes are shared canonical
+    # assets. Individual cover identities and customized owned vehicles are
+    # intentionally not multiplied into this catalog.
+    net=read("agent_network",{})
+    if isinstance(net,dict) and net.get("enabled"):
+        for contact in net.get("contacts",[]):
+            name=contact["name"];desc=contact.get("description","")
+            visual=" ".join(x for x in (contact.get("portrait_prompt",""),desc) if x)
+            add(_entry("contact",name,"portrait",visual,id=contact["id"]))
+    vc=read("world_rules",{}).get("expedition_vehicles",{})
+    if generation.get("catalog_vehicle_types") and vc.get("enabled"):
+        for vehicle in vc.get("types",[]):
+            add(_entry("vehicle-type",vehicle["name"],default_scene,vehicle.get("portrait_prompt") or vehicle.get("description",""),id=vehicle["id"]))
+
+    if generation.get("catalog_equipment_icons"):
+        for id,definition in keyed_rows(read("equipment",[])).items():
+            name=definition.get("name",id);desc=definition.get("icon_prompt") or definition.get("visual") or definition.get("description","")
+            template=catalog_value("equipment_icon_description","")
+            visual=substitute(template,name=name,description=str(desc)) if template else "A single abstract emblem for "+name+". "+str(desc)+" Symbolic natural feature motif, nonliteral, intact, no body part or injury."
+            add(_entry("adaptation",name,"icon",visual,id=id))
+    for category in ("mutation","colony","pact","relic","seal","implant"):
+        for id,definition in catalog_value(category+"_art",{}).items():
+            add(_entry(category,definition["name"],"icon",definition["prompt"],id=id))
+    # Process and jurisdiction artwork derives from canonical authored IDs,
+    # never from combat state, individual characters, durations or outcomes.
+    processes=read("combat_rules",{}).get("processes",{})
+    if isinstance(processes,dict) and processes.get("enabled",True):
+        form_art=catalog_value("form_art",{});jurisdiction_art=catalog_value("jurisdiction_art",{})
+        for form in processes.get("applications",[]):
+            if isinstance(form,dict) and form.get("id"):
+                add(_entry("form",form.get("name",form["id"]),"icon",form.get("icon_prompt") or form_art.get(form["id"],{}).get("prompt") or form.get("description","Original fictional application"),id=form["id"]))
+        for jurisdiction in processes.get("jurisdictions",[]):
+            if isinstance(jurisdiction,dict) and jurisdiction.get("id"):
+                add(_entry("jurisdiction",jurisdiction.get("name",jurisdiction["id"]),"icon",jurisdiction.get("icon_prompt") or jurisdiction_art.get(jurisdiction["id"],{}).get("prompt") or jurisdiction.get("description","Fictional administrative jurisdiction"),id=jurisdiction["id"]))
+    debate=read("combat_rules",{}).get("debate",{})
+    if isinstance(debate,dict) and debate.get("enabled",True):
+        for category,field in (("argument","argument_types"),("fallacy","fallacies"),("topic","topics")):
+            artwork=catalog_value(category+"_art",{})
+            for row in debate.get(field,[]):
+                if isinstance(row,dict) and row.get("id"):
+                    add(_entry(category,row.get("name",row["id"]),"icon",row.get("icon_prompt") or artwork.get(row["id"],{}).get("prompt") or row.get("description","Original abstract philosophical symbol"),id=row["id"]))
+    for id,row in catalog_value("treatise_art",{}).items():
+        add(_entry("treatise",row["name"],"icon",row["prompt"],id=id))
     patrons=read("patrons",{})
     if patrons.get("enabled"):
         for patron in patrons.get("patrons",[]):
@@ -254,10 +332,11 @@ def _cache(db,owner):
     return result
 
 
-def background_map(db,a):
+def background_map(db,a,keys=None):
     """Active module art + private owner overrides. Private content never shares."""
     rows=_cache(db,a.id)
-    images={k:v["id"] for k,v in visible_shared(db,a,KIND,"background").items()}
+    if keys is not None:rows={k:e for k,e in rows.items() if k in keys}
+    images={k:v["id"] for k,v in visible_shared(db,a,KIND,"background",keys=keys).items()}
     images.update({k:e.data["image"] for k,e in rows.items() if is_shared_id(e.data.get("image")) and shared_path(a.module_id,e.data["image"])})
     ids={e.data.get("image") for e in rows.values() if e.data.get("image") and not is_shared_id(e.data.get("image"))}
     if ids:
@@ -285,20 +364,34 @@ def _bundled_asset(key):
     return f"/api/modules/{active_module_id()}/assets/"+quote(value,safe="/")
 
 
-def _status(db,a,items=None,rows=None):
+def _pending(db,a,items,snapshots,signatures):
+    pending=shared_pending(db,KIND,a.module_id,signatures)
+    if "building_background" not in snapshots:return pending
+    from .art_direction import has_variant_preferences
+    desired=snapshots["building_background"]
+    if has_variant_preferences(desired):return pending
+    for key,row in shared_pending(db,KIND,a.module_id).items():
+        if key not in items or items[key].get("category")!="building" or key in pending:continue
+        other=row.data.get("generation",{}).get("settings",{})
+        if not has_variant_preferences(other) and all(desired.get(k)==other.get(k) for k in ("comfy_mode","_artstyle")):
+            pending[key]=row
+    return pending
+
+
+def _status(db,a,items=None,rows=None,keys=None):
     if items is None:items=catalog(db,a)
     if rows is None:rows=_cache(db,a.id)
-    images=background_map(db,a)
+    images=background_map(db,a,keys=keys)
     result=[]
     counts=dict(total=len(items),ready=0,missing=0,queued=0,running=0,failed=0)
     categories={k:dict(total=0,ready=0,missing=0,queued=0,running=0,failed=0) for k in (*CATEGORIES,*[c for c in ALL_CATEGORIES if c not in CATEGORIES and any(x["category"]==c for x in items.values())])}
     module_id=active_module_id();total_bytes=0;sized={}
-    shared=visible_shared(db,a,KIND,"background")
+    shared=visible_shared(db,a,KIND,"background",keys=keys)
     language=_lore_language(a.settings)
     shared_text={} if current_pack() else shared_lore(module_id,language)
     snapshots=_snapshots(a,items)
     signatures=_signature_map(items,snapshots)
-    pending=shared_pending(db,KIND,module_id,signatures) if not read("generation",{}).get("disable_shared_generation",False) else {}
+    pending=_pending(db,a,items,snapshots,signatures) if not read("generation",{}).get("disable_shared_generation",False) else {}
     for k,item in items.items():
         row=rows.get(k);g=row.data.get("generation",{}) if row else {}
         status=g.get("status","missing");img=images.get(k);bundled_url=_bundled_asset(k)
@@ -355,19 +448,47 @@ def _status(db,a,items=None,rows=None):
                       "shared":bool(shared_meta or bundled_url),"share_on_generate":canonical})
     max_pending=min(MAX_PENDING,flux.queue_limit(a.settings))
     counts["capacity"]=max(0,max_pending-sum(e.data.get("generation",{}).get("status") in ("queued","running","paused") for e in rows.values()))
-    return {**counts,"items":result,"categories":categories,"max_pending":max_pending,"module_id":module_id,"bytes":shared_bytes(module_id),"private_bytes":total_bytes}
+    from .art_direction import bulk_plan_status
+    return {**counts,"bulk_plan":bulk_plan_status(db,a,"background"),"items":result,"categories":categories,"max_pending":max_pending,"module_id":module_id,"bytes":shared_bytes(module_id),"private_bytes":total_bytes}
 
 
 def prompt_for(item):
     category=item["category"];label=item["label"];description=item["description"]
-    if category in ICON_TYPES:return render("icon",category=category,label=label,description=description)[:1600]
+    if category=="building":
+        from .prompts import definitions
+        if definitions().get("building_art"):
+            return ("WORLDBOUND SETTLEMENT BUILDING. "+render("building_art",label=label,description=description))[:1800]
+        return ("WORLDBOUND SETTLEMENT BUILDING. A single recognizable "+label+
+                ". "+description+" Center the specified facility in a wide landscape composition. For an exterior, show the complete structure and surrounding ground for scale; for an interior, show the readable room layout. Distinct architecture, no lettering, no interface, no collage.")[:1800]
+    if category=="form":
+        from .prompts import definitions
+        if definitions().get("form_portrait"):return render("form_portrait",label=label,description=description)[:1600]
+    if category in ICON_TYPES:
+        from .asset_prompt_quality import final_text
+        return final_text(render("icon",category=category,label=label,description=description))[:1600]
+    if category=="vehicle-type":
+        from .prompts import definitions
+        if definitions().get("vehicle_type_portrait"):return render("vehicle_type_portrait",label=label,description=description)[:1800]
+        return ("WORLDBOUND LOCATION BACKGROUND. One complete centered fictional vehicle "+label+". "+description+" Wide three-quarter environmental view, no lettering.")[:1800]
     if category in PORTRAIT_TYPES:
         from .prompts import definitions
+        if category=="contact":
+            if definitions().get("contact_portrait"):return render("contact_portrait",label=label,description=description)[:1800]
+            return render("enemy_fallback",name=label,archetype=description)[:1800]
         if definitions().get("summon_portrait"):return render("summon_portrait",label=label,description=description)[:1800]
         return render("enemy_fallback",name=label,archetype=description)[:1800]
-    scene=catalog_value("scenes").get(item["scene"],str(item["scene"])[:40])
-    if category=="reward":return render("reward_background",label=label,description=description)[:1800]
-    return render("location_background",category=category,label=label,scene=scene,description=description)[:1800]
+    from .prompts import catalog_scene
+    scene=catalog_scene(item["scene"],str(item["scene"])[:40])
+    from .asset_prompt_quality import background_values,final_text
+    if category=="reward":return final_text(render("reward_background",label=label,description=description))[:1800]
+    scene,description=background_values(scene,description,label)
+    # End at a sentence boundary whenever an unusually long custom story
+    # would exceed the original prompt budget; don't cut framing in half.
+    result=final_text(render("location_background",category=category,label=label,scene=scene,description=description))
+    if len(result)>1800:
+        last=result.rfind(". ",0,1800)
+        return result[:last+1] if last>400 else result[:1800]
+    return result
 
 
 def _lore_language(settings):
@@ -400,7 +521,7 @@ def lore_graph(settings,item,attempt=0,truncated=False):
 
 def _settings(a,width,icon_size=None,category="battle_background",overrides=None):
     s=normalize_generation_settings(a.settings)
-    keys=("comfy_mode","comfy_url","portrait_profile","model","clip_l","t5","vae","steps","guidance","lora","lora_strength","workflow_overrides","bio_profile","llm_model","llm_context_size","llm_gpu_layers","llm_keep_gpu_loaded","temperature","max_tokens","bio_language","art_direction","flux_config","llm")
+    keys=("comfy_mode","comfy_url","portrait_profile","model","clip_l","t5","vae","steps","guidance","lora","lora_strength","workflow_overrides","bio_profile","llm_model","llm_context_size","llm_gpu_layers","llm_keep_gpu_loaded","temperature","max_tokens","bio_language","art_direction","flux_config","llm","_installation_art_rules")
     out={k:copy.deepcopy(s[k]) for k in keys if k in s}
     out.update(width=icon_size or width,height=icon_size or width*9//16)
     settings=image_settings(out,category,overrides=overrides)
@@ -425,6 +546,9 @@ def _signature_map(items,snapshots):
 def graph_for(s,data):
     category=background_category(data)
     if not s.get("_art_direction_snapshot"):s=image_settings(s,category)
+    from .art_direction import for_subject
+    from .art_rules import asset_scope
+    s=for_subject(s,asset_scope(data))
     # Copy before adding negatives; persisted settings remain the raw snapshot.
     s=dict(s);composition=generation_prompt(s,category,data["prompt"])
     return flux.image_graph(s,composition["prompt"],int(data["seed"]),composed=True)
@@ -437,7 +561,7 @@ class AssetImage(BaseModel):
     media_id:str=Field(max_length=64)
 
 @router.put("/image")
-def assign_image(options:AssetImage,db=Depends(get_db),a:Account=Depends(account)):
+def assign_image(options:AssetImage,db=Depends(get_db),a:Account=Depends(account),compact:bool=False):
     """Attach an existing owner-uploaded image. Shared media cannot be claimed."""
     with gear_lock:
         item=catalog(db,a).get(options.key);m=db.get(Media,options.media_id)
@@ -450,11 +574,13 @@ def assign_image(options:AssetImage,db=Depends(get_db),a:Account=Depends(account
         if row:row.data=data
         else:db.add(Entry(owner=a.id,kind=KIND,name=options.key,data=data))
         db.commit()
+        if compact:return {"key":options.key,"image":m.id,"manual":True,"status":"complete"}
         return _status(db,a)
 
 
 class QueueOptions(BaseModel):
-    keys:list[str]|None=Field(default=None,max_length=MAX_PENDING)
+    continue_all:bool=False
+    keys:list[str]|None=Field(default=None,max_length=20000)
     width:int=768
     icon_size:int=256
     retry_failed:bool=False
@@ -472,6 +598,14 @@ def preview(db=Depends(get_db),a:Account=Depends(account)):
     return _status(db,a)
 
 
+@router.get("/buildings")
+def building_assets(db=Depends(get_db),a:Account=Depends(account)):
+    """Compact status for the optional Settlement screen; same queue and upload API."""
+    items=building_catalog()
+    status=_status(db,a,items=items,keys=set(items))
+    return {**status,"assets":{x["key"]:x["image"] for x in status["items"] if x.get("image")}}
+
+
 @router.get("/map")
 def asset_map(db=Depends(get_db),a:Account=Depends(account)):
     """Compact owner-local lookup for application-wide icon rendering."""
@@ -485,8 +619,12 @@ def asset_map(db=Depends(get_db),a:Account=Depends(account)):
 
 
 @router.post("/queue")
-def queue(options:QueueOptions=QueueOptions(),db=Depends(get_db),a:Account=Depends(account)):
-    try:return queue_impl(options,db,a)
+def queue(options:QueueOptions=QueueOptions(),db=Depends(get_db),a:Account=Depends(account),compact:bool=False):
+    try:
+        if options.continue_all:
+            from .art_direction import start_bulk_plan
+            return start_bulk_plan("background",options,db,a,summary=compact)
+        return queue_impl(options,db,a,summary=compact)
     except ValueError as exc:raise HTTPException(422,str(exc)[:800])
 
 def queue_impl(options,db,a,*,plan_settings=None,batch_id=None,summary=False):
@@ -502,7 +640,7 @@ def queue_impl(options,db,a,*,plan_settings=None,batch_id=None,summary=False):
         if plan_settings is None:a.settings={**a.settings,"asset_queue_sizes":{"width":options.width,"icon_size":options.icon_size}}
         profile=a if plan_settings is None else SimpleNamespace(settings=plan_settings,module_id=a.module_id)
         snapshots=_snapshots(profile,items,options.width,options.icon_size,overrides);signatures=_signature_map(items,snapshots)
-        images=background_map(db,a);pending=shared_pending(db,KIND,a.module_id,signatures)
+        images=background_map(db,a);pending=_pending(db,a,items,snapshots,signatures)
         keys=list(dict.fromkeys(options.keys)) if options.keys is not None else list(items)
         if any(k not in items for k in keys):raise HTTPException(404,"Unknown location background")
         capacity=max(0,min(MAX_PENDING,flux.queue_limit(profile.settings))-sum(e.data.get("generation",{}).get("status") in ("queued","running","paused") for e in rows.values()))
@@ -513,6 +651,9 @@ def queue_impl(options,db,a,*,plan_settings=None,batch_id=None,summary=False):
             if added>=capacity:break
             item=items[key];e=rows.get(key);old=e.data if e else {};oldgen=old.get("generation",{})
             s=copy.deepcopy(snapshots[background_category(item)])
+            from .art_direction import for_subject
+            from .art_rules import asset_scope
+            s=for_subject(s,asset_scope(item))
             status=oldgen.get("status")
             if status in ("queued","running","paused"):continue
             canonical=canonical_background(item)
@@ -533,6 +674,8 @@ def queue_impl(options,db,a,*,plan_settings=None,batch_id=None,summary=False):
             # Explicit new art uses a new seed, normal missing work stable;
             # retries preserve the requested visual variation and old image.
             seed=secrets.randbelow(2147483648) if options.regenerate or s.get("seed_mode")=="random" else old.get("seed",int.from_bytes(hashlib.sha256(key.encode()).digest()[:4],"big")%2147483648)
+            rejected_seed=profile.settings.get("_preview_rejected_seeds",{}).get("background",{}).get(key)
+            if type(rejected_seed) is int and s.get("seed_mode")!="fixed":seed=rejected_seed;s["_random_image_seed"]=rejected_seed
             data={**item,"prompt":prompt_for(item),"seed":seed,"image":images.get(key),"manual":bool(old.get("manual")),
                   "lore":old.get("lore",{}),"variants":remember_variant(old),"module_id":active_module_id(),"shared":canonical,**({"content_pack":copy.deepcopy(current_pack())} if current_pack() else {}),
                   "regenerate_shared":bool(need_image and (options.regenerate or old.get("regenerate_shared")))}
@@ -700,6 +843,8 @@ async def _execute_lore(id,data,s,cl):
     gen=data["generation"];language=gen.get("lore_language") or _lore_language(s)
     _update(id,{"step":"description: starting","lore_status":"running","lore_error":None})
     from .llm_management import retry_count,timeout,description_result,fallback_enabled,likely_truncated,extract_metrics
+    from .generation_timing import begin_phase
+    begin_phase("text",s)
     attempts=retry_count(s)
     if isinstance(cl,ComfyClient):cl=ComfyClient(cl.url,timeout=timeout(s))
     truncated=False;fallback=False
@@ -719,8 +864,8 @@ async def _execute_lore(id,data,s,cl):
             _update(id,{"lore_prompt_id":None,"step":"description: invalid JSON, retrying"})
             if attempt==attempts-1:
                 if not fallback_enabled(s):raise WorkflowError("LLM output did not match catalog description schema")
-                description=data.get("lore_description") or data.get("description") or data["label"]
-                description=str(description)[:1200];fallback=True
+                from .narrative_text import fallback_description
+                description=fallback_description(language,data["label"]);fallback=True
             else:continue
         with gear_lock,Session() as db:
             e=_get(db,id)
@@ -743,6 +888,18 @@ def portable_background(data,media_ids):
     if any(not isinstance(v,str) or not v or len(v)>(180 if category=="group" else 100) for v in spec.values()):raise ValueError("Invalid location background key")
     if category=="generic" and spec["scene"] not in catalog_value("scenes"):raise ValueError("Unknown generic location")
     if category=="reward" and spec["group"] not in catalog_value("reward_headers"):raise ValueError("Unknown reward background group")
+    if category=="building" and scene_key(category,spec) not in building_catalog():raise ValueError("Unknown settlement building")
+    if category=="contact" and not any(x["id"]==spec["id"] for x in read("agent_network",{}).get("contacts",[])):raise ValueError("Unknown network contact")
+    if category=="vehicle-type" and (not read("generation",{}).get("catalog_vehicle_types") or not any(x["id"]==spec["id"] for x in read("world_rules",{}).get("expedition_vehicles",{}).get("types",[]))):raise ValueError("Unknown canonical vehicle type")
+    if category in ("form","jurisdiction"):
+        definitions=read("combat_rules",{}).get("processes",{}).get("applications" if category=="form" else "jurisdictions",[])
+        if not any(x["id"]==spec["id"] for x in definitions):raise ValueError("Unknown canonical administrative asset")
+    if category in ("seal","implant") and spec["id"] not in catalog_value(category+"_art",{}):raise ValueError("Unknown canonical icon")
+    if category in ("argument","fallacy","topic"):
+        field={"argument":"argument_types","fallacy":"fallacies","topic":"topics"}[category]
+        if not any(x["id"]==spec["id"] for x in read("combat_rules",{}).get("debate",{}).get(field,[])):raise ValueError("Unknown canonical debate asset")
+    if category=="treatise" and spec["id"] not in catalog_value("treatise_art",{}):raise ValueError("Unknown canonical treatise")
+    if category=="mission-icon" and not any(m["id"]==spec["id"] for c in read("campaign",[]) for m in c.get("missions",[])):raise ValueError("Unknown canonical mission icon")
     key=scene_key(category,spec)
     if key!=data.get("key"):raise ValueError("Location background key mismatch")
     image=data.get("image")

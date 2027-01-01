@@ -1,3 +1,4 @@
+import {SafeMediaImage} from './SafeMediaImage';
 import React,{createContext,useContext,useEffect,useState} from 'react';
 import {api} from './api';
 import {safeAsset} from './moduleConfig';
@@ -16,14 +17,14 @@ export function AssetProvider({accountId,children}:{accountId?:string|null,child
   if(!accountId){Set({accountId:null,assets:EMPTY,bundled:EMPTY,descriptions:EMPTY});return}
   Set({accountId,assets:EMPTY,bundled:EMPTY,descriptions:EMPTY});
   const load=async()=>{
-   if(inflight)return;inflight=true;
+   if(inflight||document.visibilityState==='hidden')return;inflight=true;
    try{
     const r=await api('/mission-backgrounds/map');
     if(active)Set(old=>old.accountId===accountId&&JSON.stringify(old.assets)===JSON.stringify(r.assets??{})&&JSON.stringify(old.bundled)===JSON.stringify(r.shared??{})&&JSON.stringify(old.descriptions)===JSON.stringify(r.descriptions??{})?old:{accountId,assets:r.assets??EMPTY,bundled:r.shared??EMPTY,descriptions:r.descriptions??EMPTY});
    }catch{/* No generated assets is a valid fallback; keep last good owner-local map. */}finally{inflight=false}
   };
-  load();const timer=window.setInterval(load,5000);
-  return()=>{active=false;window.clearInterval(timer)};
+  load();const timer=window.setInterval(load,5000);document.addEventListener('visibilitychange',load);
+  return()=>{active=false;window.clearInterval(timer);document.removeEventListener('visibilitychange',load)};
  },[accountId]);
  // A profile switch must not leak the prior profile's asset identifiers
  // even during the render before its effect runs.
@@ -36,5 +37,5 @@ type Props={assetKey:string,mediaId?:string|null,fallback?:React.ReactNode,size?
 export function AssetIcon({assetKey,mediaId,fallback=null,size=24,title,alt='',className=''}:Props){
  const assets=useAssetMap(),bundled=useContext(BundledContext),id=mediaId||assets[assetKey],src=id?'/api/media/'+encodeURIComponent(id)+'?thumb=true':safeAsset(bundled[assetKey]);
  if(!src)return fallback==null?null:<span className={'asset-icon-fallback '+className} title={title}>{fallback}</span>;
- return <img className={'asset-icon '+className} data-asset-key={assetKey} src={src} width={size} height={size} style={{width:size,height:size}} alt={alt} title={title} loading="lazy"/>;
+ return <SafeMediaImage fallback={fallback==null?null:<span className={'asset-icon-fallback '+className} title={title}>{fallback}</span>} className={'asset-icon '+className} data-asset-key={assetKey} src={src} width={size} height={size} style={{width:size,height:size}} alt={alt} title={title} loading="lazy"/>;
 }

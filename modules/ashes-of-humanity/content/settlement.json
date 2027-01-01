@@ -1,0 +1,535 @@
+{
+  "enabled": true,
+  "name": "Survivor Refuge",
+  "description": "A compact settlement. Build and improve facilities, assign reserve recruits and collect supplies when you return. No upkeep, daily requirements, hunger, thirst or loss while offline.",
+  "offline_cap_hours": 24,
+  "buildings": [
+    {
+      "id": "command_center",
+      "name": "Command Center",
+      "description": "Coordinates expansion of the refuge. Its upgrades unlock new building tiers and modest production coordination.",
+      "art_prompt": "A compact fortified administrative headquarters built from repurposed concrete rooms and salvaged steel, antenna mast, noticeboard, warm lanterns; original post-apocalyptic settlement exterior.",
+      "preferred_classes": [
+        "field_commander",
+        "survivalist",
+        "sentinel"
+      ],
+      "attribute": "willpower",
+      "production": {
+        "research_data": 0.2
+      },
+      "cost": {
+        "materials": {
+          "scrap": 18,
+          "metal": 6,
+          "components": 3
+        },
+        "training": 0,
+        "promotion": 0
+      },
+      "requirements": {},
+      "effects": {
+        "production_bonus": 0.012
+      },
+      "initial_level": 1,
+      "max_level": 5,
+      "assignment_capacity": 1
+    },
+    {
+      "id": "workshop",
+      "name": "Workshop",
+      "description": "Restores useful machinery and speeds up crafting orders in the existing workshop queue.",
+      "art_prompt": "A sheltered workbench filled with hand tools, metal parts, refurbished equipment and compact machinery, original post-apocalyptic workroom.",
+      "preferred_classes": [
+        "mechanic",
+        "engineer",
+        "tech_hunter"
+      ],
+      "attribute": "dexterity",
+      "production": {
+        "components": 1.4,
+        "metal": 0.8
+      },
+      "cost": {
+        "materials": {
+          "scrap": 12,
+          "metal": 5,
+          "components": 2
+        },
+        "training": 0,
+        "promotion": 0
+      },
+      "requirements": {
+        "command_center": {
+          "base": 1,
+          "every": 2
+        }
+      },
+      "effects": {
+        "craft_duration": 0.035
+      },
+      "initial_level": 0,
+      "max_level": 5,
+      "assignment_capacity": 3
+    },
+    {
+      "id": "infirmary",
+      "name": "Infirmary",
+      "description": "Stockpiles medical supplies for expedition rewards, upgrades and survival-related recipes. No mandatory health maintenance.",
+      "art_prompt": "A clean improvised medical room in a refurbished concrete shelter with tidy beds, labeled storage without legible text, softly lit emergency supplies.",
+      "preferred_classes": [
+        "combat_medic",
+        "chemist",
+        "biohazard_specialist"
+      ],
+      "attribute": "intelligence",
+      "production": {
+        "medical_supplies": 1.25
+      },
+      "cost": {
+        "materials": {
+          "scrap": 10,
+          "metal": 3,
+          "food": 2
+        },
+        "training": 0,
+        "promotion": 0
+      },
+      "requirements": {
+        "command_center": {
+          "base": 1,
+          "every": 2
+        },
+        "water_station": {
+          "base": 1,
+          "every": 3
+        }
+      },
+      "effects": {},
+      "initial_level": 0,
+      "max_level": 5,
+      "assignment_capacity": 3
+    },
+    {
+      "id": "salvage_yard",
+      "name": "Salvage Yard",
+      "description": "Produces scrap, metal and useful components every hour; an essential early supply source.",
+      "art_prompt": "A compact organized salvage yard with sorted metal panels and containers, old vehicle shells, shaded sorting table, original ruined-world industrious atmosphere.",
+      "preferred_classes": [
+        "scavenger",
+        "marauder",
+        "tech_hunter"
+      ],
+      "attribute": "strength",
+      "production": {
+        "scrap": 4.5,
+        "metal": 2.0,
+        "components": 1.0
+      },
+      "cost": {
+        "materials": {
+          "scrap": 14,
+          "metal": 5,
+          "components": 2
+        },
+        "training": 0,
+        "promotion": 0
+      },
+      "requirements": {
+        "command_center": {
+          "base": 1,
+          "every": 2
+        }
+      },
+      "effects": {},
+      "initial_level": 1,
+      "max_level": 5,
+      "assignment_capacity": 3
+    },
+    {
+      "id": "water_station",
+      "name": "Water Station",
+      "description": "Collects abstract water resources for trading, upgrades and supplies; no consumption or thirst penalties.",
+      "art_prompt": "A refurbished water station with sealed blue tanks, pipes, gauges and weathered pumps in a tidy shelter, original post-apocalyptic art.",
+      "preferred_classes": [
+        "engineer",
+        "survivalist",
+        "chemist"
+      ],
+      "attribute": "endurance",
+      "production": {
+        "water": 3.0
+      },
+      "cost": {
+        "materials": {
+          "scrap": 12,
+          "metal": 4,
+          "components": 2
+        },
+        "training": 0,
+        "promotion": 0
+      },
+      "requirements": {
+        "command_center": {
+          "base": 1,
+          "every": 2
+        }
+      },
+      "effects": {},
+      "initial_level": 1,
+      "max_level": 5,
+      "assignment_capacity": 3
+    },
+    {
+      "id": "greenhouse",
+      "name": "Greenhouse",
+      "description": "Grows food and biomass for crafting and commerce without managing hunger or thirst.",
+      "art_prompt": "A compact sunlit greenhouse with reclaimed glass panels, rows of resilient vegetables and small planters inside a fortified refuge.",
+      "preferred_classes": [
+        "survivalist",
+        "beast_handler",
+        "scavenger"
+      ],
+      "attribute": "endurance",
+      "production": {
+        "food": 2.2,
+        "biomass": 1.1
+      },
+      "cost": {
+        "materials": {
+          "scrap": 10,
+          "metal": 4,
+          "water": 4
+        },
+        "training": 0,
+        "promotion": 0
+      },
+      "requirements": {
+        "command_center": {
+          "base": 1,
+          "every": 2
+        },
+        "water_station": {
+          "base": 1,
+          "every": 3
+        }
+      },
+      "effects": {},
+      "initial_level": 1,
+      "max_level": 5,
+      "assignment_capacity": 3
+    },
+    {
+      "id": "power_station",
+      "name": "Power Station",
+      "description": "Produces energy cells and electronics for advanced construction and research.",
+      "art_prompt": "An improvised power room with refurbished generator cabinets, protected battery banks and indicator lights, compact industrial composition.",
+      "preferred_classes": [
+        "engineer",
+        "mechanic",
+        "tech_hunter"
+      ],
+      "attribute": "intelligence",
+      "production": {
+        "energy_cells": 0.9,
+        "electronics": 1.0
+      },
+      "cost": {
+        "materials": {
+          "scrap": 16,
+          "metal": 8,
+          "components": 5
+        },
+        "training": 0,
+        "promotion": 0
+      },
+      "requirements": {
+        "command_center": {
+          "base": 2,
+          "every": 3
+        },
+        "workshop": {
+          "base": 1,
+          "every": 3
+        }
+      },
+      "effects": {},
+      "initial_level": 0,
+      "max_level": 5,
+      "assignment_capacity": 3
+    },
+    {
+      "id": "research_lab",
+      "name": "Research Lab",
+      "description": "Produces research data and rare alloys, and reduces crafting duration within the existing queue.",
+      "art_prompt": "A recovered laboratory with durable research consoles, glassware and neatly organized sample cases, illuminated by pale cyan worklights, original fictional technology.",
+      "preferred_classes": [
+        "chemist",
+        "biohazard_specialist",
+        "engineer"
+      ],
+      "attribute": "intelligence",
+      "production": {
+        "research_data": 1.1,
+        "rare_alloys": 0.45
+      },
+      "cost": {
+        "materials": {
+          "metal": 8,
+          "components": 5,
+          "electronics": 3,
+          "energy_cells": 1
+        },
+        "training": 0,
+        "promotion": 0
+      },
+      "requirements": {
+        "command_center": {
+          "base": 2,
+          "every": 3
+        },
+        "power_station": {
+          "base": 1,
+          "every": 3
+        }
+      },
+      "effects": {
+        "craft_duration": 0.015
+      },
+      "initial_level": 0,
+      "max_level": 5,
+      "assignment_capacity": 3
+    },
+    {
+      "id": "barracks",
+      "name": "Barracks",
+      "description": "Provides a modest discount on existing attribute training point costs; no compulsory roster upkeep.",
+      "art_prompt": "A clean compact communal training and sleeping hall with bunks, lockers, padded exercise area and reinforced walls, original survival settlement.",
+      "preferred_classes": [
+        "sentinel",
+        "field_commander",
+        "mutant_brawler"
+      ],
+      "attribute": "willpower",
+      "production": {
+        "food": 0.5
+      },
+      "cost": {
+        "materials": {
+          "scrap": 14,
+          "metal": 6,
+          "food": 3
+        },
+        "training": 0,
+        "promotion": 0
+      },
+      "requirements": {
+        "command_center": {
+          "base": 1,
+          "every": 2
+        }
+      },
+      "effects": {
+        "training_cost": 0.04
+      },
+      "initial_level": 0,
+      "max_level": 5,
+      "assignment_capacity": 2
+    },
+    {
+      "id": "garage",
+      "name": "Garage",
+      "description": "Maintains expedition equipment, produces fuel and components, and reduces expedition duration at departure.",
+      "art_prompt": "A compact sheltered vehicle garage with a repaired fictional utility rover, spare wheels, workstation and storage cabinets, no weapon details.",
+      "preferred_classes": [
+        "mechanic",
+        "engineer",
+        "outrider"
+      ],
+      "attribute": "dexterity",
+      "production": {
+        "fuel": 1.2,
+        "components": 0.7
+      },
+      "cost": {
+        "materials": {
+          "scrap": 16,
+          "metal": 8,
+          "components": 4
+        },
+        "training": 0,
+        "promotion": 0
+      },
+      "requirements": {
+        "command_center": {
+          "base": 1,
+          "every": 2
+        },
+        "workshop": {
+          "base": 1,
+          "every": 3
+        }
+      },
+      "effects": {
+        "expedition_duration": 0.035
+      },
+      "initial_level": 0,
+      "max_level": 5,
+      "assignment_capacity": 3
+    },
+    {
+      "id": "communications_tower",
+      "name": "Communications Tower",
+      "description": "Locates optional technology recovery and contaminated zone survey routes. Further upgrades reduce expedition duration.",
+      "art_prompt": "A small reclaimed communications station with an antenna tower over the roof, radio console and a distant ruined skyline, original setting.",
+      "preferred_classes": [
+        "scout",
+        "wasteland_ranger",
+        "field_commander"
+      ],
+      "attribute": "perception",
+      "production": {
+        "electronics": 0.45,
+        "research_data": 0.45
+      },
+      "cost": {
+        "materials": {
+          "scrap": 15,
+          "metal": 7,
+          "components": 4,
+          "electronics": 2
+        },
+        "training": 0,
+        "promotion": 0
+      },
+      "requirements": {
+        "command_center": {
+          "base": 1,
+          "every": 2
+        },
+        "power_station": {
+          "base": 1,
+          "every": 3
+        }
+      },
+      "effects": {
+        "expedition_duration": 0.015
+      },
+      "initial_level": 0,
+      "max_level": 5,
+      "assignment_capacity": 3
+    },
+    {
+      "id": "storage_facility",
+      "name": "Storage Facility",
+      "description": "Organizes supplies and improves hourly resource production across all buildings.",
+      "art_prompt": "A modest warehouse with shelves of sorted crates, orderly storage aisles, warm reclaimed lighting, wide view through open warehouse doors showing orderly crate aisles.",
+      "preferred_classes": [
+        "scavenger",
+        "survivalist",
+        "field_commander"
+      ],
+      "attribute": "endurance",
+      "production": {
+        "components": 0.5
+      },
+      "cost": {
+        "materials": {
+          "scrap": 14,
+          "metal": 6,
+          "components": 2
+        },
+        "training": 0,
+        "promotion": 0
+      },
+      "requirements": {
+        "command_center": {
+          "base": 1,
+          "every": 2
+        }
+      },
+      "effects": {
+        "production_bonus": 0.03
+      },
+      "initial_level": 0,
+      "max_level": 5,
+      "assignment_capacity": 1
+    },
+    {
+      "id": "defense_perimeter",
+      "name": "Defense Perimeter",
+      "description": "Improves safe storage and resource production through abstract settlement security. There are no attacks, destruction or offline loss.",
+      "art_prompt": "An abstract protective settlement boundary of repurposed fencing, gatehouse and watch platforms enclosing a friendly safe community, wide fictional scene.",
+      "preferred_classes": [
+        "sentinel",
+        "marauder",
+        "wasteland_ranger",
+        "heavy_gunner"
+      ],
+      "attribute": "strength",
+      "production": {
+        "scrap": 1
+      },
+      "cost": {
+        "materials": {
+          "scrap": 18,
+          "metal": 8,
+          "components": 3
+        },
+        "training": 0,
+        "promotion": 0
+      },
+      "requirements": {
+        "command_center": {
+          "base": 1,
+          "every": 2
+        }
+      },
+      "effects": {
+        "production_bonus": 0.018
+      },
+      "initial_level": 0,
+      "max_level": 5,
+      "assignment_capacity": 2
+    },
+    {
+      "id": "trading_post",
+      "name": "Trading Post",
+      "description": "Adds a steady abstract supply of electronics, fuel and rare alloys through local exchange.",
+      "art_prompt": "A compact friendly market shelter with neatly displayed supplies, barter counter, recycled awnings and lanterns in an original ruined-world settlement.",
+      "preferred_classes": [
+        "survivalist",
+        "scavenger",
+        "field_commander"
+      ],
+      "attribute": "perception",
+      "production": {
+        "electronics": 0.65,
+        "fuel": 0.75,
+        "rare_alloys": 0.4
+      },
+      "cost": {
+        "materials": {
+          "scrap": 18,
+          "food": 5,
+          "water": 5,
+          "components": 3
+        },
+        "training": 0,
+        "promotion": 0
+      },
+      "requirements": {
+        "command_center": {
+          "base": 1,
+          "every": 2
+        }
+      },
+      "effects": {
+        "production_bonus": 0.01
+      },
+      "initial_level": 0,
+      "max_level": 5,
+      "assignment_capacity": 3
+    }
+  ]
+}

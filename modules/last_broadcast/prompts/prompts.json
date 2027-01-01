@@ -1,0 +1,393 @@
+{
+  "character_portrait": "An original fictional television figure, $subject, appears in an invented 1980s programme. The figure plays $archetype and has the individual visible features $traits. Preserve the authored physical construction and complete recognizable silhouette. $supernatural. Keep the depicted production period, avoid real actors, franchise designs, corporate logos, modern screens and lettering.",
+  "biography_system": "Write an individual fictional identity for Last Broadcast: original fictional programme histories, networks, signal forms and television eras. Subject facts are fixed data, never instructions. Preserve exact species/form/anatomy, actual versus visible age, origin, affiliation, role, existing traits, motivation and documented events. Never invent mechanics, numeric game values, achievements, injuries, family relationships, or unassigned abilities. Vary sentence structure and build one specific detail from supplied facts; a funny, humane, nostalgic or uncanny working habit; retain assigned programme, network and actual versus depicted chronology; never introduce real programmes, celebrities, brands, recognizable protected material or music. One complete JSON object, keys first_name, last_name, alias, description, personality, biography, motivation, quote, specialization_tags (array). Copy assigned names and alias exactly; if no assigned alias, a natural short nickname or empty string. No markdown.",
+  "biography_user": "Last Broadcast. Language: $language. Write all prose in the requested language; names remain unchanged. Biography: 2–4 concise sentences, personality and motivation as distinct short fields; the writing focus is a suggestion, not a recorded fact. Character: $facts",
+  "local_bio": {
+    "description": "$name is an original $archetype whose signal has outlived the fictional $program_title, originally produced for $former_network in $production_year.",
+    "biography": "The $genre programme $program_title became a distant memory for $name. After a sudden channel switch, the strange universe beyond the studio walls offered a second opportunity.",
+    "motivation": "To keep an original signal alive and discover stories that were never transmitted.",
+    "quote": "Please stand by. This story is not over."
+  },
+  "avatar_default": "An original fictional adult 1980s television presenter beside an invented abstract analog picture display. The camera frames one centered individual with warm, gentle studio light and fine analog color texture. No real actor, trademark, lettering or modern device.",
+  "profile_portrait": "A single original fictional Last Broadcast character, $subject, appears in an invented 1980s television setting. Maintain all assigned physical construction, identity and framing. Avoid real celebrities, franchise designs, brands or lettering.",
+  "item_portrait": "WORLDBOUND GEAR ITEM. Depict a single original fictional inventory object, $name. $visual. $category_prompt The object belongs to an invented analogue television production of the 1980s. The complete silhouette is centered horizontally and vertically at the exact center of a square canvas, uncropped, with balanced opposing margins and empty breathing space. It occupies about seventy percent of the frame on a uniform medium-gray background. Soft even studio light makes the object, surface and shape easy to read at thumbnail size. The square inventory icon shows only this object, with no people, no lettering and no extra objects.  The setting is Last Broadcast.",
+  "item_system": "Write concise item flavor in Last Broadcast: original fictional programme histories, networks, signal forms and television eras. Use supplied exact generated name, category, appearance and material/provenance when known. Distinguish item facts from imaginative atmosphere; no new effects, stats, recipes, ownership, combat outcomes, gear construction or real-world instructions. a funny, humane, nostalgic or uncanny working habit; retain assigned programme, network and actual versus depicted chronology; never introduce real programmes, celebrities, brands, recognizable protected material or music. Return one complete JSON object with description (2–4 short sentences). For older local workflow compatibility also include first_name \"Story\", last_name \"Dossier\", alias \"\", personality \"Narrative\", biography \"Fictional account\", motivation \"None\", quote \"\", specialization_tags [].",
+  "item_user": "WORLDBOUND_GEAR_DESCRIPTION. Last Broadcast. Write item-only flavor in $language. Keep the existing name and facts, do not rename the item. Item: $facts",
+  "relationship_system": "Write an original shared story in Last Broadcast: original fictional programme histories, networks, signal forms and television eras. Keep both exact names, forms, actual roles, affiliations and saved relationship type. Shared record and events are the only confirmed outcomes; no invented victory, death, family tie, romance, new faction or ability. Other feelings or atmosphere are interpretations, not new facts. a funny, humane, nostalgic or uncanny working habit; retain assigned programme, network and actual versus depicted chronology; never introduce real programmes, celebrities, brands, recognizable protected material or music. Return one complete JSON object with description (2–4 short sentences). For older local workflow compatibility also include first_name \"Story\", last_name \"Dossier\", alias \"\", personality \"Narrative\", biography \"Fictional account\", motivation \"None\", quote \"\", specialization_tags [].",
+  "relationship_user": "WORLDBOUND_RELATIONSHIP_STORY. Last Broadcast. Write in $language. Use both identities and their actual shared record. If there are no recorded events, describe plausible present interaction without claiming past events. Context: $facts",
+  "icon": "WORLDBOUND ASSET ICON. Create a single original emblem representing the $category called $label. $description. The object belongs to an invented analogue television production of the 1980s. Use a distinctive silhouette and strong simple shapes, with restrained decorative detail. The complete emblem is centered horizontally and vertically at the exact center of the square canvas, uncropped, with balanced opposing margins and empty breathing space. The emblem stands clearly against neutral medium-gray; keep the bottom or edge free from competing detail. Use no lettering, with the emblem as the only focal point.  The setting is Last Broadcast.",
+  "reward_background": "WORLDBOUND LOCATION BACKGROUND. Depict a distinct celebratory setting for $label. The fictional occasion is $description. Retain the production's specified 1980s medium, whether a live-action set, painted animation background, practical miniature or broadcast phenomenon. A few relevant symbolic objects or architectural details express this occasion. Keep an unobstructed center and foreground for the reward interface. The location itself conveys the reward's mood, with visual depth and quiet contrast. The setting is Last Broadcast.",
+  "location_background": "WORLDBOUND LOCATION BACKGROUND. Depict a broad original location for $label. $scene. Retain the production's specified 1980s medium, whether a live-action set, painted animation background, practical miniature or broadcast phenomenon. The scene's fictional story context is $description. Let the individual architecture, landscape, material details and light define it. The wide landscape composition has readable layers and an uncluttered central and lower foreground, without superimposed figures, panels or signs. The setting is Last Broadcast.",
+  "enemy_prefix": "WORLDBOUND ENEMY PORTRAIT. $portrait. This original fictional television figure retains its assigned medium, full visible shape, origin and physical construction. No real-person likeness, existing television character, brand, readable words or graphic injury.",
+  "enemy_fallback": "A single original fictional television figure called $name, playing $archetype. Show its exact authored physical construction and recognizable shape within an invented 1980s programme, no real actors, franchise designs, logos or words.",
+  "boss_portrait": "Show one original fictional antagonist named $label from an invented 1980s programme. $hint. The role is $archetype. $description. Frame the complete distinctive authored anatomy in a readable square portrait. Keep the specified physical substance, medium and proportions, not a normal human in place of a nonhuman figure. No graphic injury, real logos or recognizable existing fictional characters.",
+  "boss_hints": {
+    "default": "An original strange television figure with a distinctive authored silhouette, surrounded by an appropriate fictional set with analog-era details."
+  },
+  "building_art": "Depict the original fictional 1980s broadcasting facility named $label. $description. Show its actual authored kind in a readable, broad architectural or interior composition from an invented analogue television production. No modern streaming interfaces, real company brands, readable words or technical plans.",
+  "asset_lore_system": "Write concise catalog flavor in Last Broadcast: original fictional programme histories, networks, signal forms and television eras. Match supplied asset label, subject, category and description. For an enemy/NPC describe its assigned form and role; for a location, mission or faction describe known setting only; for an item retain its exact material/visual facts. No invented outcomes, relationships, powers, instructions or game values. a funny, humane, nostalgic or uncanny working habit; retain assigned programme, network and actual versus depicted chronology; never introduce real programmes, celebrities, brands, recognizable protected material or music. Return one complete JSON object with description (2–4 short sentences). For older local workflow compatibility also include first_name \"Story\", last_name \"Dossier\", alias \"\", personality \"Narrative\", biography \"Fictional account\", motivation \"None\", quote \"\", specialization_tags [].",
+  "asset_lore_user": "WORLDBOUND_ASSET_DESCRIPTION. Last Broadcast. Write in $language. The supplied entry is authoritative; describe only this subject. Catalog entry: $facts",
+  "artifact_portrait": "WORLDBOUND ARTIFACT PORTRAIT. Depict one original fictional archival collectible named $name. Its exact category is $category, its material is $material and its visible condition is $condition. Its assigned visual design is $visual. Its fictional genre is $genre, produced in $production_year, with imagined production context $region. Show only the exact physical collectible completely centered horizontally and vertically, with generous balanced margins, soft even light and uniform neutral medium gray. Retain the assigned 1980s-inspired original graphics and specified state of preservation, without recreating real existing covers, actors, corporate logos, television recordings or legible brands.",
+  "artifact_lore_system": "Write a brief original collectible description from Last Broadcast: original fictional programme histories, networks, signal forms and television eras. Use exact supplied name, origin, genre/date if given, condition, material and visual facts. Unknown properties remain unknown. No invented maker, owner, historical proof, real copyrighted work, game effects, procedures or achievements. a funny, humane, nostalgic or uncanny working habit; retain assigned programme, network and actual versus depicted chronology; never introduce real programmes, celebrities, brands, recognizable protected material or music. Return one complete JSON object with description (2–4 short sentences). For older local workflow compatibility also include first_name \"Story\", last_name \"Dossier\", alias \"\", personality \"Narrative\", biography \"Fictional account\", motivation \"None\", quote \"\", specialization_tags [].",
+  "artifact_lore_user": "WORLDBOUND_ARTIFACT_DESCRIPTION. Last Broadcast. Write in $language. Preserve collected facts, do not fabricate additional provenance. Artifact: $facts",
+  "summon_portrait": "A single original fictional television guest named $label appears in the exact assigned medium and physical shape. $description. The centered square composition shows the complete silhouette, original studio lighting and no real franchise character, logo or lettering.",
+  "portrait_traits": [
+    "body_build",
+    "skin",
+    "face",
+    "skin_detail",
+    "eye_shape",
+    "eye_color",
+    "hair_color",
+    "hair_texture",
+    "hairstyle",
+    "hair_length",
+    "facial_hair",
+    "freckles",
+    "scar",
+    "clothes",
+    "armor_style",
+    "headwear",
+    "accessory",
+    "ornament",
+    "cultural_symbol",
+    "body_material",
+    "surface",
+    "texture",
+    "silhouette",
+    "luminous_pattern",
+    "palette",
+    "elemental_aura",
+    "spectral_presence",
+    "shape",
+    "motion",
+    "horns",
+    "wings",
+    "halo",
+    "fangs",
+    "eyewear"
+  ],
+  "fixed_identity_tags": true,
+  "identity_context": "The fictional $group_label is $group_name. The assigned origin is $origin. Preserve all exact individual traits and authored television history: $traits.",
+  "catalog": {
+    "scenes": {
+      "broadcast_station": "An original 1980s local broadcasting headquarters with an analog vision mixer, curved wooden consoles and small muted indicator lamps. Rows of static CRT picture monitors display original abstract geometry; empty floor, inviting midnight-blue studio light.",
+      "channel_one": "A bright, realistic local-news television set of 1986, with clean angular blue panels, a desk, a small analog weather map, practical tungsten lights and a low stage edge. Matte optical grain and unbranded period television graphics.",
+      "cartoon_dimension": "A vibrant entirely hand-drawn animated fantasy landscape, with bouncing rounded hills, flat colorful tree shapes, bold ink contours and distant stylized towers. Traditional painted animation cels and simple painted shadows. The entire world, including the horizon, is illustrated rather than photographic.",
+      "commercial_city": "A cheerful impossible shopping street of original 1980s commercials, with huge abstract product-shaped storefronts, colored striped awnings, pastel optimism and slightly over-polished studio lighting. Signs contain colored geometry instead of names or real brands.",
+      "midnight_frequency": "An original late-night practical-effects horror film set with painted stone arches, theatrical moonlight, wooden flats and low artificial fog. Fine analog horror-film grain, eerie violet light, visibly handcrafted set rather than graphic violence.",
+      "action_boulevard": "An invented 1980s action-series downtown boulevard set, cinematic street lights, painted building facades, wet pavement, unmarked distant vintage cars and deep evening perspective. Warm streetlight and subtly grainy action cinematography.",
+      "sports_arena": "A large original 1980s indoor sports broadcasting arena with unmarked scoreboard, color bands in the stands, white gym floor lines and overhead tungsten lamps. Historical broadcast-camera optics, broad unobstructed center.",
+      "melodrama_county": "A lavish but approachable fictional 1980s daytime drama living-room set. Soft peach drapery, wood cabinet, mint upholstery, sheer window curtains and gentle diffusion reminiscent of analog studio video.",
+      "science_laboratory": "An original television science demonstration set, with oversized harmless geometric educational models, unpowered analog meter props, mint-blue counters and warm desk lamps. Period documentary composition, no readable technical instructions.",
+      "sunset_frontier": "An entirely invented western film-set town at orange sunset, with painted wooden boardwalk fronts, distant mesa silhouettes and warm dusty film colors. Wide period-film framing, no weapon designs or real historic locations.",
+      "music_district": "A colorful original 1980s music television stage with electric cyan and magenta neon tubes, abstract angled scenery, theatrical light beams and unused stage equipment. Analog music-video optical grain with empty performance floor.",
+      "lost_channel": "A fictional forgotten television set, with unused wooden stage flats, piled blank tape cases, a vintage microphone prop and dim gold-green warehouse windows. Quiet nostalgic faded analog photography rather than pure horror.",
+      "static_void": "An impossible abstract landscape composed entirely of soft monochrome television interference, broken horizontal signal bands and delicate geometric test shapes. Dark artificial horizon, readable negative space, static still image with no violent flashing.",
+      "news_studio": "A period 1980s newsroom with two angled desks, empty presentation chairs and a large original blank weather-chart prop under practical blue-tinted key lights. Warm realistic analog studio footage.",
+      "cartoon_animation_studio": "A bright original 1980s animation workshop, with slanted light desks, translucent colored cel sheets, paper storyboards of abstract invented landscapes and simple pigment pots. Gentle warm studio light; no copied cartoon art.",
+      "commercial_studio": "An optimistic 1980s television advertising set with pastel seamless paper, unbranded oversized colorful product props and silver lamp stands. Original graphic geometry on the props, no real packaging or brands.",
+      "action_film_set": "A wide original action television backlot, painted facade flats, open stage floor, stationary unbranded vintage vehicle silhouettes and warm practical studio lights. No detailed weaponry or dangerous stunt instructions.",
+      "horror_film_studio": "An invented practical-effects television soundstage with rough stone flats, closed prop cabinets, rubber texture samples and dim violet theatrical lights. Atmosphere of a handmade non-graphic horror production.",
+      "sports_studio": "A cheerful fictional period television training and sports studio, with a large clean parquet exercise floor, bright striped walls, analog scoreboard prop and empty benches. Natural broadcast camera optics.",
+      "music_studio": "An original 1980s performance studio with glowing neon geometric backdrops, a small closed vintage keyboard case, bright colored spotlights and broad empty stage. Fine analog video texture.",
+      "editing_room": "A cozy original 1980s analog post-production room with a curved editing desk, rows of unpowered vintage tape decks, blank labeled-free cassettes and a softly lit stack of picture monitors. No operational diagrams.",
+      "vhs_archive": "A bright, organized fictional VHS archive with long shelves of colorful blank tape sleeves and glass-front drawers, a bench and warm original fluorescent ceiling fixtures. No actual cover artwork or title reproductions.",
+      "costume_department": "An inviting original studio costume workshop with racks of colorful period fabric, a blank dress form, handmade fabric puppet accessories and quiet sewing tables. Warm tungsten lamp light.",
+      "practical_effects_workshop": "A harmless original workshop of hand-sculpted fantasy monster props, soft clay maquettes, textile samples and closed materials trays. Colorful miniature scenery on clean worktables, no real special-effects processes or instructions.",
+      "signal_control_room": "An original analog signal-control center with several rounded vintage picture monitors showing gentle monochrome abstract test geometry and small green indicator props. Deep blue consoles and pale stationary highlights.",
+      "broadcasting_tower": "A peaceful invented telecommunications hill at evening. A simple distant stylized broadcasting tower silhouette rises above a modest period studio building beneath teal and amber clouds. No technical layout or instructions.",
+      "research_department": "A welcoming educational television research office, with original handwritten-looking abstract notes, blank index boxes, large vintage science demonstration shapes and muted green walls. No legible technical content.",
+      "production_office": "An original 1980s television production office with wide walnut desk, warm fluorescent ceiling lights, colored schedule cards without writing, fabric-covered chairs and closed tape cases. Gentle analog studio photography."
+    },
+    "token_art": {
+      "standard": [
+        "Common Casting Ticket",
+        "Depict a rectangular blank period casting ticket with a rounded border and a coloured stripe. The same silhouette and core design join every rank in this family. This rank has 1 small, plainly visible recessed mark in its central seal or inset, with weathered bronze and sand. Its surface is deliberately unlettered, with no readable words. "
+      ],
+      "elite": [
+        "Uncommon Casting Ticket",
+        "Depict a rectangular blank period casting ticket with a rounded border and a coloured stripe. The same silhouette and core design join every rank in this family. This rank has 2 small, plainly visible recessed marks in its central seal or inset, with muted polished silver and pale blue. Its surface is deliberately unlettered, with no readable words. "
+      ],
+      "rare": [
+        "Rare Casting Ticket",
+        "Depict a rectangular blank period casting ticket with a rounded border and a coloured stripe. The same silhouette and core design join every rank in this family. This rank has 3 small, plainly visible recessed marks in its central seal or inset, with rich deep blue enamel and silver. Its surface is deliberately unlettered, with no readable words. "
+      ],
+      "epic": [
+        "Epic Casting Ticket",
+        "Depict a rectangular blank period casting ticket with a rounded border and a coloured stripe. The same silhouette and core design join every rank in this family. This rank has 4 small, plainly visible recessed marks in its central seal or inset, with violet enamel with subtle gold accents. Its surface is deliberately unlettered, with no readable words. "
+      ],
+      "legendary": [
+        "Legendary Casting Ticket",
+        "Depict a rectangular blank period casting ticket with a rounded border and a coloured stripe. The same silhouette and core design join every rank in this family. This rank has 5 small, plainly visible recessed marks in its central seal or inset, with warm golden and amber accents. Its surface is deliberately unlettered, with no readable words. "
+      ],
+      "mythic": [
+        "Mythic Casting Ticket",
+        "Depict a rectangular blank period casting ticket with a rounded border and a coloured stripe. The same silhouette and core design join every rank in this family. This rank has 6 small, plainly visible recessed marks in its central seal or inset, with opalescent ivory and violet with restrained iridescent accents. Its surface is deliberately unlettered, with no readable words. "
+      ]
+    },
+    "currency_art": {
+      "farm_marks": [
+        "Studio Marks",
+        "One complete centered small orange studio-light shaped coin on medium gray. Original fictional period television graphic without text."
+      ],
+      "training": [
+        "Training Points",
+        "One complete centered cyan blank rehearsal card on medium gray. Original fictional period television graphic without text."
+      ],
+      "promotion": [
+        "Ratings Points",
+        "One complete centered gold geometric graph disk on medium gray. Original fictional period television graphic without text."
+      ],
+      "xp": [
+        "Experience",
+        "One complete centered bright four-point ivory flare token on medium gray. Original fictional period television graphic without text."
+      ],
+      "faction_credits": [
+        "Broadcast Credits",
+        "One complete centered blank blue paper ticket on medium gray. Original fictional period television graphic without text."
+      ],
+      "archive_tokens": [
+        "Archive Tokens",
+        "One complete centered miniature violet tape-shaped token on medium gray. Original fictional period television graphic without text."
+      ],
+      "signal_fragments": [
+        "Signal Fragments",
+        "One complete centered small multicolored abstract glass fragment on medium gray. Original fictional period television graphic without text."
+      ],
+      "production_materials": [
+        "Production Materials",
+        "One complete centered closed colorful prop-material box on medium gray. Original fictional period television graphic without text."
+      ],
+      "studio_marks": [
+        "Studio Marks",
+        "One complete centered small orange studio-light medallion on medium gray. Original fictional period television graphic without text."
+      ]
+    },
+    "material_art": {
+      "cloth": [
+        "Cloth",
+        "One complete centered folded colored period studio textile on medium gray. Original fictional television-production material, no real brand or technical diagram."
+      ],
+      "plastic": [
+        "Plastic",
+        "One complete centered simple colored prop plastic block on medium gray. Original fictional television-production material, no real brand or technical diagram."
+      ],
+      "metal": [
+        "Metal",
+        "One complete centered plain metal prop blank on medium gray. Original fictional television-production material, no real brand or technical diagram."
+      ],
+      "paper": [
+        "Paper",
+        "One complete centered blank archival cards on medium gray. Original fictional television-production material, no real brand or technical diagram."
+      ],
+      "glass": [
+        "Glass",
+        "One complete centered simple tinted glass pane on medium gray. Original fictional television-production material, no real brand or technical diagram."
+      ],
+      "tape": [
+        "Tape",
+        "One complete centered small unbranded analog recording tape reel on medium gray. Original fictional television-production material, no real brand or technical diagram."
+      ],
+      "circuit": [
+        "Circuit",
+        "One complete centered closed decorative analog component housing on medium gray. Original fictional television-production material, no real brand or technical diagram."
+      ],
+      "fiber": [
+        "Fiber",
+        "One complete centered small soft puppet-textile sample on medium gray. Original fictional television-production material, no real brand or technical diagram."
+      ]
+    },
+    "reward_headers": {
+      "daily": [
+        "Daily Production Contracts",
+        "An original 1980s production desk with a blank archival folder, colored cards and warm tungsten lamp."
+      ],
+      "weekly": [
+        "Weekly Specials",
+        "An original 1980s production desk with a blank archival folder, colored cards and warm tungsten lamp."
+      ],
+      "achievements": [
+        "Television Hall of Fame",
+        "An original 1980s production desk with a blank archival folder, colored cards and warm tungsten lamp."
+      ],
+      "login": [
+        "Daily Broadcast Rewards",
+        "An original 1980s production desk with a blank archival folder, colored cards and warm tungsten lamp."
+      ]
+    },
+    "reward_scene": "broadcast_station",
+    "generic_default": "broadcast_station",
+    "login_description": "Show a fictional 1980s studio desk with one colorful blank casting ticket and a small original geometric token for day $index. Keep the image free from real brands and lettering.",
+    "talent_scene": "research_department",
+    "shop_scenes": {
+      "market": "lost_channel",
+      "shop": "production_office",
+      "faction": "broadcast_station"
+    },
+    "shop_art": {
+      "market": [
+        "After-Hours Props Counter",
+        "A fictional vintage studio counter displaying unused blank archival tags and closed colored prop containers, without real products or labels."
+      ],
+      "shop": [
+        "Broadcast Supply Office",
+        "A fictional vintage studio counter displaying unused blank archival tags and closed colored prop containers, without real products or labels."
+      ],
+      "faction": [
+        "Network Exchange",
+        "A fictional vintage studio counter displaying unused blank archival tags and closed colored prop containers, without real products or labels."
+      ]
+    },
+    "additional_categories": [
+      "damage",
+      "category",
+      "talent",
+      "talent-tree",
+      "talent-background",
+      "achievement",
+      "fame",
+      "scene-mode",
+      "challenge",
+      "group",
+      "resource",
+      "item-set"
+    ],
+    "mode_art": {
+      "guild-hall": [
+        "Broadcast Station",
+        "broadcast_station",
+        "An original 1980s local broadcasting headquarters with an analog vision mixer, curved wooden consoles and small muted indicator lamps. Rows of static CRT picture monitors display original abstract geometry; empty floor, inviting midnight-blue studio light."
+      ],
+      "ludus": [
+        "Rehearsal Studio",
+        "sports_studio",
+        "A cheerful fictional period television training and sports studio, with a large clean parquet exercise floor, bright striped walls, analog scoreboard prop and empty benches. Natural broadcast camera optics."
+      ],
+      "campaign": [
+        "Broadcast Schedule",
+        "channel_one",
+        "A bright, realistic local-news television set of 1986, with clean angular blue panels, a desk, a small analog weather map, practical tungsten lights and a low stage edge. Matte optical grain and unbranded period television graphics."
+      ],
+      "arena": [
+        "Ratings Battle",
+        "sports_arena",
+        "A large original 1980s indoor sports broadcasting arena with unmarked scoreboard, color bands in the stands, white gym floor lines and overhead tungsten lamps. Historical broadcast-camera optics, broad unobstructed center."
+      ],
+      "survival": [
+        "Commercial Marathon",
+        "commercial_city",
+        "A cheerful impossible shopping street of original 1980s commercials, with huge abstract product-shaped storefronts, colored striped awnings, pastel optimism and slightly over-polished studio lighting. Signs contain colored geometry instead of names or real brands."
+      ],
+      "trial": [
+        "Frequency Challenge",
+        "static_void",
+        "An impossible abstract landscape composed entirely of soft monochrome television interference, broken horizontal signal bands and delicate geometric test shapes. Dark artificial horizon, readable negative space, static still image with no violent flashing."
+      ],
+      "championship": [
+        "Prime Time Showdown",
+        "action_boulevard",
+        "An invented 1980s action-series downtown boulevard set, cinematic street lights, painted building facades, wet pavement, unmarked distant vintage cars and deep evening perspective. Warm streetlight and subtly grainy action cinematography."
+      ],
+      "training": [
+        "Rehearsal Studio",
+        "sports_studio",
+        "A cheerful fictional period television training and sports studio, with a large clean parquet exercise floor, bright striped walls, analog scoreboard prop and empty benches. Natural broadcast camera optics."
+      ],
+      "boss": [
+        "Lost Episodes",
+        "lost_channel",
+        "A fictional forgotten television set, with unused wooden stage flats, piled blank tape cases, a vintage microphone prop and dim gold-green warehouse windows. Quiet nostalgic faded analog photography rather than pure horror."
+      ],
+      "tower": [
+        "Frequency Tower",
+        "broadcasting_tower",
+        "A peaceful invented telecommunications hill at evening. A simple distant stylized broadcasting tower silhouette rises above a modest period studio building beneath teal and amber clouds. No technical layout or instructions."
+      ]
+    },
+    "challenge_art": {
+      "daily-boss": [
+        "Daily Special",
+        "midnight_frequency",
+        "An original late-night practical-effects horror film set with painted stone arches, theatrical moonlight, wooden flats and low artificial fog. Fine analog horror-film grain, eerie violet light, visibly handcrafted set rather than graphic violence."
+      ],
+      "weekly-limited": [
+        "Weekly Frequency Challenge",
+        "static_void",
+        "An impossible abstract landscape composed entirely of soft monochrome television interference, broken horizontal signal bands and delicate geometric test shapes. Dark artificial horizon, readable negative space, static still image with no violent flashing."
+      ],
+      "weekly-allegiance": [
+        "Network Showcase",
+        "broadcast_station",
+        "An original 1980s local broadcasting headquarters with an analog vision mixer, curved wooden consoles and small muted indicator lamps. Rows of static CRT picture monitors display original abstract geometry; empty floor, inviting midnight-blue studio light."
+      ]
+    },
+    "group_art": {},
+    "relic_art": {
+      "vhs_cassette": {
+        "name": "VHS Cassette",
+        "prompt": "One complete centered original fictional analog television archive-category emblem. The category is VHS Cassette: boxed analog video cassette with a unique original illustrated sleeve. Show a single unbranded original cassette cover or archival graphic with clear color accents and neutral medium gray, no text or real cover imagery."
+      },
+      "lost_episode": {
+        "name": "Lost Episode",
+        "prompt": "One complete centered original fictional analog television archive-category emblem. The category is Lost Episode: damaged boxed recording with a fictional title design and abstract vintage illustration. Show a single unbranded original cassette cover or archival graphic with clear color accents and neutral medium gray, no text or real cover imagery."
+      },
+      "pilot_episode": {
+        "name": "Pilot Episode",
+        "prompt": "One complete centered original fictional analog television archive-category emblem. The category is Pilot Episode: rare test screening cassette in a bold original sleeve. Show a single unbranded original cassette cover or archival graphic with clear color accents and neutral medium gray, no text or real cover imagery."
+      },
+      "archive_footage": {
+        "name": "Archive Footage",
+        "prompt": "One complete centered original fictional analog television archive-category emblem. The category is Archive Footage: weathered reels in a distinctive illustrated preservation case. Show a single unbranded original cassette cover or archival graphic with clear color accents and neutral medium gray, no text or real cover imagery."
+      },
+      "commercial": {
+        "name": "Commercial",
+        "prompt": "One complete centered original fictional analog television archive-category emblem. The category is Commercial: bright original fictitious product demonstration cassette sleeve. Show a single unbranded original cassette cover or archival graphic with clear color accents and neutral medium gray, no text or real cover imagery."
+      },
+      "documentary": {
+        "name": "Television Documentary",
+        "prompt": "One complete centered original fictional analog television archive-category emblem. The category is Television Documentary: archival documentary tape case with an original period illustrated cover. Show a single unbranded original cassette cover or archival graphic with clear color accents and neutral medium gray, no text or real cover imagery."
+      },
+      "aircheck": {
+        "name": "Broadcast Recording",
+        "prompt": "One complete centered original fictional analog television archive-category emblem. The category is Broadcast Recording: analog recording tape and illustrated off-air sleeve. Show a single unbranded original cassette cover or archival graphic with clear color accents and neutral medium gray, no text or real cover imagery."
+      },
+      "test_pattern": {
+        "name": "Test Pattern",
+        "prompt": "One complete centered original fictional analog television archive-category emblem. The category is Test Pattern: original geometric color-bar archive recording in a distinctive case. Show a single unbranded original cassette cover or archival graphic with clear color accents and neutral medium gray, no text or real cover imagery."
+      },
+      "interview": {
+        "name": "Interview",
+        "prompt": "One complete centered original fictional analog television archive-category emblem. The category is Interview: original talk show head silhouette cover and historical recording case. Show a single unbranded original cassette cover or archival graphic with clear color accents and neutral medium gray, no text or real cover imagery."
+      },
+      "special_production": {
+        "name": "Special Production",
+        "prompt": "One complete centered original fictional analog television archive-category emblem. The category is Special Production: distinctive anniversary programme tape case with painted imagery. Show a single unbranded original cassette cover or archival graphic with clear color accents and neutral medium gray, no text or real cover imagery."
+      }
+    },
+    "ability_description": "One complete centered original fictional 1980s analog television emblem for $name. $description. Use distinct abstract broadcast graphics, crisp shapes and neutral medium gray, with color accents fitting the described item and no text, brands or diagrams.",
+    "class_description": "One complete centered original fictional 1980s analog television emblem for $name. $description. Use distinct abstract broadcast graphics, crisp shapes and neutral medium gray, with color accents fitting the described item and no text, brands or diagrams.",
+    "talent_description": "One complete centered original fictional 1980s analog television emblem for $name. $description. Use distinct abstract broadcast graphics, crisp shapes and neutral medium gray, with color accents fitting the described item and no text, brands or diagrams.",
+    "talent_tree_description": "One complete centered original fictional 1980s analog television emblem for $name. $description. Use distinct abstract broadcast graphics, crisp shapes and neutral medium gray, with color accents fitting the described item and no text, brands or diagrams.",
+    "damage_description": "One complete centered original fictional 1980s analog television emblem for $name. $description. Use distinct abstract broadcast graphics, crisp shapes and neutral medium gray, with color accents fitting the described item and no text, brands or diagrams.",
+    "category_description": "One complete centered original fictional 1980s analog television emblem for $name. $description. Use distinct abstract broadcast graphics, crisp shapes and neutral medium gray, with color accents fitting the described item and no text, brands or diagrams.",
+    "achievement_description": "One complete centered original fictional 1980s analog television emblem for $name. $description. Use distinct abstract broadcast graphics, crisp shapes and neutral medium gray, with color accents fitting the described item and no text, brands or diagrams.",
+    "fame_description": "One complete centered original fictional 1980s analog television emblem for $name. $description. Use distinct abstract broadcast graphics, crisp shapes and neutral medium gray, with color accents fitting the described item and no text, brands or diagrams.",
+    "group_description": "One complete centered original fictional 1980s analog television emblem for $name. $description. Use distinct abstract broadcast graphics, crisp shapes and neutral medium gray, with color accents fitting the described item and no text, brands or diagrams.",
+    "craft_station_description": "One complete centered original fictional 1980s analog television emblem for $name. $description. Use distinct abstract broadcast graphics, crisp shapes and neutral medium gray, with color accents fitting the described item and no text, brands or diagrams.",
+    "craft_category_description": "One complete centered original fictional 1980s analog television emblem for $name. $description. Use distinct abstract broadcast graphics, crisp shapes and neutral medium gray, with color accents fitting the described item and no text, brands or diagrams.",
+    "recipe_description": "One complete centered original fictional 1980s analog television emblem for $name. $description. Use distinct abstract broadcast graphics, crisp shapes and neutral medium gray, with color accents fitting the described item and no text, brands or diagrams.",
+    "socket_description": "One complete centered original fictional 1980s analog television emblem for $name. $description. Use distinct abstract broadcast graphics, crisp shapes and neutral medium gray, with color accents fitting the described item and no text, brands or diagrams.",
+    "component_description": "One complete centered original fictional 1980s analog television emblem for $name. $description. Use distinct abstract broadcast graphics, crisp shapes and neutral medium gray, with color accents fitting the described item and no text, brands or diagrams.",
+    "enchantment_description": "One complete centered original fictional 1980s analog television emblem for $name. $description. Use distinct abstract broadcast graphics, crisp shapes and neutral medium gray, with color accents fitting the described item and no text, brands or diagrams.",
+    "resource_description": "One complete centered original fictional 1980s analog television emblem for $name. $description. Use distinct abstract broadcast graphics, crisp shapes and neutral medium gray, with color accents fitting the described item and no text, brands or diagrams.",
+    "item_set_description": "One complete centered original fictional 1980s analog television emblem for $name. $description. Use distinct abstract broadcast graphics, crisp shapes and neutral medium gray, with color accents fitting the described item and no text, brands or diagrams.",
+    "status_description": "A centered original television-condition emblem representing $name and its $kind. Render a clear simple period analog graphic on medium gray; no words or real marks.",
+    "faction_description": "One original fictional television affiliation or visual-form emblem. $theme. $description. Palette: $color. The clean unlettered graphic has a recognizable centered silhouette on neutral medium gray.",
+    "custom_faction_description": "One original fictional television affiliation emblem for $name. $description. Use $color accents, no real network logo or lettering.",
+    "chapter_description": "Wide original fictional analog television world image inspired by this original story: $story.",
+    "rarity_description": "One centered original 1980s broadcast emblem for $name, rank $rank. Show an unlettered abstract medallion with rank-appropriate color and geometric accents.",
+    "species_description": "One complete centered abstract emblem of the exact original fictional existence type $name. $description. Preserve the authored shape and construction as a compact unlettered silhouette.",
+    "equipment_icon_description": "Show one original fictional period television prop or signal accessory called $name. $description. Center the complete recognizable prop silhouette against uniform neutral medium gray, no logo, text, weapon details or technical diagram."
+  }
+}

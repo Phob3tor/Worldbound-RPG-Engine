@@ -1,0 +1,2270 @@
+{
+  "enabled": true,
+  "name": "Regional Liberation Campaign",
+  "regions": [
+    {
+      "id": "western_meadow",
+      "name": "Western Meadow Communities",
+      "description": "Fictional composite community region. Its location on this stylized map is representational, not historical geography or a military operations map.",
+      "scenes": [
+        "french_village",
+        "rural_farmhouse"
+      ],
+      "position": [
+        0.23,
+        0.54
+      ],
+      "prerequisites": [],
+      "unlock_threshold": 0,
+      "network": "french_resistance",
+      "tasks": [
+        {
+          "id": "western_meadow_medical",
+          "name": "Medical support",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "field_hospital",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "medical_fabric": 2
+          },
+          "effect": {
+            "presence": 8,
+            "support": 18,
+            "stability": 12,
+            "network": 8,
+            "pressure": -14
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 2,
+            "xp": 40,
+            "reputation": 4
+          },
+          "requires": []
+        },
+        {
+          "id": "western_meadow_relief",
+          "name": "Community assistance",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "relief_centre",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "cloth": 2
+          },
+          "effect": {
+            "presence": 12,
+            "support": 18,
+            "stability": 16,
+            "network": 10,
+            "pressure": -15
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 2,
+            "xp": 40,
+            "reputation": 4
+          },
+          "requires": []
+        },
+        {
+          "id": "western_meadow_renewal",
+          "name": "Everyday reconstruction",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "workshop",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "wood": 2
+          },
+          "effect": {
+            "presence": 12,
+            "support": 12,
+            "stability": 20,
+            "network": 10,
+            "pressure": -14
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 6,
+            "promotion": 2,
+            "xp": 40,
+            "reputation": 4
+          },
+          "requires": []
+        },
+        {
+          "id": "western_meadow_dialogue",
+          "name": "Community dialogue",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "meeting_room",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "paper": 2
+          },
+          "effect": {
+            "presence": 14,
+            "support": 18,
+            "stability": 9,
+            "network": 20,
+            "pressure": -15
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 6,
+            "promotion": 2,
+            "xp": 40,
+            "reputation": 4
+          },
+          "requires": [
+            "western_meadow_medical"
+          ]
+        },
+        {
+          "id": "western_meadow_learning",
+          "name": "Education and records",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "archive",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "paper": 2
+          },
+          "effect": {
+            "presence": 15,
+            "support": 14,
+            "stability": 12,
+            "network": 20,
+            "pressure": -14
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 6,
+            "promotion": 2,
+            "xp": 40,
+            "reputation": 4
+          },
+          "requires": [
+            "western_meadow_relief"
+          ]
+        },
+        {
+          "id": "western_meadow_cooperation",
+          "name": "Regional cooperation",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "coordination_centre",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "cloth": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 18,
+            "stability": 15,
+            "network": 25,
+            "pressure": -20
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 6,
+            "promotion": 2,
+            "xp": 40,
+            "reputation": 4
+          },
+          "requires": [
+            "western_meadow_renewal"
+          ]
+        }
+      ],
+      "income": {
+        "cloth": 2
+      },
+      "income_threshold": 75,
+      "recruit_threshold": 85
+    },
+    {
+      "id": "river_quarter",
+      "name": "River Quarter Communities",
+      "description": "Fictional composite community region. Its location on this stylized map is representational, not historical geography or a military operations map.",
+      "scenes": [
+        "dutch_streets",
+        "market_square",
+        "community_assembly",
+        "neighborhood_courtyard"
+      ],
+      "position": [
+        0.31,
+        0.39
+      ],
+      "prerequisites": [
+        "western_meadow"
+      ],
+      "unlock_threshold": 40,
+      "network": "dutch_resistance",
+      "tasks": [
+        {
+          "id": "river_quarter_medical",
+          "name": "Medical support",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "field_hospital",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "medical_fabric": 2
+          },
+          "effect": {
+            "presence": 8,
+            "support": 18,
+            "stability": 12,
+            "network": 8,
+            "pressure": -14
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 2,
+            "xp": 43,
+            "reputation": 4
+          },
+          "requires": []
+        },
+        {
+          "id": "river_quarter_relief",
+          "name": "Community assistance",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "relief_centre",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "cloth": 2
+          },
+          "effect": {
+            "presence": 12,
+            "support": 18,
+            "stability": 16,
+            "network": 10,
+            "pressure": -15
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 2,
+            "xp": 43,
+            "reputation": 4
+          },
+          "requires": []
+        },
+        {
+          "id": "river_quarter_renewal",
+          "name": "Everyday reconstruction",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "workshop",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "wood": 2
+          },
+          "effect": {
+            "presence": 12,
+            "support": 12,
+            "stability": 20,
+            "network": 10,
+            "pressure": -14
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 6,
+            "promotion": 2,
+            "xp": 43,
+            "reputation": 4
+          },
+          "requires": []
+        },
+        {
+          "id": "river_quarter_dialogue",
+          "name": "Community dialogue",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "meeting_room",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "paper": 2
+          },
+          "effect": {
+            "presence": 14,
+            "support": 18,
+            "stability": 9,
+            "network": 20,
+            "pressure": -15
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 6,
+            "promotion": 2,
+            "xp": 43,
+            "reputation": 4
+          },
+          "requires": [
+            "river_quarter_medical"
+          ]
+        },
+        {
+          "id": "river_quarter_learning",
+          "name": "Education and records",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "archive",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "paper": 2
+          },
+          "effect": {
+            "presence": 15,
+            "support": 14,
+            "stability": 12,
+            "network": 20,
+            "pressure": -14
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 6,
+            "promotion": 2,
+            "xp": 43,
+            "reputation": 4
+          },
+          "requires": [
+            "river_quarter_relief"
+          ]
+        },
+        {
+          "id": "river_quarter_cooperation",
+          "name": "Regional cooperation",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "coordination_centre",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "cloth": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 18,
+            "stability": 15,
+            "network": 25,
+            "pressure": -20
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 6,
+            "promotion": 2,
+            "xp": 43,
+            "reputation": 4
+          },
+          "requires": [
+            "river_quarter_renewal"
+          ]
+        }
+      ],
+      "income": {
+        "wood": 2
+      },
+      "income_threshold": 75,
+      "recruit_threshold": 85
+    },
+    {
+      "id": "harbor_communes",
+      "name": "Harbor Communes",
+      "description": "Fictional composite community region. Its location on this stylized map is representational, not historical geography or a military operations map.",
+      "scenes": [
+        "harbor_city",
+        "historic_station",
+        "united_dispatch"
+      ],
+      "position": [
+        0.17,
+        0.3
+      ],
+      "prerequisites": [
+        "western_meadow"
+      ],
+      "unlock_threshold": 40,
+      "network": "belgian_resistance",
+      "tasks": [
+        {
+          "id": "harbor_communes_medical",
+          "name": "Medical support",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "field_hospital",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "medical_fabric": 2
+          },
+          "effect": {
+            "presence": 8,
+            "support": 18,
+            "stability": 12,
+            "network": 8,
+            "pressure": -14
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 2,
+            "xp": 46,
+            "reputation": 4
+          },
+          "requires": []
+        },
+        {
+          "id": "harbor_communes_relief",
+          "name": "Community assistance",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "relief_centre",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "cloth": 2
+          },
+          "effect": {
+            "presence": 12,
+            "support": 18,
+            "stability": 16,
+            "network": 10,
+            "pressure": -15
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 2,
+            "xp": 46,
+            "reputation": 4
+          },
+          "requires": []
+        },
+        {
+          "id": "harbor_communes_renewal",
+          "name": "Everyday reconstruction",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "workshop",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "wood": 2
+          },
+          "effect": {
+            "presence": 12,
+            "support": 12,
+            "stability": 20,
+            "network": 10,
+            "pressure": -14
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 6,
+            "promotion": 2,
+            "xp": 46,
+            "reputation": 4
+          },
+          "requires": []
+        },
+        {
+          "id": "harbor_communes_dialogue",
+          "name": "Community dialogue",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "meeting_room",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "paper": 2
+          },
+          "effect": {
+            "presence": 14,
+            "support": 18,
+            "stability": 9,
+            "network": 20,
+            "pressure": -15
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 6,
+            "promotion": 2,
+            "xp": 46,
+            "reputation": 4
+          },
+          "requires": [
+            "harbor_communes_medical"
+          ]
+        },
+        {
+          "id": "harbor_communes_learning",
+          "name": "Education and records",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "archive",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "paper": 2
+          },
+          "effect": {
+            "presence": 15,
+            "support": 14,
+            "stability": 12,
+            "network": 20,
+            "pressure": -14
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 6,
+            "promotion": 2,
+            "xp": 46,
+            "reputation": 4
+          },
+          "requires": [
+            "harbor_communes_relief"
+          ]
+        },
+        {
+          "id": "harbor_communes_cooperation",
+          "name": "Regional cooperation",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "coordination_centre",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "cloth": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 18,
+            "stability": 15,
+            "network": 25,
+            "pressure": -20
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 6,
+            "promotion": 2,
+            "xp": 46,
+            "reputation": 4
+          },
+          "requires": [
+            "harbor_communes_renewal"
+          ]
+        }
+      ],
+      "income": {
+        "paper": 2
+      },
+      "income_threshold": 75,
+      "recruit_threshold": 85
+    },
+    {
+      "id": "northern_meadows",
+      "name": "Northern Meadow Communities",
+      "description": "Fictional composite community region. Its location on this stylized map is representational, not historical geography or a military operations map.",
+      "scenes": [
+        "norwegian_winter",
+        "winter_relief"
+      ],
+      "position": [
+        0.39,
+        0.12
+      ],
+      "prerequisites": [
+        "river_quarter"
+      ],
+      "unlock_threshold": 40,
+      "network": "norwegian_resistance",
+      "tasks": [
+        {
+          "id": "northern_meadows_medical",
+          "name": "Medical support",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "field_hospital",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "medical_fabric": 2
+          },
+          "effect": {
+            "presence": 8,
+            "support": 18,
+            "stability": 12,
+            "network": 8,
+            "pressure": -14
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 2,
+            "xp": 49,
+            "reputation": 4
+          },
+          "requires": []
+        },
+        {
+          "id": "northern_meadows_relief",
+          "name": "Community assistance",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "relief_centre",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "cloth": 2
+          },
+          "effect": {
+            "presence": 12,
+            "support": 18,
+            "stability": 16,
+            "network": 10,
+            "pressure": -15
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 2,
+            "xp": 49,
+            "reputation": 4
+          },
+          "requires": []
+        },
+        {
+          "id": "northern_meadows_renewal",
+          "name": "Everyday reconstruction",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "workshop",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "wood": 2
+          },
+          "effect": {
+            "presence": 12,
+            "support": 12,
+            "stability": 20,
+            "network": 10,
+            "pressure": -14
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 7,
+            "promotion": 2,
+            "xp": 49,
+            "reputation": 4
+          },
+          "requires": []
+        },
+        {
+          "id": "northern_meadows_dialogue",
+          "name": "Community dialogue",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "meeting_room",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "paper": 2
+          },
+          "effect": {
+            "presence": 14,
+            "support": 18,
+            "stability": 9,
+            "network": 20,
+            "pressure": -15
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 7,
+            "promotion": 2,
+            "xp": 49,
+            "reputation": 4
+          },
+          "requires": [
+            "northern_meadows_medical"
+          ]
+        },
+        {
+          "id": "northern_meadows_learning",
+          "name": "Education and records",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "archive",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "paper": 2
+          },
+          "effect": {
+            "presence": 15,
+            "support": 14,
+            "stability": 12,
+            "network": 20,
+            "pressure": -14
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 7,
+            "promotion": 2,
+            "xp": 49,
+            "reputation": 4
+          },
+          "requires": [
+            "northern_meadows_relief"
+          ]
+        },
+        {
+          "id": "northern_meadows_cooperation",
+          "name": "Regional cooperation",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "coordination_centre",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "cloth": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 18,
+            "stability": 15,
+            "network": 25,
+            "pressure": -20
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 7,
+            "promotion": 2,
+            "xp": 49,
+            "reputation": 4
+          },
+          "requires": [
+            "northern_meadows_renewal"
+          ]
+        }
+      ],
+      "income": {
+        "medical_fabric": 2
+      },
+      "income_threshold": 75,
+      "recruit_threshold": 85
+    },
+    {
+      "id": "island_towns",
+      "name": "Island Towns",
+      "description": "Fictional composite community region. Its location on this stylized map is representational, not historical geography or a military operations map.",
+      "scenes": [
+        "library",
+        "archive_of_letters",
+        "personnel_archive"
+      ],
+      "position": [
+        0.5,
+        0.24
+      ],
+      "prerequisites": [
+        "harbor_communes"
+      ],
+      "unlock_threshold": 40,
+      "network": "danish_resistance",
+      "tasks": [
+        {
+          "id": "island_towns_medical",
+          "name": "Medical support",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "field_hospital",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "medical_fabric": 2
+          },
+          "effect": {
+            "presence": 8,
+            "support": 18,
+            "stability": 12,
+            "network": 8,
+            "pressure": -14
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 3,
+            "xp": 52,
+            "reputation": 4
+          },
+          "requires": []
+        },
+        {
+          "id": "island_towns_relief",
+          "name": "Community assistance",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "relief_centre",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "cloth": 2
+          },
+          "effect": {
+            "presence": 12,
+            "support": 18,
+            "stability": 16,
+            "network": 10,
+            "pressure": -15
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 3,
+            "xp": 52,
+            "reputation": 4
+          },
+          "requires": []
+        },
+        {
+          "id": "island_towns_renewal",
+          "name": "Everyday reconstruction",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "workshop",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "wood": 2
+          },
+          "effect": {
+            "presence": 12,
+            "support": 12,
+            "stability": 20,
+            "network": 10,
+            "pressure": -14
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 7,
+            "promotion": 3,
+            "xp": 52,
+            "reputation": 4
+          },
+          "requires": []
+        },
+        {
+          "id": "island_towns_dialogue",
+          "name": "Community dialogue",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "meeting_room",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "paper": 2
+          },
+          "effect": {
+            "presence": 14,
+            "support": 18,
+            "stability": 9,
+            "network": 20,
+            "pressure": -15
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 7,
+            "promotion": 3,
+            "xp": 52,
+            "reputation": 4
+          },
+          "requires": [
+            "island_towns_medical"
+          ]
+        },
+        {
+          "id": "island_towns_learning",
+          "name": "Education and records",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "archive",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "paper": 2
+          },
+          "effect": {
+            "presence": 15,
+            "support": 14,
+            "stability": 12,
+            "network": 20,
+            "pressure": -14
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 7,
+            "promotion": 3,
+            "xp": 52,
+            "reputation": 4
+          },
+          "requires": [
+            "island_towns_relief"
+          ]
+        },
+        {
+          "id": "island_towns_cooperation",
+          "name": "Regional cooperation",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "coordination_centre",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "cloth": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 18,
+            "stability": 15,
+            "network": 25,
+            "pressure": -20
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 7,
+            "promotion": 3,
+            "xp": 52,
+            "reputation": 4
+          },
+          "requires": [
+            "island_towns_renewal"
+          ]
+        }
+      ],
+      "income": {
+        "cloth": 2
+      },
+      "income_threshold": 75,
+      "recruit_threshold": 85
+    },
+    {
+      "id": "central_courtyards",
+      "name": "Central Courtyards",
+      "description": "Fictional composite community region. Its location on this stylized map is representational, not historical geography or a military operations map.",
+      "scenes": [
+        "european_old_town",
+        "blackout_quarter"
+      ],
+      "position": [
+        0.46,
+        0.48
+      ],
+      "prerequisites": [
+        "river_quarter"
+      ],
+      "unlock_threshold": 40,
+      "network": "german_anti_fascist_network",
+      "tasks": [
+        {
+          "id": "central_courtyards_medical",
+          "name": "Medical support",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "field_hospital",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "medical_fabric": 2
+          },
+          "effect": {
+            "presence": 8,
+            "support": 18,
+            "stability": 12,
+            "network": 8,
+            "pressure": -14
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 3,
+            "xp": 55,
+            "reputation": 4
+          },
+          "requires": []
+        },
+        {
+          "id": "central_courtyards_relief",
+          "name": "Community assistance",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "relief_centre",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "cloth": 2
+          },
+          "effect": {
+            "presence": 12,
+            "support": 18,
+            "stability": 16,
+            "network": 10,
+            "pressure": -15
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 3,
+            "xp": 55,
+            "reputation": 4
+          },
+          "requires": []
+        },
+        {
+          "id": "central_courtyards_renewal",
+          "name": "Everyday reconstruction",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "workshop",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "wood": 2
+          },
+          "effect": {
+            "presence": 12,
+            "support": 12,
+            "stability": 20,
+            "network": 10,
+            "pressure": -14
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 7,
+            "promotion": 3,
+            "xp": 55,
+            "reputation": 4
+          },
+          "requires": []
+        },
+        {
+          "id": "central_courtyards_dialogue",
+          "name": "Community dialogue",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "meeting_room",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "paper": 2
+          },
+          "effect": {
+            "presence": 14,
+            "support": 18,
+            "stability": 9,
+            "network": 20,
+            "pressure": -15
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 7,
+            "promotion": 3,
+            "xp": 55,
+            "reputation": 4
+          },
+          "requires": [
+            "central_courtyards_medical"
+          ]
+        },
+        {
+          "id": "central_courtyards_learning",
+          "name": "Education and records",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "archive",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "paper": 2
+          },
+          "effect": {
+            "presence": 15,
+            "support": 14,
+            "stability": 12,
+            "network": 20,
+            "pressure": -14
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 7,
+            "promotion": 3,
+            "xp": 55,
+            "reputation": 4
+          },
+          "requires": [
+            "central_courtyards_relief"
+          ]
+        },
+        {
+          "id": "central_courtyards_cooperation",
+          "name": "Regional cooperation",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "coordination_centre",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "cloth": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 18,
+            "stability": 15,
+            "network": 25,
+            "pressure": -20
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 7,
+            "promotion": 3,
+            "xp": 55,
+            "reputation": 4
+          },
+          "requires": [
+            "central_courtyards_renewal"
+          ]
+        }
+      ],
+      "income": {
+        "wood": 2
+      },
+      "income_threshold": 75,
+      "recruit_threshold": 85
+    },
+    {
+      "id": "eastern_orchards",
+      "name": "Eastern Orchard Communities",
+      "description": "Fictional composite community region. Its location on this stylized map is representational, not historical geography or a military operations map.",
+      "scenes": [
+        "woodland"
+      ],
+      "position": [
+        0.67,
+        0.43
+      ],
+      "prerequisites": [
+        "central_courtyards"
+      ],
+      "unlock_threshold": 40,
+      "network": "polish_underground",
+      "tasks": [
+        {
+          "id": "eastern_orchards_medical",
+          "name": "Medical support",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "field_hospital",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "medical_fabric": 2
+          },
+          "effect": {
+            "presence": 8,
+            "support": 18,
+            "stability": 12,
+            "network": 8,
+            "pressure": -14
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 8,
+            "promotion": 3,
+            "xp": 58,
+            "reputation": 4
+          },
+          "requires": []
+        },
+        {
+          "id": "eastern_orchards_relief",
+          "name": "Community assistance",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "relief_centre",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "cloth": 2
+          },
+          "effect": {
+            "presence": 12,
+            "support": 18,
+            "stability": 16,
+            "network": 10,
+            "pressure": -15
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 8,
+            "promotion": 3,
+            "xp": 58,
+            "reputation": 4
+          },
+          "requires": []
+        },
+        {
+          "id": "eastern_orchards_renewal",
+          "name": "Everyday reconstruction",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "workshop",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "wood": 2
+          },
+          "effect": {
+            "presence": 12,
+            "support": 12,
+            "stability": 20,
+            "network": 10,
+            "pressure": -14
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 8,
+            "promotion": 3,
+            "xp": 58,
+            "reputation": 4
+          },
+          "requires": []
+        },
+        {
+          "id": "eastern_orchards_dialogue",
+          "name": "Community dialogue",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "meeting_room",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "paper": 2
+          },
+          "effect": {
+            "presence": 14,
+            "support": 18,
+            "stability": 9,
+            "network": 20,
+            "pressure": -15
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 8,
+            "promotion": 3,
+            "xp": 58,
+            "reputation": 4
+          },
+          "requires": [
+            "eastern_orchards_medical"
+          ]
+        },
+        {
+          "id": "eastern_orchards_learning",
+          "name": "Education and records",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "archive",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "paper": 2
+          },
+          "effect": {
+            "presence": 15,
+            "support": 14,
+            "stability": 12,
+            "network": 20,
+            "pressure": -14
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 8,
+            "promotion": 3,
+            "xp": 58,
+            "reputation": 4
+          },
+          "requires": [
+            "eastern_orchards_relief"
+          ]
+        },
+        {
+          "id": "eastern_orchards_cooperation",
+          "name": "Regional cooperation",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "coordination_centre",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "cloth": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 18,
+            "stability": 15,
+            "network": 25,
+            "pressure": -20
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 8,
+            "promotion": 3,
+            "xp": 58,
+            "reputation": 4
+          },
+          "requires": [
+            "eastern_orchards_renewal"
+          ]
+        }
+      ],
+      "income": {
+        "paper": 2
+      },
+      "income_threshold": 75,
+      "recruit_threshold": 85
+    },
+    {
+      "id": "upland_meadows",
+      "name": "Upland Meadow Communities",
+      "description": "Fictional composite community region. Its location on this stylized map is representational, not historical geography or a military operations map.",
+      "scenes": [
+        "mountain_village",
+        "supply_conference"
+      ],
+      "position": [
+        0.52,
+        0.62
+      ],
+      "prerequisites": [
+        "central_courtyards"
+      ],
+      "unlock_threshold": 40,
+      "network": "czechoslovak_underground",
+      "tasks": [
+        {
+          "id": "upland_meadows_medical",
+          "name": "Medical support",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "field_hospital",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "medical_fabric": 2
+          },
+          "effect": {
+            "presence": 8,
+            "support": 18,
+            "stability": 12,
+            "network": 8,
+            "pressure": -14
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 8,
+            "promotion": 3,
+            "xp": 61,
+            "reputation": 4
+          },
+          "requires": []
+        },
+        {
+          "id": "upland_meadows_relief",
+          "name": "Community assistance",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "relief_centre",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "cloth": 2
+          },
+          "effect": {
+            "presence": 12,
+            "support": 18,
+            "stability": 16,
+            "network": 10,
+            "pressure": -15
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 8,
+            "promotion": 3,
+            "xp": 61,
+            "reputation": 4
+          },
+          "requires": []
+        },
+        {
+          "id": "upland_meadows_renewal",
+          "name": "Everyday reconstruction",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "workshop",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "wood": 2
+          },
+          "effect": {
+            "presence": 12,
+            "support": 12,
+            "stability": 20,
+            "network": 10,
+            "pressure": -14
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 8,
+            "promotion": 3,
+            "xp": 61,
+            "reputation": 4
+          },
+          "requires": []
+        },
+        {
+          "id": "upland_meadows_dialogue",
+          "name": "Community dialogue",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "meeting_room",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "paper": 2
+          },
+          "effect": {
+            "presence": 14,
+            "support": 18,
+            "stability": 9,
+            "network": 20,
+            "pressure": -15
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 8,
+            "promotion": 3,
+            "xp": 61,
+            "reputation": 4
+          },
+          "requires": [
+            "upland_meadows_medical"
+          ]
+        },
+        {
+          "id": "upland_meadows_learning",
+          "name": "Education and records",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "archive",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "paper": 2
+          },
+          "effect": {
+            "presence": 15,
+            "support": 14,
+            "stability": 12,
+            "network": 20,
+            "pressure": -14
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 8,
+            "promotion": 3,
+            "xp": 61,
+            "reputation": 4
+          },
+          "requires": [
+            "upland_meadows_relief"
+          ]
+        },
+        {
+          "id": "upland_meadows_cooperation",
+          "name": "Regional cooperation",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "coordination_centre",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "cloth": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 18,
+            "stability": 15,
+            "network": 25,
+            "pressure": -20
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 8,
+            "promotion": 3,
+            "xp": 61,
+            "reputation": 4
+          },
+          "requires": [
+            "upland_meadows_renewal"
+          ]
+        }
+      ],
+      "income": {
+        "medical_fabric": 2
+      },
+      "income_threshold": 75,
+      "recruit_threshold": 85
+    },
+    {
+      "id": "sunlit_hills",
+      "name": "Sunlit Hill Communities",
+      "description": "Fictional composite community region. Its location on this stylized map is representational, not historical geography or a military operations map.",
+      "scenes": [
+        "printing_house",
+        "old_workshop"
+      ],
+      "position": [
+        0.37,
+        0.77
+      ],
+      "prerequisites": [
+        "upland_meadows"
+      ],
+      "unlock_threshold": 40,
+      "network": "italian_resistance",
+      "tasks": [
+        {
+          "id": "sunlit_hills_medical",
+          "name": "Medical support",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "field_hospital",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "medical_fabric": 2
+          },
+          "effect": {
+            "presence": 8,
+            "support": 18,
+            "stability": 12,
+            "network": 8,
+            "pressure": -14
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 8,
+            "promotion": 4,
+            "xp": 64,
+            "reputation": 4
+          },
+          "requires": []
+        },
+        {
+          "id": "sunlit_hills_relief",
+          "name": "Community assistance",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "relief_centre",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "cloth": 2
+          },
+          "effect": {
+            "presence": 12,
+            "support": 18,
+            "stability": 16,
+            "network": 10,
+            "pressure": -15
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 8,
+            "promotion": 4,
+            "xp": 64,
+            "reputation": 4
+          },
+          "requires": []
+        },
+        {
+          "id": "sunlit_hills_renewal",
+          "name": "Everyday reconstruction",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "workshop",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "wood": 2
+          },
+          "effect": {
+            "presence": 12,
+            "support": 12,
+            "stability": 20,
+            "network": 10,
+            "pressure": -14
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 8,
+            "promotion": 4,
+            "xp": 64,
+            "reputation": 4
+          },
+          "requires": []
+        },
+        {
+          "id": "sunlit_hills_dialogue",
+          "name": "Community dialogue",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "meeting_room",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "paper": 2
+          },
+          "effect": {
+            "presence": 14,
+            "support": 18,
+            "stability": 9,
+            "network": 20,
+            "pressure": -15
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 8,
+            "promotion": 4,
+            "xp": 64,
+            "reputation": 4
+          },
+          "requires": [
+            "sunlit_hills_medical"
+          ]
+        },
+        {
+          "id": "sunlit_hills_learning",
+          "name": "Education and records",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "archive",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "paper": 2
+          },
+          "effect": {
+            "presence": 15,
+            "support": 14,
+            "stability": 12,
+            "network": 20,
+            "pressure": -14
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 8,
+            "promotion": 4,
+            "xp": 64,
+            "reputation": 4
+          },
+          "requires": [
+            "sunlit_hills_relief"
+          ]
+        },
+        {
+          "id": "sunlit_hills_cooperation",
+          "name": "Regional cooperation",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "coordination_centre",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "cloth": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 18,
+            "stability": 15,
+            "network": 25,
+            "pressure": -20
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 8,
+            "promotion": 4,
+            "xp": 64,
+            "reputation": 4
+          },
+          "requires": [
+            "sunlit_hills_renewal"
+          ]
+        }
+      ],
+      "income": {
+        "cloth": 2
+      },
+      "income_threshold": 75,
+      "recruit_threshold": 85
+    },
+    {
+      "id": "southern_valleys",
+      "name": "Southern Valley Communities",
+      "description": "Fictional composite community region. Its location on this stylized map is representational, not historical geography or a military operations map.",
+      "scenes": [
+        "field_hospital",
+        "medicine_convoy",
+        "civilian_relief_office"
+      ],
+      "position": [
+        0.66,
+        0.72
+      ],
+      "prerequisites": [
+        "upland_meadows"
+      ],
+      "unlock_threshold": 40,
+      "network": "yugoslav_resistance",
+      "tasks": [
+        {
+          "id": "southern_valleys_medical",
+          "name": "Medical support",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "field_hospital",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "medical_fabric": 2
+          },
+          "effect": {
+            "presence": 8,
+            "support": 18,
+            "stability": 12,
+            "network": 8,
+            "pressure": -14
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 9,
+            "promotion": 4,
+            "xp": 67,
+            "reputation": 4
+          },
+          "requires": []
+        },
+        {
+          "id": "southern_valleys_relief",
+          "name": "Community assistance",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "relief_centre",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "cloth": 2
+          },
+          "effect": {
+            "presence": 12,
+            "support": 18,
+            "stability": 16,
+            "network": 10,
+            "pressure": -15
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 9,
+            "promotion": 4,
+            "xp": 67,
+            "reputation": 4
+          },
+          "requires": []
+        },
+        {
+          "id": "southern_valleys_renewal",
+          "name": "Everyday reconstruction",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "workshop",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "wood": 2
+          },
+          "effect": {
+            "presence": 12,
+            "support": 12,
+            "stability": 20,
+            "network": 10,
+            "pressure": -14
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 9,
+            "promotion": 4,
+            "xp": 67,
+            "reputation": 4
+          },
+          "requires": []
+        },
+        {
+          "id": "southern_valleys_dialogue",
+          "name": "Community dialogue",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "meeting_room",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "paper": 2
+          },
+          "effect": {
+            "presence": 14,
+            "support": 18,
+            "stability": 9,
+            "network": 20,
+            "pressure": -15
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 9,
+            "promotion": 4,
+            "xp": 67,
+            "reputation": 4
+          },
+          "requires": [
+            "southern_valleys_medical"
+          ]
+        },
+        {
+          "id": "southern_valleys_learning",
+          "name": "Education and records",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "archive",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "paper": 2
+          },
+          "effect": {
+            "presence": 15,
+            "support": 14,
+            "stability": 12,
+            "network": 20,
+            "pressure": -14
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 9,
+            "promotion": 4,
+            "xp": 67,
+            "reputation": 4
+          },
+          "requires": [
+            "southern_valleys_relief"
+          ]
+        },
+        {
+          "id": "southern_valleys_cooperation",
+          "name": "Regional cooperation",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "coordination_centre",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "cloth": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 18,
+            "stability": 15,
+            "network": 25,
+            "pressure": -20
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 9,
+            "promotion": 4,
+            "xp": 67,
+            "reputation": 4
+          },
+          "requires": [
+            "southern_valleys_renewal"
+          ]
+        }
+      ],
+      "income": {
+        "wood": 2
+      },
+      "income_threshold": 75,
+      "recruit_threshold": 85
+    },
+    {
+      "id": "coastal_gardens",
+      "name": "Coastal Garden Communities",
+      "description": "Fictional composite community region. Its location on this stylized map is representational, not historical geography or a military operations map.",
+      "scenes": [
+        "underground_shelter",
+        "quiet_return"
+      ],
+      "position": [
+        0.79,
+        0.87
+      ],
+      "prerequisites": [
+        "southern_valleys"
+      ],
+      "unlock_threshold": 40,
+      "network": "greek_resistance",
+      "tasks": [
+        {
+          "id": "coastal_gardens_medical",
+          "name": "Medical support",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "field_hospital",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "medical_fabric": 2
+          },
+          "effect": {
+            "presence": 8,
+            "support": 18,
+            "stability": 12,
+            "network": 8,
+            "pressure": -14
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 9,
+            "promotion": 4,
+            "xp": 70,
+            "reputation": 4
+          },
+          "requires": []
+        },
+        {
+          "id": "coastal_gardens_relief",
+          "name": "Community assistance",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "relief_centre",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "cloth": 2
+          },
+          "effect": {
+            "presence": 12,
+            "support": 18,
+            "stability": 16,
+            "network": 10,
+            "pressure": -15
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 9,
+            "promotion": 4,
+            "xp": 70,
+            "reputation": 4
+          },
+          "requires": []
+        },
+        {
+          "id": "coastal_gardens_renewal",
+          "name": "Everyday reconstruction",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "workshop",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "wood": 2
+          },
+          "effect": {
+            "presence": 12,
+            "support": 12,
+            "stability": 20,
+            "network": 10,
+            "pressure": -14
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 9,
+            "promotion": 4,
+            "xp": 70,
+            "reputation": 4
+          },
+          "requires": []
+        },
+        {
+          "id": "coastal_gardens_dialogue",
+          "name": "Community dialogue",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "meeting_room",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "paper": 2
+          },
+          "effect": {
+            "presence": 14,
+            "support": 18,
+            "stability": 9,
+            "network": 20,
+            "pressure": -15
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 9,
+            "promotion": 4,
+            "xp": 70,
+            "reputation": 4
+          },
+          "requires": [
+            "coastal_gardens_medical"
+          ]
+        },
+        {
+          "id": "coastal_gardens_learning",
+          "name": "Education and records",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "archive",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "paper": 2
+          },
+          "effect": {
+            "presence": 15,
+            "support": 14,
+            "stability": 12,
+            "network": 20,
+            "pressure": -14
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 9,
+            "promotion": 4,
+            "xp": 70,
+            "reputation": 4
+          },
+          "requires": [
+            "coastal_gardens_relief"
+          ]
+        },
+        {
+          "id": "coastal_gardens_cooperation",
+          "name": "Regional cooperation",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "coordination_centre",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "cloth": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 18,
+            "stability": 15,
+            "network": 25,
+            "pressure": -20
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 9,
+            "promotion": 4,
+            "xp": 70,
+            "reputation": 4
+          },
+          "requires": [
+            "coastal_gardens_renewal"
+          ]
+        }
+      ],
+      "income": {
+        "paper": 2
+      },
+      "income_threshold": 75,
+      "recruit_threshold": 85
+    },
+    {
+      "id": "shared_council",
+      "name": "Shared Council of Communities",
+      "description": "Fictional composite community region. Its location on this stylized map is representational, not historical geography or a military operations map.",
+      "scenes": [
+        "resistance_headquarters",
+        "empty_warehouse",
+        "renewal_council",
+        "after_the_rain"
+      ],
+      "position": [
+        0.64,
+        0.57
+      ],
+      "prerequisites": [
+        "eastern_orchards",
+        "sunlit_hills"
+      ],
+      "unlock_threshold": 40,
+      "network": "international_volunteers",
+      "tasks": [
+        {
+          "id": "shared_council_medical",
+          "name": "Medical support",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "field_hospital",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "medical_fabric": 2
+          },
+          "effect": {
+            "presence": 8,
+            "support": 18,
+            "stability": 12,
+            "network": 8,
+            "pressure": -14
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 9,
+            "promotion": 4,
+            "xp": 73,
+            "reputation": 4
+          },
+          "requires": []
+        },
+        {
+          "id": "shared_council_relief",
+          "name": "Community assistance",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "relief_centre",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "cloth": 2
+          },
+          "effect": {
+            "presence": 12,
+            "support": 18,
+            "stability": 16,
+            "network": 10,
+            "pressure": -15
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 9,
+            "promotion": 4,
+            "xp": 73,
+            "reputation": 4
+          },
+          "requires": []
+        },
+        {
+          "id": "shared_council_renewal",
+          "name": "Everyday reconstruction",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "workshop",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "wood": 2
+          },
+          "effect": {
+            "presence": 12,
+            "support": 12,
+            "stability": 20,
+            "network": 10,
+            "pressure": -14
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 9,
+            "promotion": 4,
+            "xp": 73,
+            "reputation": 4
+          },
+          "requires": []
+        },
+        {
+          "id": "shared_council_dialogue",
+          "name": "Community dialogue",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "meeting_room",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "paper": 2
+          },
+          "effect": {
+            "presence": 14,
+            "support": 18,
+            "stability": 9,
+            "network": 20,
+            "pressure": -15
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 9,
+            "promotion": 4,
+            "xp": 73,
+            "reputation": 4
+          },
+          "requires": [
+            "shared_council_medical"
+          ]
+        },
+        {
+          "id": "shared_council_learning",
+          "name": "Education and records",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "archive",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "paper": 2
+          },
+          "effect": {
+            "presence": 15,
+            "support": 14,
+            "stability": 12,
+            "network": 20,
+            "pressure": -14
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 9,
+            "promotion": 4,
+            "xp": 73,
+            "reputation": 4
+          },
+          "requires": [
+            "shared_council_relief"
+          ]
+        },
+        {
+          "id": "shared_council_cooperation",
+          "name": "Regional cooperation",
+          "description": "A one-time, abstract fictional community milestone. Completion represents improved support and trust, never a count of people or suffering.",
+          "facility": "coordination_centre",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "cloth": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 18,
+            "stability": 15,
+            "network": 25,
+            "pressure": -20
+          },
+          "humanitarian": false,
+          "reward": {
+            "training": 9,
+            "promotion": 4,
+            "xp": 73,
+            "reputation": 4
+          },
+          "requires": [
+            "shared_council_renewal"
+          ]
+        }
+      ],
+      "income": {
+        "medical_fabric": 2
+      },
+      "income_threshold": 75,
+      "recruit_threshold": 85
+    }
+  ],
+  "campaign_effect": {
+    "presence": 6,
+    "support": 4,
+    "stability": 4,
+    "network": 5,
+    "pressure": -5
+  },
+  "humanitarian_effect": {
+    "presence": 4,
+    "support": 8,
+    "stability": 8,
+    "network": 8,
+    "pressure": -8
+  },
+  "income_interval_hours": 24
+}

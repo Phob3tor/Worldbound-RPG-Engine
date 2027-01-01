@@ -1,0 +1,621 @@
+{
+  "factions": {
+    "humans": {
+      "id": "humans",
+      "name": "Humans",
+      "description": "Natural adult human anatomy and diverse realistic facial structures.",
+      "theme": "Humans biological ancestry",
+      "color": "#c1b29a",
+      "bonus_stat": "accuracy",
+      "bonus_two": 0.02,
+      "bonus_three": 0.03,
+      "bonus_four": 0.04,
+      "bonus_five": 0.05,
+      "set_id": "faction_humans",
+      "set_name": "Humans Lineage",
+      "name_pool": "humans",
+      "icon_prompt": "Original centered biological ancestry emblem representing Natural adult human anatomy and diverse realistic facial structures. Neutral gray, no text."
+    },
+    "radborn": {
+      "id": "radborn",
+      "name": "Radborn",
+      "description": "Human-derived radiation-adapted biology with clearly visible freckled mineral-like skin patterns and unusual iris pigmentation.",
+      "theme": "Radborn biological ancestry",
+      "color": "#96b77b",
+      "bonus_stat": "resistance",
+      "bonus_two": 0.02,
+      "bonus_three": 0.03,
+      "bonus_four": 0.04,
+      "bonus_five": 0.05,
+      "set_id": "faction_radborn",
+      "set_name": "Radborn Lineage",
+      "name_pool": "radborn",
+      "icon_prompt": "Original centered biological ancestry emblem representing Human-derived radiation-adapted biology with clearly visible freckled mineral-like skin patterns and unusual iris pigmentation. Neutral gray, no text."
+    },
+    "mutants": {
+      "id": "mutants",
+      "name": "Mutants",
+      "description": "Visibly transformed human-derived intelligent anatomy, preserve specific altered body shape and nonstandard facial structure.",
+      "theme": "Mutants biological ancestry",
+      "color": "#ca8a66",
+      "bonus_stat": "attack",
+      "bonus_two": 0.02,
+      "bonus_three": 0.03,
+      "bonus_four": 0.04,
+      "bonus_five": 0.05,
+      "set_id": "faction_mutants",
+      "set_name": "Mutants Lineage",
+      "name_pool": "mutants",
+      "icon_prompt": "Original centered biological ancestry emblem representing Visibly transformed human-derived intelligent anatomy, preserve specific altered body shape and nonstandard facial structure. Neutral gray, no text."
+    },
+    "feral_strains": {
+      "id": "feral_strains",
+      "name": "Feral Strains",
+      "description": "Intelligent animal-like post-collapse biology with distinctly nonhuman muzzle or beak structures, not a human wearing a mask.",
+      "theme": "Feral Strains biological ancestry",
+      "color": "#a9956d",
+      "bonus_stat": "initiative",
+      "bonus_two": 0.02,
+      "bonus_three": 0.03,
+      "bonus_four": 0.04,
+      "bonus_five": 0.05,
+      "set_id": "faction_feral_strains",
+      "set_name": "Feral Strains Lineage",
+      "name_pool": "feral_strains",
+      "icon_prompt": "Original centered biological ancestry emblem representing Intelligent animal-like post-collapse biology with distinctly nonhuman muzzle or beak structures, not a human wearing a mask. Neutral gray, no text."
+    },
+    "bioengineered": {
+      "id": "bioengineered",
+      "name": "Bioengineered",
+      "description": "Lab-derived biological life with visible engineered body patterns and distinctive organic morphology.",
+      "theme": "Bioengineered biological ancestry",
+      "color": "#71b9af",
+      "bonus_stat": "healing",
+      "bonus_two": 0.02,
+      "bonus_three": 0.03,
+      "bonus_four": 0.04,
+      "bonus_five": 0.05,
+      "set_id": "faction_bioengineered",
+      "set_name": "Bioengineered Lineage",
+      "name_pool": "bioengineered",
+      "icon_prompt": "Original centered biological ancestry emblem representing Lab-derived biological life with visible engineered body patterns and distinctive organic morphology. Neutral gray, no text."
+    },
+    "augmented": {
+      "id": "augmented",
+      "name": "Augmented",
+      "description": "Biological survivor with clearly visible installed nonhuman mechanical body parts, maintaining the specified original flesh anatomy around them.",
+      "theme": "Augmented biological ancestry",
+      "color": "#a6adb2",
+      "bonus_stat": "defense",
+      "bonus_two": 0.02,
+      "bonus_three": 0.03,
+      "bonus_four": 0.04,
+      "bonus_five": 0.05,
+      "set_id": "faction_augmented",
+      "set_name": "Augmented Lineage",
+      "name_pool": "augmented",
+      "icon_prompt": "Original centered biological ancestry emblem representing Biological survivor with clearly visible installed nonhuman mechanical body parts, maintaining the specified original flesh anatomy around them. Neutral gray, no text."
+    },
+    "synthetics": {
+      "id": "synthetics",
+      "name": "Synthetics",
+      "description": "Fully fabricated artificial mechanical humanoid with clearly visible mechanical skin and articulation, no ordinary human flesh.",
+      "theme": "Synthetics biological ancestry",
+      "color": "#859fb0",
+      "bonus_stat": "status_resistance",
+      "bonus_two": 0.02,
+      "bonus_three": 0.03,
+      "bonus_four": 0.04,
+      "bonus_five": 0.05,
+      "set_id": "faction_synthetics",
+      "set_name": "Synthetics Lineage",
+      "name_pool": "synthetics",
+      "icon_prompt": "Original centered biological ancestry emblem representing Fully fabricated artificial mechanical humanoid with clearly visible mechanical skin and articulation, no ordinary human flesh. Neutral gray, no text."
+    },
+    "sporebound": {
+      "id": "sporebound",
+      "name": "Sporebound",
+      "description": "Intelligent biological symbiosis with clearly visible fungal structures forming part of the body itself; do not hide fungal morphology.",
+      "theme": "Sporebound biological ancestry",
+      "color": "#a4ac70",
+      "bonus_stat": "status_accuracy",
+      "bonus_two": 0.02,
+      "bonus_three": 0.03,
+      "bonus_four": 0.04,
+      "bonus_five": 0.05,
+      "set_id": "faction_sporebound",
+      "set_name": "Sporebound Lineage",
+      "name_pool": "sporebound",
+      "icon_prompt": "Original centered biological ancestry emblem representing Intelligent biological symbiosis with clearly visible fungal structures forming part of the body itself; do not hide fungal morphology. Neutral gray, no text."
+    }
+  },
+  "sets": {
+    "faction_humans": {
+      "name": "Humans Lineage",
+      "theme": "Humans ancestry equipment",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "humans"
+    },
+    "faction_radborn": {
+      "name": "Radborn Lineage",
+      "theme": "Radborn ancestry equipment",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "radborn"
+    },
+    "faction_mutants": {
+      "name": "Mutants Lineage",
+      "theme": "Mutants ancestry equipment",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "mutants"
+    },
+    "faction_feral_strains": {
+      "name": "Feral Strains Lineage",
+      "theme": "Feral Strains ancestry equipment",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "feral_strains"
+    },
+    "faction_bioengineered": {
+      "name": "Bioengineered Lineage",
+      "theme": "Bioengineered ancestry equipment",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "bioengineered"
+    },
+    "faction_augmented": {
+      "name": "Augmented Lineage",
+      "theme": "Augmented ancestry equipment",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "augmented"
+    },
+    "faction_synthetics": {
+      "name": "Synthetics Lineage",
+      "theme": "Synthetics ancestry equipment",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "synthetics"
+    },
+    "faction_sporebound": {
+      "name": "Sporebound Lineage",
+      "theme": "Sporebound ancestry equipment",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "sporebound"
+    }
+  },
+  "tiers": [
+    [
+      0,
+      "Outsider"
+    ],
+    [
+      15,
+      "Contact"
+    ],
+    [
+      50,
+      "Affiliate"
+    ],
+    [
+      120,
+      "Trusted"
+    ],
+    [
+      250,
+      "Representative"
+    ],
+    [
+      450,
+      "Pillar"
+    ]
+  ],
+  "gear_tiers": [
+    [
+      1,
+      7,
+      1,
+      5
+    ],
+    [
+      2,
+      16,
+      2,
+      20
+    ],
+    [
+      3,
+      28,
+      3,
+      40
+    ],
+    [
+      4,
+      45,
+      4,
+      70
+    ],
+    [
+      5,
+      65,
+      5,
+      100
+    ]
+  ],
+  "contracts": {
+    "daily": {
+      "target": 2,
+      "reputation": 10,
+      "credits": 5
+    },
+    "weekly": {
+      "target": 8,
+      "reputation": 30,
+      "credits": 15
+    }
+  },
+  "assignment": "explicit",
+  "shop_supplies": {
+    "id": "supplies",
+    "name": "Faction Supply Cache",
+    "tier": 1,
+    "cost": 4,
+    "kind": "materials",
+    "materials": {
+      "scrap": 6,
+      "rare_alloys": 1,
+      "energy_cells": 1
+    }
+  },
+  "label": "Species",
+  "label_plural": "Species",
+  "group_label": "Species",
+  "reputation_dimension": "affiliation",
+  "reputation_factions": {
+    "remnants": {
+      "id": "remnants",
+      "name": "The Remnants",
+      "description": "A federation of settlements founded around a shared charter, promising roads, records and accountable councils. Training and communal resources: +4% physical resistance, -4% radiation resistance.",
+      "theme": "open book inside rebuilt arch",
+      "color": "#c5b88a",
+      "bonus_stat": "defense",
+      "bonus_two": 0.022,
+      "bonus_three": 0.022,
+      "bonus_four": 0.022,
+      "bonus_five": 0.022,
+      "set_id": "power_remnants",
+      "set_name": "The Remnants Equipment",
+      "relations": {
+        "harvest": "Maintains a negotiated cooperative relationship.",
+        "iron_bastion": "Contests access to regional resources and political influence."
+      },
+      "icon_prompt": "Original centered faction emblem: open book inside rebuilt arch, medium gray"
+    },
+    "iron_bastion": {
+      "id": "iron_bastion",
+      "name": "Iron Bastion",
+      "description": "Fortified enclaves grown from rescue brigades; order and collective preparedness compete with civil autonomy. Training and communal resources: +4% ballistic resistance, -4% corrosive resistance.",
+      "theme": "angular iron tower enclosed by square",
+      "color": "#aab4bb",
+      "bonus_stat": "defense",
+      "bonus_two": 0.022,
+      "bonus_three": 0.022,
+      "bonus_four": 0.022,
+      "bonus_five": 0.022,
+      "set_id": "power_iron_bastion",
+      "set_name": "Iron Bastion Equipment",
+      "relations": {
+        "remnants": "Maintains a negotiated cooperative relationship.",
+        "ash_raiders": "Contests access to regional resources and political influence."
+      },
+      "icon_prompt": "Original centered faction emblem: angular iron tower enclosed by square, medium gray"
+    },
+    "dustwalkers": {
+      "id": "dustwalkers",
+      "name": "Dustwalkers",
+      "description": "Nomadic route guilds maintain maps, weather records and paths between remote enclaves. Training and communal resources: +4% toxic resistance, -4% electrical resistance.",
+      "theme": "wind spiral over three dunes",
+      "color": "#d6a168",
+      "bonus_stat": "initiative",
+      "bonus_two": 0.022,
+      "bonus_three": 0.022,
+      "bonus_four": 0.022,
+      "bonus_five": 0.022,
+      "set_id": "power_dustwalkers",
+      "set_name": "Dustwalkers Equipment",
+      "relations": {
+        "harvest": "Maintains a negotiated cooperative relationship.",
+        "black_road_syndicate": "Contests access to regional resources and political influence."
+      },
+      "icon_prompt": "Original centered faction emblem: wind spiral over three dunes, medium gray"
+    },
+    "harvest": {
+      "id": "harvest",
+      "name": "The Harvest",
+      "description": "A coalition of growers and traders cultivating reclaimed soils while debating fair allocation of scarce provisions. Training and communal resources: +4% biological resistance, -4% fire resistance.",
+      "theme": "green sprout within broken wheel",
+      "color": "#8cae65",
+      "bonus_stat": "healing",
+      "bonus_two": 0.022,
+      "bonus_three": 0.022,
+      "bonus_four": 0.022,
+      "bonus_five": 0.022,
+      "set_id": "power_harvest",
+      "set_name": "The Harvest Equipment",
+      "relations": {
+        "white_lanterns": "Maintains a negotiated cooperative relationship.",
+        "ash_raiders": "Contests access to regional resources and political influence."
+      },
+      "icon_prompt": "Original centered faction emblem: green sprout within broken wheel, medium gray"
+    },
+    "rustborn_collective": {
+      "id": "rustborn_collective",
+      "name": "Rustborn Collective",
+      "description": "A decentralized workshop cooperative restoring obsolete machinery and exchanging repair knowledge across lineages. Training and communal resources: +4% electrical resistance, -4% biological resistance.",
+      "theme": "copper gear enclosing rivet",
+      "color": "#ba7957",
+      "bonus_stat": "accuracy",
+      "bonus_two": 0.022,
+      "bonus_three": 0.022,
+      "bonus_four": 0.022,
+      "bonus_five": 0.022,
+      "set_id": "power_rustborn_collective",
+      "set_name": "Rustborn Collective Equipment",
+      "relations": {
+        "machine_continuum": "Maintains a negotiated cooperative relationship.",
+        "vaultkeepers": "Contests access to regional resources and political influence."
+      },
+      "icon_prompt": "Original centered faction emblem: copper gear enclosing rivet, medium gray"
+    },
+    "helix_division": {
+      "id": "helix_division",
+      "name": "Helix Division",
+      "description": "Surviving research communities seek explanations for altered life; reformers oppose remnants of old secrecy. Training and communal resources: +4% chemical resistance, -4% blunt resistance.",
+      "theme": "intertwined blue-green cell strands",
+      "color": "#75b7aa",
+      "bonus_stat": "status_accuracy",
+      "bonus_two": 0.022,
+      "bonus_three": 0.022,
+      "bonus_four": 0.022,
+      "bonus_five": 0.022,
+      "set_id": "power_helix_division",
+      "set_name": "Helix Division Equipment",
+      "relations": {
+        "white_lanterns": "Maintains a negotiated cooperative relationship.",
+        "forgotten": "Contests access to regional resources and political influence."
+      },
+      "icon_prompt": "Original centered faction emblem: intertwined blue-green cell strands, medium gray"
+    },
+    "ash_raiders": {
+      "id": "ash_raiders",
+      "name": "Ash Raiders",
+      "description": "Loose bands compete for salvage and autonomy, ranging from opportunists to communities refusing outside control. Training and communal resources: +4% slashing resistance, -4% chemical resistance.",
+      "theme": "red triangular ash plume",
+      "color": "#bd6554",
+      "bonus_stat": "attack",
+      "bonus_two": 0.022,
+      "bonus_three": 0.022,
+      "bonus_four": 0.022,
+      "bonus_five": 0.022,
+      "set_id": "power_ash_raiders",
+      "set_name": "Ash Raiders Equipment",
+      "relations": {
+        "black_road_syndicate": "Maintains a negotiated cooperative relationship.",
+        "iron_bastion": "Contests access to regional resources and political influence."
+      },
+      "icon_prompt": "Original centered faction emblem: red triangular ash plume, medium gray"
+    },
+    "forgotten": {
+      "id": "forgotten",
+      "name": "The Forgotten",
+      "description": "Mutants and other displaced survivors established an inclusive refuge; their internal policies range from isolation to diplomacy. Training and communal resources: +4% radiation resistance, -4% fire resistance.",
+      "theme": "broken circle with shelter arch",
+      "color": "#ba9e8d",
+      "bonus_stat": "status_resistance",
+      "bonus_two": 0.022,
+      "bonus_three": 0.022,
+      "bonus_four": 0.022,
+      "bonus_five": 0.022,
+      "set_id": "power_forgotten",
+      "set_name": "The Forgotten Equipment",
+      "relations": {
+        "white_lanterns": "Maintains a negotiated cooperative relationship.",
+        "helix_division": "Contests access to regional resources and political influence."
+      },
+      "icon_prompt": "Original centered faction emblem: broken circle with shelter arch, medium gray"
+    },
+    "white_lanterns": {
+      "id": "white_lanterns",
+      "name": "White Lanterns",
+      "description": "Neutral aid networks operate clinics and negotiated shelter routes across conflicting borders. Training and communal resources: +4% toxic resistance, -4% explosive resistance.",
+      "theme": "white lamp in charcoal ring",
+      "color": "#e0ded1",
+      "bonus_stat": "healing",
+      "bonus_two": 0.022,
+      "bonus_three": 0.022,
+      "bonus_four": 0.022,
+      "bonus_five": 0.022,
+      "set_id": "power_white_lanterns",
+      "set_name": "White Lanterns Equipment",
+      "relations": {
+        "harvest": "Maintains a negotiated cooperative relationship.",
+        "ash_raiders": "Contests access to regional resources and political influence."
+      },
+      "icon_prompt": "Original centered faction emblem: white lamp in charcoal ring, medium gray"
+    },
+    "black_road_syndicate": {
+      "id": "black_road_syndicate",
+      "name": "Black Road Syndicate",
+      "description": "Trade intermediaries traverse forbidden corridors and bargain with rival enclaves; obligations and ambition pull them apart. Training and communal resources: +4% piercing resistance, -4% radiation resistance.",
+      "theme": "black winding road inside copper hexagon",
+      "color": "#907e99",
+      "bonus_stat": "evasion",
+      "bonus_two": 0.022,
+      "bonus_three": 0.022,
+      "bonus_four": 0.022,
+      "bonus_five": 0.022,
+      "set_id": "power_black_road_syndicate",
+      "set_name": "Black Road Syndicate Equipment",
+      "relations": {
+        "dustwalkers": "Maintains a negotiated cooperative relationship.",
+        "vaultkeepers": "Contests access to regional resources and political influence."
+      },
+      "icon_prompt": "Original centered faction emblem: black winding road inside copper hexagon, medium gray"
+    },
+    "vaultkeepers": {
+      "id": "vaultkeepers",
+      "name": "Vaultkeepers",
+      "description": "Archivists preserve old records and fictional devices while disagreeing over how freely knowledge should circulate. Training and communal resources: +4% radiation resistance, -4% corrosive resistance.",
+      "theme": "gold archive vault with open page",
+      "color": "#c6bd79",
+      "bonus_stat": "resistance",
+      "bonus_two": 0.022,
+      "bonus_three": 0.022,
+      "bonus_four": 0.022,
+      "bonus_five": 0.022,
+      "set_id": "power_vaultkeepers",
+      "set_name": "Vaultkeepers Equipment",
+      "relations": {
+        "remnants": "Maintains a negotiated cooperative relationship.",
+        "rustborn_collective": "Contests access to regional resources and political influence."
+      },
+      "icon_prompt": "Original centered faction emblem: gold archive vault with open page, medium gray"
+    },
+    "machine_continuum": {
+      "id": "machine_continuum",
+      "name": "Machine Continuum",
+      "description": "Autonomous machines and allied organic communities negotiate personhood, shared infrastructure and independent choices. Training and communal resources: +4% biological resistance, -4% electrical resistance.",
+      "theme": "interlocking blue geometric circuit rings",
+      "color": "#75a9c1",
+      "bonus_stat": "status_resistance",
+      "bonus_two": 0.022,
+      "bonus_three": 0.022,
+      "bonus_four": 0.022,
+      "bonus_five": 0.022,
+      "set_id": "power_machine_continuum",
+      "set_name": "Machine Continuum Equipment",
+      "relations": {
+        "rustborn_collective": "Maintains a negotiated cooperative relationship.",
+        "helix_division": "Contests access to regional resources and political influence."
+      },
+      "icon_prompt": "Original centered faction emblem: interlocking blue geometric circuit rings, medium gray"
+    }
+  },
+  "weights": {
+    "humans": 39.0,
+    "radborn": 13.0,
+    "mutants": 13.0,
+    "feral_strains": 7.000000000000001,
+    "bioengineered": 8.0,
+    "augmented": 8.0,
+    "synthetics": 8.0,
+    "sporebound": 4.0
+  }
+}

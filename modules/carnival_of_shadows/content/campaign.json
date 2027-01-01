@@ -1,0 +1,4260 @@
+[
+  {
+    "id": "welcome_to_the_carnival",
+    "name": "Welcome to the Carnival",
+    "story": "The troupe arrives in a cheerful town with an empty ring and a great deal of ambition.",
+    "background": "carnival_grounds",
+    "color": "#df9f9b",
+    "missions": [
+      {
+        "id": "the_empty_ring",
+        "name": "The Empty Ring",
+        "story": "Arrange three misplaced symbolic rehearsal cues before the first performance.",
+        "rank": 1,
+        "level": 1,
+        "size": 2,
+        "reward": 8,
+        "background": "carnival_grounds",
+        "difficulty": "normal",
+        "round_limit": 48,
+        "encounter": [
+          {
+            "name": "The Copper Brass Artisan",
+            "appearance": "An original fictional carnival performer called The Copper Brass Artisan, appearing in an alternate European world around 1900. burnished brass with decorative clockwork gears and engraved casing. The scene evokes Paris. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 1,
+            "faction_id": "automata",
+            "archetype": "ringmaster",
+            "subtype": "automata_brass_automaton",
+            "form": "Brass Automaton — stage form",
+            "groups": {
+              "troupe": "crimson_carnival"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "Edmond Fenn",
+            "appearance": "An original fictional carnival performer called Edmond Fenn, appearing in an alternate European world around 1900. an original theatrical relic integrated in glowing ornamental shapes. The scene evokes Paris. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 1,
+            "faction_id": "cursed_ones",
+            "archetype": "clown",
+            "subtype": "cursed_ones_relic_bound",
+            "form": "Relic-Bound — stage form",
+            "groups": {
+              "troupe": "crimson_carnival"
+            },
+            "gender": "male",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "solve_technical",
+                "name": "Resolve the symbolic stage puzzle",
+                "kind": "solve_technical",
+                "target": 2
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "information",
+            "negotiation": true
+          }
+        }
+      },
+      {
+        "id": "a_friendly_rival",
+        "name": "A Friendly Rival",
+        "story": "A cheerful clown offers a joint rehearsal if both troupes agree to share the ring.",
+        "rank": 1,
+        "level": 3,
+        "size": 2,
+        "reward": 11,
+        "background": "rehearsal_grounds",
+        "difficulty": "normal",
+        "round_limit": 48,
+        "encounter": [
+          {
+            "name": "The Silver Painted Figure",
+            "appearance": "An original fictional carnival performer called The Silver Painted Figure, appearing in an alternate European world around 1900. hand-painted delicate ceramic ornament on solid glossy surface. The scene evokes Barcelona. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 3,
+            "faction_id": "porcelain_folk",
+            "archetype": "escape_artist",
+            "subtype": "porcelain_folk_painted_figure",
+            "form": "Painted Figure — stage form",
+            "groups": {
+              "troupe": "silver_acrobats"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "Elena Raven",
+            "appearance": "An original fictional carnival performer called Elena Raven, appearing in an alternate European world around 1900. faded period stage costume, gently translucent edges and a wistful expression. The scene evokes Barcelona. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 3,
+            "faction_id": "revenants",
+            "archetype": "juggler",
+            "subtype": "revenants_forgotten_performer",
+            "form": "Forgotten Performer — stage form",
+            "groups": {
+              "troupe": "silver_acrobats"
+            },
+            "gender": "female",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "influence_at_least",
+                "name": "Reach voluntary troupe agreement",
+                "kind": "influence_at_least",
+                "target": 3
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "negotiation",
+            "negotiation": true
+          }
+        }
+      },
+      {
+        "id": "the_unclaimed_playbill",
+        "name": "The Unclaimed Playbill",
+        "story": "A programme seller returns a cancelled playbill that mentions an unfamiliar circus.",
+        "rank": 1,
+        "level": 5,
+        "size": 2,
+        "reward": 14,
+        "background": "paris",
+        "difficulty": "normal",
+        "round_limit": 48,
+        "encounter": [
+          {
+            "name": "Rita Fenn",
+            "appearance": "An original fictional carnival performer called Rita Fenn, appearing in an alternate European world around 1900. a unique ceremonial theatrical mask attached as a supernatural motif without replacing intended anatomy. The scene evokes Paris. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 5,
+            "faction_id": "cursed_ones",
+            "archetype": "ringmaster",
+            "subtype": "cursed_ones_mask_bound",
+            "form": "Mask-Bound — stage form",
+            "groups": {
+              "troupe": "crimson_carnival"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "The Tangerine Dream Dancer",
+            "appearance": "An original fictional carnival performer called The Tangerine Dream Dancer, appearing in an alternate European world around 1900. floating layered dream fragments and asymmetric shape. The scene evokes Paris. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 5,
+            "faction_id": "dreamlings",
+            "archetype": "clown",
+            "subtype": "dreamlings_surreal_apparition",
+            "form": "Surreal Apparition — stage form",
+            "groups": {
+              "troupe": "crimson_carnival"
+            },
+            "gender": "male",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "secure_item",
+                "name": "Recover the chosen keepsake",
+                "kind": "secure_item",
+                "target": 1
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "information",
+            "negotiation": true
+          }
+        }
+      },
+      {
+        "id": "a_first_standing_ovation",
+        "name": "A First Standing Ovation",
+        "story": "Bring the audience along as an unlikely acrobat and a shy storyteller share the opening programme.",
+        "rank": 1,
+        "level": 7,
+        "size": 2,
+        "reward": 17,
+        "background": "grand_circus_tent",
+        "difficulty": "normal",
+        "round_limit": 48,
+        "encounter": [
+          {
+            "name": "Klaus Raven",
+            "appearance": "An original fictional carnival performer called Klaus Raven, appearing in an alternate European world around 1900. old-fashioned fitted costume and visible faint pale ethereal contour. The scene evokes Paris. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 7,
+            "faction_id": "revenants",
+            "archetype": "ringmaster",
+            "subtype": "revenants_restless_actor",
+            "form": "Restless Actor — stage form",
+            "groups": {
+              "troupe": "crimson_carnival"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Coral Stage Shade",
+            "appearance": "An original fictional carnival performer called The Coral Stage Shade, appearing in an alternate European world around 1900. curved moving dark wisps around a distinct unlit core. The scene evokes Paris. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 7,
+            "faction_id": "shadowborn",
+            "archetype": "clown",
+            "subtype": "shadowborn_living_shadow",
+            "form": "Living Shadow — stage form",
+            "groups": {
+              "troupe": "crimson_carnival"
+            },
+            "gender": "female",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "rating_at_least",
+                "name": "Sustain the audience applause",
+                "kind": "rating_at_least",
+                "target": 35,
+                "rounds": 2
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "social"
+          }
+        }
+      },
+      {
+        "id": "ribbons_at_dawn",
+        "name": "Ribbons at Dawn",
+        "story": "The troupe competes in a theatrical ribbon contest before setting out on its first tour.",
+        "rank": 1,
+        "level": 9,
+        "size": 2,
+        "reward": 20,
+        "background": "barcelona",
+        "difficulty": "normal",
+        "round_limit": 48,
+        "encounter": [
+          {
+            "name": "The Ribbon Cavalier",
+            "appearance": "An original fictional carnival performer called The Ribbon Cavalier, appearing in an alternate European world around 1900. layered period travelling attire with expressive stage costume detail. The scene evokes Barcelona. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 9,
+            "faction_id": "humans",
+            "archetype": "acrobat",
+            "subtype": "humans_travelling_performer",
+            "form": "Travelling Performer — stage form",
+            "groups": {
+              "troupe": "silver_acrobats"
+            },
+            "gender": "female",
+            "resistances": {
+              "physical": 0.15,
+              "arcane": -0.08
+            }
+          },
+          {
+            "name": "The Plum Painted Figure",
+            "appearance": "An original fictional carnival performer called The Plum Painted Figure, appearing in an alternate European world around 1900. sculpted statuelike posture and polished mineral appearance. The scene evokes Barcelona. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 9,
+            "faction_id": "porcelain_folk",
+            "archetype": "escape_artist",
+            "subtype": "porcelain_folk_enchanted_statue",
+            "form": "Enchanted Statue — stage form",
+            "groups": {
+              "troupe": "silver_acrobats"
+            },
+            "gender": "male",
+            "resistances": {}
+          }
+        ],
+        "boss": {
+          "id": "boss_ribbon_cavalier",
+          "name": "The Ribbon Cavalier",
+          "color": "#8fbcbd",
+          "hp_factor": 1.56,
+          "attack_factor": 0.9,
+          "phases": [
+            {
+              "name": "Sharp Stage Cut",
+              "description": "A theatrical effect is announced before its finite impact.",
+              "telegraph": "A theatrical effect is announced before its finite impact.",
+              "threshold": 1,
+              "mechanic": "strike",
+              "power": 0.065,
+              "defense": 1.11,
+              "attack": 0.98,
+              "initiative": 1.0,
+              "damage_type": "physical"
+            },
+            {
+              "name": "Hold the Cue",
+              "description": "One action opportunity is delayed; inexpensive actions remain possible.",
+              "telegraph": "One action opportunity is delayed; inexpensive actions remain possible.",
+              "threshold": 0.62,
+              "mechanic": "drain",
+              "power": 1,
+              "defense": 1.06,
+              "attack": 1.02,
+              "initiative": 1.02
+            },
+            {
+              "name": "Velvet Barrier",
+              "description": "A finite protective stage curtain appears.",
+              "telegraph": "A finite protective stage curtain appears.",
+              "threshold": 0.28,
+              "mechanic": "shield",
+              "power": 0.09,
+              "defense": 1.01,
+              "attack": 1.05,
+              "initiative": 1.04,
+              "entry_shield": 0.06
+            }
+          ],
+          "set_id": "boss_ribbon_cavalier_set",
+          "set_name": "The Ribbon Cavalier Performance Collection"
+        }
+      }
+    ]
+  },
+  {
+    "id": "beneath_the_painted_smile",
+    "name": "Beneath the Painted Smile",
+    "story": "A London music hall looks cheerful until its painted scenery begins remembering yesterday’s jokes.",
+    "background": "london",
+    "color": "#d5a77c",
+    "missions": [
+      {
+        "id": "the_laughing_sign",
+        "name": "The Laughing Sign",
+        "story": "A painted sign laughs at punchlines from another act. Compare the old cue cards.",
+        "rank": 1,
+        "level": 11,
+        "size": 2,
+        "reward": 23,
+        "background": "london",
+        "difficulty": "normal",
+        "round_limit": 48,
+        "encounter": [
+          {
+            "name": "The Violet Wooden Dancer 2",
+            "appearance": "An original fictional carnival performer called The Violet Wooden Dancer 2, appearing in an alternate European world around 1900. fabric-covered jointed frame with silk-like visible decorative strings. The scene evokes London. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 11,
+            "faction_id": "living_marionettes",
+            "archetype": "mime",
+            "subtype": "living_marionettes_stringbound_doll",
+            "form": "Stringbound Doll — stage form",
+            "groups": {
+              "troupe": "order_of_the_painted_smile"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Velvet Living Visage 2",
+            "appearance": "An original fictional carnival performer called The Velvet Living Visage 2, appearing in an alternate European world around 1900. luminous glazed floating ceramic face and delicate hand-painted details. The scene evokes London. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 11,
+            "faction_id": "living_masks",
+            "archetype": "storyteller",
+            "subtype": "living_masks_porcelain_visage",
+            "form": "Porcelain Visage — stage form",
+            "groups": {
+              "troupe": "order_of_the_painted_smile"
+            },
+            "gender": "female",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "link_information",
+                "name": "Link the conflicting playbill records",
+                "kind": "link_information",
+                "target": 2
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "information",
+            "negotiation": true
+          }
+        }
+      },
+      {
+        "id": "the_missing_red_nose",
+        "name": "The Missing Red Nose",
+        "story": "The costume designer has safely stored a clown’s lucky nose and will return it after rehearsal.",
+        "rank": 1,
+        "level": 13,
+        "size": 2,
+        "reward": 26,
+        "background": "costume_department",
+        "difficulty": "normal",
+        "round_limit": 48,
+        "encounter": [
+          {
+            "name": "Adela Mercer",
+            "appearance": "An original fictional carnival performer called Adela Mercer, appearing in an alternate European world around 1900. practical period workshop clothing and subtle crafted accessories. The scene evokes Amsterdam. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 13,
+            "faction_id": "humans",
+            "archetype": "juggler",
+            "subtype": "humans_artisan",
+            "form": "Artisan — stage form",
+            "groups": {
+              "troupe": "wandering_performers"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "Edmond Moss",
+            "appearance": "An original fictional carnival performer called Edmond Moss, appearing in an alternate European world around 1900. elegant tailored velvet formalwear and modest original jewelry. The scene evokes Amsterdam. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 13,
+            "faction_id": "humans",
+            "archetype": "stage_actor",
+            "subtype": "humans_aristocrat",
+            "form": "Aristocrat — stage form",
+            "groups": {
+              "troupe": "wandering_performers"
+            },
+            "gender": "male",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "secure_item",
+                "name": "Recover the chosen keepsake",
+                "kind": "secure_item",
+                "target": 1
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "information",
+            "negotiation": true
+          }
+        }
+      },
+      {
+        "id": "a_joke_in_three_frames",
+        "name": "A Joke in Three Frames",
+        "story": "Put three contradictory comic panels into a coherent sequence.",
+        "rank": 1,
+        "level": 15,
+        "size": 2,
+        "reward": 29,
+        "background": "london",
+        "difficulty": "normal",
+        "round_limit": 48,
+        "encounter": [
+          {
+            "name": "The Tangerine Wooden Dancer 2",
+            "appearance": "An original fictional carnival performer called The Tangerine Wooden Dancer 2, appearing in an alternate European world around 1900. soft stitched velvet construction and expressive embroidered face. The scene evokes London. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 15,
+            "faction_id": "living_marionettes",
+            "archetype": "clown",
+            "subtype": "living_marionettes_velvet_glove_puppet",
+            "form": "Velvet Glove Puppet — stage form",
+            "groups": {
+              "troupe": "order_of_the_painted_smile"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Azure Living Visage 2",
+            "appearance": "An original fictional carnival performer called The Azure Living Visage 2, appearing in an alternate European world around 1900. vivid geometric diamond paint on crafted mask shell. The scene evokes London. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 15,
+            "faction_id": "living_masks",
+            "archetype": "harlequin",
+            "subtype": "living_masks_harlequin_visage",
+            "form": "Harlequin Visage — stage form",
+            "groups": {
+              "troupe": "order_of_the_painted_smile"
+            },
+            "gender": "female",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "solve_technical",
+                "name": "Resolve the symbolic stage puzzle",
+                "kind": "solve_technical",
+                "target": 2
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "information",
+            "negotiation": true
+          }
+        }
+      },
+      {
+        "id": "the_silent_pantomime",
+        "name": "The Silent Pantomime",
+        "story": "Keep the mime’s act together while its imaginary walls repeatedly change direction.",
+        "rank": 2,
+        "level": 17,
+        "size": 2,
+        "reward": 32,
+        "background": "rehearsal_grounds",
+        "difficulty": "normal",
+        "round_limit": 48,
+        "encounter": [
+          {
+            "name": "The Coral Brass Artisan 2",
+            "appearance": "An original fictional carnival performer called The Coral Brass Artisan 2, appearing in an alternate European world around 1900. original unlabeled clocklike engraved face with metal articulated torso. The scene evokes Barcelona. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 17,
+            "faction_id": "automata",
+            "archetype": "acrobat",
+            "subtype": "automata_clockface_attendant",
+            "form": "Clockface Attendant — stage form",
+            "groups": {
+              "troupe": "silver_acrobats"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "Oskar Mercer",
+            "appearance": "An original fictional carnival performer called Oskar Mercer, appearing in an alternate European world around 1900. reflective ornamental patches and translucent highlights preserving the original face. The scene evokes Barcelona. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 17,
+            "faction_id": "cursed_ones",
+            "archetype": "trapeze_artist",
+            "subtype": "cursed_ones_mirror_touched",
+            "form": "Mirror-Touched — stage form",
+            "groups": {
+              "troupe": "silver_acrobats"
+            },
+            "gender": "male",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "survive",
+                "name": "Endure the programmed stage interval",
+                "kind": "survive",
+                "target": 3
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "general"
+          }
+        }
+      },
+      {
+        "id": "the_jester_of_borrowed_laughter",
+        "name": "The Jester of Borrowed Laughter",
+        "story": "A living painted fool insists every joke belongs to him. Finish a new routine to prove otherwise.",
+        "rank": 2,
+        "level": 19,
+        "size": 2,
+        "reward": 35,
+        "background": "london",
+        "difficulty": "normal",
+        "round_limit": 48,
+        "encounter": [
+          {
+            "name": "The Jester of Borrowed Laughter",
+            "appearance": "An original fictional carnival performer called The Jester of Borrowed Laughter, appearing in an alternate European world around 1900. practical period workshop clothing and subtle crafted accessories. The scene evokes London. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 19,
+            "faction_id": "humans",
+            "archetype": "jester",
+            "subtype": "humans_artisan",
+            "form": "Artisan — stage form",
+            "groups": {
+              "troupe": "order_of_the_painted_smile"
+            },
+            "gender": "female",
+            "resistances": {
+              "psychic": 0.15,
+              "physical": -0.08
+            }
+          },
+          {
+            "name": "The Copperlight Living Visage 2",
+            "appearance": "An original fictional carnival performer called The Copperlight Living Visage 2, appearing in an alternate European world around 1900. intricate engraved brass mask floating on thin spectral trails. The scene evokes London. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 19,
+            "faction_id": "living_masks",
+            "archetype": "mime",
+            "subtype": "living_masks_brass_visage",
+            "form": "Brass Visage — stage form",
+            "groups": {
+              "troupe": "order_of_the_painted_smile"
+            },
+            "gender": "female",
+            "resistances": {}
+          }
+        ],
+        "boss": {
+          "id": "boss_borrowed_laughter",
+          "name": "The Jester of Borrowed Laughter",
+          "color": "#d5a77c",
+          "hp_factor": 1.42,
+          "attack_factor": 0.9,
+          "phases": [
+            {
+              "name": "Velvet Barrier",
+              "description": "A finite protective stage curtain appears.",
+              "telegraph": "A finite protective stage curtain appears.",
+              "threshold": 1,
+              "mechanic": "shield",
+              "power": 0.09,
+              "defense": 1.11,
+              "attack": 0.98,
+              "initiative": 1.0,
+              "entry_shield": 0.06
+            },
+            {
+              "name": "Borrowed Spotlight",
+              "description": "The next theatrical cue briefly drains a bounded resource.",
+              "telegraph": "The next theatrical cue briefly drains a bounded resource.",
+              "threshold": 0.62,
+              "mechanic": "resource_drain",
+              "power": 2,
+              "defense": 1.06,
+              "attack": 1.02,
+              "initiative": 1.02,
+              "resource": "applause"
+            },
+            {
+              "name": "Shadowed Interlude",
+              "description": "A short stage condition applies a limited negative effect.",
+              "telegraph": "A short stage condition applies a limited negative effect.",
+              "threshold": 0.28,
+              "mechanic": "pulse_debuff",
+              "power": 0.065,
+              "defense": 1.01,
+              "attack": 1.05,
+              "initiative": 1.04,
+              "damage_type": "psychic",
+              "status": "stage_fright"
+            }
+          ],
+          "set_id": "boss_borrowed_laughter_set",
+          "set_name": "The Jester of Borrowed Laughter Performance Collection"
+        }
+      }
+    ]
+  },
+  {
+    "id": "the_crimson_invitation",
+    "name": "The Crimson Invitation",
+    "story": "A scarlet envelope invites the troupe to an elegant masked performance in a gilded hall.",
+    "background": "vienna",
+    "color": "#c7a6ce",
+    "missions": [
+      {
+        "id": "a_seal_in_wax",
+        "name": "A Seal in Wax",
+        "story": "A wax seal contains a tiny scene from a performance not listed in the programme.",
+        "rank": 2,
+        "level": 21,
+        "size": 2,
+        "reward": 38,
+        "background": "vienna",
+        "difficulty": "normal",
+        "round_limit": 48,
+        "encounter": [
+          {
+            "name": "Yvonne Lark",
+            "appearance": "An original fictional carnival performer called Yvonne Lark, appearing in an alternate European world around 1900. reflective ornamental patches and translucent highlights preserving the original face. The scene evokes Vienna. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 21,
+            "faction_id": "cursed_ones",
+            "archetype": "mirror_illusionist",
+            "subtype": "cursed_ones_mirror_touched",
+            "form": "Mirror-Touched — stage form",
+            "groups": {
+              "troupe": "velvet_masquerade"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "The Indigo Dream Dancer 3",
+            "appearance": "An original fictional carnival performer called The Indigo Dream Dancer 3, appearing in an alternate European world around 1900. impossible floating paper-like shapes and soft painted outlines. The scene evokes Vienna. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 21,
+            "faction_id": "dreamlings",
+            "archetype": "hypnotist",
+            "subtype": "dreamlings_paper_dream",
+            "form": "Paper Dream — stage form",
+            "groups": {
+              "troupe": "velvet_masquerade"
+            },
+            "gender": "male",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "link_information",
+                "name": "Link the conflicting playbill records",
+                "kind": "link_information",
+                "target": 2
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "information",
+            "negotiation": true
+          }
+        }
+      },
+      {
+        "id": "the_maskmaker_s_courtesy",
+        "name": "The Maskmaker’s Courtesy",
+        "story": "An artisan voluntarily lends an original porcelain mask to compare its maker’s mark.",
+        "rank": 2,
+        "level": 23,
+        "size": 2,
+        "reward": 41,
+        "background": "mask_atelier",
+        "difficulty": "normal",
+        "round_limit": 48,
+        "encounter": [
+          {
+            "name": "The Crimson Glass Double 3",
+            "appearance": "An original fictional carnival performer called The Crimson Glass Double 3, appearing in an alternate European world around 1900. crisp beveled mirror fragments with carefully articulated mirrored facial shape. The scene evokes Vienna. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 23,
+            "faction_id": "mirrorborn",
+            "archetype": "mask_weaver",
+            "subtype": "mirrorborn_beveled_visage",
+            "form": "Beveled Visage — stage form",
+            "groups": {
+              "troupe": "velvet_masquerade"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Amber Painted Figure 3",
+            "appearance": "An original fictional carnival performer called The Amber Painted Figure 3, appearing in an alternate European world around 1900. warm earthen pottery texture and clearly sculpted nonhuman features. The scene evokes Vienna. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 23,
+            "faction_id": "porcelain_folk",
+            "archetype": "mask_weaver",
+            "subtype": "porcelain_folk_terracotta_player",
+            "form": "Terracotta Player — stage form",
+            "groups": {
+              "troupe": "velvet_masquerade"
+            },
+            "gender": "female",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "secure_item",
+                "name": "Recover the chosen keepsake",
+                "kind": "secure_item",
+                "target": 1
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "information",
+            "negotiation": true
+          }
+        }
+      },
+      {
+        "id": "a_waltz_for_nobody",
+        "name": "A Waltz for Nobody",
+        "story": "A masked pair dances in an empty box while the troupe tries to capture the real audience’s attention.",
+        "rank": 2,
+        "level": 25,
+        "size": 2,
+        "reward": 44,
+        "background": "vienna",
+        "difficulty": "normal",
+        "round_limit": 48,
+        "encounter": [
+          {
+            "name": "Sylvia Farr",
+            "appearance": "An original fictional carnival performer called Sylvia Farr, appearing in an alternate European world around 1900. an original theatrical relic integrated in glowing ornamental shapes. The scene evokes Vienna. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 25,
+            "faction_id": "cursed_ones",
+            "archetype": "fortune_teller",
+            "subtype": "cursed_ones_relic_bound",
+            "form": "Relic-Bound — stage form",
+            "groups": {
+              "troupe": "velvet_masquerade"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "The Peach Dream Dancer 3",
+            "appearance": "An original fictional carnival performer called The Peach Dream Dancer 3, appearing in an alternate European world around 1900. soft glowing pastel geometric body with an impossible expressive silhouette. The scene evokes Vienna. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 25,
+            "faction_id": "dreamlings",
+            "archetype": "spirit_medium",
+            "subtype": "dreamlings_luminous_dream_form",
+            "form": "Luminous Dream Form — stage form",
+            "groups": {
+              "troupe": "velvet_masquerade"
+            },
+            "gender": "male",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "rating_at_least",
+                "name": "Sustain the audience applause",
+                "kind": "rating_at_least",
+                "target": 37,
+                "rounds": 2
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "social"
+          }
+        }
+      },
+      {
+        "id": "an_unexpected_encore",
+        "name": "An Unexpected Encore",
+        "story": "The curtain refuses to fall for a finite sequence of encore cues. Keep the ensemble intact.",
+        "rank": 2,
+        "level": 27,
+        "size": 2,
+        "reward": 47,
+        "background": "illusionist_stage",
+        "difficulty": "normal",
+        "round_limit": 48,
+        "encounter": [
+          {
+            "name": "The Mint Glass Double 3",
+            "appearance": "An original fictional carnival performer called The Mint Glass Double 3, appearing in an alternate European world around 1900. seamless bright silver mirror planes and reflective contours. The scene evokes Vienna. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 27,
+            "faction_id": "mirrorborn",
+            "archetype": "hypnotist",
+            "subtype": "mirrorborn_silver_reflection",
+            "form": "Silver Reflection — stage form",
+            "groups": {
+              "troupe": "velvet_masquerade"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Cyan Painted Figure 3",
+            "appearance": "An original fictional carnival performer called The Cyan Painted Figure 3, appearing in an alternate European world around 1900. hand-painted delicate ceramic ornament on solid glossy surface. The scene evokes Vienna. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 27,
+            "faction_id": "porcelain_folk",
+            "archetype": "illusionist",
+            "subtype": "porcelain_folk_painted_figure",
+            "form": "Painted Figure — stage form",
+            "groups": {
+              "troupe": "velvet_masquerade"
+            },
+            "gender": "female",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "survive",
+                "name": "Endure the programmed stage interval",
+                "kind": "survive",
+                "target": 3
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "general"
+          }
+        }
+      },
+      {
+        "id": "the_crimson_host",
+        "name": "The Crimson Host",
+        "story": "The invitation’s host calls for a theatrical contest to identify the troupe’s unique role.",
+        "rank": 2,
+        "level": 29,
+        "size": 3,
+        "reward": 50,
+        "background": "grand_circus_tent",
+        "difficulty": "normal",
+        "round_limit": 48,
+        "encounter": [
+          {
+            "name": "The Crimson Host",
+            "appearance": "An original fictional carnival performer called The Crimson Host, appearing in an alternate European world around 1900. restrained pale complexion, subtle supernatural eyes, weathered stage coat. The scene evokes Paris. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 29,
+            "faction_id": "vampires",
+            "archetype": "ringmaster",
+            "subtype": "vampires_pale_wanderer",
+            "form": "Pale Wanderer — stage form",
+            "groups": {
+              "troupe": "crimson_carnival"
+            },
+            "gender": "male",
+            "resistances": {
+              "arcane": 0.15,
+              "physical": -0.08
+            }
+          },
+          {
+            "name": "Arturo Rowan",
+            "appearance": "An original fictional carnival performer called Arturo Rowan, appearing in an alternate European world around 1900. restrained pale complexion, subtle supernatural eyes, weathered stage coat. The scene evokes Paris. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 29,
+            "faction_id": "vampires",
+            "archetype": "clown",
+            "subtype": "vampires_pale_wanderer",
+            "form": "Pale Wanderer — stage form",
+            "groups": {
+              "troupe": "crimson_carnival"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Copper Brass Artisan 4",
+            "appearance": "An original fictional carnival performer called The Copper Brass Artisan 4, appearing in an alternate European world around 1900. long articulated metallic limbs, spring-like visual joints and elegant stage silhouette. The scene evokes Paris. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 28,
+            "faction_id": "automata",
+            "archetype": "harlequin",
+            "subtype": "automata_mechanical_acrobat",
+            "form": "Mechanical Acrobat — stage form",
+            "groups": {
+              "troupe": "crimson_carnival"
+            },
+            "gender": "female",
+            "resistances": {}
+          }
+        ],
+        "boss": {
+          "id": "boss_crimson_host",
+          "name": "The Crimson Host",
+          "color": "#df9f9b",
+          "hp_factor": 1.46,
+          "attack_factor": 0.94,
+          "phases": [
+            {
+              "name": "Velvet Barrier",
+              "description": "A finite protective stage curtain appears.",
+              "telegraph": "A finite protective stage curtain appears.",
+              "threshold": 1,
+              "mechanic": "shield",
+              "power": 0.09,
+              "defense": 1.11,
+              "attack": 0.98,
+              "initiative": 1.0,
+              "entry_shield": 0.06
+            },
+            {
+              "name": "Theatrical Wave",
+              "description": "A finite imaginative stage pulse reaches the performers.",
+              "telegraph": "A finite imaginative stage pulse reaches the performers.",
+              "threshold": 0.62,
+              "mechanic": "pulse",
+              "power": 0.065,
+              "defense": 1.06,
+              "attack": 1.02,
+              "initiative": 1.02,
+              "damage_type": "arcane"
+            },
+            {
+              "name": "New Act",
+              "description": "Temporary effects are cleared; permanent learning and possessions remain untouched.",
+              "telegraph": "Temporary effects are cleared; permanent learning and possessions remain untouched.",
+              "threshold": 0.28,
+              "mechanic": "purge",
+              "power": 1,
+              "defense": 1.01,
+              "attack": 1.05,
+              "initiative": 1.04
+            }
+          ],
+          "set_id": "boss_crimson_host_set",
+          "set_name": "The Crimson Host Performance Collection"
+        }
+      }
+    ]
+  },
+  {
+    "id": "house_of_a_thousand_mirrors",
+    "name": "House of a Thousand Mirrors",
+    "story": "In Venice, the mirrors begin improvising their own roles instead of reflecting their owners.",
+    "background": "venice",
+    "color": "#8dc3c5",
+    "missions": [
+      {
+        "id": "a_double_s_apology",
+        "name": "A Double’s Apology",
+        "story": "A reflection asks permission to use a different costume for the evening.",
+        "rank": 2,
+        "level": 31,
+        "size": 3,
+        "reward": 53,
+        "background": "venice",
+        "difficulty": "normal",
+        "round_limit": 48,
+        "encounter": [
+          {
+            "name": "The Indigo Wonder Figure 4",
+            "appearance": "An original fictional carnival performer called The Indigo Wonder Figure 4, appearing in an alternate European world around 1900. folded light planes forming a sharp moving original contour. The scene evokes Venice. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 31,
+            "faction_id": "illusionborn",
+            "archetype": "hypnotist",
+            "subtype": "illusionborn_folded_image",
+            "form": "Folded Image — stage form",
+            "groups": {
+              "troupe": "house_of_mirrors"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Pastel Living Visage 4",
+            "appearance": "An original fictional carnival performer called The Pastel Living Visage 4, appearing in an alternate European world around 1900. vivid geometric diamond paint on crafted mask shell. The scene evokes Venice. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 31,
+            "faction_id": "living_masks",
+            "archetype": "mirror_illusionist",
+            "subtype": "living_masks_harlequin_visage",
+            "form": "Harlequin Visage — stage form",
+            "groups": {
+              "troupe": "house_of_mirrors"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "The Silver Glass Double 4",
+            "appearance": "An original fictional carnival performer called The Silver Glass Double 4, appearing in an alternate European world around 1900. many reflective facets refracting subtle jewel colors. The scene evokes Venice. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 30,
+            "faction_id": "mirrorborn",
+            "archetype": "illusionist",
+            "subtype": "mirrorborn_prism_dancer",
+            "form": "Prism Dancer — stage form",
+            "groups": {
+              "troupe": "house_of_mirrors"
+            },
+            "gender": "male",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "influence_at_least",
+                "name": "Reach voluntary troupe agreement",
+                "kind": "influence_at_least",
+                "target": 4
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "negotiation",
+            "negotiation": true
+          }
+        }
+      },
+      {
+        "id": "the_silver_corridor",
+        "name": "The Silver Corridor",
+        "story": "Align invented reflection symbols so that the hallway leads back to the stage.",
+        "rank": 3,
+        "level": 33,
+        "size": 3,
+        "reward": 56,
+        "background": "hall_of_mirrors",
+        "difficulty": "normal",
+        "round_limit": 48,
+        "encounter": [
+          {
+            "name": "Dora Morrow",
+            "appearance": "An original fictional carnival performer called Dora Morrow, appearing in an alternate European world around 1900. concentric luminous clocklike motifs distinctly supernatural, not mechanical anatomy. The scene evokes Venice. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 33,
+            "faction_id": "cursed_ones",
+            "archetype": "mirror_illusionist",
+            "subtype": "cursed_ones_clock_bound",
+            "form": "Clock-Bound — stage form",
+            "groups": {
+              "troupe": "house_of_mirrors"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "The Mercury Dream Dancer 4",
+            "appearance": "An original fictional carnival performer called The Mercury Dream Dancer 4, appearing in an alternate European world around 1900. flowing luminous threads arranged in a gently curved original shape. The scene evokes Venice. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 33,
+            "faction_id": "dreamlings",
+            "archetype": "illusionist",
+            "subtype": "dreamlings_moon_thread",
+            "form": "Moon Thread — stage form",
+            "groups": {
+              "troupe": "house_of_mirrors"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "Rita Larkin",
+            "appearance": "An original fictional carnival performer called Rita Larkin, appearing in an alternate European world around 1900. a practical waistcoat or apron and a small decorative stage accessory. The scene evokes Venice. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 32,
+            "faction_id": "humans",
+            "archetype": "mask_weaver",
+            "subtype": "humans_backstage_worker",
+            "form": "Backstage Worker — stage form",
+            "groups": {
+              "troupe": "house_of_mirrors"
+            },
+            "gender": "female",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "solve_technical",
+                "name": "Resolve the symbolic stage puzzle",
+                "kind": "solve_technical",
+                "target": 3
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "information",
+            "negotiation": true
+          }
+        }
+      },
+      {
+        "id": "the_echo_in_the_glass",
+        "name": "The Echo in the Glass",
+        "story": "Two reflections remember conflicting names for the same vanished performer.",
+        "rank": 3,
+        "level": 35,
+        "size": 3,
+        "reward": 59,
+        "background": "venice",
+        "difficulty": "normal",
+        "round_limit": 48,
+        "encounter": [
+          {
+            "name": "The Peach Glass Double 4",
+            "appearance": "An original fictional carnival performer called The Peach Glass Double 4, appearing in an alternate European world around 1900. distressed antique mirror patina, intact reflective anatomy. The scene evokes Venice. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 35,
+            "faction_id": "mirrorborn",
+            "archetype": "illusionist",
+            "subtype": "mirrorborn_antiqued_silver",
+            "form": "Antiqued Silver — stage form",
+            "groups": {
+              "troupe": "house_of_mirrors"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Ivory Lantern Ghost 4",
+            "appearance": "An original fictional carnival performer called The Ivory Lantern Ghost 4, appearing in an alternate European world around 1900. silver translucent wisps and a delicate luminous center. The scene evokes Venice. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 35,
+            "faction_id": "specters",
+            "archetype": "mask_weaver",
+            "subtype": "specters_silver_whisper",
+            "form": "Silver Whisper — stage form",
+            "groups": {
+              "troupe": "house_of_mirrors"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "Klaus Carter",
+            "appearance": "An original fictional carnival performer called Klaus Carter, appearing in an alternate European world around 1900. ivory-toned dress, refined natural features and translucent vamplike pallor. The scene evokes Venice. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 34,
+            "faction_id": "vampires",
+            "archetype": "hypnotist",
+            "subtype": "vampires_ivory_salon",
+            "form": "Ivory Salon — stage form",
+            "groups": {
+              "troupe": "house_of_mirrors"
+            },
+            "gender": "male",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "link_information",
+                "name": "Link the conflicting playbill records",
+                "kind": "link_information",
+                "target": 3
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "information",
+            "negotiation": true
+          }
+        }
+      },
+      {
+        "id": "the_curtain_of_reflections",
+        "name": "The Curtain of Reflections",
+        "story": "Wait through a sequence of temporary doubles without losing the original troupe.",
+        "rank": 3,
+        "level": 37,
+        "size": 3,
+        "reward": 62,
+        "background": "hall_of_mirrors",
+        "difficulty": "normal",
+        "round_limit": 48,
+        "encounter": [
+          {
+            "name": "Florence Fenn",
+            "appearance": "An original fictional carnival performer called Florence Fenn, appearing in an alternate European world around 1900. understated theatrical attire for bright outdoor performances. The scene evokes Venice. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 37,
+            "faction_id": "humans",
+            "archetype": "mask_weaver",
+            "subtype": "humans_promenade_artist",
+            "form": "Promenade Artist — stage form",
+            "groups": {
+              "troupe": "house_of_mirrors"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "The Fuchsia Wonder Figure 4",
+            "appearance": "An original fictional carnival performer called The Fuchsia Wonder Figure 4, appearing in an alternate European world around 1900. layered translucent gauze-like projection and floating luminous edges. The scene evokes Venice. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 37,
+            "faction_id": "illusionborn",
+            "archetype": "hypnotist",
+            "subtype": "illusionborn_gauze_mirage",
+            "form": "Gauze Mirage — stage form",
+            "groups": {
+              "troupe": "house_of_mirrors"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Magenta Living Visage 4",
+            "appearance": "An original fictional carnival performer called The Magenta Living Visage 4, appearing in an alternate European world around 1900. floating textile-covered mask with ribbon-like trailing decorative edges. The scene evokes Venice. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 36,
+            "faction_id": "living_masks",
+            "archetype": "mirror_illusionist",
+            "subtype": "living_masks_silk_half_mask",
+            "form": "Silk Half Mask — stage form",
+            "groups": {
+              "troupe": "house_of_mirrors"
+            },
+            "gender": "female",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "survive",
+                "name": "Endure the programmed stage interval",
+                "kind": "survive",
+                "target": 4
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "general"
+          }
+        }
+      },
+      {
+        "id": "the_maestro_s_other_face",
+        "name": "The Maestro’s Other Face",
+        "story": "The Mirror Maestro challenges the originals and imitators to a contest of distinct identities.",
+        "rank": 3,
+        "level": 39,
+        "size": 3,
+        "reward": 65,
+        "background": "hall_of_mirrors",
+        "difficulty": "normal",
+        "round_limit": 48,
+        "encounter": [
+          {
+            "name": "The Mirror Maestro",
+            "appearance": "An original fictional carnival performer called The Mirror Maestro, appearing in an alternate European world around 1900. translucent polished glass with layered reflected facial geometry. The scene evokes Venice. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 39,
+            "faction_id": "mirrorborn",
+            "archetype": "mirror_illusionist",
+            "subtype": "mirrorborn_glass_doppelganger",
+            "form": "Glass Doppelganger — stage form",
+            "groups": {
+              "troupe": "house_of_mirrors"
+            },
+            "gender": "female",
+            "resistances": {
+              "illusion": 0.15,
+              "physical": -0.08
+            }
+          },
+          {
+            "name": "Adela Penn",
+            "appearance": "An original fictional carnival performer called Adela Penn, appearing in an alternate European world around 1900. an original theatrical relic integrated in glowing ornamental shapes. The scene evokes Venice. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 39,
+            "faction_id": "cursed_ones",
+            "archetype": "mirror_illusionist",
+            "subtype": "cursed_ones_relic_bound",
+            "form": "Relic-Bound — stage form",
+            "groups": {
+              "troupe": "house_of_mirrors"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "The Violet Dream Dancer 5",
+            "appearance": "An original fictional carnival performer called The Violet Dream Dancer 5, appearing in an alternate European world around 1900. soft glowing pastel geometric body with an impossible expressive silhouette. The scene evokes Venice. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 38,
+            "faction_id": "dreamlings",
+            "archetype": "illusionist",
+            "subtype": "dreamlings_luminous_dream_form",
+            "form": "Luminous Dream Form — stage form",
+            "groups": {
+              "troupe": "house_of_mirrors"
+            },
+            "gender": "male",
+            "resistances": {}
+          }
+        ],
+        "boss": {
+          "id": "boss_mirror_maestro",
+          "name": "The Mirror Maestro",
+          "color": "#8dc3c5",
+          "hp_factor": 1.5,
+          "attack_factor": 0.97,
+          "phases": [
+            {
+              "name": "Velvet Barrier",
+              "description": "A finite protective stage curtain appears.",
+              "telegraph": "A finite protective stage curtain appears.",
+              "threshold": 1,
+              "mechanic": "shield",
+              "power": 0.09,
+              "defense": 1.11,
+              "attack": 0.98,
+              "initiative": 1.0,
+              "entry_shield": 0.06
+            },
+            {
+              "name": "Guest Appearance",
+              "description": "A temporary original reflection or puppet guest appears; its lifetime and actions are capped.",
+              "telegraph": "A temporary original reflection or puppet guest appears; its lifetime and actions are capped.",
+              "threshold": 0.73,
+              "mechanic": "summon",
+              "power": 1,
+              "defense": 1.06,
+              "attack": 1.02,
+              "initiative": 1.02,
+              "summon": "carnival_reflection"
+            },
+            {
+              "name": "Unexpected Cue",
+              "description": "An abstract theatrical pulse briefly reduces a performer’s action opportunities.",
+              "telegraph": "An abstract theatrical pulse briefly reduces a performer’s action opportunities.",
+              "threshold": 0.46,
+              "mechanic": "feedback",
+              "power": 0.065,
+              "defense": 1.01,
+              "attack": 1.05,
+              "initiative": 1.04,
+              "damage_type": "illusion"
+            },
+            {
+              "name": "New Act",
+              "description": "Temporary effects are cleared; permanent learning and possessions remain untouched.",
+              "telegraph": "Temporary effects are cleared; permanent learning and possessions remain untouched.",
+              "threshold": 0.24,
+              "mechanic": "purge",
+              "power": 1,
+              "defense": 0.95,
+              "attack": 1.09,
+              "initiative": 1.06
+            }
+          ],
+          "set_id": "boss_mirror_maestro_set",
+          "set_name": "The Mirror Maestro Performance Collection"
+        }
+      }
+    ]
+  },
+  {
+    "id": "the_marionette_s_secret",
+    "name": "The Marionette’s Secret",
+    "story": "A puppet theatre in Prague admits that no one has been controlling its wooden stars for decades.",
+    "background": "prague",
+    "color": "#d3c295",
+    "missions": [
+      {
+        "id": "the_painted_autograph",
+        "name": "The Painted Autograph",
+        "story": "A living doll offers an illustrated signature from its forgotten builder.",
+        "rank": 3,
+        "level": 41,
+        "size": 3,
+        "reward": 68,
+        "background": "prague",
+        "difficulty": "normal",
+        "round_limit": 48,
+        "encounter": [
+          {
+            "name": "The Pastel Living Visage 5",
+            "appearance": "An original fictional carnival performer called The Pastel Living Visage 5, appearing in an alternate European world around 1900. intricate engraved brass mask floating on thin spectral trails. The scene evokes Prague. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 41,
+            "faction_id": "living_masks",
+            "archetype": "marionette_performer",
+            "subtype": "living_masks_brass_visage",
+            "form": "Brass Visage — stage form",
+            "groups": {
+              "troupe": "hollow_marionettes"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "The Silver Painted Figure 5",
+            "appearance": "An original fictional carnival performer called The Silver Painted Figure 5, appearing in an alternate European world around 1900. gold-painted ornamental seams on warm ivory porcelain. The scene evokes Prague. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 41,
+            "faction_id": "porcelain_folk",
+            "archetype": "stage_technician",
+            "subtype": "porcelain_folk_gilt_figurine",
+            "form": "Gilt Figurine — stage form",
+            "groups": {
+              "troupe": "hollow_marionettes"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Golden Brass Artisan 5",
+            "appearance": "An original fictional carnival performer called The Golden Brass Artisan 5, appearing in an alternate European world around 1900. original unlabeled clocklike engraved face with metal articulated torso. The scene evokes Prague. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 40,
+            "faction_id": "automata",
+            "archetype": "puppeteer",
+            "subtype": "automata_clockface_attendant",
+            "form": "Clockface Attendant — stage form",
+            "groups": {
+              "troupe": "hollow_marionettes"
+            },
+            "gender": "female",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "secure_item",
+                "name": "Recover the chosen keepsake",
+                "kind": "secure_item",
+                "target": 1
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "information",
+            "negotiation": true
+          }
+        }
+      },
+      {
+        "id": "strings_without_hands",
+        "name": "Strings Without Hands",
+        "story": "Resolve an imaginary cue puzzle involving self-guided marionette strings.",
+        "rank": 3,
+        "level": 43,
+        "size": 3,
+        "reward": 71,
+        "background": "marionette_theatre",
+        "difficulty": "normal",
+        "round_limit": 48,
+        "encounter": [
+          {
+            "name": "The Mercury Wooden Dancer 5",
+            "appearance": "An original fictional carnival performer called The Mercury Wooden Dancer 5, appearing in an alternate European world around 1900. vari-colored fabric patches, visible stitching and sculpted painted puppet face. The scene evokes Prague. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 43,
+            "faction_id": "living_marionettes",
+            "archetype": "prop_master",
+            "subtype": "living_marionettes_patchwork_marionette",
+            "form": "Patchwork Marionette — stage form",
+            "groups": {
+              "troupe": "hollow_marionettes"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Lemon Living Visage 5",
+            "appearance": "An original fictional carnival performer called The Lemon Living Visage 5, appearing in an alternate European world around 1900. floating textile-covered mask with ribbon-like trailing decorative edges. The scene evokes Prague. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 43,
+            "faction_id": "living_masks",
+            "archetype": "marionette_performer",
+            "subtype": "living_masks_silk_half_mask",
+            "form": "Silk Half Mask — stage form",
+            "groups": {
+              "troupe": "hollow_marionettes"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "The Tangerine Painted Figure 5",
+            "appearance": "An original fictional carnival performer called The Tangerine Painted Figure 5, appearing in an alternate European world around 1900. warm earthen pottery texture and clearly sculpted nonhuman features. The scene evokes Prague. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 42,
+            "faction_id": "porcelain_folk",
+            "archetype": "stage_technician",
+            "subtype": "porcelain_folk_terracotta_player",
+            "form": "Terracotta Player — stage form",
+            "groups": {
+              "troupe": "hollow_marionettes"
+            },
+            "gender": "male",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "solve_technical",
+                "name": "Resolve the symbolic stage puzzle",
+                "kind": "solve_technical",
+                "target": 3
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "information",
+            "negotiation": true
+          }
+        }
+      },
+      {
+        "id": "a_workshop_remembers",
+        "name": "A Workshop Remembers",
+        "story": "Compare fictional workshop notes to find the old puppet troupe’s name.",
+        "rank": 3,
+        "level": 45,
+        "size": 3,
+        "reward": 74,
+        "background": "clockwork_workshop",
+        "difficulty": "normal",
+        "round_limit": 48,
+        "encounter": [
+          {
+            "name": "Sylvie Merrick",
+            "appearance": "An original fictional carnival performer called Sylvie Merrick, appearing in an alternate European world around 1900. practical period workshop clothing and subtle crafted accessories. The scene evokes Budapest. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 45,
+            "faction_id": "humans",
+            "archetype": "clockwork_artisan",
+            "subtype": "humans_artisan",
+            "form": "Artisan — stage form",
+            "groups": {
+              "troupe": "clockwork_circus"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "The Cobalt Wooden Dancer 5",
+            "appearance": "An original fictional carnival performer called The Cobalt Wooden Dancer 5, appearing in an alternate European world around 1900. polished carved wood grain, wooden ball joints and original painted theatrical face. The scene evokes Budapest. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 45,
+            "faction_id": "living_marionettes",
+            "archetype": "prop_master",
+            "subtype": "living_marionettes_wooden_puppet",
+            "form": "Wooden Puppet — stage form",
+            "groups": {
+              "troupe": "clockwork_circus"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Coral Glass Double 5",
+            "appearance": "An original fictional carnival performer called The Coral Glass Double 5, appearing in an alternate European world around 1900. seamless bright silver mirror planes and reflective contours. The scene evokes Budapest. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 44,
+            "faction_id": "mirrorborn",
+            "archetype": "prop_master",
+            "subtype": "mirrorborn_silver_reflection",
+            "form": "Silver Reflection — stage form",
+            "groups": {
+              "troupe": "clockwork_circus"
+            },
+            "gender": "female",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "link_information",
+                "name": "Link the conflicting playbill records",
+                "kind": "link_information",
+                "target": 3
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "information",
+            "negotiation": true
+          }
+        }
+      },
+      {
+        "id": "the_porcelain_solo",
+        "name": "The Porcelain Solo",
+        "story": "A fragile performer requests its first solo. Support its performance without taking the spotlight.",
+        "rank": 3,
+        "level": 47,
+        "size": 3,
+        "reward": 77,
+        "background": "marionette_theatre",
+        "difficulty": "normal",
+        "round_limit": 48,
+        "encounter": [
+          {
+            "name": "Anton Norwood",
+            "appearance": "An original fictional carnival performer called Anton Norwood, appearing in an alternate European world around 1900. a unique ceremonial theatrical mask attached as a supernatural motif without replacing intended anatomy. The scene evokes Prague. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 47,
+            "faction_id": "cursed_ones",
+            "archetype": "marionette_performer",
+            "subtype": "cursed_ones_mask_bound",
+            "form": "Mask-Bound — stage form",
+            "groups": {
+              "troupe": "hollow_marionettes"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "Robin Dawson",
+            "appearance": "An original fictional carnival performer called Robin Dawson, appearing in an alternate European world around 1900. elegant tailored velvet formalwear and modest original jewelry. The scene evokes Prague. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 47,
+            "faction_id": "humans",
+            "archetype": "clockwork_artisan",
+            "subtype": "humans_aristocrat",
+            "form": "Aristocrat — stage form",
+            "groups": {
+              "troupe": "hollow_marionettes"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "The Plum Wooden Dancer 5",
+            "appearance": "An original fictional carnival performer called The Plum Wooden Dancer 5, appearing in an alternate European world around 1900. glazed white porcelain segmented limbs with delicate painted features. The scene evokes Prague. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 46,
+            "faction_id": "living_marionettes",
+            "archetype": "prop_master",
+            "subtype": "living_marionettes_porcelain_marionette",
+            "form": "Porcelain Marionette — stage form",
+            "groups": {
+              "troupe": "hollow_marionettes"
+            },
+            "gender": "male",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "rating_at_least",
+                "name": "Sustain the audience applause",
+                "kind": "rating_at_least",
+                "target": 39,
+                "rounds": 2
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "social"
+          }
+        }
+      },
+      {
+        "id": "mistress_of_the_forgotten_strings",
+        "name": "Mistress of the Forgotten Strings",
+        "story": "The puppeteer tries to return independent marionettes to their old assigned roles.",
+        "rank": 4,
+        "level": 49,
+        "size": 3,
+        "reward": 80,
+        "background": "marionette_theatre",
+        "difficulty": "normal",
+        "round_limit": 60,
+        "encounter": [
+          {
+            "name": "Mistress of Strings",
+            "appearance": "An original fictional carnival performer called Mistress of Strings, appearing in an alternate European world around 1900. soft stitched velvet construction and expressive embroidered face. The scene evokes Prague. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 49,
+            "faction_id": "living_marionettes",
+            "archetype": "puppeteer",
+            "subtype": "living_marionettes_velvet_glove_puppet",
+            "form": "Velvet Glove Puppet — stage form",
+            "groups": {
+              "troupe": "hollow_marionettes"
+            },
+            "gender": "male",
+            "resistances": {
+              "arcane": 0.15,
+              "physical": -0.08
+            }
+          },
+          {
+            "name": "Edmond Lark",
+            "appearance": "An original fictional carnival performer called Edmond Lark, appearing in an alternate European world around 1900. period stage attire and subtly luminous perpetual performance markings. The scene evokes Prague. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 49,
+            "faction_id": "cursed_ones",
+            "archetype": "marionette_performer",
+            "subtype": "cursed_ones_eternally_performing",
+            "form": "Eternally Performing — stage form",
+            "groups": {
+              "troupe": "hollow_marionettes"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "Yvonne Farr",
+            "appearance": "An original fictional carnival performer called Yvonne Farr, appearing in an alternate European world around 1900. layered period travelling attire with expressive stage costume detail. The scene evokes Prague. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 48,
+            "faction_id": "humans",
+            "archetype": "clockwork_artisan",
+            "subtype": "humans_travelling_performer",
+            "form": "Travelling Performer — stage form",
+            "groups": {
+              "troupe": "hollow_marionettes"
+            },
+            "gender": "female",
+            "resistances": {}
+          }
+        ],
+        "boss": {
+          "id": "boss_mistress_strings",
+          "name": "Mistress of Strings",
+          "color": "#d3c295",
+          "hp_factor": 1.54,
+          "attack_factor": 1.01,
+          "phases": [
+            {
+              "name": "Guest Appearance",
+              "description": "A temporary original reflection or puppet guest appears; its lifetime and actions are capped.",
+              "telegraph": "A temporary original reflection or puppet guest appears; its lifetime and actions are capped.",
+              "threshold": 1,
+              "mechanic": "summon",
+              "power": 1,
+              "defense": 1.11,
+              "attack": 0.98,
+              "initiative": 1.0,
+              "summon": "carnival_marionette"
+            },
+            {
+              "name": "Hold the Cue",
+              "description": "One action opportunity is delayed; inexpensive actions remain possible.",
+              "telegraph": "One action opportunity is delayed; inexpensive actions remain possible.",
+              "threshold": 0.73,
+              "mechanic": "drain",
+              "power": 1,
+              "defense": 1.06,
+              "attack": 1.02,
+              "initiative": 1.02
+            },
+            {
+              "name": "Guest Appearance",
+              "description": "A temporary original reflection or puppet guest appears; its lifetime and actions are capped.",
+              "telegraph": "A temporary original reflection or puppet guest appears; its lifetime and actions are capped.",
+              "threshold": 0.46,
+              "mechanic": "summon",
+              "power": 1,
+              "defense": 1.01,
+              "attack": 1.05,
+              "initiative": 1.04,
+              "summon": "carnival_marionette"
+            },
+            {
+              "name": "Dimmed Spotlight",
+              "description": "A brief disruption alters performance readiness.",
+              "telegraph": "A brief disruption alters performance readiness.",
+              "threshold": 0.24,
+              "mechanic": "debuff",
+              "power": 1,
+              "defense": 0.95,
+              "attack": 1.09,
+              "initiative": 1.06,
+              "status": "shadowbound"
+            }
+          ],
+          "set_id": "boss_mistress_strings_set",
+          "set_name": "Mistress of Strings Performance Collection"
+        }
+      }
+    ]
+  },
+  {
+    "id": "midnight_in_the_menagerie",
+    "name": "Midnight in the Menagerie",
+    "story": "The midnight performers are not beasts to be controlled; some simply want a quieter audience.",
+    "background": "lantern_village",
+    "color": "#ffd996",
+    "missions": [
+      {
+        "id": "an_oracle_s_umbrella",
+        "name": "An Oracle’s Umbrella",
+        "story": "A fortune teller asks the troupe for a shared show during a rain delay.",
+        "rank": 4,
+        "level": 51,
+        "size": 3,
+        "reward": 83,
+        "background": "lantern_village",
+        "difficulty": "hard",
+        "round_limit": 60,
+        "encounter": [
+          {
+            "name": "The Silver Wonder Figure 6",
+            "appearance": "An original fictional carnival performer called The Silver Wonder Figure 6, appearing in an alternate European world around 1900. layered translucent gauze-like projection and floating luminous edges. The scene evokes Lantern Village. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 51,
+            "faction_id": "illusionborn",
+            "archetype": "fortune_teller",
+            "subtype": "illusionborn_gauze_mirage",
+            "form": "Gauze Mirage — stage form",
+            "groups": {
+              "troupe": "whispering_oracle"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Golden Living Visage 6",
+            "appearance": "An original fictional carnival performer called The Golden Living Visage 6, appearing in an alternate European world around 1900. floating textile-covered mask with ribbon-like trailing decorative edges. The scene evokes Lantern Village. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 51,
+            "faction_id": "living_masks",
+            "archetype": "spirit_medium",
+            "subtype": "living_masks_silk_half_mask",
+            "form": "Silk Half Mask — stage form",
+            "groups": {
+              "troupe": "whispering_oracle"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "The Crimson Glass Double 6",
+            "appearance": "An original fictional carnival performer called The Crimson Glass Double 6, appearing in an alternate European world around 1900. crisp beveled mirror fragments with carefully articulated mirrored facial shape. The scene evokes Lantern Village. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 50,
+            "faction_id": "mirrorborn",
+            "archetype": "storyteller",
+            "subtype": "mirrorborn_beveled_visage",
+            "form": "Beveled Visage — stage form",
+            "groups": {
+              "troupe": "whispering_oracle"
+            },
+            "gender": "male",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "influence_at_least",
+                "name": "Reach voluntary troupe agreement",
+                "kind": "influence_at_least",
+                "target": 5
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "negotiation",
+            "negotiation": true
+          }
+        }
+      },
+      {
+        "id": "the_candle_that_sings",
+        "name": "The Candle That Sings",
+        "story": "A friendly wax spirit offers a decorative candle case for the cabinet.",
+        "rank": 4,
+        "level": 53,
+        "size": 3,
+        "reward": 86,
+        "background": "fortune_teller_caravan",
+        "difficulty": "hard",
+        "round_limit": 60,
+        "encounter": [
+          {
+            "name": "The Lemon Lantern Ghost 6",
+            "appearance": "An original fictional carnival performer called The Lemon Lantern Ghost 6, appearing in an alternate European world around 1900. a spectral layered curtain-like body with a distinct bright outline. The scene evokes Lantern Village. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 53,
+            "faction_id": "specters",
+            "archetype": "spirit_medium",
+            "subtype": "specters_curtain_shade",
+            "form": "Curtain Shade — stage form",
+            "groups": {
+              "troupe": "whispering_oracle"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "Jules Farr",
+            "appearance": "An original fictional carnival performer called Jules Farr, appearing in an alternate European world around 1900. subtle violet reflected light in eyes and old-fashioned elegant attire. The scene evokes Lantern Village. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 53,
+            "faction_id": "vampires",
+            "archetype": "storyteller",
+            "subtype": "vampires_twilight_host",
+            "form": "Twilight Host — stage form",
+            "groups": {
+              "troupe": "whispering_oracle"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Azure Wax Guest 6",
+            "appearance": "An original fictional carnival performer called The Azure Wax Guest 6, appearing in an alternate European world around 1900. softly sculpted wax body with layered solid droplets and warm internal light. The scene evokes Lantern Village. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 52,
+            "faction_id": "candle_spirits",
+            "archetype": "mentalist",
+            "subtype": "candle_spirits_wax_entity",
+            "form": "Wax Entity — stage form",
+            "groups": {
+              "troupe": "whispering_oracle"
+            },
+            "gender": "female",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "secure_item",
+                "name": "Recover the chosen keepsake",
+                "kind": "secure_item",
+                "target": 1
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "information",
+            "negotiation": true
+          }
+        }
+      },
+      {
+        "id": "the_midnight_guest_list",
+        "name": "The Midnight Guest List",
+        "story": "Three mysterious performers name different theatres where they last appeared.",
+        "rank": 4,
+        "level": 55,
+        "size": 3,
+        "reward": 89,
+        "background": "abandoned_theatre",
+        "difficulty": "hard",
+        "round_limit": 60,
+        "encounter": [
+          {
+            "name": "The Cobalt Wonder Figure 6",
+            "appearance": "An original fictional carnival performer called The Cobalt Wonder Figure 6, appearing in an alternate European world around 1900. animated luminous geometric planes with a visibly impossible body. The scene evokes The Abandoned Theatre. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 55,
+            "faction_id": "illusionborn",
+            "archetype": "marionette_performer",
+            "subtype": "illusionborn_manifested_illusion",
+            "form": "Manifested Illusion — stage form",
+            "groups": {
+              "troupe": "midnight_menagerie"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Coral Living Visage 6",
+            "appearance": "An original fictional carnival performer called The Coral Living Visage 6, appearing in an alternate European world around 1900. a carved floating wooden theatrical mask, expressive relief and engraved edge. The scene evokes The Abandoned Theatre. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 55,
+            "faction_id": "living_masks",
+            "archetype": "shadow_performer",
+            "subtype": "living_masks_wooden_mask",
+            "form": "Wooden Mask — stage form",
+            "groups": {
+              "troupe": "midnight_menagerie"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "The Mint Glass Double 6",
+            "appearance": "An original fictional carnival performer called The Mint Glass Double 6, appearing in an alternate European world around 1900. seamless bright silver mirror planes and reflective contours. The scene evokes The Abandoned Theatre. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 54,
+            "faction_id": "mirrorborn",
+            "archetype": "spirit_medium",
+            "subtype": "mirrorborn_silver_reflection",
+            "form": "Silver Reflection — stage form",
+            "groups": {
+              "troupe": "midnight_menagerie"
+            },
+            "gender": "male",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "link_information",
+                "name": "Link the conflicting playbill records",
+                "kind": "link_information",
+                "target": 3
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "information",
+            "negotiation": true
+          }
+        }
+      },
+      {
+        "id": "the_lantern_path",
+        "name": "The Lantern Path",
+        "story": "Guide the cast through a sequence of fictional moving shadows without leaving anyone behind.",
+        "rank": 4,
+        "level": 57,
+        "size": 4,
+        "reward": 92,
+        "background": "lantern_village",
+        "difficulty": "hard",
+        "round_limit": 60,
+        "encounter": [
+          {
+            "name": "The Magenta Stage Shade 6",
+            "appearance": "An original fictional carnival performer called The Magenta Stage Shade 6, appearing in an alternate European world around 1900. black cut-paper-like silhouette with layered translucent edges. The scene evokes Lantern Village. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 57,
+            "faction_id": "shadowborn",
+            "archetype": "mentalist",
+            "subtype": "shadowborn_silhouette_being",
+            "form": "Silhouette Being — stage form",
+            "groups": {
+              "troupe": "whispering_oracle"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "The Plum Lantern Ghost 6",
+            "appearance": "An original fictional carnival performer called The Plum Lantern Ghost 6, appearing in an alternate European world around 1900. concentric warm amber ethereal glow and a floating translucent silhouette. The scene evokes Lantern Village. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 57,
+            "faction_id": "specters",
+            "archetype": "fortune_teller",
+            "subtype": "specters_lantern_spirit",
+            "form": "Lantern Spirit — stage form",
+            "groups": {
+              "troupe": "whispering_oracle"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "Elise Rowan",
+            "appearance": "An original fictional carnival performer called Elise Rowan, appearing in an alternate European world around 1900. sophisticated burgundy velvet and fine pointed features. The scene evokes Lantern Village. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 56,
+            "faction_id": "vampires",
+            "archetype": "spirit_medium",
+            "subtype": "vampires_velvet_court",
+            "form": "Velvet Court — stage form",
+            "groups": {
+              "troupe": "whispering_oracle"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "The Blueglass Wax Guest 6",
+            "appearance": "An original fictional carnival performer called The Blueglass Wax Guest 6, appearing in an alternate European world around 1900. ethereal flame-like ribbon forms with bright central glow. The scene evokes Lantern Village. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 56,
+            "faction_id": "candle_spirits",
+            "archetype": "storyteller",
+            "subtype": "candle_spirits_flame_apparition",
+            "form": "Flame Apparition — stage form",
+            "groups": {
+              "troupe": "whispering_oracle"
+            },
+            "gender": "male",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "survive",
+                "name": "Endure the programmed stage interval",
+                "kind": "survive",
+                "target": 4
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "general"
+          }
+        }
+      },
+      {
+        "id": "the_creature_in_the_wings",
+        "name": "The Creature in the Wings",
+        "story": "A frightened prop guardian challenges the troupe when it reaches the forgotten stage.",
+        "rank": 4,
+        "level": 59,
+        "size": 4,
+        "reward": 95,
+        "background": "abandoned_theatre",
+        "difficulty": "hard",
+        "round_limit": 60,
+        "encounter": [
+          {
+            "name": "The Creature in the Wings",
+            "appearance": "An original fictional carnival performer called The Creature in the Wings, appearing in an alternate European world around 1900. a cluster of intertwined black flowing bands and no human head. The scene evokes The Abandoned Theatre. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 59,
+            "faction_id": "shadowborn",
+            "archetype": "shadow_performer",
+            "subtype": "shadowborn_night_ribbon",
+            "form": "Night Ribbon — stage form",
+            "groups": {
+              "troupe": "midnight_menagerie"
+            },
+            "gender": "female",
+            "resistances": {
+              "shadow": 0.15,
+              "physical": -0.08
+            }
+          },
+          {
+            "name": "The Velvet Wonder Figure 7",
+            "appearance": "An original fictional carnival performer called The Velvet Wonder Figure 7, appearing in an alternate European world around 1900. partly transparent floating theatrical projection with layered edges. The scene evokes The Abandoned Theatre. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 59,
+            "faction_id": "illusionborn",
+            "archetype": "mask_weaver",
+            "subtype": "illusionborn_phantom_figure",
+            "form": "Phantom Figure — stage form",
+            "groups": {
+              "troupe": "midnight_menagerie"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "The Indigo Living Visage 7",
+            "appearance": "An original fictional carnival performer called The Indigo Living Visage 7, appearing in an alternate European world around 1900. original decorated floating theatrical shell with fine filigree. The scene evokes The Abandoned Theatre. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 58,
+            "faction_id": "living_masks",
+            "archetype": "marionette_performer",
+            "subtype": "living_masks_venetian_mask",
+            "form": "Venetian Mask — stage form",
+            "groups": {
+              "troupe": "midnight_menagerie"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Pastel Glass Double 7",
+            "appearance": "An original fictional carnival performer called The Pastel Glass Double 7, appearing in an alternate European world around 1900. separate geometric reflective glass segments arranged into a coherent body. The scene evokes The Abandoned Theatre. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 58,
+            "faction_id": "mirrorborn",
+            "archetype": "shadow_performer",
+            "subtype": "mirrorborn_fractured_reflection",
+            "form": "Fractured Reflection — stage form",
+            "groups": {
+              "troupe": "midnight_menagerie"
+            },
+            "gender": "female",
+            "resistances": {}
+          }
+        ],
+        "boss": {
+          "id": "boss_creature_wings",
+          "name": "The Creature in the Wings",
+          "color": "#b3a5cc",
+          "hp_factor": 1.42,
+          "attack_factor": 0.9,
+          "phases": [
+            {
+              "name": "Theatrical Wave",
+              "description": "A finite imaginative stage pulse reaches the performers.",
+              "telegraph": "A finite imaginative stage pulse reaches the performers.",
+              "threshold": 1,
+              "mechanic": "pulse",
+              "power": 0.065,
+              "defense": 1.11,
+              "attack": 0.98,
+              "initiative": 1.0,
+              "damage_type": "shadow"
+            },
+            {
+              "name": "New Act",
+              "description": "Temporary effects are cleared; permanent learning and possessions remain untouched.",
+              "telegraph": "Temporary effects are cleared; permanent learning and possessions remain untouched.",
+              "threshold": 0.62,
+              "mechanic": "purge",
+              "power": 1,
+              "defense": 1.06,
+              "attack": 1.02,
+              "initiative": 1.02
+            },
+            {
+              "name": "Shadowed Interlude",
+              "description": "A short stage condition applies a limited negative effect.",
+              "telegraph": "A short stage condition applies a limited negative effect.",
+              "threshold": 0.28,
+              "mechanic": "pulse_debuff",
+              "power": 0.065,
+              "defense": 1.01,
+              "attack": 1.05,
+              "initiative": 1.04,
+              "damage_type": "shadow",
+              "status": "mesmerized"
+            }
+          ],
+          "set_id": "boss_creature_wings_set",
+          "set_name": "The Creature in the Wings Performance Collection"
+        }
+      }
+    ]
+  },
+  {
+    "id": "the_forgotten_theatre",
+    "name": "The Forgotten Theatre",
+    "story": "Edinburgh’s candlelit playhouse preserves programmes from performances nobody remembers attending.",
+    "background": "edinburgh",
+    "color": "#d7b1ac",
+    "missions": [
+      {
+        "id": "a_ticket_for_yesterday",
+        "name": "A Ticket for Yesterday",
+        "story": "A ghostly usher offers a cancelled ticket to an invented play that never premiered.",
+        "rank": 4,
+        "level": 61,
+        "size": 4,
+        "reward": 98,
+        "background": "edinburgh",
+        "difficulty": "hard",
+        "round_limit": 60,
+        "encounter": [
+          {
+            "name": "The Golden Living Visage 7",
+            "appearance": "An original fictional carnival performer called The Golden Living Visage 7, appearing in an alternate European world around 1900. a carved floating wooden theatrical mask, expressive relief and engraved edge. The scene evokes Edinburgh. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 61,
+            "faction_id": "living_masks",
+            "archetype": "spirit_medium",
+            "subtype": "living_masks_wooden_mask",
+            "form": "Wooden Mask — stage form",
+            "groups": {
+              "troupe": "candlelight_theatre"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "The Crimson Painted Figure 7",
+            "appearance": "An original fictional carnival performer called The Crimson Painted Figure 7, appearing in an alternate European world around 1900. hand-painted delicate ceramic ornament on solid glossy surface. The scene evokes Edinburgh. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 61,
+            "faction_id": "porcelain_folk",
+            "archetype": "stage_actor",
+            "subtype": "porcelain_folk_painted_figure",
+            "form": "Painted Figure — stage form",
+            "groups": {
+              "troupe": "candlelight_theatre"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "Dora Fenn",
+            "appearance": "An original fictional carnival performer called Dora Fenn, appearing in an alternate European world around 1900. faded period stage costume, gently translucent edges and a wistful expression. The scene evokes Edinburgh. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 60,
+            "faction_id": "revenants",
+            "archetype": "storyteller",
+            "subtype": "revenants_forgotten_performer",
+            "form": "Forgotten Performer — stage form",
+            "groups": {
+              "troupe": "candlelight_theatre"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "The Mercury Stage Shade 7",
+            "appearance": "An original fictional carnival performer called The Mercury Stage Shade 7, appearing in an alternate European world around 1900. black cut-paper-like silhouette with layered translucent edges. The scene evokes Edinburgh. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 60,
+            "faction_id": "shadowborn",
+            "archetype": "stage_actor",
+            "subtype": "shadowborn_silhouette_being",
+            "form": "Silhouette Being — stage form",
+            "groups": {
+              "troupe": "candlelight_theatre"
+            },
+            "gender": "male",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "secure_item",
+                "name": "Recover the chosen keepsake",
+                "kind": "secure_item",
+                "target": 1
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "information",
+            "negotiation": true
+          }
+        }
+      },
+      {
+        "id": "the_music_box_s_memory",
+        "name": "The Music Box’s Memory",
+        "story": "Match the imagined programme symbols on a mysterious music box to its archived note.",
+        "rank": 4,
+        "level": 63,
+        "size": 4,
+        "reward": 101,
+        "background": "curiosity_cabinet",
+        "difficulty": "hard",
+        "round_limit": 60,
+        "encounter": [
+          {
+            "name": "Jules Aster",
+            "appearance": "An original fictional carnival performer called Jules Aster, appearing in an alternate European world around 1900. sophisticated burgundy velvet and fine pointed features. The scene evokes Edinburgh. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 63,
+            "faction_id": "vampires",
+            "archetype": "mask_weaver",
+            "subtype": "vampires_velvet_court",
+            "form": "Velvet Court — stage form",
+            "groups": {
+              "troupe": "candlelight_theatre"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Azure Wax Guest 7",
+            "appearance": "An original fictional carnival performer called The Azure Wax Guest 7, appearing in an alternate European world around 1900. ethereal flame-like ribbon forms with bright central glow. The scene evokes Edinburgh. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 63,
+            "faction_id": "candle_spirits",
+            "archetype": "storyteller",
+            "subtype": "candle_spirits_flame_apparition",
+            "form": "Flame Apparition — stage form",
+            "groups": {
+              "troupe": "candlelight_theatre"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "Hector Raven",
+            "appearance": "An original fictional carnival performer called Hector Raven, appearing in an alternate European world around 1900. a unique ceremonial theatrical mask attached as a supernatural motif without replacing intended anatomy. The scene evokes Edinburgh. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 62,
+            "faction_id": "cursed_ones",
+            "archetype": "stage_actor",
+            "subtype": "cursed_ones_mask_bound",
+            "form": "Mask-Bound — stage form",
+            "groups": {
+              "troupe": "candlelight_theatre"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Ivory Dream Dancer 7",
+            "appearance": "An original fictional carnival performer called The Ivory Dream Dancer 7, appearing in an alternate European world around 1900. floating layered dream fragments and asymmetric shape. The scene evokes Edinburgh. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 62,
+            "faction_id": "dreamlings",
+            "archetype": "spirit_medium",
+            "subtype": "dreamlings_surreal_apparition",
+            "form": "Surreal Apparition — stage form",
+            "groups": {
+              "troupe": "candlelight_theatre"
+            },
+            "gender": "female",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "solve_technical",
+                "name": "Resolve the symbolic stage puzzle",
+                "kind": "solve_technical",
+                "target": 4
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "information",
+            "negotiation": true
+          }
+        }
+      },
+      {
+        "id": "empty_seats_full_applause",
+        "name": "Empty Seats, Full Applause",
+        "story": "Perform a new act for the living spectators and their shy spectral neighbours.",
+        "rank": 5,
+        "level": 65,
+        "size": 4,
+        "reward": 104,
+        "background": "abandoned_theatre",
+        "difficulty": "hard",
+        "round_limit": 60,
+        "encounter": [
+          {
+            "name": "The Coral Painted Figure 7",
+            "appearance": "An original fictional carnival performer called The Coral Painted Figure 7, appearing in an alternate European world around 1900. sculpted statuelike posture and polished mineral appearance. The scene evokes The Abandoned Theatre. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 65,
+            "faction_id": "porcelain_folk",
+            "archetype": "mask_weaver",
+            "subtype": "porcelain_folk_enchanted_statue",
+            "form": "Enchanted Statue — stage form",
+            "groups": {
+              "troupe": "midnight_menagerie"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "Oskar Fenn",
+            "appearance": "An original fictional carnival performer called Oskar Fenn, appearing in an alternate European world around 1900. warm luminescent motifs and slightly weathered features. The scene evokes The Abandoned Theatre. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 65,
+            "faction_id": "revenants",
+            "archetype": "spirit_medium",
+            "subtype": "revenants_lantern_wanderer",
+            "form": "Lantern Wanderer — stage form",
+            "groups": {
+              "troupe": "midnight_menagerie"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Cyan Stage Shade 7",
+            "appearance": "An original fictional carnival performer called The Cyan Stage Shade 7, appearing in an alternate European world around 1900. flowing dark theatrical ribbon body with luminous profile. The scene evokes The Abandoned Theatre. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 64,
+            "faction_id": "shadowborn",
+            "archetype": "mask_weaver",
+            "subtype": "shadowborn_umbral_performer",
+            "form": "Umbral Performer — stage form",
+            "groups": {
+              "troupe": "midnight_menagerie"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "The Fuchsia Lantern Ghost 7",
+            "appearance": "An original fictional carnival performer called The Fuchsia Lantern Ghost 7, appearing in an alternate European world around 1900. soft pale vapor trails and a visibly incomplete floating body. The scene evokes The Abandoned Theatre. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 64,
+            "faction_id": "specters",
+            "archetype": "marionette_performer",
+            "subtype": "specters_wandering_apparition",
+            "form": "Wandering Apparition — stage form",
+            "groups": {
+              "troupe": "midnight_menagerie"
+            },
+            "gender": "male",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "rating_at_least",
+                "name": "Sustain the audience applause",
+                "kind": "rating_at_least",
+                "target": 41,
+                "rounds": 3
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "social"
+          }
+        }
+      },
+      {
+        "id": "a_rescue_behind_the_curtain",
+        "name": "A Rescue Behind the Curtain",
+        "story": "Keep a lost actor’s imaginary exit route open through a limited stage interval.",
+        "rank": 5,
+        "level": 67,
+        "size": 4,
+        "reward": 107,
+        "background": "edinburgh",
+        "difficulty": "hard",
+        "round_limit": 60,
+        "encounter": [
+          {
+            "name": "The Plum Stage Shade 7",
+            "appearance": "An original fictional carnival performer called The Plum Stage Shade 7, appearing in an alternate European world around 1900. curved moving dark wisps around a distinct unlit core. The scene evokes Edinburgh. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 67,
+            "faction_id": "shadowborn",
+            "archetype": "stage_actor",
+            "subtype": "shadowborn_living_shadow",
+            "form": "Living Shadow — stage form",
+            "groups": {
+              "troupe": "candlelight_theatre"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Copperlight Lantern Ghost 7",
+            "appearance": "An original fictional carnival performer called The Copperlight Lantern Ghost 7, appearing in an alternate European world around 1900. diaphanous stage-curtain-like layers around a ghostly spectral core. The scene evokes Edinburgh. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 67,
+            "faction_id": "specters",
+            "archetype": "spirit_medium",
+            "subtype": "specters_theatre_ghost",
+            "form": "Theatre Ghost — stage form",
+            "groups": {
+              "troupe": "candlelight_theatre"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "Arturo Carter",
+            "appearance": "An original fictional carnival performer called Arturo Carter, appearing in an alternate European world around 1900. restrained pale complexion, subtle supernatural eyes, weathered stage coat. The scene evokes Edinburgh. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 66,
+            "faction_id": "vampires",
+            "archetype": "mask_weaver",
+            "subtype": "vampires_pale_wanderer",
+            "form": "Pale Wanderer — stage form",
+            "groups": {
+              "troupe": "candlelight_theatre"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Copper Wax Guest 8",
+            "appearance": "An original fictional carnival performer called The Copper Wax Guest 8, appearing in an alternate European world around 1900. visible vessel-like luminous center suspended in warm ethereal contours. The scene evokes Edinburgh. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 66,
+            "faction_id": "candle_spirits",
+            "archetype": "storyteller",
+            "subtype": "candle_spirits_lantern_being",
+            "form": "Lantern Being — stage form",
+            "groups": {
+              "troupe": "candlelight_theatre"
+            },
+            "gender": "female",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "survive",
+                "name": "Endure the programmed stage interval",
+                "kind": "survive",
+                "target": 5
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "general"
+          }
+        }
+      },
+      {
+        "id": "the_clockwork_encore",
+        "name": "The Clockwork Encore",
+        "story": "A gigantic mechanical artist rehearses in fixed finite cycles and awaits a new final cue.",
+        "rank": 5,
+        "level": 69,
+        "size": 4,
+        "reward": 110,
+        "background": "budapest",
+        "difficulty": "hard",
+        "round_limit": 60,
+        "encounter": [
+          {
+            "name": "The Clockwork Colossus",
+            "appearance": "An original fictional carnival performer called The Clockwork Colossus, appearing in an alternate European world around 1900. original unlabeled clocklike engraved face with metal articulated torso. The scene evokes Budapest. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 69,
+            "faction_id": "automata",
+            "archetype": "clockwork_artisan",
+            "subtype": "automata_clockface_attendant",
+            "form": "Clockface Attendant — stage form",
+            "groups": {
+              "troupe": "clockwork_circus"
+            },
+            "gender": "male",
+            "resistances": {
+              "mechanical": 0.15,
+              "physical": -0.08
+            }
+          },
+          {
+            "name": "The Indigo Wooden Dancer 8",
+            "appearance": "An original fictional carnival performer called The Indigo Wooden Dancer 8, appearing in an alternate European world around 1900. flat wooden planes, richly painted geometric stage pattern and articulated rod joints. The scene evokes Budapest. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 69,
+            "faction_id": "living_marionettes",
+            "archetype": "prop_master",
+            "subtype": "living_marionettes_painted_rod_puppet",
+            "form": "Painted Rod Puppet — stage form",
+            "groups": {
+              "troupe": "clockwork_circus"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Pastel Glass Double 8",
+            "appearance": "An original fictional carnival performer called The Pastel Glass Double 8, appearing in an alternate European world around 1900. distressed antique mirror patina, intact reflective anatomy. The scene evokes Budapest. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 68,
+            "faction_id": "mirrorborn",
+            "archetype": "prop_master",
+            "subtype": "mirrorborn_antiqued_silver",
+            "form": "Antiqued Silver — stage form",
+            "groups": {
+              "troupe": "clockwork_circus"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "The Silver Painted Figure 8",
+            "appearance": "An original fictional carnival performer called The Silver Painted Figure 8, appearing in an alternate European world around 1900. gold-painted ornamental seams on warm ivory porcelain. The scene evokes Budapest. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 68,
+            "faction_id": "porcelain_folk",
+            "archetype": "stage_technician",
+            "subtype": "porcelain_folk_gilt_figurine",
+            "form": "Gilt Figurine — stage form",
+            "groups": {
+              "troupe": "clockwork_circus"
+            },
+            "gender": "male",
+            "resistances": {}
+          }
+        ],
+        "boss": {
+          "id": "boss_clockwork_colossus",
+          "name": "The Clockwork Colossus",
+          "color": "#cfba8d",
+          "hp_factor": 1.46,
+          "attack_factor": 0.94,
+          "phases": [
+            {
+              "name": "Velvet Barrier",
+              "description": "A finite protective stage curtain appears.",
+              "telegraph": "A finite protective stage curtain appears.",
+              "threshold": 1,
+              "mechanic": "shield",
+              "power": 0.09,
+              "defense": 1.11,
+              "attack": 0.98,
+              "initiative": 1.0,
+              "entry_shield": 0.06
+            },
+            {
+              "name": "Makeup Interval",
+              "description": "A finite fraction of the boss’s readiness returns.",
+              "telegraph": "A finite fraction of the boss’s readiness returns.",
+              "threshold": 0.73,
+              "mechanic": "repair",
+              "power": 0.05,
+              "defense": 1.06,
+              "attack": 1.02,
+              "initiative": 1.02
+            },
+            {
+              "name": "Unexpected Cue",
+              "description": "An abstract theatrical pulse briefly reduces a performer’s action opportunities.",
+              "telegraph": "An abstract theatrical pulse briefly reduces a performer’s action opportunities.",
+              "threshold": 0.46,
+              "mechanic": "feedback",
+              "power": 0.065,
+              "defense": 1.01,
+              "attack": 1.05,
+              "initiative": 1.04,
+              "damage_type": "mechanical"
+            },
+            {
+              "name": "Theatrical Wave",
+              "description": "A finite imaginative stage pulse reaches the performers.",
+              "telegraph": "A finite imaginative stage pulse reaches the performers.",
+              "threshold": 0.24,
+              "mechanic": "pulse",
+              "power": 0.065,
+              "defense": 0.95,
+              "attack": 1.09,
+              "initiative": 1.06,
+              "damage_type": "mechanical"
+            }
+          ],
+          "set_id": "boss_clockwork_colossus_set",
+          "set_name": "The Clockwork Colossus Performance Collection"
+        }
+      }
+    ]
+  },
+  {
+    "id": "city_of_the_black_lanterns",
+    "name": "City of the Black Lanterns",
+    "story": "Beyond a market caravan, a wholly imaginary city of shadows invites the visitors to its festival.",
+    "background": "amsterdam",
+    "color": "#edb78a",
+    "missions": [
+      {
+        "id": "a_caravan_s_quiet_invitation",
+        "name": "A Caravan’s Quiet Invitation",
+        "story": "A travelling troupe offers a joint festival but cannot agree about its programme.",
+        "rank": 5,
+        "level": 71,
+        "size": 4,
+        "reward": 113,
+        "background": "amsterdam",
+        "difficulty": "hard",
+        "round_limit": 60,
+        "encounter": [
+          {
+            "name": "Yvonne Penn",
+            "appearance": "An original fictional carnival performer called Yvonne Penn, appearing in an alternate European world around 1900. layered period travelling attire with expressive stage costume detail. The scene evokes Amsterdam. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 71,
+            "faction_id": "humans",
+            "archetype": "stage_actor",
+            "subtype": "humans_travelling_performer",
+            "form": "Travelling Performer — stage form",
+            "groups": {
+              "troupe": "wandering_performers"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "Victor Norwood",
+            "appearance": "An original fictional carnival performer called Victor Norwood, appearing in an alternate European world around 1900. cheerful colorful original fairground clothes and practical stage posture. The scene evokes Amsterdam. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 71,
+            "faction_id": "humans",
+            "archetype": "stage_actor",
+            "subtype": "humans_fairground_regular",
+            "form": "Fairground Regular — stage form",
+            "groups": {
+              "troupe": "wandering_performers"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "Celia Dawson",
+            "appearance": "An original fictional carnival performer called Celia Dawson, appearing in an alternate European world around 1900. a practical waistcoat or apron and a small decorative stage accessory. The scene evokes Amsterdam. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 70,
+            "faction_id": "humans",
+            "archetype": "clown",
+            "subtype": "humans_backstage_worker",
+            "form": "Backstage Worker — stage form",
+            "groups": {
+              "troupe": "wandering_performers"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "Andre Harlow",
+            "appearance": "An original fictional carnival performer called Andre Harlow, appearing in an alternate European world around 1900. understated theatrical attire for bright outdoor performances. The scene evokes Amsterdam. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 70,
+            "faction_id": "humans",
+            "archetype": "harlequin",
+            "subtype": "humans_promenade_artist",
+            "form": "Promenade Artist — stage form",
+            "groups": {
+              "troupe": "wandering_performers"
+            },
+            "gender": "male",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "influence_at_least",
+                "name": "Reach voluntary troupe agreement",
+                "kind": "influence_at_least",
+                "target": 6
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "negotiation",
+            "negotiation": true
+          }
+        }
+      },
+      {
+        "id": "the_shadow_s_own_hat",
+        "name": "The Shadow’s Own Hat",
+        "story": "An independent silhouette lends its symbolic costume emblem for restoration.",
+        "rank": 5,
+        "level": 73,
+        "size": 4,
+        "reward": 116,
+        "background": "shadow_theatre",
+        "difficulty": "hard",
+        "round_limit": 60,
+        "encounter": [
+          {
+            "name": "The Azure Wax Guest 8",
+            "appearance": "An original fictional carnival performer called The Azure Wax Guest 8, appearing in an alternate European world around 1900. softly sculpted wax body with layered solid droplets and warm internal light. The scene evokes The Mirror Realm. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 73,
+            "faction_id": "candle_spirits",
+            "archetype": "shadow_performer",
+            "subtype": "candle_spirits_wax_entity",
+            "form": "Wax Entity — stage form",
+            "groups": {
+              "troupe": "black_lantern_company"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "Hector Merrick",
+            "appearance": "An original fictional carnival performer called Hector Merrick, appearing in an alternate European world around 1900. an original theatrical relic integrated in glowing ornamental shapes. The scene evokes The Mirror Realm. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 73,
+            "faction_id": "cursed_ones",
+            "archetype": "mirror_illusionist",
+            "subtype": "cursed_ones_relic_bound",
+            "form": "Relic-Bound — stage form",
+            "groups": {
+              "troupe": "black_lantern_company"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Ivory Dream Dancer 8",
+            "appearance": "An original fictional carnival performer called The Ivory Dream Dancer 8, appearing in an alternate European world around 1900. soft glowing pastel geometric body with an impossible expressive silhouette. The scene evokes The Mirror Realm. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 72,
+            "faction_id": "dreamlings",
+            "archetype": "illusionist",
+            "subtype": "dreamlings_luminous_dream_form",
+            "form": "Luminous Dream Form — stage form",
+            "groups": {
+              "troupe": "black_lantern_company"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "The Cobalt Wonder Figure 8",
+            "appearance": "An original fictional carnival performer called The Cobalt Wonder Figure 8, appearing in an alternate European world around 1900. animated luminous geometric planes with a visibly impossible body. The scene evokes The Mirror Realm. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 72,
+            "faction_id": "illusionborn",
+            "archetype": "spirit_medium",
+            "subtype": "illusionborn_manifested_illusion",
+            "form": "Manifested Illusion — stage form",
+            "groups": {
+              "troupe": "black_lantern_company"
+            },
+            "gender": "male",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "secure_item",
+                "name": "Recover the chosen keepsake",
+                "kind": "secure_item",
+                "target": 1
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "information",
+            "negotiation": true
+          }
+        }
+      },
+      {
+        "id": "black_glass_signals",
+        "name": "Black Glass Signals",
+        "story": "Set invented glass symbols into an agreed sequence to reveal a fictional festival programme.",
+        "rank": 5,
+        "level": 75,
+        "size": 4,
+        "reward": 119,
+        "background": "mirror_realm",
+        "difficulty": "hard",
+        "round_limit": 60,
+        "encounter": [
+          {
+            "name": "The Mint Glass Double 8",
+            "appearance": "An original fictional carnival performer called The Mint Glass Double 8, appearing in an alternate European world around 1900. seamless bright silver mirror planes and reflective contours. The scene evokes The Mirror Realm. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 75,
+            "faction_id": "mirrorborn",
+            "archetype": "mirror_illusionist",
+            "subtype": "mirrorborn_silver_reflection",
+            "form": "Silver Reflection — stage form",
+            "groups": {
+              "troupe": "black_lantern_company"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "Florence Norwood",
+            "appearance": "An original fictional carnival performer called Florence Norwood, appearing in an alternate European world around 1900. faded period stage costume, gently translucent edges and a wistful expression. The scene evokes The Mirror Realm. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 75,
+            "faction_id": "revenants",
+            "archetype": "illusionist",
+            "subtype": "revenants_forgotten_performer",
+            "form": "Forgotten Performer — stage form",
+            "groups": {
+              "troupe": "black_lantern_company"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "The Fuchsia Stage Shade 8",
+            "appearance": "An original fictional carnival performer called The Fuchsia Stage Shade 8, appearing in an alternate European world around 1900. black cut-paper-like silhouette with layered translucent edges. The scene evokes The Mirror Realm. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 74,
+            "faction_id": "shadowborn",
+            "archetype": "spirit_medium",
+            "subtype": "shadowborn_silhouette_being",
+            "form": "Silhouette Being — stage form",
+            "groups": {
+              "troupe": "black_lantern_company"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Magenta Lantern Ghost 8",
+            "appearance": "An original fictional carnival performer called The Magenta Lantern Ghost 8, appearing in an alternate European world around 1900. concentric warm amber ethereal glow and a floating translucent silhouette. The scene evokes The Mirror Realm. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 74,
+            "faction_id": "specters",
+            "archetype": "shadow_performer",
+            "subtype": "specters_lantern_spirit",
+            "form": "Lantern Spirit — stage form",
+            "groups": {
+              "troupe": "black_lantern_company"
+            },
+            "gender": "female",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "solve_technical",
+                "name": "Resolve the symbolic stage puzzle",
+                "kind": "solve_technical",
+                "target": 4
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "information",
+            "negotiation": true
+          }
+        }
+      },
+      {
+        "id": "the_lantern_parade",
+        "name": "The Lantern Parade",
+        "story": "Wait through the moving parade of miniature lights as the cast keeps its rhythm.",
+        "rank": 5,
+        "level": 77,
+        "size": 4,
+        "reward": 122,
+        "background": "shadow_theatre",
+        "difficulty": "hard",
+        "round_limit": 60,
+        "encounter": [
+          {
+            "name": "The Copperlight Wax Guest 8",
+            "appearance": "An original fictional carnival performer called The Copperlight Wax Guest 8, appearing in an alternate European world around 1900. ethereal flame-like ribbon forms with bright central glow. The scene evokes The Mirror Realm. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 77,
+            "faction_id": "candle_spirits",
+            "archetype": "illusionist",
+            "subtype": "candle_spirits_flame_apparition",
+            "form": "Flame Apparition — stage form",
+            "groups": {
+              "troupe": "black_lantern_company"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "Arturo Vale",
+            "appearance": "An original fictional carnival performer called Arturo Vale, appearing in an alternate European world around 1900. a unique ceremonial theatrical mask attached as a supernatural motif without replacing intended anatomy. The scene evokes The Mirror Realm. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 77,
+            "faction_id": "cursed_ones",
+            "archetype": "spirit_medium",
+            "subtype": "cursed_ones_mask_bound",
+            "form": "Mask-Bound — stage form",
+            "groups": {
+              "troupe": "black_lantern_company"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Copper Dream Dancer 9",
+            "appearance": "An original fictional carnival performer called The Copper Dream Dancer 9, appearing in an alternate European world around 1900. floating layered dream fragments and asymmetric shape. The scene evokes The Mirror Realm. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 76,
+            "faction_id": "dreamlings",
+            "archetype": "shadow_performer",
+            "subtype": "dreamlings_surreal_apparition",
+            "form": "Surreal Apparition — stage form",
+            "groups": {
+              "troupe": "black_lantern_company"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "The Violet Wonder Figure 9",
+            "appearance": "An original fictional carnival performer called The Violet Wonder Figure 9, appearing in an alternate European world around 1900. partly transparent floating theatrical projection with layered edges. The scene evokes The Mirror Realm. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 76,
+            "faction_id": "illusionborn",
+            "archetype": "mirror_illusionist",
+            "subtype": "illusionborn_phantom_figure",
+            "form": "Phantom Figure — stage form",
+            "groups": {
+              "troupe": "black_lantern_company"
+            },
+            "gender": "male",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "survive",
+                "name": "Endure the programmed stage interval",
+                "kind": "survive",
+                "target": 5
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "general"
+          }
+        }
+      },
+      {
+        "id": "the_laughing_lantern_returns",
+        "name": "The Laughing Lantern Returns",
+        "story": "The living lantern charges the stage with comic timing and unpredictable suspense.",
+        "rank": 5,
+        "level": 79,
+        "size": 4,
+        "reward": 125,
+        "background": "shadow_theatre",
+        "difficulty": "hard",
+        "round_limit": 60,
+        "encounter": [
+          {
+            "name": "The Laughing Lantern",
+            "appearance": "An original fictional carnival performer called The Laughing Lantern, appearing in an alternate European world around 1900. black cut-paper-like silhouette with layered translucent edges. The scene evokes The Mirror Realm. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 79,
+            "faction_id": "shadowborn",
+            "archetype": "shadow_performer",
+            "subtype": "shadowborn_silhouette_being",
+            "form": "Silhouette Being — stage form",
+            "groups": {
+              "troupe": "black_lantern_company"
+            },
+            "gender": "female",
+            "resistances": {
+              "shadow": 0.15,
+              "physical": -0.08
+            }
+          },
+          {
+            "name": "Celia Quill",
+            "appearance": "An original fictional carnival performer called Celia Quill, appearing in an alternate European world around 1900. old-fashioned fitted costume and visible faint pale ethereal contour. The scene evokes The Mirror Realm. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 79,
+            "faction_id": "revenants",
+            "archetype": "shadow_performer",
+            "subtype": "revenants_restless_actor",
+            "form": "Restless Actor — stage form",
+            "groups": {
+              "troupe": "black_lantern_company"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "The Silver Stage Shade 9",
+            "appearance": "An original fictional carnival performer called The Silver Stage Shade 9, appearing in an alternate European world around 1900. curved moving dark wisps around a distinct unlit core. The scene evokes The Mirror Realm. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 78,
+            "faction_id": "shadowborn",
+            "archetype": "mirror_illusionist",
+            "subtype": "shadowborn_living_shadow",
+            "form": "Living Shadow — stage form",
+            "groups": {
+              "troupe": "black_lantern_company"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Golden Lantern Ghost 9",
+            "appearance": "An original fictional carnival performer called The Golden Lantern Ghost 9, appearing in an alternate European world around 1900. diaphanous stage-curtain-like layers around a ghostly spectral core. The scene evokes The Mirror Realm. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 78,
+            "faction_id": "specters",
+            "archetype": "illusionist",
+            "subtype": "specters_theatre_ghost",
+            "form": "Theatre Ghost — stage form",
+            "groups": {
+              "troupe": "black_lantern_company"
+            },
+            "gender": "female",
+            "resistances": {}
+          }
+        ],
+        "boss": {
+          "id": "boss_laughing_lantern",
+          "name": "The Laughing Lantern",
+          "color": "#a4b9d1",
+          "hp_factor": 1.5,
+          "attack_factor": 0.97,
+          "phases": [
+            {
+              "name": "Borrowed Spotlight",
+              "description": "The next theatrical cue briefly drains a bounded resource.",
+              "telegraph": "The next theatrical cue briefly drains a bounded resource.",
+              "threshold": 1,
+              "mechanic": "resource_drain",
+              "power": 2,
+              "defense": 1.11,
+              "attack": 0.98,
+              "initiative": 1.0,
+              "resource": "suspense"
+            },
+            {
+              "name": "Shadowed Interlude",
+              "description": "A short stage condition applies a limited negative effect.",
+              "telegraph": "A short stage condition applies a limited negative effect.",
+              "threshold": 0.62,
+              "mechanic": "pulse_debuff",
+              "power": 0.065,
+              "defense": 1.06,
+              "attack": 1.02,
+              "initiative": 1.02,
+              "damage_type": "shadow",
+              "status": "distracted"
+            },
+            {
+              "name": "Makeup Interval",
+              "description": "A finite fraction of the boss’s readiness returns.",
+              "telegraph": "A finite fraction of the boss’s readiness returns.",
+              "threshold": 0.28,
+              "mechanic": "repair",
+              "power": 0.05,
+              "defense": 1.01,
+              "attack": 1.05,
+              "initiative": 1.04
+            }
+          ],
+          "set_id": "boss_laughing_lantern_set",
+          "set_name": "The Laughing Lantern Performance Collection"
+        }
+      }
+    ]
+  },
+  {
+    "id": "the_endless_performance",
+    "name": "The Endless Performance",
+    "story": "The circus discovers a ring that never closes: every performance begins again at the same cue.",
+    "background": "administration_office",
+    "color": "#df9f9b",
+    "missions": [
+      {
+        "id": "the_unfinished_programme",
+        "name": "The Unfinished Programme",
+        "story": "Compare six invented cue fragments to discover why the final act is never listed.",
+        "rank": 6,
+        "level": 81,
+        "size": 4,
+        "reward": 128,
+        "background": "administration_office",
+        "difficulty": "hard",
+        "round_limit": 60,
+        "encounter": [
+          {
+            "name": "The Amber Dream Dancer 9",
+            "appearance": "An original fictional carnival performer called The Amber Dream Dancer 9, appearing in an alternate European world around 1900. flowing luminous threads arranged in a gently curved original shape. The scene evokes Paris. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 81,
+            "faction_id": "dreamlings",
+            "archetype": "ringmaster",
+            "subtype": "dreamlings_moon_thread",
+            "form": "Moon Thread — stage form",
+            "groups": {
+              "troupe": "crimson_carnival"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "Basil Lark",
+            "appearance": "An original fictional carnival performer called Basil Lark, appearing in an alternate European world around 1900. a practical waistcoat or apron and a small decorative stage accessory. The scene evokes Paris. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 81,
+            "faction_id": "humans",
+            "archetype": "clown",
+            "subtype": "humans_backstage_worker",
+            "form": "Backstage Worker — stage form",
+            "groups": {
+              "troupe": "crimson_carnival"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Lemon Wooden Dancer 9",
+            "appearance": "An original fictional carnival performer called The Lemon Wooden Dancer 9, appearing in an alternate European world around 1900. flat wooden planes, richly painted geometric stage pattern and articulated rod joints. The scene evokes Paris. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 80,
+            "faction_id": "living_marionettes",
+            "archetype": "harlequin",
+            "subtype": "living_marionettes_painted_rod_puppet",
+            "form": "Painted Rod Puppet — stage form",
+            "groups": {
+              "troupe": "crimson_carnival"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "The Tangerine Painted Figure 9",
+            "appearance": "An original fictional carnival performer called The Tangerine Painted Figure 9, appearing in an alternate European world around 1900. gold-painted ornamental seams on warm ivory porcelain. The scene evokes Paris. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 80,
+            "faction_id": "porcelain_folk",
+            "archetype": "jester",
+            "subtype": "porcelain_folk_gilt_figurine",
+            "form": "Gilt Figurine — stage form",
+            "groups": {
+              "troupe": "crimson_carnival"
+            },
+            "gender": "male",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "link_information",
+                "name": "Link the conflicting playbill records",
+                "kind": "link_information",
+                "target": 4
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "information",
+            "negotiation": true
+          }
+        }
+      },
+      {
+        "id": "a_stage_of_turning_gears",
+        "name": "A Stage of Turning Gears",
+        "story": "Align the theatrical rhythm cards for a mechanical ensemble’s abstract timing contest.",
+        "rank": 6,
+        "level": 83,
+        "size": 4,
+        "reward": 131,
+        "background": "budapest",
+        "difficulty": "hard",
+        "round_limit": 60,
+        "encounter": [
+          {
+            "name": "Hector Quill",
+            "appearance": "An original fictional carnival performer called Hector Quill, appearing in an alternate European world around 1900. concentric luminous clocklike motifs distinctly supernatural, not mechanical anatomy. The scene evokes Budapest. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 83,
+            "faction_id": "cursed_ones",
+            "archetype": "marionette_performer",
+            "subtype": "cursed_ones_clock_bound",
+            "form": "Clock-Bound — stage form",
+            "groups": {
+              "troupe": "clockwork_circus"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "Sylvie Harbour",
+            "appearance": "An original fictional carnival performer called Sylvie Harbour, appearing in an alternate European world around 1900. a practical waistcoat or apron and a small decorative stage accessory. The scene evokes Budapest. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 83,
+            "faction_id": "humans",
+            "archetype": "clockwork_artisan",
+            "subtype": "humans_backstage_worker",
+            "form": "Backstage Worker — stage form",
+            "groups": {
+              "troupe": "clockwork_circus"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "The Cobalt Wooden Dancer 9",
+            "appearance": "An original fictional carnival performer called The Cobalt Wooden Dancer 9, appearing in an alternate European world around 1900. flat wooden planes, richly painted geometric stage pattern and articulated rod joints. The scene evokes Budapest. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 82,
+            "faction_id": "living_marionettes",
+            "archetype": "prop_master",
+            "subtype": "living_marionettes_painted_rod_puppet",
+            "form": "Painted Rod Puppet — stage form",
+            "groups": {
+              "troupe": "clockwork_circus"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Coral Glass Double 9",
+            "appearance": "An original fictional carnival performer called The Coral Glass Double 9, appearing in an alternate European world around 1900. distressed antique mirror patina, intact reflective anatomy. The scene evokes Budapest. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 82,
+            "faction_id": "mirrorborn",
+            "archetype": "costume_designer",
+            "subtype": "mirrorborn_antiqued_silver",
+            "form": "Antiqued Silver — stage form",
+            "groups": {
+              "troupe": "clockwork_circus"
+            },
+            "gender": "female",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "solve_technical",
+                "name": "Resolve the symbolic stage puzzle",
+                "kind": "solve_technical",
+                "target": 4
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "information",
+            "negotiation": true
+          }
+        }
+      },
+      {
+        "id": "the_rehearsal_without_end",
+        "name": "The Rehearsal Without End",
+        "story": "Repeated silhouettes attempt to keep the rehearsal from ending.",
+        "rank": 6,
+        "level": 85,
+        "size": 5,
+        "reward": 134,
+        "background": "rehearsal_grounds",
+        "difficulty": "hard",
+        "round_limit": 60,
+        "encounter": [
+          {
+            "name": "Florence Lark",
+            "appearance": "An original fictional carnival performer called Florence Lark, appearing in an alternate European world around 1900. layered period travelling attire with expressive stage costume detail. The scene evokes Barcelona. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 85,
+            "faction_id": "humans",
+            "archetype": "tightrope_walker",
+            "subtype": "humans_travelling_performer",
+            "form": "Travelling Performer — stage form",
+            "groups": {
+              "troupe": "silver_acrobats"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "The Fuchsia Wooden Dancer 9",
+            "appearance": "An original fictional carnival performer called The Fuchsia Wooden Dancer 9, appearing in an alternate European world around 1900. fabric-covered jointed frame with silk-like visible decorative strings. The scene evokes Barcelona. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 85,
+            "faction_id": "living_marionettes",
+            "archetype": "contortionist",
+            "subtype": "living_marionettes_stringbound_doll",
+            "form": "Stringbound Doll — stage form",
+            "groups": {
+              "troupe": "silver_acrobats"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Magenta Glass Double 9",
+            "appearance": "An original fictional carnival performer called The Magenta Glass Double 9, appearing in an alternate European world around 1900. translucent polished glass with layered reflected facial geometry. The scene evokes Barcelona. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 84,
+            "faction_id": "mirrorborn",
+            "archetype": "contortionist",
+            "subtype": "mirrorborn_glass_doppelganger",
+            "form": "Glass Doppelganger — stage form",
+            "groups": {
+              "troupe": "silver_acrobats"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "The Plum Painted Figure 9",
+            "appearance": "An original fictional carnival performer called The Plum Painted Figure 9, appearing in an alternate European world around 1900. sculpted statuelike posture and polished mineral appearance. The scene evokes Barcelona. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 84,
+            "faction_id": "porcelain_folk",
+            "archetype": "escape_artist",
+            "subtype": "porcelain_folk_enchanted_statue",
+            "form": "Enchanted Statue — stage form",
+            "groups": {
+              "troupe": "silver_acrobats"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "Elise Quill",
+            "appearance": "An original fictional carnival performer called Elise Quill, appearing in an alternate European world around 1900. warm luminescent motifs and slightly weathered features. The scene evokes Barcelona. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 83,
+            "faction_id": "revenants",
+            "archetype": "juggler",
+            "subtype": "revenants_lantern_wanderer",
+            "form": "Lantern Wanderer — stage form",
+            "groups": {
+              "troupe": "silver_acrobats"
+            },
+            "gender": "female",
+            "resistances": {}
+          }
+        ]
+      },
+      {
+        "id": "five_minutes_of_silence",
+        "name": "Five Minutes of Silence",
+        "story": "Endure a limited silent interval before a possible new final cue.",
+        "rank": 6,
+        "level": 87,
+        "size": 5,
+        "reward": 137,
+        "background": "mirror_realm",
+        "difficulty": "expert",
+        "round_limit": 60,
+        "encounter": [
+          {
+            "name": "The Blueglass Glass Double 9",
+            "appearance": "An original fictional carnival performer called The Blueglass Glass Double 9, appearing in an alternate European world around 1900. many reflective facets refracting subtle jewel colors. The scene evokes The Mirror Realm. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 87,
+            "faction_id": "mirrorborn",
+            "archetype": "spirit_medium",
+            "subtype": "mirrorborn_prism_dancer",
+            "form": "Prism Dancer — stage form",
+            "groups": {
+              "troupe": "black_lantern_company"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "Adela Bramwell",
+            "appearance": "An original fictional carnival performer called Adela Bramwell, appearing in an alternate European world around 1900. faint trailing light around distinctive movement silhouette. The scene evokes The Mirror Realm. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 87,
+            "faction_id": "revenants",
+            "archetype": "shadow_performer",
+            "subtype": "revenants_recalled_dancer",
+            "form": "Recalled Dancer — stage form",
+            "groups": {
+              "troupe": "black_lantern_company"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "The Violet Stage Shade 10",
+            "appearance": "An original fictional carnival performer called The Violet Stage Shade 10, appearing in an alternate European world around 1900. scalloped translucent shadow shapes held together by dim light. The scene evokes The Mirror Realm. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 86,
+            "faction_id": "shadowborn",
+            "archetype": "mirror_illusionist",
+            "subtype": "shadowborn_umbra_veil",
+            "form": "Umbra Veil — stage form",
+            "groups": {
+              "troupe": "black_lantern_company"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Velvet Lantern Ghost 10",
+            "appearance": "An original fictional carnival performer called The Velvet Lantern Ghost 10, appearing in an alternate European world around 1900. translucent concentric stage-light ribbons. The scene evokes The Mirror Realm. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 86,
+            "faction_id": "specters",
+            "archetype": "illusionist",
+            "subtype": "specters_footlight_echo",
+            "form": "Footlight Echo — stage form",
+            "groups": {
+              "troupe": "black_lantern_company"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "Victor Raven",
+            "appearance": "An original fictional carnival performer called Victor Raven, appearing in an alternate European world around 1900. rose-gold festival accents and refined small fangs. The scene evokes The Mirror Realm. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 85,
+            "faction_id": "vampires",
+            "archetype": "spirit_medium",
+            "subtype": "vampires_rose_veil",
+            "form": "Rose Veil — stage form",
+            "groups": {
+              "troupe": "black_lantern_company"
+            },
+            "gender": "male",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "survive",
+                "name": "Endure the programmed stage interval",
+                "kind": "survive",
+                "target": 5
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "general"
+          }
+        }
+      },
+      {
+        "id": "the_heavy_velvet_curtain",
+        "name": "The Heavy Velvet Curtain",
+        "story": "A haunted curtain contests the troupe’s right to create a different ending.",
+        "rank": 6,
+        "level": 89,
+        "size": 5,
+        "reward": 140,
+        "background": "abandoned_theatre",
+        "difficulty": "expert",
+        "round_limit": 60,
+        "encounter": [
+          {
+            "name": "The Heavy Velvet Curtain",
+            "appearance": "An original fictional carnival performer called The Heavy Velvet Curtain, appearing in an alternate European world around 1900. old-fashioned fitted costume and visible faint pale ethereal contour. The scene evokes The Abandoned Theatre. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 89,
+            "faction_id": "revenants",
+            "archetype": "stage_actor",
+            "subtype": "revenants_restless_actor",
+            "form": "Restless Actor — stage form",
+            "groups": {
+              "troupe": "midnight_menagerie"
+            },
+            "gender": "male",
+            "resistances": {
+              "spectral": 0.15,
+              "physical": -0.08
+            }
+          },
+          {
+            "name": "Andre Ashwood",
+            "appearance": "An original fictional carnival performer called Andre Ashwood, appearing in an alternate European world around 1900. period stage attire and subtly luminous perpetual performance markings. The scene evokes The Abandoned Theatre. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 89,
+            "faction_id": "cursed_ones",
+            "archetype": "spirit_medium",
+            "subtype": "cursed_ones_eternally_performing",
+            "form": "Eternally Performing — stage form",
+            "groups": {
+              "troupe": "midnight_menagerie"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Golden Dream Dancer 10",
+            "appearance": "An original fictional carnival performer called The Golden Dream Dancer 10, appearing in an alternate European world around 1900. pale cloud-like nonhuman body with softly defined original features. The scene evokes The Abandoned Theatre. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 88,
+            "faction_id": "dreamlings",
+            "archetype": "mask_weaver",
+            "subtype": "dreamlings_cloud_familiar",
+            "form": "Cloud Familiar — stage form",
+            "groups": {
+              "troupe": "midnight_menagerie"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "The Crimson Wonder Figure 10",
+            "appearance": "An original fictional carnival performer called The Crimson Wonder Figure 10, appearing in an alternate European world around 1900. colored projected light intersections and abstract expressive silhouette. The scene evokes The Abandoned Theatre. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 88,
+            "faction_id": "illusionborn",
+            "archetype": "marionette_performer",
+            "subtype": "illusionborn_prismatic_trick",
+            "form": "Prismatic Trick — stage form",
+            "groups": {
+              "troupe": "midnight_menagerie"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Amber Living Visage 10",
+            "appearance": "An original fictional carnival performer called The Amber Living Visage 10, appearing in an alternate European world around 1900. luminous glazed floating ceramic face and delicate hand-painted details. The scene evokes The Abandoned Theatre. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 87,
+            "faction_id": "living_masks",
+            "archetype": "shadow_performer",
+            "subtype": "living_masks_porcelain_visage",
+            "form": "Porcelain Visage — stage form",
+            "groups": {
+              "troupe": "midnight_menagerie"
+            },
+            "gender": "female",
+            "resistances": {}
+          }
+        ],
+        "boss": {
+          "id": "boss_heavy_curtain",
+          "name": "The Heavy Velvet Curtain",
+          "color": "#b3a5cc",
+          "hp_factor": 1.54,
+          "attack_factor": 1.01,
+          "phases": [
+            {
+              "name": "Velvet Barrier",
+              "description": "A finite protective stage curtain appears.",
+              "telegraph": "A finite protective stage curtain appears.",
+              "threshold": 1,
+              "mechanic": "shield",
+              "power": 0.09,
+              "defense": 1.11,
+              "attack": 0.98,
+              "initiative": 1.0,
+              "entry_shield": 0.06
+            },
+            {
+              "name": "Dimmed Spotlight",
+              "description": "A brief disruption alters performance readiness.",
+              "telegraph": "A brief disruption alters performance readiness.",
+              "threshold": 0.62,
+              "mechanic": "debuff",
+              "power": 1,
+              "defense": 1.06,
+              "attack": 1.02,
+              "initiative": 1.02,
+              "status": "weakened"
+            },
+            {
+              "name": "Hold the Cue",
+              "description": "One action opportunity is delayed; inexpensive actions remain possible.",
+              "telegraph": "One action opportunity is delayed; inexpensive actions remain possible.",
+              "threshold": 0.28,
+              "mechanic": "drain",
+              "power": 1,
+              "defense": 1.01,
+              "attack": 1.05,
+              "initiative": 1.04
+            }
+          ],
+          "set_id": "boss_heavy_curtain_set",
+          "set_name": "The Heavy Velvet Curtain Performance Collection"
+        }
+      }
+    ]
+  },
+  {
+    "id": "beyond_the_final_curtain",
+    "name": "Beyond the Final Curtain",
+    "story": "The troupe plans a final performance that welcomes those who once only performed assigned roles.",
+    "background": "carnival_grounds",
+    "color": "#df9f9b",
+    "missions": [
+      {
+        "id": "a_place_for_every_performer",
+        "name": "A Place for Every Performer",
+        "story": "Invite the rival societies to share a freely chosen final festival programme.",
+        "rank": 6,
+        "level": 91,
+        "size": 5,
+        "reward": 143,
+        "background": "carnival_grounds",
+        "difficulty": "expert",
+        "round_limit": 60,
+        "encounter": [
+          {
+            "name": "The Mercury Brass Artisan 10",
+            "appearance": "An original fictional carnival performer called The Mercury Brass Artisan 10, appearing in an alternate European world around 1900. glossy decorated porcelain panels around visible brass joints. The scene evokes Paris. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 91,
+            "faction_id": "automata",
+            "archetype": "ringmaster",
+            "subtype": "automata_porcelain_clockwork",
+            "form": "Porcelain Clockwork — stage form",
+            "groups": {
+              "troupe": "crimson_carnival"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "Rita Aster",
+            "appearance": "An original fictional carnival performer called Rita Aster, appearing in an alternate European world around 1900. a unique ceremonial theatrical mask attached as a supernatural motif without replacing intended anatomy. The scene evokes Paris. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 91,
+            "faction_id": "cursed_ones",
+            "archetype": "clown",
+            "subtype": "cursed_ones_mask_bound",
+            "form": "Mask-Bound — stage form",
+            "groups": {
+              "troupe": "crimson_carnival"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "The Tangerine Dream Dancer 10",
+            "appearance": "An original fictional carnival performer called The Tangerine Dream Dancer 10, appearing in an alternate European world around 1900. floating layered dream fragments and asymmetric shape. The scene evokes Paris. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 90,
+            "faction_id": "dreamlings",
+            "archetype": "harlequin",
+            "subtype": "dreamlings_surreal_apparition",
+            "form": "Surreal Apparition — stage form",
+            "groups": {
+              "troupe": "crimson_carnival"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "Sylvia Raven",
+            "appearance": "An original fictional carnival performer called Sylvia Raven, appearing in an alternate European world around 1900. elegant tailored velvet formalwear and modest original jewelry. The scene evokes Paris. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 90,
+            "faction_id": "humans",
+            "archetype": "jester",
+            "subtype": "humans_aristocrat",
+            "form": "Aristocrat — stage form",
+            "groups": {
+              "troupe": "crimson_carnival"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "The Peach Wooden Dancer 10",
+            "appearance": "An original fictional carnival performer called The Peach Wooden Dancer 10, appearing in an alternate European world around 1900. glazed white porcelain segmented limbs with delicate painted features. The scene evokes Paris. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 89,
+            "faction_id": "living_marionettes",
+            "archetype": "stage_actor",
+            "subtype": "living_marionettes_porcelain_marionette",
+            "form": "Porcelain Marionette — stage form",
+            "groups": {
+              "troupe": "crimson_carnival"
+            },
+            "gender": "male",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "influence_at_least",
+                "name": "Reach voluntary troupe agreement",
+                "kind": "influence_at_least",
+                "target": 7
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "negotiation",
+            "negotiation": true
+          }
+        }
+      },
+      {
+        "id": "the_final_playbill",
+        "name": "The Final Playbill",
+        "story": "Recover the original revised playbill that leaves the last act deliberately open.",
+        "rank": 6,
+        "level": 93,
+        "size": 5,
+        "reward": 146,
+        "background": "curiosity_cabinet",
+        "difficulty": "expert",
+        "round_limit": 60,
+        "encounter": [
+          {
+            "name": "The Ivory Dream Dancer 10",
+            "appearance": "An original fictional carnival performer called The Ivory Dream Dancer 10, appearing in an alternate European world around 1900. floating layered dream fragments and asymmetric shape. The scene evokes Edinburgh. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 93,
+            "faction_id": "dreamlings",
+            "archetype": "spirit_medium",
+            "subtype": "dreamlings_surreal_apparition",
+            "form": "Surreal Apparition — stage form",
+            "groups": {
+              "troupe": "candlelight_theatre"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "Klaus Morrow",
+            "appearance": "An original fictional carnival performer called Klaus Morrow, appearing in an alternate European world around 1900. elegant tailored velvet formalwear and modest original jewelry. The scene evokes Edinburgh. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 93,
+            "faction_id": "humans",
+            "archetype": "mask_weaver",
+            "subtype": "humans_aristocrat",
+            "form": "Aristocrat — stage form",
+            "groups": {
+              "troupe": "candlelight_theatre"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Coral Wonder Figure 10",
+            "appearance": "An original fictional carnival performer called The Coral Wonder Figure 10, appearing in an alternate European world around 1900. partly transparent floating theatrical projection with layered edges. The scene evokes Edinburgh. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 92,
+            "faction_id": "illusionborn",
+            "archetype": "storyteller",
+            "subtype": "illusionborn_phantom_figure",
+            "form": "Phantom Figure — stage form",
+            "groups": {
+              "troupe": "candlelight_theatre"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "The Mint Wooden Dancer 10",
+            "appearance": "An original fictional carnival performer called The Mint Wooden Dancer 10, appearing in an alternate European world around 1900. glazed white porcelain segmented limbs with delicate painted features. The scene evokes Edinburgh. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 92,
+            "faction_id": "living_marionettes",
+            "archetype": "mask_weaver",
+            "subtype": "living_marionettes_porcelain_marionette",
+            "form": "Porcelain Marionette — stage form",
+            "groups": {
+              "troupe": "candlelight_theatre"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Cyan Living Visage 10",
+            "appearance": "An original fictional carnival performer called The Cyan Living Visage 10, appearing in an alternate European world around 1900. original decorated floating theatrical shell with fine filigree. The scene evokes Edinburgh. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 91,
+            "faction_id": "living_masks",
+            "archetype": "spirit_medium",
+            "subtype": "living_masks_venetian_mask",
+            "form": "Venetian Mask — stage form",
+            "groups": {
+              "troupe": "candlelight_theatre"
+            },
+            "gender": "female",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "secure_item",
+                "name": "Recover the chosen keepsake",
+                "kind": "secure_item",
+                "target": 1
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "information",
+            "negotiation": true
+          }
+        }
+      },
+      {
+        "id": "the_audience_of_every_world",
+        "name": "The Audience of Every World",
+        "story": "Win applause from a varied audience by coordinating artists whose mediums and origins differ.",
+        "rank": 6,
+        "level": 95,
+        "size": 5,
+        "reward": 149,
+        "background": "grand_circus_tent",
+        "difficulty": "expert",
+        "round_limit": 60,
+        "encounter": [
+          {
+            "name": "Anton Aster",
+            "appearance": "An original fictional carnival performer called Anton Aster, appearing in an alternate European world around 1900. period stage attire and subtly luminous perpetual performance markings. The scene evokes Paris. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 95,
+            "faction_id": "cursed_ones",
+            "archetype": "ringmaster",
+            "subtype": "cursed_ones_eternally_performing",
+            "form": "Eternally Performing — stage form",
+            "groups": {
+              "troupe": "crimson_carnival"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Magenta Dream Dancer 10",
+            "appearance": "An original fictional carnival performer called The Magenta Dream Dancer 10, appearing in an alternate European world around 1900. pale cloud-like nonhuman body with softly defined original features. The scene evokes Paris. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 95,
+            "faction_id": "dreamlings",
+            "archetype": "clown",
+            "subtype": "dreamlings_cloud_familiar",
+            "form": "Cloud Familiar — stage form",
+            "groups": {
+              "troupe": "crimson_carnival"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "Zoltan Raven",
+            "appearance": "An original fictional carnival performer called Zoltan Raven, appearing in an alternate European world around 1900. layered period travelling attire with expressive stage costume detail. The scene evokes Paris. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 94,
+            "faction_id": "humans",
+            "archetype": "harlequin",
+            "subtype": "humans_travelling_performer",
+            "form": "Travelling Performer — stage form",
+            "groups": {
+              "troupe": "crimson_carnival"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Copperlight Wooden Dancer 10",
+            "appearance": "An original fictional carnival performer called The Copperlight Wooden Dancer 10, appearing in an alternate European world around 1900. fabric-covered jointed frame with silk-like visible decorative strings. The scene evokes Paris. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 94,
+            "faction_id": "living_marionettes",
+            "archetype": "jester",
+            "subtype": "living_marionettes_stringbound_doll",
+            "form": "Stringbound Doll — stage form",
+            "groups": {
+              "troupe": "crimson_carnival"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "The Blueglass Painted Figure 10",
+            "appearance": "An original fictional carnival performer called The Blueglass Painted Figure 10, appearing in an alternate European world around 1900. sculpted statuelike posture and polished mineral appearance. The scene evokes Paris. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 93,
+            "faction_id": "porcelain_folk",
+            "archetype": "stage_actor",
+            "subtype": "porcelain_folk_enchanted_statue",
+            "form": "Enchanted Statue — stage form",
+            "groups": {
+              "troupe": "crimson_carnival"
+            },
+            "gender": "male",
+            "resistances": {}
+          }
+        ],
+        "conditions": {
+          "operations": {
+            "objectives": [
+              {
+                "id": "rating_at_least",
+                "name": "Sustain the audience applause",
+                "kind": "rating_at_least",
+                "target": 44,
+                "rounds": 3
+              }
+            ],
+            "allow_defeat": false,
+            "logic": "all",
+            "mission_type": "social"
+          }
+        }
+      },
+      {
+        "id": "reflections_before_dawn",
+        "name": "Reflections Before Dawn",
+        "story": "The final reflected audience appears. Face the imagined remnants of earlier acts.",
+        "rank": 6,
+        "level": 97,
+        "size": 5,
+        "reward": 152,
+        "background": "mirror_realm",
+        "difficulty": "expert",
+        "round_limit": 60,
+        "encounter": [
+          {
+            "name": "The Copper Wax Guest 11",
+            "appearance": "An original fictional carnival performer called The Copper Wax Guest 11, appearing in an alternate European world around 1900. softly sculpted wax body with layered solid droplets and warm internal light. The scene evokes The Mirror Realm. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 97,
+            "faction_id": "candle_spirits",
+            "archetype": "shadow_performer",
+            "subtype": "candle_spirits_wax_entity",
+            "form": "Wax Entity — stage form",
+            "groups": {
+              "troupe": "black_lantern_company"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "Edmond Harlow",
+            "appearance": "An original fictional carnival performer called Edmond Harlow, appearing in an alternate European world around 1900. an original theatrical relic integrated in glowing ornamental shapes. The scene evokes The Mirror Realm. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 97,
+            "faction_id": "cursed_ones",
+            "archetype": "mirror_illusionist",
+            "subtype": "cursed_ones_relic_bound",
+            "form": "Relic-Bound — stage form",
+            "groups": {
+              "troupe": "black_lantern_company"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Velvet Dream Dancer 11",
+            "appearance": "An original fictional carnival performer called The Velvet Dream Dancer 11, appearing in an alternate European world around 1900. soft glowing pastel geometric body with an impossible expressive silhouette. The scene evokes The Mirror Realm. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 96,
+            "faction_id": "dreamlings",
+            "archetype": "illusionist",
+            "subtype": "dreamlings_luminous_dream_form",
+            "form": "Luminous Dream Form — stage form",
+            "groups": {
+              "troupe": "black_lantern_company"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "The Indigo Wonder Figure 11",
+            "appearance": "An original fictional carnival performer called The Indigo Wonder Figure 11, appearing in an alternate European world around 1900. animated luminous geometric planes with a visibly impossible body. The scene evokes The Mirror Realm. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 96,
+            "faction_id": "illusionborn",
+            "archetype": "spirit_medium",
+            "subtype": "illusionborn_manifested_illusion",
+            "form": "Manifested Illusion — stage form",
+            "groups": {
+              "troupe": "black_lantern_company"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Pastel Living Visage 11",
+            "appearance": "An original fictional carnival performer called The Pastel Living Visage 11, appearing in an alternate European world around 1900. a carved floating wooden theatrical mask, expressive relief and engraved edge. The scene evokes The Mirror Realm. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 95,
+            "faction_id": "living_masks",
+            "archetype": "shadow_performer",
+            "subtype": "living_masks_wooden_mask",
+            "form": "Wooden Mask — stage form",
+            "groups": {
+              "troupe": "black_lantern_company"
+            },
+            "gender": "female",
+            "resistances": {}
+          }
+        ]
+      },
+      {
+        "id": "the_curtain_opens_once_more",
+        "name": "The Curtain Opens Once More",
+        "story": "The Eternal Ringmaster faces the troupe that refuses to let an act dictate a performer’s entire life.",
+        "rank": 6,
+        "level": 99,
+        "size": 5,
+        "reward": 155,
+        "background": "grand_circus_tent",
+        "difficulty": "expert",
+        "round_limit": 60,
+        "encounter": [
+          {
+            "name": "The Eternal Ringmaster",
+            "appearance": "An original fictional carnival performer called The Eternal Ringmaster, appearing in an alternate European world around 1900. softly glowing theatrical curtain motifs across original costume. The scene evokes Paris. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 99,
+            "faction_id": "cursed_ones",
+            "archetype": "ringmaster",
+            "subtype": "cursed_ones_curtain_touched",
+            "form": "Curtain-Touched — stage form",
+            "groups": {
+              "troupe": "crimson_carnival"
+            },
+            "gender": "male",
+            "resistances": {
+              "arcane": 0.15,
+              "physical": -0.08
+            }
+          },
+          {
+            "name": "Elena Moss",
+            "appearance": "An original fictional carnival performer called Elena Moss, appearing in an alternate European world around 1900. cheerful colorful original fairground clothes and practical stage posture. The scene evokes Paris. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 99,
+            "faction_id": "humans",
+            "archetype": "clown",
+            "subtype": "humans_fairground_regular",
+            "form": "Fairground Regular — stage form",
+            "groups": {
+              "troupe": "crimson_carnival"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "The Crimson Wooden Dancer 11",
+            "appearance": "An original fictional carnival performer called The Crimson Wooden Dancer 11, appearing in an alternate European world around 1900. soft stitched velvet construction and expressive embroidered face. The scene evokes Paris. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 98,
+            "faction_id": "living_marionettes",
+            "archetype": "harlequin",
+            "subtype": "living_marionettes_velvet_glove_puppet",
+            "form": "Velvet Glove Puppet — stage form",
+            "groups": {
+              "troupe": "crimson_carnival"
+            },
+            "gender": "male",
+            "resistances": {}
+          },
+          {
+            "name": "The Amber Painted Figure 11",
+            "appearance": "An original fictional carnival performer called The Amber Painted Figure 11, appearing in an alternate European world around 1900. cobalt motif painted on white glazed ceramic limbs. The scene evokes Paris. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 98,
+            "faction_id": "porcelain_folk",
+            "archetype": "jester",
+            "subtype": "porcelain_folk_blueware_dancer",
+            "form": "Blueware Dancer — stage form",
+            "groups": {
+              "troupe": "crimson_carnival"
+            },
+            "gender": "female",
+            "resistances": {}
+          },
+          {
+            "name": "Basil Dawson",
+            "appearance": "An original fictional carnival performer called Basil Dawson, appearing in an alternate European world around 1900. faint trailing light around distinctive movement silhouette. The scene evokes Paris. Preserve this explicitly stated form, material and anatomy; no recognizable real person or existing fictional character.",
+            "level": 97,
+            "faction_id": "revenants",
+            "archetype": "stage_actor",
+            "subtype": "revenants_recalled_dancer",
+            "form": "Recalled Dancer — stage form",
+            "groups": {
+              "troupe": "crimson_carnival"
+            },
+            "gender": "male",
+            "resistances": {}
+          }
+        ],
+        "boss": {
+          "id": "boss_eternal_ringmaster",
+          "name": "The Eternal Ringmaster",
+          "color": "#df9f9b",
+          "hp_factor": 1.68,
+          "attack_factor": 1.01,
+          "phases": [
+            {
+              "name": "Velvet Barrier",
+              "description": "A finite protective stage curtain appears.",
+              "telegraph": "A finite protective stage curtain appears.",
+              "threshold": 1,
+              "mechanic": "shield",
+              "power": 0.09,
+              "defense": 1.11,
+              "attack": 0.98,
+              "initiative": 1.0,
+              "entry_shield": 0.06
+            },
+            {
+              "name": "Borrowed Spotlight",
+              "description": "The next theatrical cue briefly drains a bounded resource.",
+              "telegraph": "The next theatrical cue briefly drains a bounded resource.",
+              "threshold": 0.73,
+              "mechanic": "resource_drain",
+              "power": 2,
+              "defense": 1.06,
+              "attack": 1.02,
+              "initiative": 1.02,
+              "resource": "stamina"
+            },
+            {
+              "name": "Shadowed Interlude",
+              "description": "A short stage condition applies a limited negative effect.",
+              "telegraph": "A short stage condition applies a limited negative effect.",
+              "threshold": 0.46,
+              "mechanic": "pulse_debuff",
+              "power": 0.065,
+              "defense": 1.01,
+              "attack": 1.05,
+              "initiative": 1.04,
+              "damage_type": "arcane",
+              "status": "stage_fright"
+            },
+            {
+              "name": "New Act",
+              "description": "Temporary effects are cleared; permanent learning and possessions remain untouched.",
+              "telegraph": "Temporary effects are cleared; permanent learning and possessions remain untouched.",
+              "threshold": 0.24,
+              "mechanic": "purge",
+              "power": 1,
+              "defense": 0.95,
+              "attack": 1.09,
+              "initiative": 1.06
+            }
+          ],
+          "set_id": "boss_eternal_ringmaster_set",
+          "set_name": "The Eternal Ringmaster Performance Collection"
+        }
+      }
+    ]
+  }
+]

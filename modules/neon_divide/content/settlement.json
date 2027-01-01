@@ -1,0 +1,436 @@
+{
+  "enabled": true,
+  "name": "Underground Network",
+  "description": "Develop optional facilities, assign free personnel and collect limited offline materials.",
+  "offline_cap_hours": 24,
+  "buildings": [
+    {
+      "id": "underground_clinic",
+      "name": "Underground Clinic",
+      "description": "A quiet clinic supports fictional character readiness and maintenance.",
+      "art_prompt": "Wide interior of an original fictional future city facility: Underground Clinic. A quiet clinic supports fictional character readiness and maintenance. Everyday humane environment, clear lighting and diverse materials, no readable writing, weapons, procedures or technical schematic.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "cybernetic_surgeon",
+        "field_medic"
+      ],
+      "attribute": "intelligence",
+      "production": {
+        "cyberware_materials": 1.0
+      },
+      "cost": {
+        "materials": {
+          "polymer": 2,
+          "technical_components": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "training_cost": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "cyberware_workshop",
+      "name": "Cyberware Workshop",
+      "description": "Bright benches display removable fictional equipment and cosmetic models.",
+      "art_prompt": "Wide interior of an original fictional future city facility: Cyberware Workshop. Bright benches display removable fictional equipment and cosmetic models. Everyday humane environment, clear lighting and diverse materials, no readable writing, weapons, procedures or technical schematic.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "implant_engineer",
+        "augmentation_specialist"
+      ],
+      "attribute": "dexterity",
+      "production": {
+        "technical_components": 1.0
+      },
+      "cost": {
+        "materials": {
+          "polymer": 2,
+          "technical_components": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "craft_duration": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "robotics_laboratory",
+      "name": "Robotics Laboratory",
+      "description": "An imagined laboratory welcomes autonomous machines to voluntary study.",
+      "art_prompt": "Wide interior of an original fictional future city facility: Robotics Laboratory. An imagined laboratory welcomes autonomous machines to voluntary study. Everyday humane environment, clear lighting and diverse materials, no readable writing, weapons, procedures or technical schematic.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "robotics_engineer",
+        "systems_technician"
+      ],
+      "attribute": "discipline",
+      "production": {
+        "research_data": 1.0
+      },
+      "cost": {
+        "materials": {
+          "polymer": 2,
+          "technical_components": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "production_bonus": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "signal_control_center",
+      "name": "Signal Control Center",
+      "description": "An abstract hall displays colourful imagined signal emblems.",
+      "art_prompt": "Wide interior of an original fictional future city facility: Signal Control Center. An abstract hall displays colourful imagined signal emblems. Everyday humane environment, clear lighting and diverse materials, no readable writing, weapons, procedures or technical schematic.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "signal_hacker",
+        "signal_disruptor",
+        "network_guardian"
+      ],
+      "attribute": "perception",
+      "production": {
+        "biotech_resources": 1.0
+      },
+      "cost": {
+        "materials": {
+          "polymer": 2,
+          "technical_components": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "expedition_duration": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "cybernetics_research_department",
+      "name": "Cybernetics Research Department",
+      "description": "A research lounge supports fictional studies of different body choices.",
+      "art_prompt": "Wide interior of an original fictional future city facility: Cybernetics Research Department. A research lounge supports fictional studies of different body choices. Everyday humane environment, clear lighting and diverse materials, no readable writing, weapons, procedures or technical schematic.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "implant_engineer",
+        "digital_analyst",
+        "cyber_intelligence_specialist"
+      ],
+      "attribute": "intelligence",
+      "production": {
+        "district_marks": 0.7
+      },
+      "cost": {
+        "materials": {
+          "polymer": 2,
+          "technical_components": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "training_cost": 0.009
+      },
+      "requirements": {
+        "cyberware_workshop": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "biotech_laboratory",
+      "name": "Biotech Laboratory",
+      "description": "Sunlit greenhouses support abstract biological game research.",
+      "art_prompt": "Wide interior of an original fictional future city facility: Biotech Laboratory. Sunlit greenhouses support abstract biological game research. Everyday humane environment, clear lighting and diverse materials, no readable writing, weapons, procedures or technical schematic.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "biotechnician",
+        "bioadaptation_specialist"
+      ],
+      "attribute": "dexterity",
+      "production": {
+        "polymer": 1.0
+      },
+      "cost": {
+        "materials": {
+          "polymer": 2,
+          "technical_components": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "craft_duration": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "training_facility",
+      "name": "Training Facility",
+      "description": "A supervised arena provides abstract training for every body form.",
+      "art_prompt": "Wide interior of an original fictional future city facility: Training Facility. A supervised arena provides abstract training for every body form. Everyday humane environment, clear lighting and diverse materials, no readable writing, weapons, procedures or technical schematic.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "street_samurai",
+        "urban_mercenary",
+        "corporate_enforcer",
+        "chrome_brawler",
+        "tactical_marksman",
+        "security_specialist",
+        "bodyguard"
+      ],
+      "attribute": "discipline",
+      "production": {
+        "ceramic": 1.0
+      },
+      "cost": {
+        "materials": {
+          "polymer": 2,
+          "technical_components": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "production_bonus": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "drone_workshop",
+      "name": "Drone Workshop",
+      "description": "Decorative fictional support models are displayed in a friendly showroom.",
+      "art_prompt": "Wide interior of an original fictional future city facility: Drone Workshop. Decorative fictional support models are displayed in a friendly showroom. Everyday humane environment, clear lighting and diverse materials, no readable writing, weapons, procedures or technical schematic.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "drone_engineer",
+        "drone_commander"
+      ],
+      "attribute": "perception",
+      "production": {
+        "alloy": 0.7
+      },
+      "cost": {
+        "materials": {
+          "polymer": 2,
+          "technical_components": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "expedition_duration": 0.009
+      },
+      "requirements": {
+        "robotics_laboratory": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "medical_center",
+      "name": "Medical Center",
+      "description": "A restful fictional recovery lounge welcomes all compatible citizens.",
+      "art_prompt": "Wide interior of an original fictional future city facility: Medical Center. A restful fictional recovery lounge welcomes all compatible citizens. Everyday humane environment, clear lighting and diverse materials, no readable writing, weapons, procedures or technical schematic.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "field_medic",
+        "cybernetic_surgeon"
+      ],
+      "attribute": "intelligence",
+      "production": {
+        "optic_glass": 1.0
+      },
+      "cost": {
+        "materials": {
+          "polymer": 2,
+          "technical_components": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "training_cost": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "information_exchange",
+      "name": "Information Exchange",
+      "description": "A public archive collects voluntarily shared fictional stories.",
+      "art_prompt": "Wide interior of an original fictional future city facility: Information Exchange. A public archive collects voluntarily shared fictional stories. Everyday humane environment, clear lighting and diverse materials, no readable writing, weapons, procedures or technical schematic.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "information_broker",
+        "underground_journalist"
+      ],
+      "attribute": "dexterity",
+      "production": {
+        "energy_cells": 1.0
+      },
+      "cost": {
+        "materials": {
+          "polymer": 2,
+          "technical_components": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "craft_duration": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "equipment_storage",
+      "name": "Equipment Storage",
+      "description": "Organised racks preserve ordinary removable external equipment.",
+      "art_prompt": "Wide interior of an original fictional future city facility: Equipment Storage. Organised racks preserve ordinary removable external equipment. Everyday humane environment, clear lighting and diverse materials, no readable writing, weapons, procedures or technical schematic.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "urban_nomad",
+        "systems_technician"
+      ],
+      "attribute": "discipline",
+      "production": {
+        "smart_fabric": 1.0
+      },
+      "cost": {
+        "materials": {
+          "polymer": 2,
+          "technical_components": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "production_bonus": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "virtual_simulation_room",
+      "name": "Virtual Simulation Room",
+      "description": "A fictional simulation gallery displays impossible abstract environments.",
+      "art_prompt": "Wide interior of an original fictional future city facility: Virtual Simulation Room. A fictional simulation gallery displays impossible abstract environments. Everyday humane environment, clear lighting and diverse materials, no readable writing, weapons, procedures or technical schematic.",
+      "max_level": 5,
+      "initial_level": 0,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "virtual_duelist",
+        "synthetic_controller"
+      ],
+      "attribute": "perception",
+      "production": {
+        "interface_tokens": 0.7
+      },
+      "cost": {
+        "materials": {
+          "polymer": 2,
+          "technical_components": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "expedition_duration": 0.009
+      },
+      "requirements": {
+        "signal_control_center": {
+          "base": 1,
+          "every": 0
+        }
+      }
+    },
+    {
+      "id": "residential_quarters",
+      "name": "Residential Quarters",
+      "description": "Warm apartments and green balconies provide voluntary communal spaces.",
+      "art_prompt": "Wide interior of an original fictional future city facility: Residential Quarters. Warm apartments and green balconies provide voluntary communal spaces. Everyday humane environment, clear lighting and diverse materials, no readable writing, weapons, procedures or technical schematic.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "synthetic_philosopher",
+        "bodyguard"
+      ],
+      "attribute": "intelligence",
+      "production": {
+        "cyberware_materials": 1.0
+      },
+      "cost": {
+        "materials": {
+          "polymer": 2,
+          "technical_components": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "training_cost": 0.009
+      },
+      "requirements": {}
+    },
+    {
+      "id": "operations_center",
+      "name": "Operations Center",
+      "description": "A civic meeting room coordinates bounded district game tasks.",
+      "art_prompt": "Wide interior of an original fictional future city facility: Operations Center. A civic meeting room coordinates bounded district game tasks. Everyday humane environment, clear lighting and diverse materials, no readable writing, weapons, procedures or technical schematic.",
+      "max_level": 5,
+      "initial_level": 1,
+      "assignment_capacity": 3,
+      "preferred_classes": [
+        "corporate_negotiator",
+        "security_specialist"
+      ],
+      "attribute": "dexterity",
+      "production": {
+        "technical_components": 1.0
+      },
+      "cost": {
+        "materials": {
+          "polymer": 2,
+          "technical_components": 1
+        },
+        "training": 4,
+        "promotion": 1
+      },
+      "effects": {
+        "craft_duration": 0.009
+      },
+      "requirements": {}
+    }
+  ]
+}

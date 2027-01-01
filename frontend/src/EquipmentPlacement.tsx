@@ -32,11 +32,12 @@ export function preferredAnchor(item:PlacementItem):string{
 }
 export function slotRequirementReason(slot:string,c:any,slots?:any[]):string|null{
  if(!c||!slot)return null;
+ if(Array.isArray(c.natural_slots)&&!c.natural_slots.includes(slot))return 'Anatomically incompatible adaptation slot';
  const def=(slots??getModuleContent()?.equipment_slots??[]).find((x:any)=>x?.id===slot);
  if(!def||typeof def!=='object')return null;
  const requirements=def.requirements??{};
- for(const [key,field] of [['classes','archetype'],['factions','faction_id'],['species','species'],['subtypes','subtype'],['origins','origin']]){
-  const values=requirements[key]??def[key];if(Array.isArray(values)&&!values.includes(c[field]??c.state?.[field]))return 'Slot requirement not met';
+ for(const [key,field] of [['classes','archetype'],['factions','faction_id'],['species','species'],['subtypes','subtype'],['origins','origin'],['anatomies','anatomy_id'],['sizes','size_id'],['movements','movement_ids'],['habitats','habitat_ids'],['taxa','taxon_id']]){
+  const values=requirements[key]??def[key];const own=c[field]??c.state?.[field];if(Array.isArray(values)&&!(Array.isArray(own)?own.some(v=>values.includes(v)):values.includes(own)))return 'Slot requirement not met';
  }
  for(const [key,allowed] of Object.entries(requirements)){if(key.startsWith('group:')&&Array.isArray(allowed)&&!allowed.includes(c.groups?.[key.slice(6)]??c.state?.groups?.[key.slice(6)]))return 'Slot requirement not met';}
  return null;

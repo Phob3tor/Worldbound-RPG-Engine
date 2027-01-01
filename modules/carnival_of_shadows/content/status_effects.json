@@ -1,0 +1,606 @@
+[
+  {
+    "id": "stunned",
+    "name": "Stunned",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "illusion",
+    "description": "Stunned: Skips one turn; repeated stun has built-in protection",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Stunned. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos.",
+    "stun": true
+  },
+  {
+    "id": "silenced",
+    "name": "Silenced",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "arcane",
+    "description": "Silenced: Blocks special actions",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Silenced. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos.",
+    "silence": true
+  },
+  {
+    "id": "weakened",
+    "name": "Weakened",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Weakened: attack -12%",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Weakened. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "exposed",
+    "name": "Exposed",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "radiant",
+    "description": "Exposed: defense -12%",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Exposed. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "marked",
+    "name": "Marked",
+    "kind": "negative",
+    "mods": {
+      "damage_taken": 0.09
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "arcane",
+    "description": "Marked: damage taken +9%",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Marked. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "slowed",
+    "name": "Slowed",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Slowed: initiative -12%",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Slowed. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "guarded",
+    "name": "Guarded",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.13
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Guarded: defense +13%",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Guarded. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "inspired",
+    "name": "Inspired",
+    "kind": "positive",
+    "mods": {
+      "accuracy": 0.04,
+      "status_resistance": 0.07
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "radiant",
+    "description": "Inspired: accuracy +4%; status resistance +7%",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Inspired. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "protected",
+    "name": "Protected",
+    "kind": "positive",
+    "mods": {
+      "damage_taken": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "arcane",
+    "description": "Protected: damage taken -10%",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Protected. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "focused",
+    "name": "Focused",
+    "kind": "positive",
+    "mods": {
+      "accuracy": 0.09,
+      "crit": 0.04
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "arcane",
+    "description": "Focused: accuracy +9%; crit +4%",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Focused. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "haste",
+    "name": "Perfect Pace",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Perfect Pace: initiative +12%",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Perfect Pace. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "counterattack",
+    "name": "Counterstep",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Counterstep: Allows a bounded counter action",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Counterstep. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos.",
+    "counter": true
+  },
+  {
+    "id": "temporary_immunity",
+    "name": "Safety Curtain",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "arcane",
+    "description": "Safety Curtain: Blocks negative status application",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Safety Curtain. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos.",
+    "immunity": true
+  },
+  {
+    "id": "stage_fright",
+    "name": "Stage Fright",
+    "kind": "negative",
+    "mods": {
+      "status_resistance": -0.12
+    },
+    "dot": 0.008,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "arcane",
+    "description": "Stage Fright: status resistance -12%; 0.8% of maximum HP lost each turn",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Stage Fright. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "distracted",
+    "name": "Distracted",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.1
+    },
+    "dot": 0.012,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "shadow",
+    "description": "Distracted: accuracy -10%; 1.2% of maximum HP lost each turn",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Distracted. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "entangled",
+    "name": "Entangled",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.1,
+      "evasion": -0.04
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "arcane",
+    "description": "Entangled: initiative -10%; evasion -4%",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Entangled. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "clockwork_failure",
+    "name": "Clockwork Failure",
+    "kind": "negative",
+    "mods": {
+      "status_accuracy": -0.1
+    },
+    "dot": 0.014,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "mechanical",
+    "description": "Clockwork Failure: status accuracy -10%; 1.4% of maximum HP lost each turn",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Clockwork Failure. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "mesmerized",
+    "name": "Mesmerized",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.08,
+      "accuracy": -0.05
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "arcane",
+    "description": "Mesmerized: attack -8%; accuracy -5%; Suppresses complex stage actions while active",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Mesmerized. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos.",
+    "suppress_tags": [
+      "stage_complex"
+    ]
+  },
+  {
+    "id": "overwhelmed",
+    "name": "Overwhelmed",
+    "kind": "negative",
+    "mods": {
+      "damage_taken": 0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "radiant",
+    "description": "Overwhelmed: damage taken +10%",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Overwhelmed. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "dramatically_enhanced",
+    "name": "Dramatically Enhanced",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.11,
+      "crit": 0.035
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "radiant",
+    "description": "Dramatically Enhanced: attack +11%; crit +4%",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Dramatically Enhanced. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "perfect_timing",
+    "name": "Perfect Timing",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.07
+    },
+    "dot": 0,
+    "hot": 0.018,
+    "stack": 1,
+    "damage_type": "radiant",
+    "description": "Perfect Timing: defense +7%; 1.8% of maximum HP restored each turn",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Perfect Timing. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "terrified",
+    "name": "Terrified",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.06,
+      "healing": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "psychic",
+    "description": "Terrified: attack -6%; healing -8%",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Terrified. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "reflected",
+    "name": "Reflected",
+    "kind": "positive",
+    "mods": {
+      "evasion": 0.055
+    },
+    "dot": 0,
+    "hot": 0.025,
+    "stack": 1,
+    "damage_type": "arcane",
+    "description": "Reflected: evasion +6%; 2.5% of maximum HP restored each turn",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Reflected. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "shadowbound",
+    "name": "Shadowbound",
+    "kind": "negative",
+    "mods": {
+      "status_resistance": -0.08,
+      "defense": -0.055
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "shadow",
+    "description": "Shadowbound: status resistance -8%; defense -6%",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Shadowbound. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "masked",
+    "name": "Masked",
+    "kind": "positive",
+    "mods": {
+      "damage_taken": -0.1,
+      "defense": 0.045
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "radiant",
+    "description": "Masked: damage taken -10%; defense +4%",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Masked. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "cursed",
+    "name": "Cursed",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.055,
+      "status_accuracy": -0.055
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "arcane",
+    "description": "Cursed: accuracy -6%; status accuracy -6%",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Cursed. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "illuminated",
+    "name": "Illuminated",
+    "kind": "negative",
+    "mods": {
+      "evasion": -0.08,
+      "status_resistance": -0.05
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "arcane",
+    "description": "Illuminated: evasion -8%; status resistance -5%",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Illuminated. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "puppet_strings",
+    "name": "Puppet Strings",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.07,
+      "attack": -0.04
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "psychic",
+    "description": "Puppet Strings: accuracy -7%; attack -4%",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Puppet Strings. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "applauded",
+    "name": "Applauded",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.07,
+      "accuracy": 0.035
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "radiant",
+    "description": "Applauded: initiative +7%; accuracy +4%",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Applauded. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "regenerating",
+    "name": "Recovering",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0.026,
+    "stack": 1,
+    "damage_type": "arcane",
+    "description": "Recovering: 2.6% of maximum HP restored each turn",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Recovering. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "hidden",
+    "name": "Hidden",
+    "kind": "positive",
+    "mods": {
+      "evasion": 0.11
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "spectral",
+    "description": "Hidden: evasion +11%",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Hidden. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "burning",
+    "name": "Burning",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.018,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "radiant",
+    "description": "Burning: 1.8% of maximum HP lost each turn",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Burning. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "bleeding",
+    "name": "Bleeding",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.013,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Bleeding: 1.3% of maximum HP lost each turn",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Bleeding. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "poisoned",
+    "name": "Poisoned",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.017,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "shadow",
+    "description": "Poisoned: 1.7% of maximum HP lost each turn",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Poisoned. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "frozen",
+    "name": "Suspended Motion",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.1
+    },
+    "dot": 0.008,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "arcane",
+    "description": "Suspended Motion: initiative -10%; 0.8% of maximum HP lost each turn",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Suspended Motion. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "disarmed",
+    "name": "Disarmed",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Disarmed: Blocks selected physical and mechanical actions",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Disarmed. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos.",
+    "disarm": true
+  },
+  {
+    "id": "warded",
+    "name": "Warded",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "arcane",
+    "description": "Warded: status resistance +12%",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Warded. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "fortified",
+    "name": "Fortified",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.14
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Fortified: defense +14%",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Fortified. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "coordinated",
+    "name": "Coordinated",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.08,
+      "evasion": 0.03
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "arcane",
+    "description": "Coordinated: initiative +8%; evasion +3%",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Coordinated. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos."
+  },
+  {
+    "id": "low_presence",
+    "name": "Fading Presence",
+    "kind": "negative",
+    "mods": {
+      "status_accuracy": -0.09
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "arcane",
+    "description": "Fading Presence: status accuracy -9%; Only active while Stage Presence is between 0 and 3",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Fading Presence. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos.",
+    "resource_condition": {
+      "resource": "stage_presence",
+      "min": 0,
+      "max": 3
+    }
+  },
+  {
+    "id": "high_presence",
+    "name": "Commanding Presence",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "arcane",
+    "description": "Commanding Presence: status resistance +8%; Only active while Stage Presence is between 8 and 20",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Commanding Presence. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos.",
+    "resource_condition": {
+      "resource": "stage_presence",
+      "min": 8
+    }
+  },
+  {
+    "id": "mirror_echo",
+    "name": "Mirror Echo",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.07
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "shadow",
+    "description": "Mirror Echo: attack -7%; Only active while Suspense is between 6 and 20",
+    "icon_prompt": "A single centered original Belle Époque circus emblem symbolizing Mirror Echo. Render it in antique gold and rich burgundy enamel on a medium neutral gray background. Use a simple bold silhouette without lettering or logos.",
+    "resource_condition": {
+      "resource": "suspense",
+      "min": 6
+    }
+  }
+]

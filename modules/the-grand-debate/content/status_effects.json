@@ -1,0 +1,774 @@
+[
+  {
+    "id": "stunned",
+    "name": "Pause to Reconsider",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "logic",
+    "description": "Pause to Reconsider: A bounded temporary fictional debate effect.",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Pause to Reconsider, medium gray, no text or violent imagery",
+    "stun": true
+  },
+  {
+    "id": "weakened",
+    "name": "Unpersuasive",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "rhetoric",
+    "description": "Unpersuasive: argument strength -12%",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Unpersuasive, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "exposed",
+    "name": "Unexamined Assumption",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "logic",
+    "description": "Unexamined Assumption: intellectual resilience -12%",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Unexamined Assumption, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "marked",
+    "name": "Premise Identified",
+    "kind": "negative",
+    "mods": {
+      "damage_taken": 0.09
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "deduction",
+    "description": "Premise Identified: argument impact received +9%",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Premise Identified, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "slowed",
+    "name": "Delayed Conclusion",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.14
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "reflection",
+    "description": "Delayed Conclusion: initiative -14%",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Delayed Conclusion, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "silenced",
+    "name": "Presentation Pause",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "rhetoric",
+    "description": "Presentation Pause: A bounded temporary fictional debate effect.",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Presentation Pause, medium gray, no text or violent imagery",
+    "silence": true
+  },
+  {
+    "id": "blinded",
+    "name": "Unclear Assessment",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "observation",
+    "description": "Unclear Assessment: accuracy -12%",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Unclear Assessment, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "feared",
+    "name": "Under Discussion",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.1,
+      "accuracy": -0.07
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "ethics",
+    "description": "Under Discussion: argument strength -10%; accuracy -7%",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Under Discussion, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "guarded",
+    "name": "Carefully Reasoned",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.13
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "logic",
+    "description": "Carefully Reasoned: intellectual resilience +13%",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Carefully Reasoned, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "inspired",
+    "name": "Inspired",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.07,
+      "accuracy": 0.04
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "analogy",
+    "description": "Inspired: argument strength +7%; accuracy +4%",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Inspired, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "fortified",
+    "name": "Steadfast",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.15
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "reflection",
+    "description": "Steadfast: intellectual resilience +15%",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Steadfast, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "warded",
+    "name": "Considered Position",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "ethics",
+    "description": "Considered Position: position resilience +12%",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Considered Position, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "regenerating",
+    "name": "Regaining Composure",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0.026,
+    "stack": 1,
+    "damage_type": "reflection",
+    "description": "Regaining Composure: 2.6% Resolve restored per turn",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Regaining Composure, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "haste",
+    "name": "Clear Presentation",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.14
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "rhetoric",
+    "description": "Clear Presentation: initiative +14%",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Clear Presentation, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "cloaked",
+    "name": "Quiet Reflection",
+    "kind": "positive",
+    "mods": {
+      "evasion": 0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "reflection",
+    "description": "Quiet Reflection: evasion +12%",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Quiet Reflection, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "temporary_immunity",
+    "name": "Brief Deliberation",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "logic",
+    "description": "Brief Deliberation: A bounded temporary fictional debate effect.",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Brief Deliberation, medium gray, no text or violent imagery",
+    "immunity": true
+  },
+  {
+    "id": "coherent",
+    "name": "Coherent",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.08,
+      "status_resistance": 0.06
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "logic",
+    "description": "Coherent: intellectual resilience +8%; position resilience +6%",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Coherent, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "evidence_ready",
+    "name": "Evidence Ready",
+    "kind": "positive",
+    "mods": {
+      "accuracy": 0.055,
+      "status_accuracy": 0.07
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "observation",
+    "description": "Evidence Ready: accuracy +6%; inquiry accuracy +7%",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Evidence Ready, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "insightful",
+    "name": "Insightful",
+    "kind": "positive",
+    "mods": {
+      "status_accuracy": 0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "reflection",
+    "description": "Insightful: inquiry accuracy +8%",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Insightful, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "composure",
+    "name": "Composure",
+    "kind": "positive",
+    "mods": {
+      "damage_taken": -0.09,
+      "status_resistance": 0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "reflection",
+    "description": "Composure: argument impact received -9%; position resilience +8%",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Composure, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "questioned",
+    "name": "Questioned",
+    "kind": "negative",
+    "mods": {
+      "status_resistance": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "logic",
+    "description": "Questioned: position resilience -8%",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Questioned, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "reflective",
+    "name": "Reflective",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.03
+    },
+    "dot": 0,
+    "hot": 0.012,
+    "stack": 1,
+    "damage_type": "reflection",
+    "description": "Reflective: initiative +3%; 1.2% Resolve restored per turn",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Reflective, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "clarified",
+    "name": "Clarified",
+    "kind": "positive",
+    "mods": {
+      "accuracy": 0.08,
+      "status_resistance": 0.04
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "deduction",
+    "description": "Clarified: accuracy +8%; position resilience +4%",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Clarified, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "consensus",
+    "name": "Consensus",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.08,
+      "defense": 0.07
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "ethics",
+    "description": "Consensus: position resilience +8%; intellectual resilience +7%",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Consensus, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "rhetorical",
+    "name": "Rhetorical Momentum",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.08,
+      "evasion": 0.03
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "rhetoric",
+    "description": "Rhetorical Momentum: initiative +8%; evasion +3%",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Rhetorical Momentum, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "uncertain",
+    "name": "Uncertain",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.08,
+      "status_accuracy": -0.06
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "logic",
+    "description": "Uncertain: accuracy -8%; inquiry accuracy -6%",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Uncertain, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "contradiction",
+    "name": "Inconsistent Claim",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.09,
+      "evasion": -0.05
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "logic",
+    "description": "Inconsistent Claim: intellectual resilience -9%; evasion -5%",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Inconsistent Claim, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "reconsidering",
+    "name": "Reconsidering",
+    "kind": "positive",
+    "mods": {
+      "evasion": 0.05
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "reflection",
+    "description": "Reconsidering: evasion +5%",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Reconsidering, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "focused",
+    "name": "Focused",
+    "kind": "positive",
+    "mods": {
+      "accuracy": 0.09,
+      "crit": 0.05
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "logic",
+    "description": "Focused: accuracy +9%; crit +5%",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Focused, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "counterattack",
+    "name": "Responsive Argument",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "logic",
+    "description": "Responsive Argument: A bounded temporary fictional debate effect.",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Responsive Argument, medium gray, no text or violent imagery",
+    "counter": true
+  },
+  {
+    "id": "reassured",
+    "name": "Reassured",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.08
+    },
+    "dot": 0,
+    "hot": 0.01,
+    "stack": 1,
+    "damage_type": "ethics",
+    "description": "Reassured: position resilience +8%; 1.0% Resolve restored per turn",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Reassured, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "disarmed",
+    "name": "Revising Position",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "logic",
+    "description": "Revising Position: argument strength -8%",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Revising Position, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "rooted",
+    "name": "Returning to Premise",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.12,
+      "evasion": -0.05
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "deduction",
+    "description": "Returning to Premise: initiative -12%; evasion -5%",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Returning to Premise, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "shaken",
+    "name": "Doubted",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.05,
+      "initiative": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "logic",
+    "description": "Doubted: accuracy -5%; initiative -8%",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Doubted, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "burning",
+    "name": "Demanding Argument",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.02,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "logic",
+    "description": "Demanding Argument: 2.0% Resolve reconsidered per turn",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Demanding Argument, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "bleeding",
+    "name": "Unresolved Question",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.016,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "reflection",
+    "description": "Unresolved Question: 1.6% Resolve reconsidered per turn",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Unresolved Question, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "poisoned",
+    "name": "Unsettled Definition",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.018,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "logic",
+    "description": "Unsettled Definition: 1.8% Resolve reconsidered per turn",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Unsettled Definition, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "shielded",
+    "name": "Supported Position",
+    "kind": "positive",
+    "mods": {
+      "damage_taken": -0.09
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "ethics",
+    "description": "Supported Position: argument impact received -9%",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Supported Position, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "empowered",
+    "name": "Supported Conclusion",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "deduction",
+    "description": "Supported Conclusion: argument strength +10%",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Supported Conclusion, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "restoring",
+    "name": "Composed",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0.02,
+    "stack": 1,
+    "damage_type": "reflection",
+    "description": "Composed: 2.0% Resolve restored per turn",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Composed, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "blessed",
+    "name": "Encouraged",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.06,
+      "status_resistance": 0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "ethics",
+    "description": "Encouraged: intellectual resilience +6%; position resilience +8%",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Encouraged, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "charged",
+    "name": "Evidence Reserve",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "observation",
+    "description": "Evidence Reserve: argument strength +8%",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Evidence Reserve, medium gray, no text or violent imagery",
+    "resource_condition": {
+      "resource": "evidence",
+      "min": 2
+    }
+  },
+  {
+    "id": "shadowed",
+    "name": "Considering Alternatives",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.07,
+      "evasion": 0.06
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "analogy",
+    "description": "Considering Alternatives: initiative +7%; evasion +6%",
+    "icon_prompt": "Single centered classical terracotta scholarly motif for Considering Alternatives, medium gray, no text or violent imagery"
+  },
+  {
+    "id": "circular_reasoning",
+    "name": "Circular Reasoning",
+    "kind": "negative",
+    "mods": {
+      "status_resistance": -0.04,
+      "accuracy": -0.035
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "logic",
+    "description": "The conclusion is presupposed by its own purported support. This marker is only generated when the authored game chain meets its defined condition; the name alone does not refute a claim.",
+    "icon_prompt": "Single centered abstract broken-premise ceramic geometry motif, original classical scholarly emblem, medium gray, no text"
+  },
+  {
+    "id": "false_dilemma",
+    "name": "False Dilemma",
+    "kind": "negative",
+    "mods": {
+      "status_resistance": -0.04,
+      "accuracy": -0.035
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "logic",
+    "description": "An argument treats a limited set of options as exhaustive when relevant alternatives remain. This marker is only generated when the authored game chain meets its defined condition; the name alone does not refute a claim.",
+    "icon_prompt": "Single centered abstract broken-premise ceramic geometry motif, original classical scholarly emblem, medium gray, no text"
+  },
+  {
+    "id": "hasty_generalization",
+    "name": "Hasty Generalization",
+    "kind": "negative",
+    "mods": {
+      "status_resistance": -0.04,
+      "accuracy": -0.035
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "logic",
+    "description": "A general conclusion is based on insufficiently representative cases. This marker is only generated when the authored game chain meets its defined condition; the name alone does not refute a claim.",
+    "icon_prompt": "Single centered abstract broken-premise ceramic geometry motif, original classical scholarly emblem, medium gray, no text"
+  },
+  {
+    "id": "straw_man",
+    "name": "Straw Man",
+    "kind": "negative",
+    "mods": {
+      "status_resistance": -0.04,
+      "accuracy": -0.035
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "logic",
+    "description": "A position is misrepresented so that a weaker version is addressed instead. This marker is only generated when the authored game chain meets its defined condition; the name alone does not refute a claim.",
+    "icon_prompt": "Single centered abstract broken-premise ceramic geometry motif, original classical scholarly emblem, medium gray, no text"
+  },
+  {
+    "id": "ad_hominem",
+    "name": "Ad Hominem",
+    "kind": "negative",
+    "mods": {
+      "status_resistance": -0.04,
+      "accuracy": -0.035
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "logic",
+    "description": "A personal characteristic is used as an irrelevant basis for rejecting a claim. This marker is only generated when the authored game chain meets its defined condition; the name alone does not refute a claim.",
+    "icon_prompt": "Single centered abstract broken-premise ceramic geometry motif, original classical scholarly emblem, medium gray, no text"
+  },
+  {
+    "id": "equivocation",
+    "name": "Equivocation",
+    "kind": "negative",
+    "mods": {
+      "status_resistance": -0.04,
+      "accuracy": -0.035
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "logic",
+    "description": "A term changes meaning within an inference without acknowledging the change. This marker is only generated when the authored game chain meets its defined condition; the name alone does not refute a claim.",
+    "icon_prompt": "Single centered abstract broken-premise ceramic geometry motif, original classical scholarly emblem, medium gray, no text"
+  },
+  {
+    "id": "unsupported_assumption",
+    "name": "Unsupported Assumption",
+    "kind": "negative",
+    "mods": {
+      "status_resistance": -0.04,
+      "accuracy": -0.035
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "logic",
+    "description": "A relevant premise is assumed without sufficient support. This marker is only generated when the authored game chain meets its defined condition; the name alone does not refute a claim.",
+    "icon_prompt": "Single centered abstract broken-premise ceramic geometry motif, original classical scholarly emblem, medium gray, no text"
+  },
+  {
+    "id": "irrelevant_conclusion",
+    "name": "Irrelevant Conclusion",
+    "kind": "negative",
+    "mods": {
+      "status_resistance": -0.04,
+      "accuracy": -0.035
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "logic",
+    "description": "The suggested conclusion does not address the question established by the premises. This marker is only generated when the authored game chain meets its defined condition; the name alone does not refute a claim.",
+    "icon_prompt": "Single centered abstract broken-premise ceramic geometry motif, original classical scholarly emblem, medium gray, no text"
+  },
+  {
+    "id": "contradictory_premises",
+    "name": "Contradictory Premises",
+    "kind": "negative",
+    "mods": {
+      "status_resistance": -0.04,
+      "accuracy": -0.035
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "logic",
+    "description": "Premises jointly assert incompatible propositions under the same interpretation. This marker is only generated when the authored game chain meets its defined condition; the name alone does not refute a claim.",
+    "icon_prompt": "Single centered abstract broken-premise ceramic geometry motif, original classical scholarly emblem, medium gray, no text"
+  },
+  {
+    "id": "appeal_to_popularity",
+    "name": "Appeal to Popularity",
+    "kind": "negative",
+    "mods": {
+      "status_resistance": -0.04,
+      "accuracy": -0.035
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "logic",
+    "description": "Popularity of a proposition is treated as sufficient evidence for its truth. This marker is only generated when the authored game chain meets its defined condition; the name alone does not refute a claim.",
+    "icon_prompt": "Single centered abstract broken-premise ceramic geometry motif, original classical scholarly emblem, medium gray, no text"
+  },
+  {
+    "id": "confirmation_bias",
+    "name": "Confirmation Bias",
+    "kind": "negative",
+    "mods": {
+      "status_resistance": -0.04,
+      "accuracy": -0.035
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "logic",
+    "description": "A tendency to prioritize confirming evidence and neglect relevant disconfirming evidence; a bias rather than necessarily a deductive fallacy. This marker is only generated when the authored game chain meets its defined condition; the name alone does not refute a claim.",
+    "icon_prompt": "Single centered abstract broken-premise ceramic geometry motif, original classical scholarly emblem, medium gray, no text"
+  }
+]

@@ -14,6 +14,15 @@ def clone_module(root,id,nations,classes):
     shutil.copytree(ROOT/'module-template/lantern-frontier',p)
     m=json.loads((p/'manifest.json').read_text());m.update(id=id,name=id)
     data={k:json.loads((p/v).read_text()) for k,v in m['content'].items()}
+    # Scale the same optional-species-free fixture as 1.1. The updated 1.4
+    # template now includes an illustrative two-species catalogue whose coverage
+    # is intentionally fixed; dedicated tests exercise species-aware templates.
+    m['content'].pop('species',None);data.pop('species',None)
+    # The 1.8 example also opts into species-dependent anatomy and a
+    # compendium. This deliberately species-free scale fixture opts out of both.
+    for key in ('anatomy','compendium'):
+        m['content'].pop(key,None);data.pop(key,None)
+    m['mechanics']=[x for x in m.get('mechanics',[]) if x not in ('anatomy','compendium')]
     fac=data['factions'];g=data['gear_rules']
     for i in range(len(fac['factions']),nations):
         f=copy.deepcopy(next(iter(fac['factions'].values())));fid=f'nation_{i}';sid=f'set_{i}'
@@ -34,6 +43,9 @@ def clone_module(root,id,nations,classes):
         r=copy.deepcopy(data['rarity'][-1]);r.update(rank=7,name='Exalted',max_level=180,weight=.25);data['rarity'].append(r)
         pgr=data['progression'];ids=['standard','elite','rare','epic','legendary','mythic','exalted']
         pgr['token_definitions']=[{'id':k,'name':k.title(),'min_rank':i+1} for i,k in enumerate(ids)]
+        probabilities=pgr['recruitment']['rarity_probabilities']
+        for row in probabilities.values():row['7']=0
+        probabilities['exalted']={str(i):100 if i==7 else 0 for i in range(1,8)}
         for row in pgr['drop_table']:row.append(1)
         data['market']['token_prices']['exalted']={'promotion':500,'training':400}
         data['prompts']['catalog']['token_art']['exalted']=['Exalted token','An engraved stone medallion']

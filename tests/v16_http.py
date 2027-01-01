@@ -28,7 +28,7 @@ with httpx.Client(base_url=url,trust_env=False,timeout=60) as c:
     assert f("/pity")["rules"]["standard"]["until_guaranteed"]==1
     paid=f("/jobs","POST",{"token":"standard","count":1})["ids"][0]
     j=wait(lambda:f("/jobs"),lambda x:x["counts"].get("complete")==1)["jobs"][0]
-    assert j["id"]==paid and j["payload"]["base"]["rank"]>=5
+    assert j["id"]==paid and j["payload"]["base"]["rank"]==3
     assert f("/auth/me")["recruit_tokens"]["standard"]==9 and f("/pity")["rules"]["standard"]["misses"]==0
     assert c.post("/api/jobs/"+paid+"/retry",json={}).status_code==409
     f("/settings","PATCH",{"llm_model":"test-qwen.gguf"})

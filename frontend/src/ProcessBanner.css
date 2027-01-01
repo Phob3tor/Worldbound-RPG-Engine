@@ -1,0 +1,19 @@
+.process-banner h2,.process-banner h3,.process-banner summary,.process-form b,.process-application-cost{display:flex;align-items:center;gap:.45rem}
+.process-team-grid,.process-form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;margin:.5rem 0}
+.process-team-grid>article,.process-form{border:1px solid var(--wb-border);padding:.8rem;border-radius:.65rem;background:color-mix(in srgb,var(--wb-panel),var(--wb-bg) 24%)}
+.process-team-grid p{margin:.35rem 0;color:var(--wb-muted);font-size:.9em}
+.process-meter{display:grid;gap:.2rem;margin:.4rem 0;--meter:#b98481}
+.process-meter.karma{--meter:#80b8ae}
+.process-meter span{display:flex;justify-content:space-between;align-items:center;gap:.4rem;font-size:.86em}
+.process-meter progress{width:100%;height:.55rem;border:0;border-radius:1rem;overflow:hidden;background:var(--wb-bg)}
+.process-meter progress::-webkit-progress-bar{background:var(--wb-bg)}
+.process-meter progress::-webkit-progress-value{background:var(--meter)}
+.process-meter progress::-moz-progress-bar{background:var(--meter)}
+.process-warning{display:flex;align-items:flex-start;gap:.45rem;padding:.45rem;margin-top:.5rem;border-left:2px solid #d5ab73}
+.process-warning svg{flex-shrink:0}.process-unit{font-size:.8em;text-align:left}.process-unit .process-meter{margin:.2rem 0}
+.process-cost{display:flex;gap:.25rem .4rem;flex-wrap:wrap;font-size:.75em;color:var(--wb-muted);text-align:left}
+.process-application-cost{flex-basis:100%}.process-application-cost small{display:block;color:var(--wb-muted)}
+.process-form small{display:block;color:var(--wb-muted);margin:.35rem 0}
+.process-form.executed{border-color:#9cbe91}.process-form.rejected,.process-form.cancelled{opacity:.8}.process-form.pending_signature{border-color:#d5ab73}
+.process-stages{display:flex;gap:.35rem;margin:.5rem 0}.process-stages i{height:.4rem;flex:1;background:var(--wb-bg);border-radius:1rem}.process-stages i.complete{background:#80b8ae}.process-stages i.current{background:#d5ab73}
+@media(max-width:720px){.process-team-grid,.process-form-grid{grid-template-columns:1fr}}

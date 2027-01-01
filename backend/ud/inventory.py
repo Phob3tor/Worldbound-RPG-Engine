@@ -43,6 +43,9 @@ def equip(b:Equip,db=Depends(get_db),a:Account=Depends(account)):
             if c.rank<item["rank"] or b.item not in bag or bag[b.item].data["count"]<1:raise HTTPException(409,"Rank or item requirement")
             try:slot=resolve_anchor(item,s,b.slot)
             except ValueError as exc:raise HTTPException(409,str(exc))
+            if slot=="mask":
+                from .carnival_curiosities import assert_normal_mask_available
+                assert_normal_mask_available(db,a,c.id,slot)
             # Refund every anchor occupying the new item's slots before adding
             # one snapshot, e.g. a two-handed bow replaces both main and off hand.
             for anchor in conflicting_anchors(eq,item,slot):release_snapshot(db,a.id,c.id,eq.pop(anchor))

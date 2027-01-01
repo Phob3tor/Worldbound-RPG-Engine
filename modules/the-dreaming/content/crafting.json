@@ -1,0 +1,1638 @@
+{
+  "enabled": true,
+  "max_queue": 8,
+  "stations": {
+    "reality_workshop": {
+      "id": "reality_workshop",
+      "name": "Reality Workshop",
+      "description": "A fictional place for forming bounded dream artifacts.",
+      "icon_prompt": "Single centered original surreal game emblem of Reality Workshop, pale silver and violet, neutral medium gray, no text",
+      "background_prompt": "Impossible workshop: soft moonlit floating shelves, contained dream fragments and open luminous windows, panoramic surrealism, no text."
+    },
+    "memory_archive": {
+      "id": "memory_archive",
+      "name": "Memory Archive",
+      "description": "A fictional place for forming bounded dream artifacts.",
+      "icon_prompt": "Single centered original surreal game emblem of Memory Archive, pale silver and violet, neutral medium gray, no text",
+      "background_prompt": "Impossible workshop: soft moonlit floating shelves, contained dream fragments and open luminous windows, panoramic surrealism, no text."
+    },
+    "symbol_forge": {
+      "id": "symbol_forge",
+      "name": "Symbol Workshop",
+      "description": "A fictional place for forming bounded dream artifacts.",
+      "icon_prompt": "Single centered original surreal game emblem of Symbol Workshop, pale silver and violet, neutral medium gray, no text",
+      "background_prompt": "Impossible workshop: soft moonlit floating shelves, contained dream fragments and open luminous windows, panoramic surrealism, no text."
+    }
+  },
+  "categories": {
+    "dream_focus": {
+      "id": "dream_focus",
+      "name": "Dream Focus Formation",
+      "description": "Form new dream focus items using remembered materials.",
+      "icon_prompt": "Single centered original surreal game emblem of Dream Focus, pale silver and violet, neutral medium gray, no text"
+    },
+    "memory_anchor": {
+      "id": "memory_anchor",
+      "name": "Memory Anchor Formation",
+      "description": "Form new memory anchor items using remembered materials.",
+      "icon_prompt": "Single centered original surreal game emblem of Memory Anchor, pale silver and violet, neutral medium gray, no text"
+    },
+    "primary_symbol": {
+      "id": "primary_symbol",
+      "name": "Primary Symbol Formation",
+      "description": "Form new primary symbol items using remembered materials.",
+      "icon_prompt": "Single centered original surreal game emblem of Primary Symbol, pale silver and violet, neutral medium gray, no text"
+    },
+    "secondary_symbol": {
+      "id": "secondary_symbol",
+      "name": "Secondary Symbol Formation",
+      "description": "Form new secondary symbol items using remembered materials.",
+      "icon_prompt": "Single centered original surreal game emblem of Secondary Symbol, pale silver and violet, neutral medium gray, no text"
+    },
+    "lucid_artifact": {
+      "id": "lucid_artifact",
+      "name": "Lucid Artifact Formation",
+      "description": "Form new lucid artifact items using remembered materials.",
+      "icon_prompt": "Single centered original surreal game emblem of Lucid Artifact, pale silver and violet, neutral medium gray, no text"
+    },
+    "emotional_fragment": {
+      "id": "emotional_fragment",
+      "name": "Emotional Fragment Formation",
+      "description": "Form new emotional fragment items using remembered materials.",
+      "icon_prompt": "Single centered original surreal game emblem of Emotional Fragment, pale silver and violet, neutral medium gray, no text"
+    },
+    "manifestation_core": {
+      "id": "manifestation_core",
+      "name": "Manifestation Core Formation",
+      "description": "Form new manifestation core items using remembered materials.",
+      "icon_prompt": "Single centered original surreal game emblem of Manifestation Core, pale silver and violet, neutral medium gray, no text"
+    },
+    "reflection": {
+      "id": "reflection",
+      "name": "Reflection Formation",
+      "description": "Form new reflection items using remembered materials.",
+      "icon_prompt": "Single centered original surreal game emblem of Reflection, pale silver and violet, neutral medium gray, no text"
+    },
+    "dream_vessel": {
+      "id": "dream_vessel",
+      "name": "Dream Vessel Formation",
+      "description": "Form new dream vessel items using remembered materials.",
+      "icon_prompt": "Single centered original surreal game emblem of Dream Vessel, pale silver and violet, neutral medium gray, no text"
+    },
+    "familiar_object": {
+      "id": "familiar_object",
+      "name": "Familiar Object Formation",
+      "description": "Form new familiar object items using remembered materials.",
+      "icon_prompt": "Single centered original surreal game emblem of Familiar Object, pale silver and violet, neutral medium gray, no text"
+    }
+  },
+  "recipes": {
+    "dream_recipe_dream_focus_0": {
+      "id": "dream_recipe_dream_focus_0",
+      "name": "Fading Dream Focus Formation",
+      "description": "Create one fictional artifact from compatible dream objects.",
+      "icon_prompt": "Single centered original surreal game emblem of Fading Dream Focus Formation, pale silver and violet, neutral medium gray, no text",
+      "station": "reality_workshop",
+      "category": "dream_focus",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "memory_dust": 3,
+          "symbolic_thread": 2
+        }
+      },
+      "duration": 0,
+      "unlocks": {
+        "min_level": 1
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "dream_focus:clock_without_hands",
+          "dream_focus:dreamwalker_compass",
+          "dream_focus:the_unwritten_book",
+          "dream_focus:spiral_of_stillness",
+          "dream_focus:atlas_of_nowhere",
+          "dream_focus:key_to_no_door"
+        ],
+        "rarity_weights": {
+          "1": 4,
+          "2": 2
+        },
+        "level": 1,
+        "amount": 1
+      }
+    },
+    "dream_recipe_dream_focus_1": {
+      "id": "dream_recipe_dream_focus_1",
+      "name": "Lucid Dream Focus Formation",
+      "description": "Create one fictional artifact from compatible dream objects.",
+      "icon_prompt": "Single centered original surreal game emblem of Lucid Dream Focus Formation, pale silver and violet, neutral medium gray, no text",
+      "station": "reality_workshop",
+      "category": "dream_focus",
+      "cost": {
+        "training": 17,
+        "promotion": 5,
+        "materials": {
+          "lucid_shards": 4,
+          "dream_glass": 2
+        }
+      },
+      "duration": 20,
+      "unlocks": {
+        "min_level": 21
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "dream_focus:clock_without_hands",
+          "dream_focus:dreamwalker_compass",
+          "dream_focus:the_unwritten_book",
+          "dream_focus:spiral_of_stillness",
+          "dream_focus:atlas_of_nowhere",
+          "dream_focus:key_to_no_door"
+        ],
+        "rarity_weights": {
+          "2": 4,
+          "3": 2
+        },
+        "level": 19,
+        "amount": 1
+      }
+    },
+    "dream_recipe_dream_focus_2": {
+      "id": "dream_recipe_dream_focus_2",
+      "name": "Vivid Dream Focus Formation",
+      "description": "Create one fictional artifact from compatible dream objects.",
+      "icon_prompt": "Single centered original surreal game emblem of Vivid Dream Focus Formation, pale silver and violet, neutral medium gray, no text",
+      "station": "reality_workshop",
+      "category": "dream_focus",
+      "cost": {
+        "training": 26,
+        "promotion": 10,
+        "materials": {
+          "symbolic_thread": 5,
+          "reverie_petals": 2
+        }
+      },
+      "duration": 40,
+      "unlocks": {
+        "min_level": 41
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "dream_focus:clock_without_hands",
+          "dream_focus:dreamwalker_compass",
+          "dream_focus:the_unwritten_book",
+          "dream_focus:spiral_of_stillness",
+          "dream_focus:atlas_of_nowhere",
+          "dream_focus:key_to_no_door"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 2
+        },
+        "level": 37,
+        "amount": 1
+      }
+    },
+    "dream_recipe_memory_anchor_0": {
+      "id": "dream_recipe_memory_anchor_0",
+      "name": "Fading Memory Anchor Formation",
+      "description": "Create one fictional artifact from compatible dream objects.",
+      "icon_prompt": "Single centered original surreal game emblem of Fading Memory Anchor Formation, pale silver and violet, neutral medium gray, no text",
+      "station": "memory_archive",
+      "category": "memory_anchor",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "lucid_shards": 3,
+          "dream_glass": 2
+        }
+      },
+      "duration": 0,
+      "unlocks": {
+        "min_level": 1
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "memory_anchor:a_familiar_photograph",
+          "memory_anchor:the_last_page",
+          "memory_anchor:an_unopened_letter",
+          "memory_anchor:yesterday_s_umbrella",
+          "memory_anchor:the_empty_playground",
+          "memory_anchor:a_broken_pocket_watch"
+        ],
+        "rarity_weights": {
+          "1": 4,
+          "2": 2
+        },
+        "level": 1,
+        "amount": 1
+      }
+    },
+    "dream_recipe_memory_anchor_1": {
+      "id": "dream_recipe_memory_anchor_1",
+      "name": "Lucid Memory Anchor Formation",
+      "description": "Create one fictional artifact from compatible dream objects.",
+      "icon_prompt": "Single centered original surreal game emblem of Lucid Memory Anchor Formation, pale silver and violet, neutral medium gray, no text",
+      "station": "memory_archive",
+      "category": "memory_anchor",
+      "cost": {
+        "training": 17,
+        "promotion": 5,
+        "materials": {
+          "symbolic_thread": 4,
+          "reverie_petals": 2
+        }
+      },
+      "duration": 20,
+      "unlocks": {
+        "min_level": 21
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "memory_anchor:a_familiar_photograph",
+          "memory_anchor:the_last_page",
+          "memory_anchor:an_unopened_letter",
+          "memory_anchor:yesterday_s_umbrella",
+          "memory_anchor:the_empty_playground",
+          "memory_anchor:a_broken_pocket_watch"
+        ],
+        "rarity_weights": {
+          "2": 4,
+          "3": 2
+        },
+        "level": 19,
+        "amount": 1
+      }
+    },
+    "dream_recipe_memory_anchor_2": {
+      "id": "dream_recipe_memory_anchor_2",
+      "name": "Vivid Memory Anchor Formation",
+      "description": "Create one fictional artifact from compatible dream objects.",
+      "icon_prompt": "Single centered original surreal game emblem of Vivid Memory Anchor Formation, pale silver and violet, neutral medium gray, no text",
+      "station": "memory_archive",
+      "category": "memory_anchor",
+      "cost": {
+        "training": 26,
+        "promotion": 10,
+        "materials": {
+          "dream_glass": 5,
+          "night_ink": 2
+        }
+      },
+      "duration": 40,
+      "unlocks": {
+        "min_level": 41
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "memory_anchor:a_familiar_photograph",
+          "memory_anchor:the_last_page",
+          "memory_anchor:an_unopened_letter",
+          "memory_anchor:yesterday_s_umbrella",
+          "memory_anchor:the_empty_playground",
+          "memory_anchor:a_broken_pocket_watch"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 2
+        },
+        "level": 37,
+        "amount": 1
+      }
+    },
+    "dream_recipe_primary_symbol_0": {
+      "id": "dream_recipe_primary_symbol_0",
+      "name": "Fading Primary Symbol Formation",
+      "description": "Create one fictional artifact from compatible dream objects.",
+      "icon_prompt": "Single centered original surreal game emblem of Fading Primary Symbol Formation, pale silver and violet, neutral medium gray, no text",
+      "station": "symbol_forge",
+      "category": "primary_symbol",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "symbolic_thread": 3,
+          "reverie_petals": 2
+        }
+      },
+      "duration": 0,
+      "unlocks": {
+        "min_level": 1
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "primary_symbol:living_door_sigil",
+          "primary_symbol:mirror_of_elsewhere",
+          "primary_symbol:crescent_of_wonder",
+          "primary_symbol:the_open_eye",
+          "primary_symbol:the_pale_hourglass",
+          "primary_symbol:lantern_symbol"
+        ],
+        "rarity_weights": {
+          "1": 4,
+          "2": 2
+        },
+        "level": 1,
+        "amount": 1
+      }
+    },
+    "dream_recipe_primary_symbol_1": {
+      "id": "dream_recipe_primary_symbol_1",
+      "name": "Lucid Primary Symbol Formation",
+      "description": "Create one fictional artifact from compatible dream objects.",
+      "icon_prompt": "Single centered original surreal game emblem of Lucid Primary Symbol Formation, pale silver and violet, neutral medium gray, no text",
+      "station": "symbol_forge",
+      "category": "primary_symbol",
+      "cost": {
+        "training": 17,
+        "promotion": 5,
+        "materials": {
+          "dream_glass": 4,
+          "night_ink": 2
+        }
+      },
+      "duration": 20,
+      "unlocks": {
+        "min_level": 21
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "primary_symbol:living_door_sigil",
+          "primary_symbol:mirror_of_elsewhere",
+          "primary_symbol:crescent_of_wonder",
+          "primary_symbol:the_open_eye",
+          "primary_symbol:the_pale_hourglass",
+          "primary_symbol:lantern_symbol"
+        ],
+        "rarity_weights": {
+          "2": 4,
+          "3": 2
+        },
+        "level": 19,
+        "amount": 1
+      }
+    },
+    "dream_recipe_primary_symbol_2": {
+      "id": "dream_recipe_primary_symbol_2",
+      "name": "Vivid Primary Symbol Formation",
+      "description": "Create one fictional artifact from compatible dream objects.",
+      "icon_prompt": "Single centered original surreal game emblem of Vivid Primary Symbol Formation, pale silver and violet, neutral medium gray, no text",
+      "station": "symbol_forge",
+      "category": "primary_symbol",
+      "cost": {
+        "training": 26,
+        "promotion": 10,
+        "materials": {
+          "reverie_petals": 5,
+          "dream_silk": 2
+        }
+      },
+      "duration": 40,
+      "unlocks": {
+        "min_level": 41
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "primary_symbol:living_door_sigil",
+          "primary_symbol:mirror_of_elsewhere",
+          "primary_symbol:crescent_of_wonder",
+          "primary_symbol:the_open_eye",
+          "primary_symbol:the_pale_hourglass",
+          "primary_symbol:lantern_symbol"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 2
+        },
+        "level": 37,
+        "amount": 1
+      }
+    },
+    "dream_recipe_secondary_symbol_0": {
+      "id": "dream_recipe_secondary_symbol_0",
+      "name": "Fading Secondary Symbol Formation",
+      "description": "Create one fictional artifact from compatible dream objects.",
+      "icon_prompt": "Single centered original surreal game emblem of Fading Secondary Symbol Formation, pale silver and violet, neutral medium gray, no text",
+      "station": "reality_workshop",
+      "category": "secondary_symbol",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "dream_glass": 3,
+          "night_ink": 2
+        }
+      },
+      "duration": 0,
+      "unlocks": {
+        "min_level": 1
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "secondary_symbol:silver_key_symbol",
+          "secondary_symbol:the_echo_star",
+          "secondary_symbol:the_quiet_bell",
+          "secondary_symbol:a_floating_feather",
+          "secondary_symbol:golden_spiral",
+          "secondary_symbol:the_woven_compass"
+        ],
+        "rarity_weights": {
+          "1": 4,
+          "2": 2
+        },
+        "level": 1,
+        "amount": 1
+      }
+    },
+    "dream_recipe_secondary_symbol_1": {
+      "id": "dream_recipe_secondary_symbol_1",
+      "name": "Lucid Secondary Symbol Formation",
+      "description": "Create one fictional artifact from compatible dream objects.",
+      "icon_prompt": "Single centered original surreal game emblem of Lucid Secondary Symbol Formation, pale silver and violet, neutral medium gray, no text",
+      "station": "reality_workshop",
+      "category": "secondary_symbol",
+      "cost": {
+        "training": 17,
+        "promotion": 5,
+        "materials": {
+          "reverie_petals": 4,
+          "dream_silk": 2
+        }
+      },
+      "duration": 20,
+      "unlocks": {
+        "min_level": 21
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "secondary_symbol:silver_key_symbol",
+          "secondary_symbol:the_echo_star",
+          "secondary_symbol:the_quiet_bell",
+          "secondary_symbol:a_floating_feather",
+          "secondary_symbol:golden_spiral",
+          "secondary_symbol:the_woven_compass"
+        ],
+        "rarity_weights": {
+          "2": 4,
+          "3": 2
+        },
+        "level": 19,
+        "amount": 1
+      }
+    },
+    "dream_recipe_secondary_symbol_2": {
+      "id": "dream_recipe_secondary_symbol_2",
+      "name": "Vivid Secondary Symbol Formation",
+      "description": "Create one fictional artifact from compatible dream objects.",
+      "icon_prompt": "Single centered original surreal game emblem of Vivid Secondary Symbol Formation, pale silver and violet, neutral medium gray, no text",
+      "station": "reality_workshop",
+      "category": "secondary_symbol",
+      "cost": {
+        "training": 26,
+        "promotion": 10,
+        "materials": {
+          "night_ink": 5,
+          "echo_stone": 2
+        }
+      },
+      "duration": 40,
+      "unlocks": {
+        "min_level": 41
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "secondary_symbol:silver_key_symbol",
+          "secondary_symbol:the_echo_star",
+          "secondary_symbol:the_quiet_bell",
+          "secondary_symbol:a_floating_feather",
+          "secondary_symbol:golden_spiral",
+          "secondary_symbol:the_woven_compass"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 2
+        },
+        "level": 37,
+        "amount": 1
+      }
+    },
+    "dream_recipe_lucid_artifact_0": {
+      "id": "dream_recipe_lucid_artifact_0",
+      "name": "Fading Lucid Artifact Formation",
+      "description": "Create one fictional artifact from compatible dream objects.",
+      "icon_prompt": "Single centered original surreal game emblem of Fading Lucid Artifact Formation, pale silver and violet, neutral medium gray, no text",
+      "station": "memory_archive",
+      "category": "lucid_artifact",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "reverie_petals": 3,
+          "dream_silk": 2
+        }
+      },
+      "duration": 0,
+      "unlocks": {
+        "min_level": 1
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "lucid_artifact:lantern_of_the_waking",
+          "lucid_artifact:the_sleeping_crown",
+          "lucid_artifact:pocket_of_yesterday",
+          "lucid_artifact:orbiting_prism",
+          "lucid_artifact:the_false_horizon",
+          "lucid_artifact:dream_in_a_bottle"
+        ],
+        "rarity_weights": {
+          "1": 4,
+          "2": 2
+        },
+        "level": 1,
+        "amount": 1
+      }
+    },
+    "dream_recipe_lucid_artifact_1": {
+      "id": "dream_recipe_lucid_artifact_1",
+      "name": "Lucid Lucid Artifact Formation",
+      "description": "Create one fictional artifact from compatible dream objects.",
+      "icon_prompt": "Single centered original surreal game emblem of Lucid Lucid Artifact Formation, pale silver and violet, neutral medium gray, no text",
+      "station": "memory_archive",
+      "category": "lucid_artifact",
+      "cost": {
+        "training": 17,
+        "promotion": 5,
+        "materials": {
+          "night_ink": 4,
+          "echo_stone": 2
+        }
+      },
+      "duration": 20,
+      "unlocks": {
+        "min_level": 21
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "lucid_artifact:lantern_of_the_waking",
+          "lucid_artifact:the_sleeping_crown",
+          "lucid_artifact:pocket_of_yesterday",
+          "lucid_artifact:orbiting_prism",
+          "lucid_artifact:the_false_horizon",
+          "lucid_artifact:dream_in_a_bottle"
+        ],
+        "rarity_weights": {
+          "2": 4,
+          "3": 2
+        },
+        "level": 19,
+        "amount": 1
+      }
+    },
+    "dream_recipe_lucid_artifact_2": {
+      "id": "dream_recipe_lucid_artifact_2",
+      "name": "Vivid Lucid Artifact Formation",
+      "description": "Create one fictional artifact from compatible dream objects.",
+      "icon_prompt": "Single centered original surreal game emblem of Vivid Lucid Artifact Formation, pale silver and violet, neutral medium gray, no text",
+      "station": "memory_archive",
+      "category": "lucid_artifact",
+      "cost": {
+        "training": 26,
+        "promotion": 10,
+        "materials": {
+          "dream_silk": 5,
+          "silver_moonlight": 2
+        }
+      },
+      "duration": 40,
+      "unlocks": {
+        "min_level": 41
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "lucid_artifact:lantern_of_the_waking",
+          "lucid_artifact:the_sleeping_crown",
+          "lucid_artifact:pocket_of_yesterday",
+          "lucid_artifact:orbiting_prism",
+          "lucid_artifact:the_false_horizon",
+          "lucid_artifact:dream_in_a_bottle"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 2
+        },
+        "level": 37,
+        "amount": 1
+      }
+    },
+    "dream_recipe_emotional_fragment_0": {
+      "id": "dream_recipe_emotional_fragment_0",
+      "name": "Fading Emotional Fragment Formation",
+      "description": "Create one fictional artifact from compatible dream objects.",
+      "icon_prompt": "Single centered original surreal game emblem of Fading Emotional Fragment Formation, pale silver and violet, neutral medium gray, no text",
+      "station": "symbol_forge",
+      "category": "emotional_fragment",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "night_ink": 3,
+          "echo_stone": 2
+        }
+      },
+      "duration": 0,
+      "unlocks": {
+        "min_level": 1
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "emotional_fragment:golden_hope",
+          "emotional_fragment:nostalgic_pearl",
+          "emotional_fragment:quiet_courage",
+          "emotional_fragment:wonder_s_spark",
+          "emotional_fragment:joyful_fragment",
+          "emotional_fragment:anger_in_amber"
+        ],
+        "rarity_weights": {
+          "1": 4,
+          "2": 2
+        },
+        "level": 1,
+        "amount": 1
+      }
+    },
+    "dream_recipe_emotional_fragment_1": {
+      "id": "dream_recipe_emotional_fragment_1",
+      "name": "Lucid Emotional Fragment Formation",
+      "description": "Create one fictional artifact from compatible dream objects.",
+      "icon_prompt": "Single centered original surreal game emblem of Lucid Emotional Fragment Formation, pale silver and violet, neutral medium gray, no text",
+      "station": "symbol_forge",
+      "category": "emotional_fragment",
+      "cost": {
+        "training": 17,
+        "promotion": 5,
+        "materials": {
+          "dream_silk": 4,
+          "silver_moonlight": 2
+        }
+      },
+      "duration": 20,
+      "unlocks": {
+        "min_level": 21
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "emotional_fragment:golden_hope",
+          "emotional_fragment:nostalgic_pearl",
+          "emotional_fragment:quiet_courage",
+          "emotional_fragment:wonder_s_spark",
+          "emotional_fragment:joyful_fragment",
+          "emotional_fragment:anger_in_amber"
+        ],
+        "rarity_weights": {
+          "2": 4,
+          "3": 2
+        },
+        "level": 19,
+        "amount": 1
+      }
+    },
+    "dream_recipe_emotional_fragment_2": {
+      "id": "dream_recipe_emotional_fragment_2",
+      "name": "Vivid Emotional Fragment Formation",
+      "description": "Create one fictional artifact from compatible dream objects.",
+      "icon_prompt": "Single centered original surreal game emblem of Vivid Emotional Fragment Formation, pale silver and violet, neutral medium gray, no text",
+      "station": "symbol_forge",
+      "category": "emotional_fragment",
+      "cost": {
+        "training": 26,
+        "promotion": 10,
+        "materials": {
+          "echo_stone": 5,
+          "impossible_keys": 2
+        }
+      },
+      "duration": 40,
+      "unlocks": {
+        "min_level": 41
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "emotional_fragment:golden_hope",
+          "emotional_fragment:nostalgic_pearl",
+          "emotional_fragment:quiet_courage",
+          "emotional_fragment:wonder_s_spark",
+          "emotional_fragment:joyful_fragment",
+          "emotional_fragment:anger_in_amber"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 2
+        },
+        "level": 37,
+        "amount": 1
+      }
+    },
+    "dream_recipe_manifestation_core_0": {
+      "id": "dream_recipe_manifestation_core_0",
+      "name": "Fading Manifestation Core Formation",
+      "description": "Create one fictional artifact from compatible dream objects.",
+      "icon_prompt": "Single centered original surreal game emblem of Fading Manifestation Core Formation, pale silver and violet, neutral medium gray, no text",
+      "station": "reality_workshop",
+      "category": "manifestation_core",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "dream_silk": 3,
+          "silver_moonlight": 2
+        }
+      },
+      "duration": 0,
+      "unlocks": {
+        "min_level": 1
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "manifestation_core:astral_manifestation_core",
+          "manifestation_core:porcelain_heart",
+          "manifestation_core:paper_fold_core",
+          "manifestation_core:mirror_nucleus",
+          "manifestation_core:clockwork_cloud",
+          "manifestation_core:thought_constellation"
+        ],
+        "rarity_weights": {
+          "1": 4,
+          "2": 2
+        },
+        "level": 1,
+        "amount": 1
+      }
+    },
+    "dream_recipe_manifestation_core_1": {
+      "id": "dream_recipe_manifestation_core_1",
+      "name": "Lucid Manifestation Core Formation",
+      "description": "Create one fictional artifact from compatible dream objects.",
+      "icon_prompt": "Single centered original surreal game emblem of Lucid Manifestation Core Formation, pale silver and violet, neutral medium gray, no text",
+      "station": "reality_workshop",
+      "category": "manifestation_core",
+      "cost": {
+        "training": 17,
+        "promotion": 5,
+        "materials": {
+          "echo_stone": 4,
+          "impossible_keys": 2
+        }
+      },
+      "duration": 20,
+      "unlocks": {
+        "min_level": 21
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "manifestation_core:astral_manifestation_core",
+          "manifestation_core:porcelain_heart",
+          "manifestation_core:paper_fold_core",
+          "manifestation_core:mirror_nucleus",
+          "manifestation_core:clockwork_cloud",
+          "manifestation_core:thought_constellation"
+        ],
+        "rarity_weights": {
+          "2": 4,
+          "3": 2
+        },
+        "level": 19,
+        "amount": 1
+      }
+    },
+    "dream_recipe_manifestation_core_2": {
+      "id": "dream_recipe_manifestation_core_2",
+      "name": "Vivid Manifestation Core Formation",
+      "description": "Create one fictional artifact from compatible dream objects.",
+      "icon_prompt": "Single centered original surreal game emblem of Vivid Manifestation Core Formation, pale silver and violet, neutral medium gray, no text",
+      "station": "reality_workshop",
+      "category": "manifestation_core",
+      "cost": {
+        "training": 26,
+        "promotion": 10,
+        "materials": {
+          "silver_moonlight": 5,
+          "remembered_light": 2
+        }
+      },
+      "duration": 40,
+      "unlocks": {
+        "min_level": 41
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "manifestation_core:astral_manifestation_core",
+          "manifestation_core:porcelain_heart",
+          "manifestation_core:paper_fold_core",
+          "manifestation_core:mirror_nucleus",
+          "manifestation_core:clockwork_cloud",
+          "manifestation_core:thought_constellation"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 2
+        },
+        "level": 37,
+        "amount": 1
+      }
+    },
+    "dream_recipe_reflection_0": {
+      "id": "dream_recipe_reflection_0",
+      "name": "Fading Reflection Formation",
+      "description": "Create one fictional artifact from compatible dream objects.",
+      "icon_prompt": "Single centered original surreal game emblem of Fading Reflection Formation, pale silver and violet, neutral medium gray, no text",
+      "station": "memory_archive",
+      "category": "reflection",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "echo_stone": 3,
+          "impossible_keys": 2
+        }
+      },
+      "duration": 0,
+      "unlocks": {
+        "min_level": 1
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "reflection:silver_reflection",
+          "reflection:mirror_of_regret",
+          "reflection:yesterday_s_reflection",
+          "reflection:the_hidden_reflection",
+          "reflection:folded_glass",
+          "reflection:moonless_mirror"
+        ],
+        "rarity_weights": {
+          "1": 4,
+          "2": 2
+        },
+        "level": 1,
+        "amount": 1
+      }
+    },
+    "dream_recipe_reflection_1": {
+      "id": "dream_recipe_reflection_1",
+      "name": "Lucid Reflection Formation",
+      "description": "Create one fictional artifact from compatible dream objects.",
+      "icon_prompt": "Single centered original surreal game emblem of Lucid Reflection Formation, pale silver and violet, neutral medium gray, no text",
+      "station": "memory_archive",
+      "category": "reflection",
+      "cost": {
+        "training": 17,
+        "promotion": 5,
+        "materials": {
+          "silver_moonlight": 4,
+          "remembered_light": 2
+        }
+      },
+      "duration": 20,
+      "unlocks": {
+        "min_level": 21
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "reflection:silver_reflection",
+          "reflection:mirror_of_regret",
+          "reflection:yesterday_s_reflection",
+          "reflection:the_hidden_reflection",
+          "reflection:folded_glass",
+          "reflection:moonless_mirror"
+        ],
+        "rarity_weights": {
+          "2": 4,
+          "3": 2
+        },
+        "level": 19,
+        "amount": 1
+      }
+    },
+    "dream_recipe_reflection_2": {
+      "id": "dream_recipe_reflection_2",
+      "name": "Vivid Reflection Formation",
+      "description": "Create one fictional artifact from compatible dream objects.",
+      "icon_prompt": "Single centered original surreal game emblem of Vivid Reflection Formation, pale silver and violet, neutral medium gray, no text",
+      "station": "memory_archive",
+      "category": "reflection",
+      "cost": {
+        "training": 26,
+        "promotion": 10,
+        "materials": {
+          "impossible_keys": 5,
+          "threshold_fragments": 2
+        }
+      },
+      "duration": 40,
+      "unlocks": {
+        "min_level": 41
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "reflection:silver_reflection",
+          "reflection:mirror_of_regret",
+          "reflection:yesterday_s_reflection",
+          "reflection:the_hidden_reflection",
+          "reflection:folded_glass",
+          "reflection:moonless_mirror"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 2
+        },
+        "level": 37,
+        "amount": 1
+      }
+    },
+    "dream_recipe_dream_vessel_0": {
+      "id": "dream_recipe_dream_vessel_0",
+      "name": "Fading Dream Vessel Formation",
+      "description": "Create one fictional artifact from compatible dream objects.",
+      "icon_prompt": "Single centered original surreal game emblem of Fading Dream Vessel Formation, pale silver and violet, neutral medium gray, no text",
+      "station": "symbol_forge",
+      "category": "dream_vessel",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "silver_moonlight": 3,
+          "remembered_light": 2
+        }
+      },
+      "duration": 0,
+      "unlocks": {
+        "min_level": 1
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "dream_vessel:vessel_of_twilight",
+          "dream_vessel:a_glass_of_morning",
+          "dream_vessel:the_moon_in_a_cup",
+          "dream_vessel:a_dream_jar",
+          "dream_vessel:the_indigo_casket",
+          "dream_vessel:an_untravelled_vessel"
+        ],
+        "rarity_weights": {
+          "1": 4,
+          "2": 2
+        },
+        "level": 1,
+        "amount": 1
+      }
+    },
+    "dream_recipe_dream_vessel_1": {
+      "id": "dream_recipe_dream_vessel_1",
+      "name": "Lucid Dream Vessel Formation",
+      "description": "Create one fictional artifact from compatible dream objects.",
+      "icon_prompt": "Single centered original surreal game emblem of Lucid Dream Vessel Formation, pale silver and violet, neutral medium gray, no text",
+      "station": "symbol_forge",
+      "category": "dream_vessel",
+      "cost": {
+        "training": 17,
+        "promotion": 5,
+        "materials": {
+          "impossible_keys": 4,
+          "threshold_fragments": 2
+        }
+      },
+      "duration": 20,
+      "unlocks": {
+        "min_level": 21
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "dream_vessel:vessel_of_twilight",
+          "dream_vessel:a_glass_of_morning",
+          "dream_vessel:the_moon_in_a_cup",
+          "dream_vessel:a_dream_jar",
+          "dream_vessel:the_indigo_casket",
+          "dream_vessel:an_untravelled_vessel"
+        ],
+        "rarity_weights": {
+          "2": 4,
+          "3": 2
+        },
+        "level": 19,
+        "amount": 1
+      }
+    },
+    "dream_recipe_dream_vessel_2": {
+      "id": "dream_recipe_dream_vessel_2",
+      "name": "Vivid Dream Vessel Formation",
+      "description": "Create one fictional artifact from compatible dream objects.",
+      "icon_prompt": "Single centered original surreal game emblem of Vivid Dream Vessel Formation, pale silver and violet, neutral medium gray, no text",
+      "station": "symbol_forge",
+      "category": "dream_vessel",
+      "cost": {
+        "training": 26,
+        "promotion": 10,
+        "materials": {
+          "remembered_light": 5,
+          "memory_dust": 2
+        }
+      },
+      "duration": 40,
+      "unlocks": {
+        "min_level": 41
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "dream_vessel:vessel_of_twilight",
+          "dream_vessel:a_glass_of_morning",
+          "dream_vessel:the_moon_in_a_cup",
+          "dream_vessel:a_dream_jar",
+          "dream_vessel:the_indigo_casket",
+          "dream_vessel:an_untravelled_vessel"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 2
+        },
+        "level": 37,
+        "amount": 1
+      }
+    },
+    "dream_recipe_familiar_object_0": {
+      "id": "dream_recipe_familiar_object_0",
+      "name": "Fading Familiar Object Formation",
+      "description": "Create one fictional artifact from compatible dream objects.",
+      "icon_prompt": "Single centered original surreal game emblem of Fading Familiar Object Formation, pale silver and violet, neutral medium gray, no text",
+      "station": "reality_workshop",
+      "category": "familiar_object",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "impossible_keys": 3,
+          "threshold_fragments": 2
+        }
+      },
+      "duration": 0,
+      "unlocks": {
+        "min_level": 1
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "familiar_object:the_childhood_coat",
+          "familiar_object:porcelain_mask",
+          "familiar_object:woolen_scarf",
+          "familiar_object:the_stranger_s_hat",
+          "familiar_object:the_favorite_book",
+          "familiar_object:the_familiar_ring"
+        ],
+        "rarity_weights": {
+          "1": 4,
+          "2": 2
+        },
+        "level": 1,
+        "amount": 1
+      }
+    },
+    "dream_recipe_familiar_object_1": {
+      "id": "dream_recipe_familiar_object_1",
+      "name": "Lucid Familiar Object Formation",
+      "description": "Create one fictional artifact from compatible dream objects.",
+      "icon_prompt": "Single centered original surreal game emblem of Lucid Familiar Object Formation, pale silver and violet, neutral medium gray, no text",
+      "station": "reality_workshop",
+      "category": "familiar_object",
+      "cost": {
+        "training": 17,
+        "promotion": 5,
+        "materials": {
+          "remembered_light": 4,
+          "memory_dust": 2
+        }
+      },
+      "duration": 20,
+      "unlocks": {
+        "min_level": 21
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "familiar_object:the_childhood_coat",
+          "familiar_object:porcelain_mask",
+          "familiar_object:woolen_scarf",
+          "familiar_object:the_stranger_s_hat",
+          "familiar_object:the_favorite_book",
+          "familiar_object:the_familiar_ring"
+        ],
+        "rarity_weights": {
+          "2": 4,
+          "3": 2
+        },
+        "level": 19,
+        "amount": 1
+      }
+    },
+    "dream_recipe_familiar_object_2": {
+      "id": "dream_recipe_familiar_object_2",
+      "name": "Vivid Familiar Object Formation",
+      "description": "Create one fictional artifact from compatible dream objects.",
+      "icon_prompt": "Single centered original surreal game emblem of Vivid Familiar Object Formation, pale silver and violet, neutral medium gray, no text",
+      "station": "reality_workshop",
+      "category": "familiar_object",
+      "cost": {
+        "training": 26,
+        "promotion": 10,
+        "materials": {
+          "threshold_fragments": 5,
+          "lucid_shards": 2
+        }
+      },
+      "duration": 40,
+      "unlocks": {
+        "min_level": 41
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "familiar_object:the_childhood_coat",
+          "familiar_object:porcelain_mask",
+          "familiar_object:woolen_scarf",
+          "familiar_object:the_stranger_s_hat",
+          "familiar_object:the_favorite_book",
+          "familiar_object:the_familiar_ring"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 2
+        },
+        "level": 37,
+        "amount": 1
+      }
+    }
+  },
+  "socket_types": {
+    "focus": {
+      "id": "focus",
+      "name": "Focus Symbol Socket",
+      "description": "A bounded fictional augmentation receptacle.",
+      "icon_prompt": "Single centered original surreal game emblem of focus symbol socket, pale silver and violet, neutral medium gray, no text",
+      "removable": true,
+      "return_component": true,
+      "install_cost": {
+        "training": 1,
+        "promotion": 0,
+        "materials": {}
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      }
+    },
+    "balance": {
+      "id": "balance",
+      "name": "Balance Symbol Socket",
+      "description": "A bounded fictional augmentation receptacle.",
+      "icon_prompt": "Single centered original surreal game emblem of balance symbol socket, pale silver and violet, neutral medium gray, no text",
+      "removable": true,
+      "return_component": true,
+      "install_cost": {
+        "training": 1,
+        "promotion": 0,
+        "materials": {}
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      }
+    },
+    "reserve": {
+      "id": "reserve",
+      "name": "Reserve Symbol Socket",
+      "description": "A bounded fictional augmentation receptacle.",
+      "icon_prompt": "Single centered original surreal game emblem of reserve symbol socket, pale silver and violet, neutral medium gray, no text",
+      "removable": true,
+      "return_component": true,
+      "install_cost": {
+        "training": 1,
+        "promotion": 0,
+        "materials": {}
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      }
+    }
+  },
+  "components": {
+    "memory_dust": {
+      "id": "memory_dust",
+      "name": "Memory Dust",
+      "description": "An optional bounded augmentation.",
+      "icon_prompt": "Single centered original surreal game emblem of Memory Dust, pale silver and violet, neutral medium gray, no text",
+      "type": "focus",
+      "material_id": "memory_dust",
+      "rarity": 2,
+      "bonuses": {
+        "accuracy": 0.006
+      }
+    },
+    "lucid_shards": {
+      "id": "lucid_shards",
+      "name": "Lucid Shards",
+      "description": "An optional bounded augmentation.",
+      "icon_prompt": "Single centered original surreal game emblem of Lucid Shards, pale silver and violet, neutral medium gray, no text",
+      "type": "balance",
+      "material_id": "lucid_shards",
+      "rarity": 3,
+      "bonuses": {
+        "evasion": 0.006
+      }
+    },
+    "symbolic_thread": {
+      "id": "symbolic_thread",
+      "name": "Symbolic Thread",
+      "description": "An optional bounded augmentation.",
+      "icon_prompt": "Single centered original surreal game emblem of Symbolic Thread, pale silver and violet, neutral medium gray, no text",
+      "type": "reserve",
+      "material_id": "symbolic_thread",
+      "rarity": 4,
+      "bonuses": {
+        "status_accuracy": 0.006
+      }
+    },
+    "dream_glass": {
+      "id": "dream_glass",
+      "name": "Dream Glass",
+      "description": "An optional bounded augmentation.",
+      "icon_prompt": "Single centered original surreal game emblem of Dream Glass, pale silver and violet, neutral medium gray, no text",
+      "type": "focus",
+      "material_id": "dream_glass",
+      "rarity": 5,
+      "bonuses": {
+        "status_resistance": 0.006
+      }
+    },
+    "reverie_petals": {
+      "id": "reverie_petals",
+      "name": "Reverie Petals",
+      "description": "An optional bounded augmentation.",
+      "icon_prompt": "Single centered original surreal game emblem of Reverie Petals, pale silver and violet, neutral medium gray, no text",
+      "type": "balance",
+      "material_id": "reverie_petals",
+      "rarity": 2,
+      "bonuses": {
+        "defense": 1.5
+      }
+    },
+    "night_ink": {
+      "id": "night_ink",
+      "name": "Night Ink",
+      "description": "An optional bounded augmentation.",
+      "icon_prompt": "Single centered original surreal game emblem of Night Ink, pale silver and violet, neutral medium gray, no text",
+      "type": "reserve",
+      "material_id": "night_ink",
+      "rarity": 3,
+      "bonuses": {
+        "attack": 1.5
+      }
+    },
+    "dream_silk": {
+      "id": "dream_silk",
+      "name": "Dream Silk",
+      "description": "An optional bounded augmentation.",
+      "icon_prompt": "Single centered original surreal game emblem of Dream Silk, pale silver and violet, neutral medium gray, no text",
+      "type": "focus",
+      "material_id": "dream_silk",
+      "rarity": 4,
+      "bonuses": {
+        "accuracy": 0.006
+      }
+    },
+    "echo_stone": {
+      "id": "echo_stone",
+      "name": "Echo Stone",
+      "description": "An optional bounded augmentation.",
+      "icon_prompt": "Single centered original surreal game emblem of Echo Stone, pale silver and violet, neutral medium gray, no text",
+      "type": "balance",
+      "material_id": "echo_stone",
+      "rarity": 5,
+      "bonuses": {
+        "evasion": 0.006
+      }
+    },
+    "silver_moonlight": {
+      "id": "silver_moonlight",
+      "name": "Silver Moonlight",
+      "description": "An optional bounded augmentation.",
+      "icon_prompt": "Single centered original surreal game emblem of Silver Moonlight, pale silver and violet, neutral medium gray, no text",
+      "type": "reserve",
+      "material_id": "silver_moonlight",
+      "rarity": 2,
+      "bonuses": {
+        "status_accuracy": 0.006
+      }
+    }
+  },
+  "enchantments": {
+    "lucid_light": {
+      "id": "lucid_light",
+      "name": "Lucid Light",
+      "description": "A bounded magical game enhancement.",
+      "icon_prompt": "Single centered original surreal game emblem of Lucid Light, pale silver and violet, neutral medium gray, no text",
+      "rarity": 3,
+      "max_level": 2,
+      "bonuses": {
+        "accuracy": 0.007
+      },
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "echo_stone": 2,
+          "memory_dust": 1
+        }
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "removable": true,
+      "remove_refund": 0
+    },
+    "memory_echo": {
+      "id": "memory_echo",
+      "name": "Memory Echo",
+      "description": "A bounded magical game enhancement.",
+      "icon_prompt": "Single centered original surreal game emblem of Memory Echo, pale silver and violet, neutral medium gray, no text",
+      "rarity": 3,
+      "max_level": 2,
+      "bonuses": {
+        "status_resistance": 0.007
+      },
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "echo_stone": 2,
+          "memory_dust": 1
+        }
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "removable": true,
+      "remove_refund": 0
+    },
+    "quiet_gravity": {
+      "id": "quiet_gravity",
+      "name": "Quiet Gravity",
+      "description": "A bounded magical game enhancement.",
+      "icon_prompt": "Single centered original surreal game emblem of Quiet Gravity, pale silver and violet, neutral medium gray, no text",
+      "rarity": 3,
+      "max_level": 2,
+      "bonuses": {
+        "evasion": 0.007
+      },
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "echo_stone": 2,
+          "memory_dust": 1
+        }
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "removable": true,
+      "remove_refund": 0
+    },
+    "gentle_reverie": {
+      "id": "gentle_reverie",
+      "name": "Gentle Reverie",
+      "description": "A bounded magical game enhancement.",
+      "icon_prompt": "Single centered original surreal game emblem of Gentle Reverie, pale silver and violet, neutral medium gray, no text",
+      "rarity": 3,
+      "max_level": 2,
+      "bonuses": {
+        "healing_power": 0.007
+      },
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "echo_stone": 2,
+          "memory_dust": 1
+        }
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "removable": true,
+      "remove_refund": 0
+    },
+    "mirror_focus": {
+      "id": "mirror_focus",
+      "name": "Mirror Focus",
+      "description": "A bounded magical game enhancement.",
+      "icon_prompt": "Single centered original surreal game emblem of Mirror Focus, pale silver and violet, neutral medium gray, no text",
+      "rarity": 3,
+      "max_level": 2,
+      "bonuses": {
+        "status_accuracy": 0.007
+      },
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "echo_stone": 2,
+          "memory_dust": 1
+        }
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "removable": true,
+      "remove_refund": 0
+    },
+    "silver_path": {
+      "id": "silver_path",
+      "name": "Silver Path",
+      "description": "A bounded magical game enhancement.",
+      "icon_prompt": "Single centered original surreal game emblem of Silver Path, pale silver and violet, neutral medium gray, no text",
+      "rarity": 3,
+      "max_level": 2,
+      "bonuses": {
+        "initiative": 1.0
+      },
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "echo_stone": 2,
+          "memory_dust": 1
+        }
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "removable": true,
+      "remove_refund": 0
+    }
+  },
+  "socket_rules": [
+    {
+      "min_rarity": 2,
+      "types": [
+        "focus"
+      ]
+    },
+    {
+      "min_rarity": 4,
+      "types": [
+        "focus",
+        "balance"
+      ]
+    },
+    {
+      "min_rarity": 6,
+      "types": [
+        "focus",
+        "balance",
+        "reserve"
+      ]
+    }
+  ],
+  "enchant_limit": 1,
+  "bonus_caps": {
+    "hp": 30,
+    "attack": 4,
+    "defense": 5,
+    "initiative": 3,
+    "accuracy": 0.025,
+    "evasion": 0.025,
+    "crit": 0.025,
+    "status_accuracy": 0.03,
+    "status_resistance": 0.03
+  },
+  "salvage": {
+    "sockets": "return",
+    "enchantments": "destroy",
+    "training_multiplier": 1,
+    "material_multiplier": 1,
+    "upgrade_bonus": 0.025
+  },
+  "combat_materials": [
+    {
+      "min_rank": 1,
+      "rolls": 2,
+      "chance": 0.92,
+      "amount": [
+        1,
+        2
+      ],
+      "weights": {
+        "memory_dust": 4,
+        "lucid_shards": 4,
+        "symbolic_thread": 4,
+        "dream_glass": 4,
+        "reverie_petals": 2,
+        "night_ink": 2,
+        "dream_silk": 2,
+        "echo_stone": 2,
+        "silver_moonlight": 1,
+        "impossible_keys": 1,
+        "remembered_light": 1,
+        "threshold_fragments": 1
+      }
+    },
+    {
+      "min_rank": 3,
+      "rolls": 3,
+      "chance": 0.92,
+      "amount": [
+        1,
+        3
+      ],
+      "weights": {
+        "memory_dust": 4,
+        "lucid_shards": 4,
+        "symbolic_thread": 4,
+        "dream_glass": 4,
+        "reverie_petals": 2,
+        "night_ink": 2,
+        "dream_silk": 2,
+        "echo_stone": 2,
+        "silver_moonlight": 1,
+        "impossible_keys": 1,
+        "remembered_light": 1,
+        "threshold_fragments": 1
+      }
+    },
+    {
+      "min_rank": 5,
+      "rolls": 4,
+      "chance": 0.92,
+      "amount": [
+        1,
+        4
+      ],
+      "weights": {
+        "memory_dust": 4,
+        "lucid_shards": 4,
+        "symbolic_thread": 4,
+        "dream_glass": 4,
+        "reverie_petals": 2,
+        "night_ink": 2,
+        "dream_silk": 2,
+        "echo_stone": 2,
+        "silver_moonlight": 1,
+        "impossible_keys": 1,
+        "remembered_light": 1,
+        "threshold_fragments": 1
+      }
+    }
+  ]
+}

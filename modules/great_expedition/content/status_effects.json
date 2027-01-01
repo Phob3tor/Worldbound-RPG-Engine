@@ -1,0 +1,548 @@
+[
+  {
+    "id": "stunned",
+    "name": "Stunned",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Stunned: A bounded temporary game effect.",
+    "icon_prompt": "Single centered original museum-style symbol for Stunned, sandstone or bronze, medium gray, no text",
+    "stun": true
+  },
+  {
+    "id": "weakened",
+    "name": "Weakened",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Weakened: attack -12%",
+    "icon_prompt": "Single centered original museum-style symbol for Weakened, sandstone or bronze, medium gray, no text"
+  },
+  {
+    "id": "exposed",
+    "name": "Exposed",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Exposed: defense -12%",
+    "icon_prompt": "Single centered original museum-style symbol for Exposed, sandstone or bronze, medium gray, no text"
+  },
+  {
+    "id": "marked",
+    "name": "Marked",
+    "kind": "negative",
+    "mods": {
+      "damage_taken": 0.09
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "arcane",
+    "description": "Marked: damage taken +9%",
+    "icon_prompt": "Single centered original museum-style symbol for Marked, sandstone or bronze, medium gray, no text"
+  },
+  {
+    "id": "slowed",
+    "name": "Slowed",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "frost",
+    "description": "Slowed: initiative -12%",
+    "icon_prompt": "Single centered original museum-style symbol for Slowed, sandstone or bronze, medium gray, no text"
+  },
+  {
+    "id": "silenced",
+    "name": "Interrupted",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "curse",
+    "description": "Interrupted: A bounded temporary game effect.",
+    "icon_prompt": "Single centered original museum-style symbol for Interrupted, sandstone or bronze, medium gray, no text",
+    "silence": true
+  },
+  {
+    "id": "blinded",
+    "name": "Unclear Sight",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "sand",
+    "description": "Unclear Sight: accuracy -10%",
+    "icon_prompt": "Single centered original museum-style symbol for Unclear Sight, sandstone or bronze, medium gray, no text"
+  },
+  {
+    "id": "feared",
+    "name": "Dread",
+    "kind": "negative",
+    "mods": {
+      "status_accuracy": -0.06,
+      "initiative": -0.06
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "curse",
+    "description": "Dread: status accuracy -6%; initiative -6%",
+    "icon_prompt": "Single centered original museum-style symbol for Dread, sandstone or bronze, medium gray, no text"
+  },
+  {
+    "id": "guarded",
+    "name": "Guarded",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.13
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Guarded: defense +13%",
+    "icon_prompt": "Single centered original museum-style symbol for Guarded, sandstone or bronze, medium gray, no text"
+  },
+  {
+    "id": "inspired",
+    "name": "Inspired",
+    "kind": "positive",
+    "mods": {
+      "accuracy": 0.04,
+      "status_resistance": 0.07
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "arcane",
+    "description": "Inspired: accuracy +4%; status resistance +7%",
+    "icon_prompt": "Single centered original museum-style symbol for Inspired, sandstone or bronze, medium gray, no text"
+  },
+  {
+    "id": "fortified",
+    "name": "Fortified",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.14
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Fortified: defense +14%",
+    "icon_prompt": "Single centered original museum-style symbol for Fortified, sandstone or bronze, medium gray, no text"
+  },
+  {
+    "id": "warded",
+    "name": "Warded",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "arcane",
+    "description": "Warded: status resistance +12%",
+    "icon_prompt": "Single centered original museum-style symbol for Warded, sandstone or bronze, medium gray, no text"
+  },
+  {
+    "id": "regenerating",
+    "name": "Recovery Period",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0.026,
+    "stack": 1,
+    "damage_type": "arcane",
+    "description": "Recovery Period: 2.6% health recovered per turn",
+    "icon_prompt": "Single centered original museum-style symbol for Recovery Period, sandstone or bronze, medium gray, no text"
+  },
+  {
+    "id": "haste",
+    "name": "Ready",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Ready: initiative +12%",
+    "icon_prompt": "Single centered original museum-style symbol for Ready, sandstone or bronze, medium gray, no text"
+  },
+  {
+    "id": "cloaked",
+    "name": "Concealed",
+    "kind": "positive",
+    "mods": {
+      "evasion": 0.11
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "spectral",
+    "description": "Concealed: evasion +11%",
+    "icon_prompt": "Single centered original museum-style symbol for Concealed, sandstone or bronze, medium gray, no text"
+  },
+  {
+    "id": "temporary_immunity",
+    "name": "Brief Immunity",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "arcane",
+    "description": "Brief Immunity: A bounded temporary game effect.",
+    "icon_prompt": "Single centered original museum-style symbol for Brief Immunity, sandstone or bronze, medium gray, no text",
+    "immunity": true
+  },
+  {
+    "id": "cursed",
+    "name": "Cursed",
+    "kind": "negative",
+    "mods": {
+      "status_resistance": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "curse",
+    "description": "Cursed: status resistance -12%",
+    "icon_prompt": "Single centered original museum-style symbol for Cursed, sandstone or bronze, medium gray, no text"
+  },
+  {
+    "id": "exhausted",
+    "name": "Exhausted",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.08,
+      "evasion": -0.04
+    },
+    "dot": 0.008,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "environmental",
+    "description": "Exhausted: initiative -8%; evasion -4%; 0.8% health lost per turn",
+    "icon_prompt": "Single centered original museum-style symbol for Exhausted, sandstone or bronze, medium gray, no text"
+  },
+  {
+    "id": "dehydrated",
+    "name": "Dehydrated",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.05,
+      "initiative": -0.04
+    },
+    "dot": 0.009,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "environmental",
+    "description": "Dehydrated: accuracy -5%; initiative -4%; 0.9% health lost per turn",
+    "icon_prompt": "Single centered original museum-style symbol for Dehydrated, sandstone or bronze, medium gray, no text"
+  },
+  {
+    "id": "frozen",
+    "name": "Frozen",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.1,
+      "evasion": -0.05
+    },
+    "dot": 0.01,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "frost",
+    "description": "Frozen: initiative -10%; evasion -5%; 1.0% health lost per turn",
+    "icon_prompt": "Single centered original museum-style symbol for Frozen, sandstone or bronze, medium gray, no text"
+  },
+  {
+    "id": "burning",
+    "name": "Burning",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.018,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "fire",
+    "description": "Burning: 1.8% health lost per turn",
+    "icon_prompt": "Single centered original museum-style symbol for Burning, sandstone or bronze, medium gray, no text"
+  },
+  {
+    "id": "protected",
+    "name": "Protected",
+    "kind": "positive",
+    "mods": {
+      "damage_taken": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Protected: damage taken -10%",
+    "icon_prompt": "Single centered original museum-style symbol for Protected, sandstone or bronze, medium gray, no text"
+  },
+  {
+    "id": "petrified",
+    "name": "Petrified",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "arcane",
+    "description": "Petrified: initiative -8%",
+    "icon_prompt": "Single centered original museum-style symbol for Petrified, sandstone or bronze, medium gray, no text",
+    "stun": true
+  },
+  {
+    "id": "disoriented",
+    "name": "Disoriented",
+    "kind": "negative",
+    "mods": {
+      "status_accuracy": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "environmental",
+    "description": "Disoriented: status accuracy -10%",
+    "icon_prompt": "Single centered original museum-style symbol for Disoriented, sandstone or bronze, medium gray, no text"
+  },
+  {
+    "id": "terrified",
+    "name": "Terrified",
+    "kind": "negative",
+    "mods": {
+      "status_accuracy": -0.08,
+      "initiative": -0.05
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "curse",
+    "description": "Terrified: status accuracy -8%; initiative -5%",
+    "icon_prompt": "Single centered original museum-style symbol for Terrified, sandstone or bronze, medium gray, no text"
+  },
+  {
+    "id": "enlightened",
+    "name": "Enlightened",
+    "kind": "positive",
+    "mods": {
+      "accuracy": 0.06,
+      "status_accuracy": 0.06
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "arcane",
+    "description": "Enlightened: accuracy +6%; status accuracy +6%",
+    "icon_prompt": "Single centered original museum-style symbol for Enlightened, sandstone or bronze, medium gray, no text"
+  },
+  {
+    "id": "relic_bound",
+    "name": "Relic-Bound",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.1,
+      "status_resistance": -0.045
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "arcane",
+    "description": "Relic-Bound: attack +10%; status resistance -4%",
+    "icon_prompt": "Single centered original museum-style symbol for Relic-Bound, sandstone or bronze, medium gray, no text"
+  },
+  {
+    "id": "sandblinded",
+    "name": "Sandblinded",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.13
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "sand",
+    "description": "Sandblinded: accuracy -13%",
+    "icon_prompt": "Single centered original museum-style symbol for Sandblinded, sandstone or bronze, medium gray, no text"
+  },
+  {
+    "id": "spirit_marked",
+    "name": "Spirit Marked",
+    "kind": "negative",
+    "mods": {
+      "damage_taken": 0.07,
+      "status_resistance": -0.04
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "spectral",
+    "description": "Spirit Marked: damage taken +7%; status resistance -4%",
+    "icon_prompt": "Single centered original museum-style symbol for Spirit Marked, sandstone or bronze, medium gray, no text"
+  },
+  {
+    "id": "blessed",
+    "name": "Blessed",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.1
+    },
+    "dot": 0,
+    "hot": 0.012,
+    "stack": 1,
+    "damage_type": "arcane",
+    "description": "Blessed: status resistance +10%; 1.2% health recovered per turn",
+    "icon_prompt": "Single centered original museum-style symbol for Blessed, sandstone or bronze, medium gray, no text"
+  },
+  {
+    "id": "ancient_seal",
+    "name": "Ancient Seal",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.1,
+      "damage_taken": -0.05
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "arcane",
+    "description": "Ancient Seal: defense +10%; damage taken -5%",
+    "icon_prompt": "Single centered original museum-style symbol for Ancient Seal, sandstone or bronze, medium gray, no text"
+  },
+  {
+    "id": "focused",
+    "name": "Focused",
+    "kind": "positive",
+    "mods": {
+      "accuracy": 0.09,
+      "crit": 0.04
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Focused: accuracy +9%; crit +4%",
+    "icon_prompt": "Single centered original museum-style symbol for Focused, sandstone or bronze, medium gray, no text"
+  },
+  {
+    "id": "recovering",
+    "name": "Recovering",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0.023,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Recovering: 2.3% health recovered per turn",
+    "icon_prompt": "Single centered original museum-style symbol for Recovering, sandstone or bronze, medium gray, no text"
+  },
+  {
+    "id": "determined",
+    "name": "Determined",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.1,
+      "initiative": 0.04
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Determined: status resistance +10%; initiative +4%",
+    "icon_prompt": "Single centered original museum-style symbol for Determined, sandstone or bronze, medium gray, no text"
+  },
+  {
+    "id": "coordinated",
+    "name": "Coordinated",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.08,
+      "evasion": 0.03
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Coordinated: initiative +8%; evasion +3%",
+    "icon_prompt": "Single centered original museum-style symbol for Coordinated, sandstone or bronze, medium gray, no text"
+  },
+  {
+    "id": "counterattack",
+    "name": "Reactive Guard",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Reactive Guard: A bounded temporary game effect.",
+    "icon_prompt": "Single centered original museum-style symbol for Reactive Guard, sandstone or bronze, medium gray, no text",
+    "counter": true
+  },
+  {
+    "id": "bleeding",
+    "name": "Injured",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.016,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Injured: 1.6% health lost per turn",
+    "icon_prompt": "Single centered original museum-style symbol for Injured, sandstone or bronze, medium gray, no text"
+  },
+  {
+    "id": "rooted",
+    "name": "Delayed",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "sand",
+    "description": "Delayed: initiative -12%",
+    "icon_prompt": "Single centered original museum-style symbol for Delayed, sandstone or bronze, medium gray, no text"
+  },
+  {
+    "id": "poisoned",
+    "name": "Poisoned",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.017,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "poison",
+    "description": "Poisoned: 1.7% health lost per turn",
+    "icon_prompt": "Single centered original museum-style symbol for Poisoned, sandstone or bronze, medium gray, no text"
+  }
+]

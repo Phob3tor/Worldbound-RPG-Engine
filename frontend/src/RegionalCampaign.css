@@ -1,0 +1,14 @@
+.regional-campaign{min-width:0;max-width:100%;grid-template-columns:minmax(0,1fr);overflow-wrap:anywhere}
+.regional-campaign>.panel,.regional-campaign .panel,.regional-campaign .row>*{min-width:0;max-width:100%}
+.regional-campaign button{white-space:normal;overflow-wrap:anywhere;max-width:100%}
+.regional-map{position:relative;width:100%;aspect-ratio:1000/620;background:#242a23;overflow:hidden;border:1px solid #736d50;border-radius:6px;min-height:180px}
+.regional-map-back{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.regional-node{position:absolute;transform:translate(-50%,-50%);border-radius:50%;width:46px;height:46px;display:grid;place-content:center;padding:1px;text-align:center;background:#b8a76c;color:#27271f;border:2px solid #d5cba7;z-index:1;box-shadow:0 2px 6px #0008;line-height:1}
+.regional-node.locked{background:#363b31;color:#c5c6b5;border-color:#898b77}.regional-node.selected{outline:3px solid var(--gold);z-index:2}.regional-node small{font-size:.64rem;line-height:1.15}
+.regional-legend{margin:.65rem 0}.regional-index{display:grid;gap:.45rem;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr))}
+.regional-index button{display:flex;gap:.45rem;align-items:center;justify-content:space-between;text-align:left}.regional-index button b{flex-shrink:0}
+.regional-detail{background-position:center;background-size:cover}.regional-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:.6rem;margin:1rem 0}.regional-metrics article{background:var(--panel);padding:.7rem;border:1px solid var(--line);border-radius:4px;min-width:0}
+.regional-meter{height:8px;background:#1f2720;border-radius:4px;overflow:hidden;margin-top:.5rem}.regional-meter i{display:block;height:100%;background:#a1b184}.regional-meter.pressure i{background:#a57467}
+.regional-claims,.regional-task-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(265px,100%),1fr));gap:.8rem;margin-top:.75rem}
+.regional-task{display:flex;flex-direction:column;gap:.55rem;border-left:3px solid #8b8b65}.regional-task>h3,.regional-task>p{margin:.25rem 0}.regional-task>button{margin-top:auto}.regional-deltas,.regional-amounts{display:flex;gap:.35rem;flex-wrap:wrap}.regional-amounts .badge{display:flex;gap:.3rem;align-items:center}
+@media(max-width:600px){.regional-node{width:29px;height:29px;font-size:.7rem;border-width:1px}.regional-node small{font-size:.51rem}.regional-map{min-height:150px}.regional-campaign>.panel{padding:.75rem}}

@@ -1,0 +1,188 @@
+{
+  "definitions": [
+    {
+      "id": "cellular_energy",
+      "name": "Cellular Energy",
+      "color": "#56dacf",
+      "max": 10,
+      "start": 7,
+      "regen": 2,
+      "action_gain": 0,
+      "regen_timing": "round",
+      "description": "Finite abstract RPG action reserve; no real energetic value.",
+      "icon_prompt": "A single bold original abstract microscopic RPG resource symbol: Cellular Energy, #56dacf, centered medium gray, no experimental imagery."
+    },
+    {
+      "id": "nutrients",
+      "name": "Nutrients",
+      "color": "#c3d981",
+      "max": 10,
+      "start": 7,
+      "regen": 2,
+      "action_gain": 0,
+      "regen_timing": "round",
+      "description": "Finite fictional RPG support reserve, not actual biological nutrients.",
+      "icon_prompt": "A single bold original abstract microscopic RPG resource symbol: Nutrients, #c3d981, centered medium gray, no experimental imagery."
+    },
+    {
+      "id": "structural_integrity",
+      "name": "Structural Integrity",
+      "color": "#a9a2df",
+      "max": 10,
+      "start": 7,
+      "regen": 2,
+      "action_gain": 0,
+      "regen_timing": "round",
+      "description": "Finite RPG shield and adaptation reserve, abstract points only.",
+      "icon_prompt": "A single bold original abstract microscopic RPG resource symbol: Structural Integrity, #a9a2df, centered medium gray, no experimental imagery."
+    }
+  ],
+  "classes": {
+    "membrane_guardian": [
+      "structural_integrity",
+      "cellular_energy",
+      "nutrients"
+    ],
+    "cellular_juggernaut": [
+      "structural_integrity",
+      "cellular_energy",
+      "nutrients"
+    ],
+    "energy_harvester": [
+      "cellular_energy",
+      "nutrients",
+      "structural_integrity"
+    ],
+    "phagocyte": [
+      "cellular_energy",
+      "structural_integrity",
+      "nutrients"
+    ],
+    "replicator": [
+      "cellular_energy",
+      "nutrients",
+      "structural_integrity"
+    ],
+    "symbiont": [
+      "cellular_energy",
+      "nutrients",
+      "structural_integrity"
+    ],
+    "spore_defender": [
+      "structural_integrity",
+      "nutrients",
+      "cellular_energy"
+    ],
+    "phototroph": [
+      "cellular_energy",
+      "nutrients",
+      "structural_integrity"
+    ],
+    "chemotroph": [
+      "nutrients",
+      "cellular_energy",
+      "structural_integrity"
+    ],
+    "colony_architect": [
+      "nutrients",
+      "structural_integrity",
+      "cellular_energy"
+    ],
+    "cellular_scout": [
+      "cellular_energy",
+      "nutrients",
+      "structural_integrity"
+    ],
+    "membrane_breaker": [
+      "structural_integrity",
+      "cellular_energy",
+      "nutrients"
+    ],
+    "signal_disruptor": [
+      "cellular_energy",
+      "structural_integrity",
+      "nutrients"
+    ],
+    "adaptive_survivor": [
+      "structural_integrity",
+      "nutrients",
+      "cellular_energy"
+    ],
+    "osmotic_guardian": [
+      "structural_integrity",
+      "cellular_energy",
+      "nutrients"
+    ],
+    "nutrient_specialist": [
+      "nutrients",
+      "cellular_energy",
+      "structural_integrity"
+    ],
+    "structural_defender": [
+      "structural_integrity",
+      "nutrients",
+      "cellular_energy"
+    ],
+    "micro_predator": [
+      "cellular_energy",
+      "structural_integrity",
+      "nutrients"
+    ],
+    "cellular_trickster": [
+      "cellular_energy",
+      "nutrients",
+      "structural_integrity"
+    ],
+    "regenerator": [
+      "nutrients",
+      "cellular_energy",
+      "structural_integrity"
+    ],
+    "biofilm_guardian": [
+      "structural_integrity",
+      "nutrients",
+      "cellular_energy"
+    ],
+    "dormant_specialist": [
+      "structural_integrity",
+      "cellular_energy",
+      "nutrients"
+    ],
+    "molecular_controller": [
+      "cellular_energy",
+      "nutrients",
+      "structural_integrity"
+    ],
+    "evolutionary_specialist": [
+      "nutrients",
+      "structural_integrity",
+      "cellular_energy"
+    ]
+  },
+  "groups": {
+    "faction": {}
+  },
+  "default": [
+    "cellular_energy",
+    "nutrients",
+    "structural_integrity"
+  ],
+  "ap_mode": "both",
+  "habitat_regen": {
+    "sunlit_pond": {
+      "cellular_energy": 1
+    },
+    "organic_detritus": {
+      "nutrients": 1
+    },
+    "mineral_surface": {
+      "structural_integrity": 1
+    },
+    "floating_biofilm": {
+      "structural_integrity": 1
+    },
+    "freshwater_droplet": {
+      "cellular_energy": 1
+    }
+  }
+}

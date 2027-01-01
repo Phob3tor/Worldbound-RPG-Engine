@@ -1,0 +1,33 @@
+.broadcast-crt-toggle{flex-direction:row;align-items:center;gap:.55rem;width:max-content;max-width:100%}
+.broadcast-crt-toggle input{width:auto;margin:0}
+:root[data-crt-bezel=on] .workspace header{border-bottom:2px solid #6be4ec;box-shadow:inset 0 -3px 0 #e58cc43d}
+:root[data-crt-bezel=on] .brand .module-brand-logo{outline:2px solid #77e4f2;outline-offset:3px;border-radius:4px}
+:root[data-crt-bezel=on] .scene-preview-dialog img{outline:2px solid #6be4ec;outline-offset:2px;border-radius:7px}
+/* The settings grid must not inherit the min-content width of desktop-only
+   diagnostic forms; constrain this module without altering earlier worlds. */
+@media (max-width: 700px){
+ :root:is([data-module="last_broadcast"],[data-module="carnival_of_shadows"],[data-module="neon_divide"]) .broadcast-settings{min-width:0;grid-template-columns:minmax(0,1fr);overflow-wrap:anywhere}
+ :root:is([data-module="last_broadcast"],[data-module="carnival_of_shadows"],[data-module="neon_divide"]) .broadcast-settings .panel,
+ :root:is([data-module="last_broadcast"],[data-module="carnival_of_shadows"],[data-module="neon_divide"]) .broadcast-settings .gs-panel,
+ :root:is([data-module="last_broadcast"],[data-module="carnival_of_shadows"],[data-module="neon_divide"]) .broadcast-settings .gs-layout,
+ :root:is([data-module="last_broadcast"],[data-module="carnival_of_shadows"],[data-module="neon_divide"]) .broadcast-settings [role="tabpanel"]{min-width:0;max-width:100%}
+ :root:is([data-module="last_broadcast"],[data-module="carnival_of_shadows"],[data-module="neon_divide"]) .broadcast-settings .form-grid,
+ :root:is([data-module="last_broadcast"],[data-module="carnival_of_shadows"],[data-module="neon_divide"]) .broadcast-settings .gs-link-grid,
+ :root:is([data-module="last_broadcast"],[data-module="carnival_of_shadows"],[data-module="neon_divide"]) .broadcast-settings .gs-layout{grid-template-columns:minmax(0,1fr)}
+ :root:is([data-module="last_broadcast"],[data-module="carnival_of_shadows"],[data-module="neon_divide"]) .broadcast-settings input,
+ :root:is([data-module="last_broadcast"],[data-module="carnival_of_shadows"],[data-module="neon_divide"]) .broadcast-settings select,
+ :root:is([data-module="last_broadcast"],[data-module="carnival_of_shadows"],[data-module="neon_divide"]) .broadcast-settings textarea,
+ :root:is([data-module="last_broadcast"],[data-module="carnival_of_shadows"],[data-module="neon_divide"]) .broadcast-settings button{min-width:0;max-width:100%;white-space:normal}
+ :root:is([data-module="last_broadcast"],[data-module="carnival_of_shadows"],[data-module="neon_divide"]) .broadcast-settings .row{flex-wrap:wrap}
+}
+@media (max-width: 700px){
+ :root:is([data-module="last_broadcast"],[data-module="carnival_of_shadows"],[data-module="neon_divide"]) .broadcast-settings .profile-avatar-content{min-width:0;width:100%}
+ :root:is([data-module="last_broadcast"],[data-module="carnival_of_shadows"],[data-module="neon_divide"]) .broadcast-settings .profile-avatar-controls{flex:1 1 100%;min-width:0;max-width:100%;grid-template-columns:minmax(0,1fr)}
+ :root:is([data-module="last_broadcast"],[data-module="carnival_of_shadows"],[data-module="neon_divide"]) .broadcast-settings .generation-studio,
+ :root:is([data-module="last_broadcast"],[data-module="carnival_of_shadows"],[data-module="neon_divide"]) .broadcast-settings .gs-panel,
+ :root:is([data-module="last_broadcast"],[data-module="carnival_of_shadows"],[data-module="neon_divide"]) .broadcast-settings .gs-library,
+ :root:is([data-module="last_broadcast"],[data-module="carnival_of_shadows"],[data-module="neon_divide"]) .broadcast-settings .gs-editor,
+ :root:is([data-module="last_broadcast"],[data-module="carnival_of_shadows"],[data-module="neon_divide"]) .broadcast-settings .gs-subpanel,
+ :root:is([data-module="last_broadcast"],[data-module="carnival_of_shadows"],[data-module="neon_divide"]) .broadcast-settings .gs-scroll-list{grid-template-columns:minmax(0,1fr);min-width:0;max-width:100%}
+ :root:is([data-module="last_broadcast"],[data-module="carnival_of_shadows"],[data-module="neon_divide"]) .broadcast-settings .gs-heading>div{min-width:0;max-width:100%}
+}

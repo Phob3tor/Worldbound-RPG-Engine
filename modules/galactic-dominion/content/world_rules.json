@@ -1,0 +1,2269 @@
+{
+  "default_scene": "frontier_outpost",
+  "legacy_campaign_anchor": null,
+  "legacy_campaign_expansion": null,
+  "boss_tiers": {
+    "street": {
+      "label": "Local Threat",
+      "rank_bonus": 0,
+      "level_bonus": 0,
+      "minions": 1,
+      "hp": 1.0,
+      "attack": 1.0,
+      "reward": 28
+    },
+    "elite": {
+      "label": "Sector Threat",
+      "rank_bonus": 1,
+      "level_bonus": 15,
+      "minions": 2,
+      "hp": 1.15,
+      "attack": 1.03,
+      "reward": 55
+    },
+    "legendary": {
+      "label": "Galactic Threat",
+      "rank_bonus": 2,
+      "level_bonus": 35,
+      "minions": 3,
+      "hp": 1.3,
+      "attack": 1.07,
+      "reward": 95
+    }
+  },
+  "raid_modifiers": {
+    "reinforced": {
+      "name": "Alloy Reinforcement",
+      "description": "All opponents start with 12% additional defense.",
+      "stat": "defense",
+      "side": "B",
+      "factor": 1.12
+    },
+    "fortified": {
+      "name": "Deflector Field",
+      "description": "All opponents start with a barrier worth 10% of maximum health.",
+      "shield": 0.1,
+      "side": "B"
+    },
+    "fast_enemy": {
+      "name": "Servo Acceleration",
+      "description": "Opponent initiative is increased by 15%.",
+      "stat": "initiative",
+      "side": "B",
+      "factor": 1.15
+    },
+    "pressure": {
+      "name": "Reactive Surge",
+      "description": "Opponent attack is increased by 10%.",
+      "stat": "attack",
+      "side": "B",
+      "factor": 1.1
+    },
+    "charged": {
+      "name": "Tactical Uplink",
+      "description": "Challengers begin inspired for two turns.",
+      "status": "inspired",
+      "side": "A"
+    },
+    "drained": {
+      "name": "Jammed Network",
+      "description": "Challengers lose 1 opening action point.",
+      "ap": -1,
+      "side": "A"
+    },
+    "supply": {
+      "name": "Emergency Shield",
+      "description": "Challengers gain a barrier worth 10% of maximum health.",
+      "shield": 0.1,
+      "side": "A"
+    },
+    "slow_field": {
+      "name": "Gravity Flux",
+      "description": "Challenger initiative is reduced by 10%.",
+      "stat": "initiative",
+      "side": "A",
+      "factor": 0.9
+    },
+    "toxic_haze": {
+      "name": "Spore Haze",
+      "description": "Challengers begin poisoned for two turns.",
+      "status": "poisoned",
+      "side": "A"
+    },
+    "exposed_enemy": {
+      "name": "Shield Breach",
+      "description": "Opponents begin exposed for two turns.",
+      "status": "exposed",
+      "side": "B"
+    }
+  },
+  "tower": {
+    "total": 40,
+    "set_id": "infinite_frontier_set",
+    "set_name": "Infinite Frontier Gear",
+    "bands": [
+      [
+        "Eos Frontier Outpost Sector",
+        "Cross Eos Frontier Outpost in a series of progressively harder simulations.",
+        2,
+        6,
+        4,
+        3,
+        "normal",
+        "frontier_outpost"
+      ],
+      [
+        "Aurora Arcology Sector",
+        "Cross Aurora Arcology in a series of progressively harder simulations.",
+        3,
+        24,
+        5,
+        4,
+        "normal",
+        "aurora_city"
+      ],
+      [
+        "Vesta Belt Excavation Sector",
+        "Cross Vesta Belt Excavation in a series of progressively harder simulations.",
+        4,
+        45,
+        6,
+        4,
+        "hard",
+        "belt_mine"
+      ],
+      [
+        "Helix Biotech Laboratory Sector",
+        "Cross Helix Biotech Laboratory in a series of progressively harder simulations.",
+        5,
+        70,
+        6,
+        5,
+        "hard",
+        "helix_lab"
+      ],
+      [
+        "Synthetic Foundry Sector",
+        "Cross Synthetic Foundry in a series of progressively harder simulations.",
+        6,
+        96,
+        7,
+        5,
+        "hard",
+        "synthetic_foundry"
+      ],
+      [
+        "Rift Watch Station Sector",
+        "Cross Rift Watch Station in a series of progressively harder simulations.",
+        6,
+        126,
+        6,
+        5,
+        "expert",
+        "rift_station"
+      ],
+      [
+        "Calyx Megastructure Sector",
+        "Cross Calyx Megastructure in a series of progressively harder simulations.",
+        6,
+        150,
+        0,
+        5,
+        "expert",
+        "forgotten_ring"
+      ],
+      [
+        "Infinite Frontier Sector",
+        "Cross Infinite Frontier in a series of progressively harder simulations.",
+        6,
+        150,
+        0,
+        5,
+        "expert",
+        "infinite_frontier"
+      ]
+    ],
+    "compositions": [
+      [
+        "vanguard",
+        "marksman",
+        "combat_medic",
+        "field_commander",
+        "engineer"
+      ],
+      [
+        "mechanized_specialist",
+        "drone_controller",
+        "cyber_operative",
+        "nanite_surgeon"
+      ],
+      [
+        "energy_specialist",
+        "psionic_adept",
+        "duelist",
+        "void_walker",
+        "explorer"
+      ],
+      [
+        "heavy_gunner",
+        "shock_trooper",
+        "vanguard",
+        "marksman",
+        "combat_medic"
+      ],
+      [
+        "biotech_specialist",
+        "saboteur",
+        "infiltrator",
+        "bounty_hunter"
+      ]
+    ],
+    "milestone_tokens": {
+      "5": "elite",
+      "10": "rare",
+      "15": "epic",
+      "20": "legendary",
+      "25": "legendary",
+      "30": "mythic",
+      "35": "mythic",
+      "40": "mythic"
+    },
+    "scaling": {
+      "after_floor": 30,
+      "step": 0.035,
+      "round_limit": 55,
+      "late_after": 25,
+      "late_round_limit": 70,
+      "promotion_base": 10,
+      "promotion_per_floor": 2,
+      "milestone_bonus": 20,
+      "milestone_per_floor": 1,
+      "training_bonus": 8,
+      "xp_base": 90,
+      "xp_per_floor": 5,
+      "milestone_xp": 80,
+      "early_gear_count": 1,
+      "late_gear_count": 2,
+      "gear_after_floor": 20
+    }
+  },
+  "bounty": {
+    "set_id": "sector_warrant_set",
+    "set_name": "Sector Warrant Gear",
+    "tiers": {
+      "street": {
+        "label": "Local Warrant",
+        "description": "Intercept a local group disputing access to a relay.",
+        "rank": [
+          2,
+          3
+        ],
+        "level": [
+          10,
+          22
+        ],
+        "size": 3,
+        "difficulty": "normal",
+        "multiplier": 1.06,
+        "round_limit": 50,
+        "promotion": 35,
+        "training": 45,
+        "xp": 180,
+        "gear_count": 1,
+        "token": "standard"
+      },
+      "veteran": {
+        "label": "Sector Warrant",
+        "description": "Challenge a coordinated crew with advanced field equipment.",
+        "rank": [
+          4,
+          5
+        ],
+        "level": [
+          35,
+          58
+        ],
+        "size": 4,
+        "difficulty": "hard",
+        "multiplier": 1.1,
+        "round_limit": 60,
+        "promotion": 75,
+        "training": 95,
+        "xp": 340,
+        "gear_count": 2,
+        "token": "elite"
+      },
+      "legendary": {
+        "label": "Galactic Warrant",
+        "description": "Overcome a renowned coalition competing for rare archives.",
+        "rank": [
+          6,
+          6
+        ],
+        "level": [
+          82,
+          120
+        ],
+        "size": 5,
+        "difficulty": "expert",
+        "multiplier": 1.18,
+        "round_limit": 70,
+        "promotion": 140,
+        "training": 170,
+        "xp": 650,
+        "gear_count": 2,
+        "token": "rare"
+      }
+    },
+    "adjectives": [
+      "Neon",
+      "Cobalt",
+      "Crimson",
+      "Outer",
+      "Silent",
+      "Ionic",
+      "Calyx",
+      "Helix"
+    ],
+    "nouns": [
+      "Scouts",
+      "Operatives",
+      "Defenders",
+      "Envoys",
+      "Surveyors",
+      "Couriers",
+      "Wardens",
+      "Prospectors"
+    ],
+    "backgrounds": [
+      "command_nexus",
+      "frontier_outpost",
+      "aurora_city",
+      "neon_underpass",
+      "belt_mine",
+      "derelict",
+      "helix_lab",
+      "spore_jungle",
+      "synthetic_foundry",
+      "orbital_shipyard",
+      "rift_station",
+      "glacier_planet",
+      "desert_ruins",
+      "ocean_depths",
+      "volcanic_world",
+      "forgotten_ring",
+      "null_vault",
+      "siege_hall",
+      "sector_bridge",
+      "outer_dark"
+    ],
+    "lead_classes": [
+      "vanguard",
+      "bounty_hunter",
+      "field_commander",
+      "marksman",
+      "explorer"
+    ]
+  },
+  "expeditions": [
+    {
+      "id": "frontier_survey",
+      "name": "Frontier Survey",
+      "description": "Catalog the habitats beyond Eos.",
+      "seconds": 900,
+      "rank": 1,
+      "level": 1,
+      "size": 1,
+      "reward": {
+        "promotion": 3,
+        "training": 5,
+        "materials": {
+          "components": 3,
+          "alloy": 0,
+          "cores": 0,
+          "rare_herbs": 2,
+          "ancient_timber": 1
+        },
+        "tokens": {}
+      },
+      "background": "frontier_outpost"
+    },
+    {
+      "id": "belt_salvage",
+      "name": "Belt Salvage",
+      "description": "Recover civilian survey components from forgotten excavation sites.",
+      "seconds": 2700,
+      "rank": 1,
+      "level": 5,
+      "size": 2,
+      "reward": {
+        "promotion": 8,
+        "training": 12,
+        "materials": {
+          "components": 8,
+          "alloy": 1,
+          "cores": 0,
+          "silver_ore": 3,
+          "leather": 2
+        },
+        "tokens": {
+          "standard": 1
+        }
+      },
+      "background": "belt_mine"
+    },
+    {
+      "id": "trade_negotiation",
+      "name": "Trade Negotiation",
+      "description": "Coordinate a neutral exchange with the Free Systems.",
+      "seconds": 7200,
+      "rank": 2,
+      "level": 15,
+      "size": 2,
+      "reward": {
+        "promotion": 20,
+        "training": 25,
+        "materials": {
+          "components": 16,
+          "alloy": 3,
+          "cores": 1,
+          "enchanted_cloth": 3,
+          "obsidian": 2
+        },
+        "tokens": {
+          "standard": 2
+        }
+      },
+      "background": "trade_port"
+    },
+    {
+      "id": "spore_survey",
+      "name": "Spore Survey",
+      "description": "Document unusual ecological samples with a local guide.",
+      "seconds": 21600,
+      "rank": 3,
+      "level": 30,
+      "size": 3,
+      "reward": {
+        "promotion": 40,
+        "training": 50,
+        "materials": {
+          "components": 30,
+          "alloy": 6,
+          "cores": 2,
+          "elemental_essence": 5,
+          "mana_crystals": 3
+        },
+        "tokens": {
+          "elite": 1,
+          "standard": 1
+        }
+      },
+      "background": "spore_jungle"
+    },
+    {
+      "id": "rift_observatory",
+      "name": "Rift Observatory",
+      "description": "Compare anomalous observations against the archive’s old records.",
+      "seconds": 43200,
+      "rank": 4,
+      "level": 45,
+      "size": 3,
+      "reward": {
+        "promotion": 80,
+        "training": 95,
+        "materials": {
+          "components": 55,
+          "alloy": 12,
+          "cores": 4,
+          "mana_crystals": 5,
+          "soul_fragments": 3,
+          "precious_gems": 2
+        },
+        "tokens": {
+          "rare": 1,
+          "standard": 2
+        }
+      },
+      "background": "rift_station"
+    },
+    {
+      "id": "embassy_exchange",
+      "name": "Embassy Exchange",
+      "description": "Facilitate an exchange of records between independent cultures.",
+      "seconds": 64800,
+      "rank": 4,
+      "level": 45,
+      "size": 3,
+      "reward": {
+        "promotion": 95,
+        "training": 115,
+        "materials": {
+          "components": 55,
+          "alloy": 12,
+          "cores": 4,
+          "elemental_essence": 7,
+          "enchanted_cloth": 4,
+          "precious_gems": 3
+        },
+        "tokens": {
+          "rare": 1,
+          "standard": 2
+        }
+      },
+      "background": "diplomatic_center"
+    },
+    {
+      "id": "calyx_archaeology",
+      "name": "Calyx Archaeology",
+      "description": "Study a monument of the forgotten civilization.",
+      "seconds": 86400,
+      "rank": 4,
+      "level": 45,
+      "size": 3,
+      "reward": {
+        "promotion": 115,
+        "training": 140,
+        "materials": {
+          "components": 55,
+          "alloy": 12,
+          "cores": 4,
+          "mana_crystals": 8,
+          "dragon_scales": 4,
+          "obsidian": 6,
+          "ancient_timber": 5
+        },
+        "tokens": {
+          "rare": 1,
+          "elite": 1
+        }
+      },
+      "background": "forgotten_ring"
+    }
+  ],
+  "challenges": {
+    "limited_name": "Restricted Simulation",
+    "limited_description": "Win an exhibition with no recruit above four stars.",
+    "allegiance_name": "Interstellar Cooperation",
+    "allegiance_description": "Include at least two recruits of the featured species.",
+    "daily": {
+      "rank": 4,
+      "level": 40,
+      "size": 3,
+      "difficulty": "hard",
+      "round_limit": 65,
+      "strong_resistance": 0.52,
+      "weak_resistance": -0.22,
+      "reward": {
+        "promotion": 85,
+        "training": 105,
+        "xp": 350,
+        "gear_count": 2,
+        "tokens": {
+          "elite": 1
+        },
+        "materials": {
+          "elemental_essence": 4,
+          "mana_crystals": 3,
+          "silver_ore": 4
+        }
+      }
+    },
+    "weekly": {
+      "limited": {
+        "rank": 3,
+        "level": 28,
+        "size": 4,
+        "difficulty": "hard",
+        "restriction": {
+          "max_rank": 4
+        }
+      },
+      "allegiance": {
+        "rank": 4,
+        "level": 42,
+        "size": 4,
+        "difficulty": "hard",
+        "restriction": {
+          "min_faction": 2
+        }
+      },
+      "round_limit": 70,
+      "reward": {
+        "promotion": 110,
+        "training": 145,
+        "xp": 550,
+        "gear_count": 2,
+        "tokens": {
+          "rare": 1
+        },
+        "materials": {
+          "soul_fragments": 5,
+          "dragon_scales": 5,
+          "precious_gems": 4
+        }
+      },
+      "rotations": {
+        "limited": [
+          {
+            "name": "Basic Certification",
+            "description": "Win without recruits above four stars.",
+            "restriction": {
+              "max_rank": 4
+            }
+          },
+          {
+            "name": "Emergency Drill",
+            "description": "Complete a combat simulation without Combat Medics.",
+            "restriction": {
+              "excluded_classes": [
+                "combat_medic"
+              ]
+            }
+          },
+          {
+            "name": "Light Force",
+            "description": "Win without using heavy armor.",
+            "restriction": {
+              "excluded_gear_categories": [
+                "heavy_armor"
+              ]
+            }
+          },
+          {
+            "name": "Technical Support",
+            "description": "Include one Engineer.",
+            "restriction": {
+              "required_classes": [
+                "engineer"
+              ]
+            }
+          }
+        ],
+        "allegiance": [
+          {
+            "name": "Shared Heritage",
+            "description": "Include at least two recruits of the featured species.",
+            "restriction": {
+              "min_faction": 2,
+              "featured_faction": true
+            }
+          },
+          {
+            "name": "Species Specialist",
+            "description": "All recruits belong to the featured species.",
+            "restriction": {
+              "only_faction": true,
+              "featured_faction": true
+            }
+          },
+          {
+            "name": "United Sectors",
+            "description": "Include at least three different species.",
+            "restriction": {
+              "min_distinct_factions": 3
+            }
+          }
+        ]
+      }
+    }
+  },
+  "quests": {
+    "daily_groups": [
+      [
+        {
+          "id": "d_victories",
+          "name": "Operation: Rewarded victories",
+          "metric": "wins",
+          "target": 2,
+          "label": "Rewarded victories",
+          "reward": {
+            "training": 5,
+            "promotion": 0,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {
+              "rare_herbs": 1,
+              "ancient_timber": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_arena",
+          "name": "Operation: Combat Arena victories",
+          "metric": "arena",
+          "target": 2,
+          "label": "Combat Arena victories",
+          "reward": {
+            "training": 6,
+            "promotion": 0,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {
+              "rare_herbs": 1,
+              "ancient_timber": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_campaign",
+          "name": "Operation: Galactic Operations victories",
+          "metric": "campaign",
+          "target": 1,
+          "label": "Galactic Operations victories",
+          "reward": {
+            "training": 6,
+            "promotion": 2,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {
+              "rare_herbs": 1,
+              "ancient_timber": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ],
+      [
+        {
+          "id": "d_kills",
+          "name": "Operation: Enemies defeated in rewarded victories",
+          "metric": "kills",
+          "target": 4,
+          "label": "Enemies defeated in rewarded victories",
+          "reward": {
+            "training": 6,
+            "promotion": 0,
+            "tokens": {},
+            "materials": {
+              "components": 4,
+              "silver_ore": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_damage",
+          "name": "Operation: Team damage in rewarded victories",
+          "metric": "damage",
+          "target": 700,
+          "label": "Team damage in rewarded victories",
+          "reward": {
+            "training": 7,
+            "promotion": 0,
+            "tokens": {},
+            "materials": {
+              "components": 3,
+              "silver_ore": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_uses",
+          "name": "Operation: Ability activations in rewarded victories",
+          "metric": "uses",
+          "target": 10,
+          "label": "Ability activations in rewarded victories",
+          "reward": {
+            "training": 6,
+            "promotion": 0,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {
+              "silver_ore": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ],
+      [
+        {
+          "id": "d_loot",
+          "name": "Operation: Combat loot items recovered",
+          "metric": "loot",
+          "target": 2,
+          "label": "Combat loot items recovered",
+          "reward": {
+            "training": 3,
+            "promotion": 0,
+            "tokens": {},
+            "materials": {
+              "components": 5,
+              "alloy": 1,
+              "leather": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_survival",
+          "name": "Operation: Survival victories",
+          "metric": "survival",
+          "target": 1,
+          "label": "Survival victories",
+          "reward": {
+            "training": 6,
+            "promotion": 0,
+            "tokens": {
+              "standard": 1
+            },
+            "materials": {
+              "leather": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "d_hard",
+          "name": "Operation: Hard or Expert victories",
+          "metric": "hard",
+          "target": 1,
+          "label": "Hard or Expert victories",
+          "reward": {
+            "training": 5,
+            "promotion": 3,
+            "tokens": {},
+            "materials": {
+              "components": 4,
+              "leather": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ]
+    ],
+    "weekly_groups": [
+      [
+        {
+          "id": "w_victories",
+          "name": "Operation: Rewarded victories",
+          "metric": "wins",
+          "target": 10,
+          "label": "Rewarded victories",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "components": 5,
+              "enchanted_cloth": 3,
+              "silver_ore": 4
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_arena",
+          "name": "Operation: Combat Arena victories",
+          "metric": "arena",
+          "target": 7,
+          "label": "Combat Arena victories",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "components": 5,
+              "enchanted_cloth": 3,
+              "silver_ore": 4
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_campaign",
+          "name": "Operation: Galactic Operations victories",
+          "metric": "campaign",
+          "target": 5,
+          "label": "Galactic Operations victories",
+          "reward": {
+            "training": 18,
+            "promotion": 6,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "enchanted_cloth": 3,
+              "silver_ore": 4
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        }
+      ],
+      [
+        {
+          "id": "w_kills",
+          "name": "Operation: Enemies defeated in rewarded victories",
+          "metric": "kills",
+          "target": 20,
+          "label": "Enemies defeated in rewarded victories",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "standard": 2
+            },
+            "materials": {
+              "alloy": 3,
+              "elemental_essence": 3,
+              "obsidian": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_damage",
+          "name": "Operation: Team damage in rewarded victories",
+          "metric": "damage",
+          "target": 5000,
+          "label": "Team damage in rewarded victories",
+          "reward": {
+            "training": 20,
+            "promotion": 0,
+            "tokens": {
+              "standard": 2
+            },
+            "materials": {
+              "components": 6,
+              "elemental_essence": 3,
+              "obsidian": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_uses",
+          "name": "Operation: Ability activations in rewarded victories",
+          "metric": "uses",
+          "target": 50,
+          "label": "Ability activations in rewarded victories",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "elemental_essence": 3,
+              "obsidian": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        }
+      ],
+      [
+        {
+          "id": "w_loot",
+          "name": "Operation: Combat loot items recovered",
+          "metric": "loot",
+          "target": 10,
+          "label": "Combat loot items recovered",
+          "reward": {
+            "training": 12,
+            "promotion": 0,
+            "tokens": {},
+            "materials": {
+              "components": 10,
+              "alloy": 3,
+              "rare_herbs": 5,
+              "mana_crystals": 2
+            },
+            "gear_specs": [
+              {
+                "rank": 2,
+                "level": 1
+              }
+            ],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_survival",
+          "name": "Operation: Survival victories",
+          "metric": "survival",
+          "target": 3,
+          "label": "Survival victories",
+          "reward": {
+            "training": 15,
+            "promotion": 0,
+            "tokens": {
+              "elite": 1
+            },
+            "materials": {
+              "rare_herbs": 5,
+              "mana_crystals": 2
+            },
+            "gear_specs": [
+              {
+                "rank": 2,
+                "level": 1
+              }
+            ],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_hard",
+          "name": "Operation: Hard or Expert victories",
+          "metric": "hard",
+          "target": 3,
+          "label": "Hard or Expert victories",
+          "reward": {
+            "training": 16,
+            "promotion": 5,
+            "tokens": {},
+            "materials": {
+              "components": 8,
+              "alloy": 2,
+              "rare_herbs": 5,
+              "mana_crystals": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        }
+      ],
+      [
+        {
+          "id": "w_boss",
+          "name": "Operation: Black Site victories",
+          "metric": "boss",
+          "target": 1,
+          "label": "Black Site victories",
+          "reward": {
+            "training": 15,
+            "promotion": 0,
+            "tokens": {
+              "rare": 1
+            },
+            "materials": {
+              "alloy": 2,
+              "soul_fragments": 3,
+              "dragon_scales": 2,
+              "precious_gems": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_raid",
+          "name": "Operation: Sector Threat victories",
+          "metric": "raid",
+          "target": 1,
+          "label": "Sector Threat victories",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "rare": 1
+            },
+            "materials": {
+              "cores": 1,
+              "soul_fragments": 3,
+              "dragon_scales": 2,
+              "precious_gems": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_tower",
+          "name": "Operation: Infinite Frontier first clears",
+          "metric": "tower",
+          "target": 3,
+          "label": "Infinite Frontier first clears",
+          "reward": {
+            "training": 16,
+            "promotion": 0,
+            "tokens": {
+              "rare": 1
+            },
+            "materials": {
+              "alloy": 2,
+              "soul_fragments": 3,
+              "dragon_scales": 2,
+              "precious_gems": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        },
+        {
+          "id": "w_extra",
+          "name": "Operation: Rewarded victories",
+          "metric": "wins",
+          "target": 15,
+          "label": "Rewarded victories",
+          "reward": {
+            "training": 18,
+            "promotion": 0,
+            "tokens": {
+              "rare": 1
+            },
+            "materials": {
+              "components": 8,
+              "soul_fragments": 3,
+              "dragon_scales": 2,
+              "precious_gems": 2
+            },
+            "gear_specs": [],
+            "farm_marks": 2
+          }
+        }
+      ]
+    ],
+    "achievements": [
+      {
+        "id": "first_recruit",
+        "name": "First Personnel",
+        "metric": "roster",
+        "target": 1,
+        "label": "Recruits currently owned",
+        "reward": {
+          "training": 5,
+          "promotion": 0,
+          "tokens": {
+            "standard": 1
+          },
+          "materials": {
+            "rare_herbs": 3,
+            "silver_ore": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "roster_10",
+        "name": "Growing Crew",
+        "metric": "roster",
+        "target": 10,
+        "label": "Recruits currently owned",
+        "reward": {
+          "training": 10,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "rare_herbs": 3,
+            "silver_ore": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "roster_30",
+        "name": "Nexus Roster",
+        "metric": "roster",
+        "target": 30,
+        "label": "Recruits currently owned",
+        "reward": {
+          "training": 15,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "rare_herbs": 3,
+            "silver_ore": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "roster_100",
+        "name": "Sector Company",
+        "metric": "roster",
+        "target": 100,
+        "label": "Recruits currently owned",
+        "reward": {
+          "training": 40,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "rare_herbs": 3,
+            "silver_ore": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "rank_5",
+        "name": "Legendary Specialists",
+        "metric": "max_rank",
+        "target": 5,
+        "label": "Highest current recruit rank",
+        "reward": {
+          "training": 12,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "rare_herbs": 3,
+            "silver_ore": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "rank_6",
+        "name": "Mythic Operative",
+        "metric": "max_rank",
+        "target": 6,
+        "label": "Highest current recruit rank",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "rare_herbs": 3,
+            "silver_ore": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "classes_6",
+        "name": "Mixed Disciplines",
+        "metric": "classes",
+        "target": 6,
+        "label": "Distinct recruit classes currently owned",
+        "reward": {
+          "training": 12,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "components": 8,
+            "rare_herbs": 3,
+            "silver_ore": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "classes_12",
+        "name": "Every Discipline",
+        "metric": "classes",
+        "target": 20,
+        "label": "Distinct recruit classes currently owned",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "rare_herbs": 3,
+            "silver_ore": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "generated_10",
+        "name": "Acquisition Office",
+        "metric": "generated",
+        "target": 10,
+        "label": "Successful recruit generations",
+        "reward": {
+          "training": 12,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "rare_herbs": 3,
+            "silver_ore": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "generated_50",
+        "name": "Faces of the Galaxy",
+        "metric": "generated",
+        "target": 50,
+        "label": "Successful recruit generations",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "rare_herbs": 3,
+            "silver_ore": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Collection"
+      },
+      {
+        "id": "wins_1",
+        "name": "First Contact",
+        "metric": "wins",
+        "target": 1,
+        "label": "Rewarded victories",
+        "reward": {
+          "training": 8,
+          "promotion": 0,
+          "tokens": {
+            "standard": 1
+          },
+          "materials": {
+            "rare_herbs": 3,
+            "silver_ore": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "wins_10",
+        "name": "Battle Veteran",
+        "metric": "wins",
+        "target": 10,
+        "label": "Rewarded victories",
+        "reward": {
+          "training": 16,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "rare_herbs": 3,
+            "silver_ore": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "wins_50",
+        "name": "Acclaimed Crew",
+        "metric": "wins",
+        "target": 50,
+        "label": "Rewarded victories",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "alloy": 3,
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "wins_150",
+        "name": "Galactic Legends",
+        "metric": "wins",
+        "target": 150,
+        "label": "Rewarded victories",
+        "reward": {
+          "training": 40,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "cores": 2,
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "arena_20",
+        "name": "Arena Champion",
+        "metric": "arena",
+        "target": 20,
+        "label": "Arena victories",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "kills_100",
+        "name": "Unbroken Watch",
+        "metric": "kills",
+        "target": 100,
+        "label": "Enemies defeated in rewarded victories",
+        "reward": {
+          "training": 22,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "components": 12,
+            "alloy": 3,
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "damage_10000",
+        "name": "Orbital Force",
+        "metric": "damage",
+        "target": 10000,
+        "label": "Team damage in rewarded victories",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "healing_5000",
+        "name": "Keeper of Life",
+        "metric": "healing",
+        "target": 5000,
+        "label": "Team healing in rewarded victories",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Combat"
+      },
+      {
+        "id": "campaign_5",
+        "name": "Eos Signal Solved",
+        "metric": "campaign_clear",
+        "target": 5,
+        "label": "Unique campaign missions cleared",
+        "reward": {
+          "training": 15,
+          "promotion": 7,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "campaign_15",
+        "name": "Into the Belt",
+        "metric": "campaign_clear",
+        "target": 15,
+        "label": "Unique campaign missions cleared",
+        "reward": {
+          "training": 30,
+          "promotion": 15,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "campaign_19",
+        "name": "Across the Rift",
+        "metric": "campaign_clear",
+        "target": 30,
+        "label": "Unique campaign missions cleared",
+        "reward": {
+          "training": 45,
+          "promotion": 24,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "campaign_23",
+        "name": "The Unbound Horizon",
+        "metric": "campaign_clear",
+        "target": 40,
+        "label": "Unique campaign missions cleared",
+        "reward": {
+          "training": 60,
+          "promotion": 35,
+          "tokens": {
+            "mythic": 1
+          },
+          "materials": {
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "boss_1",
+        "name": "First Black Site",
+        "metric": "boss_clear",
+        "target": 1,
+        "label": "Boss tiers cleared",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "boss_12",
+        "name": "Black Site Specialist",
+        "metric": "boss_clear",
+        "target": 15,
+        "label": "Boss tiers cleared",
+        "reward": {
+          "training": 40,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [
+            {
+              "rank": 4,
+              "level": 20
+            }
+          ],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "raid_1",
+        "name": "First Sector Operation",
+        "metric": "raid_clear",
+        "target": 1,
+        "label": "Unique raids cleared",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "alloy": 4,
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "raid_4",
+        "name": "Sector Master",
+        "metric": "raid_clear",
+        "target": 8,
+        "label": "Unique raids cleared",
+        "reward": {
+          "training": 45,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "cores": 2,
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "tower_5",
+        "name": "Beyond the Frontier",
+        "metric": "tower_floor",
+        "target": 5,
+        "label": "Highest Tower floor cleared",
+        "reward": {
+          "training": 15,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "tower_20",
+        "name": "Infinite Traveler",
+        "metric": "tower_floor",
+        "target": 20,
+        "label": "Highest Tower floor cleared",
+        "reward": {
+          "training": 30,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "mana_crystals": 2,
+            "enchanted_cloth": 3
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "tower_40",
+        "name": "Final Frontier",
+        "metric": "tower_floor",
+        "target": 40,
+        "label": "Highest Tower floor cleared",
+        "reward": {
+          "training": 50,
+          "promotion": 0,
+          "tokens": {
+            "mythic": 1
+          },
+          "materials": {
+            "cores": 3,
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "expedition_1",
+        "name": "First Deep Space Mission",
+        "metric": "expedition_claims",
+        "target": 1,
+        "label": "Expeditions completed and claimed",
+        "reward": {
+          "training": 8,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "components": 5,
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "expedition_10",
+        "name": "Seasoned Explorer",
+        "metric": "expedition_claims",
+        "target": 10,
+        "label": "Expeditions completed and claimed",
+        "reward": {
+          "training": 18,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "alloy": 2,
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "expedition_30",
+        "name": "The Galaxy's Paths",
+        "metric": "expedition_claims",
+        "target": 30,
+        "label": "Expeditions completed and claimed",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "cores": 1,
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Milestones"
+      },
+      {
+        "id": "train_10",
+        "name": "First Simulation",
+        "metric": "training_total",
+        "target": 10,
+        "label": "Training attribute allocations",
+        "reward": {
+          "training": 8,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "components": 4,
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "train_100",
+        "name": "Simulation Expert",
+        "metric": "training_total",
+        "target": 100,
+        "label": "Training attribute allocations",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "promote_1",
+        "name": "Rising Operator",
+        "metric": "promotions",
+        "target": 1,
+        "label": "Ranks gained through promotion",
+        "reward": {
+          "training": 12,
+          "promotion": 5,
+          "tokens": {
+            "standard": 1
+          },
+          "materials": {
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "level_20",
+        "name": "Awakened Potential",
+        "metric": "max_level",
+        "target": 20,
+        "label": "Highest current recruit level",
+        "reward": {
+          "training": 15,
+          "promotion": 0,
+          "tokens": {
+            "elite": 1
+          },
+          "materials": {
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "level_50",
+        "name": "Sector Veteran",
+        "metric": "max_level",
+        "target": 50,
+        "label": "Highest current recruit level",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "level_100",
+        "name": "Master of the Nexus",
+        "metric": "max_level",
+        "target": 100,
+        "label": "Highest current recruit level",
+        "reward": {
+          "training": 40,
+          "promotion": 0,
+          "tokens": {
+            "legendary": 1
+          },
+          "materials": {
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "talent_5",
+        "name": "Hidden Potential",
+        "metric": "talent_max",
+        "target": 5,
+        "label": "Talent points spent on one recruit",
+        "reward": {
+          "training": 15,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "components": 8,
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "talent_15",
+        "name": "Master of Disciplines",
+        "metric": "talent_max",
+        "target": 15,
+        "label": "Talent points spent on one recruit",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Development"
+      },
+      {
+        "id": "loot_10",
+        "name": "Salvage Collector",
+        "metric": "loot",
+        "target": 10,
+        "label": "Combat loot items recovered",
+        "reward": {
+          "training": 10,
+          "promotion": 0,
+          "tokens": {},
+          "materials": {
+            "components": 8,
+            "alloy": 2,
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Equipment"
+      },
+      {
+        "id": "loot_50",
+        "name": "Cargo Curator",
+        "metric": "loot",
+        "target": 50,
+        "label": "Combat loot items recovered",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "cores": 2,
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Equipment"
+      },
+      {
+        "id": "gear_upgrade_5",
+        "name": "Fabricator Honor",
+        "metric": "gear_upgrade",
+        "target": 5,
+        "label": "Highest owned gear enhancement",
+        "reward": {
+          "training": 25,
+          "promotion": 0,
+          "tokens": {
+            "epic": 1
+          },
+          "materials": {
+            "alloy": 4,
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        },
+        "category": "Equipment"
+      },
+      {
+        "id": "gear_set",
+        "name": "Complete Loadout",
+        "metric": "set_pieces",
+        "target": 3,
+        "label": "Matching set pieces equipped on one recruit",
+        "reward": {
+          "training": 20,
+          "promotion": 0,
+          "tokens": {
+            "rare": 1
+          },
+          "materials": {
+            "elemental_essence": 3,
+            "precious_gems": 2
+          },
+          "gear_specs": [
+            {
+              "rank": 3,
+              "level": 1
+            }
+          ],
+          "farm_marks": 3
+        },
+        "category": "Equipment"
+      }
+    ],
+    "login_rewards": [
+      {
+        "training": 5,
+        "promotion": 0,
+        "tokens": {
+          "standard": 1
+        },
+        "materials": {
+          "rare_herbs": 2
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 6,
+        "promotion": 0,
+        "tokens": {},
+        "materials": {
+          "components": 5,
+          "alloy": 1,
+          "leather": 2,
+          "ancient_timber": 2
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 8,
+        "promotion": 0,
+        "tokens": {
+          "standard": 1
+        },
+        "materials": {
+          "silver_ore": 2
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 8,
+        "promotion": 3,
+        "tokens": {
+          "elite": 1
+        },
+        "materials": {
+          "enchanted_cloth": 2
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 6,
+        "promotion": 0,
+        "tokens": {},
+        "materials": {
+          "elemental_essence": 2
+        },
+        "gear_specs": [
+          {
+            "rank": 2,
+            "level": 1
+          }
+        ]
+      },
+      {
+        "training": 10,
+        "promotion": 0,
+        "tokens": {
+          "rare": 1
+        },
+        "materials": {
+          "alloy": 2,
+          "obsidian": 2,
+          "mana_crystals": 2
+        },
+        "gear_specs": []
+      },
+      {
+        "training": 15,
+        "promotion": 0,
+        "tokens": {
+          "epic": 1
+        },
+        "materials": {
+          "cores": 1,
+          "dragon_scales": 2,
+          "precious_gems": 2
+        },
+        "gear_specs": []
+      }
+    ],
+    "rotation_salt": "galactic-dominion-horizon"
+  },
+  "enabled_modes": [
+    "arena",
+    "roster",
+    "sandbox",
+    "training",
+    "campaign",
+    "survival",
+    "scenario",
+    "boss",
+    "raid",
+    "tower",
+    "bounty",
+    "daily_boss",
+    "weekly_challenge"
+  ],
+  "scene_conditions": {
+    "volcanic_world": {
+      "name": "Radiant Heat",
+      "description": "Both teams begin overheated.",
+      "status": "overheated",
+      "duration": 1
+    },
+    "ocean_depths": {
+      "name": "Deep Pressure",
+      "description": "Both teams begin slowed.",
+      "status": "slowed",
+      "duration": 1
+    },
+    "rift_station": {
+      "name": "Gravity Fluctuation",
+      "description": "Both teams experience distorted gravity.",
+      "status": "gravity_distortion",
+      "duration": 1
+    },
+    "garden_ring": {
+      "name": "Restorative Habitat",
+      "description": "Both teams gain brief regeneration.",
+      "status": "regenerating",
+      "duration": 2
+    }
+  },
+  "relationships": {
+    "labels": {
+      "Acquaintances": "Crew Acquaintances",
+      "Friends": "Trusted Crewmates",
+      "Rivals": "Professional Rivals",
+      "Teammates": "Nexus Crewmates"
+    },
+    "contexts": [
+      {
+        "id": "travel",
+        "name": "Shared Voyage"
+      },
+      {
+        "id": "old_treaty",
+        "name": "Shared Treaty"
+      },
+      {
+        "id": "friends",
+        "name": "Friends"
+      },
+      {
+        "id": "rivals",
+        "name": "Rivals"
+      },
+      {
+        "id": "mentor",
+        "name": "Mentor and Trainee"
+      },
+      {
+        "id": "shared_lore",
+        "name": "Shared Research"
+      },
+      {
+        "id": "homeland",
+        "name": "Shared Colony"
+      },
+      {
+        "id": "expedition",
+        "name": "Fellow Explorers"
+      }
+    ],
+    "bonuses": {
+      "Friends": {
+        "defense": 0.03,
+        "initiative": 0.02
+      },
+      "Rivals": {
+        "attack": 0.03
+      }
+    },
+    "training_routes": [
+      "rift_observatory",
+      "embassy_exchange"
+    ]
+  }
+}

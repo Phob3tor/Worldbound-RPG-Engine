@@ -13,7 +13,7 @@ class _TokenIDs:
     def __len__(self):return len(token_definitions())
     def index(self,k):return tuple(self).index(k)
 TOKENS=_TokenIDs()
-MODES=("sandbox","progression")
+MODES=("sandbox","progression","custom")
 STARTER=10
 REWARDED_MODES=("arena","campaign","survival","boss","raid")
 # Exclusive outcomes in basis points (one roll per completed victory).
@@ -23,8 +23,12 @@ THRESHOLDS=module_value("progression","thresholds")
 TIER_NAMES=module_value("progression","tier_names")
 CAP=1_000_000_000
 
+def is_custom(a):
+    return getattr(a,"game_mode",None)=="custom"
+
 def is_progression(a):
-    return getattr(a,"game_mode",None)=="progression"
+    """Earned-economy modes (Sandbox privileges never apply to Custom)."""
+    return getattr(a,"game_mode",None) in ("progression","custom")
 
 def starter_tokens():
     p=read("progression");return {k:p["starter"] if k==p.get("starter_token",TOKENS[0]) else 0 for k in TOKENS}
@@ -90,5 +94,10 @@ def _tier_details(tier,table):
     if len(DROP_TABLE)!=len(ranks()):result["total_tiers"]=len(DROP_TABLE)
     return result
 
-def catalog():
-    return [_tier_details(i,table) for i,table in enumerate(DROP_TABLE)]
+def catalog(a=None):
+    rows=[_tier_details(i,table) for i,table in enumerate(DROP_TABLE)]
+    if a is not None:
+        from .custom_combat_rules import snapshot,token_odds
+        snap=snapshot(a)
+        if snap is not None:rows=[token_odds({"custom_game_rules":snap},row) for row in rows]
+    return rows

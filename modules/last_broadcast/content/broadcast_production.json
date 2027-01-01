@@ -1,0 +1,539 @@
+{
+  "enabled": true,
+  "genres": [
+    {
+      "id": "channel_one",
+      "name": "News desk",
+      "label": "News desk",
+      "preferred_classes": [
+        "news_anchor",
+        "field_reporter",
+        "weather_presenter",
+        "investigative_journalist",
+        "talk_show_host"
+      ],
+      "studios": [
+        "news_studio",
+        "production_office"
+      ],
+      "audience": "documentary_viewers"
+    },
+    {
+      "id": "cartoon_dimension",
+      "name": "Saturday adventure",
+      "label": "Saturday adventure",
+      "preferred_classes": [
+        "cartoon_hero",
+        "cartoon_villain",
+        "animated_trickster",
+        "cartoon_inventor",
+        "cartoon_sidekick"
+      ],
+      "studios": [
+        "cartoon_animation_studio",
+        "production_office"
+      ],
+      "audience": "cartoon_fans"
+    },
+    {
+      "id": "commercial_city",
+      "name": "Sponsor showcase",
+      "label": "Sponsor showcase",
+      "preferred_classes": [
+        "commercial_presenter",
+        "product_mascot",
+        "infomercial_host",
+        "game_show_host",
+        "comedy_performer"
+      ],
+      "studios": [
+        "commercial_studio",
+        "production_office"
+      ],
+      "audience": "commercial_enthusiasts"
+    },
+    {
+      "id": "midnight_frequency",
+      "name": "Midnight feature",
+      "label": "Midnight feature",
+      "preferred_classes": [
+        "creature_performer",
+        "horror_protagonist",
+        "midnight_monster",
+        "spectral_performer",
+        "practical_effects_specialist"
+      ],
+      "studios": [
+        "horror_film_studio",
+        "production_office"
+      ],
+      "audience": "horror_enthusiasts"
+    },
+    {
+      "id": "action_boulevard",
+      "name": "Action premiere",
+      "label": "Action premiere",
+      "preferred_classes": [
+        "action_hero",
+        "stunt_performer",
+        "field_reporter",
+        "practical_effects_specialist",
+        "cartoon_hero"
+      ],
+      "studios": [
+        "action_film_set",
+        "production_office"
+      ],
+      "audience": "action_fans"
+    },
+    {
+      "id": "sports_arena",
+      "name": "Sports special",
+      "label": "Sports special",
+      "preferred_classes": [
+        "sports_champion",
+        "fitness_instructor",
+        "weather_presenter",
+        "game_show_host",
+        "stunt_performer"
+      ],
+      "studios": [
+        "sports_studio",
+        "production_office"
+      ],
+      "audience": "sports_audience"
+    },
+    {
+      "id": "melodrama_county",
+      "name": "Daytime drama",
+      "label": "Daytime drama",
+      "preferred_classes": [
+        "talk_show_host",
+        "comedy_performer",
+        "horror_protagonist",
+        "investigative_journalist",
+        "infomercial_host"
+      ],
+      "studios": [
+        "production_office"
+      ],
+      "audience": "comedy_audience"
+    },
+    {
+      "id": "science_laboratory",
+      "name": "Curiosity hour",
+      "label": "Curiosity hour",
+      "preferred_classes": [
+        "television_scientist",
+        "documentary_presenter",
+        "broadcast_technician",
+        "cartoon_inventor",
+        "weather_presenter"
+      ],
+      "studios": [
+        "research_department",
+        "production_office"
+      ],
+      "audience": "documentary_viewers"
+    },
+    {
+      "id": "sunset_frontier",
+      "name": "Westward theatre",
+      "label": "Westward theatre",
+      "preferred_classes": [
+        "action_hero",
+        "stunt_performer",
+        "field_reporter",
+        "horror_protagonist",
+        "comedy_performer"
+      ],
+      "studios": [
+        "action_film_set",
+        "production_office"
+      ],
+      "audience": "action_fans"
+    },
+    {
+      "id": "music_district",
+      "name": "Neon showcase",
+      "label": "Neon showcase",
+      "preferred_classes": [
+        "music_performer",
+        "fitness_instructor",
+        "talk_show_host",
+        "comedy_performer",
+        "broadcast_technician"
+      ],
+      "studios": [
+        "music_studio",
+        "production_office"
+      ],
+      "audience": "late_night_viewers"
+    },
+    {
+      "id": "lost_channel",
+      "name": "Archive revival",
+      "label": "Archive revival",
+      "preferred_classes": [
+        "investigative_journalist",
+        "documentary_presenter",
+        "spectral_performer",
+        "practical_effects_specialist",
+        "broadcast_technician"
+      ],
+      "studios": [
+        "vhs_archive",
+        "production_office"
+      ],
+      "audience": "late_night_viewers"
+    },
+    {
+      "id": "static_void",
+      "name": "Test signal",
+      "label": "Test signal",
+      "preferred_classes": [
+        "signal_manipulator",
+        "static_weaver",
+        "broadcast_technician",
+        "cartoon_inventor",
+        "spectral_performer"
+      ],
+      "studios": [
+        "signal_control_room",
+        "production_office"
+      ],
+      "audience": "late_night_viewers"
+    }
+  ],
+  "slots": [
+    {
+      "id": "morning",
+      "name": "Morning Broadcast",
+      "preferred_genres": [
+        "channel_one",
+        "science_laboratory"
+      ]
+    },
+    {
+      "id": "daytime",
+      "name": "Daytime Programming",
+      "preferred_genres": [
+        "commercial_city",
+        "melodrama_county",
+        "sports_arena"
+      ]
+    },
+    {
+      "id": "afternoon",
+      "name": "Afternoon Cartoons",
+      "preferred_genres": [
+        "cartoon_dimension",
+        "commercial_city"
+      ]
+    },
+    {
+      "id": "evening",
+      "name": "Evening News",
+      "preferred_genres": [
+        "channel_one",
+        "sports_arena",
+        "science_laboratory"
+      ]
+    },
+    {
+      "id": "prime",
+      "name": "Prime Time",
+      "preferred_genres": [
+        "action_boulevard",
+        "sunset_frontier",
+        "music_district"
+      ]
+    },
+    {
+      "id": "late",
+      "name": "Late-Night Programming",
+      "preferred_genres": [
+        "music_district",
+        "lost_channel",
+        "melodrama_county"
+      ]
+    },
+    {
+      "id": "midnight",
+      "name": "Midnight Horror",
+      "preferred_genres": [
+        "midnight_frequency",
+        "lost_channel"
+      ]
+    },
+    {
+      "id": "overnight",
+      "name": "Overnight Test Signal",
+      "preferred_genres": [
+        "static_void",
+        "lost_channel"
+      ]
+    }
+  ],
+  "audiences": [
+    {
+      "id": "action_fans",
+      "name": "Action Fans",
+      "preferred_classes": [
+        "action_hero",
+        "stunt_performer",
+        "sports_champion"
+      ],
+      "preferred_metrics": [
+        "entertainment_value"
+      ]
+    },
+    {
+      "id": "horror_enthusiasts",
+      "name": "Horror Enthusiasts",
+      "preferred_classes": [
+        "creature_performer",
+        "midnight_monster",
+        "spectral_performer"
+      ],
+      "preferred_metrics": [
+        "genre_authenticity",
+        "originality"
+      ]
+    },
+    {
+      "id": "cartoon_fans",
+      "name": "Cartoon Fans",
+      "preferred_classes": [
+        "cartoon_hero",
+        "cartoon_villain",
+        "animated_trickster",
+        "cartoon_inventor",
+        "cartoon_sidekick"
+      ],
+      "preferred_metrics": [
+        "originality",
+        "genre_authenticity"
+      ]
+    },
+    {
+      "id": "documentary_viewers",
+      "name": "Documentary Viewers",
+      "preferred_classes": [
+        "news_anchor",
+        "television_scientist",
+        "documentary_presenter",
+        "investigative_journalist"
+      ],
+      "preferred_metrics": [
+        "technical_quality",
+        "genre_authenticity"
+      ]
+    },
+    {
+      "id": "sports_audience",
+      "name": "Sports Audience",
+      "preferred_classes": [
+        "sports_champion",
+        "fitness_instructor",
+        "stunt_performer"
+      ],
+      "preferred_metrics": [
+        "entertainment_value",
+        "audience_appeal"
+      ]
+    },
+    {
+      "id": "comedy_audience",
+      "name": "Comedy Audience",
+      "preferred_classes": [
+        "comedy_performer",
+        "talk_show_host",
+        "animated_trickster"
+      ],
+      "preferred_metrics": [
+        "originality",
+        "entertainment_value"
+      ]
+    },
+    {
+      "id": "late_night_viewers",
+      "name": "Late-Night Viewers",
+      "preferred_classes": [
+        "music_performer",
+        "static_weaver",
+        "signal_manipulator",
+        "spectral_performer"
+      ],
+      "preferred_metrics": [
+        "signal_stability",
+        "originality"
+      ]
+    },
+    {
+      "id": "commercial_enthusiasts",
+      "name": "Commercial Enthusiasts",
+      "preferred_classes": [
+        "commercial_presenter",
+        "product_mascot",
+        "infomercial_host",
+        "game_show_host"
+      ],
+      "preferred_metrics": [
+        "audience_appeal",
+        "entertainment_value"
+      ]
+    }
+  ],
+  "technical_classes": [
+    "broadcast_technician",
+    "signal_manipulator",
+    "television_scientist",
+    "static_weaver",
+    "cartoon_inventor",
+    "practical_effects_specialist"
+  ],
+  "titles": {
+    "prefixes": [
+      "Moonlit",
+      "Pocket-Sized",
+      "The Bright",
+      "The Last",
+      "The Impossible",
+      "The Hidden",
+      "The Small",
+      "Neon",
+      "Cardboard",
+      "Paper",
+      "The Friendly",
+      "The Forgotten",
+      "The Amazing",
+      "The Unscheduled",
+      "The Unfinished",
+      "Velvet",
+      "Polka-Dot",
+      "Silver-Toned",
+      "The Curious",
+      "The Curious Case of",
+      "The Midnight",
+      "The Unlikely",
+      "The Starry",
+      "The Painted"
+    ],
+    "suffixes": [
+      "Signal",
+      "Hour",
+      "Weekend",
+      "Story",
+      "Window",
+      "Workshop",
+      "Broadcast",
+      "Adventure",
+      "Notebook",
+      "Rehearsal",
+      "Spotlight",
+      "Intermission",
+      "Invitation",
+      "Episode",
+      "Performance",
+      "Festival",
+      "Parade",
+      "Mystery",
+      "Showcase",
+      "Chronicle",
+      "Premiere",
+      "Channel",
+      "Riddle",
+      "Studio"
+    ]
+  },
+  "years": [
+    1975,
+    1989
+  ],
+  "archive_unlocks": {
+    "lost_channel": [
+      "cartoon_dimension",
+      "commercial_city",
+      "midnight_frequency"
+    ],
+    "static_void": [
+      "science_laboratory",
+      "music_district"
+    ]
+  },
+  "archive_categories": {
+    "channel_one": [
+      "aircheck",
+      "interview",
+      "archive_footage",
+      "documentary"
+    ],
+    "cartoon_dimension": [
+      "pilot_episode",
+      "lost_episode",
+      "vhs_cassette",
+      "special_production"
+    ],
+    "commercial_city": [
+      "commercial",
+      "commercial",
+      "aircheck",
+      "special_production"
+    ],
+    "midnight_frequency": [
+      "lost_episode",
+      "vhs_cassette",
+      "pilot_episode",
+      "special_production"
+    ],
+    "action_boulevard": [
+      "pilot_episode",
+      "vhs_cassette",
+      "special_production",
+      "archive_footage"
+    ],
+    "sports_arena": [
+      "aircheck",
+      "archive_footage",
+      "interview"
+    ],
+    "melodrama_county": [
+      "lost_episode",
+      "pilot_episode",
+      "vhs_cassette",
+      "aircheck"
+    ],
+    "science_laboratory": [
+      "documentary",
+      "documentary",
+      "archive_footage",
+      "test_pattern",
+      "interview"
+    ],
+    "sunset_frontier": [
+      "vhs_cassette",
+      "archive_footage",
+      "lost_episode"
+    ],
+    "music_district": [
+      "special_production",
+      "aircheck",
+      "interview",
+      "vhs_cassette"
+    ],
+    "lost_channel": [
+      "lost_episode",
+      "lost_episode",
+      "pilot_episode",
+      "archive_footage",
+      "vhs_cassette"
+    ],
+    "static_void": [
+      "test_pattern",
+      "test_pattern",
+      "aircheck",
+      "lost_episode"
+    ]
+  }
+}

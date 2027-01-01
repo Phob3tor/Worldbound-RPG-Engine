@@ -1,0 +1,187 @@
+{
+  "max_per_team": 3,
+  "max_per_owner": 1,
+  "max_total_per_team": 9,
+  "max_total_per_owner": 3,
+  "lifetime": "rounds",
+  "templates": [
+    {
+      "id": "sandstone_sentinel",
+      "name": "Sandstone Sentinel",
+      "description": "small original animated sandstone block guardian with carved stone contours",
+      "portrait_hint": "small original animated sandstone block guardian with carved stone contours",
+      "animation": "sand",
+      "archetype": "ancient_guardian",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.3,
+        "attack": 0.32,
+        "defense": 0.56,
+        "initiative": 0.85
+      },
+      "damage_type": "sand",
+      "basic_action": "damage",
+      "basic_power": 0.45,
+      "abilities": [],
+      "ai_priority": "control",
+      "skills": [
+        {
+          "id": "summon_skill_great_sandstone_sentinel",
+          "name": "Sandstone Sentinel Echo",
+          "description": "Bounded fictional manifestation.",
+          "target": "enemy",
+          "category": "direct",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "sand",
+          "effects": [
+            {
+              "op": "damage",
+              "power": 0.45,
+              "type": "sand"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lantern_wisp",
+      "name": "Lantern Wisp",
+      "description": "small supernatural amber glowing floating light with lantern-shaped silhouette",
+      "portrait_hint": "small supernatural amber glowing floating light with lantern-shaped silhouette",
+      "animation": "arcane",
+      "archetype": "medium",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.3,
+        "attack": 0.32,
+        "defense": 0.56,
+        "initiative": 0.85
+      },
+      "damage_type": "arcane",
+      "basic_action": "heal",
+      "basic_power": 0.085,
+      "abilities": [],
+      "ai_priority": "healing",
+      "skills": [
+        {
+          "id": "summon_skill_great_lantern_wisp",
+          "name": "Lantern Wisp Echo",
+          "description": "Bounded fictional manifestation.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "arcane",
+          "effects": [
+            {
+              "op": "heal",
+              "power": 0.085
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "relic_echo",
+      "name": "Relic Echo",
+      "description": "original translucent geometric artifact-shaped light with shimmering edge",
+      "portrait_hint": "original translucent geometric artifact-shaped light with shimmering edge",
+      "animation": "arcane",
+      "archetype": "relic_channeler",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.3,
+        "attack": 0.32,
+        "defense": 0.56,
+        "initiative": 0.85
+      },
+      "damage_type": "arcane",
+      "basic_action": "damage",
+      "basic_power": 0.45,
+      "abilities": [],
+      "ai_priority": "control",
+      "skills": [
+        {
+          "id": "summon_skill_great_relic_echo",
+          "name": "Relic Echo Echo",
+          "description": "Bounded fictional manifestation.",
+          "target": "enemy",
+          "category": "direct",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "arcane",
+          "effects": [
+            {
+              "op": "damage",
+              "power": 0.45,
+              "type": "arcane"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spirit_scribe",
+      "name": "Spirit Scribe",
+      "description": "fragments of luminous imaginary scroll constituting a nonhuman ethereal shape",
+      "portrait_hint": "fragments of luminous imaginary scroll constituting a nonhuman ethereal shape",
+      "animation": "spectral",
+      "archetype": "occult_scholar",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.3,
+        "attack": 0.32,
+        "defense": 0.56,
+        "initiative": 0.85
+      },
+      "damage_type": "spectral",
+      "basic_action": "heal",
+      "basic_power": 0.085,
+      "abilities": [],
+      "ai_priority": "healing",
+      "skills": [
+        {
+          "id": "summon_skill_great_spirit_scribe",
+          "name": "Spirit Scribe Echo",
+          "description": "Bounded fictional manifestation.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "spectral",
+          "effects": [
+            {
+              "op": "heal",
+              "power": 0.085
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

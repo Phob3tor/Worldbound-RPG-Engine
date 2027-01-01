@@ -1,0 +1,21 @@
+# Power Awakening und Charakterchronik (Engine 1.6)
+
+Beide Systeme sind optional und modulabhängig. Alte Welten, die keine Konfiguration dafür enthalten, bleiben unverändert.
+
+## Power Awakening
+
+Ascendant besitzt 24 klassenspezifische Awakening-Trees mit insgesamt 52 Pfaden und 208 Knoten. Die fünf Stufen beginnen beim latenten Zustand (Rang 1 / Level 1). Die vier weiteren Stufen werden ab Rang/Level 2/30, 3/40, 4/65 und 6/110 erreicht. Speedster und Telepath besitzen je vier, die übrigen Klassen je zwei Spezialisierungen. Die Klassenwahl bleibt unverändert. Im Charakterdossier unter Talents zeigt das Awakening-Panel Voraussetzungen, Pfadrichtung und tatsächliche Auswirkungen.
+
+Die zugrunde liegenden Knoten sind normale Knoten des bestehenden Talentgraphen. Jeder kostet einen vorhandenen Talentpunkt; es gibt keine neue Währung, separate Trainingsaufgabe oder erzwungene Entscheidung. Der erste Knoten sperrt konkurrierende Pfade derselben Klasse, die weiteren hängen jeweils am eigenen vorherigen Knoten. Ein regulärer Talent-Reset bzw. eine zulässige Rückerstattung ermöglicht eine neue Auswahl. Die normale Validierung, Kompatibilität, Kampfeffektgrenzen und die Fähigkeitenslots bleiben maßgeblich; ein Talent-Fähigkeitsunlock ergänzt den Kampfloadout nur innerhalb der bestehenden Slot-Grenze. Eine passive Fähigkeit wirkt über die vorhandenen Passiveffekte. Werte aus Traits und Attributpotenzial werden unverändert beibehalten.
+
+Ein eigenes Modul trägt in seinem Manifest unter content die Datei awakening.json ein. Die Datei enthält enabled, stages und paths. Stages besitzen id, name, name_de, description, description_de, rank und level; erste Stufe immer 1/1; weitere Stufen müssen monoton und erreichbar sein. Paths besitzen id, class_id, tree_id, name, name_de, description, description_de und milestones (Objekt: Stufen-ID → Talentknoten-ID). Die referenzierten Knoten müssen in der normalen talents.json existieren und dieselbe Klasse erlauben. Die Wurzeln einer Klasse teilen eine exclusive_group. Jede weitere Stufe setzt den vorherigen, einfach belegbaren Knoten voraus. Die mechanischen Effekte sind begrenzt; maximal zwei zusätzliche Fähigkeiten pro Pfad, keine beliebigen Regeln oder Python-Ausführung.
+
+GET /api/characters/{id}/awakening liefert aktuelle sowie erreichbare Stufe, mögliche Pfade, Knotenstatus und verbleibende Punkte. POST /api/characters/{id}/talents/allocate mit der Knoten-ID führt die normale Talentvergabe aus.
+
+## Charakterchronik
+
+Die optionale Datei chronicle.json (Manifest content.chronicle) besitzt enabled, llm_enabled und optional events als Liste erlaubter Event-IDs. Ascendant aktiviert Rekrutierung, erster Sieg, Rangaufstieg, Awakening, Kapitelabschluss, Nemesis-Sieg, persönliche Herausforderung, Kostümfreischaltung, gemeisterte Fähigkeit, Klassenmeisterschaft und bewältigte Stadtkrise.
+
+Einträge sind per Charakter auf tatsächliche beobachtete Ereignisse beschränkt und werden dedupliziert. Ein regulärer Kampf erzeugt keine beliebige narrative Zusammenfassung. Trainingskämpfe und Simulationen erzeugen keine Belohnungsereignisse. Beim Öffnen der Chronik werden nachweisbare frühere Rekrutierungs-, Sieg- und Aufstiegsdaten dargestellt; nicht gespeicherte Zeitpunkte bleiben unbekannt. Die neuen Datensätze liegen in state.history, werden exportiert/importiert und ändern weder Stats noch Belohnungen. Eine Obergrenze von 256 speziellen Einträgen verhindert unbegrenztes Wachstum.
+
+GET /api/characters/{id}/chronicle liefert die Chronik im Dossier unter History. POST /api/characters/{id}/chronicle/{event_id}/lore mit optionaler language (en/de/fr/es/it) erzeugt auf Wunsch einen einzelnen Textjob. Der Job verwendet das bestehende lokale ComfyUI-Biografieprofil und die konfigurierten LLM-Parameter, jedoch einen spezifischen Prompt mit ausschließlich eingefrorenen Fakten des ausgewählten Ereignisses. Es gibt maximal sechs gleichzeitig offene Chroniktextjobs je Account. Der Job übersteht normale Worker-Neustarts mit gespeicherter Prompt-ID. Fehler ändern keine bereits vorhandene Erzählung; erneute Generierung ist ausdrücklich möglich. Die UI kennzeichnet Mock- und Fallbacktexte. Der generierte Text ist literarische Ausschmückung, niemals Autorität über Identität, Kräfte oder Spielwerte; reale GPU-Ausgabe hängt weiterhin vom lokalen Modell ab.

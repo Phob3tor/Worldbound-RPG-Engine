@@ -1,0 +1,2568 @@
+{
+  "default_scene": "lucid_gardens",
+  "boss_tiers": {
+    "street": {
+      "label": "Remembered Encounter",
+      "rank_bonus": 0,
+      "level_bonus": 0,
+      "minions": 1,
+      "hp": 1.0,
+      "attack": 1.0,
+      "reward": 28
+    },
+    "elite": {
+      "label": "Lucid Encounter",
+      "rank_bonus": 1,
+      "level_bonus": 15,
+      "minions": 2,
+      "hp": 1.15,
+      "attack": 1.03,
+      "reward": 55
+    },
+    "legendary": {
+      "label": "Deep Dream Encounter",
+      "rank_bonus": 2,
+      "level_bonus": 35,
+      "minions": 3,
+      "hp": 1.3,
+      "attack": 1.07,
+      "reward": 95
+    }
+  },
+  "raid_modifiers": {
+    "reinforced": {
+      "name": "Stable Reflection",
+      "description": "Opponents begin with 12% additional defense.",
+      "stat": "defense",
+      "side": "B",
+      "factor": 1.12
+    },
+    "fortified": {
+      "name": "Perceived Barrier",
+      "description": "Opponents start with a 10% HP barrier.",
+      "shield": 0.1,
+      "side": "B"
+    },
+    "fast_enemy": {
+      "name": "A Borrowed Minute",
+      "description": "Opponents gain 15% initiative.",
+      "stat": "initiative",
+      "side": "B",
+      "factor": 1.15
+    },
+    "pressure": {
+      "name": "Nightmare Pressure",
+      "description": "Opponents gain 10% attack.",
+      "stat": "attack",
+      "side": "B",
+      "factor": 1.1
+    },
+    "charged": {
+      "name": "Familiar Memory",
+      "description": "Challengers begin inspired for two turns.",
+      "status": "inspired",
+      "side": "A"
+    },
+    "drained": {
+      "name": "Misplaced Clarity",
+      "description": "Challengers lose 1 opening action point.",
+      "ap": -1,
+      "side": "A"
+    },
+    "supply": {
+      "name": "Lantern Resonance",
+      "description": "Challengers start with a 10% HP barrier.",
+      "shield": 0.1,
+      "side": "A"
+    },
+    "slow_field": {
+      "name": "Unfamiliar Gravity",
+      "description": "Challengers lose 10% initiative.",
+      "stat": "initiative",
+      "side": "A",
+      "factor": 0.9
+    },
+    "exposed_enemy": {
+      "name": "Recognised Illusion",
+      "description": "Opponents begin exposed for two turns.",
+      "status": "exposed",
+      "side": "B"
+    }
+  },
+  "tower": {
+    "total": 40,
+    "set_id": "endless_descent_set",
+    "set_name": "The Endless Descent Memories",
+    "bands": [
+      [
+        "Surface Reverie",
+        "The first five landings shift between a garden and its imagined path.",
+        2,
+        6,
+        4,
+        3,
+        "normal",
+        "lucid_gardens"
+      ],
+      [
+        "Stairs in Reverse",
+        "The next five floors have a missing direction.",
+        3,
+        24,
+        5,
+        4,
+        "normal",
+        "endless_staircase"
+      ],
+      [
+        "Sea Above",
+        "Cross suspended paths while the waves rise.",
+        4,
+        45,
+        6,
+        4,
+        "hard",
+        "inverted_sea"
+      ],
+      [
+        "City of Echoes",
+        "Unstable streets repeat old encounters.",
+        5,
+        70,
+        6,
+        5,
+        "hard",
+        "forgotten_city"
+      ],
+      [
+        "The Mirror Layer",
+        "Face alternatives without confusing them for identical beings.",
+        6,
+        96,
+        7,
+        5,
+        "hard",
+        "mirror_kingdom"
+      ],
+      [
+        "The Nightmare Layer",
+        "Cooperate under unsettling fictional conditions.",
+        6,
+        126,
+        6,
+        5,
+        "expert",
+        "nightmare_depths"
+      ],
+      [
+        "The Fractured Layer",
+        "Preserve coherence across visibly shifting dream horizons.",
+        6,
+        150,
+        0,
+        5,
+        "expert",
+        "fractured_horizon"
+      ],
+      [
+        "The Last Threshold",
+        "Complete the final bounded descent.",
+        6,
+        150,
+        0,
+        5,
+        "expert",
+        "threshold"
+      ]
+    ],
+    "compositions": [
+      [
+        "lucid_architect",
+        "dreamwalker",
+        "reality_anchor",
+        "lucid_healer",
+        "dream_composer"
+      ],
+      [
+        "nightmare_weaver",
+        "shadow_hunter",
+        "nightmare_guardian",
+        "false_prophet",
+        "memory_thief"
+      ],
+      [
+        "mirror_duelist",
+        "paradoxist",
+        "time_drifter",
+        "reality_sculptor",
+        "fragmented_warrior"
+      ],
+      [
+        "dream_shepherd",
+        "imaginary_companion",
+        "emotional_conduit",
+        "memory_keeper",
+        "echo_collector"
+      ],
+      [
+        "symbolist",
+        "oneiric_alchemist",
+        "reverie_dancer",
+        "threshold_guardian",
+        "dream_cartographer",
+        "awakener"
+      ]
+    ],
+    "milestone_tokens": {
+      "5": "elite",
+      "10": "rare",
+      "15": "epic",
+      "20": "legendary",
+      "25": "legendary",
+      "30": "mythic",
+      "35": "mythic",
+      "40": "mythic"
+    },
+    "scaling": {
+      "after_floor": 30,
+      "step": 0.035,
+      "round_limit": 55,
+      "late_after": 25,
+      "late_round_limit": 70,
+      "promotion_base": 10,
+      "promotion_per_floor": 2,
+      "milestone_bonus": 20,
+      "milestone_per_floor": 1,
+      "training_bonus": 8,
+      "xp_base": 90,
+      "xp_per_floor": 5,
+      "milestone_xp": 80,
+      "early_gear_count": 1,
+      "late_gear_count": 2,
+      "gear_after_floor": 20
+    }
+  },
+  "bounty": {
+    "set_id": "dream_bounty_set",
+    "set_name": "Lost Dream Keepsakes",
+    "tiers": {
+      "street": {
+        "label": "Familiar Visitor",
+        "description": "Answer the call of an independently imagined dream visitor and gain keepsakes from the contest.",
+        "rank": [
+          2,
+          3
+        ],
+        "level": [
+          10,
+          22
+        ],
+        "size": 1,
+        "difficulty": "normal",
+        "multiplier": 1.06,
+        "round_limit": 50,
+        "promotion": 35,
+        "training": 45,
+        "xp": 180,
+        "gear_count": 1,
+        "token": "standard"
+      },
+      "veteran": {
+        "label": "Recurring Stranger",
+        "description": "Answer the call of an independently imagined dream visitor and gain keepsakes from the contest.",
+        "rank": [
+          4,
+          5
+        ],
+        "level": [
+          35,
+          58
+        ],
+        "size": 4,
+        "difficulty": "hard",
+        "multiplier": 1.1,
+        "round_limit": 60,
+        "promotion": 75,
+        "training": 95,
+        "xp": 340,
+        "gear_count": 2,
+        "token": "elite"
+      },
+      "legendary": {
+        "label": "Unwritten Legend",
+        "description": "Answer the call of an independently imagined dream visitor and gain keepsakes from the contest.",
+        "rank": [
+          6,
+          6
+        ],
+        "level": [
+          82,
+          120
+        ],
+        "size": 5,
+        "difficulty": "expert",
+        "multiplier": 1.18,
+        "round_limit": 70,
+        "promotion": 140,
+        "training": 170,
+        "xp": 650,
+        "gear_count": 2,
+        "token": "rare"
+      }
+    },
+    "adjectives": [
+      "Silent",
+      "Unwritten",
+      "Pale",
+      "Familiar",
+      "Forgotten",
+      "Inverted",
+      "Liminal",
+      "Luminous",
+      "Patient",
+      "Distant",
+      "Nameless",
+      "Lovelorn"
+    ],
+    "nouns": [
+      "Guest",
+      "Echo",
+      "Passenger",
+      "Mirror",
+      "Keeper",
+      "Symbol",
+      "Wanderer",
+      "Guide",
+      "Visitor",
+      "Listener",
+      "Witness",
+      "Shape"
+    ],
+    "backgrounds": [
+      "lucid_gardens",
+      "endless_hallway",
+      "forgotten_city",
+      "inverted_sea",
+      "clockless_district",
+      "childhood_echo",
+      "midnight_carnival",
+      "silent_school",
+      "floating_isles",
+      "mirror_kingdom",
+      "pale_forest",
+      "impossible_library",
+      "house_without_end",
+      "fractured_horizon",
+      "nightmare_depths",
+      "threshold"
+    ],
+    "lead_classes": [
+      "dreamwalker",
+      "shadow_hunter",
+      "mirror_duelist",
+      "nightmare_guardian",
+      "awakener",
+      "somnambulist"
+    ]
+  },
+  "expeditions": [
+    {
+      "id": "garden_path",
+      "name": "A Path of Petals",
+      "description": "Follow a newly blooming path to collect harmless dream materials.",
+      "background": "lucid_gardens",
+      "kind": "garden_path",
+      "seconds": 600,
+      "rank": 1,
+      "level": 1,
+      "size": 1,
+      "reward": {
+        "promotion": 3,
+        "training": 5,
+        "materials": {
+          "memory_dust": 2,
+          "lucid_shards": 2
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "school_register",
+      "name": "The Empty Register",
+      "description": "Read the fictional names in a classroom register before the writing disappears.",
+      "background": "silent_school",
+      "kind": "school_register",
+      "seconds": 900,
+      "rank": 1,
+      "level": 8,
+      "size": 1,
+      "reward": {
+        "promotion": 5,
+        "training": 9,
+        "materials": {
+          "lucid_shards": 2,
+          "symbolic_thread": 2
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "echo_post",
+      "name": "A Letter Across Memory",
+      "description": "Deliver an invented letter to its imaginary recipient.",
+      "background": "childhood_echo",
+      "kind": "echo_post",
+      "seconds": 1200,
+      "rank": 2,
+      "level": 15,
+      "size": 1,
+      "reward": {
+        "promotion": 7,
+        "training": 13,
+        "materials": {
+          "symbolic_thread": 2,
+          "dream_glass": 2
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "librarian_errand",
+      "name": "Index of Elsewhere",
+      "description": "Gather blank pages for the archivist.",
+      "background": "impossible_library",
+      "kind": "librarian_errand",
+      "seconds": 1800,
+      "rank": 2,
+      "level": 22,
+      "size": 1,
+      "reward": {
+        "promotion": 9,
+        "training": 17,
+        "materials": {
+          "dream_glass": 3,
+          "reverie_petals": 3
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "tide_mapping",
+      "name": "Cartography Above Water",
+      "description": "Map a route through the ocean hung overhead.",
+      "background": "inverted_sea",
+      "kind": "tide_mapping",
+      "seconds": 2400,
+      "rank": 3,
+      "level": 29,
+      "size": 2,
+      "reward": {
+        "promotion": 11,
+        "training": 21,
+        "materials": {
+          "reverie_petals": 3,
+          "night_ink": 3
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "mirror_kin",
+      "name": "Across the Glass",
+      "description": "Hear an alternate account from reflected citizens.",
+      "background": "mirror_kingdom",
+      "kind": "mirror_kin",
+      "seconds": 3600,
+      "rank": 3,
+      "level": 36,
+      "size": 2,
+      "reward": {
+        "promotion": 13,
+        "training": 25,
+        "materials": {
+          "night_ink": 3,
+          "dream_silk": 3
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "carnival_bell",
+      "name": "The Bell Route",
+      "description": "Follow the festival bells and return a forgotten invitation.",
+      "background": "midnight_carnival",
+      "kind": "carnival_bell",
+      "seconds": 5400,
+      "rank": 4,
+      "level": 43,
+      "size": 2,
+      "reward": {
+        "promotion": 15,
+        "training": 29,
+        "materials": {
+          "dream_silk": 4,
+          "echo_stone": 4
+        },
+        "tokens": {
+          "standard": 1
+        }
+      }
+    },
+    {
+      "id": "train_ticket",
+      "name": "A Ticket for Yesterday",
+      "description": "Ride an impossible train for a bounded journey.",
+      "background": "destinationless_train",
+      "kind": "train_ticket",
+      "seconds": 7200,
+      "rank": 4,
+      "level": 50,
+      "size": 2,
+      "reward": {
+        "promotion": 17,
+        "training": 33,
+        "materials": {
+          "echo_stone": 4,
+          "silver_moonlight": 4
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "forest_whispers",
+      "name": "A Name in the Forest",
+      "description": "Recover the lost name from an abstract lantern tree.",
+      "background": "pale_forest",
+      "kind": "forest_whispers",
+      "seconds": 10800,
+      "rank": 5,
+      "level": 57,
+      "size": 3,
+      "reward": {
+        "promotion": 19,
+        "training": 37,
+        "materials": {
+          "silver_moonlight": 4,
+          "impossible_keys": 4
+        },
+        "tokens": {
+          "standard": 1
+        }
+      }
+    },
+    {
+      "id": "island_harbor",
+      "name": "The Drifting Harbour",
+      "description": "Help the floating hamlet reattach its paths.",
+      "background": "floating_isles",
+      "kind": "island_harbor",
+      "seconds": 14400,
+      "rank": 5,
+      "level": 64,
+      "size": 3,
+      "reward": {
+        "promotion": 21,
+        "training": 41,
+        "materials": {
+          "impossible_keys": 5,
+          "remembered_light": 5
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "fractured_search",
+      "name": "Gathering the Horizon",
+      "description": "Catalogue a seam between two fictional realities.",
+      "background": "fractured_horizon",
+      "kind": "fractured_search",
+      "seconds": 21600,
+      "rank": 6,
+      "level": 71,
+      "size": 3,
+      "reward": {
+        "promotion": 23,
+        "training": 45,
+        "materials": {
+          "remembered_light": 5,
+          "threshold_fragments": 5
+        },
+        "tokens": {
+          "standard": 1
+        }
+      }
+    },
+    {
+      "id": "threshold_wait",
+      "name": "Awaiting Another Morning",
+      "description": "Watch the shared border while the dream circles negotiate.",
+      "background": "threshold",
+      "kind": "threshold_wait",
+      "seconds": 43200,
+      "rank": 6,
+      "level": 78,
+      "size": 3,
+      "reward": {
+        "promotion": 25,
+        "training": 49,
+        "materials": {
+          "threshold_fragments": 5,
+          "memory_dust": 5
+        },
+        "tokens": {}
+      }
+    }
+  ],
+  "challenges": {
+    "limited_name": "Ordinary Dream Trial",
+    "limited_description": "Complete a bounded trial with the featured limitations.",
+    "allegiance_name": "Shared Origin Trial",
+    "allegiance_description": "Include at least two individuals from the featured existence form.",
+    "daily": {
+      "rank": 4,
+      "level": 40,
+      "size": 3,
+      "difficulty": "hard",
+      "round_limit": 65,
+      "strong_resistance": 0.52,
+      "weak_resistance": -0.22,
+      "reward": {
+        "promotion": 85,
+        "training": 105,
+        "xp": 350,
+        "gear_count": 2,
+        "tokens": {
+          "elite": 1
+        },
+        "materials": {
+          "symbolic_thread": 3,
+          "dream_glass": 3
+        }
+      }
+    },
+    "weekly": {
+      "limited": {
+        "rank": 3,
+        "level": 28,
+        "size": 3,
+        "difficulty": "hard",
+        "restriction": {
+          "max_rank": 4
+        }
+      },
+      "allegiance": {
+        "rank": 4,
+        "level": 42,
+        "size": 4,
+        "difficulty": "hard",
+        "restriction": {
+          "min_faction": 2
+        }
+      },
+      "round_limit": 70,
+      "reward": {
+        "promotion": 110,
+        "training": 145,
+        "xp": 550,
+        "gear_count": 2,
+        "tokens": {
+          "rare": 1
+        },
+        "materials": {
+          "reverie_petals": 4,
+          "night_ink": 4
+        }
+      },
+      "rotations": {
+        "limited": [
+          {
+            "name": "Quiet Reverie",
+            "description": "Win with characters of no more than four stars.",
+            "restriction": {
+              "max_rank": 4
+            }
+          },
+          {
+            "name": "Ordinary Logic",
+            "description": "Win without Lucid Architects.",
+            "restriction": {
+              "excluded_classes": [
+                "lucid_architect"
+              ]
+            }
+          },
+          {
+            "name": "Mixed Dream",
+            "description": "Use three different existence forms.",
+            "restriction": {
+              "min_distinct_factions": 3
+            }
+          }
+        ],
+        "allegiance": [
+          {
+            "name": "Shared Origin",
+            "description": "Include at least two members of the featured form.",
+            "restriction": {
+              "min_faction": 2,
+              "featured_faction": true
+            }
+          },
+          {
+            "name": "Bounded Clarity",
+            "description": "Include the featured form and use rank five or less.",
+            "restriction": {
+              "min_faction": 2,
+              "featured_faction": true,
+              "max_rank": 5
+            }
+          },
+          {
+            "name": "All the Different Stories",
+            "description": "Use at least three different forms.",
+            "restriction": {
+              "min_distinct_factions": 3
+            }
+          }
+        ]
+      }
+    }
+  },
+  "quests": {
+    "daily_groups": [
+      [
+        {
+          "id": "daily_0_0",
+          "name": "Dream Notice: Dream encounters won",
+          "metric": "wins",
+          "target": 2,
+          "label": "Dream encounters won",
+          "reward": {
+            "promotion": 3,
+            "training": 8,
+            "materials": {
+              "memory_dust": 1,
+              "lucid_shards": 1
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "daily_0_1",
+          "name": "Dream Notice: Lucid Arena victories",
+          "metric": "arena",
+          "target": 2,
+          "label": "Lucid Arena victories",
+          "reward": {
+            "promotion": 5,
+            "training": 8,
+            "materials": {
+              "lucid_shards": 2,
+              "symbolic_thread": 2
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "daily_0_2",
+          "name": "Dream Notice: Waking World victories",
+          "metric": "campaign",
+          "target": 1,
+          "label": "Waking World victories",
+          "reward": {
+            "promotion": 7,
+            "training": 8,
+            "materials": {
+              "symbolic_thread": 3,
+              "dream_glass": 3
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ],
+      [
+        {
+          "id": "daily_1_0",
+          "name": "Dream Notice: Dream opponents defeated",
+          "metric": "kills",
+          "target": 4,
+          "label": "Dream opponents defeated",
+          "reward": {
+            "promotion": 3,
+            "training": 12,
+            "materials": {
+              "lucid_shards": 2,
+              "symbolic_thread": 2
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "daily_1_1",
+          "name": "Dream Notice: Abstract dream damage",
+          "metric": "damage",
+          "target": 700,
+          "label": "Abstract dream damage",
+          "reward": {
+            "promotion": 5,
+            "training": 12,
+            "materials": {
+              "symbolic_thread": 3,
+              "dream_glass": 3
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "daily_1_2",
+          "name": "Dream Notice: Dream stability recovery",
+          "metric": "healing",
+          "target": 250,
+          "label": "Dream stability recovery",
+          "reward": {
+            "promotion": 7,
+            "training": 12,
+            "materials": {
+              "dream_glass": 1,
+              "reverie_petals": 1
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ],
+      [
+        {
+          "id": "daily_2_0",
+          "name": "Dream Notice: Dream abilities activated",
+          "metric": "uses",
+          "target": 7,
+          "label": "Dream abilities activated",
+          "reward": {
+            "promotion": 3,
+            "training": 16,
+            "materials": {
+              "symbolic_thread": 3,
+              "dream_glass": 3
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "daily_2_1",
+          "name": "Dream Notice: Keepsakes discovered",
+          "metric": "loot",
+          "target": 2,
+          "label": "Keepsakes discovered",
+          "reward": {
+            "promotion": 5,
+            "training": 16,
+            "materials": {
+              "dream_glass": 1,
+              "reverie_petals": 1
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "daily_2_2",
+          "name": "Dream Notice: Challenging dream encounters",
+          "metric": "hard",
+          "target": 1,
+          "label": "Challenging dream encounters",
+          "reward": {
+            "promotion": 7,
+            "training": 16,
+            "materials": {
+              "reverie_petals": 2,
+              "night_ink": 2
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ]
+    ],
+    "weekly_groups": [
+      [
+        {
+          "id": "weekly_0_0",
+          "name": "Weekly Reverie: Shared dreams completed",
+          "metric": "wins",
+          "target": 12,
+          "label": "Shared dreams completed",
+          "reward": {
+            "promotion": 25,
+            "training": 35,
+            "materials": {
+              "memory_dust": 1,
+              "lucid_shards": 1
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "weekly_0_1",
+          "name": "Weekly Reverie: Campaign memories recovered",
+          "metric": "campaign",
+          "target": 5,
+          "label": "Campaign memories recovered",
+          "reward": {
+            "promotion": 27,
+            "training": 35,
+            "materials": {
+              "lucid_shards": 2,
+              "symbolic_thread": 2
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "weekly_0_2",
+          "name": "Weekly Reverie: Unique nightmares challenged",
+          "metric": "boss",
+          "target": 2,
+          "label": "Unique nightmares challenged",
+          "reward": {
+            "promotion": 29,
+            "training": 35,
+            "materials": {
+              "symbolic_thread": 3,
+              "dream_glass": 3
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        }
+      ],
+      [
+        {
+          "id": "weekly_1_0",
+          "name": "Weekly Reverie: Lucid Arena victories",
+          "metric": "arena",
+          "target": 8,
+          "label": "Lucid Arena victories",
+          "reward": {
+            "promotion": 25,
+            "training": 39,
+            "materials": {
+              "lucid_shards": 2,
+              "symbolic_thread": 2
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "weekly_1_1",
+          "name": "Weekly Reverie: Collective Nightmares completed",
+          "metric": "raid",
+          "target": 1,
+          "label": "Collective Nightmares completed",
+          "reward": {
+            "promotion": 27,
+            "training": 39,
+            "materials": {
+              "symbolic_thread": 3,
+              "dream_glass": 3
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "weekly_1_2",
+          "name": "Weekly Reverie: Recurring challenges won",
+          "metric": "survival",
+          "target": 3,
+          "label": "Recurring challenges won",
+          "reward": {
+            "promotion": 29,
+            "training": 39,
+            "materials": {
+              "dream_glass": 1,
+              "reverie_petals": 1
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        }
+      ],
+      [
+        {
+          "id": "weekly_2_0",
+          "name": "Weekly Reverie: Endless Descent victories",
+          "metric": "tower",
+          "target": 3,
+          "label": "Endless Descent victories",
+          "reward": {
+            "promotion": 25,
+            "training": 43,
+            "materials": {
+              "symbolic_thread": 3,
+              "dream_glass": 3
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "weekly_2_1",
+          "name": "Weekly Reverie: Opponents in dream trials defeated",
+          "metric": "kills",
+          "target": 35,
+          "label": "Opponents in dream trials defeated",
+          "reward": {
+            "promotion": 27,
+            "training": 43,
+            "materials": {
+              "dream_glass": 1,
+              "reverie_petals": 1
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "weekly_2_2",
+          "name": "Weekly Reverie: Dream abilities activated",
+          "metric": "uses",
+          "target": 45,
+          "label": "Dream abilities activated",
+          "reward": {
+            "promotion": 29,
+            "training": 43,
+            "materials": {
+              "reverie_petals": 2,
+              "night_ink": 2
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        }
+      ]
+    ],
+    "achievements": [
+      {
+        "id": "dream_achievement_0",
+        "name": "An Imagined Friend",
+        "metric": "roster",
+        "target": 1,
+        "label": "Roster",
+        "category": "Collection",
+        "reward": {
+          "promotion": 10,
+          "training": 10,
+          "materials": {
+            "memory_dust": 1,
+            "lucid_shards": 1
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 2
+        }
+      },
+      {
+        "id": "dream_achievement_1",
+        "name": "A Growing Sanctuary",
+        "metric": "roster",
+        "target": 10,
+        "label": "Roster",
+        "category": "Collection",
+        "reward": {
+          "promotion": 15,
+          "training": 14,
+          "materials": {
+            "lucid_shards": 2,
+            "symbolic_thread": 2
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 2
+        }
+      },
+      {
+        "id": "dream_achievement_2",
+        "name": "Different Ways of Dreaming",
+        "metric": "classes",
+        "target": 12,
+        "label": "Classes",
+        "category": "Collection",
+        "reward": {
+          "promotion": 20,
+          "training": 18,
+          "materials": {
+            "symbolic_thread": 3,
+            "dream_glass": 3
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 2
+        }
+      },
+      {
+        "id": "dream_achievement_3",
+        "name": "A Face Remembered",
+        "metric": "generated",
+        "target": 10,
+        "label": "Generated",
+        "category": "Collection",
+        "reward": {
+          "promotion": 25,
+          "training": 22,
+          "materials": {
+            "dream_glass": 1,
+            "reverie_petals": 1
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 2
+        }
+      },
+      {
+        "id": "dream_achievement_4",
+        "name": "The Threshold’s Story",
+        "metric": "campaign_clear",
+        "target": 50,
+        "label": "Campaign clear",
+        "category": "Collection",
+        "reward": {
+          "promotion": 30,
+          "training": 26,
+          "materials": {
+            "reverie_petals": 2,
+            "night_ink": 2
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        }
+      },
+      {
+        "id": "dream_achievement_5",
+        "name": "A Hundred Shared Dreams",
+        "metric": "wins",
+        "target": 100,
+        "label": "Wins",
+        "category": "Progression",
+        "reward": {
+          "promotion": 35,
+          "training": 30,
+          "materials": {
+            "night_ink": 3,
+            "dream_silk": 3
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        }
+      },
+      {
+        "id": "dream_achievement_6",
+        "name": "Keepers of the Lost Dreams",
+        "metric": "boss_clear",
+        "target": 8,
+        "label": "Boss clear",
+        "category": "Progression",
+        "reward": {
+          "promotion": 40,
+          "training": 34,
+          "materials": {
+            "dream_silk": 1,
+            "echo_stone": 1
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        }
+      },
+      {
+        "id": "dream_achievement_7",
+        "name": "Collective Nightmares",
+        "metric": "raid_clear",
+        "target": 8,
+        "label": "Raid clear",
+        "category": "Progression",
+        "reward": {
+          "promotion": 45,
+          "training": 38,
+          "materials": {
+            "echo_stone": 2,
+            "silver_moonlight": 2
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        }
+      },
+      {
+        "id": "dream_achievement_8",
+        "name": "A Descent Without End",
+        "metric": "tower_floor",
+        "target": 40,
+        "label": "Tower floor",
+        "category": "Progression",
+        "reward": {
+          "promotion": 50,
+          "training": 42,
+          "materials": {
+            "silver_moonlight": 3,
+            "impossible_keys": 3
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 4
+        }
+      },
+      {
+        "id": "dream_achievement_9",
+        "name": "Routes Beyond Waking",
+        "metric": "expedition_claims",
+        "target": 20,
+        "label": "Expedition claims",
+        "category": "Progression",
+        "reward": {
+          "promotion": 55,
+          "training": 46,
+          "materials": {
+            "impossible_keys": 1,
+            "remembered_light": 1
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 4
+        }
+      },
+      {
+        "id": "dream_achievement_10",
+        "name": "Dream Master",
+        "metric": "max_level",
+        "target": 75,
+        "label": "Max level",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 60,
+          "training": 50,
+          "materials": {
+            "remembered_light": 2,
+            "threshold_fragments": 2
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 4
+        }
+      },
+      {
+        "id": "dream_achievement_11",
+        "name": "Mythical Presence",
+        "metric": "max_rank",
+        "target": 6,
+        "label": "Max rank",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 65,
+          "training": 54,
+          "materials": {
+            "threshold_fragments": 3,
+            "memory_dust": 3
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 4
+        }
+      },
+      {
+        "id": "dream_achievement_12",
+        "name": "Evolving Dreams",
+        "metric": "promotions",
+        "target": 15,
+        "label": "Promotions",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 70,
+          "training": 58,
+          "materials": {
+            "memory_dust": 1,
+            "lucid_shards": 1
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 5
+        }
+      },
+      {
+        "id": "dream_achievement_13",
+        "name": "Lucid Expertise",
+        "metric": "talent_max",
+        "target": 3,
+        "label": "Talent max",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 75,
+          "training": 62,
+          "materials": {
+            "lucid_shards": 2,
+            "symbolic_thread": 2
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 5
+        }
+      },
+      {
+        "id": "dream_achievement_14",
+        "name": "Memory Restorer",
+        "metric": "gear_upgrade",
+        "target": 10,
+        "label": "Gear upgrade",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 80,
+          "training": 66,
+          "materials": {
+            "symbolic_thread": 3,
+            "dream_glass": 3
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 5
+        }
+      },
+      {
+        "id": "dream_achievement_15",
+        "name": "Coherent Memories",
+        "metric": "set_pieces",
+        "target": 3,
+        "label": "Set pieces",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 85,
+          "training": 70,
+          "materials": {
+            "dream_glass": 1,
+            "reverie_petals": 1
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 5
+        }
+      }
+    ],
+    "login_rewards": [
+      {
+        "promotion": 0,
+        "training": 8,
+        "materials": {
+          "memory_dust": 1,
+          "lucid_shards": 1
+        },
+        "tokens": {
+          "standard": 1
+        },
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 2,
+        "training": 10,
+        "materials": {
+          "lucid_shards": 2,
+          "symbolic_thread": 2
+        },
+        "tokens": {},
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 4,
+        "training": 12,
+        "materials": {
+          "symbolic_thread": 3,
+          "dream_glass": 3
+        },
+        "tokens": {
+          "standard": 1
+        },
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 6,
+        "training": 14,
+        "materials": {
+          "dream_glass": 1,
+          "reverie_petals": 1
+        },
+        "tokens": {},
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 8,
+        "training": 16,
+        "materials": {
+          "reverie_petals": 2,
+          "night_ink": 2
+        },
+        "tokens": {
+          "standard": 1
+        },
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 10,
+        "training": 18,
+        "materials": {
+          "night_ink": 3,
+          "dream_silk": 3
+        },
+        "tokens": {},
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 12,
+        "training": 20,
+        "materials": {
+          "dream_silk": 1,
+          "echo_stone": 1
+        },
+        "tokens": {
+          "elite": 1
+        },
+        "gear_specs": [],
+        "farm_marks": 2
+      }
+    ],
+    "rotation_salt": "the-dreaming-beyond-waking"
+  },
+  "enabled_modes": [
+    "arena",
+    "roster",
+    "sandbox",
+    "training",
+    "campaign",
+    "survival",
+    "scenario",
+    "boss",
+    "raid",
+    "tower",
+    "bounty",
+    "daily_boss",
+    "weekly_challenge"
+  ],
+  "scene_conditions": {},
+  "relationships": {
+    "labels": {
+      "Acquaintances": "Familiar Strangers",
+      "Friends": "Dream Companions",
+      "Rivals": "Recurring Rivals",
+      "Teammates": "Shared Dreamers"
+    },
+    "contexts": [
+      {
+        "id": "travel",
+        "name": "Shared Dream Memory"
+      },
+      {
+        "id": "old_treaty",
+        "name": "Shared Threshold Accord"
+      },
+      {
+        "id": "friends",
+        "name": "Dream Companions"
+      },
+      {
+        "id": "rivals",
+        "name": "Recurring Dream Rivalry"
+      },
+      {
+        "id": "mentor",
+        "name": "Lucid Mentor"
+      },
+      {
+        "id": "shared_lore",
+        "name": "Shared Memory Archive"
+      },
+      {
+        "id": "homeland",
+        "name": "Remembered Sanctuary"
+      },
+      {
+        "id": "expedition",
+        "name": "Dream Journey"
+      },
+      {
+        "id": "symbol_resonance",
+        "name": "Symbol Resonance"
+      },
+      {
+        "id": "shared_nightmare",
+        "name": "Shared Nightmare Experience"
+      },
+      {
+        "id": "emotion_compatibility",
+        "name": "Emotional Compatibility"
+      }
+    ],
+    "bonuses": {
+      "Friends": {
+        "defense": 0.025,
+        "status_resistance": 0.03
+      },
+      "Rivals": {
+        "attack": 0.03
+      },
+      "Teammates": {
+        "initiative": 0.02
+      }
+    },
+    "training_routes": [
+      "echo_post",
+      "librarian_errand"
+    ]
+  },
+  "time_states": {
+    "enabled": true,
+    "states": [
+      {
+        "id": "surface_dream",
+        "name": "Surface Dream",
+        "mods": {
+          "accuracy": 0.015
+        },
+        "resource_regen": {
+          "stability": 1
+        }
+      },
+      {
+        "id": "deep_dream",
+        "name": "Deep Dream",
+        "mods": {
+          "status_accuracy": 0.025
+        },
+        "resource_regen": {
+          "lucidity": 1
+        }
+      },
+      {
+        "id": "fractured_dream",
+        "name": "Fractured Dream",
+        "mods": {
+          "initiative": -0.015
+        },
+        "species": {
+          "fractured": {
+            "mods": {
+              "initiative": 0.04
+            }
+          }
+        }
+      },
+      {
+        "id": "nightmare_layer",
+        "name": "Nightmare Layer",
+        "mods": {
+          "status_resistance": -0.025
+        },
+        "species": {
+          "nightmares": {
+            "mods": {
+              "status_resistance": 0.05
+            }
+          }
+        }
+      },
+      {
+        "id": "lucid_layer",
+        "name": "Lucid Layer",
+        "mods": {
+          "accuracy": 0.025
+        },
+        "resource_regen": {
+          "lucidity": 1
+        }
+      },
+      {
+        "id": "threshold",
+        "name": "Threshold",
+        "mods": {
+          "initiative": 0.015
+        },
+        "resource_regen": {
+          "reminiscence": 1
+        }
+      }
+    ],
+    "scene_states": {
+      "lucid_gardens": [
+        "surface_dream",
+        "lucid_layer"
+      ],
+      "endless_hallway": [
+        "surface_dream",
+        "lucid_layer"
+      ],
+      "forgotten_city": [
+        "surface_dream",
+        "lucid_layer"
+      ],
+      "inverted_sea": [
+        "surface_dream",
+        "lucid_layer"
+      ],
+      "clockless_district": [
+        "surface_dream",
+        "lucid_layer"
+      ],
+      "childhood_echo": [
+        "surface_dream",
+        "lucid_layer"
+      ],
+      "midnight_carnival": [
+        "deep_dream",
+        "lucid_layer"
+      ],
+      "silent_school": [
+        "deep_dream",
+        "lucid_layer"
+      ],
+      "floating_isles": [
+        "deep_dream",
+        "lucid_layer"
+      ],
+      "mirror_kingdom": [
+        "deep_dream",
+        "lucid_layer"
+      ],
+      "pale_forest": [
+        "deep_dream",
+        "lucid_layer"
+      ],
+      "impossible_library": [
+        "deep_dream",
+        "lucid_layer"
+      ],
+      "house_without_end": [
+        "deep_dream",
+        "lucid_layer"
+      ],
+      "fractured_horizon": [
+        "fractured_dream",
+        "nightmare_layer"
+      ],
+      "nightmare_depths": [
+        "fractured_dream",
+        "nightmare_layer"
+      ],
+      "threshold": [
+        "threshold",
+        "deep_dream"
+      ],
+      "endless_staircase": [
+        "threshold",
+        "deep_dream"
+      ],
+      "empty_hotel": [
+        "threshold",
+        "deep_dream"
+      ],
+      "destinationless_train": [
+        "threshold",
+        "deep_dream"
+      ],
+      "mirror_rooms": [
+        "threshold",
+        "deep_dream"
+      ],
+      "forgotten_names_forest": [
+        "threshold",
+        "deep_dream"
+      ],
+      "silent_playground": [
+        "threshold",
+        "deep_dream"
+      ],
+      "unwritten_books": [
+        "threshold",
+        "deep_dream"
+      ],
+      "false_awakening_house": [
+        "threshold",
+        "deep_dream"
+      ]
+    }
+  },
+  "duels": {
+    "enabled": true,
+    "bounty_slots": [],
+    "weekly_slots": []
+  },
+  "nemesis": {
+    "enabled": true,
+    "max_rivals": 8,
+    "max_stage": 5,
+    "background": "endless_hallway",
+    "rank": 1,
+    "level": 1,
+    "stage_levels": 3,
+    "ally_count": 1,
+    "alias_prefixes": [
+      "Silent",
+      "Unwritten",
+      "Pale",
+      "Familiar",
+      "Forgotten",
+      "Inverted",
+      "Liminal",
+      "Luminous",
+      "Patient",
+      "Distant",
+      "Nameless",
+      "Lovelorn"
+    ],
+    "alias_suffixes": [
+      "Guest",
+      "Echo",
+      "Passenger",
+      "Mirror",
+      "Keeper",
+      "Symbol",
+      "Wanderer",
+      "Guide",
+      "Visitor",
+      "Listener",
+      "Witness",
+      "Shape"
+    ],
+    "reward": {
+      "promotion": 15,
+      "training": 20,
+      "xp": 70,
+      "materials": {
+        "memory_dust": 3,
+        "lucid_shards": 3
+      },
+      "tokens": {}
+    },
+    "portrait_hint": "Explicit original dream identity; retain morphology and separate symbolic features, cinematic surrealism.",
+    "story_hint": "A familiar rival returns to a different dream, retaining their original name and distinct identity."
+  },
+  "crises": {
+    "enabled": true,
+    "max_active": 3,
+    "max_stages": 4,
+    "templates": [
+      {
+        "id": "crisis_lucid_gardens",
+        "name": "The Lucid Gardens: A Contradiction",
+        "description": "Paths grow into branches; the Order teaches that choosing a path need not erase the others.",
+        "stages": [
+          {
+            "id": "lucid_gardens_witness",
+            "name": "A Familiar Witness",
+            "description": "Hear an incompatible account of this place.",
+            "scenes": [
+              "lucid_gardens"
+            ],
+            "rank": 1,
+            "level": 2,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "lucid_gardens_return",
+            "name": "An Unfamiliar Return",
+            "description": "Help preserve the path without forcing a single account.",
+            "scenes": [
+              "lucid_gardens",
+              "endless_hallway"
+            ],
+            "rank": 1,
+            "level": 5,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 15,
+          "training": 20,
+          "xp": 120,
+          "materials": {
+            "memory_dust": 3,
+            "lucid_shards": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_endless_hallway",
+        "name": "The Endless Hallway: A Contradiction",
+        "description": "Doors slide between identical walls; a handwritten number is more reliable than distance.",
+        "stages": [
+          {
+            "id": "endless_hallway_witness",
+            "name": "A Familiar Witness",
+            "description": "Hear an incompatible account of this place.",
+            "scenes": [
+              "endless_hallway"
+            ],
+            "rank": 1,
+            "level": 5,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "endless_hallway_return",
+            "name": "An Unfamiliar Return",
+            "description": "Help preserve the path without forcing a single account.",
+            "scenes": [
+              "endless_hallway",
+              "forgotten_city"
+            ],
+            "rank": 1,
+            "level": 8,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 16,
+          "training": 23,
+          "xp": 132,
+          "materials": {
+            "lucid_shards": 3,
+            "symbolic_thread": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_forgotten_city",
+        "name": "The Forgotten City: A Contradiction",
+        "description": "An empty tram once carried the names now falling from rain-soaked signs.",
+        "stages": [
+          {
+            "id": "forgotten_city_witness",
+            "name": "A Familiar Witness",
+            "description": "Hear an incompatible account of this place.",
+            "scenes": [
+              "forgotten_city"
+            ],
+            "rank": 1,
+            "level": 8,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "forgotten_city_return",
+            "name": "An Unfamiliar Return",
+            "description": "Help preserve the path without forcing a single account.",
+            "scenes": [
+              "forgotten_city",
+              "inverted_sea"
+            ],
+            "rank": 1,
+            "level": 11,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 17,
+          "training": 26,
+          "xp": 144,
+          "materials": {
+            "symbolic_thread": 3,
+            "dream_glass": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_inverted_sea",
+        "name": "The Inverted Sea: A Contradiction",
+        "description": "An ocean hangs over the sky and its tides pull reflections, not boats.",
+        "stages": [
+          {
+            "id": "inverted_sea_witness",
+            "name": "A Familiar Witness",
+            "description": "Hear an incompatible account of this place.",
+            "scenes": [
+              "inverted_sea"
+            ],
+            "rank": 1,
+            "level": 11,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "inverted_sea_return",
+            "name": "An Unfamiliar Return",
+            "description": "Help preserve the path without forcing a single account.",
+            "scenes": [
+              "inverted_sea",
+              "clockless_district"
+            ],
+            "rank": 1,
+            "level": 14,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 18,
+          "training": 29,
+          "xp": 156,
+          "materials": {
+            "dream_glass": 3,
+            "reverie_petals": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_clockless_district",
+        "name": "The Clockless District: A Contradiction",
+        "description": "Yesterday and tomorrow share one railway platform, but arrivals must still take turns.",
+        "stages": [
+          {
+            "id": "clockless_district_witness",
+            "name": "A Familiar Witness",
+            "description": "Hear an incompatible account of this place.",
+            "scenes": [
+              "clockless_district"
+            ],
+            "rank": 2,
+            "level": 14,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "clockless_district_return",
+            "name": "An Unfamiliar Return",
+            "description": "Help preserve the path without forcing a single account.",
+            "scenes": [
+              "clockless_district",
+              "childhood_echo"
+            ],
+            "rank": 2,
+            "level": 17,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 19,
+          "training": 32,
+          "xp": 168,
+          "materials": {
+            "reverie_petals": 3,
+            "night_ink": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_childhood_echo",
+        "name": "The Childhood Echo: A Contradiction",
+        "description": "Warm invented memories shelter companions whose original dreamers have disappeared.",
+        "stages": [
+          {
+            "id": "childhood_echo_witness",
+            "name": "A Familiar Witness",
+            "description": "Hear an incompatible account of this place.",
+            "scenes": [
+              "childhood_echo"
+            ],
+            "rank": 2,
+            "level": 17,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "childhood_echo_return",
+            "name": "An Unfamiliar Return",
+            "description": "Help preserve the path without forcing a single account.",
+            "scenes": [
+              "childhood_echo",
+              "midnight_carnival"
+            ],
+            "rank": 2,
+            "level": 20,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 20,
+          "training": 35,
+          "xp": 180,
+          "materials": {
+            "night_ink": 3,
+            "dream_silk": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_midnight_carnival",
+        "name": "The Midnight Carnival: A Contradiction",
+        "description": "The sign says the carnival closed yesterday, yet bells call to an audience that has not arrived.",
+        "stages": [
+          {
+            "id": "midnight_carnival_witness",
+            "name": "A Familiar Witness",
+            "description": "Hear an incompatible account of this place.",
+            "scenes": [
+              "midnight_carnival"
+            ],
+            "rank": 2,
+            "level": 20,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "midnight_carnival_return",
+            "name": "An Unfamiliar Return",
+            "description": "Help preserve the path without forcing a single account.",
+            "scenes": [
+              "midnight_carnival",
+              "silent_school"
+            ],
+            "rank": 2,
+            "level": 23,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 21,
+          "training": 38,
+          "xp": 192,
+          "materials": {
+            "dream_silk": 3,
+            "echo_stone": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_silent_school",
+        "name": "The Silent School: A Contradiction",
+        "description": "Every classroom remembers a different lesson; the chalk cannot make a sound.",
+        "stages": [
+          {
+            "id": "silent_school_witness",
+            "name": "A Familiar Witness",
+            "description": "Hear an incompatible account of this place.",
+            "scenes": [
+              "silent_school"
+            ],
+            "rank": 2,
+            "level": 23,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "silent_school_return",
+            "name": "An Unfamiliar Return",
+            "description": "Help preserve the path without forcing a single account.",
+            "scenes": [
+              "silent_school",
+              "floating_isles"
+            ],
+            "rank": 2,
+            "level": 26,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 22,
+          "training": 41,
+          "xp": 204,
+          "materials": {
+            "echo_stone": 3,
+            "silver_moonlight": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_floating_isles",
+        "name": "The Floating Isles: A Contradiction",
+        "description": "Fragments of gardens and houses drift over a silver expanse; there is no fixed floor.",
+        "stages": [
+          {
+            "id": "floating_isles_witness",
+            "name": "A Familiar Witness",
+            "description": "Hear an incompatible account of this place.",
+            "scenes": [
+              "floating_isles"
+            ],
+            "rank": 3,
+            "level": 26,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "floating_isles_return",
+            "name": "An Unfamiliar Return",
+            "description": "Help preserve the path without forcing a single account.",
+            "scenes": [
+              "floating_isles",
+              "mirror_kingdom"
+            ],
+            "rank": 3,
+            "level": 29,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 23,
+          "training": 44,
+          "xp": 216,
+          "materials": {
+            "silver_moonlight": 3,
+            "impossible_keys": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_mirror_kingdom",
+        "name": "The Mirror Kingdom: A Contradiction",
+        "description": "Reflections keep their own accounts and refuse to be treated as copies.",
+        "stages": [
+          {
+            "id": "mirror_kingdom_witness",
+            "name": "A Familiar Witness",
+            "description": "Hear an incompatible account of this place.",
+            "scenes": [
+              "mirror_kingdom"
+            ],
+            "rank": 3,
+            "level": 29,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "mirror_kingdom_return",
+            "name": "An Unfamiliar Return",
+            "description": "Help preserve the path without forcing a single account.",
+            "scenes": [
+              "mirror_kingdom",
+              "pale_forest"
+            ],
+            "rank": 3,
+            "level": 32,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 24,
+          "training": 47,
+          "xp": 228,
+          "materials": {
+            "impossible_keys": 3,
+            "remembered_light": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_pale_forest",
+        "name": "The Pale Forest: A Contradiction",
+        "description": "Pale trees preserve names in their shade, illuminating absence without assigning blame.",
+        "stages": [
+          {
+            "id": "pale_forest_witness",
+            "name": "A Familiar Witness",
+            "description": "Hear an incompatible account of this place.",
+            "scenes": [
+              "pale_forest"
+            ],
+            "rank": 3,
+            "level": 32,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "pale_forest_return",
+            "name": "An Unfamiliar Return",
+            "description": "Help preserve the path without forcing a single account.",
+            "scenes": [
+              "pale_forest",
+              "impossible_library"
+            ],
+            "rank": 3,
+            "level": 35,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 25,
+          "training": 50,
+          "xp": 240,
+          "materials": {
+            "remembered_light": 3,
+            "threshold_fragments": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_impossible_library",
+        "name": "The Impossible Library: A Contradiction",
+        "description": "Every volume opens onto a different reality; a full stop is a gate, not a conclusion.",
+        "stages": [
+          {
+            "id": "impossible_library_witness",
+            "name": "A Familiar Witness",
+            "description": "Hear an incompatible account of this place.",
+            "scenes": [
+              "impossible_library"
+            ],
+            "rank": 3,
+            "level": 35,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "impossible_library_return",
+            "name": "An Unfamiliar Return",
+            "description": "Help preserve the path without forcing a single account.",
+            "scenes": [
+              "impossible_library",
+              "house_without_end"
+            ],
+            "rank": 3,
+            "level": 38,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 26,
+          "training": 53,
+          "xp": 252,
+          "materials": {
+            "threshold_fragments": 3,
+            "memory_dust": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_house_without_end",
+        "name": "The House Without End: A Contradiction",
+        "description": "A familiar entrance leads to a different kitchen each morning; every room is larger inside.",
+        "stages": [
+          {
+            "id": "house_without_end_witness",
+            "name": "A Familiar Witness",
+            "description": "Hear an incompatible account of this place.",
+            "scenes": [
+              "house_without_end"
+            ],
+            "rank": 4,
+            "level": 38,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "house_without_end_return",
+            "name": "An Unfamiliar Return",
+            "description": "Help preserve the path without forcing a single account.",
+            "scenes": [
+              "house_without_end",
+              "fractured_horizon"
+            ],
+            "rank": 4,
+            "level": 41,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 27,
+          "training": 56,
+          "xp": 264,
+          "materials": {
+            "memory_dust": 3,
+            "lucid_shards": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_fractured_horizon",
+        "name": "The Fractured Horizon: A Contradiction",
+        "description": "Several skies disagree over where the paths meet; tender warnings precede each shift.",
+        "stages": [
+          {
+            "id": "fractured_horizon_witness",
+            "name": "A Familiar Witness",
+            "description": "Hear an incompatible account of this place.",
+            "scenes": [
+              "fractured_horizon"
+            ],
+            "rank": 4,
+            "level": 41,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "fractured_horizon_return",
+            "name": "An Unfamiliar Return",
+            "description": "Help preserve the path without forcing a single account.",
+            "scenes": [
+              "fractured_horizon",
+              "nightmare_depths"
+            ],
+            "rank": 4,
+            "level": 44,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 28,
+          "training": 59,
+          "xp": 276,
+          "materials": {
+            "lucid_shards": 3,
+            "symbolic_thread": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_nightmare_depths",
+        "name": "The Nightmare Depths: A Contradiction",
+        "description": "Fears take theatrical shapes and negotiate territory; not every frightening creature is an enemy.",
+        "stages": [
+          {
+            "id": "nightmare_depths_witness",
+            "name": "A Familiar Witness",
+            "description": "Hear an incompatible account of this place.",
+            "scenes": [
+              "nightmare_depths"
+            ],
+            "rank": 4,
+            "level": 44,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "nightmare_depths_return",
+            "name": "An Unfamiliar Return",
+            "description": "Help preserve the path without forcing a single account.",
+            "scenes": [
+              "nightmare_depths",
+              "threshold"
+            ],
+            "rank": 4,
+            "level": 47,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 29,
+          "training": 62,
+          "xp": 288,
+          "materials": {
+            "symbolic_thread": 3,
+            "dream_glass": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "crisis_threshold",
+        "name": "The Threshold: A Contradiction",
+        "description": "At the edge of waking, one last door leads to more than a single possible morning.",
+        "stages": [
+          {
+            "id": "threshold_witness",
+            "name": "A Familiar Witness",
+            "description": "Hear an incompatible account of this place.",
+            "scenes": [
+              "threshold"
+            ],
+            "rank": 4,
+            "level": 47,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "threshold_return",
+            "name": "An Unfamiliar Return",
+            "description": "Help preserve the path without forcing a single account.",
+            "scenes": [
+              "threshold",
+              "lucid_gardens"
+            ],
+            "rank": 4,
+            "level": 50,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 30,
+          "training": 65,
+          "xp": 300,
+          "materials": {
+            "dream_glass": 3,
+            "reverie_petals": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      }
+    ]
+  },
+  "legacy_campaign_anchor": null,
+  "legacy_campaign_expansion": null
+}

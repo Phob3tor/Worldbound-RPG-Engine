@@ -1,0 +1,36 @@
+{
+  "before": {
+    "roster_recent": {
+      "plan": [
+        "SEARCH characters USING INDEX ix_char_owner_status (owner=? AND enemy=? AND deleted=? AND archived=?)",
+        "USE TEMP B-TREE FOR ORDER BY"
+      ],
+      "median_ms": 30.2268,
+      "rows": 48
+    },
+    "inventory_recent": {
+      "plan": [
+        "SEARCH entries USING INDEX ix_entry_owner_kind (owner=? AND kind=?)",
+        "USE TEMP B-TREE FOR ORDER BY"
+      ],
+      "median_ms": 101.767,
+      "rows": 48
+    }
+  },
+  "after": {
+    "roster_recent": {
+      "plan": [
+        "SEARCH characters USING INDEX ix_char_owner_status_recent (owner=? AND enemy=? AND deleted=? AND archived=?)"
+      ],
+      "median_ms": 0.0595,
+      "rows": 48
+    },
+    "inventory_recent": {
+      "plan": [
+        "SEARCH entries USING INDEX ix_entry_owner_kind_recent (owner=? AND kind=?)"
+      ],
+      "median_ms": 0.0601,
+      "rows": 48
+    }
+  }
+}

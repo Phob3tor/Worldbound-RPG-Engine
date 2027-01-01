@@ -1,0 +1,556 @@
+{
+  "factions": {
+    "humans": {
+      "id": "humans",
+      "name": "Humans",
+      "description": "organic human biological ancestry with natural humanoid anatomy unless the separately selected power manifestation visibly transforms it; diverse adult skin, facial proportions and bodies",
+      "theme": "Humans biological lineage",
+      "color": "#a9bacc",
+      "bonus_stat": "accuracy",
+      "bonus_two": 0.018,
+      "bonus_three": 0.027,
+      "bonus_four": 0.037,
+      "bonus_five": 0.047,
+      "set_id": "faction_humans",
+      "set_name": "Humans Lineage",
+      "name_pool": "humans",
+      "icon_prompt": "One original abstract superhero lineage crest representing organic human biological ancestry with natural humanoid anatomy unless the separately selected power manifestation visibly transforms it; diverse adult skin, facial proportions and bodies, centered metallic enamel medallion on neutral medium gray, no text"
+    },
+    "alien_humanoids": {
+      "id": "alien_humanoids",
+      "name": "Alien Humanoids",
+      "description": "distinct extraterrestrial humanoid with elongated cranial silhouette, large luminous or dark reflective alien eyes and nonhuman facial ridges; preserve original alien anatomy",
+      "theme": "Alien Humanoids biological lineage",
+      "color": "#6ad9e3",
+      "bonus_stat": "status_accuracy",
+      "bonus_two": 0.018,
+      "bonus_three": 0.027,
+      "bonus_four": 0.037,
+      "bonus_five": 0.047,
+      "set_id": "faction_alien_humanoids",
+      "set_name": "Alien Humanoids Lineage",
+      "name_pool": "alien_humanoids",
+      "icon_prompt": "One original abstract superhero lineage crest representing distinct extraterrestrial humanoid with elongated cranial silhouette, large luminous or dark reflective alien eyes and nonhuman facial ridges; preserve original alien anatomy, centered metallic enamel medallion on neutral medium gray, no text"
+    },
+    "alien_xenotypes": {
+      "id": "alien_xenotypes",
+      "name": "Alien Xenotypes",
+      "description": "visibly nonhuman biological alien with distinctive original anatomical appendages, no generic human facial structure, retain exact head shape and natural body form",
+      "theme": "Alien Xenotypes biological lineage",
+      "color": "#e5ad69",
+      "bonus_stat": "resistance",
+      "bonus_two": 0.018,
+      "bonus_three": 0.027,
+      "bonus_four": 0.037,
+      "bonus_five": 0.047,
+      "set_id": "faction_alien_xenotypes",
+      "set_name": "Alien Xenotypes Lineage",
+      "name_pool": "alien_xenotypes",
+      "icon_prompt": "One original abstract superhero lineage crest representing visibly nonhuman biological alien with distinctive original anatomical appendages, no generic human facial structure, retain exact head shape and natural body form, centered metallic enamel medallion on neutral medium gray, no text"
+    },
+    "artificial": {
+      "id": "artificial",
+      "name": "Artificial Beings",
+      "description": "fully artificial biological or mechanical being, exact selected mechanical, synthetic, holographic or nanotechnological anatomy visible; not ordinary human skin unless explicitly synthetic human subtype",
+      "theme": "Artificial Beings biological lineage",
+      "color": "#a0bfd4",
+      "bonus_stat": "defense",
+      "bonus_two": 0.018,
+      "bonus_three": 0.027,
+      "bonus_four": 0.037,
+      "bonus_five": 0.047,
+      "set_id": "faction_artificial",
+      "set_name": "Artificial Beings Lineage",
+      "name_pool": "artificial",
+      "icon_prompt": "One original abstract superhero lineage crest representing fully artificial biological or mechanical being, exact selected mechanical, synthetic, holographic or nanotechnological anatomy visible; not ordinary human skin unless explicitly synthetic human subtype, centered metallic enamel medallion on neutral medium gray, no text"
+    },
+    "cosmic_entities": {
+      "id": "cosmic_entities",
+      "name": "Cosmic Entities",
+      "description": "original cosmological lifeform with visible nonhuman celestial material, unusual luminous structure and exact selected star, crystal, energy or dimensional morphology",
+      "theme": "Cosmic Entities biological lineage",
+      "color": "#a99aff",
+      "bonus_stat": "status_resistance",
+      "bonus_two": 0.018,
+      "bonus_three": 0.027,
+      "bonus_four": 0.037,
+      "bonus_five": 0.047,
+      "set_id": "faction_cosmic_entities",
+      "set_name": "Cosmic Entities Lineage",
+      "name_pool": "cosmic_entities",
+      "icon_prompt": "One original abstract superhero lineage crest representing original cosmological lifeform with visible nonhuman celestial material, unusual luminous structure and exact selected star, crystal, energy or dimensional morphology, centered metallic enamel medallion on neutral medium gray, no text"
+    },
+    "elemental_entities": {
+      "id": "elemental_entities",
+      "name": "Elemental Entities",
+      "description": "living nonhuman elemental form with the exact selected substance forming the body itself; visible flowing flames, ice, water, lightning, rock or air instead of human skin",
+      "theme": "Elemental Entities biological lineage",
+      "color": "#81d2b2",
+      "bonus_stat": "initiative",
+      "bonus_two": 0.018,
+      "bonus_three": 0.027,
+      "bonus_four": 0.037,
+      "bonus_five": 0.047,
+      "set_id": "faction_elemental_entities",
+      "set_name": "Elemental Entities Lineage",
+      "name_pool": "elemental_entities",
+      "icon_prompt": "One original abstract superhero lineage crest representing living nonhuman elemental form with the exact selected substance forming the body itself; visible flowing flames, ice, water, lightning, rock or air instead of human skin, centered metallic enamel medallion on neutral medium gray, no text"
+    },
+    "divine_kin": {
+      "id": "divine_kin",
+      "name": "Divine Kin",
+      "description": "original mythic divine-descended humanoid or creature with distinctive celestial lineage marks and luminous eyes, retain selected natural and supernatural anatomy",
+      "theme": "Divine Kin biological lineage",
+      "color": "#dabd77",
+      "bonus_stat": "crit",
+      "bonus_two": 0.018,
+      "bonus_three": 0.027,
+      "bonus_four": 0.037,
+      "bonus_five": 0.047,
+      "set_id": "faction_divine_kin",
+      "set_name": "Divine Kin Lineage",
+      "name_pool": "divine_kin",
+      "icon_prompt": "One original abstract superhero lineage crest representing original mythic divine-descended humanoid or creature with distinctive celestial lineage marks and luminous eyes, retain selected natural and supernatural anatomy, centered metallic enamel medallion on neutral medium gray, no text"
+    }
+  },
+  "sets": {
+    "faction_humans": {
+      "name": "Humans Lineage",
+      "theme": "Humans biology and morphology",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "humans"
+    },
+    "faction_alien_humanoids": {
+      "name": "Alien Humanoids Lineage",
+      "theme": "Alien Humanoids biology and morphology",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "alien_humanoids"
+    },
+    "faction_alien_xenotypes": {
+      "name": "Alien Xenotypes Lineage",
+      "theme": "Alien Xenotypes biology and morphology",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "alien_xenotypes"
+    },
+    "faction_artificial": {
+      "name": "Artificial Beings Lineage",
+      "theme": "Artificial Beings biology and morphology",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "artificial"
+    },
+    "faction_cosmic_entities": {
+      "name": "Cosmic Entities Lineage",
+      "theme": "Cosmic Entities biology and morphology",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "cosmic_entities"
+    },
+    "faction_elemental_entities": {
+      "name": "Elemental Entities Lineage",
+      "theme": "Elemental Entities biology and morphology",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "elemental_entities"
+    },
+    "faction_divine_kin": {
+      "name": "Divine Kin Lineage",
+      "theme": "Divine Kin biology and morphology",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "divine_kin"
+    }
+  },
+  "tiers": [
+    [
+      0,
+      "Outsider"
+    ],
+    [
+      15,
+      "Contact"
+    ],
+    [
+      50,
+      "Affiliate"
+    ],
+    [
+      120,
+      "Operative"
+    ],
+    [
+      250,
+      "Representative"
+    ],
+    [
+      450,
+      "Luminary"
+    ]
+  ],
+  "gear_tiers": [
+    [
+      1,
+      7,
+      1,
+      5
+    ],
+    [
+      2,
+      16,
+      2,
+      20
+    ],
+    [
+      3,
+      28,
+      3,
+      40
+    ],
+    [
+      4,
+      45,
+      4,
+      70
+    ],
+    [
+      5,
+      65,
+      5,
+      100
+    ]
+  ],
+  "contracts": {
+    "daily": {
+      "target": 2,
+      "reputation": 10,
+      "credits": 5
+    },
+    "weekly": {
+      "target": 8,
+      "reputation": 30,
+      "credits": 15
+    }
+  },
+  "assignment": "explicit",
+  "shop_supplies": {
+    "id": "supplies",
+    "name": "Organization Supply Cache",
+    "tier": 1,
+    "cost": 4,
+    "kind": "materials",
+    "materials": {
+      "components": 6,
+      "alloy": 1,
+      "cores": 1
+    }
+  },
+  "label": "Species",
+  "label_plural": "Species",
+  "group_label": "Species",
+  "reputation_dimension": "organization",
+  "reputation_factions": {
+    "aegis_initiative": {
+      "id": "aegis_initiative",
+      "name": "Aegis Initiative",
+      "description": "International civic protection network formed after the Meridian sky event, chartered to preserve civilian safety and independent oversight.",
+      "theme": "a cyan angular shield enclosing an abstract open sun within a distinct original fictional badge",
+      "color": "#59c4ff",
+      "bonus_stat": "defense",
+      "bonus_two": 0.023,
+      "bonus_three": 0.023,
+      "bonus_four": 0.023,
+      "bonus_five": 0.023,
+      "set_id": "power_aegis_initiative",
+      "set_name": "Aegis Initiative Equipment",
+      "icon_prompt": "One distinctive original superhero organization crest: a cyan angular shield enclosing an abstract open sun within a distinct original fictional badge, isolated centered on neutral medium gray",
+      "relations": {
+        "nightwatch": "Cooperates on independent civilian rescue.",
+        "omega_directorate": "Tense oversight negotiations about transparency.",
+        "obsidian_assembly": "Opposes destabilizing concentration of power."
+      }
+    },
+    "nightwatch": {
+      "id": "nightwatch",
+      "name": "Nightwatch",
+      "description": "Independent neighborhood protectors and quiet rescue volunteers sharing evidence without a central commander.",
+      "theme": "a midnight-blue lantern inside a crescent ring within a distinct original fictional badge",
+      "color": "#7886ce",
+      "bonus_stat": "initiative",
+      "bonus_two": 0.023,
+      "bonus_three": 0.023,
+      "bonus_four": 0.023,
+      "bonus_five": 0.023,
+      "set_id": "power_nightwatch",
+      "set_name": "Nightwatch Equipment",
+      "icon_prompt": "One distinctive original superhero organization crest: a midnight-blue lantern inside a crescent ring within a distinct original fictional badge, isolated centered on neutral medium gray",
+      "relations": {
+        "aegis_initiative": "Shares emergency coordination while retaining independence.",
+        "iron_syndicate": "Exchanges information reluctantly.",
+        "omega_directorate": "Disagrees on surveillance and individual freedom."
+      }
+    },
+    "horizon_institute": {
+      "id": "horizon_institute",
+      "name": "Horizon Institute",
+      "description": "A scientific consortium committed to understanding powers and restoring those harmed by unstable phenomena.",
+      "theme": "a turquoise geometric horizon over an orbital triangle within a distinct original fictional badge",
+      "color": "#77ddd1",
+      "bonus_stat": "status_accuracy",
+      "bonus_two": 0.023,
+      "bonus_three": 0.023,
+      "bonus_four": 0.023,
+      "bonus_five": 0.023,
+      "set_id": "power_horizon_institute",
+      "set_name": "Horizon Institute Equipment",
+      "icon_prompt": "One distinctive original superhero organization crest: a turquoise geometric horizon over an orbital triangle within a distinct original fictional badge, isolated centered on neutral medium gray",
+      "relations": {
+        "project_chimera": "Demands accountability for hidden research.",
+        "astral_covenant": "Shares data on stellar anomalies.",
+        "aegis_initiative": "Collaborates on rescue research."
+      }
+    },
+    "ascendant_order": {
+      "id": "ascendant_order",
+      "name": "Ascendant Order",
+      "description": "Influential political community seeking representation for empowered citizens; divided between diplomacy and autonomy.",
+      "theme": "gold rising geometric three-point crest with an open center within a distinct original fictional badge",
+      "color": "#d7ad64",
+      "bonus_stat": "attack",
+      "bonus_two": 0.023,
+      "bonus_three": 0.023,
+      "bonus_four": 0.023,
+      "bonus_five": 0.023,
+      "set_id": "power_ascendant_order",
+      "set_name": "Ascendant Order Equipment",
+      "icon_prompt": "One distinctive original superhero organization crest: gold rising geometric three-point crest with an open center within a distinct original fictional badge, isolated centered on neutral medium gray",
+      "relations": {
+        "omega_directorate": "Debates legal representation and control.",
+        "obsidian_assembly": "Internal divisions over ambitions and civic responsibility.",
+        "aegis_initiative": "Sometimes coordinates public diplomacy."
+      }
+    },
+    "obsidian_assembly": {
+      "id": "obsidian_assembly",
+      "name": "Obsidian Assembly",
+      "description": "A network of ambitious superpowered rivals pursuing their own interests through alliances, intrigue and uneasy bargains.",
+      "theme": "violet fractured obsidian hexagon with branching luminous veins within a distinct original fictional badge",
+      "color": "#ad6bd5",
+      "bonus_stat": "crit",
+      "bonus_two": 0.023,
+      "bonus_three": 0.023,
+      "bonus_four": 0.023,
+      "bonus_five": 0.023,
+      "set_id": "power_obsidian_assembly",
+      "set_name": "Obsidian Assembly Equipment",
+      "icon_prompt": "One distinctive original superhero organization crest: violet fractured obsidian hexagon with branching luminous veins within a distinct original fictional badge, isolated centered on neutral medium gray",
+      "relations": {
+        "ascendant_order": "Rivals for political influence.",
+        "iron_syndicate": "Trades discoveries through fragile agreements.",
+        "nightwatch": "Quietly contests urban influence."
+      }
+    },
+    "project_chimera": {
+      "id": "project_chimera",
+      "name": "Project Chimera",
+      "description": "A secretive research organization split by its history of unethical experiments and reform-minded scientists seeking accountability.",
+      "theme": "an abstract crimson double helix framed by a silver circle within a distinct original fictional badge",
+      "color": "#ef7f83",
+      "bonus_stat": "status_resistance",
+      "bonus_two": 0.023,
+      "bonus_three": 0.023,
+      "bonus_four": 0.023,
+      "bonus_five": 0.023,
+      "set_id": "power_project_chimera",
+      "set_name": "Project Chimera Equipment",
+      "icon_prompt": "One distinctive original superhero organization crest: an abstract crimson double helix framed by a silver circle within a distinct original fictional badge, isolated centered on neutral medium gray",
+      "relations": {
+        "horizon_institute": "Conflicted relationship rooted in reform and past secrecy.",
+        "omega_directorate": "Disagrees about state research supervision.",
+        "iron_syndicate": "Competing interest in fictional research artifacts."
+      }
+    },
+    "omega_directorate": {
+      "id": "omega_directorate",
+      "name": "Omega Directorate",
+      "description": "A government agency monitoring extraordinary threats and emergency responses, challenged by civil rights and secrecy.",
+      "theme": "silver segmented ring around a blue hexagonal eye motif within a distinct original fictional badge",
+      "color": "#9badbf",
+      "bonus_stat": "accuracy",
+      "bonus_two": 0.023,
+      "bonus_three": 0.023,
+      "bonus_four": 0.023,
+      "bonus_five": 0.023,
+      "set_id": "power_omega_directorate",
+      "set_name": "Omega Directorate Equipment",
+      "icon_prompt": "One distinctive original superhero organization crest: silver segmented ring around a blue hexagonal eye motif within a distinct original fictional badge, isolated centered on neutral medium gray",
+      "relations": {
+        "aegis_initiative": "Negotiates emergency response jurisdiction.",
+        "nightwatch": "Limited cooperation despite disagreement.",
+        "ascendant_order": "Political rivals over autonomy."
+      }
+    },
+    "astral_covenant": {
+      "id": "astral_covenant",
+      "name": "Astral Covenant",
+      "description": "A federation of cosmic travelers and local allies monitoring stellar disruptions and dimensional passages.",
+      "theme": "three violet stars orbiting an uneven crystal circle within a distinct original fictional badge",
+      "color": "#b99cf7",
+      "bonus_stat": "resistance",
+      "bonus_two": 0.023,
+      "bonus_three": 0.023,
+      "bonus_four": 0.023,
+      "bonus_five": 0.023,
+      "set_id": "power_astral_covenant",
+      "set_name": "Astral Covenant Equipment",
+      "icon_prompt": "One distinctive original superhero organization crest: three violet stars orbiting an uneven crystal circle within a distinct original fictional badge, isolated centered on neutral medium gray",
+      "relations": {
+        "horizon_institute": "Shares cosmic observations.",
+        "arcane_circle": "Joint study of dimensional phenomena.",
+        "obsidian_assembly": "Concerned about cosmic artifacts being monopolized."
+      }
+    },
+    "arcane_circle": {
+      "id": "arcane_circle",
+      "name": "Arcane Circle",
+      "description": "Independent mystics and historians safeguarding forgotten pacts and recording anomalies without monopolizing magic.",
+      "theme": "an original violet prism framed by concentric magical glyph motifs within a distinct original fictional badge",
+      "color": "#c5a5df",
+      "bonus_stat": "status_accuracy",
+      "bonus_two": 0.023,
+      "bonus_three": 0.023,
+      "bonus_four": 0.023,
+      "bonus_five": 0.023,
+      "set_id": "power_arcane_circle",
+      "set_name": "Arcane Circle Equipment",
+      "icon_prompt": "One distinctive original superhero organization crest: an original violet prism framed by concentric magical glyph motifs within a distinct original fictional badge, isolated centered on neutral medium gray",
+      "relations": {
+        "astral_covenant": "Cooperates on dimensional gateways.",
+        "horizon_institute": "Advises researchers on arcane anomalies.",
+        "project_chimera": "Cautions against the misuse of relics."
+      }
+    },
+    "iron_syndicate": {
+      "id": "iron_syndicate",
+      "name": "Iron Syndicate",
+      "description": "Technological underworld trading fictional discoveries and political leverage, with competing agendas for independence.",
+      "theme": "copper gear-like arc around a red asymmetric triangle within a distinct original fictional badge",
+      "color": "#e08f6a",
+      "bonus_stat": "evasion",
+      "bonus_two": 0.023,
+      "bonus_three": 0.023,
+      "bonus_four": 0.023,
+      "bonus_five": 0.023,
+      "set_id": "power_iron_syndicate",
+      "set_name": "Iron Syndicate Equipment",
+      "icon_prompt": "One distinctive original superhero organization crest: copper gear-like arc around a red asymmetric triangle within a distinct original fictional badge, isolated centered on neutral medium gray",
+      "relations": {
+        "obsidian_assembly": "Transactional alliance with divergent goals.",
+        "nightwatch": "Unreliable information-sharing.",
+        "horizon_institute": "Competes over unusual discoveries."
+      }
+    }
+  },
+  "weights": {
+    "humans": 60.0,
+    "alien_humanoids": 13.0,
+    "alien_xenotypes": 7.000000000000001,
+    "artificial": 9.0,
+    "cosmic_entities": 4.0,
+    "elemental_entities": 4.0,
+    "divine_kin": 3.0
+  }
+}

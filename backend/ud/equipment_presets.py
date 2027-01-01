@@ -154,6 +154,10 @@ def _plan(db,a,preset):
         if not ref:
             if current:desc["status"]="unequip"
             continue
+        if slot=="mask":
+            from .carnival_curiosities import assert_normal_mask_available
+            try:assert_normal_mask_available(db,a,c.id,slot)
+            except HTTPException as exc:block(exc.detail);continue
         if ref["kind"]=="gear":
             r=db.get(Entry,ref["id"])
             if not r or r.owner!=a.id or r.kind!="gear" or r.id in selected:block("Preset item is missing or repeated");continue

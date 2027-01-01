@@ -1,5 +1,7 @@
 # Art Direction and asset variants (Worldbound 1.3)
 
+[Artstyle Rule Manager (1.18)](ARTSTYLE-RULES.md)
+
 The generation profiles belong to an account, not to the existing artwork. Saving a new style does **not** delete or regenerate any existing picture.
 
 ## Styles and scope
@@ -41,3 +43,7 @@ Generated variants accumulate storage. The estimate is a median-based approximat
 ## Verification
 
 The separate engine HTTP server and local deterministic Comfy mock passed style/prompt validation, matching-style cross-profile reuse, distinct anime/oil/pixel variants, old-art preservation on style switch, persistent master rerender, private character identity stability, owner-local variant switching, manual override confirmation and cross-module/account privacy. Unit checks cover style precedence/fingerprint, immutable index history, secret-field exclusion, portable settings and isolated persistent queue pause/resume/cancel. These are mock-backed checks, not a claim that any real FLUX model was run here.
+
+## Form- and affiliation-specific defaults (1.17)
+
+Modules may optionally declare `generation.subject_visual_styles`. Explicit user styles retain precedence over automatic sender and form style preferences, while protected physical and visual identity is retained even under a different medium. The form/group information is snapped with the generation job, and internal metadata is removed before calling ComfyUI. See [Last Broadcast authoring and style priority (German)](LAST-BROADCAST-ART.de.md).

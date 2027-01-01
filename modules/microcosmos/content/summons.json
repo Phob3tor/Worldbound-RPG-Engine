@@ -1,0 +1,400 @@
+{
+  "max_per_team": 3,
+  "max_per_owner": 1,
+  "max_total_per_team": 9,
+  "max_total_per_owner": 3,
+  "lifetime": "rounds",
+  "templates": [
+    {
+      "id": "glimmer_mote",
+      "name": "Glimmer Mote",
+      "description": "one abstract turquoise light token, decorative rounded nonliving game shape",
+      "portrait_hint": "one abstract turquoise light token, decorative rounded nonliving game shape",
+      "animation": "signal",
+      "archetype": "replicator",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.3,
+        "attack": 0.35,
+        "defense": 0.58,
+        "initiative": 0.86
+      },
+      "damage_type": "signal",
+      "basic_action": "damage",
+      "basic_power": 0.46,
+      "abilities": [],
+      "ai_priority": "control",
+      "skills": [
+        {
+          "id": "summon_skill_mc_glimmer_mote",
+          "name": "Glimmer Mote Action",
+          "description": "Bounded action of an abstract temporary RPG token.",
+          "target": "enemy",
+          "category": "direct",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "signal",
+          "effects": [
+            {
+              "op": "damage",
+              "type": "signal",
+              "power": 0.36
+            },
+            {
+              "op": "status",
+              "status": "signal_mark",
+              "duration": 1,
+              "chance": 0.64
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reserve_mote",
+      "name": "Reserve Mote",
+      "description": "one abstract golden rounded light token, no cellular model",
+      "portrait_hint": "one abstract golden rounded light token, no cellular model",
+      "animation": "radiant",
+      "archetype": "replicator",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.3,
+        "attack": 0.25,
+        "defense": 0.58,
+        "initiative": 0.86
+      },
+      "damage_type": "radiant",
+      "basic_action": "heal",
+      "basic_power": 0.07,
+      "abilities": [],
+      "ai_priority": "healing",
+      "skills": [
+        {
+          "id": "summon_skill_mc_reserve_mote",
+          "name": "Reserve Mote Action",
+          "description": "Bounded action of an abstract temporary RPG token.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "radiant",
+          "effects": [
+            {
+              "op": "resource",
+              "resource": "cellular_energy",
+              "power": 2
+            },
+            {
+              "op": "heal",
+              "power": 0.055
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "integrity_mote",
+      "name": "Integrity Mote",
+      "description": "one abstract violet geometric reserve-token icon",
+      "portrait_hint": "one abstract violet geometric reserve-token icon",
+      "animation": "structural",
+      "archetype": "replicator",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.3,
+        "attack": 0.25,
+        "defense": 0.58,
+        "initiative": 0.86
+      },
+      "damage_type": "structural",
+      "basic_action": "shield",
+      "basic_power": 0.07,
+      "abilities": [],
+      "ai_priority": "protection",
+      "skills": [
+        {
+          "id": "summon_skill_mc_integrity_mote",
+          "name": "Integrity Mote Action",
+          "description": "Bounded action of an abstract temporary RPG token.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "structural",
+          "effects": [
+            {
+              "op": "shield",
+              "power": 0.11
+            },
+            {
+              "op": "resource",
+              "resource": "structural_integrity",
+              "power": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "colony_mosaic",
+      "name": "Colony Mosaic",
+      "description": "one independent abstract geometric mosaic ornament, not biological formation",
+      "portrait_hint": "one independent abstract geometric mosaic ornament, not biological formation",
+      "animation": "structural",
+      "archetype": "colony_architect",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.3,
+        "attack": 0.25,
+        "defense": 0.58,
+        "initiative": 0.86
+      },
+      "damage_type": "structural",
+      "basic_action": "shield",
+      "basic_power": 0.08,
+      "abilities": [],
+      "ai_priority": "protection",
+      "skills": [
+        {
+          "id": "summon_skill_mc_colony_mosaic",
+          "name": "Colony Mosaic Action",
+          "description": "Bounded action of an abstract temporary RPG token.",
+          "target": "all_allies",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "structural",
+          "effects": [
+            {
+              "op": "shield",
+              "power": 0.065
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "balance_fragment",
+      "name": "Balance Fragment",
+      "description": "one abstract cyan-purple decorative shard",
+      "portrait_hint": "one abstract cyan-purple decorative shard",
+      "animation": "signal",
+      "archetype": "colony_architect",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.3,
+        "attack": 0.25,
+        "defense": 0.58,
+        "initiative": 0.86
+      },
+      "damage_type": "signal",
+      "basic_action": "heal",
+      "basic_power": 0.07,
+      "abilities": [],
+      "ai_priority": "healing",
+      "skills": [
+        {
+          "id": "summon_skill_mc_balance_fragment",
+          "name": "Balance Fragment Action",
+          "description": "Bounded action of an abstract temporary RPG token.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "signal",
+          "effects": [
+            {
+              "op": "heal",
+              "power": 0.105
+            },
+            {
+              "op": "cleanse",
+              "power": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coordination_token",
+      "name": "Coordination Token",
+      "description": "one abstract amber and teal geometric token",
+      "portrait_hint": "one abstract amber and teal geometric token",
+      "animation": "signal",
+      "archetype": "colony_architect",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.3,
+        "attack": 0.35,
+        "defense": 0.58,
+        "initiative": 0.86
+      },
+      "damage_type": "signal",
+      "basic_action": "damage",
+      "basic_power": 0.42,
+      "abilities": [],
+      "ai_priority": "control",
+      "skills": [
+        {
+          "id": "summon_skill_mc_coordination_token",
+          "name": "Coordination Token Action",
+          "description": "Bounded action of an abstract temporary RPG token.",
+          "target": "enemy",
+          "category": "direct",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "signal",
+          "effects": [
+            {
+              "op": "damage",
+              "type": "signal",
+              "power": 0.39
+            },
+            {
+              "op": "status",
+              "status": "disrupted",
+              "duration": 1,
+              "chance": 0.55
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "symbiotic_token",
+      "name": "Symbiotic Token",
+      "description": "one abstract twin-color translucent light token",
+      "portrait_hint": "one abstract twin-color translucent light token",
+      "animation": "radiant",
+      "archetype": "symbiont",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.3,
+        "attack": 0.25,
+        "defense": 0.58,
+        "initiative": 0.86
+      },
+      "damage_type": "radiant",
+      "basic_action": "heal",
+      "basic_power": 0.075,
+      "abilities": [],
+      "ai_priority": "healing",
+      "skills": [
+        {
+          "id": "summon_skill_mc_symbiotic_token",
+          "name": "Symbiotic Token Action",
+          "description": "Bounded action of an abstract temporary RPG token.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "radiant",
+          "effects": [
+            {
+              "op": "resource",
+              "resource": "nutrients",
+              "power": 2
+            },
+            {
+              "op": "heal",
+              "power": 0.06
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guard_fragment",
+      "name": "Guard Fragment",
+      "description": "one abstract solid silver-blue layered ornament",
+      "portrait_hint": "one abstract solid silver-blue layered ornament",
+      "animation": "structural",
+      "archetype": "biofilm_guardian",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.3,
+        "attack": 0.25,
+        "defense": 0.58,
+        "initiative": 0.86
+      },
+      "damage_type": "structural",
+      "basic_action": "shield",
+      "basic_power": 0.085,
+      "abilities": [],
+      "ai_priority": "protection",
+      "skills": [
+        {
+          "id": "summon_skill_mc_guard_fragment",
+          "name": "Guard Fragment Action",
+          "description": "Bounded action of an abstract temporary RPG token.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "structural",
+          "effects": [
+            {
+              "op": "shield",
+              "power": 0.12
+            },
+            {
+              "op": "status",
+              "status": "guarded",
+              "duration": 1,
+              "chance": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

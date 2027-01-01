@@ -1,0 +1,427 @@
+{
+  "max_per_team": 3,
+  "max_per_owner": 1,
+  "max_total_per_team": 14,
+  "templates": [
+    {
+      "id": "gull_scout",
+      "name": "Gull Scout",
+      "description": "one silver and white gull in alert flight, ocean mist around wings",
+      "portrait_hint": "one silver and white gull in alert flight, ocean mist around wings",
+      "animation": "water",
+      "archetype": "navigator",
+      "duration": 2,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.33,
+        "attack": 0.42,
+        "defense": 0.64,
+        "initiative": 0.93
+      },
+      "damage_type": "water",
+      "basic_action": "damage",
+      "basic_power": 0.55,
+      "abilities": [],
+      "ai_priority": "control",
+      "skills": [
+        {
+          "id": "summon_skill_tf_gull_scout",
+          "name": "Gull Scout Action",
+          "description": "Temporary companion signature ability.",
+          "target": "enemy",
+          "category": "control",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "water",
+          "effects": [
+            {
+              "op": "damage",
+              "type": "water",
+              "power": 0.43
+            },
+            {
+              "op": "status",
+              "status": "marked",
+              "duration": 2,
+              "chance": 0.68
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deckhand_guard",
+      "name": "Deckhand Guard",
+      "description": "one unnamed adult weathered deckhand with reinforced canvas coat and symbolic shield",
+      "portrait_hint": "one unnamed adult weathered deckhand with reinforced canvas coat and symbolic shield",
+      "animation": "blunt",
+      "archetype": "marine",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.39,
+        "attack": 0.3,
+        "defense": 0.72,
+        "initiative": 0.85
+      },
+      "damage_type": "blunt",
+      "basic_action": "shield",
+      "basic_power": 0.1,
+      "abilities": [],
+      "ai_priority": "protection",
+      "skills": [
+        {
+          "id": "summon_skill_tf_deckhand_guard",
+          "name": "Deckhand Guard Action",
+          "description": "Temporary companion signature ability.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "blunt",
+          "effects": [
+            {
+              "op": "shield",
+              "power": 0.15
+            },
+            {
+              "op": "status",
+              "status": "guarded",
+              "duration": 2,
+              "chance": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phantom_mate",
+      "name": "Phantom Mate",
+      "description": "fully translucent ghostly former sailor with luminous eyes and ragged coat dissolving into sea mist",
+      "portrait_hint": "fully translucent ghostly former sailor with luminous eyes and ragged coat dissolving into sea mist",
+      "animation": "spectral",
+      "archetype": "ghostblade",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.33,
+        "attack": 0.42,
+        "defense": 0.64,
+        "initiative": 0.93
+      },
+      "damage_type": "spectral",
+      "basic_action": "damage",
+      "basic_power": 0.68,
+      "abilities": [],
+      "ai_priority": "damage",
+      "skills": [
+        {
+          "id": "summon_skill_tf_phantom_mate",
+          "name": "Phantom Mate Action",
+          "description": "Temporary companion signature ability.",
+          "target": "enemy",
+          "category": "direct",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "spectral",
+          "effects": [
+            {
+              "op": "damage",
+              "type": "spectral",
+              "power": 0.9
+            },
+            {
+              "op": "status",
+              "status": "haunted",
+              "duration": 2,
+              "chance": 0.55
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reef_spirit",
+      "name": "Reef Spirit",
+      "description": "otherworldly translucent ocean spirit formed of coral-shaped light and flowing seawater",
+      "portrait_hint": "otherworldly translucent ocean spirit formed of coral-shaped light and flowing seawater",
+      "animation": "water",
+      "archetype": "sea_witch",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.39,
+        "attack": 0.3,
+        "defense": 0.72,
+        "initiative": 0.85
+      },
+      "damage_type": "water",
+      "basic_action": "heal",
+      "basic_power": 0.085,
+      "abilities": [],
+      "ai_priority": "healing",
+      "skills": [
+        {
+          "id": "summon_skill_tf_reef_spirit",
+          "name": "Reef Spirit Action",
+          "description": "Temporary companion signature ability.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "water",
+          "effects": [
+            {
+              "op": "heal",
+              "power": 0.14
+            },
+            {
+              "op": "status",
+              "status": "regenerating",
+              "duration": 2,
+              "chance": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "storm_wisp",
+      "name": "Storm Wisp",
+      "description": "tiny floating spectral lightning wisp amid pale green ocean fog, no humanoid body",
+      "portrait_hint": "tiny floating spectral lightning wisp amid pale green ocean fog, no humanoid body",
+      "animation": "lightning",
+      "archetype": "sea_witch",
+      "duration": 2,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.33,
+        "attack": 0.42,
+        "defense": 0.64,
+        "initiative": 0.93
+      },
+      "damage_type": "lightning",
+      "basic_action": "damage",
+      "basic_power": 0.58,
+      "abilities": [],
+      "ai_priority": "control",
+      "skills": [
+        {
+          "id": "summon_skill_tf_storm_wisp",
+          "name": "Storm Wisp Action",
+          "description": "Temporary companion signature ability.",
+          "target": "all_enemies",
+          "category": "area",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "lightning",
+          "effects": [
+            {
+              "op": "damage",
+              "type": "lightning",
+              "power": 0.43
+            },
+            {
+              "op": "status",
+              "status": "storm_mark",
+              "duration": 2,
+              "chance": 0.48
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spectral_hound",
+      "name": "Spectral Hound",
+      "description": "ghostly translucent sea hound with sea-blue eyes and luminous mist forming its coat, clearly beast anatomy",
+      "portrait_hint": "ghostly translucent sea hound with sea-blue eyes and luminous mist forming its coat, clearly beast anatomy",
+      "animation": "spectral",
+      "archetype": "ghostblade",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.33,
+        "attack": 0.42,
+        "defense": 0.64,
+        "initiative": 0.93
+      },
+      "damage_type": "spectral",
+      "basic_action": "damage",
+      "basic_power": 0.65,
+      "abilities": [],
+      "ai_priority": "control",
+      "skills": [
+        {
+          "id": "summon_skill_tf_spectral_hound",
+          "name": "Spectral Hound Action",
+          "description": "Temporary companion signature ability.",
+          "target": "enemy",
+          "category": "control",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "spectral",
+          "effects": [
+            {
+              "op": "damage",
+              "type": "spectral",
+              "power": 0.68
+            },
+            {
+              "op": "status",
+              "status": "feared",
+              "duration": 2,
+              "chance": 0.58
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ship_cat",
+      "name": "Ship Cat",
+      "description": "one agile weathered tabby ship cat with bright amber eyes, rope and wooden deck context",
+      "portrait_hint": "one agile weathered tabby ship cat with bright amber eyes, rope and wooden deck context",
+      "animation": "blunt",
+      "archetype": "treasure_hunter",
+      "duration": 2,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.33,
+        "attack": 0.42,
+        "defense": 0.64,
+        "initiative": 0.93
+      },
+      "damage_type": "blunt",
+      "basic_action": "damage",
+      "basic_power": 0.5,
+      "abilities": [],
+      "ai_priority": "control",
+      "skills": [
+        {
+          "id": "summon_skill_tf_ship_cat",
+          "name": "Ship Cat Action",
+          "description": "Temporary companion signature ability.",
+          "target": "enemy",
+          "category": "control",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "blunt",
+          "effects": [
+            {
+              "op": "damage",
+              "type": "blunt",
+              "power": 0.5
+            },
+            {
+              "op": "status",
+              "status": "shaken",
+              "duration": 1,
+              "chance": 0.52
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "medic_aide",
+      "name": "Medic Aide",
+      "description": "individual unnamed adult crew medic aide with clean canvas apron and closed fictional medicine pouch",
+      "portrait_hint": "individual unnamed adult crew medic aide with clean canvas apron and closed fictional medicine pouch",
+      "animation": "water",
+      "archetype": "surgeon",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.39,
+        "attack": 0.3,
+        "defense": 0.72,
+        "initiative": 0.85
+      },
+      "damage_type": "water",
+      "basic_action": "heal",
+      "basic_power": 0.09,
+      "abilities": [],
+      "ai_priority": "healing",
+      "skills": [
+        {
+          "id": "summon_skill_tf_medic_aide",
+          "name": "Medic Aide Action",
+          "description": "Temporary companion signature ability.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "water",
+          "effects": [
+            {
+              "op": "heal",
+              "power": 0.15
+            },
+            {
+              "op": "cleanse",
+              "power": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anchor_spirit",
+      "name": "Anchor Spirit",
+      "description": "floating translucent antique anchor shaped supernatural guardian, glowing with cyan sea mist",
+      "portrait_hint": "floating translucent antique anchor shaped supernatural guardian, glowing with cyan sea mist",
+      "animation": "spectral",
+      "archetype": "sea_witch",
+      "duration": 3,
+      "owner_death": "remove",
+      "stats": {
+        "hp": 0.39,
+        "attack": 0.3,
+        "defense": 0.72,
+        "initiative": 0.85
+      },
+      "damage_type": "spectral",
+      "basic_action": "shield",
+      "basic_power": 0.08,
+      "abilities": [],
+      "ai_priority": "protection",
+      "skills": [
+        {
+          "id": "summon_skill_tf_anchor_spirit",
+          "name": "Anchor Spirit Action",
+          "description": "Temporary companion signature ability.",
+          "target": "all_allies",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.93,
+          "critical": false,
+          "animation": "spectral",
+          "effects": [
+            {
+              "op": "shield",
+              "power": 0.09
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

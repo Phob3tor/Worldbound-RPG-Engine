@@ -1,0 +1,3002 @@
+{
+  "default_scene": "historic_museum",
+  "legacy_campaign_anchor": null,
+  "legacy_campaign_expansion": null,
+  "boss_tiers": {
+    "street": {
+      "label": "First Encounter",
+      "rank_bonus": 0,
+      "level_bonus": 0,
+      "minions": 1,
+      "hp": 1.0,
+      "attack": 1.0,
+      "reward": 28
+    },
+    "elite": {
+      "label": "Deeper Reflection",
+      "rank_bonus": 1,
+      "level_bonus": 15,
+      "minions": 2,
+      "hp": 1.15,
+      "attack": 1.03,
+      "reward": 55
+    },
+    "legendary": {
+      "label": "Legendary Reflection",
+      "rank_bonus": 2,
+      "level_bonus": 35,
+      "minions": 3,
+      "hp": 1.3,
+      "attack": 1.07,
+      "reward": 95
+    }
+  },
+  "raid_modifiers": {
+    "reinforced": {
+      "name": "Ancient Protection",
+      "description": "Opponents gain 12% defensive strength.",
+      "stat": "defense",
+      "side": "B",
+      "factor": 1.12
+    },
+    "fortified": {
+      "name": "Reflected Barrier",
+      "description": "Opponents begin with a 10% protective reserve.",
+      "shield": 0.1,
+      "side": "B"
+    },
+    "fast_enemy": {
+      "name": "Living Reflection",
+      "description": "Opponents gain 15% initiative.",
+      "stat": "initiative",
+      "side": "B",
+      "factor": 1.15
+    },
+    "pressure": {
+      "name": "Unquiet Chamber",
+      "description": "Opponents gain 10% abstract action strength.",
+      "stat": "attack",
+      "side": "B",
+      "factor": 1.1
+    },
+    "charged": {
+      "name": "Prepared Research",
+      "description": "Participants begin inspired for two turns.",
+      "status": "inspired",
+      "side": "A"
+    },
+    "drained": {
+      "name": "Fading Relic",
+      "description": "Participants lose one opening action point.",
+      "ap": -1,
+      "side": "A"
+    },
+    "supply": {
+      "name": "Shared Readiness",
+      "description": "Participants begin with a 10% protective reserve.",
+      "shield": 0.1,
+      "side": "A"
+    },
+    "slow_field": {
+      "name": "Uncertain Footing",
+      "description": "Participants lose 10% initiative.",
+      "stat": "initiative",
+      "side": "A",
+      "factor": 0.9
+    },
+    "exposed_enemy": {
+      "name": "Exposed Reflection",
+      "description": "Opponents begin exposed for two turns.",
+      "status": "exposed",
+      "side": "B"
+    }
+  },
+  "tower": {
+    "total": 40,
+    "set_id": "chambers_of_eternity_set",
+    "set_name": "Chambers of Eternity Study Collection",
+    "bands": [
+      [
+        "The First Chamber",
+        "Complete five fictional prism trials.",
+        2,
+        6,
+        4,
+        3,
+        "normal",
+        "weathered_courtyard"
+      ],
+      [
+        "The Sand Reflection",
+        "Review the changing abstract desert conditions.",
+        3,
+        24,
+        5,
+        4,
+        "normal",
+        "temple_hall"
+      ],
+      [
+        "The Emerald Chamber",
+        "Complete fictional supernatural trials.",
+        4,
+        45,
+        6,
+        4,
+        "hard",
+        "rainforest"
+      ],
+      [
+        "The Glacier Chamber",
+        "Review bounded frost and resource conditions.",
+        5,
+        70,
+        6,
+        5,
+        "hard",
+        "frozen_cave"
+      ],
+      [
+        "The Spectral Archive",
+        "Observe the changing defenses of the imagined archive.",
+        6,
+        96,
+        7,
+        5,
+        "hard",
+        "forgotten_library"
+      ],
+      [
+        "The Tidal Chambers",
+        "Complete bounded fantasy trials in the reflected city.",
+        6,
+        126,
+        6,
+        5,
+        "expert",
+        "sunken_ruins"
+      ],
+      [
+        "The Chamber Beyond the Stars",
+        "Compare increasingly difficult abstract encounters.",
+        6,
+        150,
+        0,
+        5,
+        "expert",
+        "observatory"
+      ],
+      [
+        "Chambers of Eternity",
+        "Complete the final set of fictional encounters.",
+        6,
+        150,
+        0,
+        5,
+        "expert",
+        "unknown_territories"
+      ]
+    ],
+    "compositions": [
+      [
+        "archaeologist",
+        "historian",
+        "egyptologist",
+        "anthropologist",
+        "linguist",
+        "cryptographer"
+      ],
+      [
+        "naturalist",
+        "cartographer",
+        "geologist",
+        "relic_researcher",
+        "explorer",
+        "expedition_leader"
+      ],
+      [
+        "wilderness_guide",
+        "mountaineer",
+        "navigator",
+        "pilot",
+        "mechanic",
+        "expedition_medic"
+      ],
+      [
+        "photographer",
+        "quartermaster",
+        "adventurer",
+        "marksman",
+        "bodyguard",
+        "treasure_hunter"
+      ],
+      [
+        "duelist",
+        "occult_scholar",
+        "cursebreaker",
+        "medium",
+        "ancient_guardian",
+        "relic_channeler"
+      ]
+    ],
+    "milestone_tokens": {
+      "5": "elite",
+      "10": "rare",
+      "15": "epic",
+      "20": "legendary",
+      "25": "legendary",
+      "30": "mythic",
+      "35": "mythic",
+      "40": "mythic"
+    },
+    "scaling": {
+      "after_floor": 30,
+      "step": 0.035,
+      "round_limit": 55,
+      "late_after": 25,
+      "late_round_limit": 70,
+      "promotion_base": 10,
+      "promotion_per_floor": 2,
+      "milestone_bonus": 20,
+      "milestone_per_floor": 1,
+      "training_bonus": 8,
+      "xp_base": 90,
+      "xp_per_floor": 5,
+      "milestone_xp": 80,
+      "early_gear_count": 1,
+      "late_gear_count": 2,
+      "gear_after_floor": 20
+    }
+  },
+  "bounty": {
+    "set_id": "research_trials_set",
+    "set_name": "Research Trials Collection",
+    "tiers": {
+      "street": {
+        "label": "Research Trial",
+        "description": "A finite fictional research challenge against an original rival or prism manifestation. Rewards represent authorized study and practice.",
+        "rank": [
+          2,
+          3
+        ],
+        "level": [
+          10,
+          22
+        ],
+        "size": 1,
+        "difficulty": "normal",
+        "multiplier": 1.06,
+        "round_limit": 50,
+        "promotion": 35,
+        "training": 45,
+        "xp": 180,
+        "gear_count": 1,
+        "token": "standard"
+      },
+      "veteran": {
+        "label": "Distinguished Trial",
+        "description": "A finite fictional research challenge against an original rival or prism manifestation. Rewards represent authorized study and practice.",
+        "rank": [
+          4,
+          5
+        ],
+        "level": [
+          35,
+          58
+        ],
+        "size": 4,
+        "difficulty": "hard",
+        "multiplier": 1.1,
+        "round_limit": 60,
+        "promotion": 75,
+        "training": 95,
+        "xp": 340,
+        "gear_count": 2,
+        "token": "elite"
+      },
+      "legendary": {
+        "label": "Legendary Trial",
+        "description": "A finite fictional research challenge against an original rival or prism manifestation. Rewards represent authorized study and practice.",
+        "rank": [
+          6,
+          6
+        ],
+        "level": [
+          82,
+          120
+        ],
+        "size": 5,
+        "difficulty": "expert",
+        "multiplier": 1.18,
+        "round_limit": 70,
+        "promotion": 140,
+        "training": 170,
+        "xp": 650,
+        "gear_count": 2,
+        "token": "rare"
+      }
+    },
+    "adjectives": [
+      "Patient",
+      "Steady",
+      "Thoughtful",
+      "Resourceful",
+      "Careful",
+      "Dedicated",
+      "Experienced",
+      "Practical",
+      "Observant",
+      "Determined"
+    ],
+    "nouns": [
+      "Researcher",
+      "Scholar",
+      "Guide",
+      "Curator",
+      "Observer",
+      "Archivist",
+      "Wanderer",
+      "Instructor",
+      "Colleague",
+      "Keeper"
+    ],
+    "backgrounds": [
+      "egypt",
+      "mesopotamia",
+      "amazon_basin",
+      "andes",
+      "himalayas",
+      "central_asian_deserts",
+      "mediterranean",
+      "southeast_asia",
+      "arctic",
+      "antarctica",
+      "atlantic_depths",
+      "unknown_territories",
+      "desert_camp",
+      "temple_hall",
+      "forgotten_library",
+      "rainforest",
+      "mountain_expedition",
+      "historic_museum",
+      "restoration_lab",
+      "old_harbor",
+      "volcanic_island",
+      "frozen_cave",
+      "sunken_ruins",
+      "research_station",
+      "historic_hotel",
+      "expedition_airfield",
+      "burial_chamber",
+      "observatory",
+      "weathered_courtyard",
+      "ancient_complex"
+    ],
+    "lead_classes": [
+      "historian",
+      "archaeologist",
+      "expedition_leader",
+      "ancient_guardian",
+      "occult_scholar",
+      "explorer"
+    ]
+  },
+  "expeditions": [
+    {
+      "id": "permitted_desert_visit",
+      "name": "Permitted Desert Study",
+      "description": "Record original fictional observations with consenting regional researchers.",
+      "background": "egypt",
+      "kind": "permitted_desert_visit",
+      "seconds": 600,
+      "rank": 1,
+      "level": 1,
+      "size": 1,
+      "reward": {
+        "promotion": 3,
+        "training": 5,
+        "materials": {
+          "cloth": 2,
+          "leather": 2
+        },
+        "tokens": {}
+      },
+      "vehicle": {
+        "min_vehicle_level": 1,
+        "min_quality": 1,
+        "success_chance": 0.92,
+        "required_roles": [
+          "navigator"
+        ],
+        "xp": 25,
+        "member_xp": 30,
+        "events": [
+          "quiet_journey",
+          "shared_observation",
+          "weather_delay",
+          "resource_review"
+        ]
+      }
+    },
+    {
+      "id": "archive_exchange",
+      "name": "Archive Exchange",
+      "description": "Compare authorized copies of invented records.",
+      "background": "mesopotamia",
+      "kind": "archive_exchange",
+      "seconds": 900,
+      "rank": 1,
+      "level": 8,
+      "size": 1,
+      "reward": {
+        "promotion": 5,
+        "training": 9,
+        "materials": {
+          "leather": 2,
+          "brass": 2
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "forest_observations",
+      "name": "Forest Observations",
+      "description": "Attend a fictional observation session; no sites or objects are removed.",
+      "background": "amazon_basin",
+      "kind": "forest_observations",
+      "seconds": 1200,
+      "rank": 2,
+      "level": 15,
+      "size": 1,
+      "reward": {
+        "promotion": 7,
+        "training": 13,
+        "materials": {
+          "brass": 2,
+          "steel": 2
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "highland_notebook",
+      "name": "Highland Notebook",
+      "description": "Compare a fictional natural-history notebook with consenting partners.",
+      "background": "andes",
+      "kind": "highland_notebook",
+      "seconds": 1800,
+      "rank": 2,
+      "level": 22,
+      "size": 1,
+      "reward": {
+        "promotion": 9,
+        "training": 17,
+        "materials": {
+          "steel": 3,
+          "paper": 3
+        },
+        "tokens": {}
+      },
+      "vehicle": {
+        "min_vehicle_level": 1,
+        "min_quality": 1,
+        "success_chance": 0.92,
+        "required_roles": [
+          "navigator"
+        ],
+        "xp": 40,
+        "member_xp": 45,
+        "events": [
+          "quiet_journey",
+          "shared_observation",
+          "weather_delay",
+          "resource_review"
+        ]
+      }
+    },
+    {
+      "id": "mountain_reflection",
+      "name": "Mountain Reflection Study",
+      "description": "Document a prism reflection in a wholly imaginary fantasy layer.",
+      "background": "himalayas",
+      "kind": "mountain_reflection",
+      "seconds": 2400,
+      "rank": 3,
+      "level": 29,
+      "size": 2,
+      "reward": {
+        "promotion": 11,
+        "training": 21,
+        "materials": {
+          "paper": 3,
+          "glass": 3
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "desert_notes",
+      "name": "Desert Notes",
+      "description": "Exchange fictional geology notes under agreed terms.",
+      "background": "central_asian_deserts",
+      "kind": "desert_notes",
+      "seconds": 3600,
+      "rank": 3,
+      "level": 36,
+      "size": 2,
+      "reward": {
+        "promotion": 13,
+        "training": 25,
+        "materials": {
+          "glass": 3,
+          "wood": 3
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "coastal_archive",
+      "name": "Coastal Archive",
+      "description": "Visit an invented civilian research office and exchange copies.",
+      "background": "mediterranean",
+      "kind": "coastal_archive",
+      "seconds": 5400,
+      "rank": 4,
+      "level": 43,
+      "size": 2,
+      "reward": {
+        "promotion": 15,
+        "training": 29,
+        "materials": {
+          "wood": 4,
+          "stone": 4
+        },
+        "tokens": {
+          "standard": 1
+        }
+      },
+      "vehicle": {
+        "min_vehicle_level": 3,
+        "min_quality": 2,
+        "success_chance": 0.92,
+        "required_roles": [
+          "navigator",
+          "researcher"
+        ],
+        "xp": 55,
+        "member_xp": 60,
+        "events": [
+          "quiet_journey",
+          "shared_observation",
+          "weather_delay",
+          "resource_review"
+        ]
+      }
+    },
+    {
+      "id": "rainforest_exchange",
+      "name": "Rainforest Exchange",
+      "description": "Compare fictional period records with independent partners.",
+      "background": "southeast_asia",
+      "kind": "rainforest_exchange",
+      "seconds": 7200,
+      "rank": 4,
+      "level": 50,
+      "size": 2,
+      "reward": {
+        "promotion": 17,
+        "training": 33,
+        "materials": {
+          "stone": 4,
+          "ink": 4
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "arctic_observation",
+      "name": "Arctic Observation",
+      "description": "Review a fictional research station weather record.",
+      "background": "arctic",
+      "kind": "arctic_observation",
+      "seconds": 10800,
+      "rank": 5,
+      "level": 57,
+      "size": 3,
+      "reward": {
+        "promotion": 19,
+        "training": 37,
+        "materials": {
+          "ink": 4,
+          "restoration_fiber": 4
+        },
+        "tokens": {
+          "standard": 1
+        }
+      },
+      "vehicle": {
+        "min_vehicle_level": 4,
+        "min_quality": 2,
+        "success_chance": 0.92,
+        "required_roles": [
+          "navigator",
+          "researcher"
+        ],
+        "xp": 65,
+        "member_xp": 70,
+        "events": [
+          "quiet_journey",
+          "shared_observation",
+          "weather_delay",
+          "resource_review"
+        ]
+      }
+    },
+    {
+      "id": "southern_reflection",
+      "name": "Southern Reflection",
+      "description": "Observe an impossible fictional pattern in the prism realm.",
+      "background": "antarctica",
+      "kind": "southern_reflection",
+      "seconds": 14400,
+      "rank": 5,
+      "level": 64,
+      "size": 3,
+      "reward": {
+        "promotion": 21,
+        "training": 41,
+        "materials": {
+          "restoration_fiber": 5,
+          "mechanical_parts": 5
+        },
+        "tokens": {}
+      }
+    },
+    {
+      "id": "tidal_record",
+      "name": "Tidal Record",
+      "description": "Record an invented submerged fantasy observation, not real archaeology.",
+      "background": "atlantic_depths",
+      "kind": "tidal_record",
+      "seconds": 21600,
+      "rank": 6,
+      "level": 71,
+      "size": 3,
+      "reward": {
+        "promotion": 23,
+        "training": 45,
+        "materials": {
+          "mechanical_parts": 5,
+          "relic_shard": 5
+        },
+        "tokens": {
+          "standard": 1
+        }
+      },
+      "vehicle": {
+        "min_vehicle_level": 5,
+        "min_quality": 3,
+        "success_chance": 0.92,
+        "required_roles": [
+          "navigator",
+          "researcher"
+        ],
+        "xp": 75,
+        "member_xp": 80,
+        "events": [
+          "quiet_journey",
+          "shared_observation",
+          "weather_delay",
+          "resource_review"
+        ]
+      }
+    },
+    {
+      "id": "horizon_archive",
+      "name": "Horizon Archive",
+      "description": "Compare authorized copies of fantastic prism observations.",
+      "background": "unknown_territories",
+      "kind": "horizon_archive",
+      "seconds": 43200,
+      "rank": 6,
+      "level": 78,
+      "size": 3,
+      "reward": {
+        "promotion": 25,
+        "training": 49,
+        "materials": {
+          "relic_shard": 5,
+          "cloth": 5
+        },
+        "tokens": {}
+      }
+    }
+  ],
+  "challenges": {
+    "limited_name": "Weekly Mystery",
+    "limited_description": "Complete a fictional research challenge with the featured limitations.",
+    "allegiance_name": "Society Research Trial",
+    "allegiance_description": "Include at least two individuals from the featured primary species group; every society remains independent.",
+    "daily": {
+      "rank": 4,
+      "level": 40,
+      "size": 3,
+      "difficulty": "hard",
+      "round_limit": 65,
+      "strong_resistance": 0.52,
+      "weak_resistance": -0.22,
+      "reward": {
+        "promotion": 85,
+        "training": 105,
+        "xp": 350,
+        "gear_count": 2,
+        "tokens": {
+          "elite": 1
+        },
+        "materials": {
+          "brass": 3,
+          "steel": 3
+        }
+      }
+    },
+    "weekly": {
+      "limited": {
+        "rank": 3,
+        "level": 28,
+        "size": 3,
+        "difficulty": "hard",
+        "restriction": {
+          "max_rank": 4
+        }
+      },
+      "allegiance": {
+        "rank": 4,
+        "level": 42,
+        "size": 4,
+        "difficulty": "hard",
+        "restriction": {
+          "min_faction": 2
+        }
+      },
+      "round_limit": 70,
+      "reward": {
+        "promotion": 110,
+        "training": 145,
+        "xp": 550,
+        "gear_count": 2,
+        "tokens": {
+          "rare": 1
+        },
+        "materials": {
+          "paper": 4,
+          "glass": 4
+        }
+      },
+      "rotations": {
+        "limited": [
+          {
+            "name": "Modest Expedition",
+            "description": "Complete the drill with characters of no more than four stars.",
+            "restriction": {
+              "max_rank": 4
+            }
+          },
+          {
+            "name": "Scholarly Focus",
+            "description": "Complete the challenge without Marksmen.",
+            "restriction": {
+              "excluded_classes": [
+                "marksman"
+              ]
+            }
+          },
+          {
+            "name": "Many Forms",
+            "description": "Use three different primary species.",
+            "restriction": {
+              "min_distinct_factions": 3
+            }
+          }
+        ],
+        "allegiance": [
+          {
+            "name": "Shared Form Trial",
+            "description": "Include at least two members of the featured primary species.",
+            "restriction": {
+              "min_faction": 2,
+              "featured_faction": true
+            }
+          },
+          {
+            "name": "Experienced Group",
+            "description": "Include the featured primary species and use rank five or less.",
+            "restriction": {
+              "min_faction": 2,
+              "featured_faction": true,
+              "max_rank": 5
+            }
+          },
+          {
+            "name": "Many Perspectives",
+            "description": "Use at least three different primary species.",
+            "restriction": {
+              "min_distinct_factions": 3
+            }
+          }
+        ]
+      }
+    }
+  },
+  "quests": {
+    "daily_groups": [
+      [
+        {
+          "id": "daily_0_0",
+          "name": "Research Commission: Expedition trials completed",
+          "metric": "arena",
+          "target": 2,
+          "label": "Expedition trials completed",
+          "reward": {
+            "promotion": 3,
+            "training": 8,
+            "materials": {
+              "cloth": 1,
+              "leather": 1
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "daily_0_1",
+          "name": "Research Commission: Research abilities used",
+          "metric": "uses",
+          "target": 7,
+          "label": "Research abilities used",
+          "reward": {
+            "promotion": 5,
+            "training": 8,
+            "materials": {
+              "leather": 2,
+              "brass": 2
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "daily_0_2",
+          "name": "Research Commission: Ordinary equipment acquired",
+          "metric": "loot",
+          "target": 2,
+          "label": "Ordinary equipment acquired",
+          "reward": {
+            "promotion": 7,
+            "training": 8,
+            "materials": {
+              "brass": 3,
+              "steel": 3
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ],
+      [
+        {
+          "id": "daily_1_0",
+          "name": "Research Commission: Mysteries resolved",
+          "metric": "campaign",
+          "target": 1,
+          "label": "Mysteries resolved",
+          "reward": {
+            "promotion": 3,
+            "training": 12,
+            "materials": {
+              "leather": 2,
+              "brass": 2
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "daily_1_1",
+          "name": "Research Commission: Challenging research completed",
+          "metric": "hard",
+          "target": 1,
+          "label": "Challenging research completed",
+          "reward": {
+            "promotion": 5,
+            "training": 12,
+            "materials": {
+              "brass": 3,
+              "steel": 3
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        },
+        {
+          "id": "daily_1_2",
+          "name": "Research Commission: Lost ruins assessed",
+          "metric": "boss",
+          "target": 1,
+          "label": "Lost ruins assessed",
+          "reward": {
+            "promotion": 7,
+            "training": 12,
+            "materials": {
+              "steel": 1,
+              "paper": 1
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 1
+          }
+        }
+      ]
+    ],
+    "weekly_groups": [
+      [
+        {
+          "id": "weekly_0_0",
+          "name": "Weekly Mystery: Expedition trials completed",
+          "metric": "arena",
+          "target": 8,
+          "label": "Expedition trials completed",
+          "reward": {
+            "promotion": 25,
+            "training": 35,
+            "materials": {
+              "cloth": 1,
+              "leather": 1
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "weekly_0_1",
+          "name": "Weekly Mystery: Legendary expeditions completed",
+          "metric": "raid",
+          "target": 1,
+          "label": "Legendary expeditions completed",
+          "reward": {
+            "promotion": 27,
+            "training": 35,
+            "materials": {
+              "leather": 2,
+              "brass": 2
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "weekly_0_2",
+          "name": "Weekly Mystery: Chambers resolved",
+          "metric": "tower",
+          "target": 3,
+          "label": "Chambers resolved",
+          "reward": {
+            "promotion": 29,
+            "training": 35,
+            "materials": {
+              "brass": 3,
+              "steel": 3
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        }
+      ],
+      [
+        {
+          "id": "weekly_1_0",
+          "name": "Weekly Mystery: Encounters resolved",
+          "metric": "wins",
+          "target": 12,
+          "label": "Encounters resolved",
+          "reward": {
+            "promotion": 25,
+            "training": 39,
+            "materials": {
+              "leather": 2,
+              "brass": 2
+            },
+            "tokens": {
+              "standard": 1
+            },
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "weekly_1_1",
+          "name": "Weekly Mystery: Lost ruins assessed",
+          "metric": "boss",
+          "target": 2,
+          "label": "Lost ruins assessed",
+          "reward": {
+            "promotion": 27,
+            "training": 39,
+            "materials": {
+              "brass": 3,
+              "steel": 3
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        },
+        {
+          "id": "weekly_1_2",
+          "name": "Weekly Mystery: Research abilities activated",
+          "metric": "uses",
+          "target": 45,
+          "label": "Research abilities activated",
+          "reward": {
+            "promotion": 29,
+            "training": 39,
+            "materials": {
+              "steel": 1,
+              "paper": 1
+            },
+            "tokens": {},
+            "gear_specs": [],
+            "farm_marks": 3
+          }
+        }
+      ]
+    ],
+    "achievements": [
+      {
+        "id": "expedition_achievement_0",
+        "name": "The First Explorer",
+        "metric": "roster",
+        "target": 1,
+        "label": "Roster",
+        "category": "Collection",
+        "reward": {
+          "promotion": 10,
+          "training": 10,
+          "materials": {
+            "cloth": 1,
+            "leather": 1
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 2
+        }
+      },
+      {
+        "id": "expedition_achievement_1",
+        "name": "A Growing Society",
+        "metric": "roster",
+        "target": 10,
+        "label": "Roster",
+        "category": "Collection",
+        "reward": {
+          "promotion": 15,
+          "training": 14,
+          "materials": {
+            "leather": 2,
+            "brass": 2
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 2
+        }
+      },
+      {
+        "id": "expedition_achievement_2",
+        "name": "Different Ways to Research",
+        "metric": "classes",
+        "target": 12,
+        "label": "Classes",
+        "category": "Collection",
+        "reward": {
+          "promotion": 20,
+          "training": 18,
+          "materials": {
+            "brass": 3,
+            "steel": 3
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 2
+        }
+      },
+      {
+        "id": "expedition_achievement_3",
+        "name": "Expedition Personnel",
+        "metric": "generated",
+        "target": 10,
+        "label": "Generated",
+        "category": "Collection",
+        "reward": {
+          "promotion": 25,
+          "training": 22,
+          "materials": {
+            "steel": 1,
+            "paper": 1
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 2
+        }
+      },
+      {
+        "id": "expedition_achievement_4",
+        "name": "A Catalogue Without End",
+        "metric": "campaign_clear",
+        "target": 50,
+        "label": "Campaign clear",
+        "category": "Collection",
+        "reward": {
+          "promotion": 30,
+          "training": 26,
+          "materials": {
+            "paper": 2,
+            "glass": 2
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        }
+      },
+      {
+        "id": "expedition_achievement_5",
+        "name": "Lost Ruins Record",
+        "metric": "boss_clear",
+        "target": 8,
+        "label": "Boss clear",
+        "category": "Progression",
+        "reward": {
+          "promotion": 35,
+          "training": 30,
+          "materials": {
+            "glass": 3,
+            "wood": 3
+          },
+          "tokens": {
+            "standard": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        }
+      },
+      {
+        "id": "expedition_achievement_6",
+        "name": "Legendary Discoveries",
+        "metric": "raid_clear",
+        "target": 8,
+        "label": "Raid clear",
+        "category": "Progression",
+        "reward": {
+          "promotion": 40,
+          "training": 34,
+          "materials": {
+            "wood": 1,
+            "stone": 1
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        }
+      },
+      {
+        "id": "expedition_achievement_7",
+        "name": "Chambers of Eternity",
+        "metric": "tower_floor",
+        "target": 40,
+        "label": "Tower floor",
+        "category": "Progression",
+        "reward": {
+          "promotion": 45,
+          "training": 38,
+          "materials": {
+            "stone": 2,
+            "ink": 2
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 3
+        }
+      },
+      {
+        "id": "expedition_achievement_8",
+        "name": "Reliable Explorer",
+        "metric": "expedition_claims",
+        "target": 20,
+        "label": "Expedition claims",
+        "category": "Progression",
+        "reward": {
+          "promotion": 50,
+          "training": 42,
+          "materials": {
+            "ink": 3,
+            "restoration_fiber": 3
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 4
+        }
+      },
+      {
+        "id": "expedition_achievement_9",
+        "name": "Experienced Explorer",
+        "metric": "max_level",
+        "target": 75,
+        "label": "Max level",
+        "category": "Progression",
+        "reward": {
+          "promotion": 55,
+          "training": 46,
+          "materials": {
+            "restoration_fiber": 1,
+            "mechanical_parts": 1
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 4
+        }
+      },
+      {
+        "id": "expedition_achievement_10",
+        "name": "Exceptional Explorer",
+        "metric": "max_rank",
+        "target": 6,
+        "label": "Max rank",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 60,
+          "training": 50,
+          "materials": {
+            "mechanical_parts": 2,
+            "relic_shard": 2
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 4
+        }
+      },
+      {
+        "id": "expedition_achievement_11",
+        "name": "Personal Development",
+        "metric": "promotions",
+        "target": 15,
+        "label": "Promotions",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 65,
+          "training": 54,
+          "materials": {
+            "relic_shard": 3,
+            "cloth": 3
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 4
+        }
+      },
+      {
+        "id": "expedition_achievement_12",
+        "name": "Professional Mastery",
+        "metric": "talent_max",
+        "target": 3,
+        "label": "Talent max",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 70,
+          "training": 58,
+          "materials": {
+            "cloth": 1,
+            "leather": 1
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 5
+        }
+      },
+      {
+        "id": "expedition_achievement_13",
+        "name": "A Reliable Workshop",
+        "metric": "gear_upgrade",
+        "target": 10,
+        "label": "Gear upgrade",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 75,
+          "training": 62,
+          "materials": {
+            "leather": 2,
+            "brass": 2
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 5
+        }
+      },
+      {
+        "id": "expedition_achievement_14",
+        "name": "Careful Preparation",
+        "metric": "set_pieces",
+        "target": 3,
+        "label": "Set pieces",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 80,
+          "training": 66,
+          "materials": {
+            "brass": 3,
+            "steel": 3
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 5
+        }
+      },
+      {
+        "id": "expedition_achievement_15",
+        "name": "Field Academy",
+        "metric": "arena",
+        "target": 20,
+        "label": "Arena",
+        "category": "Endgame",
+        "reward": {
+          "promotion": 85,
+          "training": 70,
+          "materials": {
+            "steel": 1,
+            "paper": 1
+          },
+          "tokens": {
+            "elite": 1
+          },
+          "gear_specs": [],
+          "farm_marks": 5
+        }
+      }
+    ],
+    "login_rewards": [
+      {
+        "promotion": 0,
+        "training": 8,
+        "materials": {
+          "cloth": 1,
+          "leather": 1
+        },
+        "tokens": {
+          "standard": 1
+        },
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 2,
+        "training": 10,
+        "materials": {
+          "leather": 2,
+          "brass": 2
+        },
+        "tokens": {},
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 4,
+        "training": 12,
+        "materials": {
+          "brass": 3,
+          "steel": 3
+        },
+        "tokens": {
+          "standard": 1
+        },
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 6,
+        "training": 14,
+        "materials": {
+          "steel": 1,
+          "paper": 1
+        },
+        "tokens": {},
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 8,
+        "training": 16,
+        "materials": {
+          "paper": 2,
+          "glass": 2
+        },
+        "tokens": {
+          "standard": 1
+        },
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 10,
+        "training": 18,
+        "materials": {
+          "glass": 3,
+          "wood": 3
+        },
+        "tokens": {},
+        "gear_specs": [],
+        "farm_marks": 2
+      },
+      {
+        "promotion": 12,
+        "training": 20,
+        "materials": {
+          "wood": 1,
+          "stone": 1
+        },
+        "tokens": {
+          "elite": 1
+        },
+        "gear_specs": [],
+        "farm_marks": 2
+      }
+    ],
+    "rotation_salt": "great-expedition-mystery"
+  },
+  "enabled_modes": [
+    "arena",
+    "roster",
+    "sandbox",
+    "training",
+    "campaign",
+    "survival",
+    "scenario",
+    "boss",
+    "raid",
+    "tower",
+    "bounty",
+    "daily_boss",
+    "weekly_challenge"
+  ],
+  "scene_conditions": {},
+  "relationships": {
+    "labels": {
+      "Acquaintances": "Fellow Researchers",
+      "Friends": "Longtime Friends",
+      "Rivals": "Academic Rivals",
+      "Teammates": "Expedition Partners"
+    },
+    "contexts": [
+      {
+        "id": "academic_rivals",
+        "name": "Academic Rivals"
+      },
+      {
+        "id": "expedition_partners",
+        "name": "Expedition Partners"
+      },
+      {
+        "id": "former_students",
+        "name": "Former Students"
+      },
+      {
+        "id": "mentor_apprentice",
+        "name": "Mentor and Apprentice"
+      },
+      {
+        "id": "fellow_researchers",
+        "name": "Fellow Researchers"
+      },
+      {
+        "id": "trusted_guides",
+        "name": "Trusted Guides"
+      },
+      {
+        "id": "shared_discoverers",
+        "name": "Shared Discoverers"
+      },
+      {
+        "id": "relic_bound_companions",
+        "name": "Relic-Bound Companions"
+      },
+      {
+        "id": "longtime_friends",
+        "name": "Longtime Friends"
+      },
+      {
+        "id": "supernatural_pact",
+        "name": "Supernatural Pact"
+      },
+      {
+        "id": "former_rivals",
+        "name": "Former Rivals"
+      },
+      {
+        "id": "travel",
+        "name": "Expedition Partners"
+      },
+      {
+        "id": "mentor",
+        "name": "Mentor and Apprentice"
+      },
+      {
+        "id": "friends",
+        "name": "Longtime Friends"
+      },
+      {
+        "id": "rivals",
+        "name": "Academic Rivals"
+      },
+      {
+        "id": "shared_lore",
+        "name": "Shared Discoverers"
+      },
+      {
+        "id": "expedition",
+        "name": "Fellow Researchers"
+      },
+      {
+        "id": "homeland",
+        "name": "Research Colleagues"
+      },
+      {
+        "id": "old_treaty",
+        "name": "Joint Study Agreement"
+      }
+    ],
+    "bonuses": {
+      "Friends": {
+        "defense": 0.025,
+        "status_resistance": 0.03
+      },
+      "Rivals": {
+        "accuracy": 0.02
+      },
+      "Teammates": {
+        "initiative": 0.02
+      }
+    },
+    "training_routes": [
+      "archive_exchange",
+      "coastal_archive"
+    ]
+  },
+  "time_states": {
+    "enabled": true,
+    "states": [
+      {
+        "id": "morning_study",
+        "name": "Morning Study",
+        "mods": {
+          "accuracy": 0.015
+        },
+        "resource_regen": {
+          "focus": 1
+        }
+      },
+      {
+        "id": "quiet_observation",
+        "name": "Quiet Observation",
+        "mods": {
+          "status_accuracy": 0.025
+        }
+      },
+      {
+        "id": "changing_reflection",
+        "name": "Changing Reflection",
+        "mods": {
+          "initiative": 0.02
+        }
+      },
+      {
+        "id": "rest_period",
+        "name": "Rest Period",
+        "mods": {
+          "status_resistance": 0.025
+        },
+        "resource_regen": {
+          "stamina": 1
+        }
+      }
+    ],
+    "scene_states": {
+      "egypt": [
+        "morning_study",
+        "quiet_observation"
+      ],
+      "mesopotamia": [
+        "changing_reflection",
+        "rest_period"
+      ],
+      "amazon_basin": [
+        "morning_study",
+        "quiet_observation"
+      ],
+      "andes": [
+        "changing_reflection",
+        "rest_period"
+      ],
+      "himalayas": [
+        "morning_study",
+        "quiet_observation"
+      ],
+      "central_asian_deserts": [
+        "changing_reflection",
+        "rest_period"
+      ],
+      "mediterranean": [
+        "morning_study",
+        "quiet_observation"
+      ],
+      "southeast_asia": [
+        "changing_reflection",
+        "rest_period"
+      ],
+      "arctic": [
+        "morning_study",
+        "quiet_observation"
+      ],
+      "antarctica": [
+        "changing_reflection",
+        "rest_period"
+      ],
+      "atlantic_depths": [
+        "morning_study",
+        "quiet_observation"
+      ],
+      "unknown_territories": [
+        "changing_reflection",
+        "rest_period"
+      ],
+      "desert_camp": [
+        "morning_study",
+        "quiet_observation"
+      ],
+      "temple_hall": [
+        "changing_reflection",
+        "rest_period"
+      ],
+      "forgotten_library": [
+        "morning_study",
+        "quiet_observation"
+      ],
+      "rainforest": [
+        "changing_reflection",
+        "rest_period"
+      ],
+      "mountain_expedition": [
+        "morning_study",
+        "quiet_observation"
+      ],
+      "historic_museum": [
+        "changing_reflection",
+        "rest_period"
+      ],
+      "restoration_lab": [
+        "morning_study",
+        "quiet_observation"
+      ],
+      "old_harbor": [
+        "changing_reflection",
+        "rest_period"
+      ],
+      "volcanic_island": [
+        "morning_study",
+        "quiet_observation"
+      ],
+      "frozen_cave": [
+        "changing_reflection",
+        "rest_period"
+      ],
+      "sunken_ruins": [
+        "morning_study",
+        "quiet_observation"
+      ],
+      "research_station": [
+        "changing_reflection",
+        "rest_period"
+      ],
+      "historic_hotel": [
+        "morning_study",
+        "quiet_observation"
+      ],
+      "expedition_airfield": [
+        "changing_reflection",
+        "rest_period"
+      ],
+      "burial_chamber": [
+        "morning_study",
+        "quiet_observation"
+      ],
+      "observatory": [
+        "changing_reflection",
+        "rest_period"
+      ],
+      "weathered_courtyard": [
+        "morning_study",
+        "quiet_observation"
+      ],
+      "ancient_complex": [
+        "changing_reflection",
+        "rest_period"
+      ]
+    }
+  },
+  "duels": {
+    "enabled": true,
+    "bounty_slots": [],
+    "weekly_slots": []
+  },
+  "nemesis": {
+    "enabled": true,
+    "max_rivals": 8,
+    "max_stage": 5,
+    "background": "historic_hotel",
+    "rank": 1,
+    "level": 1,
+    "stage_levels": 3,
+    "ally_count": 1,
+    "alias_prefixes": [
+      "Patient",
+      "Steady",
+      "Thoughtful",
+      "Resourceful",
+      "Careful",
+      "Dedicated",
+      "Experienced",
+      "Practical",
+      "Observant",
+      "Determined"
+    ],
+    "alias_suffixes": [
+      "Researcher",
+      "Scholar",
+      "Guide",
+      "Curator",
+      "Observer",
+      "Archivist",
+      "Wanderer",
+      "Instructor",
+      "Colleague",
+      "Keeper"
+    ],
+    "reward": {
+      "promotion": 15,
+      "training": 20,
+      "xp": 70,
+      "materials": {
+        "cloth": 3,
+        "leather": 3
+      },
+      "tokens": {}
+    },
+    "portrait_hint": "Original fictional adult researcher or supernatural prism inhabitant, preserve explicit species anatomy, 1920s–1930s-inspired civilian context only where appropriate. No actual historical person or cultural stereotype.",
+    "story_hint": "A familiar fictional academic rival or prism inhabitant returns for a bounded research encounter; competition does not determine moral character or identity."
+  },
+  "crises": {
+    "enabled": true,
+    "max_active": 3,
+    "max_stages": 4,
+    "templates": [
+      {
+        "id": "mystery_egypt",
+        "name": "Egypt: New Reflection",
+        "description": "A finite recurring research challenge in the fictional prism realm.",
+        "stages": [
+          {
+            "id": "egypt_observation",
+            "name": "Initial Observation",
+            "description": "Complete a bounded fictional encounter.",
+            "scenes": [
+              "egypt"
+            ],
+            "rank": 1,
+            "level": 2,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "egypt_reflection",
+            "name": "The Changed Reflection",
+            "description": "Resolve the newly reflected abstract encounter.",
+            "scenes": [
+              "egypt",
+              "mesopotamia"
+            ],
+            "rank": 1,
+            "level": 5,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 15,
+          "training": 20,
+          "xp": 120,
+          "materials": {
+            "cloth": 3,
+            "leather": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "mystery_mesopotamia",
+        "name": "Mesopotamia: New Reflection",
+        "description": "A finite recurring research challenge in the fictional prism realm.",
+        "stages": [
+          {
+            "id": "mesopotamia_observation",
+            "name": "Initial Observation",
+            "description": "Complete a bounded fictional encounter.",
+            "scenes": [
+              "mesopotamia"
+            ],
+            "rank": 1,
+            "level": 5,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "mesopotamia_reflection",
+            "name": "The Changed Reflection",
+            "description": "Resolve the newly reflected abstract encounter.",
+            "scenes": [
+              "mesopotamia",
+              "amazon_basin"
+            ],
+            "rank": 1,
+            "level": 8,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 16,
+          "training": 23,
+          "xp": 132,
+          "materials": {
+            "leather": 3,
+            "brass": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "mystery_amazon_basin",
+        "name": "Amazon Basin: New Reflection",
+        "description": "A finite recurring research challenge in the fictional prism realm.",
+        "stages": [
+          {
+            "id": "amazon_basin_observation",
+            "name": "Initial Observation",
+            "description": "Complete a bounded fictional encounter.",
+            "scenes": [
+              "amazon_basin"
+            ],
+            "rank": 1,
+            "level": 8,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "amazon_basin_reflection",
+            "name": "The Changed Reflection",
+            "description": "Resolve the newly reflected abstract encounter.",
+            "scenes": [
+              "amazon_basin",
+              "andes"
+            ],
+            "rank": 1,
+            "level": 11,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 17,
+          "training": 26,
+          "xp": 144,
+          "materials": {
+            "brass": 3,
+            "steel": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "mystery_andes",
+        "name": "Andes: New Reflection",
+        "description": "A finite recurring research challenge in the fictional prism realm.",
+        "stages": [
+          {
+            "id": "andes_observation",
+            "name": "Initial Observation",
+            "description": "Complete a bounded fictional encounter.",
+            "scenes": [
+              "andes"
+            ],
+            "rank": 2,
+            "level": 11,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "andes_reflection",
+            "name": "The Changed Reflection",
+            "description": "Resolve the newly reflected abstract encounter.",
+            "scenes": [
+              "andes",
+              "himalayas"
+            ],
+            "rank": 2,
+            "level": 14,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 18,
+          "training": 29,
+          "xp": 156,
+          "materials": {
+            "steel": 3,
+            "paper": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "mystery_himalayas",
+        "name": "Himalayas: New Reflection",
+        "description": "A finite recurring research challenge in the fictional prism realm.",
+        "stages": [
+          {
+            "id": "himalayas_observation",
+            "name": "Initial Observation",
+            "description": "Complete a bounded fictional encounter.",
+            "scenes": [
+              "himalayas"
+            ],
+            "rank": 2,
+            "level": 14,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "himalayas_reflection",
+            "name": "The Changed Reflection",
+            "description": "Resolve the newly reflected abstract encounter.",
+            "scenes": [
+              "himalayas",
+              "central_asian_deserts"
+            ],
+            "rank": 2,
+            "level": 17,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 19,
+          "training": 32,
+          "xp": 168,
+          "materials": {
+            "paper": 3,
+            "glass": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "mystery_central_asian_deserts",
+        "name": "Central Asian Deserts: New Reflection",
+        "description": "A finite recurring research challenge in the fictional prism realm.",
+        "stages": [
+          {
+            "id": "central_asian_deserts_observation",
+            "name": "Initial Observation",
+            "description": "Complete a bounded fictional encounter.",
+            "scenes": [
+              "central_asian_deserts"
+            ],
+            "rank": 2,
+            "level": 17,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "central_asian_deserts_reflection",
+            "name": "The Changed Reflection",
+            "description": "Resolve the newly reflected abstract encounter.",
+            "scenes": [
+              "central_asian_deserts",
+              "mediterranean"
+            ],
+            "rank": 2,
+            "level": 20,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 20,
+          "training": 35,
+          "xp": 180,
+          "materials": {
+            "glass": 3,
+            "wood": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "mystery_mediterranean",
+        "name": "Mediterranean: New Reflection",
+        "description": "A finite recurring research challenge in the fictional prism realm.",
+        "stages": [
+          {
+            "id": "mediterranean_observation",
+            "name": "Initial Observation",
+            "description": "Complete a bounded fictional encounter.",
+            "scenes": [
+              "mediterranean"
+            ],
+            "rank": 3,
+            "level": 20,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "mediterranean_reflection",
+            "name": "The Changed Reflection",
+            "description": "Resolve the newly reflected abstract encounter.",
+            "scenes": [
+              "mediterranean",
+              "southeast_asia"
+            ],
+            "rank": 3,
+            "level": 23,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 21,
+          "training": 38,
+          "xp": 192,
+          "materials": {
+            "wood": 3,
+            "stone": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "mystery_southeast_asia",
+        "name": "Southeast Asia: New Reflection",
+        "description": "A finite recurring research challenge in the fictional prism realm.",
+        "stages": [
+          {
+            "id": "southeast_asia_observation",
+            "name": "Initial Observation",
+            "description": "Complete a bounded fictional encounter.",
+            "scenes": [
+              "southeast_asia"
+            ],
+            "rank": 3,
+            "level": 23,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "southeast_asia_reflection",
+            "name": "The Changed Reflection",
+            "description": "Resolve the newly reflected abstract encounter.",
+            "scenes": [
+              "southeast_asia",
+              "arctic"
+            ],
+            "rank": 3,
+            "level": 26,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 22,
+          "training": 41,
+          "xp": 204,
+          "materials": {
+            "stone": 3,
+            "ink": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "mystery_arctic",
+        "name": "Arctic: New Reflection",
+        "description": "A finite recurring research challenge in the fictional prism realm.",
+        "stages": [
+          {
+            "id": "arctic_observation",
+            "name": "Initial Observation",
+            "description": "Complete a bounded fictional encounter.",
+            "scenes": [
+              "arctic"
+            ],
+            "rank": 3,
+            "level": 26,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "arctic_reflection",
+            "name": "The Changed Reflection",
+            "description": "Resolve the newly reflected abstract encounter.",
+            "scenes": [
+              "arctic",
+              "antarctica"
+            ],
+            "rank": 3,
+            "level": 29,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 23,
+          "training": 44,
+          "xp": 216,
+          "materials": {
+            "ink": 3,
+            "restoration_fiber": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "mystery_antarctica",
+        "name": "Antarctica: New Reflection",
+        "description": "A finite recurring research challenge in the fictional prism realm.",
+        "stages": [
+          {
+            "id": "antarctica_observation",
+            "name": "Initial Observation",
+            "description": "Complete a bounded fictional encounter.",
+            "scenes": [
+              "antarctica"
+            ],
+            "rank": 4,
+            "level": 29,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "antarctica_reflection",
+            "name": "The Changed Reflection",
+            "description": "Resolve the newly reflected abstract encounter.",
+            "scenes": [
+              "antarctica",
+              "atlantic_depths"
+            ],
+            "rank": 4,
+            "level": 32,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 24,
+          "training": 47,
+          "xp": 228,
+          "materials": {
+            "restoration_fiber": 3,
+            "mechanical_parts": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "mystery_atlantic_depths",
+        "name": "Atlantic Depths: New Reflection",
+        "description": "A finite recurring research challenge in the fictional prism realm.",
+        "stages": [
+          {
+            "id": "atlantic_depths_observation",
+            "name": "Initial Observation",
+            "description": "Complete a bounded fictional encounter.",
+            "scenes": [
+              "atlantic_depths"
+            ],
+            "rank": 4,
+            "level": 32,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "atlantic_depths_reflection",
+            "name": "The Changed Reflection",
+            "description": "Resolve the newly reflected abstract encounter.",
+            "scenes": [
+              "atlantic_depths",
+              "unknown_territories"
+            ],
+            "rank": 4,
+            "level": 35,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 25,
+          "training": 50,
+          "xp": 240,
+          "materials": {
+            "mechanical_parts": 3,
+            "relic_shard": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      },
+      {
+        "id": "mystery_unknown_territories",
+        "name": "Unknown Territories: New Reflection",
+        "description": "A finite recurring research challenge in the fictional prism realm.",
+        "stages": [
+          {
+            "id": "unknown_territories_observation",
+            "name": "Initial Observation",
+            "description": "Complete a bounded fictional encounter.",
+            "scenes": [
+              "unknown_territories"
+            ],
+            "rank": 4,
+            "level": 35,
+            "size": 2,
+            "difficulty": "normal",
+            "round_limit": 48
+          },
+          {
+            "id": "unknown_territories_reflection",
+            "name": "The Changed Reflection",
+            "description": "Resolve the newly reflected abstract encounter.",
+            "scenes": [
+              "unknown_territories",
+              "egypt"
+            ],
+            "rank": 4,
+            "level": 38,
+            "size": 3,
+            "difficulty": "normal",
+            "round_limit": 48
+          }
+        ],
+        "reward": {
+          "promotion": 26,
+          "training": 53,
+          "xp": 252,
+          "materials": {
+            "relic_shard": 3,
+            "cloth": 3
+          },
+          "tokens": {
+            "standard": 1
+          }
+        }
+      }
+    ]
+  },
+  "expedition_vehicles": {
+    "enabled": true,
+    "name": "Expedition Fleet",
+    "singular": "Expedition Vehicle",
+    "starter_type": "expedition_automobile",
+    "max_level": 30,
+    "max_owned": 12,
+    "stats_labels": {
+      "durability": "Reliability",
+      "speed": "Travel Range",
+      "maneuver": "Environmental Compatibility",
+      "cargo": "Transport Capacity",
+      "crew": "Crew Seats",
+      "armament": "Comfort / Supply Efficiency"
+    },
+    "types": [
+      {
+        "id": "expedition_automobile",
+        "name": "Historical Expedition Automobile",
+        "description": "Historical Expedition Automobile is a fictional period-inspired civilian expedition option with abstract reliability, travel range, environment compatibility, capacity and comfort ratings.",
+        "quality": 1,
+        "min_level": 1,
+        "cost": {
+          "promotion": 0,
+          "materials": {}
+        },
+        "stats": {
+          "durability": 66,
+          "speed": 63,
+          "maneuver": 61,
+          "cargo": 55,
+          "crew": 4,
+          "armament": 52
+        },
+        "portrait_prompt": "WORLDBOUND VEHICLE PORTRAIT. Original 1920s–30s civilian touring automobile, dark olive, luggage rack, full vehicle, original generic design, centered full profile view on neutral gray background, no logos, text, weaponry or technical diagram"
+      },
+      {
+        "id": "utility_truck",
+        "name": "Utility Truck",
+        "description": "Utility Truck is a fictional period-inspired civilian expedition option with abstract reliability, travel range, environment compatibility, capacity and comfort ratings.",
+        "quality": 2,
+        "min_level": 1,
+        "cost": {
+          "promotion": 28,
+          "materials": {
+            "leather": 2,
+            "brass": 2
+          }
+        },
+        "stats": {
+          "durability": 75,
+          "speed": 53,
+          "maneuver": 60,
+          "cargo": 88,
+          "crew": 6,
+          "armament": 46
+        },
+        "portrait_prompt": "WORLDBOUND VEHICLE PORTRAIT. Original period civilian utility lorry with canvas cover, tan, complete vehicle, original generic design, centered full profile view on neutral gray background, no logos, text, weaponry or technical diagram"
+      },
+      {
+        "id": "vintage_aircraft",
+        "name": "Vintage Aircraft",
+        "description": "Vintage Aircraft is a fictional period-inspired civilian expedition option with abstract reliability, travel range, environment compatibility, capacity and comfort ratings.",
+        "quality": 3,
+        "min_level": 3,
+        "cost": {
+          "promotion": 36,
+          "materials": {
+            "brass": 3,
+            "steel": 3
+          }
+        },
+        "stats": {
+          "durability": 64,
+          "speed": 87,
+          "maneuver": 46,
+          "cargo": 56,
+          "crew": 4,
+          "armament": 47
+        },
+        "portrait_prompt": "WORLDBOUND VEHICLE PORTRAIT. Original civilian interwar propeller research aircraft, period fabric and metal, full silhouette, original generic design, centered full profile view on neutral gray background, no logos, text, weaponry or technical diagram"
+      },
+      {
+        "id": "research_vessel",
+        "name": "Research Vessel",
+        "description": "Research Vessel is a fictional period-inspired civilian expedition option with abstract reliability, travel range, environment compatibility, capacity and comfort ratings.",
+        "quality": 4,
+        "min_level": 3,
+        "cost": {
+          "promotion": 44,
+          "materials": {
+            "steel": 3,
+            "paper": 3
+          }
+        },
+        "stats": {
+          "durability": 85,
+          "speed": 48,
+          "maneuver": 37,
+          "cargo": 96,
+          "crew": 8,
+          "armament": 73
+        },
+        "portrait_prompt": "WORLDBOUND VEHICLE PORTRAIT. Original period civilian research ship, neutral hull and deck, complete silhouette, original generic design, centered full profile view on neutral gray background, no logos, text, weaponry or technical diagram"
+      },
+      {
+        "id": "riverboat",
+        "name": "Riverboat",
+        "description": "Riverboat is a fictional period-inspired civilian expedition option with abstract reliability, travel range, environment compatibility, capacity and comfort ratings.",
+        "quality": 2,
+        "min_level": 5,
+        "cost": {
+          "promotion": 52,
+          "materials": {
+            "paper": 4,
+            "glass": 4
+          }
+        },
+        "stats": {
+          "durability": 70,
+          "speed": 52,
+          "maneuver": 78,
+          "cargo": 66,
+          "crew": 5,
+          "armament": 55
+        },
+        "portrait_prompt": "WORLDBOUND VEHICLE PORTRAIT. Original period wooden civilian research riverboat, full original vessel, original generic design, centered full profile view on neutral gray background, no logos, text, weaponry or technical diagram"
+      },
+      {
+        "id": "mountain_transport",
+        "name": "Mountain Transport",
+        "description": "Mountain Transport is a fictional period-inspired civilian expedition option with abstract reliability, travel range, environment compatibility, capacity and comfort ratings.",
+        "quality": 3,
+        "min_level": 5,
+        "cost": {
+          "promotion": 60,
+          "materials": {
+            "glass": 4,
+            "wood": 4
+          }
+        },
+        "stats": {
+          "durability": 76,
+          "speed": 42,
+          "maneuver": 90,
+          "cargo": 57,
+          "crew": 4,
+          "armament": 49
+        },
+        "portrait_prompt": "WORLDBOUND VEHICLE PORTRAIT. Original interwar civilian pack transport wagon, simple wooden and steel frame, full representation, original generic design, centered full profile view on neutral gray background, no logos, text, weaponry or technical diagram"
+      },
+      {
+        "id": "arctic_vehicle",
+        "name": "Arctic Expedition Vehicle",
+        "description": "Arctic Expedition Vehicle is a fictional period-inspired civilian expedition option with abstract reliability, travel range, environment compatibility, capacity and comfort ratings.",
+        "quality": 4,
+        "min_level": 7,
+        "cost": {
+          "promotion": 68,
+          "materials": {
+            "wood": 5,
+            "stone": 5
+          }
+        },
+        "stats": {
+          "durability": 88,
+          "speed": 45,
+          "maneuver": 83,
+          "cargo": 70,
+          "crew": 5,
+          "armament": 54
+        },
+        "portrait_prompt": "WORLDBOUND VEHICLE PORTRAIT. Original interwar-inspired civilian enclosed tracked transport, full vehicle, nonmilitary design, original generic design, centered full profile view on neutral gray background, no logos, text, weaponry or technical diagram"
+      }
+    ],
+    "slots": [
+      {
+        "id": "comfort",
+        "name": "Comfort Finishing"
+      },
+      {
+        "id": "capacity",
+        "name": "Storage Upgrade"
+      },
+      {
+        "id": "mobility",
+        "name": "Environmental Compatibility"
+      },
+      {
+        "id": "reliability",
+        "name": "Service Level"
+      },
+      {
+        "id": "range",
+        "name": "Travel Range Rating"
+      }
+    ],
+    "equipment": [
+      {
+        "id": "comfort_grade_1",
+        "name": "Comfort Finishing 1",
+        "slot": "comfort",
+        "description": "Abstract expedition rating improvement, not a component plan or technical instruction.",
+        "min_level": 1,
+        "cost": {
+          "promotion": 8,
+          "materials": {
+            "cloth": 1,
+            "leather": 1
+          }
+        },
+        "bonuses": {
+          "armament": 3
+        }
+      },
+      {
+        "id": "comfort_grade_2",
+        "name": "Comfort Finishing 2",
+        "slot": "comfort",
+        "description": "Abstract expedition rating improvement, not a component plan or technical instruction.",
+        "min_level": 4,
+        "cost": {
+          "promotion": 16,
+          "materials": {
+            "cloth": 2,
+            "leather": 2
+          }
+        },
+        "bonuses": {
+          "armament": 6
+        }
+      },
+      {
+        "id": "comfort_grade_3",
+        "name": "Comfort Finishing 3",
+        "slot": "comfort",
+        "description": "Abstract expedition rating improvement, not a component plan or technical instruction.",
+        "min_level": 7,
+        "cost": {
+          "promotion": 24,
+          "materials": {
+            "cloth": 3,
+            "leather": 3
+          }
+        },
+        "bonuses": {
+          "armament": 9
+        }
+      },
+      {
+        "id": "capacity_grade_1",
+        "name": "Storage Upgrade 1",
+        "slot": "capacity",
+        "description": "Abstract expedition rating improvement, not a component plan or technical instruction.",
+        "min_level": 1,
+        "cost": {
+          "promotion": 8,
+          "materials": {
+            "leather": 1,
+            "brass": 1
+          }
+        },
+        "bonuses": {
+          "cargo": 3
+        }
+      },
+      {
+        "id": "capacity_grade_2",
+        "name": "Storage Upgrade 2",
+        "slot": "capacity",
+        "description": "Abstract expedition rating improvement, not a component plan or technical instruction.",
+        "min_level": 4,
+        "cost": {
+          "promotion": 16,
+          "materials": {
+            "leather": 2,
+            "brass": 2
+          }
+        },
+        "bonuses": {
+          "cargo": 6
+        }
+      },
+      {
+        "id": "capacity_grade_3",
+        "name": "Storage Upgrade 3",
+        "slot": "capacity",
+        "description": "Abstract expedition rating improvement, not a component plan or technical instruction.",
+        "min_level": 7,
+        "cost": {
+          "promotion": 24,
+          "materials": {
+            "leather": 3,
+            "brass": 3
+          }
+        },
+        "bonuses": {
+          "cargo": 9
+        }
+      },
+      {
+        "id": "mobility_grade_1",
+        "name": "Environmental Compatibility 1",
+        "slot": "mobility",
+        "description": "Abstract expedition rating improvement, not a component plan or technical instruction.",
+        "min_level": 1,
+        "cost": {
+          "promotion": 8,
+          "materials": {
+            "brass": 1,
+            "steel": 1
+          }
+        },
+        "bonuses": {
+          "maneuver": 3
+        }
+      },
+      {
+        "id": "mobility_grade_2",
+        "name": "Environmental Compatibility 2",
+        "slot": "mobility",
+        "description": "Abstract expedition rating improvement, not a component plan or technical instruction.",
+        "min_level": 4,
+        "cost": {
+          "promotion": 16,
+          "materials": {
+            "brass": 2,
+            "steel": 2
+          }
+        },
+        "bonuses": {
+          "maneuver": 6
+        }
+      },
+      {
+        "id": "mobility_grade_3",
+        "name": "Environmental Compatibility 3",
+        "slot": "mobility",
+        "description": "Abstract expedition rating improvement, not a component plan or technical instruction.",
+        "min_level": 7,
+        "cost": {
+          "promotion": 24,
+          "materials": {
+            "brass": 3,
+            "steel": 3
+          }
+        },
+        "bonuses": {
+          "maneuver": 9
+        }
+      },
+      {
+        "id": "reliability_grade_1",
+        "name": "Service Level 1",
+        "slot": "reliability",
+        "description": "Abstract expedition rating improvement, not a component plan or technical instruction.",
+        "min_level": 1,
+        "cost": {
+          "promotion": 8,
+          "materials": {
+            "steel": 1,
+            "paper": 1
+          }
+        },
+        "bonuses": {
+          "durability": 3
+        }
+      },
+      {
+        "id": "reliability_grade_2",
+        "name": "Service Level 2",
+        "slot": "reliability",
+        "description": "Abstract expedition rating improvement, not a component plan or technical instruction.",
+        "min_level": 4,
+        "cost": {
+          "promotion": 16,
+          "materials": {
+            "steel": 2,
+            "paper": 2
+          }
+        },
+        "bonuses": {
+          "durability": 6
+        }
+      },
+      {
+        "id": "reliability_grade_3",
+        "name": "Service Level 3",
+        "slot": "reliability",
+        "description": "Abstract expedition rating improvement, not a component plan or technical instruction.",
+        "min_level": 7,
+        "cost": {
+          "promotion": 24,
+          "materials": {
+            "steel": 3,
+            "paper": 3
+          }
+        },
+        "bonuses": {
+          "durability": 9
+        }
+      },
+      {
+        "id": "range_grade_1",
+        "name": "Travel Range Rating 1",
+        "slot": "range",
+        "description": "Abstract expedition rating improvement, not a component plan or technical instruction.",
+        "min_level": 1,
+        "cost": {
+          "promotion": 8,
+          "materials": {
+            "paper": 1,
+            "glass": 1
+          }
+        },
+        "bonuses": {
+          "speed": 3
+        }
+      },
+      {
+        "id": "range_grade_2",
+        "name": "Travel Range Rating 2",
+        "slot": "range",
+        "description": "Abstract expedition rating improvement, not a component plan or technical instruction.",
+        "min_level": 4,
+        "cost": {
+          "promotion": 16,
+          "materials": {
+            "paper": 2,
+            "glass": 2
+          }
+        },
+        "bonuses": {
+          "speed": 6
+        }
+      },
+      {
+        "id": "range_grade_3",
+        "name": "Travel Range Rating 3",
+        "slot": "range",
+        "description": "Abstract expedition rating improvement, not a component plan or technical instruction.",
+        "min_level": 7,
+        "cost": {
+          "promotion": 24,
+          "materials": {
+            "paper": 3,
+            "glass": 3
+          }
+        },
+        "bonuses": {
+          "speed": 9
+        }
+      }
+    ],
+    "roles": [
+      {
+        "id": "navigator",
+        "name": "Journey Navigator",
+        "attributes": [
+          "perception",
+          "intelligence"
+        ],
+        "classes": [
+          "navigator",
+          "cartographer",
+          "pilot"
+        ],
+        "benefit": "duration",
+        "weight": 0.12
+      },
+      {
+        "id": "coordinator",
+        "name": "Expedition Coordinator",
+        "attributes": [
+          "discipline",
+          "charisma"
+        ],
+        "classes": [
+          "expedition_leader",
+          "explorer"
+        ],
+        "benefit": "success",
+        "weight": 0.12
+      },
+      {
+        "id": "researcher",
+        "name": "Research Liaison",
+        "attributes": [
+          "intelligence",
+          "perception"
+        ],
+        "classes": [
+          "archaeologist",
+          "historian",
+          "relic_researcher"
+        ],
+        "benefit": "reward",
+        "weight": 0.1
+      },
+      {
+        "id": "care",
+        "name": "Medical Support",
+        "attributes": [
+          "vitality",
+          "endurance"
+        ],
+        "classes": [
+          "expedition_medic",
+          "bodyguard"
+        ],
+        "benefit": "event",
+        "weight": 0.1
+      },
+      {
+        "id": "mechanic",
+        "name": "Maintenance Liaison",
+        "attributes": [
+          "agility",
+          "dexterity"
+        ],
+        "classes": [
+          "mechanic",
+          "pilot"
+        ],
+        "benefit": "duration",
+        "weight": 0.13
+      },
+      {
+        "id": "supplies",
+        "name": "Supplies Coordinator",
+        "attributes": [
+          "discipline",
+          "intelligence"
+        ],
+        "classes": [
+          "quartermaster",
+          "wilderness_guide"
+        ],
+        "benefit": "materials",
+        "weight": 0.12
+      },
+      {
+        "id": "observer",
+        "name": "Observation Liaison",
+        "attributes": [
+          "perception",
+          "discipline"
+        ],
+        "classes": [
+          "naturalist",
+          "photographer"
+        ],
+        "benefit": "success",
+        "weight": 0.1
+      }
+    ],
+    "events": [
+      {
+        "id": "quiet_journey",
+        "name": "Quiet Journey",
+        "kind": "neutral",
+        "description": "The fictional journey is uneventful.",
+        "reward_bonus": 0,
+        "material_bonus": 0,
+        "success_bonus": 0,
+        "weight": 2
+      },
+      {
+        "id": "shared_observation",
+        "name": "Shared Observation",
+        "kind": "bonus",
+        "description": "An independent partner permits an additional fictional observation record.",
+        "reward_bonus": 0.1,
+        "material_bonus": 0.06,
+        "success_bonus": 0.02,
+        "weight": 1
+      },
+      {
+        "id": "welcome_meeting",
+        "name": "Welcome Meeting",
+        "kind": "bonus",
+        "description": "The expedition shares an original voluntary research note.",
+        "reward_bonus": 0.06,
+        "material_bonus": 0.12,
+        "success_bonus": 0,
+        "weight": 1
+      },
+      {
+        "id": "weather_delay",
+        "name": "Weather Delay",
+        "kind": "hazard",
+        "description": "Weather reduces one bounded abstract resource rating.",
+        "reward_bonus": -0.08,
+        "material_bonus": 0,
+        "success_bonus": -0.04,
+        "weight": 0.8
+      },
+      {
+        "id": "resource_review",
+        "name": "Resource Review",
+        "kind": "hazard",
+        "description": "An unexpected review reduces one minor reward.",
+        "reward_bonus": -0.05,
+        "material_bonus": -0.04,
+        "success_bonus": -0.03,
+        "weight": 0.8
+      },
+      {
+        "id": "good_record",
+        "name": "Careful Record",
+        "kind": "bonus",
+        "description": "A precise fictional catalogue note provides bounded research credit.",
+        "reward_bonus": 0.08,
+        "material_bonus": 0,
+        "success_bonus": 0.03,
+        "weight": 1
+      }
+    ]
+  }
+}

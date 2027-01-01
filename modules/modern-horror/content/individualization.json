@@ -1,0 +1,130 @@
+{
+  "traits_enabled": true,
+  "potential_enabled": true,
+  "traits": [
+    {
+      "id": "mh_nightborn",
+      "name": "Nightborn",
+      "name_de": "Nachtgeboren",
+      "description": "Feels most aware in the uneasy silence of night.",
+      "description_de": "Ist in der unheimlichen Stille der Nacht besonders aufmerksam.",
+      "kind": "positive",
+      "effects": {
+        "initiative": 0.03,
+        "accuracy": 0.015
+      },
+      "weight": 1,
+      "species": [
+        "vampire",
+        "werewolf",
+        "spirit"
+      ]
+    },
+    {
+      "id": "mh_haunted",
+      "name": "Haunted",
+      "name_de": "Heimgesucht",
+      "description": "Familiar whispers sharpen resolve but disrupt concentration.",
+      "description_de": "Vertraute Stimmen stärken den Willen, stören jedoch die Konzentration.",
+      "kind": "mixed",
+      "effects": {
+        "status_resistance": 0.03,
+        "accuracy": -0.02
+      },
+      "weight": 1
+    },
+    {
+      "id": "mh_silver_sensitivity",
+      "name": "Silver Sensitivity",
+      "name_de": "Silberempfindlich",
+      "description": "Silver wounds are harder to bear and disrupt recovery.",
+      "description_de": "Silberwunden sind schwerer zu ertragen und erschweren die Erholung.",
+      "kind": "negative",
+      "effects": {
+        "resistance:silver": -0.06,
+        "low_hp_healing": -0.04
+      },
+      "weight": 1,
+      "species": [
+        "werewolf",
+        "vampire"
+      ]
+    },
+    {
+      "id": "mh_supernatural_instinct",
+      "name": "Supernatural Instinct",
+      "name_de": "Übernatürlicher Instinkt",
+      "description": "Senses distortions before others can perceive them.",
+      "description_de": "Spürt Verzerrungen, bevor andere sie wahrnehmen.",
+      "kind": "positive",
+      "effects": {
+        "evasion": 0.03,
+        "status_accuracy": 0.015
+      },
+      "weight": 1
+    },
+    {
+      "id": "mh_unshakable_faith",
+      "name": "Unshakable Faith",
+      "name_de": "Unerschütterlicher Glaube",
+      "description": "Spiritual resolution strengthens companions in dark moments.",
+      "description_de": "Spirituelle Entschlossenheit ermutigt Gefährten in dunklen Stunden.",
+      "kind": "positive",
+      "effects": {
+        "team_synergy": 0.035,
+        "status_resistance": 0.02
+      },
+      "weight": 1,
+      "classes": [
+        "exorcist",
+        "guardian",
+        "channeler"
+      ]
+    },
+    {
+      "id": "mh_hunger",
+      "name": "Restless Hunger",
+      "name_de": "Rastloser Hunger",
+      "description": "A supernatural appetite lends strength at a cost.",
+      "description_de": "Ein übernatürlicher Appetit verleiht Kraft, kostet aber Ausdauer.",
+      "kind": "mixed",
+      "effects": {
+        "attack": 0.045,
+        "resource_regen": -0.1
+      },
+      "weight": 1,
+      "species": [
+        "vampire",
+        "undead",
+        "demon"
+      ]
+    },
+    {
+      "id": "mh_fading_presence",
+      "name": "Fading Presence",
+      "name_de": "Verblassende Präsenz",
+      "description": "A tenuous connection to the world weakens endurance.",
+      "description_de": "Eine schwache Verbindung zur Welt mindert die Ausdauer.",
+      "kind": "negative",
+      "effects": {
+        "hp": -0.055
+      },
+      "weight": 1,
+      "species": [
+        "spirit"
+      ]
+    },
+    {
+      "id": "mh_horror_survivor",
+      "name": "Horror Survivor",
+      "name_de": "Horrorüberlebender",
+      "description": "Finds an extra reserve when badly hurt.",
+      "description_de": "Findet bei schweren Verletzungen zusätzliche Kraft.",
+      "kind": "positive",
+      "effects": {
+        "low_hp_healing": 0.075
+      },
+      "weight": 1
+    }
+  ]
+}

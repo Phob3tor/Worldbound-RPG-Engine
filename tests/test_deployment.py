@@ -101,3 +101,38 @@ def test_update_keeps_custom_workflow_mapping(tmp_path,monkeypatch):
     merged=json.loads((w/"workflow_profiles.json").read_text())
     assert merged["old"]==old_manifest["old"] and "new" in merged
     assert not (tmp_path/".env").exists() and not (tmp_path/"modules/old/assets/generated/portrait.jpg").exists()
+
+def test_installation_art_operator_key_generated_and_preserved(tmp_path,monkeypatch,capsys):
+    env=tmp_path/".env"
+    monkeypatch.setattr(deploy,"ENV",env)
+    monkeypatch.setattr(deploy,"preflight",lambda *a,**kw:None)
+    monkeypatch.setattr(deploy,"compose",lambda *a,**kw:None)
+    monkeypatch.setattr(deploy,"gpu_vram",lambda:None)
+    args=deploy.parser().parse_args(["install","--mode","mock","--yes","--no-test","--models-dir",str(tmp_path/"models")])
+    deploy.install(args)
+    assert not deploy.load_env().get("WB_ART_OPERATOR_KEY")
+    deploy.write_env({"WB_ART_REQUIRE_OPERATOR_KEY":"true"})
+    deploy.install(args)
+    key=deploy.load_env()["WB_ART_OPERATOR_KEY"]
+    assert len(key)>=24 and key not in capsys.readouterr().out
+    deploy.install(args)
+    assert deploy.load_env()["WB_ART_OPERATOR_KEY"]==key
+    assert key not in capsys.readouterr().out
+    deploy.write_env({"WB_ART_OPERATOR_KEY":"","UD_SETUP_KEY":"a-private-strong-setup-key"})
+    deploy.install(args)
+    assert deploy.load_env()["WB_ART_OPERATOR_KEY"]==""
+
+def test_pinned_engine_version_updates_after_backup(tmp_path,monkeypatch):
+    monkeypatch.setattr(deploy,"ROOT",tmp_path)
+    monkeypatch.setattr(deploy,"ENV",tmp_path/".env")
+    (tmp_path/".env").write_text("WB_ENGINE_VERSION=1.16.0\nCUSTOM=stay\n")
+    src=tmp_path/"backend/ud/__init__.py"
+    src.parent.mkdir(parents=True)
+    src.write_text('__version__ = "1.17.0"\n')
+    events=[]
+    monkeypatch.setattr(deploy,"backup",lambda restart:events.append(("backup",deploy.load_env()["WB_ENGINE_VERSION"])))
+    monkeypatch.setattr(deploy,"compose",lambda *a,**k:events.append(("build",deploy.load_env()["WB_ENGINE_VERSION"])))
+    args=deploy.parser().parse_args(["update","--yes"])
+    deploy.update(args)
+    assert events==[("backup","1.16.0"),("build","1.17.0")]
+    assert deploy.load_env()["CUSTOM"]=="stay"

@@ -1,0 +1,868 @@
+[
+  {
+    "id": "burning",
+    "name": "Burning",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.036,
+    "hot": 0,
+    "stack": 2,
+    "damage_type": "fire",
+    "description": "Burning: 3.6% max HP fire damage per turn; up to 2 stacks",
+    "icon_prompt": "Burning, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "frozen",
+    "name": "Frozen",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.25,
+      "evasion": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "frost",
+    "description": "Frozen: initiative -25%; evasion -10%; next action lost; stun guard prevents lockout",
+    "icon_prompt": "Frozen, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text",
+    "stun": true
+  },
+  {
+    "id": "shocked",
+    "name": "Shock",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.15
+    },
+    "dot": 0.02,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "electrical",
+    "description": "Shock: accuracy -15%; 2.0% max HP electrical damage per turn",
+    "icon_prompt": "Shock, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "poisoned",
+    "name": "Toxic Exposure",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.029,
+    "hot": 0,
+    "stack": 2,
+    "damage_type": "toxic",
+    "description": "Toxic Exposure: 2.9% max HP toxic damage per turn; up to 2 stacks",
+    "icon_prompt": "Toxic Exposure, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "bleeding",
+    "name": "Physical Trauma",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.025,
+    "hot": 0,
+    "stack": 2,
+    "damage_type": "physical",
+    "description": "Physical Trauma: 2.5% max HP physical damage per turn; up to 2 stacks",
+    "icon_prompt": "Physical Trauma, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "silenced",
+    "name": "Silenced",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "psychic",
+    "description": "Silenced: special abilities temporarily disabled; basic attack remains",
+    "icon_prompt": "Silenced, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text",
+    "silence": true
+  },
+  {
+    "id": "rooted",
+    "name": "Anchored",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.2,
+      "evasion": -0.14
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "gravitational",
+    "description": "Anchored: initiative -20%; evasion -14%",
+    "icon_prompt": "Anchored, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "feared",
+    "name": "Terrified",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.15,
+      "accuracy": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "psychic",
+    "description": "Terrified: attack -15%; accuracy -10%",
+    "icon_prompt": "Terrified, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "blinded",
+    "name": "Flare Blindness",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.23
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "energy",
+    "description": "Flare Blindness: accuracy -23%",
+    "icon_prompt": "Flare Blindness, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "weakened",
+    "name": "Weakened",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.18
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Weakened: attack -18%",
+    "icon_prompt": "Weakened, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "regenerating",
+    "name": "Regenerating",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0.036,
+    "stack": 1,
+    "damage_type": "energy",
+    "description": "Regenerating: 3.6% max HP healed per turn",
+    "icon_prompt": "Regenerating, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "shielded",
+    "name": "Shielded",
+    "kind": "positive",
+    "mods": {
+      "damage_taken": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "energy",
+    "description": "Shielded: damage taken -12%",
+    "icon_prompt": "Shielded, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "inspired",
+    "name": "Inspired",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.1,
+      "accuracy": 0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Inspired: attack +10%; accuracy +8%",
+    "icon_prompt": "Inspired, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "empowered",
+    "name": "Empowered",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.18
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "energy",
+    "description": "Empowered: attack +18%",
+    "icon_prompt": "Empowered, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "enraged",
+    "name": "Rage Surge",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.22,
+      "defense": -0.15
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "kinetic",
+    "description": "Rage Surge: attack +22%; defense -15%",
+    "icon_prompt": "Rage Surge, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "blessed",
+    "name": "Astral Protection",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.14,
+      "defense": 0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "arcane",
+    "description": "Astral Protection: status resistance +14%; defense +10%",
+    "icon_prompt": "Astral Protection, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "corrupted",
+    "name": "Corrupted",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.12
+    },
+    "dot": 0.022,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "void",
+    "description": "Corrupted: defense -12%; 2.2% max HP void damage per turn",
+    "icon_prompt": "Corrupted, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "mana_drain",
+    "name": "Charge Depletion",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.1,
+      "status_accuracy": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "energy",
+    "description": "Charge Depletion: attack -10%; status accuracy -12%",
+    "icon_prompt": "Charge Depletion, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "spell_vulnerability",
+    "name": "Power Vulnerability",
+    "kind": "negative",
+    "mods": {
+      "damage_taken": 0.18
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "arcane",
+    "description": "Power Vulnerability: damage taken +18%",
+    "icon_prompt": "Power Vulnerability, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "stunned",
+    "name": "Disoriented",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Disoriented: next action lost; stun guard prevents lockout",
+    "icon_prompt": "Disoriented, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text",
+    "stun": true
+  },
+  {
+    "id": "exposed",
+    "name": "Armor Gap",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.2
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Armor Gap: defense -20%",
+    "icon_prompt": "Armor Gap, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "slowed",
+    "name": "Slowed",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.22
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "frost",
+    "description": "Slowed: initiative -22%",
+    "icon_prompt": "Slowed, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "temporary_immunity",
+    "name": "Dampening Ward",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "energy",
+    "description": "Dampening Ward: negative statuses temporarily resisted",
+    "icon_prompt": "Dampening Ward, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text",
+    "immunity": true
+  },
+  {
+    "id": "counterattack",
+    "name": "Reactive Guard",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "kinetic",
+    "description": "Reactive Guard: 40% chance to counter an attacker once per action",
+    "icon_prompt": "Reactive Guard, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text",
+    "counter": true
+  },
+  {
+    "id": "guarded",
+    "name": "Guarded",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.18
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Guarded: defense +18%",
+    "icon_prompt": "Guarded, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "haste",
+    "name": "Reflex Boost",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.22
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "temporal",
+    "description": "Reflex Boost: initiative +22%",
+    "icon_prompt": "Reflex Boost, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "focused",
+    "name": "Perfect Focus",
+    "kind": "positive",
+    "mods": {
+      "accuracy": 0.16,
+      "crit": 0.07
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "psychic",
+    "description": "Perfect Focus: accuracy +16%; crit +7%",
+    "icon_prompt": "Perfect Focus, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "marked",
+    "name": "Target Marked",
+    "kind": "negative",
+    "mods": {
+      "damage_taken": 0.15
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "energy",
+    "description": "Target Marked: damage taken +15%",
+    "icon_prompt": "Target Marked, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "warded",
+    "name": "Warded",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.18
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "arcane",
+    "description": "Warded: status resistance +18%",
+    "icon_prompt": "Warded, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "fortified",
+    "name": "Fortified",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.23
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Fortified: defense +23%",
+    "icon_prompt": "Fortified, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "disarmed",
+    "name": "Disarmed",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Disarmed: blocks attacks using disarm-sensitive damage types, not every action",
+    "icon_prompt": "Disarmed, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text",
+    "disarm": true
+  },
+  {
+    "id": "cursed",
+    "name": "Hexed",
+    "kind": "negative",
+    "mods": {
+      "status_resistance": -0.12,
+      "attack": -0.09
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "arcane",
+    "description": "Hexed: status resistance -12%; attack -9%",
+    "icon_prompt": "Hexed, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "power_suppression",
+    "name": "Power Suppression",
+    "kind": "negative",
+    "mods": {
+      "status_accuracy": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "energy",
+    "description": "Power Suppression: status accuracy -8%; temporarily suppresses superpower abilities; basic action remains",
+    "icon_prompt": "Power Suppression, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text",
+    "suppress_tags": [
+      "superpower"
+    ]
+  },
+  {
+    "id": "accelerated",
+    "name": "Accelerated",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.24,
+      "evasion": 0.05
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "temporal",
+    "description": "Accelerated: initiative +24%; evasion +5%",
+    "icon_prompt": "Accelerated, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "temporal_lock",
+    "name": "Temporal Lock",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.2
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "temporal",
+    "description": "Temporal Lock: initiative -20%; next action lost; stun guard prevents lockout",
+    "icon_prompt": "Temporal Lock, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text",
+    "stun": true
+  },
+  {
+    "id": "mind_disrupted",
+    "name": "Mind Disrupted",
+    "kind": "negative",
+    "mods": {
+      "status_accuracy": -0.19,
+      "attack": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "psychic",
+    "description": "Mind Disrupted: status accuracy -19%; attack -8%; temporarily suppresses psychic abilities; basic action remains",
+    "icon_prompt": "Mind Disrupted, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text",
+    "suppress_tags": [
+      "psychic"
+    ]
+  },
+  {
+    "id": "gravitational_crush",
+    "name": "Gravitational Crush",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.11
+    },
+    "dot": 0.025,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "gravitational",
+    "description": "Gravitational Crush: defense -11%; 2.5% max HP gravitational damage per turn",
+    "icon_prompt": "Gravitational Crush, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "ionized",
+    "name": "Ionized",
+    "kind": "negative",
+    "mods": {
+      "evasion": -0.06
+    },
+    "dot": 0.013,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "electrical",
+    "description": "Ionized: evasion -6%; 1.3% max HP electrical damage per turn; electrical resistance -16%; energy resistance -7%",
+    "icon_prompt": "Ionized, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text",
+    "resistance_mods": {
+      "electrical": -0.16,
+      "energy": -0.07
+    }
+  },
+  {
+    "id": "supercharged",
+    "name": "Supercharged",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.14,
+      "status_accuracy": 0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "energy",
+    "description": "Supercharged: attack +14%; status accuracy +8%",
+    "icon_prompt": "Supercharged, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "phase_shifted",
+    "name": "Phase Shifted",
+    "kind": "positive",
+    "mods": {
+      "evasion": 0.18,
+      "resistance": 0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "void",
+    "description": "Phase Shifted: evasion +18%; resistance +10%",
+    "icon_prompt": "Phase Shifted, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "energy_drain",
+    "name": "Energy Drain",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.11,
+      "status_accuracy": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "energy",
+    "description": "Energy Drain: attack -11%; status accuracy -10%",
+    "icon_prompt": "Energy Drain, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "reality_distortion",
+    "name": "Reality Distortion",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.13,
+      "defense": -0.09,
+      "accuracy": -0.05
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "void",
+    "description": "Reality Distortion: initiative -13%; defense -9%; accuracy -5%",
+    "icon_prompt": "Reality Distortion, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "power_overload",
+    "name": "Power Overload",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.21,
+      "defense": -0.14,
+      "status_resistance": -0.07
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "energy",
+    "description": "Power Overload: attack +21%; defense -14%; status resistance -7%",
+    "icon_prompt": "Power Overload, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "adaptive_armor",
+    "name": "Adaptive Armor",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.2,
+      "resistance": 0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "kinetic",
+    "description": "Adaptive Armor: defense +20%; resistance +8%",
+    "icon_prompt": "Adaptive Armor, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "mimicked",
+    "name": "Mimicked",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "energy",
+    "description": "Mimicked: Temporary combat state.",
+    "icon_prompt": "Mimicked, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "drenched",
+    "name": "Drenched",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.1,
+      "evasion": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "frost",
+    "description": "Drenched: initiative -10%; evasion -8%; fire resistance +15%; electrical resistance -15%",
+    "icon_prompt": "Drenched, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text",
+    "resistance_mods": {
+      "fire": 0.15,
+      "electrical": -0.15
+    }
+  },
+  {
+    "id": "gravitational_lock",
+    "name": "Gravitational Lock",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.23,
+      "evasion": -0.11
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "gravitational",
+    "description": "Gravitational Lock: initiative -23%; evasion -11%",
+    "icon_prompt": "Gravitational Lock, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "psychic_disruption",
+    "name": "Psychic Disruption",
+    "kind": "negative",
+    "mods": {
+      "status_resistance": -0.12,
+      "accuracy": -0.11
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "psychic",
+    "description": "Psychic Disruption: status resistance -12%; accuracy -11%",
+    "icon_prompt": "Psychic Disruption, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "corroded",
+    "name": "Corroded",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.16
+    },
+    "dot": 0.012,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "toxic",
+    "description": "Corroded: defense -16%; 1.2% max HP toxic damage per turn; physical resistance -10%",
+    "icon_prompt": "Corroded, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text",
+    "resistance_mods": {
+      "physical": -0.1
+    }
+  },
+  {
+    "id": "shield_break",
+    "name": "Shield Break",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.11,
+      "damage_taken": 0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "energy",
+    "description": "Shield Break: defense -11%; damage taken +10%",
+    "icon_prompt": "Shield Break, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "shaken",
+    "name": "Shaken",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.17,
+      "accuracy": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "kinetic",
+    "description": "Shaken: initiative -17%; accuracy -8%",
+    "icon_prompt": "Shaken, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "winded",
+    "name": "Winded",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.14,
+      "attack": -0.07
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "wind",
+    "description": "Winded: initiative -14%; attack -7%",
+    "icon_prompt": "Winded, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "radiated",
+    "name": "Radiated",
+    "kind": "negative",
+    "mods": {
+      "healing": -0.13
+    },
+    "dot": 0.028,
+    "hot": 0,
+    "stack": 2,
+    "damage_type": "radiation",
+    "description": "Radiated: healing -13%; 2.8% max HP radiation damage per turn; up to 2 stacks",
+    "icon_prompt": "Radiated, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "sonic_disruption",
+    "name": "Sonic Disruption",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.12,
+      "status_accuracy": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "sonic",
+    "description": "Sonic Disruption: accuracy -12%; status accuracy -8%",
+    "icon_prompt": "Sonic Disruption, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "arcane_bond",
+    "name": "Arcane Bond",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.11,
+      "status_accuracy": 0.09
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "arcane",
+    "description": "Arcane Bond: status resistance +11%; status accuracy +9%",
+    "icon_prompt": "Arcane Bond, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "cosmic_veil",
+    "name": "Cosmic Veil",
+    "kind": "positive",
+    "mods": {
+      "damage_taken": -0.1,
+      "evasion": 0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "cosmic",
+    "description": "Cosmic Veil: damage taken -10%; evasion +10%",
+    "icon_prompt": "Cosmic Veil, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "thermal_ward",
+    "name": "Thermal Ward",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "fire",
+    "description": "Thermal Ward: defense +8%; fire resistance +20%; radiation resistance +9%",
+    "icon_prompt": "Thermal Ward, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text",
+    "resistance_mods": {
+      "fire": 0.2,
+      "radiation": 0.09
+    }
+  },
+  {
+    "id": "frost_ward",
+    "name": "Frost Ward",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "frost",
+    "description": "Frost Ward: defense +8%; frost resistance +20%; kinetic resistance +8%",
+    "icon_prompt": "Frost Ward, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text",
+    "resistance_mods": {
+      "frost": 0.2,
+      "kinetic": 0.08
+    }
+  },
+  {
+    "id": "cloaked",
+    "name": "Concealed",
+    "kind": "positive",
+    "mods": {
+      "evasion": 0.2
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "psychic",
+    "description": "Concealed: evasion +20%",
+    "icon_prompt": "Concealed, one clear high-contrast color-coded original superhero status emblem, exactly centered on neutral medium gray, no text"
+  }
+]

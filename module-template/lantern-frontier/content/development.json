@@ -1,0 +1,117 @@
+{
+  "enabled": true,
+  "evolution": {
+    "enabled": true,
+    "paths": [
+      {
+        "id": "frontier_path",
+        "name": "Frontier training",
+        "description": "Example branching growth.",
+        "nodes": [
+          {
+            "id": "frontier_init",
+            "name": "Initiation",
+            "description": "First adaptation.",
+            "requires": [],
+            "level": 2,
+            "rank": 1,
+            "cost": 2,
+            "bonuses": {
+              "hp": 0.02
+            },
+            "visual_hint": "Subtle lantern motif"
+          },
+          {
+            "id": "frontier_guard",
+            "name": "Guard",
+            "description": "Protective adaptation.",
+            "requires": [
+              "frontier_init"
+            ],
+            "level": 4,
+            "rank": 1,
+            "cost": 3,
+            "bonuses": {
+              "defense": 0.02
+            },
+            "visual_hint": "Lantern emblem"
+          },
+          {
+            "id": "frontier_swift",
+            "name": "Swift",
+            "description": "Mobility adaptation.",
+            "requires": [
+              "frontier_init"
+            ],
+            "level": 4,
+            "rank": 1,
+            "cost": 3,
+            "bonuses": {
+              "initiative": 0.02
+            },
+            "visual_hint": "Wind motif"
+          }
+        ]
+      }
+    ]
+  },
+  "symbiosis": {
+    "enabled": true,
+    "rules": [
+      {
+        "id": "frontier_link",
+        "name": "Shared journey",
+        "description": "Cooperative practice.",
+        "left": {
+          "classes": [
+            "keeper"
+          ]
+        },
+        "right": {
+          "classes": [
+            "mender",
+            "scout"
+          ]
+        },
+        "thresholds": [
+          3,
+          8,
+          15
+        ],
+        "max_level": 3,
+        "bonuses": {
+          "defense": 0.03
+        }
+      }
+    ]
+  },
+  "colonies": {
+    "enabled": true,
+    "max_colonies": 3,
+    "max_members": 5,
+    "max_level": 5,
+    "specializations": [
+      {
+        "id": "frontier_company",
+        "name": "Travel company",
+        "description": "Persistent cooperative group.",
+        "production": 10,
+        "bonus": {
+          "hp": 0.025
+        }
+      }
+    ],
+    "research": [
+      {
+        "id": "frontier_craft",
+        "name": "Trail practice",
+        "description": "Modest cooperative improvement.",
+        "cost": 12,
+        "min_level": 1,
+        "bonuses": {
+          "defense": 0.01
+        }
+      }
+    ]
+  }
+}

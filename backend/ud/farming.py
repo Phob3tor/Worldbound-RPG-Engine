@@ -88,6 +88,7 @@ def _mission(db,a,id):
     if id not in completed:raise HTTPException(409,"Clear this campaign mission once before auto-farming")
     mission=next((m for c in mission_list(db,a) for m in c.get("missions",[]) if m["id"]==id),None)
     if not mission:raise HTTPException(404,"Campaign mission not found")
+    if mission.get("conditions",{}).get("humanitarian"):raise HTTPException(409,"Humanitarian contributions cannot be repeated for rewards")
     return mission
 
 
@@ -123,13 +124,15 @@ def _aggregate(history):
 
 @router.get("")
 def catalog(mission:str|None=None,limit:int=Query(20,ge=1,le=100),db=Depends(get_db),a:Account=Depends(account)):
-    from .arena import progress
+    from .arena import progress,mission_list
     _,completed=progress(db,a)
+    repeatable=mission in completed if mission is not None else False
+    if repeatable and any(m["id"]==mission and m.get("conditions",{}).get("humanitarian") for ch in mission_list(db,a) for m in ch.get("missions",[])):repeatable=False
     active=db.scalar(_active_stmt(a.id).order_by(Entry.created.desc()))
     history=db.scalars(select(Entry).where(Entry.owner==a.id,Entry.kind==KIND,
                Entry.data["status"].as_string().in_(TERMINAL)).order_by(Entry.created.desc(),Entry.id).limit(limit)).all()
     return {"active":_view(active) if active else None,"history":[_view(row) for row in history],
-            "cleared":mission in completed if mission is not None else False,"max_runs":MAX_RUNS,
+            "cleared":repeatable,"max_runs":MAX_RUNS,
             "progression":is_progression(a),"marks":farm_marks.view(db,a)}
 
 
@@ -172,6 +175,7 @@ def start(b:FarmRequest,db=Depends(get_db),a:Account=Depends(account)):
                 "status":"queued","completed":0,"marks_cost_per_run":cost,"marks_reserved":reserved,"marks_used":0,"marks_refunded":0,"history":[],"rewards":_aggregate([]),
                 "updated":clock,"stop_reason":None,"error":None,
                 "mission_digest":_digest(mission),"pack_digest":_digest(pack),
+                **({"custom_game_rules":state["custom_game_rules"]} if state.get("custom_game_rules") else {}),
             })
             db.add(row);db.commit();return _view(row)
         finally:pack_context.reset(token)
@@ -218,7 +222,7 @@ def _release_marks(db,a,d):
 
 
 def _iteration(db,row,a):
-    from .arena import build,with_token_odds,settle
+    from .arena import build,with_token_odds,settle,wave
     from .combat import simulate
     d=copy.deepcopy(row.data);b=FarmRequest.model_validate(d)
     if d["completed"]>=b.count:
@@ -242,8 +246,13 @@ def _iteration(db,row,a):
     if _digest(mission)!=d["mission_digest"] or _digest(pack_context.get())!=d["pack_digest"]:
         raise HTTPException(409,"Campaign content changed during auto-farming; start a new farm")
     # Keep completed records and award exactly once in the same commit.
-    s=with_token_odds(build(db,a,_payload(b),farm_id=row.id),a)
+    s=with_token_odds(build(db,a,_payload(b),farm_id=row.id,**({"rules_snapshot":d["custom_game_rules"]} if "custom_game_rules" in d else {})),a)
     simulate(s,1000)
+    if s.get("mission_conditions"):
+        for _ in range(s["waves"]-1):
+            next_=wave(s,db,a)
+            if next_ is s:break
+            s=next_;simulate(s,1000)
     if s.get("status")!="complete":raise RuntimeError("Combat exceeded its bounded turn limit")
     s["revision"]=1;s["farm_id"]=row.id;s["farm_iteration"]=d["completed"]+1
     battle=Battle(id=uid(),owner=a.id,mode="campaign",status="active",state=s)
@@ -334,6 +343,8 @@ def portable_data(d,character_ids,battle_ids):
     history=d.get("history")
     completed=integer(d.get("completed"),0,b.count)
     if not isinstance(history,list) or len(history)!=completed:raise ValueError("Invalid auto-farm history")
+    from .custom_combat_rules import validate_snapshot
+    snap=validate_snapshot(d.get("custom_game_rules"))
     clean_history=[];seen=set()
     for run in history:
         bid=text(run.get("battle_id"),100)
@@ -342,7 +353,7 @@ def portable_data(d,character_ids,battle_ids):
         winner=run.get("winner")
         if winner not in ("A","B","draw"):raise ValueError("Invalid auto-farm outcome")
         loot=run.get("loot")
-        if not isinstance(loot,list) or len(loot)>1:raise ValueError("Invalid auto-farm loot")
+        if not isinstance(loot,list) or len(loot)>(10 if snap else 1):raise ValueError("Invalid auto-farm loot")
         clean_loot=[]
         for item in loot:
             from .gear_rules import SLOTS
@@ -356,8 +367,8 @@ def portable_data(d,character_ids,battle_ids):
         materials={k:integer(v,0,MATERIAL_CAP) for k,v in materials.items()}
         materials={k:v for k,v in materials.items() if v}
         clean_history.append({**({"materials":materials} if materials else {}),"battle_id":bid,"winner":winner,"rounds":integer(run.get("rounds"),1,100),
-            **{k:integer(run.get(k),0,1000000) for k in ("promotion","training","xp")},
-            "loot":clean_loot,"tokens":{k:integer(v,0,2) for k,v in tokens.items()},
+            **{k:integer(run.get(k),0,1000000000 if snap else 1000000) for k in ("promotion","training","xp")},
+            "loot":clean_loot,"tokens":{k:integer(v,0,1000000000 if snap else 2) for k,v in tokens.items()},
             "completed_at":ts(run.get("completed_at"))})
     cost=integer(d.get("marks_cost_per_run",1),1,10)
     reserved=integer(d.get("marks_reserved",0),0,(b.count-completed)*cost)
@@ -367,7 +378,7 @@ def portable_data(d,character_ids,battle_ids):
     reason=d.get("stop_reason")
     if status in ACTIVE:status="cancelled";reason="restored"
     if reason not in STOP_REASONS:raise ValueError("Invalid auto-farm stop reason")
-    return {**b.model_dump(),"mission_name":text(d.get("mission_name"),200),
+    return {**b.model_dump(),**({"custom_game_rules":snap} if snap else {}),"mission_name":text(d.get("mission_name"),200),
             "member_names":[text(v,200) for v in names],"status":status,"completed":completed,
             "history":clean_history,"rewards":_aggregate(clean_history),"updated":ts(d.get("updated")),
             "marks_cost_per_run":cost,"marks_reserved":0,"marks_used":used,"marks_refunded":refunded+reserved,

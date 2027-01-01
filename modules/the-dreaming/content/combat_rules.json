@@ -1,0 +1,480 @@
+{
+  "basic_type": "physical",
+  "basic_name": "Basic Action",
+  "disarm_types": [
+    "physical"
+  ],
+  "revive_cap": 1,
+  "enforce_ability_classes": true,
+  "effect_aware_ai": true,
+  "attrition": {
+    "start": 10,
+    "damage_per_round": 0.047,
+    "damage_cap": 0.85,
+    "recovery_per_round": 0.075,
+    "recovery_cap": 0.8
+  },
+  "status_combos": [
+    {
+      "id": "dream_combo_0",
+      "name": "Mirror Doubt",
+      "required_statuses": [
+        "illusion"
+      ],
+      "damage_types": [
+        "reflection"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.08,
+      "effects": [
+        {
+          "op": "status",
+          "status": "exposed",
+          "duration": 1,
+          "chance": 0.6
+        }
+      ],
+      "consume_statuses": [
+        "illusion"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "dream_combo_1",
+      "name": "Recollection",
+      "required_statuses": [
+        "memory_trace"
+      ],
+      "damage_types": [
+        "memory"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.08,
+      "effects": [
+        {
+          "op": "status",
+          "status": "echoed",
+          "duration": 1,
+          "chance": 0.6
+        }
+      ],
+      "consume_statuses": [
+        "memory_trace"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "dream_combo_2",
+      "name": "Dark Resonance",
+      "required_statuses": [
+        "nightmare_mark"
+      ],
+      "damage_types": [
+        "nightmare"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.08,
+      "effects": [
+        {
+          "op": "status",
+          "status": "feared",
+          "duration": 1,
+          "chance": 0.6
+        }
+      ],
+      "consume_statuses": [
+        "nightmare_mark"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "dream_combo_3",
+      "name": "Broken Time",
+      "required_statuses": [
+        "fragmented"
+      ],
+      "damage_types": [
+        "paradox"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.08,
+      "effects": [
+        {
+          "op": "status",
+          "status": "slowed",
+          "duration": 1,
+          "chance": 0.6
+        }
+      ],
+      "consume_statuses": [
+        "fragmented"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "dream_combo_4",
+      "name": "Symbol Accord",
+      "required_statuses": [
+        "marked"
+      ],
+      "damage_types": [
+        "symbolic"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.08,
+      "effects": [
+        {
+          "op": "status",
+          "status": "echoed",
+          "duration": 1,
+          "chance": 0.6
+        }
+      ],
+      "consume_statuses": [
+        "marked"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    },
+    {
+      "id": "dream_combo_5",
+      "name": "Dream Echo",
+      "required_statuses": [
+        "echoed"
+      ],
+      "damage_types": [
+        "dream"
+      ],
+      "require_partner": true,
+      "bonus_damage": 0.08,
+      "effects": [
+        {
+          "op": "status",
+          "status": "marked",
+          "duration": 1,
+          "chance": 0.6
+        }
+      ],
+      "consume_statuses": [
+        "echoed"
+      ],
+      "cooldown": 2,
+      "max_per_turn": 1
+    }
+  ],
+  "max_combo_chain": 2,
+  "forms": [
+    {
+      "id": "ordinary_form",
+      "name": "Ordinary Form",
+      "mods": {
+        "defense": 0.05
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "lucid_form",
+      "name": "Lucid Form",
+      "mods": {
+        "status_accuracy": 0.08,
+        "initiative": 0.06
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "nightmare_form",
+      "name": "Nightmare Form",
+      "mods": {
+        "attack": 0.12,
+        "defense": -0.06
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "fragmented_form",
+      "name": "Fragmented Form",
+      "mods": {
+        "evasion": 0.1,
+        "status_resistance": -0.04
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "reflection_form",
+      "name": "Reflection Form",
+      "mods": {
+        "defense": 0.09,
+        "accuracy": 0.05
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "imaginary_form",
+      "name": "Imaginary Form",
+      "mods": {
+        "status_resistance": 0.1,
+        "attack": -0.04
+      },
+      "abilities": [],
+      "replace_abilities": false
+    },
+    {
+      "id": "astral_form",
+      "name": "Astral Form",
+      "mods": {
+        "initiative": 0.11,
+        "evasion": 0.05
+      },
+      "abilities": [],
+      "replace_abilities": false
+    }
+  ],
+  "encounter": {
+    "initial_stability": 78,
+    "round_delta": -3,
+    "individual_initial": 70,
+    "individual_round_delta": -1,
+    "max_active": 2,
+    "max_layers": 6,
+    "rules": [
+      {
+        "id": "time_has_no_meaning",
+        "name": "Time Has No Meaning",
+        "description": "Time Has No Meaning — finite fictional combat rule; initiative -7%",
+        "duration": 2,
+        "priority": 45,
+        "conflicts": [
+          "shadows_move_first"
+        ],
+        "trigger": {
+          "round": 3
+        },
+        "mods": {
+          "initiative": -0.07
+        },
+        "initiative_order": "reverse"
+      },
+      {
+        "id": "gravity_is_gone",
+        "name": "Gravity Is Gone",
+        "description": "Gravity Is Gone — finite fictional combat rule; evasion +5%",
+        "duration": 2,
+        "priority": 35,
+        "conflicts": [
+          "there_is_no_ground"
+        ],
+        "trigger": {
+          "round": 5
+        },
+        "mods": {
+          "evasion": 0.05
+        }
+      },
+      {
+        "id": "everything_echoes",
+        "name": "Everything Echoes",
+        "description": "Everything Echoes — finite fictional combat rule; bounded echo, resource or cleansing behavior.",
+        "duration": 2,
+        "priority": 60,
+        "conflicts": [
+          "silent_world"
+        ],
+        "trigger": {
+          "stability_max": 55
+        },
+        "mods": {},
+        "echo_damage": 0.1,
+        "echo_heal": 0.08
+      },
+      {
+        "id": "world_is_watching",
+        "name": "The World Is Watching",
+        "description": "The World Is Watching — finite fictional combat rule; defense +4%",
+        "duration": 2,
+        "priority": 40,
+        "conflicts": [],
+        "trigger": {
+          "round": 2
+        },
+        "mods": {
+          "defense": 0.04
+        },
+        "action_resources": [
+          {
+            "resource": "lucidity",
+            "amount": 1,
+            "ops": [
+              "shield",
+              "heal"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "words_become_reality",
+        "name": "Words Become Reality",
+        "description": "Words Become Reality — finite fictional combat rule; status_accuracy +8%",
+        "duration": 3,
+        "priority": 55,
+        "conflicts": [
+          "silent_world"
+        ],
+        "trigger": {
+          "round": 6
+        },
+        "mods": {
+          "status_accuracy": 0.08
+        },
+        "classes": [
+          "symbolist",
+          "lucid_architect",
+          "dream_composer",
+          "dream_cartographer"
+        ]
+      },
+      {
+        "id": "nothing_stays_same",
+        "name": "Nothing Stays the Same",
+        "description": "Nothing Stays the Same — finite fictional combat rule; initiative +4%",
+        "duration": 2,
+        "priority": 50,
+        "conflicts": [],
+        "trigger": {
+          "stability_max": 45
+        },
+        "mods": {
+          "initiative": 0.04
+        },
+        "resource_regen": {
+          "focus": 1,
+          "reminiscence": -1
+        }
+      },
+      {
+        "id": "familiar_faces",
+        "name": "Familiar Faces",
+        "description": "Familiar Faces — finite fictional combat rule; healing +6%",
+        "duration": 3,
+        "priority": 35,
+        "conflicts": [],
+        "trigger": {
+          "round": 2
+        },
+        "mods": {
+          "healing": 0.06
+        },
+        "min_affinity": 15
+      },
+      {
+        "id": "silent_world",
+        "name": "The Silent World",
+        "description": "The Silent World — finite fictional combat rule; healing -10%",
+        "duration": 2,
+        "priority": 75,
+        "conflicts": [
+          "everything_echoes",
+          "words_become_reality"
+        ],
+        "trigger": {
+          "stability_max": 35
+        },
+        "mods": {
+          "healing": -0.1
+        }
+      },
+      {
+        "id": "shadows_move_first",
+        "name": "Shadows Move First",
+        "description": "Shadows Move First — finite fictional combat rule; initiative +12%",
+        "duration": 2,
+        "priority": 55,
+        "conflicts": [
+          "time_has_no_meaning"
+        ],
+        "trigger": {
+          "round": 4
+        },
+        "mods": {
+          "initiative": 0.12
+        },
+        "species": [
+          "shadowfolk",
+          "nightmares",
+          "faceless"
+        ]
+      },
+      {
+        "id": "there_is_no_ground",
+        "name": "There Is No Ground",
+        "description": "There Is No Ground — finite fictional combat rule; evasion +3%",
+        "duration": 3,
+        "priority": 70,
+        "conflicts": [
+          "gravity_is_gone"
+        ],
+        "trigger": {
+          "stability_max": 40
+        },
+        "mods": {
+          "evasion": 0.03
+        },
+        "clear_statuses": [
+          "grounded",
+          "rooted"
+        ],
+        "blocked_statuses": [
+          "grounded",
+          "rooted"
+        ]
+      },
+      {
+        "id": "something_feels_wrong",
+        "name": "Something Feels Wrong",
+        "description": "Something Feels Wrong — finite fictional combat rule; status_resistance -4%",
+        "duration": 2,
+        "priority": 30,
+        "conflicts": [],
+        "trigger": {
+          "stability_max": 60
+        },
+        "mods": {
+          "status_resistance": -0.04
+        }
+      },
+      {
+        "id": "it_was_only_a_dream",
+        "name": "It Was Only a Dream",
+        "description": "It Was Only a Dream — finite fictional combat rule; bounded echo, resource or cleansing behavior.",
+        "duration": 1,
+        "priority": 85,
+        "conflicts": [],
+        "trigger": {
+          "phase": 2
+        },
+        "mods": {},
+        "clear_statuses": [
+          "illusion",
+          "nightmare_mark",
+          "fragmented",
+          "memory_trace"
+        ]
+      }
+    ],
+    "stability_affinity": {
+      "reality_anchor": "stable",
+      "threshold_guardian": "stable",
+      "paradoxist": "unstable",
+      "fragmented_warrior": "unstable"
+    },
+    "stability_name": "Reality Stability"
+  }
+}

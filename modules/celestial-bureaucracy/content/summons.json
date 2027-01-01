@@ -1,0 +1,275 @@
+{
+  "max_per_team": 3,
+  "max_per_owner": 1,
+  "max_total_per_team": 9,
+  "max_total_per_owner": 3,
+  "lifetime": "rounds",
+  "templates": [
+    {
+      "id": "temporary_clerk",
+      "name": "Temporary Clerk",
+      "description": "a tiny floating filing folder with original wax seals",
+      "portrait_hint": "a tiny floating filing folder with original wax seals",
+      "animation": "administrative",
+      "archetype": "bureaucratic_summoner",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.3,
+        "attack": 0.32,
+        "defense": 0.56,
+        "initiative": 0.85
+      },
+      "damage_type": "administrative",
+      "basic_action": "heal",
+      "basic_power": 0.085,
+      "abilities": [],
+      "ai_priority": "healing",
+      "skills": [
+        {
+          "id": "summon_skill_celestial_temporary_clerk",
+          "name": "Temporary Clerk Action",
+          "description": "Bounded assistance from an ephemeral fictional committee member.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "administrative",
+          "effects": [
+            {
+              "op": "heal",
+              "power": 0.085
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "audit_observer",
+      "name": "Audit Observer",
+      "description": "a spectral tiny brass ledger and rotating eye-shaped ornament",
+      "portrait_hint": "a spectral tiny brass ledger and rotating eye-shaped ornament",
+      "animation": "judgment",
+      "archetype": "auditor",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.3,
+        "attack": 0.32,
+        "defense": 0.56,
+        "initiative": 0.85
+      },
+      "damage_type": "judgment",
+      "basic_action": "damage",
+      "basic_power": 0.45,
+      "abilities": [],
+      "ai_priority": "control",
+      "skills": [
+        {
+          "id": "summon_skill_celestial_audit_observer",
+          "name": "Audit Observer Action",
+          "description": "Bounded assistance from an ephemeral fictional committee member.",
+          "target": "enemy",
+          "category": "direct",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "judgment",
+          "effects": [
+            {
+              "op": "damage",
+              "power": 0.45,
+              "type": "judgment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "committee_chair",
+      "name": "Committee Chair",
+      "description": "an animated empty ornamental office chair with hovering paper fragments",
+      "portrait_hint": "an animated empty ornamental office chair with hovering paper fragments",
+      "animation": "procedural",
+      "archetype": "bureaucratic_summoner",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.3,
+        "attack": 0.32,
+        "defense": 0.56,
+        "initiative": 0.85
+      },
+      "damage_type": "procedural",
+      "basic_action": "shield",
+      "basic_power": 0.085,
+      "abilities": [],
+      "ai_priority": "protection",
+      "skills": [
+        {
+          "id": "summon_skill_celestial_committee_chair",
+          "name": "Committee Chair Action",
+          "description": "Bounded assistance from an ephemeral fictional committee member.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "procedural",
+          "effects": [
+            {
+              "op": "shield",
+              "power": 0.085
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "union_delegate",
+      "name": "Union Delegate",
+      "description": "a small floating union emblem with folded paper wings",
+      "portrait_hint": "a small floating union emblem with folded paper wings",
+      "animation": "karma",
+      "archetype": "union_representative",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.3,
+        "attack": 0.32,
+        "defense": 0.56,
+        "initiative": 0.85
+      },
+      "damage_type": "karma",
+      "basic_action": "shield",
+      "basic_power": 0.085,
+      "abilities": [],
+      "ai_priority": "protection",
+      "skills": [
+        {
+          "id": "summon_skill_celestial_union_delegate",
+          "name": "Union Delegate Action",
+          "description": "Bounded assistance from an ephemeral fictional committee member.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "karma",
+          "effects": [
+            {
+              "op": "shield",
+              "power": 0.085
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "miracle_attendant",
+      "name": "Miracle Attendant",
+      "description": "a soft luminous invented miniature filing seal",
+      "portrait_hint": "a soft luminous invented miniature filing seal",
+      "animation": "miracle",
+      "archetype": "miracle_administrator",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.3,
+        "attack": 0.32,
+        "defense": 0.56,
+        "initiative": 0.85
+      },
+      "damage_type": "miracle",
+      "basic_action": "heal",
+      "basic_power": 0.085,
+      "abilities": [],
+      "ai_priority": "healing",
+      "skills": [
+        {
+          "id": "summon_skill_celestial_miracle_attendant",
+          "name": "Miracle Attendant Action",
+          "description": "Bounded assistance from an ephemeral fictional committee member.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "miracle",
+          "effects": [
+            {
+              "op": "heal",
+              "power": 0.085
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "printer_sprite",
+      "name": "Printer Sprite",
+      "description": "a tiny fictional spectral office printer-shaped abstract silhouette",
+      "portrait_hint": "a tiny fictional spectral office printer-shaped abstract silhouette",
+      "animation": "ink",
+      "archetype": "office_technician",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [],
+      "stats": {
+        "hp": 0.3,
+        "attack": 0.32,
+        "defense": 0.56,
+        "initiative": 0.85
+      },
+      "damage_type": "ink",
+      "basic_action": "damage",
+      "basic_power": 0.45,
+      "abilities": [],
+      "ai_priority": "control",
+      "skills": [
+        {
+          "id": "summon_skill_celestial_printer_sprite",
+          "name": "Printer Sprite Action",
+          "description": "Bounded assistance from an ephemeral fictional committee member.",
+          "target": "enemy",
+          "category": "direct",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "ink",
+          "effects": [
+            {
+              "op": "damage",
+              "power": 0.45,
+              "type": "ink"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,788 @@
+{
+  "factions": {
+    "humans": {
+      "id": "humans",
+      "name": "Humans",
+      "description": "Ordinary adult human anatomy and individually varied, natural facial features, wearing authentic circa-1900 circus, theatre or artisan clothing. Appropriate historically inspired original costume, no association with real celebrities.",
+      "theme": "Humans",
+      "color": "#e6c6ab",
+      "bonus_stat": "accuracy",
+      "bonus_two": 0.01,
+      "bonus_three": 0.015,
+      "bonus_four": 0.02,
+      "bonus_five": 0.025,
+      "set_id": "form_humans",
+      "set_name": "Humans Collection",
+      "name_pool": "humans",
+      "icon_prompt": "One centered original theatrical emblem representing humans and their selected anatomy. Antique stage-graphic contours, muted gold and period colors, against neutral gray. No logos or text."
+    },
+    "vampires": {
+      "id": "vampires",
+      "name": "Vampires",
+      "description": "Original adult-presenting supernatural vampires with individually varied pale or subtly cool living-like complexion, unmistakable restrained fictional fangs and other authored features. No blood or gore.",
+      "theme": "Vampires",
+      "color": "#d6b7c8",
+      "bonus_stat": "resistance",
+      "bonus_two": 0.01,
+      "bonus_three": 0.015,
+      "bonus_four": 0.02,
+      "bonus_five": 0.025,
+      "set_id": "form_vampires",
+      "set_name": "Vampires Collection",
+      "name_pool": "vampires",
+      "icon_prompt": "One centered original theatrical emblem representing vampires and their selected anatomy. Antique stage-graphic contours, muted gold and period colors, against neutral gray. No logos or text."
+    },
+    "specters": {
+      "id": "specters",
+      "name": "Specters",
+      "description": "A fully nonbiological spectral apparition: transparent luminous contours, a drifting body made of soft theatrical light and visible ethereal vapours, never ordinary human skin or a human in costume.",
+      "theme": "Specters",
+      "color": "#c4d6ef",
+      "bonus_stat": "healing",
+      "bonus_two": 0.01,
+      "bonus_three": 0.015,
+      "bonus_four": 0.02,
+      "bonus_five": 0.025,
+      "set_id": "form_specters",
+      "set_name": "Specters Collection",
+      "name_pool": "specters",
+      "icon_prompt": "One centered original theatrical emblem representing specters and their selected anatomy. Antique stage-graphic contours, muted gold and period colors, against neutral gray. No logos or text."
+    },
+    "living_marionettes": {
+      "id": "living_marionettes",
+      "name": "Living Marionettes",
+      "description": "A sentient handcrafted puppet with clearly visible articulated puppet joints, sculpted painted face of wood, fabric or porcelain, miniature theatrical costume fitted to construction and thin decorative visible strings. No organic human flesh.",
+      "theme": "Living Marionettes",
+      "color": "#edccad",
+      "bonus_stat": "defense",
+      "bonus_two": 0.01,
+      "bonus_three": 0.015,
+      "bonus_four": 0.02,
+      "bonus_five": 0.025,
+      "set_id": "form_living_marionettes",
+      "set_name": "Living Marionettes Collection",
+      "name_pool": "living_marionettes",
+      "icon_prompt": "One centered original theatrical emblem representing living marionettes and their selected anatomy. Antique stage-graphic contours, muted gold and period colors, against neutral gray. No logos or text."
+    },
+    "automata": {
+      "id": "automata",
+      "name": "Automata",
+      "description": "A sentient historical mechanical stage performer with intricate visible brass cogs, riveted articulated metal components, decorative enamel or porcelain panels and a crafted theatrical metal face. No ordinary human skin.",
+      "theme": "Automata",
+      "color": "#dec5a0",
+      "bonus_stat": "status_accuracy",
+      "bonus_two": 0.01,
+      "bonus_three": 0.015,
+      "bonus_four": 0.02,
+      "bonus_five": 0.025,
+      "set_id": "form_automata",
+      "set_name": "Automata Collection",
+      "name_pool": "automata",
+      "icon_prompt": "One centered original theatrical emblem representing automata and their selected anatomy. Antique stage-graphic contours, muted gold and period colors, against neutral gray. No logos or text."
+    },
+    "shadowborn": {
+      "id": "shadowborn",
+      "name": "Shadowborn",
+      "description": "A visibly nonhuman living three-dimensional shadow substance, deep translucent umbral ribbons, smoke-like moving edges and an impossible dark silhouette defined by visible gaslit contours. Not a darkly clothed human and no organic skin.",
+      "theme": "Shadowborn",
+      "color": "#b9bfd7",
+      "bonus_stat": "evasion",
+      "bonus_two": 0.01,
+      "bonus_three": 0.015,
+      "bonus_four": 0.02,
+      "bonus_five": 0.025,
+      "set_id": "form_shadowborn",
+      "set_name": "Shadowborn Collection",
+      "name_pool": "shadowborn",
+      "icon_prompt": "One centered original theatrical emblem representing shadowborn and their selected anatomy. Antique stage-graphic contours, muted gold and period colors, against neutral gray. No logos or text."
+    },
+    "mirrorborn": {
+      "id": "mirrorborn",
+      "name": "Mirrorborn",
+      "description": "A supernatural being whose entire body is made of reflective silver glass or coherent translucent mirror fragments, with facial construction physically formed by faceted polished reflections, not human flesh.",
+      "theme": "Mirrorborn",
+      "color": "#c5e0e6",
+      "bonus_stat": "status_resistance",
+      "bonus_two": 0.01,
+      "bonus_three": 0.015,
+      "bonus_four": 0.02,
+      "bonus_five": 0.025,
+      "set_id": "form_mirrorborn",
+      "set_name": "Mirrorborn Collection",
+      "name_pool": "mirrorborn",
+      "icon_prompt": "One centered original theatrical emblem representing mirrorborn and their selected anatomy. Antique stage-graphic contours, muted gold and period colors, against neutral gray. No logos or text."
+    },
+    "living_masks": {
+      "id": "living_masks",
+      "name": "Living Masks",
+      "description": "A sentient floating handcrafted theatrical mask; the mask itself is the entire distinctive figure, with visible wood, painted porcelain, or patterned theatrical material. No ordinary humanoid wearer or human face.",
+      "theme": "Living Masks",
+      "color": "#e4c4ae",
+      "bonus_stat": "healing",
+      "bonus_two": 0.01,
+      "bonus_three": 0.015,
+      "bonus_four": 0.02,
+      "bonus_five": 0.025,
+      "set_id": "form_living_masks",
+      "set_name": "Living Masks Collection",
+      "name_pool": "living_masks",
+      "icon_prompt": "One centered original theatrical emblem representing living masks and their selected anatomy. Antique stage-graphic contours, muted gold and period colors, against neutral gray. No logos or text."
+    },
+    "dreamlings": {
+      "id": "dreamlings",
+      "name": "Dreamlings",
+      "description": "A completely fictional surreal living dream construct made of luminous abstract shapes, floating atmospheric ribbons and unusual individually authored anatomy; no ordinary human body.",
+      "theme": "Dreamlings",
+      "color": "#d7c6ec",
+      "bonus_stat": "initiative",
+      "bonus_two": 0.01,
+      "bonus_three": 0.015,
+      "bonus_four": 0.02,
+      "bonus_five": 0.025,
+      "set_id": "form_dreamlings",
+      "set_name": "Dreamlings Collection",
+      "name_pool": "dreamlings",
+      "icon_prompt": "One centered original theatrical emblem representing dreamlings and their selected anatomy. Antique stage-graphic contours, muted gold and period colors, against neutral gray. No logos or text."
+    },
+    "revenants": {
+      "id": "revenants",
+      "name": "Revenants",
+      "description": "A fictional supernatural adult-presenting returning performer with weathered face-like forms, subtly translucent sections and distinct ethereal markings. No gore, decay or wounds.",
+      "theme": "Revenants",
+      "color": "#d7c8cf",
+      "bonus_stat": "defense",
+      "bonus_two": 0.01,
+      "bonus_three": 0.015,
+      "bonus_four": 0.02,
+      "bonus_five": 0.025,
+      "set_id": "form_revenants",
+      "set_name": "Revenants Collection",
+      "name_pool": "revenants",
+      "icon_prompt": "One centered original theatrical emblem representing revenants and their selected anatomy. Antique stage-graphic contours, muted gold and period colors, against neutral gray. No logos or text."
+    },
+    "illusionborn": {
+      "id": "illusionborn",
+      "name": "Illusionborn",
+      "description": "A manifested fictional theatrical illusion whose recognizable body consists of visible layered light, refracted planes, shadow projections or translucent fabric-like illusion forms. Not ordinary human skin.",
+      "theme": "Illusionborn",
+      "color": "#d5d4fb",
+      "bonus_stat": "status_accuracy",
+      "bonus_two": 0.01,
+      "bonus_three": 0.015,
+      "bonus_four": 0.02,
+      "bonus_five": 0.025,
+      "set_id": "form_illusionborn",
+      "set_name": "Illusionborn Collection",
+      "name_pool": "illusionborn",
+      "icon_prompt": "One centered original theatrical emblem representing illusionborn and their selected anatomy. Antique stage-graphic contours, muted gold and period colors, against neutral gray. No logos or text."
+    },
+    "candle_spirits": {
+      "id": "candle_spirits",
+      "name": "Candle Spirits",
+      "description": "A nonbiological entity made of wax shapes, suspended ethereal flame-like light, or warm lantern glow; clear invented nonhuman material construction, no organic skin. A harmless fantastical still image.",
+      "theme": "Candle Spirits",
+      "color": "#f4c783",
+      "bonus_stat": "resistance",
+      "bonus_two": 0.01,
+      "bonus_three": 0.015,
+      "bonus_four": 0.02,
+      "bonus_five": 0.025,
+      "set_id": "form_candle_spirits",
+      "set_name": "Candle Spirits Collection",
+      "name_pool": "candle_spirits",
+      "icon_prompt": "One centered original theatrical emblem representing candle spirits and their selected anatomy. Antique stage-graphic contours, muted gold and period colors, against neutral gray. No logos or text."
+    },
+    "porcelain_folk": {
+      "id": "porcelain_folk",
+      "name": "Porcelain Folk",
+      "description": "An enchanted physically sculpted ceramic entity with clearly visible glossy porcelain or glazed sculptural surfaces, painted features, articulated ceramic joints and optional costume fitted to material construction. No ordinary human skin.",
+      "theme": "Porcelain Folk",
+      "color": "#e9dfc7",
+      "bonus_stat": "defense",
+      "bonus_two": 0.01,
+      "bonus_three": 0.015,
+      "bonus_four": 0.02,
+      "bonus_five": 0.025,
+      "set_id": "form_porcelain_folk",
+      "set_name": "Porcelain Folk Collection",
+      "name_pool": "porcelain_folk",
+      "icon_prompt": "One centered original theatrical emblem representing porcelain folk and their selected anatomy. Antique stage-graphic contours, muted gold and period colors, against neutral gray. No logos or text."
+    },
+    "cursed_ones": {
+      "id": "cursed_ones",
+      "name": "Cursed Ones",
+      "description": "An entirely fictional adult-presenting supernatural individual visibly affected by an invented theatrical relic. Individually varied humanlike anatomy retains visible supernatural material or light motifs and original costume; no gore or wounds.",
+      "theme": "Cursed Ones",
+      "color": "#e8bfbb",
+      "bonus_stat": "attack",
+      "bonus_two": 0.01,
+      "bonus_three": 0.015,
+      "bonus_four": 0.02,
+      "bonus_five": 0.025,
+      "set_id": "form_cursed_ones",
+      "set_name": "Cursed Ones Collection",
+      "name_pool": "cursed_ones",
+      "icon_prompt": "One centered original theatrical emblem representing cursed ones and their selected anatomy. Antique stage-graphic contours, muted gold and period colors, against neutral gray. No logos or text."
+    }
+  },
+  "sets": {
+    "form_humans": {
+      "name": "Humans Collection",
+      "theme": "Humans stage silhouette",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "humans"
+    },
+    "form_vampires": {
+      "name": "Vampires Collection",
+      "theme": "Vampires stage silhouette",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "vampires"
+    },
+    "form_specters": {
+      "name": "Specters Collection",
+      "theme": "Specters stage silhouette",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "specters"
+    },
+    "form_living_marionettes": {
+      "name": "Living Marionettes Collection",
+      "theme": "Living Marionettes stage silhouette",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "living_marionettes"
+    },
+    "form_automata": {
+      "name": "Automata Collection",
+      "theme": "Automata stage silhouette",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "automata"
+    },
+    "form_shadowborn": {
+      "name": "Shadowborn Collection",
+      "theme": "Shadowborn stage silhouette",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "shadowborn"
+    },
+    "form_mirrorborn": {
+      "name": "Mirrorborn Collection",
+      "theme": "Mirrorborn stage silhouette",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "mirrorborn"
+    },
+    "form_living_masks": {
+      "name": "Living Masks Collection",
+      "theme": "Living Masks stage silhouette",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "living_masks"
+    },
+    "form_dreamlings": {
+      "name": "Dreamlings Collection",
+      "theme": "Dreamlings stage silhouette",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "dreamlings"
+    },
+    "form_revenants": {
+      "name": "Revenants Collection",
+      "theme": "Revenants stage silhouette",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "revenants"
+    },
+    "form_illusionborn": {
+      "name": "Illusionborn Collection",
+      "theme": "Illusionborn stage silhouette",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "illusionborn"
+    },
+    "form_candle_spirits": {
+      "name": "Candle Spirits Collection",
+      "theme": "Candle Spirits stage silhouette",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "candle_spirits"
+    },
+    "form_porcelain_folk": {
+      "name": "Porcelain Folk Collection",
+      "theme": "Porcelain Folk stage silhouette",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "porcelain_folk"
+    },
+    "form_cursed_ones": {
+      "name": "Cursed Ones Collection",
+      "theme": "Cursed Ones stage silhouette",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.007
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "cursed_ones"
+    }
+  },
+  "tiers": [
+    [
+      0,
+      "Visitor"
+    ],
+    [
+      15,
+      "Guest Performer"
+    ],
+    [
+      50,
+      "Ensemble Member"
+    ],
+    [
+      120,
+      "Trusted Performer"
+    ],
+    [
+      250,
+      "Master of the Stage"
+    ],
+    [
+      450,
+      "Carnival Legend"
+    ]
+  ],
+  "gear_tiers": [
+    [
+      1,
+      7,
+      1,
+      5
+    ],
+    [
+      2,
+      16,
+      2,
+      20
+    ],
+    [
+      3,
+      28,
+      3,
+      40
+    ],
+    [
+      4,
+      45,
+      4,
+      70
+    ],
+    [
+      5,
+      65,
+      5,
+      100
+    ]
+  ],
+  "contracts": {
+    "daily": {
+      "target": 2,
+      "reputation": 10,
+      "credits": 5
+    },
+    "weekly": {
+      "target": 8,
+      "reputation": 30,
+      "credits": 15
+    }
+  },
+  "assignment": "explicit",
+  "shop_supplies": {
+    "id": "supplies",
+    "name": "Backstage Supply Case",
+    "tier": 1,
+    "cost": 4,
+    "kind": "materials",
+    "materials": {
+      "wood": 4,
+      "velvet": 3,
+      "thread": 3,
+      "brass": 2
+    }
+  },
+  "label": "Species",
+  "label_plural": "Species",
+  "group_label": "Species",
+  "reputation_dimension": "troupe",
+  "reputation_factions": {
+    "crimson_carnival": {
+      "id": "crimson_carnival",
+      "name": "Crimson Carnival",
+      "description": "Spectacular stage artistry, protection and daring teamwork.",
+      "theme": "crimson fan of abstract stage ribbons",
+      "color": "#e6a3a6",
+      "bonus_stat": "attack",
+      "bonus_two": 0.022,
+      "bonus_three": 0.029,
+      "bonus_four": 0.036,
+      "bonus_five": 0.043,
+      "set_id": "troupe_crimson_carnival",
+      "set_name": "Crimson Carnival Collection",
+      "icon_prompt": "A single centered original theatrical troupe heraldry emblem, crimson fan of abstract stage ribbons. Antique hand-painted stage graphic. Neutral gray, no text or real logo.",
+      "relations": {
+        "velvet_masquerade": "Shared fictional theatre dates.",
+        "candlelight_theatre": "Rival troupes with different stage aesthetics."
+      }
+    },
+    "velvet_masquerade": {
+      "id": "velvet_masquerade",
+      "name": "Velvet Masquerade",
+      "description": "Elegant masks, subtle stage deception and precise control.",
+      "theme": "velvet mask and original filigree",
+      "color": "#d9bce2",
+      "bonus_stat": "status_accuracy",
+      "bonus_two": 0.022,
+      "bonus_three": 0.029,
+      "bonus_four": 0.036,
+      "bonus_five": 0.043,
+      "set_id": "troupe_velvet_masquerade",
+      "set_name": "Velvet Masquerade Collection",
+      "icon_prompt": "A single centered original theatrical troupe heraldry emblem, velvet mask and original filigree. Antique hand-painted stage graphic. Neutral gray, no text or real logo.",
+      "relations": {
+        "hollow_marionettes": "Shared fictional theatre dates.",
+        "house_of_mirrors": "Rival troupes with different stage aesthetics."
+      }
+    },
+    "hollow_marionettes": {
+      "id": "hollow_marionettes",
+      "name": "Hollow Marionettes",
+      "description": "Puppet artistry and coordinated technical support.",
+      "theme": "carved puppet joint and silk-like curves",
+      "color": "#dfc4aa",
+      "bonus_stat": "defense",
+      "bonus_two": 0.022,
+      "bonus_three": 0.029,
+      "bonus_four": 0.036,
+      "bonus_five": 0.043,
+      "set_id": "troupe_hollow_marionettes",
+      "set_name": "Hollow Marionettes Collection",
+      "icon_prompt": "A single centered original theatrical troupe heraldry emblem, carved puppet joint and silk-like curves. Antique hand-painted stage graphic. Neutral gray, no text or real logo.",
+      "relations": {
+        "midnight_menagerie": "Shared fictional theatre dates.",
+        "clockwork_circus": "Rival troupes with different stage aesthetics."
+      }
+    },
+    "midnight_menagerie": {
+      "id": "midnight_menagerie",
+      "name": "Midnight Menagerie",
+      "description": "Supernatural performance, resilience and arcane control.",
+      "theme": "original crescent around a bright silhouette",
+      "color": "#b9b8e3",
+      "bonus_stat": "status_resistance",
+      "bonus_two": 0.022,
+      "bonus_three": 0.029,
+      "bonus_four": 0.036,
+      "bonus_five": 0.043,
+      "set_id": "troupe_midnight_menagerie",
+      "set_name": "Midnight Menagerie Collection",
+      "icon_prompt": "A single centered original theatrical troupe heraldry emblem, original crescent around a bright silhouette. Antique hand-painted stage graphic. Neutral gray, no text or real logo.",
+      "relations": {
+        "order_of_the_painted_smile": "Shared fictional theatre dates.",
+        "whispering_oracle": "Rival troupes with different stage aesthetics."
+      }
+    },
+    "order_of_the_painted_smile": {
+      "id": "order_of_the_painted_smile",
+      "name": "Order of the Painted Smile",
+      "description": "Cheerful comedy, improvisation and audience-facing support.",
+      "theme": "original smiling theatrical glyph",
+      "color": "#ffd1aa",
+      "bonus_stat": "healing",
+      "bonus_two": 0.022,
+      "bonus_three": 0.029,
+      "bonus_four": 0.036,
+      "bonus_five": 0.043,
+      "set_id": "troupe_order_of_the_painted_smile",
+      "set_name": "Order of the Painted Smile Collection",
+      "icon_prompt": "A single centered original theatrical troupe heraldry emblem, original smiling theatrical glyph. Antique hand-painted stage graphic. Neutral gray, no text or real logo.",
+      "relations": {
+        "silver_acrobats": "Shared fictional theatre dates.",
+        "black_lantern_company": "Rival troupes with different stage aesthetics."
+      }
+    },
+    "silver_acrobats": {
+      "id": "silver_acrobats",
+      "name": "Silver Acrobats",
+      "description": "Agility, balance and demanding coordinated movement.",
+      "theme": "abstract silver balanced ribbon",
+      "color": "#bde3ec",
+      "bonus_stat": "initiative",
+      "bonus_two": 0.022,
+      "bonus_three": 0.029,
+      "bonus_four": 0.036,
+      "bonus_five": 0.043,
+      "set_id": "troupe_silver_acrobats",
+      "set_name": "Silver Acrobats Collection",
+      "icon_prompt": "A single centered original theatrical troupe heraldry emblem, abstract silver balanced ribbon. Antique hand-painted stage graphic. Neutral gray, no text or real logo.",
+      "relations": {
+        "candlelight_theatre": "Shared fictional theatre dates.",
+        "wandering_performers": "Rival troupes with different stage aesthetics."
+      }
+    },
+    "candlelight_theatre": {
+      "id": "candlelight_theatre",
+      "name": "Candlelight Theatre",
+      "description": "Supportive dramatic storytelling, ghosts and quiet protective presence.",
+      "theme": "warm original lantern and curtain",
+      "color": "#f0c37f",
+      "bonus_stat": "healing",
+      "bonus_two": 0.022,
+      "bonus_three": 0.029,
+      "bonus_four": 0.036,
+      "bonus_five": 0.043,
+      "set_id": "troupe_candlelight_theatre",
+      "set_name": "Candlelight Theatre Collection",
+      "icon_prompt": "A single centered original theatrical troupe heraldry emblem, warm original lantern and curtain. Antique hand-painted stage graphic. Neutral gray, no text or real logo.",
+      "relations": {
+        "house_of_mirrors": "Shared fictional theatre dates.",
+        "crimson_carnival": "Rival troupes with different stage aesthetics."
+      }
+    },
+    "house_of_mirrors": {
+      "id": "house_of_mirrors",
+      "name": "House of Mirrors",
+      "description": "Reflection control, misdirection and perceptive counterplay.",
+      "theme": "original geometric reflecting oval",
+      "color": "#c4e3ed",
+      "bonus_stat": "evasion",
+      "bonus_two": 0.022,
+      "bonus_three": 0.029,
+      "bonus_four": 0.036,
+      "bonus_five": 0.043,
+      "set_id": "troupe_house_of_mirrors",
+      "set_name": "House of Mirrors Collection",
+      "icon_prompt": "A single centered original theatrical troupe heraldry emblem, original geometric reflecting oval. Antique hand-painted stage graphic. Neutral gray, no text or real logo.",
+      "relations": {
+        "clockwork_circus": "Shared fictional theatre dates.",
+        "velvet_masquerade": "Rival troupes with different stage aesthetics."
+      }
+    },
+    "clockwork_circus": {
+      "id": "clockwork_circus",
+      "name": "Clockwork Circus",
+      "description": "Precise maintenance, protection and technical combinations.",
+      "theme": "original engraved brass clock motif",
+      "color": "#f0d2a4",
+      "bonus_stat": "accuracy",
+      "bonus_two": 0.022,
+      "bonus_three": 0.029,
+      "bonus_four": 0.036,
+      "bonus_five": 0.043,
+      "set_id": "troupe_clockwork_circus",
+      "set_name": "Clockwork Circus Collection",
+      "icon_prompt": "A single centered original theatrical troupe heraldry emblem, original engraved brass clock motif. Antique hand-painted stage graphic. Neutral gray, no text or real logo.",
+      "relations": {
+        "whispering_oracle": "Shared fictional theatre dates.",
+        "hollow_marionettes": "Rival troupes with different stage aesthetics."
+      }
+    },
+    "whispering_oracle": {
+      "id": "whispering_oracle",
+      "name": "Whispering Oracle",
+      "description": "Fictional insight, support, calmness and arcane precision.",
+      "theme": "invented concentric crystal sigil",
+      "color": "#dac8f1",
+      "bonus_stat": "status_accuracy",
+      "bonus_two": 0.022,
+      "bonus_three": 0.029,
+      "bonus_four": 0.036,
+      "bonus_five": 0.043,
+      "set_id": "troupe_whispering_oracle",
+      "set_name": "Whispering Oracle Collection",
+      "icon_prompt": "A single centered original theatrical troupe heraldry emblem, invented concentric crystal sigil. Antique hand-painted stage graphic. Neutral gray, no text or real logo.",
+      "relations": {
+        "black_lantern_company": "Shared fictional theatre dates.",
+        "midnight_menagerie": "Rival troupes with different stage aesthetics."
+      }
+    },
+    "black_lantern_company": {
+      "id": "black_lantern_company",
+      "name": "Black Lantern Company",
+      "description": "Shadow artistry, spectral resilience and adaptable teamwork.",
+      "theme": "invented lantern silhouette with dark ring",
+      "color": "#b3c2d7",
+      "bonus_stat": "resistance",
+      "bonus_two": 0.022,
+      "bonus_three": 0.029,
+      "bonus_four": 0.036,
+      "bonus_five": 0.043,
+      "set_id": "troupe_black_lantern_company",
+      "set_name": "Black Lantern Company Collection",
+      "icon_prompt": "A single centered original theatrical troupe heraldry emblem, invented lantern silhouette with dark ring. Antique hand-painted stage graphic. Neutral gray, no text or real logo.",
+      "relations": {
+        "wandering_performers": "Shared fictional theatre dates.",
+        "order_of_the_painted_smile": "Rival troupes with different stage aesthetics."
+      }
+    },
+    "wandering_performers": {
+      "id": "wandering_performers",
+      "name": "Wandering Performers",
+      "description": "Independent theatre crews, adaptable friendships and open cooperation.",
+      "theme": "original travelling stage wagon",
+      "color": "#efc4a4",
+      "bonus_stat": "initiative",
+      "bonus_two": 0.022,
+      "bonus_three": 0.029,
+      "bonus_four": 0.036,
+      "bonus_five": 0.043,
+      "set_id": "troupe_wandering_performers",
+      "set_name": "Wandering Performers Collection",
+      "icon_prompt": "A single centered original theatrical troupe heraldry emblem, original travelling stage wagon. Antique hand-painted stage graphic. Neutral gray, no text or real logo.",
+      "relations": {
+        "crimson_carnival": "Shared fictional theatre dates.",
+        "silver_acrobats": "Rival troupes with different stage aesthetics."
+      }
+    }
+  },
+  "weights": {
+    "humans": 4,
+    "vampires": 1,
+    "specters": 1,
+    "living_marionettes": 1,
+    "automata": 1,
+    "shadowborn": 1,
+    "mirrorborn": 1,
+    "living_masks": 1,
+    "dreamlings": 1,
+    "revenants": 1,
+    "illusionborn": 1,
+    "candle_spirits": 1,
+    "porcelain_folk": 1,
+    "cursed_ones": 1
+  }
+}

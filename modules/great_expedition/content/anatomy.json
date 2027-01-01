@@ -1,0 +1,447 @@
+{
+  "enabled": true,
+  "types": {
+    "humanoid": {
+      "name": "Humanoid",
+      "allowed_movements": [
+        "walk"
+      ],
+      "allowed_slots": [
+        "main_hand",
+        "off_hand",
+        "headwear",
+        "expedition_clothing",
+        "outerwear",
+        "boots",
+        "gloves",
+        "utility_belt",
+        "backpack",
+        "class_equipment",
+        "research_tool",
+        "personal_keepsake",
+        "protective_equipment",
+        "minor_relic"
+      ],
+      "allowed_classes": [
+        "archaeologist",
+        "historian",
+        "egyptologist",
+        "anthropologist",
+        "linguist",
+        "cryptographer",
+        "naturalist",
+        "cartographer",
+        "geologist",
+        "relic_researcher",
+        "explorer",
+        "expedition_leader",
+        "wilderness_guide",
+        "mountaineer",
+        "navigator",
+        "pilot",
+        "mechanic",
+        "expedition_medic",
+        "photographer",
+        "quartermaster",
+        "adventurer",
+        "marksman",
+        "bodyguard",
+        "treasure_hunter",
+        "duelist",
+        "occult_scholar",
+        "cursebreaker",
+        "medium",
+        "ancient_guardian",
+        "relic_channeler"
+      ]
+    },
+    "construct": {
+      "name": "Construct",
+      "allowed_movements": [
+        "walk"
+      ],
+      "allowed_slots": [
+        "main_hand",
+        "off_hand",
+        "class_equipment",
+        "research_tool",
+        "personal_keepsake",
+        "protective_equipment",
+        "minor_relic"
+      ],
+      "allowed_classes": [
+        "archaeologist",
+        "historian",
+        "egyptologist",
+        "anthropologist",
+        "linguist",
+        "cryptographer",
+        "naturalist",
+        "cartographer",
+        "geologist",
+        "relic_researcher",
+        "explorer",
+        "expedition_leader",
+        "wilderness_guide",
+        "navigator",
+        "photographer",
+        "quartermaster",
+        "adventurer",
+        "bodyguard",
+        "treasure_hunter",
+        "duelist",
+        "occult_scholar",
+        "cursebreaker",
+        "medium",
+        "ancient_guardian",
+        "relic_channeler"
+      ]
+    },
+    "spectral": {
+      "name": "Spectral",
+      "allowed_movements": [
+        "float",
+        "phase"
+      ],
+      "allowed_slots": [
+        "class_equipment",
+        "research_tool",
+        "personal_keepsake",
+        "minor_relic"
+      ],
+      "allowed_classes": [
+        "archaeologist",
+        "historian",
+        "egyptologist",
+        "anthropologist",
+        "linguist",
+        "cryptographer",
+        "naturalist",
+        "cartographer",
+        "relic_researcher",
+        "explorer",
+        "expedition_leader",
+        "wilderness_guide",
+        "navigator",
+        "photographer",
+        "quartermaster",
+        "adventurer",
+        "treasure_hunter",
+        "occult_scholar",
+        "cursebreaker",
+        "medium",
+        "ancient_guardian",
+        "relic_channeler"
+      ]
+    },
+    "serpentine": {
+      "name": "Serpentine",
+      "allowed_movements": [
+        "crawl"
+      ],
+      "allowed_slots": [
+        "class_equipment",
+        "research_tool",
+        "personal_keepsake",
+        "protective_equipment",
+        "minor_relic"
+      ],
+      "allowed_classes": [
+        "archaeologist",
+        "historian",
+        "egyptologist",
+        "anthropologist",
+        "linguist",
+        "cryptographer",
+        "naturalist",
+        "cartographer",
+        "geologist",
+        "relic_researcher",
+        "explorer",
+        "expedition_leader",
+        "wilderness_guide",
+        "navigator",
+        "quartermaster",
+        "adventurer",
+        "bodyguard",
+        "treasure_hunter",
+        "occult_scholar",
+        "cursebreaker",
+        "medium",
+        "ancient_guardian",
+        "relic_channeler"
+      ]
+    },
+    "elemental": {
+      "name": "Elemental",
+      "allowed_movements": [
+        "float",
+        "drift"
+      ],
+      "allowed_slots": [
+        "class_equipment",
+        "personal_keepsake",
+        "minor_relic"
+      ],
+      "allowed_classes": [
+        "archaeologist",
+        "historian",
+        "egyptologist",
+        "anthropologist",
+        "linguist",
+        "cryptographer",
+        "naturalist",
+        "cartographer",
+        "geologist",
+        "relic_researcher",
+        "explorer",
+        "expedition_leader",
+        "wilderness_guide",
+        "navigator",
+        "quartermaster",
+        "adventurer",
+        "bodyguard",
+        "treasure_hunter",
+        "occult_scholar",
+        "cursebreaker",
+        "medium",
+        "ancient_guardian",
+        "relic_channeler"
+      ]
+    }
+  },
+  "sizes": {
+    "manifestation_scale": {
+      "name": "Manifestation Scale",
+      "modifiers": {
+        "evasion": 0.015
+      }
+    },
+    "human_scale": {
+      "name": "Human Scale",
+      "modifiers": {}
+    },
+    "monumental": {
+      "name": "Monumental Scale",
+      "modifiers": {
+        "defense": 0.04,
+        "initiative": -0.035
+      }
+    }
+  },
+  "movements": {
+    "walk": {
+      "name": "Walk",
+      "modifiers": {}
+    },
+    "float": {
+      "name": "Float",
+      "modifiers": {
+        "initiative": 0.015
+      }
+    },
+    "drift": {
+      "name": "Drift",
+      "modifiers": {}
+    },
+    "phase": {
+      "name": "Phase",
+      "modifiers": {
+        "initiative": 0.015
+      }
+    },
+    "crawl": {
+      "name": "Crawl",
+      "modifiers": {}
+    }
+  },
+  "habitats": {
+    "egypt": {
+      "name": "Egypt",
+      "scene_ids": [
+        "egypt"
+      ],
+      "modifiers": {},
+      "matched_modifiers": {
+        "status_resistance": 0.035
+      },
+      "movement_bonuses": {
+        "float": {
+          "initiative": 0.025
+        }
+      }
+    },
+    "mesopotamia": {
+      "name": "Mesopotamia",
+      "scene_ids": [
+        "mesopotamia"
+      ],
+      "modifiers": {},
+      "matched_modifiers": {
+        "status_resistance": 0.035
+      },
+      "movement_bonuses": {
+        "float": {
+          "initiative": 0.025
+        }
+      }
+    },
+    "amazon_basin": {
+      "name": "Amazon Basin",
+      "scene_ids": [
+        "amazon_basin"
+      ],
+      "modifiers": {},
+      "matched_modifiers": {
+        "status_resistance": 0.035
+      },
+      "movement_bonuses": {
+        "float": {
+          "initiative": 0.025
+        }
+      }
+    },
+    "andes": {
+      "name": "Andes",
+      "scene_ids": [
+        "andes"
+      ],
+      "modifiers": {},
+      "matched_modifiers": {
+        "status_resistance": 0.035
+      },
+      "movement_bonuses": {
+        "float": {
+          "initiative": 0.025
+        }
+      }
+    },
+    "himalayas": {
+      "name": "Himalayas",
+      "scene_ids": [
+        "himalayas"
+      ],
+      "modifiers": {},
+      "matched_modifiers": {
+        "status_resistance": 0.035
+      },
+      "movement_bonuses": {
+        "float": {
+          "initiative": 0.025
+        }
+      }
+    },
+    "central_asian_deserts": {
+      "name": "Central Asian Deserts",
+      "scene_ids": [
+        "central_asian_deserts"
+      ],
+      "modifiers": {},
+      "matched_modifiers": {
+        "status_resistance": 0.035
+      },
+      "movement_bonuses": {
+        "float": {
+          "initiative": 0.025
+        }
+      }
+    },
+    "mediterranean": {
+      "name": "Mediterranean",
+      "scene_ids": [
+        "mediterranean"
+      ],
+      "modifiers": {},
+      "matched_modifiers": {
+        "status_resistance": 0.035
+      },
+      "movement_bonuses": {
+        "float": {
+          "initiative": 0.025
+        }
+      }
+    },
+    "southeast_asia": {
+      "name": "Southeast Asia",
+      "scene_ids": [
+        "southeast_asia"
+      ],
+      "modifiers": {},
+      "matched_modifiers": {
+        "status_resistance": 0.035
+      },
+      "movement_bonuses": {
+        "float": {
+          "initiative": 0.025
+        }
+      }
+    },
+    "arctic": {
+      "name": "Arctic",
+      "scene_ids": [
+        "arctic"
+      ],
+      "modifiers": {},
+      "matched_modifiers": {
+        "status_resistance": 0.035
+      },
+      "movement_bonuses": {
+        "float": {
+          "initiative": 0.025
+        }
+      }
+    },
+    "antarctica": {
+      "name": "Antarctica",
+      "scene_ids": [
+        "antarctica"
+      ],
+      "modifiers": {},
+      "matched_modifiers": {
+        "status_resistance": 0.035
+      },
+      "movement_bonuses": {
+        "float": {
+          "initiative": 0.025
+        }
+      }
+    },
+    "atlantic_depths": {
+      "name": "Atlantic Depths",
+      "scene_ids": [
+        "atlantic_depths"
+      ],
+      "modifiers": {},
+      "matched_modifiers": {
+        "status_resistance": 0.035
+      },
+      "movement_bonuses": {
+        "float": {
+          "initiative": 0.025
+        }
+      }
+    },
+    "unknown_territories": {
+      "name": "Unknown Territories",
+      "scene_ids": [
+        "unknown_territories"
+      ],
+      "modifiers": {},
+      "matched_modifiers": {
+        "status_resistance": 0.035
+      },
+      "movement_bonuses": {
+        "float": {
+          "initiative": 0.025
+        }
+      }
+    }
+  },
+  "origin_from_habitat": false,
+  "age_phases": {
+    "young_adult": "Young Adult",
+    "adult": "Adult",
+    "mature": "Mature"
+  },
+  "class_requirements": {}
+}

@@ -1,0 +1,723 @@
+[
+  {
+    "id": "dread_struck",
+    "name": "Dread Struck",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.09
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "curse",
+    "description": "Dread Struck: accuracy -9%",
+    "icon_prompt": "Dread Struck, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "resolve_shaken",
+    "name": "Resolve Shaken",
+    "kind": "negative",
+    "mods": {
+      "status_resistance": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "spectral",
+    "description": "Resolve Shaken: status resistance -10%",
+    "icon_prompt": "Resolve Shaken, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "night_mark",
+    "name": "Night Mark",
+    "kind": "negative",
+    "mods": {
+      "damage_taken": 0.09
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "unholy",
+    "description": "Night Mark: damage taken +9%",
+    "icon_prompt": "Night Mark, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "haunted",
+    "name": "Haunted",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.1
+    },
+    "dot": 0.012,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "spectral",
+    "description": "Haunted: initiative -10%; 1.2% max HP spectral damage per turn",
+    "icon_prompt": "Haunted, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "cursed",
+    "name": "Cursed",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.08,
+      "status_resistance": -0.1
+    },
+    "dot": 0.012,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "curse",
+    "description": "Cursed: attack -8%; status resistance -10%; 1.2% max HP curse damage per turn",
+    "icon_prompt": "Cursed, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "silvered",
+    "name": "Silver Mark",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.09
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "silver",
+    "description": "Silver Mark: defense -9%; silver resistance -10%",
+    "icon_prompt": "Silver Mark, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text",
+    "resistance_mods": {
+      "silver": -0.1
+    }
+  },
+  {
+    "id": "borrowed_time",
+    "name": "Borrowed Time",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.14,
+      "evasion": 0.05
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "rift",
+    "description": "Borrowed Time: status resistance +14%; evasion +5%",
+    "icon_prompt": "Borrowed Time, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "pale_reflection",
+    "name": "Pale Reflection",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "spectral",
+    "description": "Pale Reflection: status resistance +8%",
+    "icon_prompt": "Pale Reflection, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text",
+    "reflect": 0.07
+  },
+  {
+    "id": "burning",
+    "name": "Burning",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.025,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "fire",
+    "description": "Burning: 2.5% max HP fire damage per turn",
+    "icon_prompt": "Burning, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "bleeding",
+    "name": "Fatigue Mark",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.018,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "slashing",
+    "description": "Fatigue Mark: 1.8% max HP slashing damage per turn",
+    "icon_prompt": "Fatigue Mark, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "poisoned",
+    "name": "Toxin Exposure",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0.022,
+    "hot": 0,
+    "stack": 2,
+    "damage_type": "toxic",
+    "description": "Toxin Exposure: 2.2% max HP toxic damage per turn; up to 2 stacks",
+    "icon_prompt": "Toxin Exposure, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "feared",
+    "name": "Fear",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.12,
+      "accuracy": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "curse",
+    "description": "Fear: attack -12%; accuracy -8%",
+    "icon_prompt": "Fear, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "silenced",
+    "name": "Interrupted",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "spectral",
+    "description": "Interrupted: special abilities temporarily disabled; basic attack remains",
+    "icon_prompt": "Interrupted, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text",
+    "silence": true
+  },
+  {
+    "id": "disarmed",
+    "name": "Unsettled",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Unsettled: attack -8%; blocks attacks using disarm-sensitive damage types, not every action",
+    "icon_prompt": "Unsettled, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text",
+    "disarm": true
+  },
+  {
+    "id": "shaken",
+    "name": "Shaken",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.11,
+      "accuracy": -0.07
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Shaken: initiative -11%; accuracy -7%",
+    "icon_prompt": "Shaken, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "corroded",
+    "name": "Weathered Guard",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Weathered Guard: defense -12%",
+    "icon_prompt": "Weathered Guard, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "exhausted",
+    "name": "Exhaustion",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.14,
+      "attack": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Exhaustion: initiative -14%; attack -8%",
+    "icon_prompt": "Exhaustion, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "exposed",
+    "name": "Exposed",
+    "kind": "negative",
+    "mods": {
+      "defense": -0.14
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Exposed: defense -14%",
+    "icon_prompt": "Exposed, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "slowed",
+    "name": "Slowed",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.16
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "spectral",
+    "description": "Slowed: initiative -16%",
+    "icon_prompt": "Slowed, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "rooted",
+    "name": "Hesitating",
+    "kind": "negative",
+    "mods": {
+      "initiative": -0.13,
+      "evasion": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "curse",
+    "description": "Hesitating: initiative -13%; evasion -10%",
+    "icon_prompt": "Hesitating, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "stunned",
+    "name": "Disoriented Pause",
+    "kind": "negative",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "blunt",
+    "description": "Disoriented Pause: next action lost; stun guard prevents lockout",
+    "icon_prompt": "Disoriented Pause, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text",
+    "stun": true
+  },
+  {
+    "id": "marked",
+    "name": "Target Marked",
+    "kind": "negative",
+    "mods": {
+      "damage_taken": 0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Target Marked: damage taken +10%",
+    "icon_prompt": "Target Marked, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "blinded",
+    "name": "Dust Blindness",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.15
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Dust Blindness: accuracy -15%",
+    "icon_prompt": "Dust Blindness, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "weakened",
+    "name": "Weakened",
+    "kind": "negative",
+    "mods": {
+      "attack": -0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Weakened: attack -12%",
+    "icon_prompt": "Weakened, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "rift_mark",
+    "name": "Rift Mark",
+    "kind": "negative",
+    "mods": {
+      "evasion": -0.07
+    },
+    "dot": 0.012,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "rift",
+    "description": "Rift Mark: evasion -7%; 1.2% max HP rift damage per turn",
+    "icon_prompt": "Rift Mark, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "restoring",
+    "name": "Restoring",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0.027,
+    "stack": 1,
+    "damage_type": "holy",
+    "description": "Restoring: 2.7% max HP healed per turn",
+    "icon_prompt": "Restoring, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "regenerating",
+    "name": "Regenerating",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0.025,
+    "stack": 1,
+    "damage_type": "holy",
+    "description": "Regenerating: 2.5% max HP healed per turn",
+    "icon_prompt": "Regenerating, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "warded",
+    "name": "Warded",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "holy",
+    "description": "Warded: status resistance +12%",
+    "icon_prompt": "Warded, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "fortified",
+    "name": "Fortified",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.17
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Fortified: defense +17%",
+    "icon_prompt": "Fortified, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "focused",
+    "name": "Focused",
+    "kind": "positive",
+    "mods": {
+      "accuracy": 0.12,
+      "crit": 0.05
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Focused: accuracy +12%; crit +5%",
+    "icon_prompt": "Focused, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "guarded",
+    "name": "Guarded",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.16
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Guarded: defense +16%",
+    "icon_prompt": "Guarded, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "haste",
+    "name": "Quickened",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.16
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "rift",
+    "description": "Quickened: initiative +16%",
+    "icon_prompt": "Quickened, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "cloaked",
+    "name": "Concealed",
+    "kind": "positive",
+    "mods": {
+      "evasion": 0.14
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "spectral",
+    "description": "Concealed: evasion +14%",
+    "icon_prompt": "Concealed, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "blessed",
+    "name": "Blessed",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.1,
+      "defense": 0.07
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "holy",
+    "description": "Blessed: status resistance +10%; defense +7%",
+    "icon_prompt": "Blessed, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "shielded",
+    "name": "Sheltered",
+    "kind": "positive",
+    "mods": {
+      "damage_taken": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Sheltered: damage taken -10%",
+    "icon_prompt": "Sheltered, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "inspired",
+    "name": "Inspired",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.08,
+      "accuracy": 0.06
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "holy",
+    "description": "Inspired: attack +8%; accuracy +6%",
+    "icon_prompt": "Inspired, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "empowered",
+    "name": "Empowered",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.12
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Empowered: attack +12%",
+    "icon_prompt": "Empowered, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "enraged",
+    "name": "Defiant",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.14,
+      "defense": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Defiant: attack +14%; defense -8%",
+    "icon_prompt": "Defiant, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "charged",
+    "name": "Spirit Charged",
+    "kind": "positive",
+    "mods": {
+      "attack": 0.1,
+      "accuracy": 0.06
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "spectral",
+    "description": "Spirit Charged: attack +10%; accuracy +6%; active while abstract spirit ≥ 2",
+    "icon_prompt": "Spirit Charged, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text",
+    "resource_condition": {
+      "resource": "spirit",
+      "min": 2
+    }
+  },
+  {
+    "id": "shadowed",
+    "name": "Shadowed",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.09,
+      "evasion": 0.07
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "rift",
+    "description": "Shadowed: initiative +9%; evasion +7%",
+    "icon_prompt": "Shadowed, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "counterattack",
+    "name": "Reactive Guard",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Reactive Guard: 40% chance to counter an attacker once per action",
+    "icon_prompt": "Reactive Guard, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text",
+    "counter": true
+  },
+  {
+    "id": "last_stand",
+    "name": "Last Stand",
+    "kind": "positive",
+    "mods": {
+      "defense": 0.12,
+      "attack": 0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "physical",
+    "description": "Last Stand: defense +12%; attack +8%",
+    "icon_prompt": "Last Stand, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "rallying_cry",
+    "name": "Rallying Call",
+    "kind": "positive",
+    "mods": {
+      "initiative": 0.08,
+      "status_resistance": 0.06
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "holy",
+    "description": "Rallying Call: initiative +8%; status resistance +6%",
+    "icon_prompt": "Rallying Call, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "lucky_momentum",
+    "name": "Fortune Momentum",
+    "kind": "positive",
+    "mods": {
+      "crit": 0.06,
+      "evasion": 0.05
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "curse",
+    "description": "Fortune Momentum: crit +6%; evasion +5%",
+    "icon_prompt": "Fortune Momentum, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "temporary_immunity",
+    "name": "Brief Ward",
+    "kind": "positive",
+    "mods": {},
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "holy",
+    "description": "Brief Ward: negative statuses temporarily resisted",
+    "icon_prompt": "Brief Ward, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text",
+    "immunity": true
+  },
+  {
+    "id": "field_seal",
+    "name": "Lantern Ward",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "holy",
+    "description": "Lantern Ward: status resistance +10%; curse resistance +8%; spectral resistance +8%",
+    "icon_prompt": "Lantern Ward, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text",
+    "resistance_mods": {
+      "curse": 0.08,
+      "spectral": 0.08
+    }
+  },
+  {
+    "id": "moonlit",
+    "name": "Moonlit",
+    "kind": "positive",
+    "mods": {
+      "evasion": 0.08,
+      "status_accuracy": 0.07
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "spectral",
+    "description": "Moonlit: evasion +8%; status accuracy +7%",
+    "icon_prompt": "Moonlit, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "hope",
+    "name": "Hope",
+    "kind": "positive",
+    "mods": {
+      "status_resistance": 0.09
+    },
+    "dot": 0,
+    "hot": 0.012,
+    "stack": 1,
+    "damage_type": "holy",
+    "description": "Hope: status resistance +9%; 1.2% max HP healed per turn",
+    "icon_prompt": "Hope, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  },
+  {
+    "id": "resolve_guard",
+    "name": "Resolve Guard",
+    "kind": "positive",
+    "mods": {
+      "damage_taken": -0.1
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "holy",
+    "description": "Resolve Guard: damage taken -10%; bounded game upkeep 1 resolve per turn",
+    "icon_prompt": "Resolve Guard, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text",
+    "resource_upkeep": {
+      "resource": "resolve",
+      "amount": 1,
+      "timing": "turn"
+    }
+  },
+  {
+    "id": "dread_echo",
+    "name": "Dread Echo",
+    "kind": "negative",
+    "mods": {
+      "accuracy": -0.08,
+      "status_accuracy": -0.08
+    },
+    "dot": 0,
+    "hot": 0,
+    "stack": 1,
+    "damage_type": "curse",
+    "description": "Dread Echo: accuracy -8%; status accuracy -8%",
+    "icon_prompt": "Dread Echo, one clear high-contrast color-coded gothic Western abstract game status emblem, exactly centered on neutral medium gray, no text"
+  }
+]

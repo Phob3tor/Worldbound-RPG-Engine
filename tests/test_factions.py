@@ -57,6 +57,9 @@ def test_stable_seed_membership_and_exclusive_sets():
 
 def test_faction_synergy_actual_damage_stats_and_legacy_snapshot():
     a=[unit(1),unit(9),unit(17),unit(2)];b=[unit(3)]
+    # Exercise exact legacy faction bonus without additional trait amplification.
+    for c in a+b:
+        for k in ("individualization_version","traits","attribute_potential"):c["state"].pop(k,None)
     unbonded=make_battle(a,b,100,builtin_factions_enabled=False)
     bonded=make_battle(a,b,100)
     assert "builtin_factions_version" not in unbonded and bonded["builtin_factions_version"]==1

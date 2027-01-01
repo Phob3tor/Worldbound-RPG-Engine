@@ -67,7 +67,7 @@ def _read_index(module_id,folder,strict=False):
             for field in ("width","height","bytes","seed"):
                 value=v.get(field)
                 if type(value) is int and value>=0:entry[field]=value
-            for field in ("prompt","mode","profile","hash","signature","style_id","family","workflow_sha256"):
+            for field in ("prompt","mode","profile","hash","signature","style_id","family","workflow_sha256","prompt_version"):
                 if isinstance(v.get(field),str):entry[field]=v[field][:16000] if field=="prompt" else v[field][:3000]
             if isinstance(v.get("settings"),dict):entry["settings"]=_safe_metadata(v["settings"])
             if isinstance(v.get("created"),(int,float)):entry["created"]=v["created"]
@@ -83,7 +83,7 @@ def _read_index(module_id,folder,strict=False):
 def _safe_metadata(settings):
     # Only actual model/render parameters can enter a shared index. Keep host,
     # credentials and account-specific templates out, including nested fields.
-    allowed={"model","clip_l","t5","vae","width","height","steps","guidance","cfg","flux_guidance","sampler","scheduler","denoise","lora","lora_strength","model_precision","text_encoder_precision","output_format","jpeg_quality","image_compression","seed","seed_mode","batch_size","negative_prompt","_artstyle","_category"}
+    allowed={"model","clip_l","t5","vae","width","height","steps","guidance","cfg","flux_guidance","sampler","scheduler","denoise","lora","lora_strength","model_precision","text_encoder_precision","output_format","jpeg_quality","image_compression","seed","seed_mode","batch_size","negative_prompt","_artstyle","_category","prompt_version"}
     result={k:v for k,v in settings.items() if k in allowed and isinstance(v,(str,int,float,bool,type(None)))}
     if isinstance(settings.get("_loras"),list):
         result["_loras"]=[{k:v for k,v in row.items() if k in ("name","model","model_name","model_strength","clip_strength","strength_model","strength_clip","trigger_words","order","enabled") and isinstance(v,(str,int,float,bool,type(None),list))} for row in settings["_loras"][:32] if isinstance(row,dict)]
@@ -108,7 +108,7 @@ def find_variant(namespace,key,signature,module_id=None,*,allow_legacy=False,var
     records=shared_variants(namespace,key,module_id) if variants is None else variants
     exact=next((v for v in records if v.get("signature")==signature),None)
     if exact:return exact
-    if allow_legacy:return next((v for v in records if not v.get("signature") or v.get("family")=="legacy"),None)
+    if allow_legacy:return next((v for v in records if not v.get("signature") or v.get("family") in ("legacy","installation")),None)
     return None
 
 def shared_records(namespace,module_id=None):
@@ -120,6 +120,13 @@ def shared_records(namespace,module_id=None):
         prefix=namespace+"|"
         return {k[len(prefix):]:dict(v) for k,v in data.items() if k.startswith(prefix) and "|@" not in k
                 and _image_file(folder,v["id"]) is not None}
+
+def shared_prompt_versions(namespace,module_id=None):
+    """Single index traversal for bulk prompt-version filtering; no file scan per asset."""
+    module_id=module_id or active_module_id();folder=_folder(module_id)
+    if folder is None:return {}
+    with LOCK:
+        return {v["id"]:{"prompt_version":v.get("prompt_version") or v.get("settings",{}).get("prompt_version")} for k,v in _read_index(module_id,folder).items() if k.startswith(namespace+"|")}
 
 def _lore_file(folder,strict=False):
     """Language-keyed text metadata in a separate atomic index; no account lore."""
@@ -175,7 +182,7 @@ def shared_bytes(module_id=None):
             except OSError:pass
     return size
 
-def store_shared(module_id,namespace,key,raw,metadata):
+def store_shared(module_id,namespace,key,raw,metadata,*,preencoded=False):
     """Store a server-generated canonical asset; caller has validated its key."""
     if namespace not in ("background","enemy") or not isinstance(key,str) or not key or len(key)>300:
         raise ValueError("Invalid shared asset key")
@@ -186,6 +193,9 @@ def store_shared(module_id,namespace,key,raw,metadata):
     if fmt not in ("jpeg","png","webp"):raise ValueError("Unsupported module asset image format")
     with Image.open(io.BytesIO(raw)) as img:
         if img.format not in ("PNG","JPEG","WEBP") or img.width*img.height>32_000_000:raise ValueError("JPEG, PNG or WebP up to 32 MP required")
+        if preencoded:
+            if img.format.lower()!=fmt or max(img.size)>2200:raise ValueError("Approved preview encoding does not match the generation configuration")
+            checked=Image.open(io.BytesIO(raw));checked.verify();checked.close()
         image=_rgb(img) if fmt=="jpeg" else ImageOps.exif_transpose(img).convert("RGBA" if "A" in img.getbands() or "transparency" in img.info else "RGB")
         image.thumbnail((2200,2200),Image.Resampling.LANCZOS)
     with LOCK:
@@ -199,14 +209,21 @@ def store_shared(module_id,namespace,key,raw,metadata):
             if fmt=="jpeg":
                 quality=max(40,min(100,int(metadata.get("settings",{}).get("jpeg_quality",IMAGE_QUALITY) or IMAGE_QUALITY)))
                 compression=metadata.get("settings",{}).get("image_compression",True)
-                _atomic_jpeg(image,large,quality,compression=compression)
+                if preencoded:
+                    fd,tmp=tempfile.mkstemp(prefix=".approved-",suffix=".tmp",dir=folder)
+                    try:
+                        with os.fdopen(fd,"wb") as f:f.write(raw);f.flush();os.fsync(f.fileno())
+                        os.replace(tmp,large)
+                    finally:Path(tmp).unlink(missing_ok=True)
+                else:_atomic_jpeg(image,large,quality,compression=compression)
                 _atomic_jpeg(thumb,small,min(quality,THUMB_QUALITY))
             else:
                 for im,path in ((image,large),(thumb,small)):
                     fd,tmp=tempfile.mkstemp(prefix=".image-",suffix=".tmp",dir=folder);os.close(fd)
                     try:
                         options=metadata.get("settings",{});compression=options.get("image_compression",True)
-                        im.save(tmp,fmt.upper(),**({"quality":int(options.get("jpeg_quality",82) or 82),"method":5 if compression else 0} if fmt=="webp" else {"compress_level":6 if compression else 0}))
+                        if preencoded and path==large:Path(tmp).write_bytes(raw)
+                        else:im.save(tmp,fmt.upper(),**({"quality":int(options.get("jpeg_quality",82) or 82),"method":5 if compression else 0} if fmt=="webp" else {"compress_level":6 if compression else 0}))
                         with Image.open(tmp) as verify:verify.verify()
                         os.replace(tmp,path)
                     finally:Path(tmp).unlink(missing_ok=True)
@@ -220,10 +237,10 @@ def store_shared(module_id,namespace,key,raw,metadata):
                     "bytes":large.stat().st_size+small.stat().st_size,"seed":metadata.get("seed"),
                     "prompt":str(metadata.get("prompt",""))[:16000],"mode":metadata.get("mode"),
                     "profile":metadata.get("profile"),"hash":metadata.get("hash"),"settings":clean_settings,"created":time.time(),
-                    "signature":metadata.get("signature"),"style_id":metadata.get("style_id"),"family":metadata.get("family"),"seconds":metadata.get("seconds"),"workflow_sha256":metadata.get("workflow_sha256")}
+                    "prompt_version":metadata.get("prompt_version") or clean_settings.get("prompt_version"),"signature":metadata.get("signature"),"style_id":metadata.get("style_id"),"family":metadata.get("family"),"seconds":metadata.get("seconds"),"workflow_sha256":metadata.get("workflow_sha256")}
             # Keep each old image available. The first legacy/default image is
             # never silently replaced when another profile selects a different style.
-            if not previous or not metadata.get("signature") or metadata.get("family")=="legacy":
+            if not previous or not metadata.get("signature") or metadata.get("family") in ("legacy","installation"):
                 if previous:index[_variant_key(base_key,previous["id"])]=previous
                 index[base_key]=record
             else:index[_variant_key(base_key,mid)]=record
@@ -241,8 +258,27 @@ def canonical_background(item):
     if current_pack():return False # account-defined content is never published
     category=item.get("category");spec=item.get("spec",{})
     if category=="campaign":return any(m["id"]==spec.get("mission_id") for c in _disk_read("campaign") for m in c.get("missions",[]))
+    if category=="mission-icon":return bool(_disk_read("generation",{}).get("mission_icons") and any(m["id"]==spec.get("id") for c in _disk_read("campaign") for m in c.get("missions",[])))
     if category=="chapter":return any(c["id"]==spec.get("id") for c in _disk_read("campaign"))
     if category=="faction":return spec.get("id") in _disk_read("factions").get("factions",{})
+    if category=="building":
+        config=_disk_read("settlement",{})
+        return bool(config.get("enabled") and any(b["id"]==spec.get("id") for b in config.get("buildings",[])))
+    if category=="contact":
+        config=_disk_read("agent_network",{})
+        return bool(config.get("enabled") and any(x["id"]==spec.get("id") for x in config.get("contacts",[])))
+    if category in ("form","jurisdiction"):
+        processes=_disk_read("combat_rules",{}).get("processes",{})
+        return bool(processes.get("enabled",True) and any(x["id"]==spec.get("id") for x in processes.get("applications" if category=="form" else "jurisdictions",[])))
+    if category in ("seal","implant"):
+        return spec.get("id") in _disk_read("prompts",{}).get("catalog",{}).get(category+"_art",{})
+    if category in ("argument","fallacy","topic"):
+        field={"argument":"argument_types","fallacy":"fallacies","topic":"topics"}[category]
+        return any(x["id"]==spec.get("id") for x in _disk_read("combat_rules",{}).get("debate",{}).get(field,[]))
+    if category=="treatise":return spec.get("id") in _disk_read("prompts",{}).get("catalog",{}).get("treatise_art",{})
+    if category=="vehicle-type":
+        config=_disk_read("world_rules",{}).get("expedition_vehicles",{})
+        return bool(_disk_read("generation",{}).get("catalog_vehicle_types") and config.get("enabled") and any(x["id"]==spec.get("id") for x in config.get("types",[])))
     return True # all remaining categories originate in module definitions
 
 def canonical_enemy(spec):
@@ -266,7 +302,7 @@ def shared_pending(db,kind,module_id,signatures=None):
         result[key]=e
     return result
 
-def visible_shared(db,a,kind,namespace,allow_pack=False):
+def visible_shared(db,a,kind,namespace,allow_pack=False,keys=None):
     if current_pack() and not allow_pack:return {}
     from .art_direction import image_settings,settings_signature,background_category,enemy_category,has_variant_preferences
     # Efficiently resolve variants once per category (not once per asset).
@@ -279,6 +315,7 @@ def visible_shared(db,a,kind,namespace,allow_pack=False):
         for k,v in data.items():
             if not k.startswith(prefix):continue
             key=k[len(prefix):].split("|@",1)[0]
+            if keys is not None and key not in keys:continue
             grouped.setdefault(key,{})[v["id"]]=v
         selected={}
         signatures={}
@@ -298,11 +335,21 @@ def visible_shared(db,a,kind,namespace,allow_pack=False):
                     if namespace=="background" and "output_format" not in snap.get("_explicit_flux_params",[]):
                         format_kind="portrait" if category=="reusable_opponent" else "background" if landscape else "icon"
                         snap["output_format"]=read("generation",{}).get("image_formats",{}).get(format_kind,"jpeg")
-                    signatures[category]=(settings_signature(snap),not has_variant_preferences(snap))
-                except Exception:signatures[category]=(None,True)
-            signature,legacy=signatures[category]
+                    signatures[category]=(settings_signature(snap),not has_variant_preferences(snap),snap.get("_artstyle"))
+                except Exception:signatures[category]=(None,True,None)
+            signature,legacy,default_style=signatures[category]
             values=sorted(records.values(),key=lambda r:r.get("created",0),reverse=True)
-            found=find_variant(namespace,key,signature,a.module_id,allow_legacy=legacy,variants=values)
+            if namespace=="background" and typ=="building":
+                # Unconfigured profiles share the module's default building art
+                # even if they chose another image resolution. Explicit style
+                # or FLUX variants still demand the exact configured signature.
+                values=[v for v in values if not v.get("mode") or v["mode"]==a.settings.get("comfy_mode","mock")]
+            current=data.get(prefix+key)
+            found=current if legacy and current and current.get("family")=="installation" and current in values else find_variant(namespace,key,signature,a.module_id,allow_legacy=legacy,variants=values)
+            if not found and (a.settings.get("art_direction") or {}).get("rule_mode") and current and current in values:
+                found=current
+            if not found and namespace=="background" and typ=="building" and legacy:
+                found=next((v for v in values if v.get("style_id")==default_style),None)
             if found and _image_file(folder,found["id"]) is not None:selected[key]=dict(found)
         # Existing profile-specific choices retain their old variant when
         # switching style; explicitly selected IDs are validated against the

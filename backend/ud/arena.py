@@ -23,7 +23,7 @@ def entry(db,id,owner,kind=None):
     return e
 def eview(e):return {"id":e.id,"kind":e.kind,"name":e.name,"data":e.data}
 class Team(BaseModel):
-    name:str=Field(min_length=1,max_length=100);members:list[str]=Field(min_length=1,max_length=5);formation:dict=Field(default_factory=dict);description:str=Field(default="",max_length=2000);strategy:str="balanced";image:str|None=None
+    name:str=Field(min_length=1,max_length=100);members:list[str]=Field(min_length=1,max_length=5);formation:dict=Field(default_factory=dict);description:str=Field(default="",max_length=2000);strategy:str="balanced";image:str|None=None;favorite:bool=False
 def team_data(b,db,a):
     if len(set(b.members))!=len(b.members):raise HTTPException(422,"Duplicate team members")
     rows=[own(db,i,a.id) for i in b.members]
@@ -36,20 +36,50 @@ def team_data(b,db,a):
     return b.model_dump()
 @router.get("/teams")
 def teams(db=Depends(get_db),a:Account=Depends(account)):
+    rows=list(db.scalars(select(Entry).where(Entry.owner==a.id,Entry.kind=="team")))
+    ids={id for e in rows for id in e.data.get("members",[])}
+    owned={c.id:c for c in db.scalars(select(Character).where(Character.owner==a.id,Character.id.in_(ids)))} if ids else {}
+    from .expeditions import busy_members
+    busy=busy_members(db,a) if ids else set();cache={}
     response=[]
-    for e in db.scalars(select(Entry).where(Entry.owner==a.id,Entry.kind=="team")):
-        d=eview(e);members=[]
-        for id in e.data["members"]:
-            c=db.get(Character,id)
-            if c and c.owner==a.id and not c.deleted:members.append(display(c,False))
-        d["characters"]=members;d["power"]=sum(x["stats"]["power"] for x in members);response.append(d)
-    return response
+    for e in rows:
+        d=eview(e);members=[];missing=[]
+        for id in e.data.get("members",[]):
+            c=owned.get(id)
+            if not c or c.deleted:missing.append({"id":id,"reason":"missing"});continue
+            if id not in cache:cache[id]=display(c,False)
+            members.append(cache[id])
+            if c.archived or c.enemy or id in busy:missing.append({"id":id,"name":c.name,"reason":"archived" if c.archived else "enemy" if c.enemy else "busy"})
+        d["characters"]=members;d["power"]=sum(x["stats"]["power"] for x in members if not x.get("archived") and not x.get("enemy"));d["unavailable"]=missing
+        d["favorite"]=bool(e.data.get("favorite"));response.append(d)
+    return sorted(response,key=lambda x:(not x["favorite"],x["name"].casefold(),x["id"]))
 @router.post("/teams")
 def create_team(b:Team,db=Depends(get_db),a:Account=Depends(account)):
     e=Entry(owner=a.id,kind="team",name=b.name,data=team_data(b,db,a));db.add(e);db.commit();return eview(e)
 @router.put("/teams/{id}")
 def edit_team(id:str,b:Team,db=Depends(get_db),a:Account=Depends(account)):
-    e=entry(db,id,a.id,"team");e.name=b.name;e.data=team_data(b,db,a);db.commit();return eview(e)
+    e=entry(db,id,a.id,"team");data=team_data(b,db,a)
+    if "favorite" not in b.model_fields_set:data["favorite"]=bool(e.data.get("favorite"))
+    e.name=b.name;e.data=data;db.commit();return eview(e)
+class TeamFavorite(BaseModel):
+    favorite:bool
+class TeamDuplicate(BaseModel):
+    name:str|None=Field(default=None,max_length=100)
+@router.patch("/teams/{id}/favorite")
+def favorite_team(id:str,b:TeamFavorite,db=Depends(get_db),a:Account=Depends(account)):
+    with gear_lock:
+        e=entry(db,id,a.id,"team");db.refresh(e);e.data={**e.data,"favorite":b.favorite};db.commit();return eview(e)
+@router.post("/teams/{id}/duplicate")
+def duplicate_team(id:str,b:TeamDuplicate,db=Depends(get_db),a:Account=Depends(account)):
+    with gear_lock:
+        old=entry(db,id,a.id,"team");names={n.casefold() for n in db.scalars(select(Entry.name).where(Entry.owner==a.id,Entry.kind=="team"))}
+        name=(b.name or (old.name[:85]+" (copy)")).strip()
+        if not name:raise HTTPException(422,"Team name is required")
+        if not b.name:
+            index=2;root=name
+            while name.casefold() in names:name=root[:94]+f" {index}";index+=1
+        elif name.casefold() in names:raise HTTPException(409,"Team name already exists")
+        e=Entry(owner=a.id,kind="team",name=name,data={**copy.deepcopy(old.data),"name":name,"favorite":False});db.add(e);db.commit();return eview(e)
 @router.delete("/teams/{id}")
 def delete_team(id:str,db=Depends(get_db),a:Account=Depends(account)):
     db.delete(entry(db,id,a.id,"team"));db.commit();return {"ok":True}
@@ -59,7 +89,7 @@ def enemies(seed,rank=1,level=1,size=3):
     for i in range(size):
         b=foundation((seed+7919*i)%2147483648,"custom",{"rank":rank,"archetype":r.choice(cl)})
         b["level"]=min(level,ranks()[rank]["max_level"]);s=finalize(b,local_bio(b));equip_enemy(s)
-        res.append({"id":None,"name":s["identity"]["first_name"]+" "+s["identity"]["last_name"],"state":s,"portrait":None})
+        res.append({"id":None,"name":(s["identity"]["first_name"]+" "+s["identity"]["last_name"]).strip(),"state":s,"portrait":None})
     return res
 def mission_list(db,a):
     chapters=copy.deepcopy(read("campaign"))
@@ -75,6 +105,59 @@ def scene_media(db,a,key,background):
     return scene_lookup(background_map(db,a),key,background)
 def scene_lookup(images,key,background):
     return images.get(key) or images.get("generic:"+background)
+@router.get("/battle-environment")
+def preview_environment(mode:str="arena",background:str|None=None,mission:str|None=None,scenario:str|None=None,
+                        boss_id:str|None=None,boss_tier:str|None=None,raid_id:str|None=None,tower_floor:int|None=None,
+                        bounty_id:str|None=None,challenge_id:str|None=None,rivalry_id:str|None=None,members:str=Query("",max_length=500),
+                        db=Depends(get_db),a:Account=Depends(account)):
+    """Read-only pre-battle preview; fixed encounter scenes ignore client background."""
+    from . import environment_hazards as hazards,combat
+    if not hazards.configured():return {"enabled":False,"conditions":[]}
+    scenes=[]
+    if mode=="campaign":
+        m=next((m for ch in mission_list(db,a) for m in ch["missions"] if m["id"]==mission),None)
+        if not m:raise HTTPException(404,"Mission not found")
+        scenes=[(m.get("background",default_scene()),m["name"])]
+    elif mode=="boss":
+        b,_=bosses.resolve(db,a,boss_id,boss_tier or "street")
+        scenes=[(b["background"],b["name"])]
+    elif mode=="raid":
+        r=raids.resolve(db,a,raid_id);scenes=[(st["background"],st["name"]) for st in r["stages"]]
+    elif mode=="tower":
+        info=tower.resolve(db,a,tower_floor);scenes=[(info["background"],info["name"])]
+    elif mode=="bounty":
+        info=bounties.resolve(db,a,bounty_id);scenes=[(info["background"],info["name"])]
+    elif mode in ("daily_boss","weekly_challenge"):
+        info=challenges.resolve(db,a,mode,challenge_id);scenes=[(info["background"],info["name"])]
+    elif mode in ("nemesis","crisis"):
+        from . import rivalries
+        kind=rivalries.NEMESIS if mode=="nemesis" else rivalries.CRISIS
+        e=rivalries.own(db,a,rivalry_id,kind);data=e.data
+        if data["status"]!="active":raise HTTPException(409,"Encounter already closed")
+        if kind==rivalries.NEMESIS:scenes=[(rivalries.require(kind)["background"],e.name)]
+        else:
+            st=data["stages"][data["stage_index"]];scenes=[(st["scene"],st["name"])]
+    elif mode=="scenario":
+        if not scenario:return {"enabled":True,"conditions":[]}
+        e=entry(db,scenario,a.id,"scenario");scenes=[(e.data.get("background",background or default_scene()),e.name)]
+    else:scenes=[(background or default_scene(),None)]
+    ids=[id for id in members.split(",") if id]
+    if len(ids)>5 or len(set(ids))!=len(ids):raise HTTPException(422,"Invalid team preview")
+    defs=combat.abilities();units=[]
+    for i,id in enumerate(ids):
+        row=own(db,id,a.id)
+        if row.enemy or row.archived:raise HTTPException(422,"Choose active roster members")
+        units.append(combat.make_unit(display(row),"A",i,"mid",defs))
+    state={"units":units,"statuses":combat.statuses()}
+    conditions=[]
+    for scene,label in scenes:
+        c=hazards.condition(scene)
+        if c:
+            c["label"]=label
+            c["team"]=[{"character":u["character"],"name":u["name"],"protection":hazards.protection(state,u,c)} for u in units] if c.get("status") else []
+            conditions.append(c)
+    return {"enabled":True,"conditions":conditions}
+
 @router.get("/campaign")
 def campaign(db=Depends(get_db),a:Account=Depends(account)):
     from .mission_backgrounds import background_map
@@ -122,7 +205,10 @@ def _enemy_portraits(db,a,rows,fixed_key=None):
         return apply_enemy_portraits(db,a,rows,fixed_key=fixed_key)
     return rows
 
-def _raid_battle(raid,left,formations,control,synergy_factions,synergy_rules=None,surviving=None,db=None,a=None,relationship_pairs=None,builtin_factions_enabled=True):
+from . import custom_combat_rules as custom_rules
+
+_CURRENT=object()
+def _raid_battle(raid,left,formations,control,synergy_factions,synergy_rules=None,surviving=None,db=None,a=None,relationship_pairs=None,builtin_factions_enabled=True,custom_snapshot=None):
     stage=raids.stage_of(raid)
     seed=raids.stage_seed(raid["seed"],raid["stage"]-1)
     bs=raids.boss_setup(raid)
@@ -131,7 +217,7 @@ def _raid_battle(raid,left,formations,control,synergy_factions,synergy_rules=Non
     right=_enemy_portraits(db,a,right,"boss:"+stage["boss_id"] if bs else None)
     if relationship_pairs is None:relationship_pairs=relations_for(db,a.id,[x.get("id") for x in left]) if db is not None and a is not None else []
     state=make_battle(left,right,seed,"raid",stage["difficulty"],{"A":formations},control,stage["round_limit"],
-        synergy_factions=synergy_factions,synergy_rules=synergy_rules,boss_setup=bs,raid_setup=(raid,surviving),relationship_pairs=relationship_pairs,builtin_factions_enabled=builtin_factions_enabled,scene_condition=scene_condition(stage["background"]))
+        synergy_factions=synergy_factions,synergy_rules=synergy_rules,boss_setup=bs,raid_setup=(raid,surviving),relationship_pairs=relationship_pairs,builtin_factions_enabled=builtin_factions_enabled,scene_condition=scene_condition(stage["background"]),custom_snapshot=custom_snapshot)
     state.update({"reward_value":raid["route"]["reward"],"mission":None,"free_progress":False,
                   "background":stage["background"],"background_media":scene_media(db,a,"raid:"+raid["id"]+":"+stage["id"],stage["background"]),
                   "enemy_params":{"rank":stage["rank"],"level":stage["level"],"size":stage["size"]},
@@ -148,12 +234,21 @@ class Start(BaseModel):
     seed:int|None=Field(default=None,ge=0,le=2147483647)
     mission:str|None=None;scenario:str|None=None;boss_id:str|None=None;boss_tier:str|None=None;raid_id:str|None=None;tower_floor:int|None=Field(default=None,ge=1,le=40,strict=True);bounty_id:str|None=Field(default=None,max_length=64);challenge_id:str|None=Field(default=None,max_length=80);background:str|None=None;background_media:str|None=None
     max_rounds:int=Field(default=45,ge=1,le=100);waves:int=Field(default=3,ge=1,le=10)
-    initial:dict=Field(default_factory=dict);free_progress:bool=False
-def build(db,a,b,*,farm_id=None):
+    initial:dict=Field(default_factory=dict);free_progress:bool=False;duel:bool=False
+def build(db,a,b,*,farm_id=None,rules_snapshot=_CURRENT):
+    if rules_snapshot is _CURRENT:rules_snapshot=custom_rules.snapshot(a)
     if b.rank not in ranks():raise HTTPException(422,"Rank not defined in module")
-    if b.mode not in ("arena","roster","sandbox","training","campaign","survival","scenario","boss","raid","tower","bounty","daily_boss","weekly_challenge") or b.control not in ("A","B","both","auto") or b.difficulty not in ("easy","normal","hard","expert"):raise HTTPException(422,"Invalid battle mode")
+    if b.mode not in ("arena","roster","sandbox","training","campaign","survival","scenario","boss","raid","tower","bounty","daily_boss","weekly_challenge","duel","negotiation") or b.control not in ("A","B","both","auto") or b.difficulty not in ("easy","normal","hard","expert"):raise HTTPException(422,"Invalid battle mode")
+    from . import duels
+    requested=bool(b.duel or b.mode=="duel")
+    if requested and (not duels.enabled() or len(b.members)!=1 or len(b.opponents)>1):raise HTTPException(422,"Duel requires exactly one participant per side and an enabled module")
+    if b.duel and b.mode not in ("arena","roster","sandbox","training","duel","campaign","boss","bounty","weekly_challenge","daily_boss"):raise HTTPException(422,"Duel unsupported for this encounter")
+    if b.mode in ("duel","negotiation") and b.free_progress:raise HTTPException(422,"Standalone duel or negotiation is practice only")
+    debate_dialogue=b.mode=="negotiation" and bool(read("combat_rules",{}).get("debate"))
+    if debate_dialogue and (len(b.members)!=1 or len(b.opponents)>1):raise HTTPException(422,"Philosophical dialogue requires one participant per side")
+    if b.mode=="negotiation" and not read("combat_rules",{}).get("operations",{}).get("negotiation",{}).get("enabled"):raise HTTPException(422,"Negotiation unavailable in this module")
     configured=read("world_rules",{}).get("enabled_modes")
-    if configured is not None and b.mode not in configured:raise HTTPException(422,"Game mode is disabled by module")
+    if configured is not None and b.mode not in configured and not (b.mode=="duel" and duels.enabled()) and b.mode!="negotiation":raise HTTPException(422,"Game mode is disabled by module")
     if b.mode=="training":
         if b.free_progress:raise HTTPException(422,"Training never awards progression")
         if b.mission or b.boss_id or b.boss_tier or b.raid_id or b.tower_floor or b.bounty_id or b.challenge_id or b.scenario:
@@ -181,13 +276,14 @@ def build(db,a,b,*,farm_id=None):
             raise HTTPException(422,"Rotating challenges have fixed opponents and rules")
         info=challenges.resolve(db,a,b.mode,b.challenge_id)
         left=[display(x) for x in aa]
+        if requested and not info.get("duel"):raise HTTPException(422,"Challenge is not a duel")
         challenges.check_team(info,left)
         right,bs=challenges.encounters(info)
         fixed_key="boss:"+info["boss_id"] if bs else None
         right=_enemy_portraits(db,a,right,fixed_key)
         try:
             state=make_battle(left,right,challenges.seed(info),b.mode,info["difficulty"],{"A":b.formation},b.control,info["round_limit"],
-                              synergy_factions=factions_for(db,a.id),relationship_pairs=relations_for(db,a.id,[x.id for x in aa]),boss_setup=bs,challenge_setup=info,scene_condition=scene_condition(info["background"]))
+                              synergy_factions=factions_for(db,a.id),relationship_pairs=relations_for(db,a.id,[x.id for x in aa]),boss_setup=bs,challenge_setup=info,scene_condition=scene_condition(info["background"]),duel=bool(info.get("duel")),time_state=info.get("time_state"),custom_snapshot=rules_snapshot)
         except ValueError as e:raise HTTPException(422,str(e))
         state.update({"reward_value":info["reward"]["promotion"],"mission":None,"free_progress":False,
                       "background":info["background"],"background_media":scene_media(db,a,fixed_key,info["background"]),"wave":1,"waves":1,
@@ -200,10 +296,11 @@ def build(db,a,b,*,farm_id=None):
             raise HTTPException(422,"Daily bounties have fixed opponents and rules")
         info=bounties.resolve(db,a,b.bounty_id)
         left=[display(x) for x in aa]
+        if requested and not info.get("duel"):raise HTTPException(422,"Bounty is not a duel")
         right=_enemy_portraits(db,a,bounties.opponents(info))
         try:
             state=make_battle(left,right,bounties.seed_for(info["day"],info["slot"]),"bounty",info["difficulty"],{"A":b.formation},b.control,info["round_limit"],
-                              synergy_factions=factions_for(db,a.id),relationship_pairs=relations_for(db,a.id,[x.id for x in aa]),bounty_setup=info,scene_condition=scene_condition(info["background"]))
+                              synergy_factions=factions_for(db,a.id),relationship_pairs=relations_for(db,a.id,[x.id for x in aa]),bounty_setup=info,scene_condition=scene_condition(info["background"]),duel=bool(info.get("duel")),time_state=info.get("time_state"),custom_snapshot=rules_snapshot)
         except ValueError as e:raise HTTPException(422,str(e))
         state.update({"reward_value":info["reward"]["promotion"],"mission":None,"free_progress":False,
                       "background":info["background"],"background_media":scene_media(db,a,None,info["background"]),"wave":1,"waves":1,
@@ -219,7 +316,7 @@ def build(db,a,b,*,farm_id=None):
         right=_enemy_portraits(db,a,tower.opponents(info))
         try:
             state=make_battle(left,right,tower.seed_for(info["floor"]),"tower",info["difficulty"],{"A":b.formation},b.control,info["round_limit"],
-                              synergy_factions=factions_for(db,a.id),relationship_pairs=relations_for(db,a.id,[x.id for x in aa]),tower_setup=info,scene_condition=scene_condition(info["background"]))
+                              synergy_factions=factions_for(db,a.id),relationship_pairs=relations_for(db,a.id,[x.id for x in aa]),tower_setup=info,scene_condition=scene_condition(info["background"]),custom_snapshot=rules_snapshot)
         except ValueError as e:raise HTTPException(422,str(e))
         state.update({"reward_value":info["reward"]["promotion"],"mission":None,"free_progress":False,
                       "background":info["background"],"background_media":scene_media(db,a,"tower:"+str(info["band"]),info["background"]),"wave":1,"waves":1,
@@ -233,11 +330,11 @@ def build(db,a,b,*,farm_id=None):
             raise HTTPException(422,"Raid encounters have fixed opponents and rules")
         route=raids.resolve(db,a,b.raid_id)
         raid=raids.selection(route,0,seed)
-        try:return _raid_battle(raid,[display(x) for x in aa],b.formation,b.control,factions_for(db,a.id),db=db,a=a)
+        try:return _raid_battle(raid,[display(x) for x in aa],b.formation,b.control,factions_for(db,a.id),db=db,a=a,custom_snapshot=rules_snapshot)
         except ValueError as e:raise HTTPException(422,str(e))
     bb=[display(own(db,id,a.id)) for id in b.opponents]
     rank,level,size=b.rank,b.level,b.size;reward=8+rank*3;mission_id=None;background=b.background or default_scene();difficulty=b.difficulty
-    boss_definition=None;boss_tier=None
+    boss_definition=None;boss_tier=None;authored_duel=False;forced_time=None;mission_conditions=None
     if b.mode=="boss":
         if b.control not in ("A","auto"):raise HTTPException(422,"Boss battles allow Team A or AI control only")
         if b.opponents or b.initial or b.free_progress:raise HTTPException(422,"Boss encounters have fixed opponents and rules")
@@ -245,6 +342,7 @@ def build(db,a,b,*,farm_id=None):
         rank,level,size=boss_tier["rank"],boss_tier["level"],boss_tier["size"]
         reward=boss_tier["reward"];background=boss_definition["background"]
         difficulty="normal" if boss_tier["id"]=="street" else "hard"
+        authored_duel=bool(boss_tier.get("duel",boss_definition.get("duel",False)));forced_time=boss_tier.get("time_state",boss_definition.get("time_state"))
         bb=bosses.opponents(boss_definition,boss_tier,seed)
     if b.mode=="scenario":
         e=entry(db,b.scenario,a.id,"scenario");d=e.data
@@ -257,19 +355,36 @@ def build(db,a,b,*,farm_id=None):
         flat=[m for ch in chapters for m in ch["missions"]];_,done=progress(db,a)
         m=next((x for x in flat if x["id"]==b.mission),None)
         if not m:raise HTTPException(404,"Mission not found")
+        if m.get("conditions",{}).get("humanitarian") and (m["id"] in done or farm_id):raise HTTPException(409,"Humanitarian mission is a one-time completed contribution and cannot be farmed")
         if not unlocks(chapters,done)[m["id"]]:raise HTTPException(409,"Complete previous mission")
         rank,level,size=m["rank"],m["level"],m["size"];reward=m["reward"];mission_id=m["id"];background=m.get("background",background)
+        authored_duel=bool(m.get("duel"));forced_time=m.get("time_state")
+        if m.get("conditions"):
+            if b.opponents or b.opponents_formation or b.initial or b.free_progress or b.control not in ("A","auto"):raise HTTPException(422,"Mission objective has fixed opponents and Team A control")
+            from .campaign_conditions import resolve as resolve_conditions
+            try:mission_conditions=resolve_conditions(m,[display(x) for x in aa])
+            except ValueError as e:raise HTTPException(422,str(e))
+            if mission_conditions.get("time_cycle"):forced_time=mission_conditions["time_cycle"][0]
         seed=sum(ord(c)*97 for c in mission_id);bb=[display(own(db,id,a.id)) for id in m.get("opponents",[])]
         elite=elite_mission(mission_id)
         if elite:
             if b.control not in ("A","auto") or b.opponents or b.opponents_formation or b.initial or b.free_progress:raise HTTPException(422,"Elite missions have fixed opponents and rules")
             bb=elite_opponents(elite);difficulty=elite["difficulty"]
+    from .environment_hazards import configured as hazards_configured
+    if hazards_configured() and background not in read("prompts")["catalog"]["scenes"]:
+        raise HTTPException(422,"Unknown environment scene")
     resolved_ids=[x["id"] for x in bb if x.get("id")]
     expedition_available(db,a,resolved_ids)
     farm_available(db,a,resolved_ids,farm_id=farm_id)
     if b.mode=="roster" and not bb:raise HTTPException(422,"Select opponent roster members")
     if b.mode=="roster" and any(x["enemy"] for x in bb):raise HTTPException(422,"Roster battle requires own recruits")
     if set(b.members).intersection(b.opponents):raise HTTPException(422,"A character cannot occupy both teams")
+    if requested and b.mode in ("campaign","boss") and not authored_duel:raise HTTPException(422,"Fixed encounter is not a duel")
+    duel=bool(authored_duel or requested)
+    if duel:
+        if len(aa)!=1 or len(bb)>1 or (b.mode in ("campaign","boss") and size!=1):raise HTTPException(422,"Duel requires one participant per side")
+        size=1
+    if debate_dialogue:size=1
     if not bb:bb=enemies(seed+67,rank,level,size)
     fixed_key="boss:"+boss_definition["id"] if boss_definition else "campaign:"+mission_id if mission_id else None
     bb=_enemy_portraits(db,a,bb,fixed_key)
@@ -277,14 +392,14 @@ def build(db,a,b,*,farm_id=None):
         from .db import Media
         m=db.get(Media,b.background_media)
         if not m or m.owner!=a.id:raise HTTPException(422,"Invalid background")
-    try:s=make_battle([display(x) for x in aa],bb,seed,b.mode,difficulty,{"A":b.formation,"B":b.opponents_formation},b.control,elite["round_limit"] if elite else b.max_rounds,b.initial if b.mode in ("sandbox","training") else None,synergy_factions=factions_for(db,a.id),boss_setup=(boss_definition,boss_tier) if boss_definition else elite_boss_setup(elite) if elite else None,relationship_pairs=relations_for(db,a.id,[x.id for x in aa]+[x.get("id") for x in bb]),scene_condition=scene_condition(background) if elite or boss_definition else None)
+    try:s=make_battle([display(x) for x in aa],bb,seed,b.mode,difficulty,{"A":b.formation,"B":b.opponents_formation},b.control,mission_conditions.get("survive_rounds") if mission_conditions and mission_conditions.get("survive_rounds") else elite["round_limit"] if elite else b.max_rounds,b.initial if b.mode in ("sandbox","training") else None,synergy_factions=factions_for(db,a.id),boss_setup=(boss_definition,boss_tier) if boss_definition else elite_boss_setup(elite) if elite else None,relationship_pairs=relations_for(db,a.id,[x.id for x in aa]+[x.get("id") for x in bb]),scene_condition=scene_condition(background,legacy=bool(elite or boss_definition)),duel=duel,time_state=forced_time,mission_conditions=mission_conditions,custom_snapshot=rules_snapshot)
     except ValueError as e:raise HTTPException(422,str(e))
-    s.update({"reward_value":reward,"mission":mission_id,"free_progress":b.free_progress,"background":background,"background_media":b.background_media or scene_media(db,a,fixed_key,background),"wave":1,"waves":b.waves if b.mode=="survival" else 1,"enemy_params":{"rank":rank,"level":level,"size":size},"prior_records":{},"original_a":[display(x) for x in aa],"formations":b.formation})
+    s.update({"reward_value":reward,"mission":mission_id,"free_progress":b.free_progress,"background":background,"background_media":b.background_media or scene_media(db,a,fixed_key,background),**({"custom_background":True} if b.background_media else {}),"wave":1,"waves":b.waves if b.mode=="survival" else mission_conditions.get("waves",1) if mission_conditions else 1,"enemy_params":{"rank":rank,"level":level,"size":size},"prior_records":{},"original_a":[display(x) for x in aa],"formations":b.formation})
     if elite:s["campaign_elite"]=True
     return s
 def with_token_odds(state,a):
     if is_progression(a):
-        state["token_odds"]=drop_odds(state)
+        state["token_odds"]=custom_rules.token_odds(state,drop_odds(state))
         if state.get("mode") in ("arena","campaign","survival","boss"):
             from .balance import VERSION
             state["economy_version"]=VERSION
@@ -300,7 +415,23 @@ def battle_view(row,db=None,a=None):
                  "boss:"+state["boss_id"] if state.get("boss_id") else
                  "campaign:"+state["mission"] if state.get("mission") else None)
             state["background_media"]=scene_media(db,a,key,state.get("background",default_scene()))
-    s=public_state(state);s.pop("original_a",None);s.pop("prior_records",None);return {"id":row.id,**s}
+        # Nested encounter layers have an authored current scene; display the
+        # shared image without mutating the saved opening region or custom art.
+        layer_scene=(state.get("encounter") or {}).get("background")
+        if layer_scene and layer_scene!=state.get("background") and not state.get("custom_background"):
+            state["background"]=layer_scene
+            state["background_media"]=scene_media(db,a,None,layer_scene)
+        # Temporal scenes use canonical module variant naming. Keep explicit
+        # user-provided backgrounds and fall back to ordinary encounter art.
+        if state.get("time_state") and not state.get("custom_background"):
+            from .mission_backgrounds import background_map
+            phase=state["time_state"]["id"];base=state.get("background",default_scene())
+            from .compatibility import _peek
+            variants=_peek("prompts",{}).get("catalog",{}).get("scene_variants",{})
+            variant="generic:"+next((k for k,v in variants.items() if v.get("scene")==base and v.get("state")==phase),base+"_"+phase)
+            media=background_map(db,a,keys=[variant]).get(variant)
+            if media:state["background_media"]=media
+    s=public_state(state);s.pop("original_a",None);s.pop("prior_records",None);s.pop("scenario_opponents",None);return {"id":row.id,**s}
 def get_battle(db,id,a):
     row=db.get(Battle,id)
     if not row or row.owner!=a.id:raise HTTPException(404,"Battle not found")
@@ -317,7 +448,10 @@ def _prior_records(s):
     return previous
 
 def wave(s,db=None,a=None):
-    if s["mode"] not in ("survival","raid") or s["status"]!="complete" or s["winner"]!="A" or s["wave"]>=s["waves"]:return s
+    if s.get("scenario_path"):
+        from .scenario_paths import advance
+        return advance(db,a,s)
+    if (s["mode"] not in ("survival","raid") and not (s["mode"]=="campaign" and s.get("mission_conditions"))) or s["status"]!="complete" or s["winner"]!="A" or s["wave"]>=s["waves"]:return s
     previous=_prior_records(s)
     surviving={u["character"]:u for u in s["units"] if u["side"]=="A" and u["hp"]>0}
     left=[x for x in s["original_a"] if x["id"] in surviving]
@@ -325,7 +459,7 @@ def wave(s,db=None,a=None):
         rows=[*s["raid"]["stage_results"],raids.stage_result(s)]
         raid=raids.next_selection(s["raid"],rows)
         next_=_raid_battle(raid,left,s["formations"],s["control"],s.get("synergy_factions",{}),
-                           s.get("synergy_rules"),surviving,db,a,relationship_pairs=s.get("relationship_pairs",[]),builtin_factions_enabled=s.get("builtin_factions_version")==1)
+                           s.get("synergy_rules"),surviving,db,a,relationship_pairs=s.get("relationship_pairs",[]),builtin_factions_enabled=s.get("builtin_factions_version")==1,custom_snapshot=s.get("custom_game_rules"))
         next_["original_a"]=s["original_a"];next_["prior_records"]=previous
         carry_stages(s,next_)
         if s.get("tactics_version")!=1:next_.pop("tactics_version",None)
@@ -333,10 +467,21 @@ def wave(s,db=None,a=None):
         return next_
     ep=s["enemy_params"];right=enemies(s["seed"]+1009*s["wave"],ep["rank"],ep["level"]+2*s["wave"],ep["size"])
     right=_enemy_portraits(db,a,right)
-    next_=make_battle(left,right,s["seed"]+s["wave"],"survival",s["difficulty"],{"A":s["formations"]},s["control"],s["round_limit"],synergy_factions=s.get("synergy_factions",{}),synergy_enabled="synergies" in s,synergy_rules=s.get("synergy_rules"),relationship_pairs=s.get("relationship_pairs",[]),builtin_factions_enabled=s.get("builtin_factions_version")==1)
-    for u in next_["units"]:
-        if u["side"]=="A":u["hp"]=min(u["max_hp"],max(1,surviving[u["character"]]["hp"]+round(u["max_hp"]*.12)))
+    mission=s.get("mission_conditions");phase=None
+    environment=copy.deepcopy(s.get("scene_condition")) if (s.get("scene_condition") or {}).get("environment_version")==1 else copy.deepcopy(s.get("habitat_condition"))
+    # In environmental worlds restore survivors before the first exposure/DOT
+    # tick, rather than overwriting the damage afterward. Old worlds retain
+    # their existing wave initialization semantics.
+    if mission:
+        environment=scene_condition(s["background"]) or {"scene":s["background"]}
+        if mission.get("time_cycle"):phase=mission["time_cycle"][s["wave"]]
+    initial={f"A{i}":{"hp_fraction":min(1,(surviving[c["id"]]["hp"]+round(surviving[c["id"]]["max_hp"]*.12))/max(1,surviving[c["id"]]["max_hp"]))} for i,c in enumerate(left)} if environment else None
+    next_=make_battle(left,right,s["seed"]+s["wave"],s["mode"],s["difficulty"],{"A":s["formations"]},s["control"],s["round_limit"],initial=initial,synergy_factions=s.get("synergy_factions",{}),synergy_enabled="synergies" in s,synergy_rules=s.get("synergy_rules"),relationship_pairs=s.get("relationship_pairs",[]),builtin_factions_enabled=s.get("builtin_factions_version")==1,scene_condition=environment,time_state=phase,mission_conditions=mission,custom_snapshot=s.get("custom_game_rules"))
+    if not environment:
+        for u in next_["units"]:
+            if u["side"]=="A":u["hp"]=min(u["max_hp"],max(1,surviving[u["character"]]["hp"]+round(u["max_hp"]*.12)))
     for k in ("reward_value","mission","background","background_media","free_progress","waves","enemy_params","original_a","formations"):next_[k]=s[k]
+    if s.get("custom_background"):next_["custom_background"]=True
     if "token_odds" in s:next_["token_odds"]=s["token_odds"]
     if "economy_version" in s:next_["economy_version"]=s["economy_version"]
     if s.get("tactics_version")!=1:next_.pop("tactics_version",None)
@@ -345,12 +490,27 @@ def wave(s,db=None,a=None):
     return next_
 def settle(db,a,row,s):
     if s["status"]!="complete" or row.status=="complete":return
+    if s.get("scenario_path"):
+        from .scenario_paths import settle as settle_path
+        settle_path(db,a,row,s);return
+    if s.get("operation_path"):
+        from .operation_paths import settle as settle_operation
+        settle_operation(db,a,row,s);return
     rewards={"promotion":0,"training":0,"xp":0}
     # Explicitly bypass every progression, contract, relationship and
     # faction hook. Training results are only battle history snapshots.
-    if s.get("mode")=="training":
+    if s.get("mode") in ("training","duel","negotiation"):
         s["rewards"]={**rewards,"tokens":{},"loot":[],"practice":True};row.status="complete"
         return
+    if s.get("mode")=="campaign" and s.get("mission_conditions",{}).get("humanitarian"):
+        _,done=progress(db,a)
+        if s.get("mission") in done or s.get("winner")!="A":
+            s["humanitarian_repeat"]=s.get("mission") in done
+            s["rewards"]={**rewards,"tokens":{},"loot":[],"practice":True};row.status="complete";return
+    if s.get("mode") in ("nemesis","crisis"):
+        from .rivalries import settle_encounter
+        settle_encounter(db,a,row,s);return
+    if s.get("mode")=="campaign" and s.get("mission_conditions") and s["winner"]=="A" and s["wave"]<s["waves"]:return
     if s.get("mode")=="raid":
         # Internal stage victories never settle, even if a caller bypasses wave().
         if s["winner"]=="A" and s["raid_stage"]<s["raid_total"]:return
@@ -396,7 +556,12 @@ def settle(db,a,row,s):
             reward=s["challenge"]["reward"]
             rewards={k:reward[k] for k in ("promotion","training","xp")}
             rewards.update({"first_clear":True,"practice":False,"tokens":{},"loot":[]})
-        db.refresh(a);a.points+=rewards["promotion"];a.training+=rewards["training"]
+        rewards=custom_rules.scale_reward_amounts(s,rewards)
+        db.refresh(a)
+        if custom_rules.reward_config(s) is not None:
+            for k,field in (("promotion","points"),("training","training")):
+                before=getattr(a,field);earned=min(rewards[k],max(0,10_000_000-before));setattr(a,field,before+earned);rewards[k]=earned
+        else:a.points+=rewards["promotion"];a.training+=rewards["training"]
         allrec=copy.deepcopy(s.get("prior_records",{}))
         for u in s["units"]:
             if u["side"]!="A" or not u["character"]:continue
@@ -405,10 +570,17 @@ def settle(db,a,row,s):
                 if k=="uses":
                     for id,n in v.items():rec["uses"][id]=rec["uses"].get(id,0)+n
                 else:rec[k]+=v
+        from . import chronicle
+        chronicling=chronicle.enabled()
+        chapter_event=chronicle.chapter_completion(db,a,s) if chronicling else None
         for cid,rec in allrec.items():
             c=db.get(Character,cid)
             if not c or c.owner!=a.id or c.deleted:continue
-            st=copy.deepcopy(c.state);record=st["combat"];record["battles"]+=1;record["wins"]+=int(win)
+            st=copy.deepcopy(c.state);record=st["combat"]
+            if chronicling:
+                from .mastery import view as mastery_view
+                previous_mastery=mastery_view(st)["tier"]
+            record["battles"]+=1;record["wins"]+=int(win)
             for k,v in rec.items():
                 if k=="uses":
                     for i,n in v.items():record["uses"][i]=record["uses"].get(i,0)+n
@@ -422,7 +594,12 @@ def settle(db,a,row,s):
             from .patrons import award as award_favor
             favor=award_favor(st,s,win)
             before_xp=st.get("favor",0)
-            add_xp(st,rewards["xp"]);c.level=st["level"];c.state=st
+            gained_xp=add_xp(st,rewards["xp"]);c.level=st["level"]
+            if chronicling:chronicle.record_settled_battle(st,s,row.id,win,chapter_event,previous_mastery)
+            c.state=st
+            from .implants import wear as implant_wear
+            implant_wear(db,a,c,row.id)
+            if gained_xp!=rewards["xp"]:rewards.setdefault("xp_by_character",{})[cid]=gained_xp
             favor+=max(0,st.get("favor",0)-before_xp)
             if favor:rewards.setdefault("favor",{})[cid]=favor
         if win and s.get("mission"):
@@ -440,24 +617,43 @@ def settle(db,a,row,s):
             from .gear import grant_loot
             rewards["loot"]=grant_loot(db,a,s)
             if is_progression(a):
-                rewards["tokens"]=grant(a,s.get("token_odds") or drop_odds(s),bool(rewards.get("first_clear")))
+                rewards["tokens"]=(custom_rules.grant_tokens(a,s,s.get("token_odds") or drop_odds(s),bool(rewards.get("first_clear"))) if custom_rules.reward_config(s) is not None else grant(a,s.get("token_odds") or drop_odds(s),bool(rewards.get("first_clear"))))
+            # Optional implant inventory is separate from removable gear. Award
+            # only after the actual successful final settlement, never a practice
+            # encounter or an intermediate raid stage. The helper is inert for
+            # modules that do not opt in and uses only canonical enemy rank.
+            if s["mode"] in ("campaign","boss","raid"):
+                from .implants import award as award_implant
+                quality=max((int(u.get("rank",1)) for u in s["units"] if u.get("side")=="B"),default=1)
+                source={"mode":s["mode"],"battle":row.id}
+                if s.get("mission"):source["mission"]=s["mission"]
+                if s.get("boss_id"):source["boss"]=s["boss_id"]
+                if s.get("raid_id"):source["raid"]=s["raid_id"]
+                # Campaign encounters deliberately reuse their authored combat
+                # seed. Mix in the server-issued battle ID so each new win has
+                # its own drop roll instead of a permanently lucky/unlucky
+                # mission, while retrying the same settlement stays stable.
+                import hashlib
+                implant_seed=int.from_bytes(hashlib.blake2b(f'{s["seed"]}:{row.id}'.encode(),digest_size=8).digest(),"big")%(2**53)
+                implant=award_implant(db,a,implant_seed,quality,source,custom_rules.optional_chance(s,"special_chance",4000 if s["mode"] in ("raid","boss") else 2500)/10000) if custom_rules.reward_config(s) is not None else award_implant(db,a,implant_seed,quality,source)
+                if implant:rewards["implant"]=implant
     if tower_first:
         if s["tower_floor"]%5==0:
             from .gear import grant_loot
             rewards["loot"]=grant_loot(db,a,s)
-            rewards["tokens"]=tower.reward_tokens(a,s["tower_floor"],s.get("tower",{}).get("reward"))
+            rewards["tokens"]=(custom_rules.grant_tokens(a,s,fixed=s.get("tower",{}).get("reward",{}).get("tokens",{})) if custom_rules.reward_config(s) is not None else tower.reward_tokens(a,s["tower_floor"],s.get("tower",{}).get("reward")))
         from .relationships import record_battle as record_relationships
         rewards["relationships"]=record_relationships(db,a,s,row.id,first_clear=True)
     if bounty_first:
         from .gear import grant_loot
         rewards["loot"]=grant_loot(db,a,s)
-        rewards["tokens"]=bounties.reward_tokens(a,s["bounty_slot"],s.get("bounty",{}).get("reward"))
+        rewards["tokens"]=(custom_rules.grant_tokens(a,s,fixed=s.get("bounty",{}).get("reward",{}).get("tokens",{})) if custom_rules.reward_config(s) is not None else bounties.reward_tokens(a,s["bounty_slot"],s.get("bounty",{}).get("reward")))
         relation_changes=record_relationship_battle(db,a,s,row.id,first_clear=True)
         if relation_changes:rewards["relationships"]=relation_changes
     if challenge_first:
         from .gear import grant_loot
         rewards["loot"]=grant_loot(db,a,s)
-        rewards["tokens"]=challenges.reward_tokens(a,s["challenge"])
+        rewards["tokens"]=(custom_rules.grant_tokens(a,s,fixed=s["challenge"]["reward"].get("tokens",{})) if custom_rules.reward_config(s) is not None else challenges.reward_tokens(a,s["challenge"]))
         relation_changes=record_relationship_battle(db,a,s,row.id,first_clear=True)
         if relation_changes:rewards["relationships"]=relation_changes
     if s.get("mode") in ("arena","campaign","survival","boss","raid"):
@@ -470,8 +666,14 @@ def settle(db,a,row,s):
     from .factions import record_battle as record_faction_battle
     faction_changes=record_faction_battle(db,a,s)
     if faction_changes:rewards["factions"]=faction_changes
+    from .regional_campaign import on_campaign_result
+    regional=on_campaign_result(db,a,s,row.id)
+    if regional:rewards["regional_campaign"]=regional
     from .quests import record_battle as record_quest_battle
     record_quest_battle(db,a,row,s)
+    if regular:
+        from .frontier_systems import record_battle as record_frontier_battle
+        record_frontier_battle(db,a,s,row.id)
     from .farm_marks import reward_battle as reward_farm_marks
     n=reward_farm_marks(db,a,row,s)
     if n:rewards["farm_marks"]=n
@@ -480,7 +682,7 @@ def preview_tokens(b:Start,db=Depends(get_db),a:Account=Depends(account)):
     # Same authoritative encounter validation and formula as actual start.
     # No battle row, progress, token roll or currency mutation.
     if not is_progression(a) or b.mode not in REWARDED_MODES:return {"odds":None}
-    return {"odds":drop_odds(build(db,a,b))}
+    s=build(db,a,b);return {"odds":custom_rules.token_odds(s,drop_odds(s))}
 
 @router.post("/battles")
 def start(b:Start,db=Depends(get_db),a:Account=Depends(account)):
@@ -504,7 +706,9 @@ def move(id:str,b:Move,db=Depends(get_db),a:Account=Depends(account)):
         if b.revision is not None and b.revision!=revision:raise HTTPException(409,"Battle updated; reload")
         try:
             if b.ability:
-                if (s.get("campaign_elite") or s.get("mode") in ("boss","raid","tower","bounty","daily_boss","weekly_challenge") or (is_progression(a) and s.get("mode") in REWARDED_MODES)) and (s["control"]!="A" or not active(s) or active(s)["side"]!="A"):
+                if s.get("operation") and (not active(s) or s.get("control")=="auto" or (s.get("control") in ("A","B") and active(s)["side"]!=s["control"])):
+                    raise HTTPException(422,"Only the selected team can use manual operation actions")
+                if (s.get("campaign_elite") or s.get("mission_conditions") or s.get("scenario_path") or s.get("operation_path") or s.get("mode") in ("boss","raid","tower","bounty","daily_boss","weekly_challenge","nemesis","crisis") or (is_progression(a) and s.get("mode") in REWARDED_MODES)) and (s["control"]!="A" or not active(s) or active(s)["side"]!="A"):
                     raise HTTPException(422,"Only Team A can use manual abilities in rewarded battles")
                 action(s,b.ability,b.target)
             elif b.auto:simulate(s,b.steps)
@@ -518,7 +722,12 @@ def move(id:str,b:Move,db=Depends(get_db),a:Account=Depends(account)):
 def abandon(id:str,db=Depends(get_db),a:Account=Depends(account)):
     with lock:
         row=get_battle(db,id,a)
-        if row.status=="active":row.status="abandoned";s=copy.deepcopy(row.state);s["status"]="abandoned";row.state=s;db.commit()
+        if row.status=="active":
+            row.status="abandoned";s=copy.deepcopy(row.state);s["status"]="abandoned"
+            if s.get("processes"):
+                from .processes import finish as cancel_processes
+                cancel_processes(s)
+            row.state=s;db.commit()
         return battle_view(row,db,a)
 class Sim(Start):
     count:int=Field(default=10,ge=1,le=1000)
@@ -540,6 +749,15 @@ def simulations(b:Sim,db=Depends(get_db),a:Account=Depends(account)):
             for stage in s["raid"]["stage_results"]:
                 for side in ("A","B"):
                     damage[side]+=stage["damage"][side];heal[side]+=stage["healing"][side]
+        elif s.get("mission_conditions") and s["waves"]>1:
+            for i_stage in range(s["waves"]):
+                rounds+=s["round"]
+                for u in s["units"]:damage[u["side"]]+=u["record"]["damage"];heal[u["side"]]+=u["record"]["healing"]
+                if i_stage+1>=s["waves"]:break
+                next_=wave(s)
+                if next_ is s:break
+                s=next_;simulate(s)
+            wins[s["winner"] or "draw"]+=1
         else:
             wins[s["winner"] or "draw"]+=1;rounds+=s["round"]
             for u in s["units"]:damage[u["side"]]+=u["record"]["damage"];heal[u["side"]]+=u["record"]["healing"]

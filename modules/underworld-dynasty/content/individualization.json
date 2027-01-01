@@ -1,0 +1,113 @@
+{
+  "traits_enabled": true,
+  "potential_enabled": true,
+  "traits": [
+    {
+      "id": "ud_streetwise",
+      "name": "Streetwise",
+      "name_de": "Straßenerfahren",
+      "description": "Reads a tense room and catches small inconsistencies.",
+      "description_de": "Erkennt Spannungen und kleine Widersprüche.",
+      "kind": "positive",
+      "effects": {
+        "accuracy": 0.02,
+        "status_accuracy": 0.01
+      },
+      "weight": 1
+    },
+    {
+      "id": "ud_cool_head",
+      "name": "Cool Head",
+      "name_de": "Kühler Kopf",
+      "description": "Keeps composure when plans go wrong.",
+      "description_de": "Bewahrt die Fassung, wenn Pläne scheitern.",
+      "kind": "positive",
+      "effects": {
+        "status_resistance": 0.035
+      },
+      "weight": 1
+    },
+    {
+      "id": "ud_networker",
+      "name": "Networker",
+      "name_de": "Netzwerker",
+      "description": "Turns trusted contacts into better assignments.",
+      "description_de": "Macht verlässliche Kontakte für Aufträge nutzbar.",
+      "kind": "positive",
+      "effects": {
+        "expedition_reward": 0.07,
+        "team_synergy": 0.025
+      },
+      "weight": 1
+    },
+    {
+      "id": "ud_overconfident",
+      "name": "Overconfident",
+      "name_de": "Überheblich",
+      "description": "Takes action before checking the odds.",
+      "description_de": "Handelt, bevor die Lage geprüft ist.",
+      "kind": "mixed",
+      "effects": {
+        "attack": 0.055,
+        "defense": -0.045
+      },
+      "weight": 1
+    },
+    {
+      "id": "ud_burned_out",
+      "name": "Burned Out",
+      "name_de": "Ausgebrannt",
+      "description": "Needs longer to regain composure.",
+      "description_de": "Benötigt länger, um wieder zur Ruhe zu kommen.",
+      "kind": "negative",
+      "effects": {
+        "initiative": -0.045,
+        "resource_regen": -0.08
+      },
+      "weight": 1
+    },
+    {
+      "id": "ud_watchful",
+      "name": "Watchful",
+      "name_de": "Wachsam",
+      "description": "Keeps an eye on allies and changes in the room.",
+      "description_de": "Achtet auf Verbündete und Veränderungen.",
+      "kind": "positive",
+      "effects": {
+        "evasion": 0.02,
+        "support_healing": 0.035
+      },
+      "weight": 1,
+      "classes": [
+        "bodyguard",
+        "medic",
+        "strategist"
+      ]
+    },
+    {
+      "id": "ud_grudge",
+      "name": "Grudge Holder",
+      "name_de": "Nachtragend",
+      "description": "Pushes harder when wounded, but loses perspective.",
+      "description_de": "Wird verletzt offensiver, verliert aber den Überblick.",
+      "kind": "mixed",
+      "effects": {
+        "low_hp_damage": 0.09,
+        "accuracy": -0.015
+      },
+      "weight": 1
+    },
+    {
+      "id": "ud_careless",
+      "name": "Careless",
+      "name_de": "Unachtsam",
+      "description": "Frequently misses the small details.",
+      "description_de": "Übersieht häufig kleine Details.",
+      "kind": "negative",
+      "effects": {
+        "accuracy": -0.025
+      },
+      "weight": 1
+    }
+  ]
+}

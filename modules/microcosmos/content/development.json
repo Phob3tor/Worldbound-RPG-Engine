@@ -1,0 +1,795 @@
+{
+  "enabled": true,
+  "evolution": {
+    "enabled": true,
+    "paths": [
+      {
+        "id": "resilient",
+        "name": "Defensive · Resilient Envelope",
+        "description": "Defense and durability. Choose a bounded, branching fictional evolution path.",
+        "nodes": [
+          {
+            "id": "resilient_seed",
+            "name": "Resilient Envelope · Initiation",
+            "description": "A fictional RPG adaptation granting 2.5% defense.",
+            "requires": [],
+            "level": 5,
+            "rank": 1,
+            "cost": 8,
+            "bonuses": {
+              "defense": 0.025
+            },
+            "visual_hint": "Layered, rounded protective silhouette; initiation"
+          },
+          {
+            "id": "resilient_a",
+            "name": "Resilient Envelope · First Branch",
+            "description": "A fictional RPG adaptation granting 3.5% hp.",
+            "requires": [
+              "resilient_seed"
+            ],
+            "level": 12,
+            "rank": 2,
+            "cost": 14,
+            "bonuses": {
+              "hp": 0.035
+            },
+            "visual_hint": "Layered, rounded protective silhouette; first branch"
+          },
+          {
+            "id": "resilient_b",
+            "name": "Resilient Envelope · Second Branch",
+            "description": "A fictional RPG adaptation granting 3.5% defense.",
+            "requires": [
+              "resilient_seed"
+            ],
+            "level": 12,
+            "rank": 2,
+            "cost": 14,
+            "bonuses": {
+              "defense": 0.035
+            },
+            "visual_hint": "Layered, rounded protective silhouette; second branch"
+          },
+          {
+            "id": "resilient_crest",
+            "name": "Resilient Envelope · Crest",
+            "description": "A fictional RPG adaptation granting 4% hp.",
+            "requires": [
+              "resilient_a",
+              "resilient_b"
+            ],
+            "level": 24,
+            "rank": 3,
+            "cost": 24,
+            "bonuses": {
+              "hp": 0.04
+            },
+            "visual_hint": "Layered, rounded protective silhouette; crest"
+          }
+        ]
+      },
+      {
+        "id": "swift",
+        "name": "Mobility · Swift Motion",
+        "description": "Initiative and rapid engagement. Choose a bounded, branching fictional evolution path.",
+        "nodes": [
+          {
+            "id": "swift_seed",
+            "name": "Swift Motion · Initiation",
+            "description": "A fictional RPG adaptation granting 2.5% initiative.",
+            "requires": [],
+            "level": 5,
+            "rank": 1,
+            "cost": 8,
+            "bonuses": {
+              "initiative": 0.025
+            },
+            "visual_hint": "Elegant fluid shapes and curved motion trails; initiation"
+          },
+          {
+            "id": "swift_a",
+            "name": "Swift Motion · First Branch",
+            "description": "A fictional RPG adaptation granting 3.5% attack.",
+            "requires": [
+              "swift_seed"
+            ],
+            "level": 12,
+            "rank": 2,
+            "cost": 14,
+            "bonuses": {
+              "attack": 0.035
+            },
+            "visual_hint": "Elegant fluid shapes and curved motion trails; first branch"
+          },
+          {
+            "id": "swift_b",
+            "name": "Swift Motion · Second Branch",
+            "description": "A fictional RPG adaptation granting 3.5% initiative.",
+            "requires": [
+              "swift_seed"
+            ],
+            "level": 12,
+            "rank": 2,
+            "cost": 14,
+            "bonuses": {
+              "initiative": 0.035
+            },
+            "visual_hint": "Elegant fluid shapes and curved motion trails; second branch"
+          },
+          {
+            "id": "swift_crest",
+            "name": "Swift Motion · Crest",
+            "description": "A fictional RPG adaptation granting 4% hp.",
+            "requires": [
+              "swift_a",
+              "swift_b"
+            ],
+            "level": 24,
+            "rank": 3,
+            "cost": 24,
+            "bonuses": {
+              "hp": 0.04
+            },
+            "visual_hint": "Elegant fluid shapes and curved motion trails; crest"
+          }
+        ]
+      },
+      {
+        "id": "radiant",
+        "name": "Resource · Radiant Reserve",
+        "description": "Secondary resources and reserves. Choose a bounded, branching fictional evolution path.",
+        "nodes": [
+          {
+            "id": "radiant_seed",
+            "name": "Radiant Reserve · Initiation",
+            "description": "A fictional RPG adaptation granting 2.5% attack. Additional abstract reserve efficiency.",
+            "requires": [],
+            "level": 5,
+            "rank": 1,
+            "cost": 8,
+            "bonuses": {
+              "attack": 0.025
+            },
+            "visual_hint": "Soft luminous internal sections; initiation",
+            "resource_modifiers": {
+              "capacity": 0.06
+            }
+          },
+          {
+            "id": "radiant_a",
+            "name": "Radiant Reserve · First Branch",
+            "description": "A fictional RPG adaptation granting 3.5% hp. Additional abstract reserve efficiency.",
+            "requires": [
+              "radiant_seed"
+            ],
+            "level": 12,
+            "rank": 2,
+            "cost": 14,
+            "bonuses": {
+              "hp": 0.035
+            },
+            "visual_hint": "Soft luminous internal sections; first branch",
+            "resource_modifiers": {
+              "regeneration": 0.06
+            }
+          },
+          {
+            "id": "radiant_b",
+            "name": "Radiant Reserve · Second Branch",
+            "description": "A fictional RPG adaptation granting 3.5% attack. Additional abstract reserve efficiency.",
+            "requires": [
+              "radiant_seed"
+            ],
+            "level": 12,
+            "rank": 2,
+            "cost": 14,
+            "bonuses": {
+              "attack": 0.035
+            },
+            "visual_hint": "Soft luminous internal sections; second branch",
+            "resource_modifiers": {
+              "capacity": 0.06
+            }
+          },
+          {
+            "id": "radiant_crest",
+            "name": "Radiant Reserve · Crest",
+            "description": "A fictional RPG adaptation granting 4% defense. Additional abstract reserve efficiency.",
+            "requires": [
+              "radiant_a",
+              "radiant_b"
+            ],
+            "level": 24,
+            "rank": 3,
+            "cost": 24,
+            "bonuses": {
+              "defense": 0.04
+            },
+            "visual_hint": "Soft luminous internal sections; crest",
+            "resource_modifiers": {
+              "regeneration": 0.06
+            }
+          }
+        ],
+        "groups": [
+          "microalgae",
+          "diatoms",
+          "cyanobacteria",
+          "archaea"
+        ]
+      },
+      {
+        "id": "collective",
+        "name": "Colony · Collective Form",
+        "description": "Durability and cooperative readiness. Choose a bounded, branching fictional evolution path.",
+        "nodes": [
+          {
+            "id": "collective_seed",
+            "name": "Collective Form · Initiation",
+            "description": "A fictional RPG adaptation granting 2.5% hp.",
+            "requires": [],
+            "level": 5,
+            "rank": 1,
+            "cost": 8,
+            "bonuses": {
+              "hp": 0.025
+            },
+            "visual_hint": "Clustered geometric neighboring shapes; initiation"
+          },
+          {
+            "id": "collective_a",
+            "name": "Collective Form · First Branch",
+            "description": "A fictional RPG adaptation granting 3.5% defense.",
+            "requires": [
+              "collective_seed"
+            ],
+            "level": 12,
+            "rank": 2,
+            "cost": 14,
+            "bonuses": {
+              "defense": 0.035
+            },
+            "visual_hint": "Clustered geometric neighboring shapes; first branch"
+          },
+          {
+            "id": "collective_b",
+            "name": "Collective Form · Second Branch",
+            "description": "A fictional RPG adaptation granting 3.5% initiative.",
+            "requires": [
+              "collective_seed"
+            ],
+            "level": 12,
+            "rank": 2,
+            "cost": 14,
+            "bonuses": {
+              "initiative": 0.035
+            },
+            "visual_hint": "Clustered geometric neighboring shapes; second branch"
+          },
+          {
+            "id": "collective_crest",
+            "name": "Collective Form · Crest",
+            "description": "A fictional RPG adaptation granting 4% hp.",
+            "requires": [
+              "collective_a",
+              "collective_b"
+            ],
+            "level": 24,
+            "rank": 3,
+            "cost": 24,
+            "bonuses": {
+              "hp": 0.04
+            },
+            "visual_hint": "Clustered geometric neighboring shapes; crest"
+          }
+        ],
+        "groups": [
+          "colonial_organisms",
+          "symbiotic_collectives",
+          "bacteria",
+          "microfungi"
+        ]
+      },
+      {
+        "id": "adaptive",
+        "name": "Offensive · Adaptive Force",
+        "description": "Attack and agility. Choose a bounded, branching fictional evolution path.",
+        "nodes": [
+          {
+            "id": "adaptive_seed",
+            "name": "Adaptive Shape · Initiation",
+            "description": "Fictional RPG adaptation: +2.5% attack.",
+            "requires": [],
+            "level": 5,
+            "rank": 1,
+            "cost": 8,
+            "bonuses": {
+              "attack": 0.025
+            },
+            "visual_hint": "Asymmetric folded surface and subtle gradients; initiation"
+          },
+          {
+            "id": "adaptive_a",
+            "name": "Adaptive Shape · First Branch",
+            "description": "Fictional RPG adaptation: +3.5% attack.",
+            "requires": [
+              "adaptive_seed"
+            ],
+            "level": 12,
+            "rank": 2,
+            "cost": 14,
+            "bonuses": {
+              "attack": 0.035
+            },
+            "visual_hint": "Asymmetric folded surface and subtle gradients; first branch"
+          },
+          {
+            "id": "adaptive_b",
+            "name": "Adaptive Shape · Second Branch",
+            "description": "Fictional RPG adaptation: +3.5% attack.",
+            "requires": [
+              "adaptive_seed"
+            ],
+            "level": 12,
+            "rank": 2,
+            "cost": 14,
+            "bonuses": {
+              "attack": 0.035
+            },
+            "visual_hint": "Asymmetric folded surface and subtle gradients; second branch"
+          },
+          {
+            "id": "adaptive_crest",
+            "name": "Adaptive Shape · Crest",
+            "description": "Fictional RPG adaptation: +4.0% attack.",
+            "requires": [
+              "adaptive_a",
+              "adaptive_b"
+            ],
+            "level": 24,
+            "rank": 3,
+            "cost": 24,
+            "bonuses": {
+              "attack": 0.04
+            },
+            "visual_hint": "Asymmetric folded surface and subtle gradients; crest"
+          }
+        ]
+      },
+      {
+        "id": "prismatic",
+        "name": "Environment · Prismatic Shell",
+        "description": "Adaptive environmental handling. Choose a bounded, branching fictional evolution path.",
+        "nodes": [
+          {
+            "id": "prismatic_seed",
+            "name": "Prismatic Shell · Initiation",
+            "description": "A fictional RPG adaptation granting 2.5% defense.",
+            "requires": [],
+            "level": 5,
+            "rank": 1,
+            "cost": 8,
+            "bonuses": {
+              "defense": 0.025
+            },
+            "visual_hint": "Translucent geometric decorative facets; initiation"
+          },
+          {
+            "id": "prismatic_a",
+            "name": "Prismatic Shell · First Branch",
+            "description": "A fictional RPG adaptation granting 3.5% attack.",
+            "requires": [
+              "prismatic_seed"
+            ],
+            "level": 12,
+            "rank": 2,
+            "cost": 14,
+            "bonuses": {
+              "attack": 0.035
+            },
+            "visual_hint": "Translucent geometric decorative facets; first branch"
+          },
+          {
+            "id": "prismatic_b",
+            "name": "Prismatic Shell · Second Branch",
+            "description": "A fictional RPG adaptation granting 3.5% hp.",
+            "requires": [
+              "prismatic_seed"
+            ],
+            "level": 12,
+            "rank": 2,
+            "cost": 14,
+            "bonuses": {
+              "hp": 0.035
+            },
+            "visual_hint": "Translucent geometric decorative facets; second branch"
+          },
+          {
+            "id": "prismatic_crest",
+            "name": "Prismatic Shell · Crest",
+            "description": "A fictional RPG adaptation granting 4% initiative.",
+            "requires": [
+              "prismatic_a",
+              "prismatic_b"
+            ],
+            "level": 24,
+            "rank": 3,
+            "cost": 24,
+            "bonuses": {
+              "initiative": 0.04
+            },
+            "visual_hint": "Translucent geometric decorative facets; crest"
+          }
+        ],
+        "groups": [
+          "diatoms",
+          "spore_forms",
+          "microfauna",
+          "viruses",
+          "bacteriophages"
+        ]
+      },
+      {
+        "id": "renewal",
+        "name": "Support · Renewal",
+        "description": "Protection and recovery. Choose a bounded, branching fictional evolution path.",
+        "nodes": [
+          {
+            "id": "renewal_seed",
+            "name": "Renewal · Initiation",
+            "description": "A fictional RPG adaptation granting 2.5% hp.",
+            "requires": [],
+            "level": 5,
+            "rank": 1,
+            "cost": 8,
+            "bonuses": {
+              "hp": 0.025
+            },
+            "visual_hint": "Soft concentric highlights and rounded outlines; initiation"
+          },
+          {
+            "id": "renewal_a",
+            "name": "Renewal · First Branch",
+            "description": "A fictional RPG adaptation granting 3.5% initiative.",
+            "requires": [
+              "renewal_seed"
+            ],
+            "level": 12,
+            "rank": 2,
+            "cost": 14,
+            "bonuses": {
+              "initiative": 0.035
+            },
+            "visual_hint": "Soft concentric highlights and rounded outlines; first branch"
+          },
+          {
+            "id": "renewal_b",
+            "name": "Renewal · Second Branch",
+            "description": "A fictional RPG adaptation granting 3.5% defense.",
+            "requires": [
+              "renewal_seed"
+            ],
+            "level": 12,
+            "rank": 2,
+            "cost": 14,
+            "bonuses": {
+              "defense": 0.035
+            },
+            "visual_hint": "Soft concentric highlights and rounded outlines; second branch"
+          },
+          {
+            "id": "renewal_crest",
+            "name": "Renewal · Crest",
+            "description": "A fictional RPG adaptation granting 4% attack.",
+            "requires": [
+              "renewal_a",
+              "renewal_b"
+            ],
+            "level": 24,
+            "rank": 3,
+            "cost": 24,
+            "bonuses": {
+              "attack": 0.04
+            },
+            "visual_hint": "Soft concentric highlights and rounded outlines; crest"
+          }
+        ]
+      }
+    ]
+  },
+  "symbiosis": {
+    "enabled": true,
+    "rules": [
+      {
+        "id": "mutual_light",
+        "name": "Prismatic Harmony",
+        "description": "Shared completed outings unlock capped team bonuses when both partners are present.",
+        "left": {
+          "groups": [
+            "microalgae",
+            "diatoms",
+            "cyanobacteria"
+          ]
+        },
+        "right": {
+          "groups": [
+            "symbiotic_collectives",
+            "colonial_organisms"
+          ]
+        },
+        "thresholds": [
+          3,
+          8,
+          15
+        ],
+        "max_level": 3,
+        "bonuses": {
+          "attack": 0.03,
+          "defense": 0.02
+        }
+      },
+      {
+        "id": "paired_guard",
+        "name": "Protective Pair",
+        "description": "Shared completed outings unlock capped team bonuses when both partners are present.",
+        "left": {
+          "groups": [
+            "immune_cells",
+            "spore_forms"
+          ]
+        },
+        "right": {
+          "groups": [
+            "amoeboids",
+            "microfauna"
+          ]
+        },
+        "thresholds": [
+          3,
+          8,
+          15
+        ],
+        "max_level": 3,
+        "bonuses": {
+          "hp": 0.03,
+          "defense": 0.02
+        }
+      },
+      {
+        "id": "drifting_pair",
+        "name": "Drifting Partnership",
+        "description": "Shared completed outings unlock capped team bonuses when both partners are present.",
+        "left": {
+          "groups": [
+            "ciliates",
+            "flagellates"
+          ]
+        },
+        "right": {
+          "groups": [
+            "diatoms",
+            "microalgae"
+          ]
+        },
+        "thresholds": [
+          3,
+          8,
+          15
+        ],
+        "max_level": 3,
+        "bonuses": {
+          "initiative": 0.04
+        }
+      },
+      {
+        "id": "cluster_pair",
+        "name": "Cluster Alliance",
+        "description": "Shared completed outings unlock capped team bonuses when both partners are present.",
+        "left": {
+          "groups": [
+            "bacteria",
+            "archaea"
+          ]
+        },
+        "right": {
+          "groups": [
+            "microfungi",
+            "colonial_organisms"
+          ]
+        },
+        "thresholds": [
+          3,
+          8,
+          15
+        ],
+        "max_level": 3,
+        "bonuses": {
+          "defense": 0.03
+        }
+      },
+      {
+        "id": "abstract_signal",
+        "name": "Signal Accord",
+        "description": "Shared completed outings unlock capped team bonuses when both partners are present.",
+        "left": {
+          "groups": [
+            "viruses",
+            "bacteriophages"
+          ]
+        },
+        "right": {
+          "groups": [
+            "symbiotic_collectives",
+            "spore_forms"
+          ]
+        },
+        "thresholds": [
+          3,
+          8,
+          15
+        ],
+        "max_level": 3,
+        "bonuses": {
+          "attack": 0.025,
+          "initiative": 0.015
+        }
+      },
+      {
+        "id": "role_partner",
+        "name": "Role Partnership",
+        "description": "Shared completed outings unlock capped team bonuses when both partners are present.",
+        "left": {
+          "classes": [
+            "membrane_guardian",
+            "structural_defender",
+            "colony_architect",
+            "symbiont"
+          ]
+        },
+        "right": {
+          "classes": [
+            "energy_harvester",
+            "regenerator",
+            "cellular_scout",
+            "nutrient_specialist"
+          ]
+        },
+        "thresholds": [
+          3,
+          8,
+          15
+        ],
+        "max_level": 3,
+        "bonuses": {
+          "defense": 0.025,
+          "initiative": 0.015
+        }
+      }
+    ]
+  },
+  "colonies": {
+    "enabled": true,
+    "specializations": [
+      {
+        "id": "resource",
+        "name": "Resource Collective",
+        "description": "A persistent fictional colony specialization; collect abstract credits without penalties for absences.",
+        "bonus": {
+          "hp": 0.025
+        },
+        "production": 14
+      },
+      {
+        "id": "defense",
+        "name": "Protective Collective",
+        "description": "A persistent fictional colony specialization; collect abstract credits without penalties for absences.",
+        "bonus": {
+          "defense": 0.025
+        },
+        "production": 11
+      },
+      {
+        "id": "symbiosis",
+        "name": "Harmonic Collective",
+        "description": "A persistent fictional colony specialization; collect abstract credits without penalties for absences.",
+        "bonus": {
+          "hp": 0.025
+        },
+        "production": 12
+      },
+      {
+        "id": "exploration",
+        "name": "Drifting Collective",
+        "description": "A persistent fictional colony specialization; collect abstract credits without penalties for absences.",
+        "bonus": {
+          "initiative": 0.025
+        },
+        "production": 12
+      },
+      {
+        "id": "adaptive",
+        "name": "Adaptive Collective",
+        "description": "A persistent fictional colony specialization; collect abstract credits without penalties for absences.",
+        "bonus": {
+          "attack": 0.025
+        },
+        "production": 11
+      },
+      {
+        "id": "recovery",
+        "name": "Renewal Collective",
+        "description": "A persistent fictional colony specialization; collect abstract credits without penalties for absences.",
+        "bonus": {
+          "defense": 0.025
+        },
+        "production": 13
+      }
+    ],
+    "max_colonies": 6,
+    "max_members": 8,
+    "max_level": 5,
+    "research": [
+      {
+        "id": "sturdy",
+        "name": "Resilient Shapes",
+        "description": "Unlock a small permanent colony RPG bonus.",
+        "cost": 15,
+        "min_level": 1,
+        "bonuses": {
+          "defense": 0.01
+        }
+      },
+      {
+        "id": "glide",
+        "name": "Swift Geometry",
+        "description": "Unlock a small permanent colony RPG bonus.",
+        "cost": 16,
+        "min_level": 1,
+        "bonuses": {
+          "initiative": 0.01
+        }
+      },
+      {
+        "id": "reserve",
+        "name": "Abstract Reserve",
+        "description": "Unlock a small permanent colony RPG bonus.",
+        "cost": 20,
+        "min_level": 2,
+        "bonuses": {
+          "hp": 0.015
+        }
+      },
+      {
+        "id": "focus",
+        "name": "Signal Focus",
+        "description": "Unlock a small permanent colony RPG bonus.",
+        "cost": 23,
+        "min_level": 2,
+        "bonuses": {
+          "attack": 0.015
+        }
+      },
+      {
+        "id": "harmonic",
+        "name": "Harmonic Layout",
+        "description": "Unlock a small permanent colony RPG bonus.",
+        "cost": 30,
+        "min_level": 3,
+        "bonuses": {
+          "defense": 0.015
+        }
+      },
+      {
+        "id": "deep",
+        "name": "Deep Reserve",
+        "description": "Unlock a small permanent colony RPG bonus.",
+        "cost": 40,
+        "min_level": 4,
+        "bonuses": {
+          "hp": 0.02
+        }
+      }
+    ]
+  }
+}

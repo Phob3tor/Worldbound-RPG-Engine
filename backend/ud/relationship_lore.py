@@ -50,7 +50,7 @@ def request_story(db,a,id):
         d=row.data;ids=d["members"]
         context={"names":[chars[x].name for x in ids],"classes":[chars[x].archetype for x in ids],
                  "relationship":relationship_type(d),"together":d["together"],"wins":d["wins"],"losses":d["losses"],
-                 "draws":d["draws"],"player_lore":d.get("lore","")[:1200]}
+                 "draws":d["draws"],"player_lore":d.get("lore","")[:500]}
         from .groupings import group_fields
         from .relationships import relationship_label,relationship_context
         context["relationship_label"]=relationship_label(d)
@@ -58,6 +58,30 @@ def request_story(db,a,id):
         context["shared_training_sessions"]=d.get("training",0)
         context["affiliations"]=[group_fields(chars[x].state)["group_labels"] for x in ids]
         context["origins"]=[chars[x].state.get("origin","") for x in ids]
+        from .narrative_text import member_context,shared_events,compact_facts
+        context["participants"]=[member_context(chars[x].state) for x in ids]
+        context["recorded_shared_events"]=[{k:e[k] for k in ("mode","outcome","location","previous_type","type") if k in e} for e in d.get("history",[])[-10:] if isinstance(e,dict)]
+        context["shared_chronicle_events"]=shared_events(chars[ids[0]].state,chars[ids[1]].state)
+        from .career_identity import bio_facts as career_bio
+        career=[career_bio(chars[x].state).get("employee_dossier") for x in ids]
+        if all(career):
+            context["professional_personnel"]=[{k:v for k,v in c.items() if k!="employee_number"} for c in career]
+        from .intellectual_identity import bio_facts as intellectual_bio
+        intellectual=[intellectual_bio(chars[x].state).get("intellectual_dossier") for x in ids]
+        if all(intellectual):context["fictional_scholars"]=intellectual
+        from .personal_background import bio_facts as personal_bio
+        backgrounds=[personal_bio(chars[x].state).get("personal_dossier") for x in ids]
+        if all(backgrounds):context["fictional_personal_backgrounds"]=backgrounds
+        from .expedition_identity import bio_facts as expedition_bio
+        explorers=[expedition_bio(chars[x].state).get("expedition_dossier") for x in ids]
+        if all(explorers):
+            context["fictional_explorers"]=explorers
+            from .chronicle import events_for
+            # Include only actual bounded shared discovery events, no generated lore.
+            left={e["key"]:e for e in events_for(chars[ids[0]]) if e["event"].startswith("expedition_") or e["event"] in ("research_milestone","restoration_milestone","region_discovered")}
+            right={e["key"] for e in events_for(chars[ids[1]])}
+            context["shared_expedition_records"]=[{"kind":e["event"],"summary":e["summary"]} for k,e in left.items() if k in right][-25:]
+        context=compact_facts(context,11500)
         settings=_settings(a)
         row.data={**d,"generation":{"status":"queued","seed":secrets.randbelow(2147483648),"context":context,
                  "settings":settings,"mode":settings.get("comfy_mode","mock"),"updated":time.time()}}
@@ -83,7 +107,8 @@ def claim_relationship():
 
 def _graph(settings,context,seed,attempt=0,truncated=False):
     lang={"en":"English","de":"German","fr":"French","es":"Spanish","it":"Italian"}.get(settings.get("bio_language"),"English")
-    prompt=render("relationship_user",language=lang,facts=json.dumps(context,ensure_ascii=False))
+    from .narrative_text import json_facts
+    prompt=render("relationship_user",language=lang,facts=json_facts(context,11500))
     params=llm.llm_params(settings,render("relationship_system"),prompt,seed%2147483648,template_id="relationship",values={"language":lang,"facts":context},token_cap=512,attempt=attempt,truncated=truncated)
     name=llm.profile_name(settings)
     p,g,_=profile_graph(name,settings.get("workflow_overrides",{}).get(name),params)
@@ -115,6 +140,8 @@ async def _execute_relationship(id):
         settings=g["settings"];context=g["context"]
         url=os.getenv("UD_MOCK_URL","http://127.0.0.1:8188") if settings.get("comfy_mode")=="mock" else settings.get("comfy_url","http://host.docker.internal:8188")
         cl=ComfyClient(url);cl.timeout=llm.timeout(settings);pid=g.get("prompt_id")
+        from .generation_timing import begin_phase
+        begin_phase("text",settings)
         attempts=llm.retry_count(settings)
         for attempt in range(attempts):
             profile,graph=_graph(settings,context,g["seed"],attempt,g.get("bio_truncated",False))
@@ -126,13 +153,16 @@ async def _execute_relationship(id):
                 if not _update(id,{"prompt_id":pid,"submitting":False}):return
             result=await cl.wait(pid)
             raw=extract_output(result,profile)
-            try:story=parse_description(raw)
-            except WorkflowError:
+            try:
+                from .narrative_text import validate_shared_story
+                story=validate_shared_story(parse_description(raw),context)
+            except (WorkflowError,ValueError):
                 pid=None;g["bio_truncated"]=llm.likely_truncated(raw,llm.extract_metrics(result,profile))
                 if not _update(id,{"prompt_id":None,"bio_truncated":g["bio_truncated"],"raw_bio":str(raw)[:16000]}):return
                 if attempt==attempts-1:
                     if llm.fallback_enabled(settings):
-                        story=f"{context['names'][0]} and {context['names'][1]} share a history shaped by their own experiences. Their relationship continues to evolve."
+                        from .narrative_text import fallback_description
+                        story=fallback_description(settings.get("bio_language","en"),context["names"][0],"relationship",context["names"][1])
                         _update(id,{"bio_fallback":"local template"})
                     else:raise
                 else:continue

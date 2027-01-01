@@ -1,0 +1,358 @@
+{
+  "max_per_team": 3,
+  "max_per_owner": 1,
+  "max_total_per_team": 8,
+  "max_total_per_owner": 2,
+  "lifetime": "rounds",
+  "templates": [
+    {
+      "id": "neon_support_drone",
+      "name": "Support Drone",
+      "description": "A miniature hovering fictional utility orb with glowing geometric shell.",
+      "portrait_hint": "A miniature hovering fictional utility orb with glowing geometric shell.",
+      "animation": "energy",
+      "archetype": "drone_commander",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [
+        "power_supply"
+      ],
+      "stats": {
+        "hp": 0.25,
+        "attack": 0.3,
+        "defense": 0.52,
+        "initiative": 0.84
+      },
+      "damage_type": "energy",
+      "basic_action": "shield",
+      "basic_power": 0.08,
+      "abilities": [],
+      "ai_priority": "balanced",
+      "skills": [
+        {
+          "id": "summon_skill_neon_support_drone",
+          "name": "Support Drone Aid",
+          "description": "Bounded fictional temporary support effect.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "energy",
+          "resource_costs": {
+            "power_supply": 1
+          },
+          "effects": [
+            {
+              "op": "shield",
+              "power": 0.08
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "neon_decoy",
+      "name": "Holographic Decoy",
+      "description": "A translucent original geometric human-shaped silhouette, clearly artificial.",
+      "portrait_hint": "A translucent original geometric human-shaped silhouette, clearly artificial.",
+      "animation": "digital",
+      "archetype": "virtual_duelist",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [
+        "power_supply"
+      ],
+      "stats": {
+        "hp": 0.25,
+        "attack": 0.3,
+        "defense": 0.52,
+        "initiative": 0.84
+      },
+      "damage_type": "digital",
+      "basic_action": "shield",
+      "basic_power": 0.08,
+      "abilities": [],
+      "ai_priority": "balanced",
+      "skills": [
+        {
+          "id": "summon_skill_neon_decoy",
+          "name": "Holographic Decoy Aid",
+          "description": "Bounded fictional temporary support effect.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "digital",
+          "resource_costs": {
+            "power_supply": 1
+          },
+          "effects": [
+            {
+              "op": "shield",
+              "power": 0.08
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "neon_medical_drone",
+      "name": "Recovery Companion",
+      "description": "A hovering fictional medical companion, rounded and non-weaponized.",
+      "portrait_hint": "A hovering fictional medical companion, rounded and non-weaponized.",
+      "animation": "biological",
+      "archetype": "field_medic",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [
+        "power_supply"
+      ],
+      "stats": {
+        "hp": 0.25,
+        "attack": 0.3,
+        "defense": 0.52,
+        "initiative": 0.84
+      },
+      "damage_type": "biological",
+      "basic_action": "heal",
+      "basic_power": 0.08,
+      "abilities": [],
+      "ai_priority": "balanced",
+      "skills": [
+        {
+          "id": "summon_skill_neon_medical_drone",
+          "name": "Recovery Companion Aid",
+          "description": "Bounded fictional temporary support effect.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "biological",
+          "resource_costs": {
+            "power_supply": 1
+          },
+          "effects": [
+            {
+              "op": "heal",
+              "power": 0.08
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "neon_shield_drone",
+      "name": "Shield Companion",
+      "description": "A floating fictional protective lantern-like orb.",
+      "portrait_hint": "A floating fictional protective lantern-like orb.",
+      "animation": "energy",
+      "archetype": "security_specialist",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [
+        "power_supply"
+      ],
+      "stats": {
+        "hp": 0.25,
+        "attack": 0.3,
+        "defense": 0.52,
+        "initiative": 0.84
+      },
+      "damage_type": "energy",
+      "basic_action": "shield",
+      "basic_power": 0.08,
+      "abilities": [],
+      "ai_priority": "balanced",
+      "skills": [
+        {
+          "id": "summon_skill_neon_shield_drone",
+          "name": "Shield Companion Aid",
+          "description": "Bounded fictional temporary support effect.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "energy",
+          "resource_costs": {
+            "power_supply": 1
+          },
+          "effects": [
+            {
+              "op": "shield",
+              "power": 0.08
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "neon_repair_drone",
+      "name": "Repair Companion",
+      "description": "A tiny stylized maintenance orb with brightly colored display.",
+      "portrait_hint": "A tiny stylized maintenance orb with brightly colored display.",
+      "animation": "electrical",
+      "archetype": "drone_engineer",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [
+        "power_supply"
+      ],
+      "stats": {
+        "hp": 0.25,
+        "attack": 0.3,
+        "defense": 0.52,
+        "initiative": 0.84
+      },
+      "damage_type": "electrical",
+      "basic_action": "heal",
+      "basic_power": 0.08,
+      "abilities": [],
+      "ai_priority": "balanced",
+      "skills": [
+        {
+          "id": "summon_skill_neon_repair_drone",
+          "name": "Repair Companion Aid",
+          "description": "Bounded fictional temporary support effect.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "electrical",
+          "resource_costs": {
+            "power_supply": 1
+          },
+          "effects": [
+            {
+              "op": "heal",
+              "power": 0.08
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "neon_projection",
+      "name": "Signal Companion",
+      "description": "A temporary abstract luminous geometric shape with no physical parts.",
+      "portrait_hint": "A temporary abstract luminous geometric shape with no physical parts.",
+      "animation": "digital",
+      "archetype": "synthetic_controller",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [
+        "power_supply"
+      ],
+      "stats": {
+        "hp": 0.25,
+        "attack": 0.3,
+        "defense": 0.52,
+        "initiative": 0.84
+      },
+      "damage_type": "digital",
+      "basic_action": "damage",
+      "basic_power": 0.42,
+      "abilities": [],
+      "ai_priority": "balanced",
+      "skills": [
+        {
+          "id": "summon_skill_neon_projection",
+          "name": "Signal Companion Aid",
+          "description": "Bounded fictional temporary support effect.",
+          "target": "enemy",
+          "category": "direct",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "digital",
+          "resource_costs": {
+            "power_supply": 1
+          },
+          "effects": [
+            {
+              "op": "damage",
+              "power": 0.42,
+              "type": "digital"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "neon_recon_drone",
+      "name": "Observation Companion",
+      "description": "A tiny stylized fictional lantern-orb that shares abstract awareness, without cameras or targeting.",
+      "portrait_hint": "A tiny stylized fictional lantern-orb that shares abstract awareness, without cameras or targeting.",
+      "animation": "energy",
+      "archetype": "digital_analyst",
+      "duration": 2,
+      "owner_death": "remove",
+      "order": "after_owner",
+      "target_priority": "normal",
+      "resources": [
+        "power_supply"
+      ],
+      "stats": {
+        "hp": 0.25,
+        "attack": 0.3,
+        "defense": 0.52,
+        "initiative": 0.84
+      },
+      "damage_type": "energy",
+      "basic_action": "shield",
+      "basic_power": 0.08,
+      "abilities": [],
+      "ai_priority": "balanced",
+      "skills": [
+        {
+          "id": "summon_skill_neon_recon_drone",
+          "name": "Observation Companion Aid",
+          "description": "Bounded fictional temporary support effect.",
+          "target": "ally",
+          "category": "support",
+          "ap": 2,
+          "cooldown": 2,
+          "accuracy": 0.94,
+          "critical": false,
+          "animation": "energy",
+          "resource_costs": {
+            "power_supply": 1
+          },
+          "effects": [
+            {
+              "op": "resource",
+              "resource": "focus",
+              "power": 2
+            },
+            {
+              "op": "shield",
+              "power": 0.05
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

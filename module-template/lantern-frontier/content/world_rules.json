@@ -403,6 +403,38 @@
           "standard": 1
         }
       }
+    },
+    {
+      "id": "lantern_cart_route",
+      "name": "Lantern Cart Route",
+      "description": "Deliver sealed letters across the city and bring back surplus supplies.",
+      "seconds": 900,
+      "rank": 1,
+      "level": 1,
+      "size": 1,
+      "reward": {
+        "promotion": 3,
+        "training": 5,
+        "materials": {
+          "components": 3,
+          "alloy": 0,
+          "cores": 0
+        },
+        "tokens": {}
+      },
+      "vehicle": {
+        "required_roles": [
+          "guide"
+        ],
+        "min_vehicle_level": 1,
+        "min_quality": 1,
+        "success_chance": 0.95,
+        "events": [
+          "clear_road"
+        ],
+        "xp": 25,
+        "member_xp": 10
+      }
     }
   ],
   "challenges": {
@@ -1779,5 +1811,142 @@
       }
     ],
     "rotation_salt": "lantern-frontier"
+  },
+  "expedition_vehicles": {
+    "enabled": true,
+    "name": "Caravans",
+    "singular": "Caravan",
+    "max_level": 10,
+    "max_owned": 3,
+    "starter_type": "lantern_cart",
+    "types": [
+      {
+        "id": "lantern_cart",
+        "name": "Lantern Cart",
+        "description": "A practical frontier wagon.",
+        "portrait_prompt": "A lantern-lit frontier travel wagon",
+        "quality": 1,
+        "stats": {
+          "durability": 20,
+          "speed": 25,
+          "maneuver": 20,
+          "cargo": 25,
+          "crew": 3,
+          "armament": 0
+        }
+      }
+    ],
+    "slots": [
+      {
+        "id": "wheel",
+        "name": "Wheels"
+      }
+    ],
+    "equipment": [
+      {
+        "id": "sturdy_wheel",
+        "name": "Sturdy wheels",
+        "slot": "wheel",
+        "description": "Reinforced wagon wheels.",
+        "cost": {
+          "materials": {
+            "components": 4
+          }
+        },
+        "bonuses": {
+          "durability": 5
+        }
+      }
+    ],
+    "roles": [
+      {
+        "id": "guide",
+        "name": "Guide",
+        "attributes": [
+          "perception"
+        ],
+        "benefit": "duration",
+        "weight": 0.05
+      }
+    ],
+    "events": [
+      {
+        "id": "clear_road",
+        "name": "Clear road",
+        "description": "The frontier road is clear.",
+        "kind": "bonus",
+        "reward_bonus": 0.05
+      }
+    ]
+  },
+  "nemesis": {
+    "enabled": true,
+    "max_rivals": 2,
+    "max_stage": 2,
+    "rank": 1,
+    "level": 1,
+    "stage_levels": 2,
+    "ally_count": 0,
+    "background": "warehouse",
+    "alias_prefixes": [
+      "Lantern",
+      "Dust"
+    ],
+    "alias_suffixes": [
+      "Rook",
+      "Watcher"
+    ],
+    "reward": {
+      "training": 1,
+      "xp": 25
+    }
+  },
+  "crises": {
+    "enabled": true,
+    "max_active": 1,
+    "max_stages": 2,
+    "templates": [
+      {
+        "id": "lantern_alarm",
+        "name": "Lantern alarm",
+        "description": "Find and help the missing watch party.",
+        "reward": {
+          "training": 1,
+          "xp": 30
+        },
+        "stages": [
+          {
+            "id": "lantern_search",
+            "name": "Search the road",
+            "description": "Clear the dangerous route.",
+            "scenes": [
+              "warehouse"
+            ],
+            "rank": 1,
+            "level": 1,
+            "size": 1,
+            "difficulty": "easy"
+          },
+          {
+            "id": "lantern_rescue",
+            "name": "Rescue the watch",
+            "description": "Secure the retreat.",
+            "scenes": [
+              "warehouse"
+            ],
+            "rank": 1,
+            "level": 2,
+            "size": 1,
+            "difficulty": "normal"
+          }
+        ]
+      }
+    ]
+  },
+  "duels": {
+    "enabled": false
+  },
+  "time_states": {
+    "enabled": false
   }
 }

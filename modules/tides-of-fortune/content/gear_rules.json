@@ -1,0 +1,4365 @@
+{
+  "slots": [
+    "main_hand",
+    "off_hand",
+    "head",
+    "body_armor",
+    "arm_guards",
+    "gloves",
+    "leg_guards",
+    "footwear",
+    "cloak",
+    "ring_left",
+    "ring_right",
+    "amulet"
+  ],
+  "rarities": [
+    "Common",
+    "Uncommon",
+    "Rare",
+    "Epic",
+    "Legendary",
+    "Mythic"
+  ],
+  "slot_labels": {
+    "main_hand": "Main Hand",
+    "off_hand": "Off Hand",
+    "head": "Headwear",
+    "body_armor": "Sailor Armor",
+    "arm_guards": "Arm Guards",
+    "gloves": "Gloves",
+    "leg_guards": "Leg Guards",
+    "footwear": "Footwear",
+    "cloak": "Coat",
+    "ring_left": "Left Ring",
+    "ring_right": "Right Ring",
+    "amulet": "Compass / Amulet"
+  },
+  "sets": {
+    "faction_humans": {
+      "name": "Humans Lineage",
+      "theme": "Humans shared seafaring heritage",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "humans"
+    },
+    "faction_cursed_mariners": {
+      "name": "Cursed Mariners Lineage",
+      "theme": "Cursed Mariners shared seafaring heritage",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "cursed_mariners"
+    },
+    "faction_drowned": {
+      "name": "Drowned Lineage",
+      "theme": "Drowned shared seafaring heritage",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "drowned"
+    },
+    "faction_sea_wraiths": {
+      "name": "Sea Wraiths Lineage",
+      "theme": "Sea Wraiths shared seafaring heritage",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "faction_only": true,
+      "faction_id": "sea_wraiths"
+    },
+    "tf_black_captain_s_regalia": {
+      "name": "Black Captain's Regalia",
+      "theme": "weathered timber, sailcloth, brass and nautical motif of black captain's regalia",
+      "bonuses": {
+        "2": {
+          "attack": 2
+        },
+        "4": {
+          "crit": 0.012,
+          "attack": 2
+        },
+        "6": {
+          "accuracy": 0.018,
+          "initiative": 2
+        }
+      }
+    },
+    "tf_royal_marine_arsenal": {
+      "name": "Royal Marine Arsenal",
+      "theme": "weathered timber, sailcloth, brass and nautical motif of royal marine arsenal",
+      "bonuses": {
+        "2": {
+          "defense": 3
+        },
+        "4": {
+          "hp": 22,
+          "resistance": 0.008
+        },
+        "6": {
+          "defense": 3,
+          "status_resistance": 0.018
+        }
+      }
+    },
+    "tf_emerald_navigator": {
+      "name": "Emerald Navigator",
+      "theme": "weathered timber, sailcloth, brass and nautical motif of emerald navigator",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "evasion": 0.013,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      }
+    },
+    "tf_ghosts_of_the_deep": {
+      "name": "Ghosts of the Deep",
+      "theme": "weathered timber, sailcloth, brass and nautical motif of ghosts of the deep",
+      "bonuses": {
+        "2": {
+          "status_accuracy": 0.012
+        },
+        "4": {
+          "status_resistance": 0.015,
+          "hp": 16
+        },
+        "6": {
+          "hp": 16,
+          "status_accuracy": 0.012
+        }
+      }
+    },
+    "tf_crimson_boarding_gear": {
+      "name": "Crimson Boarding Gear",
+      "theme": "weathered timber, sailcloth, brass and nautical motif of crimson boarding gear",
+      "bonuses": {
+        "2": {
+          "hp": 18
+        },
+        "4": {
+          "attack": 2,
+          "defense": 2
+        },
+        "6": {
+          "hp": 22,
+          "resistance": 0.01
+        }
+      }
+    },
+    "tf_admiral_s_command": {
+      "name": "Admiral's Command",
+      "theme": "weathered timber, sailcloth, brass and nautical motif of admiral's command",
+      "bonuses": {
+        "2": {
+          "accuracy": 0.011
+        },
+        "4": {
+          "crit": 0.015,
+          "initiative": 1
+        },
+        "6": {
+          "attack": 2,
+          "accuracy": 0.017
+        }
+      }
+    },
+    "tf_cursed_buccaneer": {
+      "name": "Cursed Buccaneer",
+      "theme": "weathered timber, sailcloth, brass and nautical motif of cursed buccaneer",
+      "bonuses": {
+        "2": {
+          "attack": 2
+        },
+        "4": {
+          "crit": 0.012,
+          "attack": 2
+        },
+        "6": {
+          "accuracy": 0.018,
+          "initiative": 2
+        }
+      }
+    },
+    "tf_fortune_seeker": {
+      "name": "Fortune Seeker",
+      "theme": "weathered timber, sailcloth, brass and nautical motif of fortune seeker",
+      "bonuses": {
+        "2": {
+          "defense": 3
+        },
+        "4": {
+          "hp": 22,
+          "resistance": 0.008
+        },
+        "6": {
+          "defense": 3,
+          "status_resistance": 0.018
+        }
+      }
+    },
+    "tf_silent_smuggler": {
+      "name": "Silent Smuggler",
+      "theme": "weathered timber, sailcloth, brass and nautical motif of silent smuggler",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "evasion": 0.013,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      }
+    },
+    "tf_iron_harbor_defender": {
+      "name": "Iron Harbor Defender",
+      "theme": "weathered timber, sailcloth, brass and nautical motif of iron harbor defender",
+      "bonuses": {
+        "2": {
+          "status_accuracy": 0.012
+        },
+        "4": {
+          "status_resistance": 0.015,
+          "hp": 16
+        },
+        "6": {
+          "hp": 16,
+          "status_accuracy": 0.012
+        }
+      }
+    },
+    "tf_tavern_duelist": {
+      "name": "Tavern Duelist",
+      "theme": "weathered timber, sailcloth, brass and nautical motif of tavern duelist",
+      "bonuses": {
+        "2": {
+          "hp": 18
+        },
+        "4": {
+          "attack": 2,
+          "defense": 2
+        },
+        "6": {
+          "hp": 22,
+          "resistance": 0.01
+        }
+      }
+    },
+    "tf_silver_merchant": {
+      "name": "Silver Merchant",
+      "theme": "weathered timber, sailcloth, brass and nautical motif of silver merchant",
+      "bonuses": {
+        "2": {
+          "accuracy": 0.011
+        },
+        "4": {
+          "crit": 0.015,
+          "initiative": 1
+        },
+        "6": {
+          "attack": 2,
+          "accuracy": 0.017
+        }
+      }
+    },
+    "tf_horizon_watch": {
+      "name": "Horizon Watch",
+      "theme": "weathered timber, sailcloth, brass and nautical motif of horizon watch",
+      "bonuses": {
+        "2": {
+          "attack": 2
+        },
+        "4": {
+          "crit": 0.012,
+          "attack": 2
+        },
+        "6": {
+          "accuracy": 0.018,
+          "initiative": 2
+        }
+      }
+    },
+    "tf_drowned_oath": {
+      "name": "Drowned Oath",
+      "theme": "weathered timber, sailcloth, brass and nautical motif of drowned oath",
+      "bonuses": {
+        "2": {
+          "defense": 3
+        },
+        "4": {
+          "hp": 22,
+          "resistance": 0.008
+        },
+        "6": {
+          "defense": 3,
+          "status_resistance": 0.018
+        }
+      }
+    },
+    "tf_storm_rider": {
+      "name": "Storm Rider",
+      "theme": "weathered timber, sailcloth, brass and nautical motif of storm rider",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "evasion": 0.013,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      }
+    },
+    "tf_broken_crown_scout": {
+      "name": "Broken Crown Scout",
+      "theme": "weathered timber, sailcloth, brass and nautical motif of broken crown scout",
+      "bonuses": {
+        "2": {
+          "status_accuracy": 0.012
+        },
+        "4": {
+          "status_resistance": 0.015,
+          "hp": 16
+        },
+        "6": {
+          "hp": 16,
+          "status_accuracy": 0.012
+        }
+      }
+    },
+    "tf_sea_witch_s_fortune": {
+      "name": "Sea Witch's Fortune",
+      "theme": "weathered timber, sailcloth, brass and nautical motif of sea witch's fortune",
+      "bonuses": {
+        "2": {
+          "hp": 18
+        },
+        "4": {
+          "attack": 2,
+          "defense": 2
+        },
+        "6": {
+          "hp": 22,
+          "resistance": 0.01
+        }
+      }
+    },
+    "tf_coral_guardian": {
+      "name": "Coral Guardian",
+      "theme": "weathered timber, sailcloth, brass and nautical motif of coral guardian",
+      "bonuses": {
+        "2": {
+          "accuracy": 0.011
+        },
+        "4": {
+          "crit": 0.015,
+          "initiative": 1
+        },
+        "6": {
+          "attack": 2,
+          "accuracy": 0.017
+        }
+      }
+    },
+    "tf_carved_anchor": {
+      "name": "Carved Anchor",
+      "theme": "weathered timber, sailcloth, brass and nautical motif of carved anchor",
+      "bonuses": {
+        "2": {
+          "attack": 2
+        },
+        "4": {
+          "crit": 0.012,
+          "attack": 2
+        },
+        "6": {
+          "accuracy": 0.018,
+          "initiative": 2
+        }
+      }
+    },
+    "tf_royal_charter": {
+      "name": "Royal Charter",
+      "theme": "weathered timber, sailcloth, brass and nautical motif of royal charter",
+      "bonuses": {
+        "2": {
+          "defense": 3
+        },
+        "4": {
+          "hp": 22,
+          "resistance": 0.008
+        },
+        "6": {
+          "defense": 3,
+          "status_resistance": 0.018
+        }
+      }
+    },
+    "lightkeeper_relics": {
+      "name": "The Lantern Keeper Relics",
+      "theme": "aged brass and sea-worn nautical gear decorated with motifs of The Lantern Keeper, not a character or creature",
+      "bonuses": {
+        "2": {
+          "attack": 2
+        },
+        "4": {
+          "crit": 0.012,
+          "attack": 2
+        },
+        "6": {
+          "accuracy": 0.018,
+          "initiative": 2
+        }
+      },
+      "boss_only": true
+    },
+    "smuggler_prince_relics": {
+      "name": "The Smuggler Prince Relics",
+      "theme": "aged brass and sea-worn nautical gear decorated with motifs of The Smuggler Prince, not a character or creature",
+      "bonuses": {
+        "2": {
+          "defense": 3
+        },
+        "4": {
+          "hp": 22,
+          "resistance": 0.008
+        },
+        "6": {
+          "defense": 3,
+          "status_resistance": 0.018
+        }
+      },
+      "boss_only": true
+    },
+    "crimson_admiral_relics": {
+      "name": "Admiral Ferran Vale Relics",
+      "theme": "aged brass and sea-worn nautical gear decorated with motifs of Admiral Ferran Vale, not a character or creature",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "evasion": 0.013,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true
+    },
+    "emerald_guardian_relics": {
+      "name": "Emerald Guardian Relics",
+      "theme": "aged brass and sea-worn nautical gear decorated with motifs of Emerald Guardian, not a character or creature",
+      "bonuses": {
+        "2": {
+          "status_accuracy": 0.012
+        },
+        "4": {
+          "status_resistance": 0.015,
+          "hp": 16
+        },
+        "6": {
+          "hp": 16,
+          "status_accuracy": 0.012
+        }
+      },
+      "boss_only": true
+    },
+    "governor_relics": {
+      "name": "Governor of Ashport Relics",
+      "theme": "aged brass and sea-worn nautical gear decorated with motifs of Governor of Ashport, not a character or creature",
+      "bonuses": {
+        "2": {
+          "hp": 18
+        },
+        "4": {
+          "attack": 2,
+          "defense": 2
+        },
+        "6": {
+          "hp": 22,
+          "resistance": 0.01
+        }
+      },
+      "boss_only": true
+    },
+    "hollow_captain_relics": {
+      "name": "The Hollow Captain Relics",
+      "theme": "aged brass and sea-worn nautical gear decorated with motifs of The Hollow Captain, not a character or creature",
+      "bonuses": {
+        "2": {
+          "accuracy": 0.011
+        },
+        "4": {
+          "crit": 0.015,
+          "initiative": 1
+        },
+        "6": {
+          "attack": 2,
+          "accuracy": 0.017
+        }
+      },
+      "boss_only": true
+    },
+    "leviathan_relics": {
+      "name": "The Leviathan Relics",
+      "theme": "aged brass and sea-worn nautical gear decorated with motifs of The Leviathan, not a character or creature",
+      "bonuses": {
+        "2": {
+          "attack": 2
+        },
+        "4": {
+          "crit": 0.012,
+          "attack": 2
+        },
+        "6": {
+          "accuracy": 0.018,
+          "initiative": 2
+        }
+      },
+      "boss_only": true
+    },
+    "drowned_king_relics": {
+      "name": "The Drowned King Relics",
+      "theme": "aged brass and sea-worn nautical gear decorated with motifs of The Drowned King, not a character or creature",
+      "bonuses": {
+        "2": {
+          "defense": 3
+        },
+        "4": {
+          "hp": 22,
+          "resistance": 0.008
+        },
+        "6": {
+          "defense": 3,
+          "status_resistance": 0.018
+        }
+      },
+      "boss_only": true
+    },
+    "iron_commodore_relics": {
+      "name": "The Iron Commodore Relics",
+      "theme": "aged brass and sea-worn nautical gear decorated with motifs of The Iron Commodore, not a character or creature",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "evasion": 0.013,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true
+    },
+    "widow_blackwater_relics": {
+      "name": "The Widow of Blackwater Relics",
+      "theme": "aged brass and sea-worn nautical gear decorated with motifs of The Widow of Blackwater, not a character or creature",
+      "bonuses": {
+        "2": {
+          "status_accuracy": 0.012
+        },
+        "4": {
+          "status_resistance": 0.015,
+          "hp": 16
+        },
+        "6": {
+          "hp": 16,
+          "status_accuracy": 0.012
+        }
+      },
+      "boss_only": true
+    },
+    "kraken_relics": {
+      "name": "The Kraken Relics",
+      "theme": "aged brass and sea-worn nautical gear decorated with motifs of The Kraken, not a character or creature",
+      "bonuses": {
+        "2": {
+          "hp": 18
+        },
+        "4": {
+          "attack": 2,
+          "defense": 2
+        },
+        "6": {
+          "hp": 22,
+          "resistance": 0.01
+        }
+      },
+      "boss_only": true
+    },
+    "cursed_navigator_relics": {
+      "name": "The Cursed Navigator Relics",
+      "theme": "aged brass and sea-worn nautical gear decorated with motifs of The Cursed Navigator, not a character or creature",
+      "bonuses": {
+        "2": {
+          "accuracy": 0.011
+        },
+        "4": {
+          "crit": 0.015,
+          "initiative": 1
+        },
+        "6": {
+          "attack": 2,
+          "accuracy": 0.017
+        }
+      },
+      "boss_only": true
+    },
+    "tempest_wraith_relics": {
+      "name": "The Tempest Wraith Relics",
+      "theme": "aged brass and sea-worn nautical gear decorated with motifs of The Tempest Wraith, not a character or creature",
+      "bonuses": {
+        "2": {
+          "attack": 2
+        },
+        "4": {
+          "crit": 0.012,
+          "attack": 2
+        },
+        "6": {
+          "accuracy": 0.018,
+          "initiative": 2
+        }
+      },
+      "boss_only": true
+    },
+    "last_corsair_relics": {
+      "name": "The Last Corsair Relics",
+      "theme": "aged brass and sea-worn nautical gear decorated with motifs of The Last Corsair, not a character or creature",
+      "bonuses": {
+        "2": {
+          "defense": 3
+        },
+        "4": {
+          "hp": 22,
+          "resistance": 0.008
+        },
+        "6": {
+          "defense": 3,
+          "status_resistance": 0.018
+        }
+      },
+      "boss_only": true
+    },
+    "blackwater_warden_relics": {
+      "name": "Blackwater Warden Relics",
+      "theme": "aged brass and sea-worn nautical gear decorated with motifs of Blackwater Warden, not a character or creature",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "evasion": 0.013,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true
+    },
+    "siege_freeport_set": {
+      "name": "Siege of Freeport Relics",
+      "theme": "maritime brass insignia of Siege of Freeport",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "evasion": 0.013,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "raid_only": true
+    },
+    "crimson_tide_set": {
+      "name": "Crimson Tide Relics",
+      "theme": "maritime brass insignia of Crimson Tide",
+      "bonuses": {
+        "2": {
+          "status_accuracy": 0.012
+        },
+        "4": {
+          "status_resistance": 0.015,
+          "hp": 16
+        },
+        "6": {
+          "hp": 16,
+          "status_accuracy": 0.012
+        }
+      },
+      "boss_only": true,
+      "raid_only": true
+    },
+    "lost_emeraldbay_set": {
+      "name": "Lost Emerald Bay Relics",
+      "theme": "maritime brass insignia of Lost Emerald Bay",
+      "bonuses": {
+        "2": {
+          "hp": 18
+        },
+        "4": {
+          "attack": 2,
+          "defense": 2
+        },
+        "6": {
+          "hp": 22,
+          "resistance": 0.01
+        }
+      },
+      "boss_only": true,
+      "raid_only": true
+    },
+    "governors_last_stand_set": {
+      "name": "The Governor's Last Stand Relics",
+      "theme": "maritime brass insignia of The Governor's Last Stand",
+      "bonuses": {
+        "2": {
+          "accuracy": 0.011
+        },
+        "4": {
+          "crit": 0.015,
+          "initiative": 1
+        },
+        "6": {
+          "attack": 2,
+          "accuracy": 0.017
+        }
+      },
+      "boss_only": true,
+      "raid_only": true
+    },
+    "ghost_armada_set": {
+      "name": "The Ghost Armada Relics",
+      "theme": "maritime brass insignia of The Ghost Armada",
+      "bonuses": {
+        "2": {
+          "attack": 2
+        },
+        "4": {
+          "crit": 0.012,
+          "attack": 2
+        },
+        "6": {
+          "accuracy": 0.018,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "raid_only": true
+    },
+    "hunt_leviathan_set": {
+      "name": "Hunt for the Leviathan Relics",
+      "theme": "maritime brass insignia of Hunt for the Leviathan",
+      "bonuses": {
+        "2": {
+          "defense": 3
+        },
+        "4": {
+          "hp": 22,
+          "resistance": 0.008
+        },
+        "6": {
+          "defense": 3,
+          "status_resistance": 0.018
+        }
+      },
+      "boss_only": true,
+      "raid_only": true
+    },
+    "krakens_domain_set": {
+      "name": "The Kraken's Domain Relics",
+      "theme": "maritime brass insignia of The Kraken's Domain",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "evasion": 0.013,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "raid_only": true
+    },
+    "drowned_kingdom_set": {
+      "name": "The Drowned Kingdom Relics",
+      "theme": "maritime brass insignia of The Drowned Kingdom",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "evasion": 0.013,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "raid_only": true
+    },
+    "endless_horizon_set": {
+      "name": "Endless Horizon Relics",
+      "theme": "antique compass rose in gold brass and dark blue enamel",
+      "bonuses": {
+        "2": {
+          "defense": 3
+        },
+        "4": {
+          "hp": 22,
+          "resistance": 0.008
+        },
+        "6": {
+          "defense": 3,
+          "status_resistance": 0.018
+        }
+      },
+      "boss_only": true,
+      "tower_only": true
+    },
+    "privateer_warrant_set": {
+      "name": "Privateer Warrant Relics",
+      "theme": "antique compass rose in gold brass and dark blue enamel",
+      "bonuses": {
+        "2": {
+          "initiative": 2
+        },
+        "4": {
+          "evasion": 0.013,
+          "accuracy": 0.01
+        },
+        "6": {
+          "crit": 0.013,
+          "initiative": 2
+        }
+      },
+      "boss_only": true,
+      "bounty_only": true
+    },
+    "power_black_flag_brotherhood": {
+      "name": "Black Flag Brotherhood Regalia",
+      "theme": "Black Flag Brotherhood embroidered maritime insignia in brass and #bb9c62",
+      "bonuses": {
+        "2": {
+          "initiative": 1.5
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "attack": 2,
+          "status_resistance": 0.01
+        }
+      },
+      "boss_only": true,
+      "requirements": {
+        "group:power": [
+          "black_flag_brotherhood"
+        ]
+      }
+    },
+    "power_royal_armada": {
+      "name": "Royal Armada Regalia",
+      "theme": "Royal Armada embroidered maritime insignia in brass and #367f80",
+      "bonuses": {
+        "2": {
+          "initiative": 1.5
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "attack": 2,
+          "status_resistance": 0.01
+        }
+      },
+      "boss_only": true,
+      "requirements": {
+        "group:power": [
+          "royal_armada"
+        ]
+      }
+    },
+    "power_crimson_corsairs": {
+      "name": "Crimson Corsairs Regalia",
+      "theme": "Crimson Corsairs embroidered maritime insignia in brass and #a25154",
+      "bonuses": {
+        "2": {
+          "initiative": 1.5
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "attack": 2,
+          "status_resistance": 0.01
+        }
+      },
+      "boss_only": true,
+      "requirements": {
+        "group:power": [
+          "crimson_corsairs"
+        ]
+      }
+    },
+    "power_silver_trade_company": {
+      "name": "Silver Trade Company Regalia",
+      "theme": "Silver Trade Company embroidered maritime insignia in brass and #517f75",
+      "bonuses": {
+        "2": {
+          "initiative": 1.5
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "attack": 2,
+          "status_resistance": 0.01
+        }
+      },
+      "boss_only": true,
+      "requirements": {
+        "group:power": [
+          "silver_trade_company"
+        ]
+      }
+    },
+    "power_freeport_alliance": {
+      "name": "Freeport Alliance Regalia",
+      "theme": "Freeport Alliance embroidered maritime insignia in brass and #426087",
+      "bonuses": {
+        "2": {
+          "initiative": 1.5
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "attack": 2,
+          "status_resistance": 0.01
+        }
+      },
+      "boss_only": true,
+      "requirements": {
+        "group:power": [
+          "freeport_alliance"
+        ]
+      }
+    },
+    "power_ashen_buccaneers": {
+      "name": "Ashen Buccaneers Regalia",
+      "theme": "Ashen Buccaneers embroidered maritime insignia in brass and #75598d",
+      "bonuses": {
+        "2": {
+          "initiative": 1.5
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "attack": 2,
+          "status_resistance": 0.01
+        }
+      },
+      "boss_only": true,
+      "requirements": {
+        "group:power": [
+          "ashen_buccaneers"
+        ]
+      }
+    },
+    "power_emerald_navigators": {
+      "name": "Emerald Navigators Regalia",
+      "theme": "Emerald Navigators embroidered maritime insignia in brass and #598ca7",
+      "bonuses": {
+        "2": {
+          "initiative": 1.5
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "attack": 2,
+          "status_resistance": 0.01
+        }
+      },
+      "boss_only": true,
+      "requirements": {
+        "group:power": [
+          "emerald_navigators"
+        ]
+      }
+    },
+    "power_broken_crown": {
+      "name": "Broken Crown Regalia",
+      "theme": "Broken Crown embroidered maritime insignia in brass and #b28a40",
+      "bonuses": {
+        "2": {
+          "initiative": 1.5
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "attack": 2,
+          "status_resistance": 0.01
+        }
+      },
+      "boss_only": true,
+      "requirements": {
+        "group:power": [
+          "broken_crown"
+        ]
+      }
+    },
+    "power_silent_tide": {
+      "name": "Silent Tide Regalia",
+      "theme": "Silent Tide embroidered maritime insignia in brass and #bb9c62",
+      "bonuses": {
+        "2": {
+          "initiative": 1.5
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "attack": 2,
+          "status_resistance": 0.01
+        }
+      },
+      "boss_only": true,
+      "requirements": {
+        "group:power": [
+          "silent_tide"
+        ]
+      }
+    },
+    "power_golden_compass_society": {
+      "name": "Golden Compass Society Regalia",
+      "theme": "Golden Compass Society embroidered maritime insignia in brass and #367f80",
+      "bonuses": {
+        "2": {
+          "initiative": 1.5
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "attack": 2,
+          "status_resistance": 0.01
+        }
+      },
+      "boss_only": true,
+      "requirements": {
+        "group:power": [
+          "golden_compass_society"
+        ]
+      }
+    },
+    "power_iron_harbor_guild": {
+      "name": "Iron Harbor Guild Regalia",
+      "theme": "Iron Harbor Guild embroidered maritime insignia in brass and #a25154",
+      "bonuses": {
+        "2": {
+          "initiative": 1.5
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "attack": 2,
+          "status_resistance": 0.01
+        }
+      },
+      "boss_only": true,
+      "requirements": {
+        "group:power": [
+          "iron_harbor_guild"
+        ]
+      }
+    },
+    "power_drowned_covenant": {
+      "name": "The Drowned Covenant Regalia",
+      "theme": "The Drowned Covenant embroidered maritime insignia in brass and #517f75",
+      "bonuses": {
+        "2": {
+          "initiative": 1.5
+        },
+        "4": {
+          "defense": 2,
+          "accuracy": 0.01
+        },
+        "6": {
+          "attack": 2,
+          "status_resistance": 0.01
+        }
+      },
+      "boss_only": true,
+      "requirements": {
+        "group:power": [
+          "drowned_covenant"
+        ]
+      }
+    }
+  },
+  "bases": {
+    "main_hand": [
+      {
+        "id": "steel_sword",
+        "name": "Brinewich Cutlass",
+        "category": "sword",
+        "visual": "Brinewich Cutlass: curved maritime blade with brass hand guard and worn dark grip, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "moon_sword",
+        "name": "Pearl Cutlass",
+        "category": "sword",
+        "visual": "Pearl Cutlass: curved maritime blade with brass hand guard and worn dark grip, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "iron_greatsword",
+        "name": "Black Flag Sabre",
+        "category": "greatsword",
+        "visual": "Black Flag Sabre: large curved single-edge maritime sabre with broad iron hand guard, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "runed_greatsword",
+        "name": "Crimson Boarding Sabre",
+        "category": "greatsword",
+        "visual": "Crimson Boarding Sabre: large curved single-edge maritime sabre with broad iron hand guard, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "shadow_dagger",
+        "name": "Silent Dagger",
+        "category": "dagger",
+        "visual": "Silent Dagger: small period-inspired ceremonial dagger with leather grip, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "leaf_dagger",
+        "name": "Coral Dirk",
+        "category": "dagger",
+        "visual": "Coral Dirk: small period-inspired ceremonial dagger with leather grip, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "iron_axe",
+        "name": "Iron Harbor Axe",
+        "category": "axe",
+        "visual": "Iron Harbor Axe: compact antique iron boarding axe with carved weathered wood handle, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "silver_axe",
+        "name": "Silver Boarding Axe",
+        "category": "axe",
+        "visual": "Silver Boarding Axe: compact antique iron boarding axe with carved weathered wood handle, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "double_axe",
+        "name": "Ashen Broad Axe",
+        "category": "greataxe",
+        "visual": "Ashen Broad Axe: large antique boarding axe with broad crescent head and wooden shaft, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "war_mace",
+        "name": "Dockhand Club",
+        "category": "mace",
+        "visual": "Dockhand Club: carved wooden knobbed ceremonial club wrapped in old rope, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "stone_hammer",
+        "name": "Storm Hammer",
+        "category": "warhammer",
+        "visual": "Storm Hammer: heavy antique hand tool with blunt square metal head and wooden grip, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "guard_spear",
+        "name": "Reef Harpoon",
+        "category": "spear",
+        "visual": "Reef Harpoon: long antique maritime harpoon silhouette with wrapped wooden shaft, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "thorn_halberd",
+        "name": "Armada Boarding Pike",
+        "category": "halberd",
+        "visual": "Armada Boarding Pike: period maritime boarding pike with long weathered wooden pole, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "woodland_bow",
+        "name": "Royal Musket",
+        "category": "bow",
+        "visual": "Royal Musket: stylized gold-era maritime musket with dark wooden stock and engraved brass ornament, fictional game object, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "moon_bow",
+        "name": "Copper Musket",
+        "category": "bow",
+        "visual": "Copper Musket: stylized gold-era maritime musket with dark wooden stock and engraved brass ornament, fictional game object, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "oak_crossbow",
+        "name": "Freeport Blunderbuss",
+        "category": "crossbow",
+        "visual": "Freeport Blunderbuss: stylized antique broad-mouthed maritime firearm silhouette with timber stock and brass scrollwork, fictional game object, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "crystal_staff",
+        "name": "Coral Witch Staff",
+        "category": "staff",
+        "visual": "Coral Witch Staff: twisted driftwood staff decorated with shells and supernatural turquoise light, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "root_staff",
+        "name": "Drowned Driftwood Staff",
+        "category": "staff",
+        "visual": "Drowned Driftwood Staff: twisted driftwood staff decorated with shells and supernatural turquoise light, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "silver_wand",
+        "name": "Silver Flintlock",
+        "category": "wand",
+        "visual": "Silver Flintlock: stylized antique maritime sidearm silhouette with carved dark wood and ornate brass decoration, fictional game object, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "ember_wand",
+        "name": "Brass Flintlock",
+        "category": "wand",
+        "visual": "Brass Flintlock: stylized antique maritime sidearm silhouette with carved dark wood and ornate brass decoration, fictional game object, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "rune_fist",
+        "name": "Iron Fistguard",
+        "category": "fist",
+        "visual": "Iron Fistguard: leather glove with reinforced brass ornament and padded stitching, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "abyss_trident",
+        "name": "Coral Trident",
+        "category": "trident",
+        "visual": "Coral Trident: antique three-pronged maritime ceremonial trident with patinated bronze, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "rapier",
+        "name": "Freeport Rapier",
+        "category": "special_rapier",
+        "visual": "slender antique rapier with ornate brass swept guard",
+        "requirements": {
+          "classes": [
+            "swashbuckler",
+            "privateer",
+            "first_mate",
+            "treasure_hunter"
+          ]
+        }
+      },
+      {
+        "id": "short_sword",
+        "name": "Narrow Deck Sword",
+        "category": "sword",
+        "visual": "short antique sword with simple wood and iron hilt"
+      },
+      {
+        "id": "double_cutlass",
+        "name": "Twin-Tide Cutlass",
+        "category": "special_double_cutlass",
+        "visual": "polished curved maritime blade with turquoise enamel guard",
+        "requirements": {
+          "classes": [
+            "swashbuckler",
+            "ghostblade",
+            "boarding_master"
+          ]
+        }
+      }
+    ],
+    "off_hand": [
+      {
+        "id": "steel_sword",
+        "name": "Brinewich Cutlass",
+        "category": "sword",
+        "visual": "Brinewich Cutlass: curved maritime blade with brass hand guard and worn dark grip, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "shadow_dagger",
+        "name": "Silent Dagger",
+        "category": "dagger",
+        "visual": "Silent Dagger: small period-inspired ceremonial dagger with leather grip, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "leaf_dagger",
+        "name": "Coral Dirk",
+        "category": "dagger",
+        "visual": "Coral Dirk: small period-inspired ceremonial dagger with leather grip, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "iron_axe",
+        "name": "Iron Harbor Axe",
+        "category": "axe",
+        "visual": "Iron Harbor Axe: compact antique iron boarding axe with carved weathered wood handle, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "war_mace",
+        "name": "Dockhand Club",
+        "category": "mace",
+        "visual": "Dockhand Club: carved wooden knobbed ceremonial club wrapped in old rope, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "silver_wand",
+        "name": "Silver Flintlock",
+        "category": "wand",
+        "visual": "Silver Flintlock: stylized antique maritime sidearm silhouette with carved dark wood and ornate brass decoration, fictional game object, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "rune_fist",
+        "name": "Iron Fistguard",
+        "category": "fist",
+        "visual": "Iron Fistguard: leather glove with reinforced brass ornament and padded stitching, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "wood_shield",
+        "name": "Oak Buckler",
+        "category": "shield",
+        "visual": "Oak Buckler: small circular wood and iron maritime buckler, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "rune_shield",
+        "name": "Marine Buckler",
+        "category": "shield",
+        "visual": "Marine Buckler: small circular wood and iron maritime buckler, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "crystal_focus",
+        "name": "Emerald Spyglass",
+        "category": "focus",
+        "visual": "Emerald Spyglass: telescoping antique brass spyglass with intricately engraved collar, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "amber_focus",
+        "name": "Golden Spyglass",
+        "category": "focus",
+        "visual": "Golden Spyglass: telescoping antique brass spyglass with intricately engraved collar, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "wild_totem",
+        "name": "Pearl Knot Charm",
+        "category": "totem",
+        "visual": "Pearl Knot Charm: single knotted sailor charm with shells and wooden beads, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "arcane_grimoire",
+        "name": "Weathered Chart Case",
+        "category": "grimoire",
+        "visual": "Weathered Chart Case: aged leather map case with brass closure and parchment, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "ancient_relic",
+        "name": "Hollow Captain's Relic",
+        "category": "relic",
+        "visual": "Hollow Captain's Relic: single old nautical relic with barnacles, tarnished metal and subtle spectral haze, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "dueling_pistol",
+        "name": "Duelist Flintlock",
+        "category": "special_dueling_pistol",
+        "visual": "ornate fictional gold-era pistol silhouette with pearl decoration",
+        "requirements": {
+          "classes": [
+            "swashbuckler",
+            "privateer",
+            "musketeer",
+            "sharpshooter"
+          ]
+        }
+      },
+      {
+        "id": "brass_compass",
+        "name": "Brass Navigator Compass",
+        "category": "special_brass_compass",
+        "visual": "compact antique brass navigation compass with engraved rose",
+        "requirements": {
+          "classes": [
+            "navigator",
+            "captain",
+            "quartermaster",
+            "treasure_hunter",
+            "privateer"
+          ]
+        }
+      }
+    ],
+    "head": [
+      {
+        "id": "steel_helm",
+        "name": "Royal Tricorn",
+        "category": "helmet",
+        "visual": "Royal Tricorn: antique officer tricorn hat with weathered gold braid, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "rune_helm",
+        "name": "Admiral's Tricorn",
+        "category": "helmet",
+        "visual": "Admiral's Tricorn: antique officer tricorn hat with weathered gold braid, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "dragon_helm",
+        "name": "Coral Crown",
+        "category": "helmet",
+        "visual": "Coral Crown: antique officer tricorn hat with weathered gold braid, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "shadow_hood",
+        "name": "Crimson Bandana",
+        "category": "hood",
+        "visual": "Crimson Bandana: colorful woven period headscarf with simple stitched edging, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "silk_hood",
+        "name": "Silver Headscarf",
+        "category": "hood",
+        "visual": "Silver Headscarf: colorful woven period headscarf with simple stitched edging, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "forest_hood",
+        "name": "Emerald Bandana",
+        "category": "hood",
+        "visual": "Emerald Bandana: colorful woven period headscarf with simple stitched edging, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "silk_bandanna",
+        "name": "Silk Sailor Bandanna",
+        "category": "hood",
+        "visual": "rolled deep red silk pirate scarf with maritime stitching"
+      }
+    ],
+    "body_armor": [
+      {
+        "id": "leather_jerkin",
+        "name": "Freeport Leather Vest",
+        "category": "light_armor",
+        "visual": "Freeport Leather Vest: period leather sailor vest with stitched margins, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "silk_vest",
+        "name": "Sailcloth Vest",
+        "category": "light_armor",
+        "visual": "Sailcloth Vest: period leather sailor vest with stitched margins, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "chain_tunic",
+        "name": "Boarding Reinforced Coat",
+        "category": "medium_armor",
+        "visual": "Boarding Reinforced Coat: weather-tanned maritime officer coat with reinforced shoulders, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "scale_jerkin",
+        "name": "Harbor Guard Coat",
+        "category": "medium_armor",
+        "visual": "Harbor Guard Coat: weather-tanned maritime officer coat with reinforced shoulders, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "plate_cuirass",
+        "name": "Armada Cuirass",
+        "category": "heavy_armor",
+        "visual": "Armada Cuirass: period maritime breastplate over dark cloth, brass and iron panels, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "mithril_cuirass",
+        "name": "Iron Commodore's Plate",
+        "category": "heavy_armor",
+        "visual": "Iron Commodore's Plate: period maritime breastplate over dark cloth, brass and iron panels, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "arcane_robe",
+        "name": "Drowned Witch Garb",
+        "category": "robe",
+        "visual": "Drowned Witch Garb: weathered cloak and vest with bone, bead and shell motifs, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "grove_robe",
+        "name": "Coral Ritual Vest",
+        "category": "robe",
+        "visual": "Coral Ritual Vest: weathered cloak and vest with bone, bead and shell motifs, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "ember_robe",
+        "name": "Ashen Sailor Garb",
+        "category": "robe",
+        "visual": "Ashen Sailor Garb: weathered cloak and vest with bone, bead and shell motifs, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "armada_uniform",
+        "name": "Royal Armada Officer Coat",
+        "category": "officer_coat",
+        "visual": "embroidered navy-blue period officer coat with gold buttons",
+        "requirements": {
+          "group:power": [
+            "royal_armada"
+          ]
+        }
+      },
+      {
+        "id": "cursed_sailcloth",
+        "name": "Cursed Sailcloth",
+        "category": "special_cursed_sailcloth",
+        "visual": "ragged sea-green spectral garment, shell-and-rope decorations",
+        "requirements": {
+          "factions": [
+            "cursed_mariners",
+            "drowned",
+            "sea_wraiths"
+          ]
+        }
+      }
+    ],
+    "arm_guards": [
+      {
+        "id": "bronze_bracer",
+        "name": "Copper Bracer",
+        "category": "arm_guards",
+        "visual": "Copper Bracer: pair of period leather and brass forearm pieces, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "rune_bracer",
+        "name": "Royal Bracer",
+        "category": "arm_guards",
+        "visual": "Royal Bracer: pair of period leather and brass forearm pieces, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "leather_bracer",
+        "name": "Sailor Wrist Wrap",
+        "category": "arm_guards",
+        "visual": "Sailor Wrist Wrap: pair of period leather and brass forearm pieces, antique nautical craftsmanship and patinated materials"
+      }
+    ],
+    "gloves": [
+      {
+        "id": "leather_gloves",
+        "name": "Leather Deck Gloves",
+        "category": "gloves",
+        "visual": "Leather Deck Gloves: pair of dark weathered leather sailing gloves, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "woven_gloves",
+        "name": "Sailmaker's Gloves",
+        "category": "gloves",
+        "visual": "Sailmaker's Gloves: pair of dark weathered leather sailing gloves, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "scale_gloves",
+        "name": "Marine Guard Gloves",
+        "category": "gloves",
+        "visual": "Marine Guard Gloves: pair of dark weathered leather sailing gloves, antique nautical craftsmanship and patinated materials"
+      }
+    ],
+    "leg_guards": [
+      {
+        "id": "iron_greaves",
+        "name": "Boarding Trousers",
+        "category": "leg_guards",
+        "visual": "Boarding Trousers: pair of sturdy period fabric and leather trousers, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "silk_leggings",
+        "name": "Sailor Trousers",
+        "category": "leg_guards",
+        "visual": "Sailor Trousers: pair of sturdy period fabric and leather trousers, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "mithril_greaves",
+        "name": "Reinforced Deck Trousers",
+        "category": "leg_guards",
+        "visual": "Reinforced Deck Trousers: pair of sturdy period fabric and leather trousers, antique nautical craftsmanship and patinated materials"
+      }
+    ],
+    "footwear": [
+      {
+        "id": "travel_boots",
+        "name": "Harbor Boots",
+        "category": "boots",
+        "visual": "Harbor Boots: pair of tall weathered leather maritime boots, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "rune_boots",
+        "name": "Navigator's Boots",
+        "category": "boots",
+        "visual": "Navigator's Boots: pair of tall weathered leather maritime boots, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "forest_boots",
+        "name": "Island Boots",
+        "category": "boots",
+        "visual": "Island Boots: pair of tall weathered leather maritime boots, antique nautical craftsmanship and patinated materials"
+      }
+    ],
+    "cloak": [
+      {
+        "id": "wayfarer_cloak",
+        "name": "Freeport Captain Coat",
+        "category": "cloak",
+        "visual": "Freeport Captain Coat: long maritime coat with embroidered cuffs and brass buttons, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "shadow_cloak",
+        "name": "Silent Tide Mantle",
+        "category": "cloak",
+        "visual": "Silent Tide Mantle: long maritime coat with embroidered cuffs and brass buttons, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "woodland_cloak",
+        "name": "Emerald Explorer Coat",
+        "category": "cloak",
+        "visual": "Emerald Explorer Coat: long maritime coat with embroidered cuffs and brass buttons, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "star_cloak",
+        "name": "Spectral Shroud",
+        "category": "cloak",
+        "visual": "Spectral Shroud: long maritime coat with embroidered cuffs and brass buttons, antique nautical craftsmanship and patinated materials"
+      }
+    ],
+    "ring_left": [
+      {
+        "id": "silver_ring",
+        "name": "Silver Signet",
+        "category": "ring",
+        "visual": "Silver Signet: single antique brass ring with intricate nautical seal, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "ruby_ring",
+        "name": "Crimson Ruby Ring",
+        "category": "ring",
+        "visual": "Crimson Ruby Ring: single antique brass ring with intricate nautical seal, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "moonstone_ring",
+        "name": "Moon Pearl Ring",
+        "category": "ring",
+        "visual": "Moon Pearl Ring: single antique brass ring with intricate nautical seal, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "mara_compass_ring",
+        "name": "Mara Compass Ring",
+        "category": "ring",
+        "visual": "antique gold ring in shape of compass rose"
+      },
+      {
+        "id": "badge_black_flag_brotherhood",
+        "name": "Black Flag Brotherhood Seal",
+        "category": "credential",
+        "visual": "fictional maritime insignia of Black Flag Brotherhood on compact brass signet and parchment seal",
+        "requirements": {
+          "group:power": [
+            "black_flag_brotherhood"
+          ]
+        }
+      },
+      {
+        "id": "badge_royal_armada",
+        "name": "Royal Armada Seal",
+        "category": "credential",
+        "visual": "fictional maritime insignia of Royal Armada on compact brass signet and parchment seal",
+        "requirements": {
+          "group:power": [
+            "royal_armada"
+          ]
+        }
+      },
+      {
+        "id": "badge_crimson_corsairs",
+        "name": "Crimson Corsairs Seal",
+        "category": "credential",
+        "visual": "fictional maritime insignia of Crimson Corsairs on compact brass signet and parchment seal",
+        "requirements": {
+          "group:power": [
+            "crimson_corsairs"
+          ]
+        }
+      },
+      {
+        "id": "badge_silver_trade_company",
+        "name": "Silver Trade Company Seal",
+        "category": "credential",
+        "visual": "fictional maritime insignia of Silver Trade Company on compact brass signet and parchment seal",
+        "requirements": {
+          "group:power": [
+            "silver_trade_company"
+          ]
+        }
+      },
+      {
+        "id": "badge_freeport_alliance",
+        "name": "Freeport Alliance Seal",
+        "category": "credential",
+        "visual": "fictional maritime insignia of Freeport Alliance on compact brass signet and parchment seal",
+        "requirements": {
+          "group:power": [
+            "freeport_alliance"
+          ]
+        }
+      },
+      {
+        "id": "badge_ashen_buccaneers",
+        "name": "Ashen Buccaneers Seal",
+        "category": "credential",
+        "visual": "fictional maritime insignia of Ashen Buccaneers on compact brass signet and parchment seal",
+        "requirements": {
+          "group:power": [
+            "ashen_buccaneers"
+          ]
+        }
+      },
+      {
+        "id": "badge_emerald_navigators",
+        "name": "Emerald Navigators Seal",
+        "category": "credential",
+        "visual": "fictional maritime insignia of Emerald Navigators on compact brass signet and parchment seal",
+        "requirements": {
+          "group:power": [
+            "emerald_navigators"
+          ]
+        }
+      },
+      {
+        "id": "badge_broken_crown",
+        "name": "Broken Crown Seal",
+        "category": "credential",
+        "visual": "fictional maritime insignia of Broken Crown on compact brass signet and parchment seal",
+        "requirements": {
+          "group:power": [
+            "broken_crown"
+          ]
+        }
+      },
+      {
+        "id": "badge_silent_tide",
+        "name": "Silent Tide Seal",
+        "category": "credential",
+        "visual": "fictional maritime insignia of Silent Tide on compact brass signet and parchment seal",
+        "requirements": {
+          "group:power": [
+            "silent_tide"
+          ]
+        }
+      },
+      {
+        "id": "badge_golden_compass_society",
+        "name": "Golden Compass Society Seal",
+        "category": "credential",
+        "visual": "fictional maritime insignia of Golden Compass Society on compact brass signet and parchment seal",
+        "requirements": {
+          "group:power": [
+            "golden_compass_society"
+          ]
+        }
+      },
+      {
+        "id": "badge_iron_harbor_guild",
+        "name": "Iron Harbor Guild Seal",
+        "category": "credential",
+        "visual": "fictional maritime insignia of Iron Harbor Guild on compact brass signet and parchment seal",
+        "requirements": {
+          "group:power": [
+            "iron_harbor_guild"
+          ]
+        }
+      },
+      {
+        "id": "badge_drowned_covenant",
+        "name": "The Drowned Covenant Seal",
+        "category": "credential",
+        "visual": "fictional maritime insignia of The Drowned Covenant on compact brass signet and parchment seal",
+        "requirements": {
+          "group:power": [
+            "drowned_covenant"
+          ]
+        }
+      }
+    ],
+    "ring_right": [
+      {
+        "id": "silver_ring",
+        "name": "Silver Signet",
+        "category": "ring",
+        "visual": "Silver Signet: single antique brass ring with intricate nautical seal, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "emerald_ring",
+        "name": "Emerald Signet",
+        "category": "ring",
+        "visual": "Emerald Signet: single antique brass ring with intricate nautical seal, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "obsidian_ring",
+        "name": "Obsidian Ring",
+        "category": "ring",
+        "visual": "Obsidian Ring: single antique brass ring with intricate nautical seal, antique nautical craftsmanship and patinated materials"
+      }
+    ],
+    "amulet": [
+      {
+        "id": "laurel_pendant",
+        "name": "Golden Compass",
+        "category": "amulet",
+        "visual": "Golden Compass: small antique brass compass pendant with glass and chain, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "moon_talisman",
+        "name": "Silver Compass Amulet",
+        "category": "amulet",
+        "visual": "Silver Compass Amulet: small antique brass compass pendant with glass and chain, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "sun_medallion",
+        "name": "Mariner's Medallion",
+        "category": "amulet",
+        "visual": "Mariner's Medallion: small antique brass compass pendant with glass and chain, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "grove_totem",
+        "name": "Fortune's Knot",
+        "category": "totem",
+        "visual": "Fortune's Knot: single knotted sailor charm with shells and wooden beads, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "crystal_relic",
+        "name": "Drowned King's Relic",
+        "category": "relic",
+        "visual": "Drowned King's Relic: single old nautical relic with barnacles, tarnished metal and subtle spectral haze, antique nautical craftsmanship and patinated materials"
+      },
+      {
+        "id": "ghost_anchor",
+        "name": "Spectral Anchor Relic",
+        "category": "special_ghost_anchor",
+        "visual": "small transparent ghostly anchor relic and dark silver chain",
+        "requirements": {
+          "factions": [
+            "sea_wraiths",
+            "drowned",
+            "cursed_mariners"
+          ]
+        }
+      }
+    ]
+  },
+  "affixes": {
+    "main_hand": [
+      [
+        "attack",
+        "initiative",
+        "status_accuracy"
+      ],
+      [
+        "attack",
+        "hp",
+        "initiative",
+        "accuracy",
+        "status_accuracy",
+        "crit"
+      ]
+    ],
+    "off_hand": [
+      [
+        "attack",
+        "initiative",
+        "status_accuracy"
+      ],
+      [
+        "attack",
+        "hp",
+        "initiative",
+        "accuracy",
+        "status_accuracy",
+        "crit"
+      ]
+    ],
+    "head": [
+      [
+        "hp",
+        "defense"
+      ],
+      [
+        "hp",
+        "defense",
+        "evasion",
+        "status_resistance",
+        "resistance"
+      ]
+    ],
+    "body_armor": [
+      [
+        "hp",
+        "defense"
+      ],
+      [
+        "hp",
+        "defense",
+        "evasion",
+        "status_resistance",
+        "resistance"
+      ]
+    ],
+    "arm_guards": [
+      [
+        "hp",
+        "defense"
+      ],
+      [
+        "hp",
+        "defense",
+        "evasion",
+        "status_resistance",
+        "resistance"
+      ]
+    ],
+    "gloves": [
+      [
+        "accuracy",
+        "crit",
+        "evasion",
+        "initiative"
+      ],
+      [
+        "crit",
+        "accuracy",
+        "initiative",
+        "status_resistance",
+        "evasion",
+        "status_accuracy",
+        "hp"
+      ]
+    ],
+    "leg_guards": [
+      [
+        "hp",
+        "defense"
+      ],
+      [
+        "hp",
+        "defense",
+        "evasion",
+        "status_resistance",
+        "resistance"
+      ]
+    ],
+    "footwear": [
+      [
+        "accuracy",
+        "crit",
+        "evasion",
+        "initiative"
+      ],
+      [
+        "crit",
+        "accuracy",
+        "initiative",
+        "status_resistance",
+        "evasion",
+        "status_accuracy",
+        "hp"
+      ]
+    ],
+    "cloak": [
+      [
+        "accuracy",
+        "crit",
+        "evasion",
+        "initiative"
+      ],
+      [
+        "crit",
+        "accuracy",
+        "initiative",
+        "status_resistance",
+        "evasion",
+        "status_accuracy",
+        "hp"
+      ]
+    ],
+    "ring_left": [
+      [
+        "accuracy",
+        "crit",
+        "evasion",
+        "initiative"
+      ],
+      [
+        "crit",
+        "accuracy",
+        "initiative",
+        "status_resistance",
+        "evasion",
+        "status_accuracy",
+        "hp"
+      ]
+    ],
+    "ring_right": [
+      [
+        "accuracy",
+        "crit",
+        "evasion",
+        "initiative"
+      ],
+      [
+        "crit",
+        "accuracy",
+        "initiative",
+        "status_resistance",
+        "evasion",
+        "status_accuracy",
+        "hp"
+      ]
+    ],
+    "amulet": [
+      [
+        "accuracy",
+        "crit",
+        "evasion",
+        "initiative"
+      ],
+      [
+        "crit",
+        "accuracy",
+        "initiative",
+        "status_resistance",
+        "evasion",
+        "status_accuracy",
+        "hp"
+      ]
+    ]
+  },
+  "bounds": {
+    "hp": [
+      7,
+      12
+    ],
+    "attack": [
+      0.8,
+      1.8
+    ],
+    "defense": [
+      1,
+      2.1
+    ],
+    "initiative": [
+      0.8,
+      1.4
+    ],
+    "accuracy": [
+      0.003,
+      0.006
+    ],
+    "evasion": [
+      0.003,
+      0.005
+    ],
+    "crit": [
+      0.003,
+      0.006
+    ],
+    "status_accuracy": [
+      0.004,
+      0.008
+    ],
+    "status_resistance": [
+      0.004,
+      0.008
+    ],
+    "resistance": [
+      0.003,
+      0.006
+    ]
+  },
+  "stat_caps": {
+    "hp": 80,
+    "attack": 10,
+    "defense": 13,
+    "initiative": 8,
+    "accuracy": 0.024,
+    "evasion": 0.02,
+    "crit": 0.025,
+    "status_accuracy": 0.03,
+    "status_resistance": 0.03,
+    "resistance": 0.02
+  },
+  "prefix": [
+    "Salvaged",
+    "Weathered",
+    "Fine",
+    "Masterwork",
+    "Renowned",
+    "Legendary"
+  ],
+  "regular_set_chance": 0.72,
+  "rarity_weights": [
+    58,
+    27,
+    11,
+    3.2,
+    0.7,
+    0.1
+  ],
+  "boss_sets": {
+    "lost_shore_lightkeeper": "lightkeeper_relics",
+    "lost_shore_smuggler_prince": "smuggler_prince_relics",
+    "lost_shore_crimson_admiral": "crimson_admiral_relics",
+    "lost_shore_emerald_guardian": "emerald_guardian_relics",
+    "lost_shore_governor": "governor_relics",
+    "lost_shore_hollow_captain": "hollow_captain_relics",
+    "lost_shore_leviathan": "leviathan_relics",
+    "lost_shore_drowned_king": "drowned_king_relics",
+    "lost_shore_iron_commodore": "iron_commodore_relics",
+    "lost_shore_widow_blackwater": "widow_blackwater_relics",
+    "lost_shore_kraken": "kraken_relics",
+    "lost_shore_cursed_navigator": "cursed_navigator_relics",
+    "lost_shore_tempest_wraith": "tempest_wraith_relics",
+    "lost_shore_last_corsair": "last_corsair_relics",
+    "lost_shore_blackwater_warden": "blackwater_warden_relics"
+  },
+  "raid_sets": {
+    "siege_freeport": "siege_freeport_set",
+    "crimson_tide": "crimson_tide_set",
+    "lost_emeraldbay": "lost_emeraldbay_set",
+    "governors_last_stand": "governors_last_stand_set",
+    "ghost_armada": "ghost_armada_set",
+    "hunt_leviathan": "hunt_leviathan_set",
+    "krakens_domain": "krakens_domain_set",
+    "drowned_kingdom": "drowned_kingdom_set"
+  },
+  "tower_set": "endless_horizon_set",
+  "bounty_set": "privateer_warrant_set",
+  "material_definitions": [
+    {
+      "id": "components",
+      "name": "Salvaged Fittings",
+      "description": "Salvaged Fittings, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Salvaged Fittings, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "silver_ore",
+      "name": "Silver Ore",
+      "description": "Silver Ore, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Silver Ore, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "alloy",
+      "name": "Brass Alloy",
+      "description": "Brass Alloy, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Brass Alloy, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "obsidian",
+      "name": "Volcanic Glass",
+      "description": "Volcanic Glass, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Volcanic Glass, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "leather",
+      "name": "Tanned Leather",
+      "description": "Tanned Leather, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Tanned Leather, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "enchanted_cloth",
+      "name": "Fine Sailcloth",
+      "description": "Fine Sailcloth, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Fine Sailcloth, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "ancient_timber",
+      "name": "Seasoned Timber",
+      "description": "Seasoned Timber, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Seasoned Timber, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "cores",
+      "name": "Ancient Brass Core",
+      "description": "Ancient Brass Core, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Ancient Brass Core, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "elemental_essence",
+      "name": "Sea Essence",
+      "description": "Sea Essence, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Sea Essence, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "soul_fragments",
+      "name": "Spectral Fragments",
+      "description": "Spectral Fragments, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Spectral Fragments, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "dragon_scales",
+      "name": "Coral Plates",
+      "description": "Coral Plates, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Coral Plates, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "mana_crystals",
+      "name": "Luminous Pearls",
+      "description": "Luminous Pearls, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Luminous Pearls, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "rare_herbs",
+      "name": "Medicinal Herbs",
+      "description": "Medicinal Herbs, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Medicinal Herbs, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "precious_gems",
+      "name": "Uncut Gems",
+      "description": "Uncut Gems, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Uncut Gems, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "ruby_shard",
+      "name": "Ruby Shard",
+      "description": "Ruby Shard, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Ruby Shard, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "sapphire_shard",
+      "name": "Sapphire Shard",
+      "description": "Sapphire Shard, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Sapphire Shard, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "emerald_shard",
+      "name": "Emerald Shard",
+      "description": "Emerald Shard, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Emerald Shard, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "garnet_shard",
+      "name": "Amber Shard",
+      "description": "Amber Shard, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Amber Shard, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "moonstone_gem",
+      "name": "Moon Pearl",
+      "description": "Moon Pearl, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Moon Pearl, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "ward_rune",
+      "name": "Anchor Charm",
+      "description": "Anchor Charm, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Anchor Charm, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "focus_rune",
+      "name": "Compass Charm",
+      "description": "Compass Charm, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Compass Charm, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "swift_rune",
+      "name": "Wind Charm",
+      "description": "Wind Charm, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Wind Charm, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "resolute_rune",
+      "name": "Mariner's Charm",
+      "description": "Mariner's Charm, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Mariner's Charm, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "mana_rune",
+      "name": "Tide Charm",
+      "description": "Tide Charm, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Tide Charm, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "vital_essence",
+      "name": "Vital Sea Essence",
+      "description": "Vital Sea Essence, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Vital Sea Essence, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "ember_essence",
+      "name": "Ember Coral",
+      "description": "Ember Coral, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Ember Coral, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "frost_essence",
+      "name": "Frozen Pearl",
+      "description": "Frozen Pearl, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Frozen Pearl, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "arcane_essence",
+      "name": "Spectral Pearl",
+      "description": "Spectral Pearl, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Spectral Pearl, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "flame_inscription",
+      "name": "Flame Engraving",
+      "description": "Flame Engraving, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Flame Engraving, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "frost_inscription",
+      "name": "Tide Engraving",
+      "description": "Tide Engraving, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Tide Engraving, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "precision_inscription",
+      "name": "Precision Engraving",
+      "description": "Precision Engraving, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Precision Engraving, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "blood_inscription",
+      "name": "Scarlet Engraving",
+      "description": "Scarlet Engraving, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Scarlet Engraving, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "divine_inscription",
+      "name": "Harbor Engraving",
+      "description": "Harbor Engraving, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Harbor Engraving, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "ward_inscription",
+      "name": "Anchor Engraving",
+      "description": "Anchor Engraving, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Anchor Engraving, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "shadow_inscription",
+      "name": "Shadow Engraving",
+      "description": "Shadow Engraving, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Shadow Engraving, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "elemental_inscription",
+      "name": "Storm Engraving",
+      "description": "Storm Engraving, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Storm Engraving, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "mana_inscription",
+      "name": "Spirit Engraving",
+      "description": "Spirit Engraving, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Spirit Engraving, antique nautical material, neutral medium gray, no text"
+    },
+    {
+      "id": "vital_inscription",
+      "name": "Vital Engraving",
+      "description": "Vital Engraving, a specialized resource recovered from voyages, workshops and island expeditions.",
+      "icon_prompt": "One centered specimen of Vital Engraving, antique nautical material, neutral medium gray, no text"
+    }
+  ],
+  "slot_metadata": {
+    "main_hand": {
+      "type": "hand",
+      "optional": true
+    },
+    "off_hand": {
+      "type": "hand",
+      "optional": true
+    },
+    "head": {
+      "type": "head",
+      "optional": true
+    },
+    "body_armor": {
+      "type": "body_armor",
+      "optional": true
+    },
+    "arm_guards": {
+      "type": "arm_guards",
+      "optional": true
+    },
+    "gloves": {
+      "type": "gloves",
+      "optional": true
+    },
+    "leg_guards": {
+      "type": "leg_guards",
+      "optional": true
+    },
+    "footwear": {
+      "type": "footwear",
+      "optional": true
+    },
+    "cloak": {
+      "type": "cloak",
+      "optional": true
+    },
+    "ring_left": {
+      "type": "ring",
+      "optional": true
+    },
+    "ring_right": {
+      "type": "ring",
+      "optional": true
+    },
+    "amulet": {
+      "type": "amulet",
+      "optional": true
+    }
+  },
+  "categories": {
+    "sword": {
+      "id": "sword",
+      "name": "Cutlass",
+      "description": "Cutlass: curved maritime blade with brass hand guard and worn dark grip.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of curved maritime blade with brass hand guard and worn dark grip, neutral mid gray, no text",
+      "prompt": "One full curved maritime blade with brass hand guard and worn dark grip, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "main_hand",
+        "off_hand"
+      ],
+      "requirements": {
+        "classes": [
+          "captain",
+          "first_mate",
+          "swashbuckler",
+          "buccaneer",
+          "privateer",
+          "boarding_master",
+          "marine",
+          "ghostblade",
+          "treasure_hunter",
+          "saboteur",
+          "smuggler",
+          "navigator",
+          "surgeon",
+          "quartermaster",
+          "musketeer",
+          "sharpshooter"
+        ]
+      },
+      "slot_requirements": {
+        "off_hand": {
+          "classes": [
+            "captain",
+            "first_mate",
+            "swashbuckler",
+            "buccaneer",
+            "privateer",
+            "boarding_master",
+            "marine",
+            "ghostblade",
+            "treasure_hunter",
+            "saboteur",
+            "smuggler",
+            "navigator",
+            "surgeon",
+            "quartermaster",
+            "musketeer",
+            "sharpshooter"
+          ]
+        }
+      }
+    },
+    "greatsword": {
+      "id": "greatsword",
+      "name": "Boarding Sabre",
+      "description": "Boarding Sabre: large curved single-edge maritime sabre with broad iron hand guard.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of large curved single-edge maritime sabre with broad iron hand guard, neutral mid gray, no text",
+      "prompt": "One full large curved single-edge maritime sabre with broad iron hand guard, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "main_hand"
+      ],
+      "requirements": {
+        "classes": [
+          "captain",
+          "first_mate",
+          "swashbuckler",
+          "buccaneer",
+          "privateer",
+          "boarding_master",
+          "marine",
+          "ghostblade",
+          "treasure_hunter",
+          "saboteur"
+        ]
+      },
+      "occupies": {
+        "main_hand": [
+          "off_hand"
+        ]
+      },
+      "affix_scale": 1.6
+    },
+    "dagger": {
+      "id": "dagger",
+      "name": "Dagger",
+      "description": "Dagger: small period-inspired ceremonial dagger with leather grip.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of small period-inspired ceremonial dagger with leather grip, neutral mid gray, no text",
+      "prompt": "One full small period-inspired ceremonial dagger with leather grip, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "main_hand",
+        "off_hand"
+      ],
+      "requirements": {
+        "classes": [
+          "swashbuckler",
+          "smuggler",
+          "treasure_hunter",
+          "navigator",
+          "surgeon",
+          "quartermaster",
+          "musketeer",
+          "sharpshooter",
+          "saboteur",
+          "captain",
+          "first_mate",
+          "buccaneer",
+          "privateer",
+          "boarding_master",
+          "marine",
+          "ghostblade"
+        ]
+      },
+      "slot_requirements": {
+        "off_hand": {
+          "classes": [
+            "swashbuckler",
+            "smuggler",
+            "treasure_hunter",
+            "navigator",
+            "surgeon",
+            "quartermaster",
+            "musketeer",
+            "sharpshooter",
+            "saboteur",
+            "captain",
+            "first_mate",
+            "buccaneer",
+            "privateer",
+            "boarding_master",
+            "marine",
+            "ghostblade"
+          ]
+        }
+      }
+    },
+    "axe": {
+      "id": "axe",
+      "name": "Boarding Axe",
+      "description": "Boarding Axe: compact antique iron boarding axe with carved weathered wood handle.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of compact antique iron boarding axe with carved weathered wood handle, neutral mid gray, no text",
+      "prompt": "One full compact antique iron boarding axe with carved weathered wood handle, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "main_hand",
+        "off_hand"
+      ],
+      "requirements": {
+        "classes": [
+          "captain",
+          "first_mate",
+          "swashbuckler",
+          "buccaneer",
+          "privateer",
+          "boarding_master",
+          "marine",
+          "ghostblade",
+          "treasure_hunter",
+          "saboteur"
+        ]
+      },
+      "slot_requirements": {
+        "off_hand": {
+          "classes": [
+            "captain",
+            "first_mate",
+            "swashbuckler",
+            "buccaneer",
+            "privateer",
+            "boarding_master",
+            "marine",
+            "ghostblade",
+            "treasure_hunter",
+            "saboteur"
+          ]
+        }
+      }
+    },
+    "greataxe": {
+      "id": "greataxe",
+      "name": "Heavy Boarding Axe",
+      "description": "Heavy Boarding Axe: large antique boarding axe with broad crescent head and wooden shaft.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of large antique boarding axe with broad crescent head and wooden shaft, neutral mid gray, no text",
+      "prompt": "One full large antique boarding axe with broad crescent head and wooden shaft, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "main_hand"
+      ],
+      "requirements": {
+        "classes": [
+          "captain",
+          "first_mate",
+          "swashbuckler",
+          "buccaneer",
+          "privateer",
+          "boarding_master",
+          "marine",
+          "ghostblade",
+          "treasure_hunter",
+          "saboteur"
+        ]
+      },
+      "occupies": {
+        "main_hand": [
+          "off_hand"
+        ]
+      },
+      "affix_scale": 1.6
+    },
+    "mace": {
+      "id": "mace",
+      "name": "Sailor Club",
+      "description": "Sailor Club: carved wooden knobbed ceremonial club wrapped in old rope.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of carved wooden knobbed ceremonial club wrapped in old rope, neutral mid gray, no text",
+      "prompt": "One full carved wooden knobbed ceremonial club wrapped in old rope, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "main_hand",
+        "off_hand"
+      ],
+      "requirements": {
+        "classes": [
+          "captain",
+          "first_mate",
+          "swashbuckler",
+          "buccaneer",
+          "privateer",
+          "boarding_master",
+          "marine",
+          "ghostblade",
+          "treasure_hunter",
+          "saboteur",
+          "sea_witch",
+          "navigator",
+          "surgeon",
+          "quartermaster",
+          "smuggler"
+        ]
+      },
+      "slot_requirements": {
+        "off_hand": {
+          "classes": [
+            "captain",
+            "first_mate",
+            "swashbuckler",
+            "buccaneer",
+            "privateer",
+            "boarding_master",
+            "marine",
+            "ghostblade",
+            "treasure_hunter",
+            "saboteur",
+            "sea_witch",
+            "navigator",
+            "surgeon",
+            "quartermaster",
+            "smuggler"
+          ]
+        }
+      }
+    },
+    "warhammer": {
+      "id": "warhammer",
+      "name": "Dock Hammer",
+      "description": "Dock Hammer: heavy antique hand tool with blunt square metal head and wooden grip.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of heavy antique hand tool with blunt square metal head and wooden grip, neutral mid gray, no text",
+      "prompt": "One full heavy antique hand tool with blunt square metal head and wooden grip, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "main_hand"
+      ],
+      "requirements": {
+        "classes": [
+          "captain",
+          "first_mate",
+          "swashbuckler",
+          "buccaneer",
+          "privateer",
+          "boarding_master",
+          "marine",
+          "ghostblade",
+          "treasure_hunter",
+          "saboteur"
+        ]
+      },
+      "occupies": {
+        "main_hand": [
+          "off_hand"
+        ]
+      },
+      "affix_scale": 1.6
+    },
+    "spear": {
+      "id": "spear",
+      "name": "Harpoon",
+      "description": "Harpoon: long antique maritime harpoon silhouette with wrapped wooden shaft.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of long antique maritime harpoon silhouette with wrapped wooden shaft, neutral mid gray, no text",
+      "prompt": "One full long antique maritime harpoon silhouette with wrapped wooden shaft, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "main_hand"
+      ],
+      "requirements": {
+        "classes": [
+          "captain",
+          "first_mate",
+          "swashbuckler",
+          "buccaneer",
+          "privateer",
+          "boarding_master",
+          "marine",
+          "ghostblade",
+          "treasure_hunter",
+          "saboteur"
+        ]
+      },
+      "occupies": {
+        "main_hand": [
+          "off_hand"
+        ]
+      },
+      "affix_scale": 1.6
+    },
+    "halberd": {
+      "id": "halberd",
+      "name": "Boarding Pike",
+      "description": "Boarding Pike: period maritime boarding pike with long weathered wooden pole.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of period maritime boarding pike with long weathered wooden pole, neutral mid gray, no text",
+      "prompt": "One full period maritime boarding pike with long weathered wooden pole, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "main_hand"
+      ],
+      "requirements": {
+        "classes": [
+          "captain",
+          "first_mate",
+          "swashbuckler",
+          "buccaneer",
+          "privateer",
+          "boarding_master",
+          "marine",
+          "ghostblade",
+          "treasure_hunter",
+          "saboteur"
+        ]
+      },
+      "occupies": {
+        "main_hand": [
+          "off_hand"
+        ]
+      },
+      "affix_scale": 1.6
+    },
+    "bow": {
+      "id": "bow",
+      "name": "Musket",
+      "description": "Musket: stylized gold-era maritime musket with dark wooden stock and engraved brass ornament, fictional game object.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of stylized gold-era maritime musket with dark wooden stock and engraved brass ornament, fictional game object, neutral mid gray, no text",
+      "prompt": "One full stylized gold-era maritime musket with dark wooden stock and engraved brass ornament, fictional game object, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "main_hand"
+      ],
+      "requirements": {
+        "classes": [
+          "captain",
+          "first_mate",
+          "buccaneer",
+          "privateer",
+          "musketeer",
+          "sharpshooter",
+          "gunner",
+          "marine",
+          "smuggler",
+          "treasure_hunter",
+          "saboteur",
+          "swashbuckler"
+        ]
+      },
+      "occupies": {
+        "main_hand": [
+          "off_hand"
+        ]
+      },
+      "affix_scale": 1.6
+    },
+    "crossbow": {
+      "id": "crossbow",
+      "name": "Blunderbuss",
+      "description": "Blunderbuss: stylized antique broad-mouthed maritime firearm silhouette with timber stock and brass scrollwork, fictional game object.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of stylized antique broad-mouthed maritime firearm silhouette with timber stock and brass scrollwork, fictional game object, neutral mid gray, no text",
+      "prompt": "One full stylized antique broad-mouthed maritime firearm silhouette with timber stock and brass scrollwork, fictional game object, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "main_hand"
+      ],
+      "requirements": {
+        "classes": [
+          "captain",
+          "first_mate",
+          "buccaneer",
+          "privateer",
+          "musketeer",
+          "sharpshooter",
+          "gunner",
+          "marine",
+          "smuggler",
+          "treasure_hunter",
+          "saboteur",
+          "swashbuckler"
+        ]
+      },
+      "occupies": {
+        "main_hand": [
+          "off_hand"
+        ]
+      },
+      "affix_scale": 1.6
+    },
+    "staff": {
+      "id": "staff",
+      "name": "Sea Witch Staff",
+      "description": "Sea Witch Staff: twisted driftwood staff decorated with shells and supernatural turquoise light.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of twisted driftwood staff decorated with shells and supernatural turquoise light, neutral mid gray, no text",
+      "prompt": "One full twisted driftwood staff decorated with shells and supernatural turquoise light, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "main_hand"
+      ],
+      "requirements": {
+        "classes": [
+          "sea_witch",
+          "ghostblade",
+          "navigator",
+          "surgeon",
+          "quartermaster",
+          "treasure_hunter",
+          "smuggler",
+          "captain"
+        ]
+      },
+      "occupies": {
+        "main_hand": [
+          "off_hand"
+        ]
+      },
+      "affix_scale": 1.6,
+      "affixes": [
+        [
+          "status_accuracy",
+          "hp",
+          "initiative"
+        ],
+        [
+          "status_accuracy",
+          "hp",
+          "initiative",
+          "accuracy",
+          "status_resistance",
+          "attack"
+        ]
+      ]
+    },
+    "wand": {
+      "id": "wand",
+      "name": "Flintlock Pistol",
+      "description": "Flintlock Pistol: stylized antique maritime sidearm silhouette with carved dark wood and ornate brass decoration, fictional game object.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of stylized antique maritime sidearm silhouette with carved dark wood and ornate brass decoration, fictional game object, neutral mid gray, no text",
+      "prompt": "One full stylized antique maritime sidearm silhouette with carved dark wood and ornate brass decoration, fictional game object, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "main_hand",
+        "off_hand"
+      ],
+      "requirements": {
+        "classes": [
+          "captain",
+          "first_mate",
+          "buccaneer",
+          "privateer",
+          "musketeer",
+          "sharpshooter",
+          "gunner",
+          "marine",
+          "smuggler",
+          "treasure_hunter",
+          "saboteur",
+          "swashbuckler"
+        ]
+      },
+      "slot_requirements": {
+        "off_hand": {
+          "classes": [
+            "captain",
+            "first_mate",
+            "buccaneer",
+            "privateer",
+            "musketeer",
+            "sharpshooter",
+            "gunner",
+            "marine",
+            "smuggler",
+            "treasure_hunter",
+            "saboteur",
+            "swashbuckler"
+          ]
+        }
+      },
+      "affixes": [
+        [
+          "status_accuracy",
+          "hp",
+          "initiative"
+        ],
+        [
+          "status_accuracy",
+          "hp",
+          "initiative",
+          "accuracy",
+          "status_resistance",
+          "attack"
+        ]
+      ]
+    },
+    "focus": {
+      "id": "focus",
+      "name": "Spyglass",
+      "description": "Spyglass: telescoping antique brass spyglass with intricately engraved collar.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of telescoping antique brass spyglass with intricately engraved collar, neutral mid gray, no text",
+      "prompt": "One full telescoping antique brass spyglass with intricately engraved collar, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "off_hand"
+      ],
+      "requirements": {
+        "classes": [
+          "sea_witch",
+          "ghostblade",
+          "navigator",
+          "surgeon",
+          "quartermaster",
+          "treasure_hunter",
+          "smuggler",
+          "captain",
+          "first_mate",
+          "swashbuckler",
+          "buccaneer",
+          "privateer",
+          "boarding_master",
+          "marine",
+          "saboteur"
+        ]
+      },
+      "affixes": [
+        [
+          "status_accuracy",
+          "hp",
+          "initiative"
+        ],
+        [
+          "status_accuracy",
+          "hp",
+          "initiative",
+          "accuracy",
+          "status_resistance",
+          "attack"
+        ]
+      ]
+    },
+    "fist": {
+      "id": "fist",
+      "name": "Boarding Fistguard",
+      "description": "Boarding Fistguard: leather glove with reinforced brass ornament and padded stitching.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of leather glove with reinforced brass ornament and padded stitching, neutral mid gray, no text",
+      "prompt": "One full leather glove with reinforced brass ornament and padded stitching, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "main_hand",
+        "off_hand"
+      ],
+      "requirements": {
+        "classes": [
+          "captain",
+          "first_mate",
+          "swashbuckler",
+          "buccaneer",
+          "privateer",
+          "boarding_master",
+          "marine",
+          "ghostblade",
+          "treasure_hunter",
+          "saboteur",
+          "smuggler",
+          "navigator",
+          "surgeon",
+          "quartermaster",
+          "musketeer",
+          "sharpshooter"
+        ]
+      }
+    },
+    "shield": {
+      "id": "shield",
+      "name": "Boarding Buckler",
+      "description": "Boarding Buckler: small circular wood and iron maritime buckler.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of small circular wood and iron maritime buckler, neutral mid gray, no text",
+      "prompt": "One full small circular wood and iron maritime buckler, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "off_hand"
+      ],
+      "requirements": {
+        "classes": [
+          "captain",
+          "first_mate",
+          "swashbuckler",
+          "buccaneer",
+          "privateer",
+          "boarding_master",
+          "marine",
+          "ghostblade",
+          "treasure_hunter",
+          "saboteur",
+          "surgeon",
+          "quartermaster"
+        ]
+      },
+      "affixes": [
+        [
+          "hp",
+          "defense"
+        ],
+        [
+          "hp",
+          "defense",
+          "evasion",
+          "status_resistance",
+          "resistance"
+        ]
+      ]
+    },
+    "light_armor": {
+      "id": "light_armor",
+      "name": "Leather Vest",
+      "description": "Leather Vest: period leather sailor vest with stitched margins.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of period leather sailor vest with stitched margins, neutral mid gray, no text",
+      "prompt": "One full period leather sailor vest with stitched margins, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "body_armor"
+      ],
+      "affixes": [
+        [
+          "hp",
+          "defense"
+        ],
+        [
+          "hp",
+          "defense",
+          "evasion",
+          "status_resistance",
+          "resistance"
+        ]
+      ]
+    },
+    "medium_armor": {
+      "id": "medium_armor",
+      "name": "Reinforced Coat",
+      "description": "Reinforced Coat: weather-tanned maritime officer coat with reinforced shoulders.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of weather-tanned maritime officer coat with reinforced shoulders, neutral mid gray, no text",
+      "prompt": "One full weather-tanned maritime officer coat with reinforced shoulders, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "body_armor"
+      ],
+      "requirements": {
+        "classes": [
+          "captain",
+          "first_mate",
+          "swashbuckler",
+          "buccaneer",
+          "privateer",
+          "boarding_master",
+          "marine",
+          "ghostblade",
+          "treasure_hunter",
+          "saboteur",
+          "smuggler",
+          "navigator",
+          "surgeon",
+          "quartermaster",
+          "musketeer",
+          "sharpshooter",
+          "gunner"
+        ]
+      },
+      "affixes": [
+        [
+          "hp",
+          "defense"
+        ],
+        [
+          "hp",
+          "defense",
+          "evasion",
+          "status_resistance",
+          "resistance"
+        ]
+      ]
+    },
+    "heavy_armor": {
+      "id": "heavy_armor",
+      "name": "Marine Cuirass",
+      "description": "Marine Cuirass: period maritime breastplate over dark cloth, brass and iron panels.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of period maritime breastplate over dark cloth, brass and iron panels, neutral mid gray, no text",
+      "prompt": "One full period maritime breastplate over dark cloth, brass and iron panels, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "body_armor"
+      ],
+      "requirements": {
+        "classes": [
+          "captain",
+          "first_mate",
+          "swashbuckler",
+          "buccaneer",
+          "privateer",
+          "boarding_master",
+          "marine",
+          "ghostblade",
+          "treasure_hunter",
+          "saboteur"
+        ]
+      },
+      "affixes": [
+        [
+          "hp",
+          "defense"
+        ],
+        [
+          "hp",
+          "defense",
+          "evasion",
+          "status_resistance",
+          "resistance"
+        ]
+      ]
+    },
+    "robe": {
+      "id": "robe",
+      "name": "Occult Sailor Garb",
+      "description": "Occult Sailor Garb: weathered cloak and vest with bone, bead and shell motifs.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of weathered cloak and vest with bone, bead and shell motifs, neutral mid gray, no text",
+      "prompt": "One full weathered cloak and vest with bone, bead and shell motifs, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "body_armor"
+      ],
+      "requirements": {
+        "classes": [
+          "sea_witch",
+          "ghostblade",
+          "navigator",
+          "surgeon",
+          "quartermaster",
+          "treasure_hunter",
+          "smuggler",
+          "captain"
+        ]
+      },
+      "affixes": [
+        [
+          "status_accuracy",
+          "hp",
+          "initiative"
+        ],
+        [
+          "status_accuracy",
+          "hp",
+          "initiative",
+          "accuracy",
+          "status_resistance",
+          "attack"
+        ]
+      ]
+    },
+    "helmet": {
+      "id": "helmet",
+      "name": "Officer Tricorn",
+      "description": "Officer Tricorn: antique officer tricorn hat with weathered gold braid.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of antique officer tricorn hat with weathered gold braid, neutral mid gray, no text",
+      "prompt": "One full antique officer tricorn hat with weathered gold braid, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "head"
+      ],
+      "affixes": [
+        [
+          "hp",
+          "defense"
+        ],
+        [
+          "hp",
+          "defense",
+          "evasion",
+          "status_resistance",
+          "resistance"
+        ]
+      ]
+    },
+    "hood": {
+      "id": "hood",
+      "name": "Sailor Headwear",
+      "description": "Sailor Headwear: colorful woven period headscarf with simple stitched edging.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of colorful woven period headscarf with simple stitched edging, neutral mid gray, no text",
+      "prompt": "One full colorful woven period headscarf with simple stitched edging, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "head"
+      ]
+    },
+    "arm_guards": {
+      "id": "arm_guards",
+      "name": "Bracers",
+      "description": "Bracers: pair of period leather and brass forearm pieces.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of pair of period leather and brass forearm pieces, neutral mid gray, no text",
+      "prompt": "One full pair of period leather and brass forearm pieces, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "arm_guards"
+      ],
+      "affixes": [
+        [
+          "hp",
+          "defense"
+        ],
+        [
+          "hp",
+          "defense",
+          "evasion",
+          "status_resistance",
+          "resistance"
+        ]
+      ]
+    },
+    "gloves": {
+      "id": "gloves",
+      "name": "Gloves",
+      "description": "Gloves: pair of dark weathered leather sailing gloves.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of pair of dark weathered leather sailing gloves, neutral mid gray, no text",
+      "prompt": "One full pair of dark weathered leather sailing gloves, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "gloves"
+      ]
+    },
+    "leg_guards": {
+      "id": "leg_guards",
+      "name": "Trousers",
+      "description": "Trousers: pair of sturdy period fabric and leather trousers.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of pair of sturdy period fabric and leather trousers, neutral mid gray, no text",
+      "prompt": "One full pair of sturdy period fabric and leather trousers, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "leg_guards"
+      ],
+      "affixes": [
+        [
+          "hp",
+          "defense"
+        ],
+        [
+          "hp",
+          "defense",
+          "evasion",
+          "status_resistance",
+          "resistance"
+        ]
+      ]
+    },
+    "boots": {
+      "id": "boots",
+      "name": "Sailing Boots",
+      "description": "Sailing Boots: pair of tall weathered leather maritime boots.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of pair of tall weathered leather maritime boots, neutral mid gray, no text",
+      "prompt": "One full pair of tall weathered leather maritime boots, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "footwear"
+      ]
+    },
+    "cloak": {
+      "id": "cloak",
+      "name": "Captain Coat",
+      "description": "Captain Coat: long maritime coat with embroidered cuffs and brass buttons.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of long maritime coat with embroidered cuffs and brass buttons, neutral mid gray, no text",
+      "prompt": "One full long maritime coat with embroidered cuffs and brass buttons, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "cloak"
+      ]
+    },
+    "ring": {
+      "id": "ring",
+      "name": "Signet Ring",
+      "description": "Signet Ring: single antique brass ring with intricate nautical seal.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of single antique brass ring with intricate nautical seal, neutral mid gray, no text",
+      "prompt": "One full single antique brass ring with intricate nautical seal, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "ring_left",
+        "ring_right"
+      ]
+    },
+    "amulet": {
+      "id": "amulet",
+      "name": "Compass Amulet",
+      "description": "Compass Amulet: small antique brass compass pendant with glass and chain.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of small antique brass compass pendant with glass and chain, neutral mid gray, no text",
+      "prompt": "One full small antique brass compass pendant with glass and chain, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "amulet"
+      ]
+    },
+    "totem": {
+      "id": "totem",
+      "name": "Lucky Charm",
+      "description": "Lucky Charm: single knotted sailor charm with shells and wooden beads.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of single knotted sailor charm with shells and wooden beads, neutral mid gray, no text",
+      "prompt": "One full single knotted sailor charm with shells and wooden beads, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "off_hand",
+        "amulet"
+      ],
+      "requirements": {
+        "classes": [
+          "sea_witch",
+          "ghostblade",
+          "navigator",
+          "surgeon",
+          "quartermaster",
+          "treasure_hunter",
+          "smuggler",
+          "captain",
+          "first_mate",
+          "swashbuckler",
+          "buccaneer",
+          "privateer",
+          "boarding_master",
+          "marine",
+          "saboteur"
+        ]
+      },
+      "affixes": [
+        [
+          "status_accuracy",
+          "hp",
+          "initiative"
+        ],
+        [
+          "status_accuracy",
+          "hp",
+          "initiative",
+          "accuracy",
+          "status_resistance",
+          "attack"
+        ]
+      ]
+    },
+    "grimoire": {
+      "id": "grimoire",
+      "name": "Chart Case",
+      "description": "Chart Case: aged leather map case with brass closure and parchment.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of aged leather map case with brass closure and parchment, neutral mid gray, no text",
+      "prompt": "One full aged leather map case with brass closure and parchment, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "off_hand"
+      ],
+      "requirements": {
+        "classes": [
+          "sea_witch",
+          "ghostblade",
+          "navigator",
+          "surgeon",
+          "quartermaster",
+          "treasure_hunter",
+          "smuggler",
+          "captain"
+        ]
+      },
+      "affixes": [
+        [
+          "status_accuracy",
+          "hp",
+          "initiative"
+        ],
+        [
+          "status_accuracy",
+          "hp",
+          "initiative",
+          "accuracy",
+          "status_resistance",
+          "attack"
+        ]
+      ]
+    },
+    "relic": {
+      "id": "relic",
+      "name": "Cursed Relic",
+      "description": "Cursed Relic: single old nautical relic with barnacles, tarnished metal and subtle spectral haze.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of single old nautical relic with barnacles, tarnished metal and subtle spectral haze, neutral mid gray, no text",
+      "prompt": "One full single old nautical relic with barnacles, tarnished metal and subtle spectral haze, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "off_hand",
+        "amulet"
+      ],
+      "requirements": {
+        "classes": [
+          "sea_witch",
+          "saboteur",
+          "navigator",
+          "musketeer",
+          "quartermaster",
+          "ghostblade",
+          "surgeon",
+          "first_mate",
+          "swashbuckler",
+          "smuggler",
+          "captain",
+          "boarding_master",
+          "marine"
+        ]
+      },
+      "affixes": [
+        [
+          "status_accuracy",
+          "hp",
+          "initiative"
+        ],
+        [
+          "status_accuracy",
+          "hp",
+          "initiative",
+          "accuracy",
+          "status_resistance",
+          "attack"
+        ]
+      ]
+    },
+    "trident": {
+      "id": "trident",
+      "name": "Trident",
+      "description": "Trident: antique three-pronged maritime ceremonial trident with patinated bronze.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of antique three-pronged maritime ceremonial trident with patinated bronze, neutral mid gray, no text",
+      "prompt": "One full antique three-pronged maritime ceremonial trident with patinated bronze, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "main_hand"
+      ],
+      "requirements": {
+        "classes": [
+          "captain",
+          "first_mate",
+          "swashbuckler",
+          "buccaneer",
+          "privateer",
+          "boarding_master",
+          "marine",
+          "ghostblade",
+          "treasure_hunter",
+          "saboteur",
+          "sea_witch",
+          "navigator",
+          "surgeon",
+          "quartermaster",
+          "smuggler"
+        ]
+      },
+      "occupies": {
+        "main_hand": [
+          "off_hand"
+        ]
+      },
+      "affix_scale": 1.6
+    },
+    "credential": {
+      "id": "credential",
+      "name": "Letters and Seals",
+      "description": "Individual maritime affiliation seal.",
+      "icon": "package",
+      "icon_prompt": "Centered antique brass maritime seal on medium gray",
+      "prompt": "Single antique maritime seal and cord, centered on neutral gray",
+      "slots": [
+        "ring_left",
+        "ring_right"
+      ],
+      "sets": [
+        "faction_humans",
+        "faction_cursed_mariners",
+        "faction_drowned",
+        "faction_sea_wraiths",
+        "tf_black_captain_s_regalia",
+        "tf_royal_marine_arsenal",
+        "tf_emerald_navigator",
+        "tf_ghosts_of_the_deep",
+        "tf_crimson_boarding_gear",
+        "tf_admiral_s_command",
+        "tf_cursed_buccaneer",
+        "tf_fortune_seeker",
+        "tf_silent_smuggler",
+        "tf_iron_harbor_defender",
+        "tf_tavern_duelist",
+        "tf_silver_merchant",
+        "tf_horizon_watch",
+        "tf_drowned_oath",
+        "tf_storm_rider",
+        "tf_broken_crown_scout",
+        "tf_sea_witch_s_fortune",
+        "tf_coral_guardian",
+        "tf_carved_anchor",
+        "tf_royal_charter",
+        "lightkeeper_relics",
+        "smuggler_prince_relics",
+        "crimson_admiral_relics",
+        "emerald_guardian_relics",
+        "governor_relics",
+        "hollow_captain_relics",
+        "leviathan_relics",
+        "drowned_king_relics",
+        "iron_commodore_relics",
+        "widow_blackwater_relics",
+        "kraken_relics",
+        "cursed_navigator_relics",
+        "tempest_wraith_relics",
+        "last_corsair_relics",
+        "blackwater_warden_relics",
+        "siege_freeport_set",
+        "crimson_tide_set",
+        "lost_emeraldbay_set",
+        "governors_last_stand_set",
+        "ghost_armada_set",
+        "hunt_leviathan_set",
+        "krakens_domain_set",
+        "drowned_kingdom_set",
+        "endless_horizon_set",
+        "privateer_warrant_set"
+      ]
+    },
+    "officer_coat": {
+      "id": "officer_coat",
+      "name": "Officer Coat",
+      "description": "Uniform of official maritime powers.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of weather-tanned maritime officer coat with reinforced shoulders, neutral mid gray, no text",
+      "prompt": "One full weather-tanned maritime officer coat with reinforced shoulders, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "body_armor"
+      ],
+      "requirements": {
+        "classes": [
+          "captain",
+          "first_mate",
+          "swashbuckler",
+          "buccaneer",
+          "privateer",
+          "boarding_master",
+          "marine",
+          "ghostblade",
+          "treasure_hunter",
+          "saboteur",
+          "smuggler",
+          "navigator",
+          "surgeon",
+          "quartermaster",
+          "musketeer",
+          "sharpshooter",
+          "gunner"
+        ]
+      },
+      "affixes": [
+        [
+          "hp",
+          "defense"
+        ],
+        [
+          "hp",
+          "defense",
+          "evasion",
+          "status_resistance",
+          "resistance"
+        ]
+      ],
+      "sets": [
+        "faction_humans",
+        "faction_cursed_mariners",
+        "faction_drowned",
+        "faction_sea_wraiths",
+        "tf_black_captain_s_regalia",
+        "tf_royal_marine_arsenal",
+        "tf_emerald_navigator",
+        "tf_ghosts_of_the_deep",
+        "tf_crimson_boarding_gear",
+        "tf_admiral_s_command",
+        "tf_cursed_buccaneer",
+        "tf_fortune_seeker",
+        "tf_silent_smuggler",
+        "tf_iron_harbor_defender",
+        "tf_tavern_duelist",
+        "tf_silver_merchant",
+        "tf_horizon_watch",
+        "tf_drowned_oath",
+        "tf_storm_rider",
+        "tf_broken_crown_scout",
+        "tf_sea_witch_s_fortune",
+        "tf_coral_guardian",
+        "tf_carved_anchor",
+        "tf_royal_charter",
+        "lightkeeper_relics",
+        "smuggler_prince_relics",
+        "crimson_admiral_relics",
+        "emerald_guardian_relics",
+        "governor_relics",
+        "hollow_captain_relics",
+        "leviathan_relics",
+        "drowned_king_relics",
+        "iron_commodore_relics",
+        "widow_blackwater_relics",
+        "kraken_relics",
+        "cursed_navigator_relics",
+        "tempest_wraith_relics",
+        "last_corsair_relics",
+        "blackwater_warden_relics",
+        "siege_freeport_set",
+        "crimson_tide_set",
+        "lost_emeraldbay_set",
+        "governors_last_stand_set",
+        "ghost_armada_set",
+        "hunt_leviathan_set",
+        "krakens_domain_set",
+        "drowned_kingdom_set",
+        "endless_horizon_set",
+        "privateer_warrant_set",
+        "power_royal_armada"
+      ]
+    },
+    "special_rapier": {
+      "id": "special_rapier",
+      "name": "Freeport Rapier Specialty",
+      "description": "Cutlass: curved maritime blade with brass hand guard and worn dark grip.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of curved maritime blade with brass hand guard and worn dark grip, neutral mid gray, no text",
+      "prompt": "One full curved maritime blade with brass hand guard and worn dark grip, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "main_hand",
+        "off_hand"
+      ],
+      "requirements": {
+        "classes": [
+          "captain",
+          "first_mate",
+          "swashbuckler",
+          "buccaneer",
+          "privateer",
+          "boarding_master",
+          "marine",
+          "ghostblade",
+          "treasure_hunter",
+          "saboteur",
+          "smuggler",
+          "navigator",
+          "surgeon",
+          "quartermaster",
+          "musketeer",
+          "sharpshooter"
+        ]
+      },
+      "slot_requirements": {
+        "off_hand": {
+          "classes": [
+            "captain",
+            "first_mate",
+            "swashbuckler",
+            "buccaneer",
+            "privateer",
+            "boarding_master",
+            "marine",
+            "ghostblade",
+            "treasure_hunter",
+            "saboteur",
+            "smuggler",
+            "navigator",
+            "surgeon",
+            "quartermaster",
+            "musketeer",
+            "sharpshooter"
+          ]
+        }
+      },
+      "sets": [
+        "faction_humans",
+        "faction_cursed_mariners",
+        "faction_drowned",
+        "faction_sea_wraiths",
+        "tf_black_captain_s_regalia",
+        "tf_royal_marine_arsenal",
+        "tf_emerald_navigator",
+        "tf_ghosts_of_the_deep",
+        "tf_crimson_boarding_gear",
+        "tf_admiral_s_command",
+        "tf_cursed_buccaneer",
+        "tf_fortune_seeker",
+        "tf_silent_smuggler",
+        "tf_iron_harbor_defender",
+        "tf_tavern_duelist",
+        "tf_silver_merchant",
+        "tf_horizon_watch",
+        "tf_drowned_oath",
+        "tf_storm_rider",
+        "tf_broken_crown_scout",
+        "tf_sea_witch_s_fortune",
+        "tf_coral_guardian",
+        "tf_carved_anchor",
+        "tf_royal_charter",
+        "lightkeeper_relics",
+        "smuggler_prince_relics",
+        "crimson_admiral_relics",
+        "emerald_guardian_relics",
+        "governor_relics",
+        "hollow_captain_relics",
+        "leviathan_relics",
+        "drowned_king_relics",
+        "iron_commodore_relics",
+        "widow_blackwater_relics",
+        "kraken_relics",
+        "cursed_navigator_relics",
+        "tempest_wraith_relics",
+        "last_corsair_relics",
+        "blackwater_warden_relics",
+        "siege_freeport_set",
+        "crimson_tide_set",
+        "lost_emeraldbay_set",
+        "governors_last_stand_set",
+        "ghost_armada_set",
+        "hunt_leviathan_set",
+        "krakens_domain_set",
+        "drowned_kingdom_set",
+        "endless_horizon_set",
+        "privateer_warrant_set"
+      ]
+    },
+    "special_dueling_pistol": {
+      "id": "special_dueling_pistol",
+      "name": "Duelist Flintlock Specialty",
+      "description": "Flintlock Pistol: stylized antique maritime sidearm silhouette with carved dark wood and ornate brass decoration, fictional game object.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of stylized antique maritime sidearm silhouette with carved dark wood and ornate brass decoration, fictional game object, neutral mid gray, no text",
+      "prompt": "One full stylized antique maritime sidearm silhouette with carved dark wood and ornate brass decoration, fictional game object, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "main_hand",
+        "off_hand"
+      ],
+      "requirements": {
+        "classes": [
+          "captain",
+          "first_mate",
+          "buccaneer",
+          "privateer",
+          "musketeer",
+          "sharpshooter",
+          "gunner",
+          "marine",
+          "smuggler",
+          "treasure_hunter",
+          "saboteur",
+          "swashbuckler"
+        ]
+      },
+      "slot_requirements": {
+        "off_hand": {
+          "classes": [
+            "captain",
+            "first_mate",
+            "buccaneer",
+            "privateer",
+            "musketeer",
+            "sharpshooter",
+            "gunner",
+            "marine",
+            "smuggler",
+            "treasure_hunter",
+            "saboteur",
+            "swashbuckler"
+          ]
+        }
+      },
+      "affixes": [
+        [
+          "status_accuracy",
+          "hp",
+          "initiative"
+        ],
+        [
+          "status_accuracy",
+          "hp",
+          "initiative",
+          "accuracy",
+          "status_resistance",
+          "attack"
+        ]
+      ],
+      "sets": [
+        "faction_humans",
+        "faction_cursed_mariners",
+        "faction_drowned",
+        "faction_sea_wraiths",
+        "tf_black_captain_s_regalia",
+        "tf_royal_marine_arsenal",
+        "tf_emerald_navigator",
+        "tf_ghosts_of_the_deep",
+        "tf_crimson_boarding_gear",
+        "tf_admiral_s_command",
+        "tf_cursed_buccaneer",
+        "tf_fortune_seeker",
+        "tf_silent_smuggler",
+        "tf_iron_harbor_defender",
+        "tf_tavern_duelist",
+        "tf_silver_merchant",
+        "tf_horizon_watch",
+        "tf_drowned_oath",
+        "tf_storm_rider",
+        "tf_broken_crown_scout",
+        "tf_sea_witch_s_fortune",
+        "tf_coral_guardian",
+        "tf_carved_anchor",
+        "tf_royal_charter",
+        "lightkeeper_relics",
+        "smuggler_prince_relics",
+        "crimson_admiral_relics",
+        "emerald_guardian_relics",
+        "governor_relics",
+        "hollow_captain_relics",
+        "leviathan_relics",
+        "drowned_king_relics",
+        "iron_commodore_relics",
+        "widow_blackwater_relics",
+        "kraken_relics",
+        "cursed_navigator_relics",
+        "tempest_wraith_relics",
+        "last_corsair_relics",
+        "blackwater_warden_relics",
+        "siege_freeport_set",
+        "crimson_tide_set",
+        "lost_emeraldbay_set",
+        "governors_last_stand_set",
+        "ghost_armada_set",
+        "hunt_leviathan_set",
+        "krakens_domain_set",
+        "drowned_kingdom_set",
+        "endless_horizon_set",
+        "privateer_warrant_set"
+      ]
+    },
+    "special_ghost_anchor": {
+      "id": "special_ghost_anchor",
+      "name": "Spectral Anchor Relic Specialty",
+      "description": "Cursed Relic: single old nautical relic with barnacles, tarnished metal and subtle spectral haze.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of single old nautical relic with barnacles, tarnished metal and subtle spectral haze, neutral mid gray, no text",
+      "prompt": "One full single old nautical relic with barnacles, tarnished metal and subtle spectral haze, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "off_hand",
+        "amulet"
+      ],
+      "requirements": {
+        "classes": [
+          "sea_witch",
+          "saboteur",
+          "navigator",
+          "musketeer",
+          "quartermaster",
+          "ghostblade",
+          "surgeon",
+          "first_mate",
+          "swashbuckler",
+          "smuggler",
+          "captain",
+          "boarding_master",
+          "marine"
+        ]
+      },
+      "affixes": [
+        [
+          "status_accuracy",
+          "hp",
+          "initiative"
+        ],
+        [
+          "status_accuracy",
+          "hp",
+          "initiative",
+          "accuracy",
+          "status_resistance",
+          "attack"
+        ]
+      ],
+      "sets": [
+        "faction_humans",
+        "faction_cursed_mariners",
+        "faction_drowned",
+        "faction_sea_wraiths",
+        "tf_black_captain_s_regalia",
+        "tf_royal_marine_arsenal",
+        "tf_emerald_navigator",
+        "tf_ghosts_of_the_deep",
+        "tf_crimson_boarding_gear",
+        "tf_admiral_s_command",
+        "tf_cursed_buccaneer",
+        "tf_fortune_seeker",
+        "tf_silent_smuggler",
+        "tf_iron_harbor_defender",
+        "tf_tavern_duelist",
+        "tf_silver_merchant",
+        "tf_horizon_watch",
+        "tf_drowned_oath",
+        "tf_storm_rider",
+        "tf_broken_crown_scout",
+        "tf_sea_witch_s_fortune",
+        "tf_coral_guardian",
+        "tf_carved_anchor",
+        "tf_royal_charter",
+        "lightkeeper_relics",
+        "smuggler_prince_relics",
+        "crimson_admiral_relics",
+        "emerald_guardian_relics",
+        "governor_relics",
+        "hollow_captain_relics",
+        "leviathan_relics",
+        "drowned_king_relics",
+        "iron_commodore_relics",
+        "widow_blackwater_relics",
+        "kraken_relics",
+        "cursed_navigator_relics",
+        "tempest_wraith_relics",
+        "last_corsair_relics",
+        "blackwater_warden_relics",
+        "siege_freeport_set",
+        "crimson_tide_set",
+        "lost_emeraldbay_set",
+        "governors_last_stand_set",
+        "ghost_armada_set",
+        "hunt_leviathan_set",
+        "krakens_domain_set",
+        "drowned_kingdom_set",
+        "endless_horizon_set",
+        "privateer_warrant_set"
+      ]
+    },
+    "special_brass_compass": {
+      "id": "special_brass_compass",
+      "name": "Brass Navigator Compass Specialty",
+      "description": "Spyglass: telescoping antique brass spyglass with intricately engraved collar.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of telescoping antique brass spyglass with intricately engraved collar, neutral mid gray, no text",
+      "prompt": "One full telescoping antique brass spyglass with intricately engraved collar, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "off_hand"
+      ],
+      "requirements": {
+        "classes": [
+          "sea_witch",
+          "ghostblade",
+          "navigator",
+          "surgeon",
+          "quartermaster",
+          "treasure_hunter",
+          "smuggler",
+          "captain",
+          "first_mate",
+          "swashbuckler",
+          "buccaneer",
+          "privateer",
+          "boarding_master",
+          "marine",
+          "saboteur"
+        ]
+      },
+      "affixes": [
+        [
+          "status_accuracy",
+          "hp",
+          "initiative"
+        ],
+        [
+          "status_accuracy",
+          "hp",
+          "initiative",
+          "accuracy",
+          "status_resistance",
+          "attack"
+        ]
+      ],
+      "sets": [
+        "faction_humans",
+        "faction_cursed_mariners",
+        "faction_drowned",
+        "faction_sea_wraiths",
+        "tf_black_captain_s_regalia",
+        "tf_royal_marine_arsenal",
+        "tf_emerald_navigator",
+        "tf_ghosts_of_the_deep",
+        "tf_crimson_boarding_gear",
+        "tf_admiral_s_command",
+        "tf_cursed_buccaneer",
+        "tf_fortune_seeker",
+        "tf_silent_smuggler",
+        "tf_iron_harbor_defender",
+        "tf_tavern_duelist",
+        "tf_silver_merchant",
+        "tf_horizon_watch",
+        "tf_drowned_oath",
+        "tf_storm_rider",
+        "tf_broken_crown_scout",
+        "tf_sea_witch_s_fortune",
+        "tf_coral_guardian",
+        "tf_carved_anchor",
+        "tf_royal_charter",
+        "lightkeeper_relics",
+        "smuggler_prince_relics",
+        "crimson_admiral_relics",
+        "emerald_guardian_relics",
+        "governor_relics",
+        "hollow_captain_relics",
+        "leviathan_relics",
+        "drowned_king_relics",
+        "iron_commodore_relics",
+        "widow_blackwater_relics",
+        "kraken_relics",
+        "cursed_navigator_relics",
+        "tempest_wraith_relics",
+        "last_corsair_relics",
+        "blackwater_warden_relics",
+        "siege_freeport_set",
+        "crimson_tide_set",
+        "lost_emeraldbay_set",
+        "governors_last_stand_set",
+        "ghost_armada_set",
+        "hunt_leviathan_set",
+        "krakens_domain_set",
+        "drowned_kingdom_set",
+        "endless_horizon_set",
+        "privateer_warrant_set"
+      ]
+    },
+    "special_double_cutlass": {
+      "id": "special_double_cutlass",
+      "name": "Twin-Tide Cutlass Specialty",
+      "description": "Cutlass: curved maritime blade with brass hand guard and worn dark grip.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of curved maritime blade with brass hand guard and worn dark grip, neutral mid gray, no text",
+      "prompt": "One full curved maritime blade with brass hand guard and worn dark grip, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "main_hand",
+        "off_hand"
+      ],
+      "requirements": {
+        "classes": [
+          "captain",
+          "first_mate",
+          "swashbuckler",
+          "buccaneer",
+          "privateer",
+          "boarding_master",
+          "marine",
+          "ghostblade",
+          "treasure_hunter",
+          "saboteur",
+          "smuggler",
+          "navigator",
+          "surgeon",
+          "quartermaster",
+          "musketeer",
+          "sharpshooter"
+        ]
+      },
+      "slot_requirements": {
+        "off_hand": {
+          "classes": [
+            "captain",
+            "first_mate",
+            "swashbuckler",
+            "buccaneer",
+            "privateer",
+            "boarding_master",
+            "marine",
+            "ghostblade",
+            "treasure_hunter",
+            "saboteur",
+            "smuggler",
+            "navigator",
+            "surgeon",
+            "quartermaster",
+            "musketeer",
+            "sharpshooter"
+          ]
+        }
+      },
+      "sets": [
+        "faction_humans",
+        "faction_cursed_mariners",
+        "faction_drowned",
+        "faction_sea_wraiths",
+        "tf_black_captain_s_regalia",
+        "tf_royal_marine_arsenal",
+        "tf_emerald_navigator",
+        "tf_ghosts_of_the_deep",
+        "tf_crimson_boarding_gear",
+        "tf_admiral_s_command",
+        "tf_cursed_buccaneer",
+        "tf_fortune_seeker",
+        "tf_silent_smuggler",
+        "tf_iron_harbor_defender",
+        "tf_tavern_duelist",
+        "tf_silver_merchant",
+        "tf_horizon_watch",
+        "tf_drowned_oath",
+        "tf_storm_rider",
+        "tf_broken_crown_scout",
+        "tf_sea_witch_s_fortune",
+        "tf_coral_guardian",
+        "tf_carved_anchor",
+        "tf_royal_charter",
+        "lightkeeper_relics",
+        "smuggler_prince_relics",
+        "crimson_admiral_relics",
+        "emerald_guardian_relics",
+        "governor_relics",
+        "hollow_captain_relics",
+        "leviathan_relics",
+        "drowned_king_relics",
+        "iron_commodore_relics",
+        "widow_blackwater_relics",
+        "kraken_relics",
+        "cursed_navigator_relics",
+        "tempest_wraith_relics",
+        "last_corsair_relics",
+        "blackwater_warden_relics",
+        "siege_freeport_set",
+        "crimson_tide_set",
+        "lost_emeraldbay_set",
+        "governors_last_stand_set",
+        "ghost_armada_set",
+        "hunt_leviathan_set",
+        "krakens_domain_set",
+        "drowned_kingdom_set",
+        "endless_horizon_set",
+        "privateer_warrant_set"
+      ]
+    },
+    "special_cursed_sailcloth": {
+      "id": "special_cursed_sailcloth",
+      "name": "Cursed Sailcloth Specialty",
+      "description": "Occult Sailor Garb: weathered cloak and vest with bone, bead and shell motifs.",
+      "icon": "package",
+      "icon_prompt": "One centered emblem of weathered cloak and vest with bone, bead and shell motifs, neutral mid gray, no text",
+      "prompt": "One full weathered cloak and vest with bone, bead and shell motifs, centered on uniform neutral medium gray, no letters",
+      "slots": [
+        "body_armor"
+      ],
+      "requirements": {
+        "classes": [
+          "sea_witch",
+          "ghostblade",
+          "navigator",
+          "surgeon",
+          "quartermaster",
+          "treasure_hunter",
+          "smuggler",
+          "captain"
+        ]
+      },
+      "affixes": [
+        [
+          "status_accuracy",
+          "hp",
+          "initiative"
+        ],
+        [
+          "status_accuracy",
+          "hp",
+          "initiative",
+          "accuracy",
+          "status_resistance",
+          "attack"
+        ]
+      ],
+      "sets": [
+        "faction_humans",
+        "faction_cursed_mariners",
+        "faction_drowned",
+        "faction_sea_wraiths",
+        "tf_black_captain_s_regalia",
+        "tf_royal_marine_arsenal",
+        "tf_emerald_navigator",
+        "tf_ghosts_of_the_deep",
+        "tf_crimson_boarding_gear",
+        "tf_admiral_s_command",
+        "tf_cursed_buccaneer",
+        "tf_fortune_seeker",
+        "tf_silent_smuggler",
+        "tf_iron_harbor_defender",
+        "tf_tavern_duelist",
+        "tf_silver_merchant",
+        "tf_horizon_watch",
+        "tf_drowned_oath",
+        "tf_storm_rider",
+        "tf_broken_crown_scout",
+        "tf_sea_witch_s_fortune",
+        "tf_coral_guardian",
+        "tf_carved_anchor",
+        "tf_royal_charter",
+        "lightkeeper_relics",
+        "smuggler_prince_relics",
+        "crimson_admiral_relics",
+        "emerald_guardian_relics",
+        "governor_relics",
+        "hollow_captain_relics",
+        "leviathan_relics",
+        "drowned_king_relics",
+        "iron_commodore_relics",
+        "widow_blackwater_relics",
+        "kraken_relics",
+        "cursed_navigator_relics",
+        "tempest_wraith_relics",
+        "last_corsair_relics",
+        "blackwater_warden_relics",
+        "siege_freeport_set",
+        "crimson_tide_set",
+        "lost_emeraldbay_set",
+        "governors_last_stand_set",
+        "ghost_armada_set",
+        "hunt_leviathan_set",
+        "krakens_domain_set",
+        "drowned_kingdom_set",
+        "endless_horizon_set",
+        "privateer_warrant_set"
+      ]
+    }
+  },
+  "slot_requirements": {},
+  "slot_exclusions": {},
+  "enemy_equipment": {
+    "min_rank": 3,
+    "min_level": 24,
+    "base_items": 1,
+    "max_items": 4,
+    "levels_per_item": 35
+  }
+}

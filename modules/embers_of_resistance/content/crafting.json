@@ -1,0 +1,2106 @@
+{
+  "enabled": true,
+  "max_queue": 8,
+  "stations": {
+    "workshop": {
+      "id": "workshop",
+      "name": "Workshop",
+      "description": "A fictional game location for managing equipment.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Workshop, medium gray, no text, weapon, insignia or technical diagram",
+      "background_prompt": "Wide period 1940s workshop interior with closed cases and softly lit shelves, no actual technical detail or readable text."
+    },
+    "relief_exchange": {
+      "id": "relief_exchange",
+      "name": "Relief Exchange",
+      "description": "A fictional game location for managing equipment.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Relief Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "background_prompt": "Wide period 1940s workshop interior with closed cases and softly lit shelves, no actual technical detail or readable text."
+    },
+    "archive_workroom": {
+      "id": "archive_workroom",
+      "name": "Archive Workroom",
+      "description": "A fictional game location for managing equipment.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Archive Workroom, medium gray, no text, weapon, insignia or technical diagram",
+      "background_prompt": "Wide period 1940s workshop interior with closed cases and softly lit shelves, no actual technical detail or readable text."
+    }
+  },
+  "categories": {
+    "primary_equipment": {
+      "id": "primary_equipment",
+      "name": "Primary Equipment Exchange",
+      "description": "Acquire new compatible game items using abstract materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Primary Equipment, medium gray, no text, weapon, insignia or technical diagram"
+    },
+    "secondary_equipment": {
+      "id": "secondary_equipment",
+      "name": "Secondary Equipment Exchange",
+      "description": "Acquire new compatible game items using abstract materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Secondary Equipment, medium gray, no text, weapon, insignia or technical diagram"
+    },
+    "headwear": {
+      "id": "headwear",
+      "name": "Headwear Exchange",
+      "description": "Acquire new compatible game items using abstract materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Headwear, medium gray, no text, weapon, insignia or technical diagram"
+    },
+    "outerwear": {
+      "id": "outerwear",
+      "name": "Outerwear Exchange",
+      "description": "Acquire new compatible game items using abstract materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Outerwear, medium gray, no text, weapon, insignia or technical diagram"
+    },
+    "clothing": {
+      "id": "clothing",
+      "name": "Clothing Exchange",
+      "description": "Acquire new compatible game items using abstract materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Clothing, medium gray, no text, weapon, insignia or technical diagram"
+    },
+    "footwear": {
+      "id": "footwear",
+      "name": "Footwear Exchange",
+      "description": "Acquire new compatible game items using abstract materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Footwear, medium gray, no text, weapon, insignia or technical diagram"
+    },
+    "gloves": {
+      "id": "gloves",
+      "name": "Gloves Exchange",
+      "description": "Acquire new compatible game items using abstract materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Gloves, medium gray, no text, weapon, insignia or technical diagram"
+    },
+    "utility_belt": {
+      "id": "utility_belt",
+      "name": "Utility Belt Exchange",
+      "description": "Acquire new compatible game items using abstract materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Utility Belt, medium gray, no text, weapon, insignia or technical diagram"
+    },
+    "backpack": {
+      "id": "backpack",
+      "name": "Backpack Exchange",
+      "description": "Acquire new compatible game items using abstract materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Backpack, medium gray, no text, weapon, insignia or technical diagram"
+    },
+    "class_equipment": {
+      "id": "class_equipment",
+      "name": "Class Equipment Exchange",
+      "description": "Acquire new compatible game items using abstract materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Class Equipment, medium gray, no text, weapon, insignia or technical diagram"
+    },
+    "personal_keepsake": {
+      "id": "personal_keepsake",
+      "name": "Personal Keepsake Exchange",
+      "description": "Acquire new compatible game items using abstract materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Personal Keepsake, medium gray, no text, weapon, insignia or technical diagram"
+    },
+    "communication_equipment": {
+      "id": "communication_equipment",
+      "name": "Communication Equipment Exchange",
+      "description": "Acquire new compatible game items using abstract materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Communication Equipment, medium gray, no text, weapon, insignia or technical diagram"
+    },
+    "protective_equipment": {
+      "id": "protective_equipment",
+      "name": "Protective Equipment Exchange",
+      "description": "Acquire new compatible game items using abstract materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Protective Equipment, medium gray, no text, weapon, insignia or technical diagram"
+    },
+    "field_accessory": {
+      "id": "field_accessory",
+      "name": "Field Accessory Exchange",
+      "description": "Acquire new compatible game items using abstract materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Field Accessory, medium gray, no text, weapon, insignia or technical diagram"
+    }
+  },
+  "recipes": {
+    "embers_recipe_primary_equipment_0": {
+      "id": "embers_recipe_primary_equipment_0",
+      "name": "Standard Primary Equipment Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Standard Primary Equipment Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "workshop",
+      "category": "primary_equipment",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "cloth": 3,
+          "steel": 2
+        }
+      },
+      "duration": 0,
+      "unlocks": {
+        "min_level": 1
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "primary_equipment:field_medical_bag",
+          "primary_equipment:canvas_document_case",
+          "primary_equipment:travel_tool_bag",
+          "primary_equipment:leather_portfolio",
+          "primary_equipment:field_observation_case",
+          "primary_equipment:medical_supply_case"
+        ],
+        "rarity_weights": {
+          "1": 4,
+          "2": 2
+        },
+        "level": 1,
+        "amount": 1
+      }
+    },
+    "embers_recipe_primary_equipment_1": {
+      "id": "embers_recipe_primary_equipment_1",
+      "name": "Refined Primary Equipment Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Refined Primary Equipment Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "workshop",
+      "category": "primary_equipment",
+      "cost": {
+        "training": 17,
+        "promotion": 5,
+        "materials": {
+          "leather": 4,
+          "glass": 2
+        }
+      },
+      "duration": 20,
+      "unlocks": {
+        "min_level": 21
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "primary_equipment:field_medical_bag",
+          "primary_equipment:canvas_document_case",
+          "primary_equipment:travel_tool_bag",
+          "primary_equipment:leather_portfolio",
+          "primary_equipment:field_observation_case",
+          "primary_equipment:medical_supply_case"
+        ],
+        "rarity_weights": {
+          "2": 4,
+          "3": 2
+        },
+        "level": 19,
+        "amount": 1
+      }
+    },
+    "embers_recipe_primary_equipment_2": {
+      "id": "embers_recipe_primary_equipment_2",
+      "name": "Distinguished Primary Equipment Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Distinguished Primary Equipment Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "workshop",
+      "category": "primary_equipment",
+      "cost": {
+        "training": 26,
+        "promotion": 10,
+        "materials": {
+          "steel": 5,
+          "paper": 2
+        }
+      },
+      "duration": 40,
+      "unlocks": {
+        "min_level": 41
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "primary_equipment:field_medical_bag",
+          "primary_equipment:canvas_document_case",
+          "primary_equipment:travel_tool_bag",
+          "primary_equipment:leather_portfolio",
+          "primary_equipment:field_observation_case",
+          "primary_equipment:medical_supply_case"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 2
+        },
+        "level": 37,
+        "amount": 1
+      }
+    },
+    "embers_recipe_secondary_equipment_0": {
+      "id": "embers_recipe_secondary_equipment_0",
+      "name": "Standard Secondary Equipment Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Standard Secondary Equipment Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "relief_exchange",
+      "category": "secondary_equipment",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "leather": 3,
+          "glass": 2
+        }
+      },
+      "duration": 0,
+      "unlocks": {
+        "min_level": 1
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "secondary_equipment:pocket_notebook",
+          "secondary_equipment:small_satchel",
+          "secondary_equipment:leather_wallet",
+          "secondary_equipment:canvas_pouch",
+          "secondary_equipment:field_glasses_case",
+          "secondary_equipment:wooden_pencil_box"
+        ],
+        "rarity_weights": {
+          "1": 4,
+          "2": 2
+        },
+        "level": 1,
+        "amount": 1
+      }
+    },
+    "embers_recipe_secondary_equipment_1": {
+      "id": "embers_recipe_secondary_equipment_1",
+      "name": "Refined Secondary Equipment Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Refined Secondary Equipment Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "relief_exchange",
+      "category": "secondary_equipment",
+      "cost": {
+        "training": 17,
+        "promotion": 5,
+        "materials": {
+          "steel": 4,
+          "paper": 2
+        }
+      },
+      "duration": 20,
+      "unlocks": {
+        "min_level": 21
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "secondary_equipment:pocket_notebook",
+          "secondary_equipment:small_satchel",
+          "secondary_equipment:leather_wallet",
+          "secondary_equipment:canvas_pouch",
+          "secondary_equipment:field_glasses_case",
+          "secondary_equipment:wooden_pencil_box"
+        ],
+        "rarity_weights": {
+          "2": 4,
+          "3": 2
+        },
+        "level": 19,
+        "amount": 1
+      }
+    },
+    "embers_recipe_secondary_equipment_2": {
+      "id": "embers_recipe_secondary_equipment_2",
+      "name": "Distinguished Secondary Equipment Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Distinguished Secondary Equipment Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "relief_exchange",
+      "category": "secondary_equipment",
+      "cost": {
+        "training": 26,
+        "promotion": 10,
+        "materials": {
+          "glass": 5,
+          "wood": 2
+        }
+      },
+      "duration": 40,
+      "unlocks": {
+        "min_level": 41
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "secondary_equipment:pocket_notebook",
+          "secondary_equipment:small_satchel",
+          "secondary_equipment:leather_wallet",
+          "secondary_equipment:canvas_pouch",
+          "secondary_equipment:field_glasses_case",
+          "secondary_equipment:wooden_pencil_box"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 2
+        },
+        "level": 37,
+        "amount": 1
+      }
+    },
+    "embers_recipe_headwear_0": {
+      "id": "embers_recipe_headwear_0",
+      "name": "Standard Headwear Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Standard Headwear Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "archive_workroom",
+      "category": "headwear",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "steel": 3,
+          "paper": 2
+        }
+      },
+      "duration": 0,
+      "unlocks": {
+        "min_level": 1
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "headwear:wool_beret",
+          "headwear:felt_hat",
+          "headwear:knitted_cap",
+          "headwear:flat_cap",
+          "headwear:cotton_headscarf",
+          "headwear:winter_hood"
+        ],
+        "rarity_weights": {
+          "1": 4,
+          "2": 2
+        },
+        "level": 1,
+        "amount": 1
+      }
+    },
+    "embers_recipe_headwear_1": {
+      "id": "embers_recipe_headwear_1",
+      "name": "Refined Headwear Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Refined Headwear Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "archive_workroom",
+      "category": "headwear",
+      "cost": {
+        "training": 17,
+        "promotion": 5,
+        "materials": {
+          "glass": 4,
+          "wood": 2
+        }
+      },
+      "duration": 20,
+      "unlocks": {
+        "min_level": 21
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "headwear:wool_beret",
+          "headwear:felt_hat",
+          "headwear:knitted_cap",
+          "headwear:flat_cap",
+          "headwear:cotton_headscarf",
+          "headwear:winter_hood"
+        ],
+        "rarity_weights": {
+          "2": 4,
+          "3": 2
+        },
+        "level": 19,
+        "amount": 1
+      }
+    },
+    "embers_recipe_headwear_2": {
+      "id": "embers_recipe_headwear_2",
+      "name": "Distinguished Headwear Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Distinguished Headwear Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "archive_workroom",
+      "category": "headwear",
+      "cost": {
+        "training": 26,
+        "promotion": 10,
+        "materials": {
+          "paper": 5,
+          "medical_fabric": 2
+        }
+      },
+      "duration": 40,
+      "unlocks": {
+        "min_level": 41
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "headwear:wool_beret",
+          "headwear:felt_hat",
+          "headwear:knitted_cap",
+          "headwear:flat_cap",
+          "headwear:cotton_headscarf",
+          "headwear:winter_hood"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 2
+        },
+        "level": 37,
+        "amount": 1
+      }
+    },
+    "embers_recipe_outerwear_0": {
+      "id": "embers_recipe_outerwear_0",
+      "name": "Standard Outerwear Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Standard Outerwear Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "workshop",
+      "category": "outerwear",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "glass": 3,
+          "wood": 2
+        }
+      },
+      "duration": 0,
+      "unlocks": {
+        "min_level": 1
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "outerwear:wool_greatcoat",
+          "outerwear:canvas_field_jacket",
+          "outerwear:leather_work_jacket",
+          "outerwear:raincoat",
+          "outerwear:heavy_winter_coat",
+          "outerwear:wool_cardigan"
+        ],
+        "rarity_weights": {
+          "1": 4,
+          "2": 2
+        },
+        "level": 1,
+        "amount": 1
+      }
+    },
+    "embers_recipe_outerwear_1": {
+      "id": "embers_recipe_outerwear_1",
+      "name": "Refined Outerwear Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Refined Outerwear Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "workshop",
+      "category": "outerwear",
+      "cost": {
+        "training": 17,
+        "promotion": 5,
+        "materials": {
+          "paper": 4,
+          "medical_fabric": 2
+        }
+      },
+      "duration": 20,
+      "unlocks": {
+        "min_level": 21
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "outerwear:wool_greatcoat",
+          "outerwear:canvas_field_jacket",
+          "outerwear:leather_work_jacket",
+          "outerwear:raincoat",
+          "outerwear:heavy_winter_coat",
+          "outerwear:wool_cardigan"
+        ],
+        "rarity_weights": {
+          "2": 4,
+          "3": 2
+        },
+        "level": 19,
+        "amount": 1
+      }
+    },
+    "embers_recipe_outerwear_2": {
+      "id": "embers_recipe_outerwear_2",
+      "name": "Distinguished Outerwear Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Distinguished Outerwear Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "workshop",
+      "category": "outerwear",
+      "cost": {
+        "training": 26,
+        "promotion": 10,
+        "materials": {
+          "wood": 5,
+          "mechanical_parts": 2
+        }
+      },
+      "duration": 40,
+      "unlocks": {
+        "min_level": 41
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "outerwear:wool_greatcoat",
+          "outerwear:canvas_field_jacket",
+          "outerwear:leather_work_jacket",
+          "outerwear:raincoat",
+          "outerwear:heavy_winter_coat",
+          "outerwear:wool_cardigan"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 2
+        },
+        "level": 37,
+        "amount": 1
+      }
+    },
+    "embers_recipe_clothing_0": {
+      "id": "embers_recipe_clothing_0",
+      "name": "Standard Clothing Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Standard Clothing Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "relief_exchange",
+      "category": "clothing",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "paper": 3,
+          "medical_fabric": 2
+        }
+      },
+      "duration": 0,
+      "unlocks": {
+        "min_level": 1
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "clothing:cotton_shirt",
+          "clothing:wool_trousers",
+          "clothing:plain_work_dress",
+          "clothing:linen_blouse",
+          "clothing:knitted_pullover",
+          "clothing:work_overalls"
+        ],
+        "rarity_weights": {
+          "1": 4,
+          "2": 2
+        },
+        "level": 1,
+        "amount": 1
+      }
+    },
+    "embers_recipe_clothing_1": {
+      "id": "embers_recipe_clothing_1",
+      "name": "Refined Clothing Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Refined Clothing Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "relief_exchange",
+      "category": "clothing",
+      "cost": {
+        "training": 17,
+        "promotion": 5,
+        "materials": {
+          "wood": 4,
+          "mechanical_parts": 2
+        }
+      },
+      "duration": 20,
+      "unlocks": {
+        "min_level": 21
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "clothing:cotton_shirt",
+          "clothing:wool_trousers",
+          "clothing:plain_work_dress",
+          "clothing:linen_blouse",
+          "clothing:knitted_pullover",
+          "clothing:work_overalls"
+        ],
+        "rarity_weights": {
+          "2": 4,
+          "3": 2
+        },
+        "level": 19,
+        "amount": 1
+      }
+    },
+    "embers_recipe_clothing_2": {
+      "id": "embers_recipe_clothing_2",
+      "name": "Distinguished Clothing Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Distinguished Clothing Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "relief_exchange",
+      "category": "clothing",
+      "cost": {
+        "training": 26,
+        "promotion": 10,
+        "materials": {
+          "medical_fabric": 5,
+          "radio_parts": 2
+        }
+      },
+      "duration": 40,
+      "unlocks": {
+        "min_level": 41
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "clothing:cotton_shirt",
+          "clothing:wool_trousers",
+          "clothing:plain_work_dress",
+          "clothing:linen_blouse",
+          "clothing:knitted_pullover",
+          "clothing:work_overalls"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 2
+        },
+        "level": 37,
+        "amount": 1
+      }
+    },
+    "embers_recipe_footwear_0": {
+      "id": "embers_recipe_footwear_0",
+      "name": "Standard Footwear Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Standard Footwear Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "archive_workroom",
+      "category": "footwear",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "wood": 3,
+          "mechanical_parts": 2
+        }
+      },
+      "duration": 0,
+      "unlocks": {
+        "min_level": 1
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "footwear:leather_boots",
+          "footwear:lace_up_shoes",
+          "footwear:work_boots",
+          "footwear:walking_shoes",
+          "footwear:wool_lined_boots",
+          "footwear:canvas_shoes"
+        ],
+        "rarity_weights": {
+          "1": 4,
+          "2": 2
+        },
+        "level": 1,
+        "amount": 1
+      }
+    },
+    "embers_recipe_footwear_1": {
+      "id": "embers_recipe_footwear_1",
+      "name": "Refined Footwear Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Refined Footwear Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "archive_workroom",
+      "category": "footwear",
+      "cost": {
+        "training": 17,
+        "promotion": 5,
+        "materials": {
+          "medical_fabric": 4,
+          "radio_parts": 2
+        }
+      },
+      "duration": 20,
+      "unlocks": {
+        "min_level": 21
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "footwear:leather_boots",
+          "footwear:lace_up_shoes",
+          "footwear:work_boots",
+          "footwear:walking_shoes",
+          "footwear:wool_lined_boots",
+          "footwear:canvas_shoes"
+        ],
+        "rarity_weights": {
+          "2": 4,
+          "3": 2
+        },
+        "level": 19,
+        "amount": 1
+      }
+    },
+    "embers_recipe_footwear_2": {
+      "id": "embers_recipe_footwear_2",
+      "name": "Distinguished Footwear Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Distinguished Footwear Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "archive_workroom",
+      "category": "footwear",
+      "cost": {
+        "training": 26,
+        "promotion": 10,
+        "materials": {
+          "mechanical_parts": 5,
+          "archival_paper": 2
+        }
+      },
+      "duration": 40,
+      "unlocks": {
+        "min_level": 41
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "footwear:leather_boots",
+          "footwear:lace_up_shoes",
+          "footwear:work_boots",
+          "footwear:walking_shoes",
+          "footwear:wool_lined_boots",
+          "footwear:canvas_shoes"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 2
+        },
+        "level": 37,
+        "amount": 1
+      }
+    },
+    "embers_recipe_gloves_0": {
+      "id": "embers_recipe_gloves_0",
+      "name": "Standard Gloves Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Standard Gloves Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "workshop",
+      "category": "gloves",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "medical_fabric": 3,
+          "radio_parts": 2
+        }
+      },
+      "duration": 0,
+      "unlocks": {
+        "min_level": 1
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "gloves:leather_gloves",
+          "gloves:wool_mittens",
+          "gloves:canvas_work_gloves",
+          "gloves:lined_winter_gloves",
+          "gloves:soft_cotton_gloves",
+          "gloves:handmade_mittens"
+        ],
+        "rarity_weights": {
+          "1": 4,
+          "2": 2
+        },
+        "level": 1,
+        "amount": 1
+      }
+    },
+    "embers_recipe_gloves_1": {
+      "id": "embers_recipe_gloves_1",
+      "name": "Refined Gloves Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Refined Gloves Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "workshop",
+      "category": "gloves",
+      "cost": {
+        "training": 17,
+        "promotion": 5,
+        "materials": {
+          "mechanical_parts": 4,
+          "archival_paper": 2
+        }
+      },
+      "duration": 20,
+      "unlocks": {
+        "min_level": 21
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "gloves:leather_gloves",
+          "gloves:wool_mittens",
+          "gloves:canvas_work_gloves",
+          "gloves:lined_winter_gloves",
+          "gloves:soft_cotton_gloves",
+          "gloves:handmade_mittens"
+        ],
+        "rarity_weights": {
+          "2": 4,
+          "3": 2
+        },
+        "level": 19,
+        "amount": 1
+      }
+    },
+    "embers_recipe_gloves_2": {
+      "id": "embers_recipe_gloves_2",
+      "name": "Distinguished Gloves Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Distinguished Gloves Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "workshop",
+      "category": "gloves",
+      "cost": {
+        "training": 26,
+        "promotion": 10,
+        "materials": {
+          "radio_parts": 5,
+          "brass": 2
+        }
+      },
+      "duration": 40,
+      "unlocks": {
+        "min_level": 41
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "gloves:leather_gloves",
+          "gloves:wool_mittens",
+          "gloves:canvas_work_gloves",
+          "gloves:lined_winter_gloves",
+          "gloves:soft_cotton_gloves",
+          "gloves:handmade_mittens"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 2
+        },
+        "level": 37,
+        "amount": 1
+      }
+    },
+    "embers_recipe_utility_belt_0": {
+      "id": "embers_recipe_utility_belt_0",
+      "name": "Standard Utility Belt Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Standard Utility Belt Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "relief_exchange",
+      "category": "utility_belt",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "mechanical_parts": 3,
+          "archival_paper": 2
+        }
+      },
+      "duration": 0,
+      "unlocks": {
+        "min_level": 1
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "utility_belt:canvas_belt",
+          "utility_belt:leather_belt",
+          "utility_belt:workshop_belt",
+          "utility_belt:travel_belt",
+          "utility_belt:supply_belt",
+          "utility_belt:cloth_sash"
+        ],
+        "rarity_weights": {
+          "1": 4,
+          "2": 2
+        },
+        "level": 1,
+        "amount": 1
+      }
+    },
+    "embers_recipe_utility_belt_1": {
+      "id": "embers_recipe_utility_belt_1",
+      "name": "Refined Utility Belt Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Refined Utility Belt Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "relief_exchange",
+      "category": "utility_belt",
+      "cost": {
+        "training": 17,
+        "promotion": 5,
+        "materials": {
+          "radio_parts": 4,
+          "brass": 2
+        }
+      },
+      "duration": 20,
+      "unlocks": {
+        "min_level": 21
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "utility_belt:canvas_belt",
+          "utility_belt:leather_belt",
+          "utility_belt:workshop_belt",
+          "utility_belt:travel_belt",
+          "utility_belt:supply_belt",
+          "utility_belt:cloth_sash"
+        ],
+        "rarity_weights": {
+          "2": 4,
+          "3": 2
+        },
+        "level": 19,
+        "amount": 1
+      }
+    },
+    "embers_recipe_utility_belt_2": {
+      "id": "embers_recipe_utility_belt_2",
+      "name": "Distinguished Utility Belt Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Distinguished Utility Belt Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "relief_exchange",
+      "category": "utility_belt",
+      "cost": {
+        "training": 26,
+        "promotion": 10,
+        "materials": {
+          "archival_paper": 5,
+          "rubber": 2
+        }
+      },
+      "duration": 40,
+      "unlocks": {
+        "min_level": 41
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "utility_belt:canvas_belt",
+          "utility_belt:leather_belt",
+          "utility_belt:workshop_belt",
+          "utility_belt:travel_belt",
+          "utility_belt:supply_belt",
+          "utility_belt:cloth_sash"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 2
+        },
+        "level": 37,
+        "amount": 1
+      }
+    },
+    "embers_recipe_backpack_0": {
+      "id": "embers_recipe_backpack_0",
+      "name": "Standard Backpack Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Standard Backpack Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "archive_workroom",
+      "category": "backpack",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "radio_parts": 3,
+          "brass": 2
+        }
+      },
+      "duration": 0,
+      "unlocks": {
+        "min_level": 1
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "backpack:canvas_rucksack",
+          "backpack:leather_knapsack",
+          "backpack:relief_backpack",
+          "backpack:travel_rucksack",
+          "backpack:wool_lined_pack",
+          "backpack:field_supply_pack"
+        ],
+        "rarity_weights": {
+          "1": 4,
+          "2": 2
+        },
+        "level": 1,
+        "amount": 1
+      }
+    },
+    "embers_recipe_backpack_1": {
+      "id": "embers_recipe_backpack_1",
+      "name": "Refined Backpack Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Refined Backpack Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "archive_workroom",
+      "category": "backpack",
+      "cost": {
+        "training": 17,
+        "promotion": 5,
+        "materials": {
+          "archival_paper": 4,
+          "rubber": 2
+        }
+      },
+      "duration": 20,
+      "unlocks": {
+        "min_level": 21
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "backpack:canvas_rucksack",
+          "backpack:leather_knapsack",
+          "backpack:relief_backpack",
+          "backpack:travel_rucksack",
+          "backpack:wool_lined_pack",
+          "backpack:field_supply_pack"
+        ],
+        "rarity_weights": {
+          "2": 4,
+          "3": 2
+        },
+        "level": 19,
+        "amount": 1
+      }
+    },
+    "embers_recipe_backpack_2": {
+      "id": "embers_recipe_backpack_2",
+      "name": "Distinguished Backpack Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Distinguished Backpack Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "archive_workroom",
+      "category": "backpack",
+      "cost": {
+        "training": 26,
+        "promotion": 10,
+        "materials": {
+          "brass": 5,
+          "cloth": 2
+        }
+      },
+      "duration": 40,
+      "unlocks": {
+        "min_level": 41
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "backpack:canvas_rucksack",
+          "backpack:leather_knapsack",
+          "backpack:relief_backpack",
+          "backpack:travel_rucksack",
+          "backpack:wool_lined_pack",
+          "backpack:field_supply_pack"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 2
+        },
+        "level": 37,
+        "amount": 1
+      }
+    },
+    "embers_recipe_class_equipment_0": {
+      "id": "embers_recipe_class_equipment_0",
+      "name": "Standard Class Equipment Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Standard Class Equipment Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "workshop",
+      "category": "class_equipment",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "archival_paper": 3,
+          "rubber": 2
+        }
+      },
+      "duration": 0,
+      "unlocks": {
+        "min_level": 1
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "class_equipment:doctor_s_case",
+          "class_equipment:teacher_s_notebook",
+          "class_equipment:reporter_s_camera",
+          "class_equipment:mechanic_s_tool_roll",
+          "class_equipment:clerk_s_ledger",
+          "class_equipment:diplomat_s_folder"
+        ],
+        "rarity_weights": {
+          "1": 4,
+          "2": 2
+        },
+        "level": 1,
+        "amount": 1
+      }
+    },
+    "embers_recipe_class_equipment_1": {
+      "id": "embers_recipe_class_equipment_1",
+      "name": "Refined Class Equipment Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Refined Class Equipment Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "workshop",
+      "category": "class_equipment",
+      "cost": {
+        "training": 17,
+        "promotion": 5,
+        "materials": {
+          "brass": 4,
+          "cloth": 2
+        }
+      },
+      "duration": 20,
+      "unlocks": {
+        "min_level": 21
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "class_equipment:doctor_s_case",
+          "class_equipment:teacher_s_notebook",
+          "class_equipment:reporter_s_camera",
+          "class_equipment:mechanic_s_tool_roll",
+          "class_equipment:clerk_s_ledger",
+          "class_equipment:diplomat_s_folder"
+        ],
+        "rarity_weights": {
+          "2": 4,
+          "3": 2
+        },
+        "level": 19,
+        "amount": 1
+      }
+    },
+    "embers_recipe_class_equipment_2": {
+      "id": "embers_recipe_class_equipment_2",
+      "name": "Distinguished Class Equipment Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Distinguished Class Equipment Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "workshop",
+      "category": "class_equipment",
+      "cost": {
+        "training": 26,
+        "promotion": 10,
+        "materials": {
+          "rubber": 5,
+          "leather": 2
+        }
+      },
+      "duration": 40,
+      "unlocks": {
+        "min_level": 41
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "class_equipment:doctor_s_case",
+          "class_equipment:teacher_s_notebook",
+          "class_equipment:reporter_s_camera",
+          "class_equipment:mechanic_s_tool_roll",
+          "class_equipment:clerk_s_ledger",
+          "class_equipment:diplomat_s_folder"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 2
+        },
+        "level": 37,
+        "amount": 1
+      }
+    },
+    "embers_recipe_personal_keepsake_0": {
+      "id": "embers_recipe_personal_keepsake_0",
+      "name": "Standard Personal Keepsake Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Standard Personal Keepsake Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "relief_exchange",
+      "category": "personal_keepsake",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "brass": 3,
+          "cloth": 2
+        }
+      },
+      "duration": 0,
+      "unlocks": {
+        "min_level": 1
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "personal_keepsake:family_photograph",
+          "personal_keepsake:old_letter",
+          "personal_keepsake:pocket_watch",
+          "personal_keepsake:wedding_ring",
+          "personal_keepsake:childhood_memento",
+          "personal_keepsake:personal_diary"
+        ],
+        "rarity_weights": {
+          "1": 4,
+          "2": 2
+        },
+        "level": 1,
+        "amount": 1
+      }
+    },
+    "embers_recipe_personal_keepsake_1": {
+      "id": "embers_recipe_personal_keepsake_1",
+      "name": "Refined Personal Keepsake Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Refined Personal Keepsake Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "relief_exchange",
+      "category": "personal_keepsake",
+      "cost": {
+        "training": 17,
+        "promotion": 5,
+        "materials": {
+          "rubber": 4,
+          "leather": 2
+        }
+      },
+      "duration": 20,
+      "unlocks": {
+        "min_level": 21
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "personal_keepsake:family_photograph",
+          "personal_keepsake:old_letter",
+          "personal_keepsake:pocket_watch",
+          "personal_keepsake:wedding_ring",
+          "personal_keepsake:childhood_memento",
+          "personal_keepsake:personal_diary"
+        ],
+        "rarity_weights": {
+          "2": 4,
+          "3": 2
+        },
+        "level": 19,
+        "amount": 1
+      }
+    },
+    "embers_recipe_personal_keepsake_2": {
+      "id": "embers_recipe_personal_keepsake_2",
+      "name": "Distinguished Personal Keepsake Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Distinguished Personal Keepsake Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "relief_exchange",
+      "category": "personal_keepsake",
+      "cost": {
+        "training": 26,
+        "promotion": 10,
+        "materials": {
+          "cloth": 5,
+          "steel": 2
+        }
+      },
+      "duration": 40,
+      "unlocks": {
+        "min_level": 41
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "personal_keepsake:family_photograph",
+          "personal_keepsake:old_letter",
+          "personal_keepsake:pocket_watch",
+          "personal_keepsake:wedding_ring",
+          "personal_keepsake:childhood_memento",
+          "personal_keepsake:personal_diary"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 2
+        },
+        "level": 37,
+        "amount": 1
+      }
+    },
+    "embers_recipe_communication_equipment_0": {
+      "id": "embers_recipe_communication_equipment_0",
+      "name": "Standard Communication Equipment Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Standard Communication Equipment Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "archive_workroom",
+      "category": "communication_equipment",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "rubber": 3,
+          "leather": 2
+        }
+      },
+      "duration": 0,
+      "unlocks": {
+        "min_level": 1
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "communication_equipment:period_radio_case",
+          "communication_equipment:message_notebook",
+          "communication_equipment:headphone_case",
+          "communication_equipment:closed_receiver_case",
+          "communication_equipment:paper_dispatch_folder",
+          "communication_equipment:desk_telephone"
+        ],
+        "rarity_weights": {
+          "1": 4,
+          "2": 2
+        },
+        "level": 1,
+        "amount": 1
+      }
+    },
+    "embers_recipe_communication_equipment_1": {
+      "id": "embers_recipe_communication_equipment_1",
+      "name": "Refined Communication Equipment Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Refined Communication Equipment Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "archive_workroom",
+      "category": "communication_equipment",
+      "cost": {
+        "training": 17,
+        "promotion": 5,
+        "materials": {
+          "cloth": 4,
+          "steel": 2
+        }
+      },
+      "duration": 20,
+      "unlocks": {
+        "min_level": 21
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "communication_equipment:period_radio_case",
+          "communication_equipment:message_notebook",
+          "communication_equipment:headphone_case",
+          "communication_equipment:closed_receiver_case",
+          "communication_equipment:paper_dispatch_folder",
+          "communication_equipment:desk_telephone"
+        ],
+        "rarity_weights": {
+          "2": 4,
+          "3": 2
+        },
+        "level": 19,
+        "amount": 1
+      }
+    },
+    "embers_recipe_communication_equipment_2": {
+      "id": "embers_recipe_communication_equipment_2",
+      "name": "Distinguished Communication Equipment Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Distinguished Communication Equipment Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "archive_workroom",
+      "category": "communication_equipment",
+      "cost": {
+        "training": 26,
+        "promotion": 10,
+        "materials": {
+          "leather": 5,
+          "glass": 2
+        }
+      },
+      "duration": 40,
+      "unlocks": {
+        "min_level": 41
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "communication_equipment:period_radio_case",
+          "communication_equipment:message_notebook",
+          "communication_equipment:headphone_case",
+          "communication_equipment:closed_receiver_case",
+          "communication_equipment:paper_dispatch_folder",
+          "communication_equipment:desk_telephone"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 2
+        },
+        "level": 37,
+        "amount": 1
+      }
+    },
+    "embers_recipe_protective_equipment_0": {
+      "id": "embers_recipe_protective_equipment_0",
+      "name": "Standard Protective Equipment Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Standard Protective Equipment Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "workshop",
+      "category": "protective_equipment",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "cloth": 3,
+          "steel": 2
+        }
+      },
+      "duration": 0,
+      "unlocks": {
+        "min_level": 1
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "protective_equipment:protective_work_apron",
+          "protective_equipment:heavy_wool_blanket",
+          "protective_equipment:weather_lining",
+          "protective_equipment:padded_shoulder_wrap",
+          "protective_equipment:canvas_cover",
+          "protective_equipment:warm_scarf"
+        ],
+        "rarity_weights": {
+          "1": 4,
+          "2": 2
+        },
+        "level": 1,
+        "amount": 1
+      }
+    },
+    "embers_recipe_protective_equipment_1": {
+      "id": "embers_recipe_protective_equipment_1",
+      "name": "Refined Protective Equipment Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Refined Protective Equipment Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "workshop",
+      "category": "protective_equipment",
+      "cost": {
+        "training": 17,
+        "promotion": 5,
+        "materials": {
+          "leather": 4,
+          "glass": 2
+        }
+      },
+      "duration": 20,
+      "unlocks": {
+        "min_level": 21
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "protective_equipment:protective_work_apron",
+          "protective_equipment:heavy_wool_blanket",
+          "protective_equipment:weather_lining",
+          "protective_equipment:padded_shoulder_wrap",
+          "protective_equipment:canvas_cover",
+          "protective_equipment:warm_scarf"
+        ],
+        "rarity_weights": {
+          "2": 4,
+          "3": 2
+        },
+        "level": 19,
+        "amount": 1
+      }
+    },
+    "embers_recipe_protective_equipment_2": {
+      "id": "embers_recipe_protective_equipment_2",
+      "name": "Distinguished Protective Equipment Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Distinguished Protective Equipment Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "workshop",
+      "category": "protective_equipment",
+      "cost": {
+        "training": 26,
+        "promotion": 10,
+        "materials": {
+          "steel": 5,
+          "paper": 2
+        }
+      },
+      "duration": 40,
+      "unlocks": {
+        "min_level": 41
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "protective_equipment:protective_work_apron",
+          "protective_equipment:heavy_wool_blanket",
+          "protective_equipment:weather_lining",
+          "protective_equipment:padded_shoulder_wrap",
+          "protective_equipment:canvas_cover",
+          "protective_equipment:warm_scarf"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 2
+        },
+        "level": 37,
+        "amount": 1
+      }
+    },
+    "embers_recipe_field_accessory_0": {
+      "id": "embers_recipe_field_accessory_0",
+      "name": "Standard Field Accessory Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Standard Field Accessory Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "relief_exchange",
+      "category": "field_accessory",
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "leather": 3,
+          "glass": 2
+        }
+      },
+      "duration": 0,
+      "unlocks": {
+        "min_level": 1
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "field_accessory:period_binoculars",
+          "field_accessory:hand_torch",
+          "field_accessory:mechanical_wristwatch",
+          "field_accessory:folded_map",
+          "field_accessory:enamel_canteen",
+          "field_accessory:reading_spectacles"
+        ],
+        "rarity_weights": {
+          "1": 4,
+          "2": 2
+        },
+        "level": 1,
+        "amount": 1
+      }
+    },
+    "embers_recipe_field_accessory_1": {
+      "id": "embers_recipe_field_accessory_1",
+      "name": "Refined Field Accessory Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Refined Field Accessory Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "relief_exchange",
+      "category": "field_accessory",
+      "cost": {
+        "training": 17,
+        "promotion": 5,
+        "materials": {
+          "steel": 4,
+          "paper": 2
+        }
+      },
+      "duration": 20,
+      "unlocks": {
+        "min_level": 21
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "field_accessory:period_binoculars",
+          "field_accessory:hand_torch",
+          "field_accessory:mechanical_wristwatch",
+          "field_accessory:folded_map",
+          "field_accessory:enamel_canteen",
+          "field_accessory:reading_spectacles"
+        ],
+        "rarity_weights": {
+          "2": 4,
+          "3": 2
+        },
+        "level": 19,
+        "amount": 1
+      }
+    },
+    "embers_recipe_field_accessory_2": {
+      "id": "embers_recipe_field_accessory_2",
+      "name": "Distinguished Field Accessory Exchange",
+      "description": "Acquire one fictional item using compatible game materials.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Distinguished Field Accessory Exchange, medium gray, no text, weapon, insignia or technical diagram",
+      "station": "relief_exchange",
+      "category": "field_accessory",
+      "cost": {
+        "training": 26,
+        "promotion": 10,
+        "materials": {
+          "glass": 5,
+          "wood": 2
+        }
+      },
+      "duration": 40,
+      "unlocks": {
+        "min_level": 41
+      },
+      "result": {
+        "kind": "gear",
+        "base_ids": [
+          "field_accessory:period_binoculars",
+          "field_accessory:hand_torch",
+          "field_accessory:mechanical_wristwatch",
+          "field_accessory:folded_map",
+          "field_accessory:enamel_canteen",
+          "field_accessory:reading_spectacles"
+        ],
+        "rarity_weights": {
+          "3": 4,
+          "4": 2
+        },
+        "level": 37,
+        "amount": 1
+      }
+    }
+  },
+  "socket_types": {
+    "focus": {
+      "id": "focus",
+      "name": "Focus Adjustment",
+      "description": "A bounded fictional augmentation receptacle.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of focus adjustment, medium gray, no text, weapon, insignia or technical diagram",
+      "removable": true,
+      "return_component": true,
+      "install_cost": {
+        "training": 1,
+        "promotion": 0,
+        "materials": {}
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      }
+    },
+    "balance": {
+      "id": "balance",
+      "name": "Balance Adjustment",
+      "description": "A bounded fictional augmentation receptacle.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of balance adjustment, medium gray, no text, weapon, insignia or technical diagram",
+      "removable": true,
+      "return_component": true,
+      "install_cost": {
+        "training": 1,
+        "promotion": 0,
+        "materials": {}
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      }
+    },
+    "reserve": {
+      "id": "reserve",
+      "name": "Reserve Adjustment",
+      "description": "A bounded fictional augmentation receptacle.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of reserve adjustment, medium gray, no text, weapon, insignia or technical diagram",
+      "removable": true,
+      "return_component": true,
+      "install_cost": {
+        "training": 1,
+        "promotion": 0,
+        "materials": {}
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      }
+    }
+  },
+  "components": {
+    "cloth": {
+      "id": "cloth",
+      "name": "Cloth",
+      "description": "A small optional abstract game enhancement.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Cloth, medium gray, no text, weapon, insignia or technical diagram",
+      "type": "focus",
+      "material_id": "cloth",
+      "rarity": 2,
+      "bonuses": {
+        "accuracy": 0.006
+      }
+    },
+    "leather": {
+      "id": "leather",
+      "name": "Leather",
+      "description": "A small optional abstract game enhancement.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Leather, medium gray, no text, weapon, insignia or technical diagram",
+      "type": "balance",
+      "material_id": "leather",
+      "rarity": 3,
+      "bonuses": {
+        "evasion": 0.006
+      }
+    },
+    "steel": {
+      "id": "steel",
+      "name": "Steel",
+      "description": "A small optional abstract game enhancement.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Steel, medium gray, no text, weapon, insignia or technical diagram",
+      "type": "reserve",
+      "material_id": "steel",
+      "rarity": 4,
+      "bonuses": {
+        "status_accuracy": 0.006
+      }
+    },
+    "glass": {
+      "id": "glass",
+      "name": "Glass",
+      "description": "A small optional abstract game enhancement.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Glass, medium gray, no text, weapon, insignia or technical diagram",
+      "type": "focus",
+      "material_id": "glass",
+      "rarity": 5,
+      "bonuses": {
+        "status_resistance": 0.006
+      }
+    },
+    "paper": {
+      "id": "paper",
+      "name": "Paper",
+      "description": "A small optional abstract game enhancement.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Paper, medium gray, no text, weapon, insignia or technical diagram",
+      "type": "balance",
+      "material_id": "paper",
+      "rarity": 2,
+      "bonuses": {
+        "defense": 1.5
+      }
+    },
+    "wood": {
+      "id": "wood",
+      "name": "Wood",
+      "description": "A small optional abstract game enhancement.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Wood, medium gray, no text, weapon, insignia or technical diagram",
+      "type": "reserve",
+      "material_id": "wood",
+      "rarity": 3,
+      "bonuses": {
+        "attack": 1.5
+      }
+    },
+    "medical_fabric": {
+      "id": "medical_fabric",
+      "name": "Medical Fabric",
+      "description": "A small optional abstract game enhancement.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Medical Fabric, medium gray, no text, weapon, insignia or technical diagram",
+      "type": "focus",
+      "material_id": "medical_fabric",
+      "rarity": 4,
+      "bonuses": {
+        "accuracy": 0.006
+      }
+    },
+    "mechanical_parts": {
+      "id": "mechanical_parts",
+      "name": "Mechanical Parts",
+      "description": "A small optional abstract game enhancement.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Mechanical Parts, medium gray, no text, weapon, insignia or technical diagram",
+      "type": "balance",
+      "material_id": "mechanical_parts",
+      "rarity": 5,
+      "bonuses": {
+        "evasion": 0.006
+      }
+    },
+    "radio_parts": {
+      "id": "radio_parts",
+      "name": "Radio Parts",
+      "description": "A small optional abstract game enhancement.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Radio Parts, medium gray, no text, weapon, insignia or technical diagram",
+      "type": "reserve",
+      "material_id": "radio_parts",
+      "rarity": 2,
+      "bonuses": {
+        "status_accuracy": 0.006
+      }
+    }
+  },
+  "enchantments": {
+    "resolve_reserve": {
+      "id": "resolve_reserve",
+      "name": "Resolve Reserve",
+      "description": "A bounded abstract game enhancement, not supernatural.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Resolve Reserve, medium gray, no text, weapon, insignia or technical diagram",
+      "rarity": 3,
+      "max_level": 1,
+      "bonuses": {
+        "resource_regen:resolve": 1
+      },
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "mechanical_parts": 2,
+          "cloth": 1
+        }
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "removable": true,
+      "remove_refund": 0
+    },
+    "focus_reserve": {
+      "id": "focus_reserve",
+      "name": "Focus Reserve",
+      "description": "A bounded abstract game enhancement, not supernatural.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Focus Reserve, medium gray, no text, weapon, insignia or technical diagram",
+      "rarity": 3,
+      "max_level": 1,
+      "bonuses": {
+        "resource_start:focus": 1
+      },
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "mechanical_parts": 2,
+          "cloth": 1
+        }
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "removable": true,
+      "remove_refund": 0
+    },
+    "stamina_reserve": {
+      "id": "stamina_reserve",
+      "name": "Stamina Reserve",
+      "description": "A bounded abstract game enhancement, not supernatural.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Stamina Reserve, medium gray, no text, weapon, insignia or technical diagram",
+      "rarity": 3,
+      "max_level": 1,
+      "bonuses": {
+        "resource_start:stamina": 1
+      },
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "mechanical_parts": 2,
+          "cloth": 1
+        }
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "removable": true,
+      "remove_refund": 0
+    },
+    "steady_readiness": {
+      "id": "steady_readiness",
+      "name": "Steady Readiness",
+      "description": "A bounded abstract game enhancement, not supernatural.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Steady Readiness, medium gray, no text, weapon, insignia or technical diagram",
+      "rarity": 3,
+      "max_level": 2,
+      "bonuses": {
+        "evasion": 0.007
+      },
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "mechanical_parts": 2,
+          "cloth": 1
+        }
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "removable": true,
+      "remove_refund": 0
+    },
+    "shared_expertise": {
+      "id": "shared_expertise",
+      "name": "Shared Expertise",
+      "description": "A bounded abstract game enhancement, not supernatural.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Shared Expertise, medium gray, no text, weapon, insignia or technical diagram",
+      "rarity": 3,
+      "max_level": 2,
+      "bonuses": {
+        "status_accuracy": 0.007
+      },
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "mechanical_parts": 2,
+          "cloth": 1
+        }
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "removable": true,
+      "remove_refund": 0
+    },
+    "personal_support": {
+      "id": "personal_support",
+      "name": "Personal Support",
+      "description": "A bounded abstract game enhancement, not supernatural.",
+      "icon_prompt": "Single centered invented period 1940s brass-and-paper emblem of Personal Support, medium gray, no text, weapon, insignia or technical diagram",
+      "rarity": 3,
+      "max_level": 2,
+      "bonuses": {
+        "accuracy": 0.007
+      },
+      "cost": {
+        "training": 8,
+        "promotion": 0,
+        "materials": {
+          "mechanical_parts": 2,
+          "cloth": 1
+        }
+      },
+      "remove_cost": {
+        "training": 2,
+        "promotion": 0,
+        "materials": {}
+      },
+      "removable": true,
+      "remove_refund": 0
+    }
+  },
+  "socket_rules": [
+    {
+      "min_rarity": 2,
+      "types": [
+        "focus"
+      ]
+    },
+    {
+      "min_rarity": 4,
+      "types": [
+        "focus",
+        "balance"
+      ]
+    },
+    {
+      "min_rarity": 6,
+      "types": [
+        "focus",
+        "balance",
+        "reserve"
+      ]
+    }
+  ],
+  "enchant_limit": 1,
+  "bonus_caps": {
+    "hp": 30,
+    "attack": 4,
+    "defense": 5,
+    "initiative": 3,
+    "accuracy": 0.025,
+    "evasion": 0.025,
+    "crit": 0.025,
+    "status_accuracy": 0.03,
+    "status_resistance": 0.03
+  },
+  "salvage": {
+    "sockets": "return",
+    "enchantments": "destroy",
+    "training_multiplier": 1,
+    "material_multiplier": 1,
+    "upgrade_bonus": 0.025
+  },
+  "combat_materials": [
+    {
+      "min_rank": 1,
+      "rolls": 2,
+      "chance": 0.92,
+      "amount": [
+        1,
+        2
+      ],
+      "weights": {
+        "cloth": 4,
+        "leather": 4,
+        "steel": 4,
+        "glass": 4,
+        "paper": 2,
+        "wood": 2,
+        "medical_fabric": 2,
+        "mechanical_parts": 2,
+        "radio_parts": 1,
+        "archival_paper": 1,
+        "brass": 1,
+        "rubber": 1
+      }
+    },
+    {
+      "min_rank": 3,
+      "rolls": 3,
+      "chance": 0.92,
+      "amount": [
+        1,
+        3
+      ],
+      "weights": {
+        "cloth": 4,
+        "leather": 4,
+        "steel": 4,
+        "glass": 4,
+        "paper": 2,
+        "wood": 2,
+        "medical_fabric": 2,
+        "mechanical_parts": 2,
+        "radio_parts": 1,
+        "archival_paper": 1,
+        "brass": 1,
+        "rubber": 1
+      }
+    },
+    {
+      "min_rank": 5,
+      "rolls": 4,
+      "chance": 0.92,
+      "amount": [
+        1,
+        4
+      ],
+      "weights": {
+        "cloth": 4,
+        "leather": 4,
+        "steel": 4,
+        "glass": 4,
+        "paper": 2,
+        "wood": 2,
+        "medical_fabric": 2,
+        "mechanical_parts": 2,
+        "radio_parts": 1,
+        "archival_paper": 1,
+        "brass": 1,
+        "rubber": 1
+      }
+    }
+  ]
+}

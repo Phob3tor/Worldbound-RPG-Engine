@@ -1,0 +1,1642 @@
+{
+  "enabled": true,
+  "name": "City Districts",
+  "regions": [
+    {
+      "id": "lower_city",
+      "name": "Lower City",
+      "description": "Sunlit concrete terraces, ordinary kitchens and an active community courtyard.",
+      "scenes": [
+        "neon_hub",
+        "lower_city",
+        "underground_clinic",
+        "training_facility"
+      ],
+      "position": [
+        0.15,
+        0.17
+      ],
+      "prerequisites": [],
+      "unlock_threshold": 35,
+      "network": "organic_resistance",
+      "tasks": [
+        {
+          "id": "lower_city_archive",
+          "name": "Lower City: Archive a Testimony",
+          "description": "Compare fictional voluntary statements to complete a public record.",
+          "facility": "information_exchange",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "cyberware_materials": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 4,
+            "promotion": 3,
+            "xp": 25,
+            "reputation": 3
+          },
+          "requires": []
+        },
+        {
+          "id": "lower_city_commons",
+          "name": "Lower City: Prepare the Commons",
+          "description": "Use abstract community work to improve a shared fictional space.",
+          "facility": "underground_clinic",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "technical_components": 3
+          },
+          "effect": {
+            "presence": 25,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 5,
+            "promotion": 4,
+            "xp": 30,
+            "reputation": 4
+          },
+          "requires": [
+            "lower_city_archive"
+          ]
+        },
+        {
+          "id": "lower_city_meeting",
+          "name": "Lower City: Neighbourhood Meeting",
+          "description": "Invite distinct citizens to a voluntarily agreed meeting.",
+          "facility": "operations_center",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "research_data": 4
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 28,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 5,
+            "xp": 35,
+            "reputation": 5
+          },
+          "requires": [
+            "lower_city_commons"
+          ]
+        },
+        {
+          "id": "lower_city_exhibit",
+          "name": "Lower City: Shared Exhibition",
+          "description": "Complete a new fictional exhibition with local volunteers.",
+          "facility": "underground_clinic",
+          "level": 3,
+          "workers": 2,
+          "cost": {
+            "biotech_resources": 5
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 6,
+            "xp": 40,
+            "reputation": 6
+          },
+          "requires": [
+            "lower_city_meeting"
+          ]
+        }
+      ],
+      "income": {
+        "cyberware_materials": 2
+      },
+      "income_threshold": 46,
+      "recruit_threshold": 75
+    },
+    {
+      "id": "neon_market",
+      "name": "Neon Market",
+      "description": "Colourful market stalls sell purely fictional curiosities beneath a twilight canopy.",
+      "scenes": [
+        "neon_market",
+        "information_exchange"
+      ],
+      "position": [
+        0.38,
+        0.17
+      ],
+      "prerequisites": [
+        "lower_city"
+      ],
+      "unlock_threshold": 35,
+      "network": "black_market_federation",
+      "tasks": [
+        {
+          "id": "neon_market_archive",
+          "name": "Neon Market: Archive a Testimony",
+          "description": "Compare fictional voluntary statements to complete a public record.",
+          "facility": "information_exchange",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "technical_components": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 4,
+            "promotion": 3,
+            "xp": 25,
+            "reputation": 3
+          },
+          "requires": []
+        },
+        {
+          "id": "neon_market_commons",
+          "name": "Neon Market: Prepare the Commons",
+          "description": "Use abstract community work to improve a shared fictional space.",
+          "facility": "information_exchange",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "research_data": 3
+          },
+          "effect": {
+            "presence": 25,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 5,
+            "promotion": 4,
+            "xp": 30,
+            "reputation": 4
+          },
+          "requires": [
+            "neon_market_archive"
+          ]
+        },
+        {
+          "id": "neon_market_meeting",
+          "name": "Neon Market: Neighbourhood Meeting",
+          "description": "Invite distinct citizens to a voluntarily agreed meeting.",
+          "facility": "operations_center",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "biotech_resources": 4
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 28,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 5,
+            "xp": 35,
+            "reputation": 5
+          },
+          "requires": [
+            "neon_market_commons"
+          ]
+        },
+        {
+          "id": "neon_market_exhibit",
+          "name": "Neon Market: Shared Exhibition",
+          "description": "Complete a new fictional exhibition with local volunteers.",
+          "facility": "information_exchange",
+          "level": 3,
+          "workers": 2,
+          "cost": {
+            "district_marks": 5
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 6,
+            "xp": 40,
+            "reputation": 6
+          },
+          "requires": [
+            "neon_market_meeting"
+          ]
+        }
+      ],
+      "income": {
+        "technical_components": 3
+      },
+      "income_threshold": 46,
+      "recruit_threshold": 75
+    },
+    {
+      "id": "chrome_quarter",
+      "name": "Chrome Quarter",
+      "description": "Warm amber workshop windows surround quiet chrome-clad homes.",
+      "scenes": [
+        "chrome_quarter",
+        "cyberware_workshop"
+      ],
+      "position": [
+        0.61,
+        0.17
+      ],
+      "prerequisites": [
+        "neon_market"
+      ],
+      "unlock_threshold": 35,
+      "network": "chrome_legion",
+      "tasks": [
+        {
+          "id": "chrome_quarter_archive",
+          "name": "Chrome Quarter: Archive a Testimony",
+          "description": "Compare fictional voluntary statements to complete a public record.",
+          "facility": "information_exchange",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "research_data": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 4,
+            "promotion": 3,
+            "xp": 25,
+            "reputation": 3
+          },
+          "requires": []
+        },
+        {
+          "id": "chrome_quarter_commons",
+          "name": "Chrome Quarter: Prepare the Commons",
+          "description": "Use abstract community work to improve a shared fictional space.",
+          "facility": "cyberware_workshop",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "biotech_resources": 3
+          },
+          "effect": {
+            "presence": 25,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 5,
+            "promotion": 4,
+            "xp": 30,
+            "reputation": 4
+          },
+          "requires": [
+            "chrome_quarter_archive"
+          ]
+        },
+        {
+          "id": "chrome_quarter_meeting",
+          "name": "Chrome Quarter: Neighbourhood Meeting",
+          "description": "Invite distinct citizens to a voluntarily agreed meeting.",
+          "facility": "operations_center",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "district_marks": 4
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 28,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 5,
+            "xp": 35,
+            "reputation": 5
+          },
+          "requires": [
+            "chrome_quarter_commons"
+          ]
+        },
+        {
+          "id": "chrome_quarter_exhibit",
+          "name": "Chrome Quarter: Shared Exhibition",
+          "description": "Complete a new fictional exhibition with local volunteers.",
+          "facility": "cyberware_workshop",
+          "level": 3,
+          "workers": 2,
+          "cost": {
+            "polymer": 5
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 6,
+            "xp": 40,
+            "reputation": 6
+          },
+          "requires": [
+            "chrome_quarter_meeting"
+          ]
+        }
+      ],
+      "income": {
+        "research_data": 4
+      },
+      "income_threshold": 46,
+      "recruit_threshold": 75
+    },
+    {
+      "id": "glass_district",
+      "name": "Glass District",
+      "description": "Bright towers and planted office plazas reflect a clear midday sky.",
+      "scenes": [
+        "glass_district",
+        "cybernetics_research_department"
+      ],
+      "position": [
+        0.84,
+        0.17
+      ],
+      "prerequisites": [
+        "chrome_quarter"
+      ],
+      "unlock_threshold": 35,
+      "network": "megacorporations",
+      "tasks": [
+        {
+          "id": "glass_district_archive",
+          "name": "Glass District: Archive a Testimony",
+          "description": "Compare fictional voluntary statements to complete a public record.",
+          "facility": "information_exchange",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "biotech_resources": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 4,
+            "promotion": 3,
+            "xp": 25,
+            "reputation": 3
+          },
+          "requires": []
+        },
+        {
+          "id": "glass_district_commons",
+          "name": "Glass District: Prepare the Commons",
+          "description": "Use abstract community work to improve a shared fictional space.",
+          "facility": "cybernetics_research_department",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "district_marks": 3
+          },
+          "effect": {
+            "presence": 25,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 5,
+            "promotion": 4,
+            "xp": 30,
+            "reputation": 4
+          },
+          "requires": [
+            "glass_district_archive"
+          ]
+        },
+        {
+          "id": "glass_district_meeting",
+          "name": "Glass District: Neighbourhood Meeting",
+          "description": "Invite distinct citizens to a voluntarily agreed meeting.",
+          "facility": "operations_center",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "polymer": 4
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 28,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 5,
+            "xp": 35,
+            "reputation": 5
+          },
+          "requires": [
+            "glass_district_commons"
+          ]
+        },
+        {
+          "id": "glass_district_exhibit",
+          "name": "Glass District: Shared Exhibition",
+          "description": "Complete a new fictional exhibition with local volunteers.",
+          "facility": "cybernetics_research_department",
+          "level": 3,
+          "workers": 2,
+          "cost": {
+            "ceramic": 5
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 6,
+            "xp": 40,
+            "reputation": 6
+          },
+          "requires": [
+            "glass_district_meeting"
+          ]
+        }
+      ],
+      "income": {
+        "biotech_resources": 2
+      },
+      "income_threshold": 46,
+      "recruit_threshold": 75
+    },
+    {
+      "id": "synthetic_gardens",
+      "name": "Synthetic Gardens",
+      "description": "Artificial streams and botanical conservatories welcome synthetic communities.",
+      "scenes": [
+        "synthetic_gardens",
+        "medical_center"
+      ],
+      "position": [
+        0.15,
+        0.49
+      ],
+      "prerequisites": [
+        "glass_district"
+      ],
+      "unlock_threshold": 35,
+      "network": "synthetic_collective",
+      "tasks": [
+        {
+          "id": "synthetic_gardens_archive",
+          "name": "Synthetic Gardens: Archive a Testimony",
+          "description": "Compare fictional voluntary statements to complete a public record.",
+          "facility": "information_exchange",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "district_marks": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 4,
+            "promotion": 3,
+            "xp": 25,
+            "reputation": 3
+          },
+          "requires": []
+        },
+        {
+          "id": "synthetic_gardens_commons",
+          "name": "Synthetic Gardens: Prepare the Commons",
+          "description": "Use abstract community work to improve a shared fictional space.",
+          "facility": "medical_center",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "polymer": 3
+          },
+          "effect": {
+            "presence": 25,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 5,
+            "promotion": 4,
+            "xp": 30,
+            "reputation": 4
+          },
+          "requires": [
+            "synthetic_gardens_archive"
+          ]
+        },
+        {
+          "id": "synthetic_gardens_meeting",
+          "name": "Synthetic Gardens: Neighbourhood Meeting",
+          "description": "Invite distinct citizens to a voluntarily agreed meeting.",
+          "facility": "operations_center",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "ceramic": 4
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 28,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 5,
+            "xp": 35,
+            "reputation": 5
+          },
+          "requires": [
+            "synthetic_gardens_commons"
+          ]
+        },
+        {
+          "id": "synthetic_gardens_exhibit",
+          "name": "Synthetic Gardens: Shared Exhibition",
+          "description": "Complete a new fictional exhibition with local volunteers.",
+          "facility": "medical_center",
+          "level": 3,
+          "workers": 2,
+          "cost": {
+            "alloy": 5
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 6,
+            "xp": 40,
+            "reputation": 6
+          },
+          "requires": [
+            "synthetic_gardens_meeting"
+          ]
+        }
+      ],
+      "income": {
+        "district_marks": 3
+      },
+      "income_threshold": 46,
+      "recruit_threshold": 75
+    },
+    {
+      "id": "signal_district",
+      "name": "Signal District",
+      "description": "White signal halls and imaginary translucent virtual courtyards alternate with quiet offices.",
+      "scenes": [
+        "signal_district",
+        "signal_control_center",
+        "virtual_simulation_room"
+      ],
+      "position": [
+        0.38,
+        0.49
+      ],
+      "prerequisites": [
+        "synthetic_gardens"
+      ],
+      "unlock_threshold": 35,
+      "network": "ghost_network",
+      "tasks": [
+        {
+          "id": "signal_district_archive",
+          "name": "Signal District: Archive a Testimony",
+          "description": "Compare fictional voluntary statements to complete a public record.",
+          "facility": "information_exchange",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "polymer": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 4,
+            "promotion": 3,
+            "xp": 25,
+            "reputation": 3
+          },
+          "requires": []
+        },
+        {
+          "id": "signal_district_commons",
+          "name": "Signal District: Prepare the Commons",
+          "description": "Use abstract community work to improve a shared fictional space.",
+          "facility": "signal_control_center",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "ceramic": 3
+          },
+          "effect": {
+            "presence": 25,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 5,
+            "promotion": 4,
+            "xp": 30,
+            "reputation": 4
+          },
+          "requires": [
+            "signal_district_archive"
+          ]
+        },
+        {
+          "id": "signal_district_meeting",
+          "name": "Signal District: Neighbourhood Meeting",
+          "description": "Invite distinct citizens to a voluntarily agreed meeting.",
+          "facility": "operations_center",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "alloy": 4
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 28,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 5,
+            "xp": 35,
+            "reputation": 5
+          },
+          "requires": [
+            "signal_district_commons"
+          ]
+        },
+        {
+          "id": "signal_district_exhibit",
+          "name": "Signal District: Shared Exhibition",
+          "description": "Complete a new fictional exhibition with local volunteers.",
+          "facility": "signal_control_center",
+          "level": 3,
+          "workers": 2,
+          "cost": {
+            "optic_glass": 5
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 6,
+            "xp": 40,
+            "reputation": 6
+          },
+          "requires": [
+            "signal_district_meeting"
+          ]
+        }
+      ],
+      "income": {
+        "polymer": 4
+      },
+      "income_threshold": 46,
+      "recruit_threshold": 75
+    },
+    {
+      "id": "biosector",
+      "name": "Biosector",
+      "description": "Daylit imagined laboratories adjoin greenhouses and bright recovery lounges.",
+      "scenes": [
+        "biosector",
+        "biotech_laboratory"
+      ],
+      "position": [
+        0.61,
+        0.49
+      ],
+      "prerequisites": [
+        "signal_district"
+      ],
+      "unlock_threshold": 35,
+      "network": "biotech_consortium",
+      "tasks": [
+        {
+          "id": "biosector_archive",
+          "name": "Biosector: Archive a Testimony",
+          "description": "Compare fictional voluntary statements to complete a public record.",
+          "facility": "information_exchange",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "ceramic": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 4,
+            "promotion": 3,
+            "xp": 25,
+            "reputation": 3
+          },
+          "requires": []
+        },
+        {
+          "id": "biosector_commons",
+          "name": "Biosector: Prepare the Commons",
+          "description": "Use abstract community work to improve a shared fictional space.",
+          "facility": "biotech_laboratory",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "alloy": 3
+          },
+          "effect": {
+            "presence": 25,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 5,
+            "promotion": 4,
+            "xp": 30,
+            "reputation": 4
+          },
+          "requires": [
+            "biosector_archive"
+          ]
+        },
+        {
+          "id": "biosector_meeting",
+          "name": "Biosector: Neighbourhood Meeting",
+          "description": "Invite distinct citizens to a voluntarily agreed meeting.",
+          "facility": "operations_center",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "optic_glass": 4
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 28,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 5,
+            "xp": 35,
+            "reputation": 5
+          },
+          "requires": [
+            "biosector_commons"
+          ]
+        },
+        {
+          "id": "biosector_exhibit",
+          "name": "Biosector: Shared Exhibition",
+          "description": "Complete a new fictional exhibition with local volunteers.",
+          "facility": "biotech_laboratory",
+          "level": 3,
+          "workers": 2,
+          "cost": {
+            "energy_cells": 5
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 6,
+            "xp": 40,
+            "reputation": 6
+          },
+          "requires": [
+            "biosector_meeting"
+          ]
+        }
+      ],
+      "income": {
+        "ceramic": 2
+      },
+      "income_threshold": 46,
+      "recruit_threshold": 75
+    },
+    {
+      "id": "old_metro",
+      "name": "Old Metro",
+      "description": "Old station mosaics and empty platforms glow in restored amber lights.",
+      "scenes": [
+        "old_metro"
+      ],
+      "position": [
+        0.84,
+        0.49
+      ],
+      "prerequisites": [
+        "biosector"
+      ],
+      "unlock_threshold": 35,
+      "network": "street_syndicates",
+      "tasks": [
+        {
+          "id": "old_metro_archive",
+          "name": "Old Metro: Archive a Testimony",
+          "description": "Compare fictional voluntary statements to complete a public record.",
+          "facility": "information_exchange",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "alloy": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 4,
+            "promotion": 3,
+            "xp": 25,
+            "reputation": 3
+          },
+          "requires": []
+        },
+        {
+          "id": "old_metro_commons",
+          "name": "Old Metro: Prepare the Commons",
+          "description": "Use abstract community work to improve a shared fictional space.",
+          "facility": "training_facility",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "optic_glass": 3
+          },
+          "effect": {
+            "presence": 25,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 5,
+            "promotion": 4,
+            "xp": 30,
+            "reputation": 4
+          },
+          "requires": [
+            "old_metro_archive"
+          ]
+        },
+        {
+          "id": "old_metro_meeting",
+          "name": "Old Metro: Neighbourhood Meeting",
+          "description": "Invite distinct citizens to a voluntarily agreed meeting.",
+          "facility": "operations_center",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "energy_cells": 4
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 28,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 5,
+            "xp": 35,
+            "reputation": 5
+          },
+          "requires": [
+            "old_metro_commons"
+          ]
+        },
+        {
+          "id": "old_metro_exhibit",
+          "name": "Old Metro: Shared Exhibition",
+          "description": "Complete a new fictional exhibition with local volunteers.",
+          "facility": "training_facility",
+          "level": 3,
+          "workers": 2,
+          "cost": {
+            "smart_fabric": 5
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 6,
+            "xp": 40,
+            "reputation": 6
+          },
+          "requires": [
+            "old_metro_meeting"
+          ]
+        }
+      ],
+      "income": {
+        "alloy": 3
+      },
+      "income_threshold": 46,
+      "recruit_threshold": 75
+    },
+    {
+      "id": "industrial_basin",
+      "name": "Industrial Basin",
+      "description": "Vast industrial galleries, geometric machinery and bright maintenance lounges.",
+      "scenes": [
+        "industrial_basin",
+        "robotics_laboratory",
+        "drone_workshop"
+      ],
+      "position": [
+        0.15,
+        0.81
+      ],
+      "prerequisites": [
+        "old_metro"
+      ],
+      "unlock_threshold": 35,
+      "network": "corporate_security",
+      "tasks": [
+        {
+          "id": "industrial_basin_archive",
+          "name": "Industrial Basin: Archive a Testimony",
+          "description": "Compare fictional voluntary statements to complete a public record.",
+          "facility": "information_exchange",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "optic_glass": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 4,
+            "promotion": 3,
+            "xp": 25,
+            "reputation": 3
+          },
+          "requires": []
+        },
+        {
+          "id": "industrial_basin_commons",
+          "name": "Industrial Basin: Prepare the Commons",
+          "description": "Use abstract community work to improve a shared fictional space.",
+          "facility": "robotics_laboratory",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "energy_cells": 3
+          },
+          "effect": {
+            "presence": 25,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 5,
+            "promotion": 4,
+            "xp": 30,
+            "reputation": 4
+          },
+          "requires": [
+            "industrial_basin_archive"
+          ]
+        },
+        {
+          "id": "industrial_basin_meeting",
+          "name": "Industrial Basin: Neighbourhood Meeting",
+          "description": "Invite distinct citizens to a voluntarily agreed meeting.",
+          "facility": "operations_center",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "smart_fabric": 4
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 28,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 5,
+            "xp": 35,
+            "reputation": 5
+          },
+          "requires": [
+            "industrial_basin_commons"
+          ]
+        },
+        {
+          "id": "industrial_basin_exhibit",
+          "name": "Industrial Basin: Shared Exhibition",
+          "description": "Complete a new fictional exhibition with local volunteers.",
+          "facility": "robotics_laboratory",
+          "level": 3,
+          "workers": 2,
+          "cost": {
+            "interface_tokens": 5
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 6,
+            "xp": 40,
+            "reputation": 6
+          },
+          "requires": [
+            "industrial_basin_meeting"
+          ]
+        }
+      ],
+      "income": {
+        "optic_glass": 4
+      },
+      "income_threshold": 46,
+      "recruit_threshold": 75
+    },
+    {
+      "id": "nomad_perimeter",
+      "name": "Nomad Perimeter",
+      "description": "Open sunny plains and independent caravans gather near a low horizon.",
+      "scenes": [
+        "nomad_perimeter",
+        "equipment_storage"
+      ],
+      "position": [
+        0.38,
+        0.81
+      ],
+      "prerequisites": [
+        "industrial_basin"
+      ],
+      "unlock_threshold": 35,
+      "network": "neon_nomads",
+      "tasks": [
+        {
+          "id": "nomad_perimeter_archive",
+          "name": "Nomad Perimeter: Archive a Testimony",
+          "description": "Compare fictional voluntary statements to complete a public record.",
+          "facility": "information_exchange",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "energy_cells": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 4,
+            "promotion": 3,
+            "xp": 25,
+            "reputation": 3
+          },
+          "requires": []
+        },
+        {
+          "id": "nomad_perimeter_commons",
+          "name": "Nomad Perimeter: Prepare the Commons",
+          "description": "Use abstract community work to improve a shared fictional space.",
+          "facility": "equipment_storage",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "smart_fabric": 3
+          },
+          "effect": {
+            "presence": 25,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 5,
+            "promotion": 4,
+            "xp": 30,
+            "reputation": 4
+          },
+          "requires": [
+            "nomad_perimeter_archive"
+          ]
+        },
+        {
+          "id": "nomad_perimeter_meeting",
+          "name": "Nomad Perimeter: Neighbourhood Meeting",
+          "description": "Invite distinct citizens to a voluntarily agreed meeting.",
+          "facility": "operations_center",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "interface_tokens": 4
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 28,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 5,
+            "xp": 35,
+            "reputation": 5
+          },
+          "requires": [
+            "nomad_perimeter_commons"
+          ]
+        },
+        {
+          "id": "nomad_perimeter_exhibit",
+          "name": "Nomad Perimeter: Shared Exhibition",
+          "description": "Complete a new fictional exhibition with local volunteers.",
+          "facility": "equipment_storage",
+          "level": 3,
+          "workers": 2,
+          "cost": {
+            "cyberware_materials": 5
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 6,
+            "xp": 40,
+            "reputation": 6
+          },
+          "requires": [
+            "nomad_perimeter_meeting"
+          ]
+        }
+      ],
+      "income": {
+        "energy_cells": 2
+      },
+      "income_threshold": 46,
+      "recruit_threshold": 75
+    },
+    {
+      "id": "entertainment_mile",
+      "name": "Entertainment Mile",
+      "description": "Lavender lounges, open-air concert terraces and colourful evening marquees.",
+      "scenes": [
+        "entertainment_mile",
+        "residential_quarters"
+      ],
+      "position": [
+        0.61,
+        0.81
+      ],
+      "prerequisites": [
+        "nomad_perimeter"
+      ],
+      "unlock_threshold": 35,
+      "network": "underground_clinics",
+      "tasks": [
+        {
+          "id": "entertainment_mile_archive",
+          "name": "Entertainment Mile: Archive a Testimony",
+          "description": "Compare fictional voluntary statements to complete a public record.",
+          "facility": "information_exchange",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "smart_fabric": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 4,
+            "promotion": 3,
+            "xp": 25,
+            "reputation": 3
+          },
+          "requires": []
+        },
+        {
+          "id": "entertainment_mile_commons",
+          "name": "Entertainment Mile: Prepare the Commons",
+          "description": "Use abstract community work to improve a shared fictional space.",
+          "facility": "residential_quarters",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "interface_tokens": 3
+          },
+          "effect": {
+            "presence": 25,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 5,
+            "promotion": 4,
+            "xp": 30,
+            "reputation": 4
+          },
+          "requires": [
+            "entertainment_mile_archive"
+          ]
+        },
+        {
+          "id": "entertainment_mile_meeting",
+          "name": "Entertainment Mile: Neighbourhood Meeting",
+          "description": "Invite distinct citizens to a voluntarily agreed meeting.",
+          "facility": "operations_center",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "cyberware_materials": 4
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 28,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 5,
+            "xp": 35,
+            "reputation": 5
+          },
+          "requires": [
+            "entertainment_mile_commons"
+          ]
+        },
+        {
+          "id": "entertainment_mile_exhibit",
+          "name": "Entertainment Mile: Shared Exhibition",
+          "description": "Complete a new fictional exhibition with local volunteers.",
+          "facility": "residential_quarters",
+          "level": 3,
+          "workers": 2,
+          "cost": {
+            "technical_components": 5
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 6,
+            "xp": 40,
+            "reputation": 6
+          },
+          "requires": [
+            "entertainment_mile_meeting"
+          ]
+        }
+      ],
+      "income": {
+        "smart_fabric": 3
+      },
+      "income_threshold": 46,
+      "recruit_threshold": 75
+    },
+    {
+      "id": "null_zone",
+      "name": "Null Zone",
+      "description": "A fictional unstable realm of abstract luminous shapes and distant calm refuges.",
+      "scenes": [
+        "null_zone",
+        "operations_center"
+      ],
+      "position": [
+        0.84,
+        0.81
+      ],
+      "prerequisites": [
+        "entertainment_mile"
+      ],
+      "unlock_threshold": 35,
+      "network": "digital_ascendants",
+      "tasks": [
+        {
+          "id": "null_zone_archive",
+          "name": "Null Zone: Archive a Testimony",
+          "description": "Compare fictional voluntary statements to complete a public record.",
+          "facility": "information_exchange",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "interface_tokens": 2
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 4,
+            "promotion": 3,
+            "xp": 25,
+            "reputation": 3
+          },
+          "requires": []
+        },
+        {
+          "id": "null_zone_commons",
+          "name": "Null Zone: Prepare the Commons",
+          "description": "Use abstract community work to improve a shared fictional space.",
+          "facility": "operations_center",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "cyberware_materials": 3
+          },
+          "effect": {
+            "presence": 25,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 5,
+            "promotion": 4,
+            "xp": 30,
+            "reputation": 4
+          },
+          "requires": [
+            "null_zone_archive"
+          ]
+        },
+        {
+          "id": "null_zone_meeting",
+          "name": "Null Zone: Neighbourhood Meeting",
+          "description": "Invite distinct citizens to a voluntarily agreed meeting.",
+          "facility": "operations_center",
+          "level": 1,
+          "workers": 1,
+          "cost": {
+            "technical_components": 4
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 28,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 6,
+            "promotion": 5,
+            "xp": 35,
+            "reputation": 5
+          },
+          "requires": [
+            "null_zone_commons"
+          ]
+        },
+        {
+          "id": "null_zone_exhibit",
+          "name": "Null Zone: Shared Exhibition",
+          "description": "Complete a new fictional exhibition with local volunteers.",
+          "facility": "operations_center",
+          "level": 3,
+          "workers": 2,
+          "cost": {
+            "research_data": 5
+          },
+          "effect": {
+            "presence": 22,
+            "support": 24,
+            "stability": 24,
+            "network": 22,
+            "pressure": -26
+          },
+          "humanitarian": true,
+          "reward": {
+            "training": 7,
+            "promotion": 6,
+            "xp": 40,
+            "reputation": 6
+          },
+          "requires": [
+            "null_zone_meeting"
+          ]
+        }
+      ],
+      "income": {
+        "interface_tokens": 4
+      },
+      "income_threshold": 46,
+      "recruit_threshold": 75
+    }
+  ],
+  "campaign_effect": {
+    "presence": 14,
+    "support": 10,
+    "stability": 16,
+    "network": 10,
+    "pressure": -14
+  },
+  "humanitarian_effect": {
+    "presence": 12,
+    "support": 18,
+    "stability": 16,
+    "network": 16,
+    "pressure": -12
+  },
+  "income_interval_hours": 24
+}

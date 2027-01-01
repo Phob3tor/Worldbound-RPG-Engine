@@ -1,0 +1,679 @@
+{
+  "enabled": true,
+  "interval": 3600,
+  "bank_cap": 20,
+  "trust_cap": 5,
+  "contact_cooldown": 21600,
+  "departments": [
+    {
+      "id": "intelligence_desk",
+      "name": "Intelligence Desk",
+      "description": "Assign one active recruit to this fictional department. Matching expertise increases bounded hourly network credits.",
+      "resource": "intel",
+      "classes": [
+        "intelligence_analyst",
+        "counterintelligence_officer",
+        "cryptographer"
+      ],
+      "professions": [
+        "journalist",
+        "mathematician",
+        "police_investigator"
+      ]
+    },
+    {
+      "id": "diplomatic_office",
+      "name": "Diplomatic Office",
+      "description": "Assign one active recruit to this fictional department. Matching expertise increases bounded hourly network credits.",
+      "resource": "influence",
+      "classes": [
+        "diplomat",
+        "negotiator",
+        "socialite"
+      ],
+      "professions": [
+        "former_diplomat",
+        "lawyer",
+        "interpreter"
+      ]
+    },
+    {
+      "id": "research_department",
+      "name": "Research Department",
+      "description": "Assign one active recruit to this fictional department. Matching expertise increases bounded hourly network credits.",
+      "resource": "intel",
+      "classes": [
+        "scientist",
+        "engineer",
+        "art_specialist"
+      ],
+      "professions": [
+        "university_scientist",
+        "engineer",
+        "art_historian"
+      ]
+    },
+    {
+      "id": "communications_center",
+      "name": "Communications Center",
+      "description": "Assign one active recruit to this fictional department. Matching expertise increases bounded hourly network credits.",
+      "resource": "intel",
+      "classes": [
+        "communications_officer",
+        "cryptographer",
+        "handler"
+      ],
+      "professions": [
+        "radio_technician",
+        "interpreter",
+        "mathematician"
+      ]
+    },
+    {
+      "id": "logistics",
+      "name": "Logistics",
+      "description": "Assign one active recruit to this fictional department. Matching expertise increases bounded hourly network credits.",
+      "resource": "support",
+      "classes": [
+        "driver",
+        "pilot",
+        "quartermaster"
+      ],
+      "professions": [
+        "pilot",
+        "racing_driver",
+        "entrepreneur"
+      ]
+    },
+    {
+      "id": "medical_division",
+      "name": "Medical Division",
+      "description": "Assign one active recruit to this fictional department. Matching expertise increases bounded hourly network credits.",
+      "resource": "support",
+      "classes": [
+        "medical_officer",
+        "bodyguard",
+        "security_specialist"
+      ],
+      "professions": [
+        "physician",
+        "military_veteran",
+        "police_investigator"
+      ]
+    },
+    {
+      "id": "equipment_development",
+      "name": "Equipment Development",
+      "description": "Assign one active recruit to this fictional department. Matching expertise increases bounded hourly network credits.",
+      "resource": "support",
+      "classes": [
+        "gadgeteer",
+        "engineer",
+        "scientist"
+      ],
+      "professions": [
+        "engineer",
+        "radio_technician",
+        "university_scientist"
+      ]
+    },
+    {
+      "id": "regional_contacts",
+      "name": "Regional Contacts",
+      "description": "Assign one active recruit to this fictional department. Matching expertise increases bounded hourly network credits.",
+      "resource": "influence",
+      "classes": [
+        "informant",
+        "investigator",
+        "master_of_disguise"
+      ],
+      "professions": [
+        "private_detective",
+        "journalist",
+        "casino_employee"
+      ]
+    },
+    {
+      "id": "strategic_analysis",
+      "name": "Strategic Analysis",
+      "description": "Assign one active recruit to this fictional department. Matching expertise increases bounded hourly network credits.",
+      "resource": "intel",
+      "classes": [
+        "strategist",
+        "handler",
+        "intelligence_analyst"
+      ],
+      "professions": [
+        "mathematician",
+        "former_diplomat",
+        "military_veteran"
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "id": "clara_vesper",
+      "name": "Clara Vesper",
+      "region": "vesper_heights",
+      "specialty": "Regional hospitality",
+      "description": "A hospitable intermediary who enjoys the mountain resort’s quiet conversations.",
+      "portrait_prompt": "Original fictional adult contact middle-aged woman with cropped dark hair, elegant charcoal wool coat, 1960s or 1970s period clothing, elegant fictional setting, centered portrait, no resemblance to any real person or film character.",
+      "offers": [
+        {
+          "id": "intro",
+          "name": "Professional conversation",
+          "trust": 0,
+          "resource": "influence"
+        },
+        {
+          "id": "exchange",
+          "name": "Fictional dossier exchange",
+          "trust": 2,
+          "resource": "intel"
+        },
+        {
+          "id": "cooperation",
+          "name": "Cooperative briefing",
+          "trust": 4,
+          "resource": "support"
+        }
+      ]
+    },
+    {
+      "id": "marcus_ormond",
+      "name": "Marcus Ormond",
+      "region": "hotel_nocturne",
+      "specialty": "Hospitality",
+      "description": "A thoughtful hotel professional who knows the city’s fictional social circles.",
+      "portrait_prompt": "Original fictional adult contact older man with silver hair, tailored burgundy waistcoat and period spectacles, 1960s or 1970s period clothing, elegant fictional setting, centered portrait, no resemblance to any real person or film character.",
+      "offers": [
+        {
+          "id": "intro",
+          "name": "Professional conversation",
+          "trust": 0,
+          "resource": "influence"
+        },
+        {
+          "id": "exchange",
+          "name": "Fictional dossier exchange",
+          "trust": 2,
+          "resource": "intel"
+        },
+        {
+          "id": "cooperation",
+          "name": "Cooperative briefing",
+          "trust": 4,
+          "resource": "support"
+        }
+      ]
+    },
+    {
+      "id": "isabelle_vale",
+      "name": "Isabelle Vale",
+      "region": "glass_pavilion",
+      "specialty": "Art history",
+      "description": "A curator who sees art as a bridge between rival organizations.",
+      "portrait_prompt": "Original fictional adult contact adult woman with auburn bob, cream silk blouse and simple brooch, 1960s or 1970s period clothing, elegant fictional setting, centered portrait, no resemblance to any real person or film character.",
+      "offers": [
+        {
+          "id": "intro",
+          "name": "Professional conversation",
+          "trust": 0,
+          "resource": "influence"
+        },
+        {
+          "id": "exchange",
+          "name": "Fictional dossier exchange",
+          "trust": 2,
+          "resource": "intel"
+        },
+        {
+          "id": "cooperation",
+          "name": "Cooperative briefing",
+          "trust": 4,
+          "resource": "support"
+        }
+      ]
+    },
+    {
+      "id": "daniel_roche",
+      "name": "Daniel Roche",
+      "region": "port_azure",
+      "specialty": "Trade relations",
+      "description": "A merchant who prefers transparent agreements and friendly exchange.",
+      "portrait_prompt": "Original fictional adult contact middle-aged man with wavy brown hair, sand-colored linen suit and sensible tie, 1960s or 1970s period clothing, elegant fictional setting, centered portrait, no resemblance to any real person or film character.",
+      "offers": [
+        {
+          "id": "intro",
+          "name": "Professional conversation",
+          "trust": 0,
+          "resource": "influence"
+        },
+        {
+          "id": "exchange",
+          "name": "Fictional dossier exchange",
+          "trust": 2,
+          "resource": "intel"
+        },
+        {
+          "id": "cooperation",
+          "name": "Cooperative briefing",
+          "trust": 4,
+          "resource": "support"
+        }
+      ]
+    },
+    {
+      "id": "nadia_bellamy",
+      "name": "Nadia Bellamy",
+      "region": "blackwater_embassy",
+      "specialty": "Diplomatic mediation",
+      "description": "A mediator interested in establishing professional trust.",
+      "portrait_prompt": "Original fictional adult contact middle-aged woman with neat dark updo, navy skirt suit and pearl earrings, 1960s or 1970s period clothing, elegant fictional setting, centered portrait, no resemblance to any real person or film character.",
+      "offers": [
+        {
+          "id": "intro",
+          "name": "Professional conversation",
+          "trust": 0,
+          "resource": "influence"
+        },
+        {
+          "id": "exchange",
+          "name": "Fictional dossier exchange",
+          "trust": 2,
+          "resource": "intel"
+        },
+        {
+          "id": "cooperation",
+          "name": "Cooperative briefing",
+          "trust": 4,
+          "resource": "support"
+        }
+      ]
+    },
+    {
+      "id": "victor_hale",
+      "name": "Victor Hale",
+      "region": "helix_island",
+      "specialty": "Research",
+      "description": "A retired researcher who enjoys explaining fictional scientific puzzles.",
+      "portrait_prompt": "Original fictional adult contact older man with gray beard, brown jacket and period glasses, 1960s or 1970s period clothing, elegant fictional setting, centered portrait, no resemblance to any real person or film character.",
+      "offers": [
+        {
+          "id": "intro",
+          "name": "Professional conversation",
+          "trust": 0,
+          "resource": "influence"
+        },
+        {
+          "id": "exchange",
+          "name": "Fictional dossier exchange",
+          "trust": 2,
+          "resource": "intel"
+        },
+        {
+          "id": "cooperation",
+          "name": "Cooperative briefing",
+          "trust": 4,
+          "resource": "support"
+        }
+      ]
+    },
+    {
+      "id": "lena_marlow",
+      "name": "Lena Marlow",
+      "region": "meridian_city",
+      "specialty": "Journalism",
+      "description": "A columnist whose strongest interest is human motivation.",
+      "portrait_prompt": "Original fictional adult contact adult woman with short curly hair, tan trench coat, patterned scarf, 1960s or 1970s period clothing, elegant fictional setting, centered portrait, no resemblance to any real person or film character.",
+      "offers": [
+        {
+          "id": "intro",
+          "name": "Professional conversation",
+          "trust": 0,
+          "resource": "influence"
+        },
+        {
+          "id": "exchange",
+          "name": "Fictional dossier exchange",
+          "trust": 2,
+          "resource": "intel"
+        },
+        {
+          "id": "cooperation",
+          "name": "Cooperative briefing",
+          "trust": 4,
+          "resource": "support"
+        }
+      ]
+    },
+    {
+      "id": "oskar_linden",
+      "name": "Oskar Linden",
+      "region": "white_summit",
+      "specialty": "Scientific contacts",
+      "description": "A patient academic who shares fictional research contacts.",
+      "portrait_prompt": "Original fictional adult contact middle-aged man with blond hair, knitted sweater and wool coat, 1960s or 1970s period clothing, elegant fictional setting, centered portrait, no resemblance to any real person or film character.",
+      "offers": [
+        {
+          "id": "intro",
+          "name": "Professional conversation",
+          "trust": 0,
+          "resource": "influence"
+        },
+        {
+          "id": "exchange",
+          "name": "Fictional dossier exchange",
+          "trust": 2,
+          "resource": "intel"
+        },
+        {
+          "id": "cooperation",
+          "name": "Cooperative briefing",
+          "trust": 4,
+          "resource": "support"
+        }
+      ]
+    },
+    {
+      "id": "amina_darzi",
+      "name": "Amina Darzi",
+      "region": "silver_coast",
+      "specialty": "Business relations",
+      "description": "An entrepreneur with a taste for original art and cooperative ventures.",
+      "portrait_prompt": "Original fictional adult contact adult woman with dark hair in elegant waves, teal tailored jacket, 1960s or 1970s period clothing, elegant fictional setting, centered portrait, no resemblance to any real person or film character.",
+      "offers": [
+        {
+          "id": "intro",
+          "name": "Professional conversation",
+          "trust": 0,
+          "resource": "influence"
+        },
+        {
+          "id": "exchange",
+          "name": "Fictional dossier exchange",
+          "trust": 2,
+          "resource": "intel"
+        },
+        {
+          "id": "cooperation",
+          "name": "Cooperative briefing",
+          "trust": 4,
+          "resource": "support"
+        }
+      ]
+    },
+    {
+      "id": "sofia_cortez",
+      "name": "Sofia Cortez",
+      "region": "ivory_casino",
+      "specialty": "Social events",
+      "description": "An event host who likes games of wit and fictional society gossip.",
+      "portrait_prompt": "Original fictional adult contact middle-aged woman with vintage feathered hair, burgundy evening dress, 1960s or 1970s period clothing, elegant fictional setting, centered portrait, no resemblance to any real person or film character.",
+      "offers": [
+        {
+          "id": "intro",
+          "name": "Professional conversation",
+          "trust": 0,
+          "resource": "influence"
+        },
+        {
+          "id": "exchange",
+          "name": "Fictional dossier exchange",
+          "trust": 2,
+          "resource": "intel"
+        },
+        {
+          "id": "cooperation",
+          "name": "Cooperative briefing",
+          "trust": 4,
+          "resource": "support"
+        }
+      ]
+    },
+    {
+      "id": "felix_arden",
+      "name": "Felix Arden",
+      "region": "ashford_manor",
+      "specialty": "Archives",
+      "description": "An archivist preserving imaginary institutional histories.",
+      "portrait_prompt": "Original fictional adult contact elderly gentleman with salt-and-pepper whiskers and olive tweed jacket, 1960s or 1970s period clothing, elegant fictional setting, centered portrait, no resemblance to any real person or film character.",
+      "offers": [
+        {
+          "id": "intro",
+          "name": "Professional conversation",
+          "trust": 0,
+          "resource": "influence"
+        },
+        {
+          "id": "exchange",
+          "name": "Fictional dossier exchange",
+          "trust": 2,
+          "resource": "intel"
+        },
+        {
+          "id": "cooperation",
+          "name": "Cooperative briefing",
+          "trust": 4,
+          "resource": "support"
+        }
+      ]
+    },
+    {
+      "id": "hana_okabe",
+      "name": "Hana Okabe",
+      "region": "observatory_seven",
+      "specialty": "Science liaison",
+      "description": "An observatory liaison who favors measured, evidence-based discussion.",
+      "portrait_prompt": "Original fictional adult contact middle-aged woman with straight bob, round glasses, dark turtleneck, 1960s or 1970s period clothing, elegant fictional setting, centered portrait, no resemblance to any real person or film character.",
+      "offers": [
+        {
+          "id": "intro",
+          "name": "Professional conversation",
+          "trust": 0,
+          "resource": "influence"
+        },
+        {
+          "id": "exchange",
+          "name": "Fictional dossier exchange",
+          "trust": 2,
+          "resource": "intel"
+        },
+        {
+          "id": "cooperation",
+          "name": "Cooperative briefing",
+          "trust": 4,
+          "resource": "support"
+        }
+      ]
+    },
+    {
+      "id": "renato_mendes",
+      "name": "Renato Mendes",
+      "region": "blue_horizon",
+      "specialty": "Travel",
+      "description": "A traveler who appreciates cultural exchange and new friendships.",
+      "portrait_prompt": "Original fictional adult contact adult man with dark curly hair, cream linen shirt, vintage sunglasses, 1960s or 1970s period clothing, elegant fictional setting, centered portrait, no resemblance to any real person or film character.",
+      "offers": [
+        {
+          "id": "intro",
+          "name": "Professional conversation",
+          "trust": 0,
+          "resource": "influence"
+        },
+        {
+          "id": "exchange",
+          "name": "Fictional dossier exchange",
+          "trust": 2,
+          "resource": "intel"
+        },
+        {
+          "id": "cooperation",
+          "name": "Cooperative briefing",
+          "trust": 4,
+          "resource": "support"
+        }
+      ]
+    },
+    {
+      "id": "mira_kestrel",
+      "name": "Mira Kestrel",
+      "region": "copper_district",
+      "specialty": "Engineering",
+      "description": "An engineer who enjoys fictional gadget design contests.",
+      "portrait_prompt": "Original fictional adult contact middle-aged woman with tied-back brunette hair, denim work jacket, 1960s or 1970s period clothing, elegant fictional setting, centered portrait, no resemblance to any real person or film character.",
+      "offers": [
+        {
+          "id": "intro",
+          "name": "Professional conversation",
+          "trust": 0,
+          "resource": "influence"
+        },
+        {
+          "id": "exchange",
+          "name": "Fictional dossier exchange",
+          "trust": 2,
+          "resource": "intel"
+        },
+        {
+          "id": "cooperation",
+          "name": "Cooperative briefing",
+          "trust": 4,
+          "resource": "support"
+        }
+      ]
+    },
+    {
+      "id": "oliver_blythe",
+      "name": "Oliver Blythe",
+      "region": "continental_express",
+      "specialty": "Travel services",
+      "description": "A rail enthusiast who takes pride in helping fellow travelers.",
+      "portrait_prompt": "Original fictional adult contact middle-aged man with mustache, period striped suit and pocket square, 1960s or 1970s period clothing, elegant fictional setting, centered portrait, no resemblance to any real person or film character.",
+      "offers": [
+        {
+          "id": "intro",
+          "name": "Professional conversation",
+          "trust": 0,
+          "resource": "influence"
+        },
+        {
+          "id": "exchange",
+          "name": "Fictional dossier exchange",
+          "trust": 2,
+          "resource": "intel"
+        },
+        {
+          "id": "cooperation",
+          "name": "Cooperative briefing",
+          "trust": 4,
+          "resource": "support"
+        }
+      ]
+    },
+    {
+      "id": "yasmin_novak",
+      "name": "Yasmin Novak",
+      "region": "midnight_headquarters",
+      "specialty": "Professional coordination",
+      "description": "An administrator who values fair cooperation among teams.",
+      "portrait_prompt": "Original fictional adult contact adult woman with dark curls, olive suit and understated earrings, 1960s or 1970s period clothing, elegant fictional setting, centered portrait, no resemblance to any real person or film character.",
+      "offers": [
+        {
+          "id": "intro",
+          "name": "Professional conversation",
+          "trust": 0,
+          "resource": "influence"
+        },
+        {
+          "id": "exchange",
+          "name": "Fictional dossier exchange",
+          "trust": 2,
+          "resource": "intel"
+        },
+        {
+          "id": "cooperation",
+          "name": "Cooperative briefing",
+          "trust": 4,
+          "resource": "support"
+        }
+      ]
+    },
+    {
+      "id": "elias_rhodes",
+      "name": "Elias Rhodes",
+      "region": "vesper_heights",
+      "specialty": "Medical contacts",
+      "description": "A physician who coordinates fictional wellness support.",
+      "portrait_prompt": "Original fictional adult contact older man with graying curls, wool blazer and round spectacles, 1960s or 1970s period clothing, elegant fictional setting, centered portrait, no resemblance to any real person or film character.",
+      "offers": [
+        {
+          "id": "intro",
+          "name": "Professional conversation",
+          "trust": 0,
+          "resource": "influence"
+        },
+        {
+          "id": "exchange",
+          "name": "Fictional dossier exchange",
+          "trust": 2,
+          "resource": "intel"
+        },
+        {
+          "id": "cooperation",
+          "name": "Cooperative briefing",
+          "trust": 4,
+          "resource": "support"
+        }
+      ]
+    },
+    {
+      "id": "beatrice_sloane",
+      "name": "Beatrice Sloane",
+      "region": "glass_pavilion",
+      "specialty": "Culture and society",
+      "description": "A patron of imaginary exhibitions, respected for her thoughtful advice.",
+      "portrait_prompt": "Original fictional adult contact elderly woman with pearl-gray hair, gold-framed glasses, midnight-blue evening jacket, 1960s or 1970s period clothing, elegant fictional setting, centered portrait, no resemblance to any real person or film character.",
+      "offers": [
+        {
+          "id": "intro",
+          "name": "Professional conversation",
+          "trust": 0,
+          "resource": "influence"
+        },
+        {
+          "id": "exchange",
+          "name": "Fictional dossier exchange",
+          "trust": 2,
+          "resource": "intel"
+        },
+        {
+          "id": "cooperation",
+          "name": "Cooperative briefing",
+          "trust": 4,
+          "resource": "support"
+        }
+      ]
+    }
+  ],
+  "loyalty_choices": [
+    {
+      "id": "autonomy",
+      "name": "Respect professional autonomy",
+      "description": "The agent chooses how to contribute to the fictional organization. If the team chooses the matching abstract operation phase focus, one voluntary decision grants up to one extra resource point for the team.",
+      "focus": "intel"
+    },
+    {
+      "id": "commitment",
+      "name": "Reaffirm team commitment",
+      "description": "The agent voluntarily confirms a shared professional purpose. If the team chooses the matching abstract operation phase focus, one voluntary decision grants up to one extra resource point for the team.",
+      "focus": "protection"
+    },
+    {
+      "id": "reconciliation",
+      "name": "Seek mutual understanding",
+      "description": "A dialogue about conflicting fictional commitments; no loss of items, loyalty or characters. If the team chooses the matching abstract operation phase focus, one voluntary decision grants up to one extra resource point for the team.",
+      "focus": "influence"
+    }
+  ]
+}

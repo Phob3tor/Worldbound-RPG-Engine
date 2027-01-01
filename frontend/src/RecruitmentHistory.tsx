@@ -1,15 +1,17 @@
+import {isGenderless} from "./CharacterGroups";
 import React,{useEffect,useState} from 'react';
 import {History,ChevronLeft,ChevronRight,RefreshCw,RotateCcw} from 'lucide-react';
 import {api} from './api';
 import {colors,Portrait} from './Roster';
 import {rankTokens} from './GameMode';
+import {getModuleContent} from './moduleConfig';
 import {t as tr} from './i18n';
 import './RecruitmentHistory.css';
 
-type Draw={id:string,name:string,alias:string,rank:number|null,archetype:string,gender:string,token:string,paid:boolean,pity_guaranteed:boolean,mode:string,status:string,created:number,updated:number,portrait:string|null,character_id:string|null,current_rank:number|null,character_state:string|null,queue_hidden:boolean,error:string|null};
+type Draw={id:string,name:string,alias:string,rank:number|null,archetype:string,gender:string,token:string,paid:boolean,pity_guaranteed:boolean,mode:string,status:string,created:number,updated:number,portrait:string|null,character_id:string|null,current_rank:number|null,character_state:string|null,queue_hidden:boolean,error:string|null,custom_rules_revision?:number};
 type Totals={draws:number,completed:number,pity_guaranteed:number,paid:number,statuses:Record<string,number>,rarities:Record<string,number>,completed_rarities:Record<string,number>,unknown_rank:number};
 type Results={records:Draw[],total:number,page:number,limit:number,overall:Totals,filtered:Totals,facets:{classes:string[],genders:string[],tokens:string[],modes:string[]}};
-const RARITIES=['Common','Uncommon','Rare','Epic','Legendary','Mythic'];
+const rankRows=():{rank:number,name:string}[]=>{const rows=getModuleContent()?.ranks;if(Array.isArray(rows)&&rows.length)return rows.map((r:any)=>({rank:Number(r.rank),name:String(r.name??r.rank)})).sort((a,b)=>a.rank-b.rank);return ['Common','Uncommon','Rare','Epic','Legendary','Mythic'].map((name,i)=>({name,rank:i+1}))};
 const STATES=['queued','running','complete','failed','cancelled'];
 const START={q:'',rank:'',archetype:'',gender:'',token:'',status:'',mode:'',pity_only:false,sort:'recent'};
 const SIZE=48;
@@ -27,7 +29,7 @@ function RarityStats({totals,title}:{totals:Totals,title:string}){
   </div>
   <div className="row recruit-status-totals">{STATES.map(s=><span className="badge" key={s}>{tr(s)}: {totals.statuses[s]??0}</span>)}</div>
   <div className="recruit-rarity-bars">
-   {RARITIES.map((name,i)=>{const rank=String(i+1),n=totals.rarities[rank]??0,done=totals.completed_rarities[rank]??0,p=fraction(n,totals.draws);return <div className="recruit-rarity-row" key={rank} style={{'--rarity':colors[i+1]} as React.CSSProperties}>
+   {rankRows().map(({name,rank:rankId})=>{const rank=String(rankId),n=totals.rarities[rank]??0,done=totals.completed_rarities[rank]??0,p=fraction(n,totals.draws);return <div className="recruit-rarity-row" key={rank} style={{'--rarity':colors[rankId]} as React.CSSProperties}>
     <span>{rank}★ {tr(name)}</span><div className="recruit-rarity-track"><i style={{width:p+'%'}}/></div><b>{n} · {p}%</b><small>{done} {tr('completed')}</small>
    </div>})}
    {!!totals.unknown_rank&&<small>{tr('Unknown rank')}: {totals.unknown_rank}</small>}
@@ -67,9 +69,9 @@ export function RecruitmentHistory(){
   {previous&&<RarityStats totals={previous.overall} title="All recruitment draws"/>}
   <div className="recruit-history-filters">
    <label>{tr('Search')}<input type="search" aria-label={tr('Search recruitment history')} value={filters.q} maxLength={100} onChange={e=>update('q',e.target.value)}/></label>
-   <label>{tr('Rank')}<select aria-label={tr('Original rank')} value={filters.rank} onChange={e=>update('rank',e.target.value)}><option value="">{tr('All ranks')}</option>{RARITIES.map((v,i)=><option key={i} value={i+1}>{i+1}★ {tr(v)}</option>)}</select></label>
+   <label>{tr('Rank')}<select aria-label={tr('Original rank')} value={filters.rank} onChange={e=>update('rank',e.target.value)}><option value="">{tr('All ranks')}</option>{rankRows().map(({rank,name})=><option key={rank} value={rank}>{rank}★ {tr(name)}</option>)}</select></label>
    <label>{tr('Class')}<select aria-label={tr('Recruitment class')} value={filters.archetype} onChange={e=>update('archetype',e.target.value)}><option value="">{tr('All classes')}</option>{facets.classes.map(v=><option key={v} value={v}>{tr(v)}</option>)}</select></label>
-   <label>{tr('Gender')}<select aria-label={tr('Recruitment gender')} value={filters.gender} onChange={e=>update('gender',e.target.value)}><option value="">{tr('All')}</option>{facets.genders.map(v=><option key={v} value={v}>{tr(v)}</option>)}</select></label>
+   {!isGenderless()&&<label>{tr('Gender')}<select aria-label={tr('Recruitment gender')} value={filters.gender} onChange={e=>update('gender',e.target.value)}><option value="">{tr('All')}</option>{facets.genders.map(v=><option key={v} value={v}>{tr(v)}</option>)}</select></label>}
    <label>{tr('Token')}<select aria-label={tr('Recruitment token')} value={filters.token} onChange={e=>update('token',e.target.value)}><option value="">{tr('All')}</option>{facets.tokens.map(v=><option key={v} value={v}>{tokenLabel(v)}</option>)}</select></label>
    <label>{tr('Status')}<select aria-label={tr('Recruitment status')} value={filters.status} onChange={e=>update('status',e.target.value)}><option value="">{tr('All')}</option>{STATES.map(v=><option key={v} value={v}>{tr(v)}</option>)}</select></label>
    <label>{tr('Mode')}<select aria-label={tr('Recruitment mode')} value={filters.mode} onChange={e=>update('mode',e.target.value)}><option value="">{tr('All')}</option>{facets.modes.map(v=><option key={v} value={v}>{v.toUpperCase()}</option>)}</select></label>
@@ -89,8 +91,8 @@ export function RecruitmentHistory(){
   {current.records.map(r=><tr data-recruit-job-id={r.id} key={r.id}>
    <td><div className="recruit-history-name"><Portrait c={r}/><span><b>{r.name}</b>{r.alias&&<small>“{r.alias}”</small>}{r.character_state&&r.character_state!=='active'&&<small>{tr(r.character_state)}</small>}</span></div></td>
    <td style={{color:r.rank?colors[r.rank]:undefined}}>{r.rank?'★'.repeat(r.rank):'—'}{r.current_rank&&r.rank&&r.current_rank!==r.rank&&<small className="recruit-current-rank" title={tr('Current rank')}> → {r.current_rank}★</small>}</td>
-   <td>{tr(r.archetype)}<small className="recruit-history-gender">{tr(r.gender)}</small></td>
-   <td>{tokenLabel(r.token)}{r.paid&&<small className="recruit-history-paid">{tr('Token spent')}</small>}{r.pity_guaranteed&&<span className="badge gold">{tr('Pity guaranteed')}</span>}</td>
+   <td>{tr(r.archetype)}{!isGenderless()&&<small className="recruit-history-gender">{tr(r.gender)}</small>}</td>
+   <td>{tokenLabel(r.token)}{r.paid&&<small className="recruit-history-paid">{tr('Token spent')}</small>}{r.pity_guaranteed&&<span className="badge gold">{tr('Pity guaranteed')}</span>}{r.custom_rules_revision!==undefined&&<small className="recruit-history-mode">{tr('Custom rules revision')}: {r.custom_rules_revision}</small>}</td>
    <td><span className="badge">{tr(r.status)}</span><small className="recruit-history-mode">{r.mode.toUpperCase()}{r.queue_hidden?' · '+tr('Cleared from queue'):''}</small>{r.error&&<small className="error" title={r.error}>{r.error}</small>}</td>
    <td>{date(r.created)}</td>
   </tr>)}

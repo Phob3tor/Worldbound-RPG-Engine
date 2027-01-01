@@ -1,5 +1,8 @@
+import {SavedFilters} from './SavedFilters';
+import {CoverSelectionCompact} from "./AgentDossier";
+import {AnatomyFilters,anatomyEnabled,clearAnatomyVariant} from "./AnatomyUI";
 import {legalClasses,LegacyClassBadge} from "./Compatibility";
-import {SecondaryGroupBadges,FameBadge,getGenderOptions} from "./CharacterGroups";
+import {SecondaryGroupBadges,FameBadge,getGenderOptions,isGenderless} from "./CharacterGroups";
 import {getSecondaryGroups,getRanks} from "./moduleConfig";
 import {FactionBadge} from './Factions';
 import React,{useEffect,useId,useState} from 'react';
@@ -11,7 +14,7 @@ import './MemberPicker.css';
 import {TeamPresets,type PresetOptions} from './TeamPresets';
 
 const PAGE_SIZE=48;
-const initialFilters={q:'',rank:'',archetype:'',gender:'',faction:'',species:'',groups:{} as Record<string,string>,compatibleOnly:false,favorite:false,sort:'recent'};
+const initialFilters={q:'',rank:'',archetype:'',gender:'',faction:'',species:'',cover:'',careerStage:'',groups:{} as Record<string,string>,anatomy:{} as Record<string,string>,compatibleOnly:false,favorite:false,sort:'recent'};
 const sortOptions=[
  ['recent','Newest'],['oldest','Oldest'],
  ['name','Name (A–Z)'],['name_desc','Name (Z–A)'],
@@ -21,10 +24,10 @@ const sortOptions=[
 ];
 type CharacterSummary={id:string,name:string,rank:number,level:number,archetype:string,faction_id?:string,faction_name?:string,faction_color?:string,portrait?:string,stats?:{power:number}};
 type RosterResult={key:string,characters:CharacterSummary[],total:number};
-type Props={selected:string[],onChange:(ids:string[])=>void,enemy?:boolean,title?:string,exclude?:string[],presets?:PresetOptions};
+type Props={selected:string[],onChange:(ids:string[])=>void,enemy?:boolean,title?:string,exclude?:string[],presets?:PresetOptions,maxSelected?:number};
 
 /** Shared picker for saved teams, campaign, arena, sandbox and roster battles. */
-export function MemberPicker({selected,onChange,enemy=false,title='Select recruits',exclude=[],presets}:Props){
+export function MemberPicker({selected,onChange,enemy=false,title='Select recruits',exclude=[],presets,maxSelected=5}:Props){
  const [filters,setFilters]=useState(initialFilters);
  const [page,setPage]=useState(1);
  const [data,setData]=useState<RosterResult|null>(null);
@@ -40,8 +43,8 @@ export function MemberPicker({selected,onChange,enemy=false,title='Select recrui
   q:filters.q,archetype:filters.archetype,gender:filters.gender,faction:filters.faction,species:filters.species,
   favorite:String(filters.favorite),sort:filters.sort,
  });
- if(filters.rank)p.set('rank',filters.rank);if(Object.keys(filters.groups).length)p.set('groups',JSON.stringify(filters.groups));
- if(excludeKey)p.set('exclude',excludeKey);
+ if(filters.careerStage!=='')p.set('career_stage',filters.careerStage);if(filters.cover)p.set('cover',filters.cover);if(filters.rank)p.set('rank',filters.rank);if(Object.keys(filters.groups).length)p.set('groups',JSON.stringify(filters.groups));
+ if(excludeKey)p.set('exclude',excludeKey);if(anatomyEnabled(content))for(const [k,v] of Object.entries(filters.anatomy))if(v)p.set(k,v);
  const requestKey=p.toString();
  useEffect(()=>{
   let active=true;
@@ -74,7 +77,7 @@ export function MemberPicker({selected,onChange,enemy=false,title='Select recrui
   return()=>{active=false};
  },[selectedKey]);
  function change<K extends keyof typeof initialFilters>(key:K,value:typeof initialFilters[K]){
-  setFilters(f=>{const next={...f,[key]:value};if(next.compatibleOnly&&next.archetype&&!legalClasses(content,next.faction).some((c:any)=>c.id===next.archetype))next.archetype='';return next});setPage(1);
+  setFilters(f=>{const next={...f,[key]:value};if(key==='faction'&&anatomyEnabled(content))next.anatomy=clearAnatomyVariant(next.anatomy,content,String(value));if(next.compatibleOnly&&next.archetype&&!legalClasses(content,next.faction).some((c:any)=>c.id===next.archetype))next.archetype='';return next});setPage(1);
  }
  const current=data?.key===requestKey?data:null;
  const currentError=error?.key===requestKey?error.message:null;
@@ -82,11 +85,11 @@ export function MemberPicker({selected,onChange,enemy=false,title='Select recrui
  const pages=Math.max(1,Math.ceil((current?.total??0)/PAGE_SIZE));
  const toggle=(c:CharacterSummary)=>{
   if(selected.includes(c.id)){onChange(selected.filter(i=>i!==c.id));return;}
-  if(selected.length>=5||exclude.includes(c.id))return;
+  if(selected.length>=maxSelected||exclude.includes(c.id))return;
   setSelectedDetails(d=>({...d,[c.id]:c}));onChange([...selected,c.id]);
  };
  return <section className="team-picker" aria-labelledby={uid}>
-  <h3 id={uid}>{tr(title)} ({selected.length}/5)</h3>
+  <h3 id={uid}>{tr(title)} ({selected.length}/{maxSelected})</h3>
   {presets&&<TeamPresets selected={selected} names={Object.fromEntries(selected.map(id=>[id,current?.characters.find(c=>c.id===id)?.name??selectedDetails[id]?.name??'']))} exclude={exclude} options={presets}/>}
   {selected.length>0&&<div className="team-picker-selection">
    <small className="team-picker-selected-label">{tr('Selected members')}</small>
@@ -100,16 +103,18 @@ export function MemberPicker({selected,onChange,enemy=false,title='Select recrui
      </div>
     })}
    </div>
+   {!enemy&&content?.agent_identity?.enabled&&<div className="form-grid">{selected.map(id=><CoverSelectionCompact key={id} c={selectedDetails[id]} onChange={value=>{setSelectedDetails(prev=>({...prev,[id]:value}));setRetry(v=>v+1)}}/>)}</div>}
   </div>}
   <div className="team-picker-filters">
    <label>{tr('Search')}<input type="search" aria-label={tr('Search')} placeholder={tr('Search roster…')} value={filters.q} maxLength={100} onChange={e=>change('q',e.target.value)}/></label>
    <label>{tr('Rank')}<select aria-label={tr('Rank')} value={filters.rank} onChange={e=>change('rank',e.target.value)}><option value="">{tr('All ranks')}</option>{getRanks(content).map((r:any)=><option key={r.rank} value={r.rank}>{r.rank}★ {r.name?tr(r.name):''}</option>)}</select></label>
    <label>{tr('Class')}<select aria-label={tr('Class')} value={filters.archetype} onChange={e=>change('archetype',e.target.value)}><option value="">{tr('All classes')}</option>{(filters.compatibleOnly?legalClasses(content,filters.faction):content?.classes??[]).map((c:any)=><option key={c.id} value={c.id}>{tr(c.name)}</option>)}</select></label>
-   <label>{tr('Faction')}<select aria-label={tr('Faction')} value={filters.faction} onChange={e=>change('faction',e.target.value)}><option value="">{tr('All factions')}</option>{content?.factions?.map((f:any)=><option key={f.id} value={f.id}>{tr(f.name)}</option>)}</select></label>{new Set(Object.values(content?.species??{}).map((x:any)=>x.species)).size>1&&<label>{tr('Species')}<select aria-label={tr('Species')} value={filters.species} onChange={e=>change('species',e.target.value)}><option value="">{tr('All species')}</option>{Array.from(new Set(Object.values(content?.species??{}).map((x:any)=>x.species))).map(v=><option key={v} value={v}>{tr(v)}</option>)}</select></label>}{getSecondaryGroups(content).map((g:any)=><label key={g.id}>{tr(g.name)}<select aria-label={tr(g.name)} value={filters.groups[g.id]??''} onChange={e=>{const next={...filters.groups};if(e.target.value)next[g.id]=e.target.value;else delete next[g.id];change('groups',next)}}><option value="">{tr('All')}</option>{g.members.map((m:any)=><option key={m.id} value={m.id}>{tr(m.name)}</option>)}</select></label>)}<label>{tr('Gender')}<select aria-label={tr('Gender')} value={filters.gender} onChange={e=>change('gender',e.target.value)}><option value="">{tr('All')}</option>{getGenderOptions(content).map(([id,label])=><option key={id} value={id}>{tr(label)}</option>)}</select></label>
+   <label>{tr('Faction')}<select aria-label={tr('Faction')} value={filters.faction} onChange={e=>change('faction',e.target.value)}><option value="">{tr('All factions')}</option>{content?.factions?.map((f:any)=><option key={f.id} value={f.id}>{tr(f.name)}</option>)}</select></label>{!anatomyEnabled(content)&&new Set(Object.values(content?.species??{}).map((x:any)=>x.species)).size>1&&<label>{tr('Species')}<select aria-label={tr('Species')} value={filters.species} onChange={e=>change('species',e.target.value)}><option value="">{tr('All species')}</option>{Array.from(new Set(Object.values(content?.species??{}).map((x:any)=>x.species))).map(v=><option key={v} value={v}>{tr(v)}</option>)}</select></label>}<AnatomyFilters content={content} values={filters.anatomy} onChange={v=>change('anatomy',v)} group={filters.faction}/>{getSecondaryGroups(content).map((g:any)=><label key={g.id}>{tr(g.name)}<select aria-label={tr(g.name)} value={filters.groups[g.id]??''} onChange={e=>{const next={...filters.groups};if(e.target.value)next[g.id]=e.target.value;else delete next[g.id];change('groups',next)}}><option value="">{tr('All')}</option>{g.members.map((m:any)=><option key={m.id} value={m.id}>{tr(m.name)}</option>)}</select></label>)}{content?.career_identity?.enabled&&<label>{tr('Service grade')}<select aria-label={tr('Service grade')} value={filters.careerStage} onChange={e=>change('careerStage',e.target.value)}><option value="">{tr('All')}</option>{content.career_identity.stages.map((x:any,i:number)=><option key={x.id} value={String(i)}>{tr(x.name)}</option>)}</select></label>}{content?.agent_identity?.enabled&&<label>{tr('Active cover')}<select aria-label={tr('Active cover')} value={filters.cover} onChange={e=>change('cover',e.target.value)}><option value="">{tr('All')}</option>{content.agent_identity.covers.map((x:any)=><option key={x.id} value={x.id}>{tr(x.name)}</option>)}</select></label>}{!isGenderless(content)&&<label>{tr('Gender')}<select aria-label={tr('Gender')} value={filters.gender} onChange={e=>change('gender',e.target.value)}><option value="">{tr('All')}</option>{getGenderOptions(content).map(([id,label])=><option key={id} value={id}>{tr(label)}</option>)}</select></label>}
    {filters.faction&&content?.compatibility_matrix?.[filters.faction]&&<label><input type='checkbox' checked={filters.compatibleOnly} onChange={e=>change('compatibleOnly',e.target.checked)}/> {tr('Show compatible class choices only')}</label>}<label>{tr('Sort')}<select aria-label={tr('Sort')} value={filters.sort} onChange={e=>change('sort',e.target.value)}>{sortOptions.map(([v,label])=><option key={v} value={v}>{tr(label)}</option>)}</select></label>
    <label className="team-picker-favorite"><input type="checkbox" aria-label={tr('Favorites only')} checked={filters.favorite} onChange={e=>change('favorite',e.target.checked)}/>{tr('Favorites only')}</label>
    <button type="button" className="secondary team-picker-reset" onClick={()=>{setFilters(initialFilters);setPage(1)}}><RotateCcw size={14}/> {tr('Clear filters')}</button>
   </div>
+  <SavedFilters scope="picker" value={filters} onApply={v=>{setFilters({...initialFilters,...v});setPage(1)}}/>
   <div className="team-picker-meta" aria-live="polite">
    <span>{loading?tr('Loading characters…'):currentError?tr('Unable to load characters'):current?.total+' '+tr('matching characters')}</span>
    <div className="row">
@@ -121,7 +126,7 @@ export function MemberPicker({selected,onChange,enemy=false,title='Select recrui
   {currentError&&<div className="row"><p className="error">{currentError}</p><button className="secondary" type="button" onClick={()=>setRetry(x=>x+1)}>{tr('Retry')}</button></div>}
   <div className="member-picker" aria-busy={loading}>
    {current?.characters.map(c=><div key={c.id} className="team-picker-card">
-    <CharacterCard c={c} selected={selected.includes(c.id)} pressed={selected.includes(c.id)} disabled={!selected.includes(c.id)&&(selected.length>=5||exclude.includes(c.id))} onClick={()=>toggle(c)}/>
+    <CharacterCard c={c} selected={selected.includes(c.id)} pressed={selected.includes(c.id)} disabled={!selected.includes(c.id)&&(selected.length>=maxSelected||exclude.includes(c.id))} onClick={()=>toggle(c)}/>
     {selected.includes(c.id)&&<span className="team-picker-check" aria-hidden="true"><Check size={16}/></span>}
    </div>)}
    {!loading&&!currentError&&current?.characters.length===0&&<p className="team-picker-empty">{tr('No matching characters.')}</p>}

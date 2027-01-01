@@ -1,0 +1,1083 @@
+[
+  {
+    "id": "lost_shore_lightkeeper",
+    "name": "The Lantern Keeper",
+    "description": "The Lantern Keeper guards Forgotten Lighthouse. Weathered adult male watchman in faded blue coat and brass lantern, salt-streaked beard and tired face.",
+    "background": "forgotten_lighthouse",
+    "color": "#bb9c62",
+    "archetype": "privateer",
+    "faction_id": "humans",
+    "rank": 2,
+    "level": 6,
+    "hp_factor": 1.95,
+    "attack_factor": 0.92,
+    "minion_archetype": "ghostblade",
+    "minion_faction_id": "drowned",
+    "portrait_hint": "Weathered adult male watchman in faded blue coat and brass lantern, salt-streaked beard and tired face",
+    "set_id": "lightkeeper_relics",
+    "set_name": "The Lantern Keeper Relics",
+    "resistances": {
+      "blunt": 0.16,
+      "lightning": -0.09
+    },
+    "phases": [
+      {
+        "name": "Opening: The Lantern Keeper",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.065,
+        "description": "Reinforces a temporary guard every third turn.",
+        "telegraph": "Reinforces a temporary guard every third turn.",
+        "defense": 1.05,
+        "attack": 1,
+        "initiative": 1,
+        "theme": "blunt"
+      },
+      {
+        "name": "Rising Tide: The Lantern Keeper",
+        "threshold": 0.66,
+        "mechanic": "debuff",
+        "power": 1,
+        "description": "Disrupts enemy performance every third turn.",
+        "telegraph": "Disrupts enemy performance every third turn.",
+        "defense": 1.02,
+        "attack": 1.06,
+        "initiative": 1.04,
+        "theme": "blunt",
+        "status": "shaken"
+      },
+      {
+        "name": "Last Stand: The Lantern Keeper",
+        "threshold": 0.33,
+        "mechanic": "strike",
+        "power": 0.075,
+        "description": "Projects a focused damaging tide every third turn.",
+        "telegraph": "Projects a focused damaging tide every third turn.",
+        "defense": 0.92,
+        "attack": 1.12,
+        "initiative": 1.08,
+        "theme": "blunt",
+        "damage_type": "blunt"
+      }
+    ],
+    "gender": "male",
+    "minion_gender": "female",
+    "groups": {
+      "origin": "brinewich",
+      "power": "freeport_alliance"
+    },
+    "minion_groups": {
+      "origin": "solamar",
+      "power": "freeport_alliance"
+    }
+  },
+  {
+    "id": "lost_shore_smuggler_prince",
+    "name": "The Smuggler Prince",
+    "description": "The Smuggler Prince guards Smuggler's Cavern. Adult female merchant outlaw in burgundy headscarf, patterned waistcoat and brass jewelry.",
+    "background": "smugglers_cavern",
+    "color": "#367f80",
+    "archetype": "smuggler",
+    "faction_id": "humans",
+    "rank": 2,
+    "level": 16,
+    "hp_factor": 1.985,
+    "attack_factor": 0.928,
+    "minion_archetype": "ghostblade",
+    "minion_faction_id": "sea_wraiths",
+    "portrait_hint": "Adult female merchant outlaw in burgundy headscarf, patterned waistcoat and brass jewelry",
+    "set_id": "smuggler_prince_relics",
+    "set_name": "The Smuggler Prince Relics",
+    "resistances": {
+      "piercing": 0.16,
+      "blunt": -0.09
+    },
+    "phases": [
+      {
+        "name": "Opening: The Smuggler Prince",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.065,
+        "description": "Reinforces a temporary guard every third turn.",
+        "telegraph": "Reinforces a temporary guard every third turn.",
+        "defense": 1.05,
+        "attack": 1,
+        "initiative": 1,
+        "theme": "piercing"
+      },
+      {
+        "name": "Rising Tide: The Smuggler Prince",
+        "threshold": 0.66,
+        "mechanic": "resource_drain",
+        "power": 1,
+        "description": "Drains a resource from combatants every third turn.",
+        "telegraph": "Drains a resource from combatants every third turn.",
+        "defense": 1.02,
+        "attack": 1.06,
+        "initiative": 1.04,
+        "theme": "piercing",
+        "resource": "stamina"
+      },
+      {
+        "name": "Last Stand: The Smuggler Prince",
+        "threshold": 0.33,
+        "mechanic": "feedback",
+        "power": 0.06,
+        "description": "Returns pressure to attackers every third turn.",
+        "telegraph": "Returns pressure to attackers every third turn.",
+        "defense": 0.92,
+        "attack": 1.12,
+        "initiative": 1.08,
+        "theme": "piercing",
+        "damage_type": "piercing"
+      }
+    ],
+    "gender": "female",
+    "minion_gender": "male",
+    "groups": {
+      "origin": "bellemar",
+      "power": "silent_tide"
+    },
+    "minion_groups": {
+      "origin": "costa",
+      "power": "silent_tide"
+    }
+  },
+  {
+    "id": "lost_shore_crimson_admiral",
+    "name": "Admiral Ferran Vale",
+    "description": "Admiral Ferran Vale guards Crimson Deck. Adult male imposing corsair in crimson embroidered maritime coat, weathered face and broad feathered hat.",
+    "background": "crimson_deck",
+    "color": "#a25154",
+    "archetype": "captain",
+    "faction_id": "humans",
+    "rank": 2,
+    "level": 26,
+    "hp_factor": 2.02,
+    "attack_factor": 0.936,
+    "minion_archetype": "sea_witch",
+    "minion_faction_id": "humans",
+    "portrait_hint": "Adult male imposing corsair in crimson embroidered maritime coat, weathered face and broad feathered hat",
+    "set_id": "crimson_admiral_relics",
+    "set_name": "Admiral Ferran Vale Relics",
+    "resistances": {
+      "slashing": 0.16,
+      "blunt": -0.09
+    },
+    "phases": [
+      {
+        "name": "Opening: Admiral Ferran Vale",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.065,
+        "description": "Reinforces a temporary guard every third turn.",
+        "telegraph": "Reinforces a temporary guard every third turn.",
+        "defense": 1.05,
+        "attack": 1,
+        "initiative": 1,
+        "theme": "slashing"
+      },
+      {
+        "name": "Rising Tide: Admiral Ferran Vale",
+        "threshold": 0.66,
+        "mechanic": "summon",
+        "power": 1,
+        "description": "Calls a limited support companion every third turn.",
+        "telegraph": "Calls a limited support companion every third turn.",
+        "defense": 1.02,
+        "attack": 1.06,
+        "initiative": 1.04,
+        "theme": "slashing",
+        "summon": "deckhand_guard"
+      },
+      {
+        "name": "Last Stand: Admiral Ferran Vale",
+        "threshold": 0.33,
+        "mechanic": "strike",
+        "power": 0.075,
+        "description": "Projects a focused damaging tide every third turn.",
+        "telegraph": "Projects a focused damaging tide every third turn.",
+        "defense": 0.92,
+        "attack": 1.12,
+        "initiative": 1.08,
+        "theme": "slashing",
+        "damage_type": "slashing"
+      }
+    ],
+    "gender": "male",
+    "minion_gender": "female",
+    "groups": {
+      "origin": "solamar",
+      "power": "crimson_corsairs"
+    },
+    "minion_groups": {
+      "origin": "veldhaven",
+      "power": "black_flag_brotherhood"
+    }
+  },
+  {
+    "id": "lost_shore_emerald_guardian",
+    "name": "Emerald Guardian",
+    "description": "Emerald Guardian guards Emerald Temple. Ancient cursed island sentinel with luminous green branching coral growths across skin and moss-covered ritual cloak.",
+    "background": "emerald_temple",
+    "color": "#517f75",
+    "archetype": "sea_witch",
+    "faction_id": "cursed_mariners",
+    "rank": 3,
+    "level": 36,
+    "hp_factor": 2.055,
+    "attack_factor": 0.944,
+    "minion_archetype": "ghostblade",
+    "minion_faction_id": "cursed_mariners",
+    "portrait_hint": "Ancient cursed island sentinel with luminous green branching coral growths across skin and moss-covered ritual cloak",
+    "set_id": "emerald_guardian_relics",
+    "set_name": "Emerald Guardian Relics",
+    "resistances": {
+      "curse": 0.16,
+      "blunt": -0.09
+    },
+    "phases": [
+      {
+        "name": "Opening: Emerald Guardian",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.065,
+        "description": "Reinforces a temporary guard every third turn.",
+        "telegraph": "Reinforces a temporary guard every third turn.",
+        "defense": 1.05,
+        "attack": 1,
+        "initiative": 1,
+        "theme": "curse"
+      },
+      {
+        "name": "Rising Tide: Emerald Guardian",
+        "threshold": 0.66,
+        "mechanic": "debuff",
+        "power": 1,
+        "description": "Disrupts enemy performance every third turn.",
+        "telegraph": "Disrupts enemy performance every third turn.",
+        "defense": 1.02,
+        "attack": 1.06,
+        "initiative": 1.04,
+        "theme": "curse",
+        "status": "salt_curse"
+      },
+      {
+        "name": "Last Stand: Emerald Guardian",
+        "threshold": 0.33,
+        "mechanic": "pulse",
+        "power": 0.055,
+        "description": "Releases a damaging area pulse every third turn.",
+        "telegraph": "Releases a damaging area pulse every third turn.",
+        "defense": 0.92,
+        "attack": 1.12,
+        "initiative": 1.08,
+        "theme": "curse",
+        "damage_type": "curse"
+      }
+    ],
+    "gender": "male",
+    "minion_gender": "male",
+    "groups": {
+      "origin": "costa",
+      "power": "emerald_navigators"
+    },
+    "minion_groups": {
+      "origin": "dunreach",
+      "power": "emerald_navigators"
+    }
+  },
+  {
+    "id": "lost_shore_governor",
+    "name": "Governor of Ashport",
+    "description": "Governor of Ashport guards Ashport Palace. Adult female dignitary in dark burgundy silk and high embroidered maritime collar, gold sealing ring and austere expression.",
+    "background": "ashport_palace",
+    "color": "#426087",
+    "archetype": "first_mate",
+    "faction_id": "humans",
+    "rank": 3,
+    "level": 46,
+    "hp_factor": 2.09,
+    "attack_factor": 0.952,
+    "minion_archetype": "ghostblade",
+    "minion_faction_id": "drowned",
+    "portrait_hint": "Adult female dignitary in dark burgundy silk and high embroidered maritime collar, gold sealing ring and austere expression",
+    "set_id": "governor_relics",
+    "set_name": "Governor of Ashport Relics",
+    "resistances": {
+      "ballistic": 0.16,
+      "blunt": -0.09
+    },
+    "phases": [
+      {
+        "name": "Opening: Governor of Ashport",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.065,
+        "description": "Reinforces a temporary guard every third turn.",
+        "telegraph": "Reinforces a temporary guard every third turn.",
+        "defense": 1.05,
+        "attack": 1,
+        "initiative": 1,
+        "theme": "ballistic"
+      },
+      {
+        "name": "Rising Tide: Governor of Ashport",
+        "threshold": 0.66,
+        "mechanic": "debuff",
+        "power": 1,
+        "description": "Disrupts enemy performance every third turn.",
+        "telegraph": "Disrupts enemy performance every third turn.",
+        "defense": 1.02,
+        "attack": 1.06,
+        "initiative": 1.04,
+        "theme": "ballistic",
+        "status": "intimidated"
+      },
+      {
+        "name": "Last Stand: Governor of Ashport",
+        "threshold": 0.33,
+        "mechanic": "purge",
+        "power": 1,
+        "description": "Clears negative effects every third turn.",
+        "telegraph": "Clears negative effects every third turn.",
+        "defense": 0.92,
+        "attack": 1.12,
+        "initiative": 1.08,
+        "theme": "ballistic"
+      }
+    ],
+    "gender": "female",
+    "minion_gender": "female",
+    "groups": {
+      "origin": "veldhaven",
+      "power": "royal_armada"
+    },
+    "minion_groups": {
+      "origin": "goldshore",
+      "power": "black_flag_brotherhood"
+    }
+  },
+  {
+    "id": "lost_shore_hollow_captain",
+    "name": "The Hollow Captain",
+    "description": "The Hollow Captain guards Hollow Fleet Deck. Translucent spectral adult captain with glowing empty eyes, dissolving shoulders and ragged ghostly coat, visible mist instead of a solid torso.",
+    "background": "ghost_ship",
+    "color": "#75598d",
+    "archetype": "ghostblade",
+    "faction_id": "sea_wraiths",
+    "rank": 3,
+    "level": 50,
+    "hp_factor": 2.125,
+    "attack_factor": 0.96,
+    "minion_archetype": "ghostblade",
+    "minion_faction_id": "sea_wraiths",
+    "portrait_hint": "Translucent spectral adult captain with glowing empty eyes, dissolving shoulders and ragged ghostly coat, visible mist instead of a solid torso",
+    "set_id": "hollow_captain_relics",
+    "set_name": "The Hollow Captain Relics",
+    "resistances": {
+      "spectral": 0.16,
+      "blunt": -0.09
+    },
+    "phases": [
+      {
+        "name": "Opening: The Hollow Captain",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.065,
+        "description": "Reinforces a temporary guard every third turn.",
+        "telegraph": "Reinforces a temporary guard every third turn.",
+        "defense": 1.05,
+        "attack": 1,
+        "initiative": 1,
+        "theme": "spectral"
+      },
+      {
+        "name": "Rising Tide: The Hollow Captain",
+        "threshold": 0.66,
+        "mechanic": "summon",
+        "power": 1,
+        "description": "Calls a limited support companion every third turn.",
+        "telegraph": "Calls a limited support companion every third turn.",
+        "defense": 1.02,
+        "attack": 1.06,
+        "initiative": 1.04,
+        "theme": "spectral",
+        "summon": "phantom_mate"
+      },
+      {
+        "name": "Last Stand: The Hollow Captain",
+        "threshold": 0.33,
+        "mechanic": "drain",
+        "power": 0.04,
+        "description": "Transfers a fraction of vitality every third turn.",
+        "telegraph": "Transfers a fraction of vitality every third turn.",
+        "defense": 0.92,
+        "attack": 1.12,
+        "initiative": 1.08,
+        "theme": "spectral",
+        "damage_type": "spectral"
+      }
+    ],
+    "gender": "male",
+    "minion_gender": "male",
+    "groups": {
+      "origin": "dunreach",
+      "power": "drowned_covenant"
+    },
+    "minion_groups": {
+      "origin": "iroko_coast",
+      "power": "drowned_covenant"
+    }
+  },
+  {
+    "id": "lost_shore_leviathan",
+    "name": "The Leviathan",
+    "description": "The Leviathan guards Leviathan Reef. An immense nonhumanoid mythical sea serpent with armored scales, vast coiled marine body, fin crest, barnacle plates and glowing eyes; wide full-body ocean composition, no human limbs or face.",
+    "background": "leviathan_reef",
+    "color": "#598ca7",
+    "archetype": "boarding_master",
+    "faction_id": "cursed_mariners",
+    "rank": 4,
+    "level": 66,
+    "hp_factor": 2.16,
+    "attack_factor": 0.968,
+    "minion_archetype": "sea_witch",
+    "minion_faction_id": "humans",
+    "portrait_hint": "An immense nonhumanoid mythical sea serpent with armored scales, vast coiled marine body, fin crest, barnacle plates and glowing eyes; wide full-body ocean composition, no human limbs or face",
+    "set_id": "leviathan_relics",
+    "set_name": "The Leviathan Relics",
+    "resistances": {
+      "water": 0.16,
+      "blunt": -0.09
+    },
+    "phases": [
+      {
+        "name": "Opening: The Leviathan",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.065,
+        "description": "Reinforces a temporary guard every third turn.",
+        "telegraph": "Reinforces a temporary guard every third turn.",
+        "defense": 1.05,
+        "attack": 1,
+        "initiative": 1,
+        "theme": "water"
+      },
+      {
+        "name": "Rising Tide: The Leviathan",
+        "threshold": 0.66,
+        "mechanic": "strike",
+        "power": 0.075,
+        "description": "Projects a focused damaging tide every third turn.",
+        "telegraph": "Projects a focused damaging tide every third turn.",
+        "defense": 1.02,
+        "attack": 1.06,
+        "initiative": 1.04,
+        "theme": "water",
+        "damage_type": "water"
+      },
+      {
+        "name": "Last Stand: The Leviathan",
+        "threshold": 0.33,
+        "mechanic": "pulse_debuff",
+        "power": 0.045,
+        "description": "Releases a disruptive tide every third turn.",
+        "telegraph": "Releases a disruptive tide every third turn.",
+        "defense": 0.92,
+        "attack": 1.12,
+        "initiative": 1.08,
+        "theme": "water",
+        "damage_type": "water",
+        "status": "drenched"
+      }
+    ],
+    "gender": "male",
+    "minion_gender": "female",
+    "groups": {
+      "origin": "goldshore",
+      "power": "drowned_covenant"
+    },
+    "minion_groups": {
+      "origin": "pearl_keys",
+      "power": "drowned_covenant"
+    },
+    "portrait_subject_override": true
+  },
+  {
+    "id": "lost_shore_drowned_king",
+    "name": "The Drowned King",
+    "description": "The Drowned King guards Vault of Fortune. Ancient drowned undead monarch with visible salt-decayed skin, moss and coral fused to skeletal jaw, hollow glimmering eyes and weathered sea crown, unmistakably undead.",
+    "background": "fortune_vault",
+    "color": "#b28a40",
+    "archetype": "ghostblade",
+    "faction_id": "drowned",
+    "rank": 4,
+    "level": 75,
+    "hp_factor": 2.195,
+    "attack_factor": 0.976,
+    "minion_archetype": "ghostblade",
+    "minion_faction_id": "cursed_mariners",
+    "portrait_hint": "Ancient drowned undead monarch with visible salt-decayed skin, moss and coral fused to skeletal jaw, hollow glimmering eyes and weathered sea crown, unmistakably undead",
+    "set_id": "drowned_king_relics",
+    "set_name": "The Drowned King Relics",
+    "resistances": {
+      "curse": 0.16,
+      "blunt": -0.09
+    },
+    "phases": [
+      {
+        "name": "Opening: The Drowned King",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.065,
+        "description": "Reinforces a temporary guard every third turn.",
+        "telegraph": "Reinforces a temporary guard every third turn.",
+        "defense": 1.05,
+        "attack": 1,
+        "initiative": 1,
+        "theme": "curse"
+      },
+      {
+        "name": "Rising Tide: The Drowned King",
+        "threshold": 0.66,
+        "mechanic": "summon",
+        "power": 1,
+        "description": "Calls a limited support companion every third turn.",
+        "telegraph": "Calls a limited support companion every third turn.",
+        "defense": 1.02,
+        "attack": 1.06,
+        "initiative": 1.04,
+        "theme": "curse",
+        "summon": "spectral_hound"
+      },
+      {
+        "name": "Last Stand: The Drowned King",
+        "threshold": 0.33,
+        "mechanic": "pulse_debuff",
+        "power": 0.045,
+        "description": "Releases a disruptive tide every third turn.",
+        "telegraph": "Releases a disruptive tide every third turn.",
+        "defense": 0.92,
+        "attack": 1.12,
+        "initiative": 1.08,
+        "theme": "curse",
+        "damage_type": "curse",
+        "status": "salt_curse"
+      }
+    ],
+    "gender": "male",
+    "minion_gender": "male",
+    "groups": {
+      "origin": "iroko_coast",
+      "power": "drowned_covenant"
+    },
+    "minion_groups": {
+      "origin": "brinewich",
+      "power": "drowned_covenant"
+    }
+  },
+  {
+    "id": "lost_shore_iron_commodore",
+    "name": "The Iron Commodore",
+    "description": "The Iron Commodore guards Ironhead Fortress. Adult male officer in navy-blue and antique brass coat with weathered armor plates, stern expression and polished tricorn.",
+    "background": "iron_fort",
+    "color": "#bb9c62",
+    "archetype": "marine",
+    "faction_id": "humans",
+    "rank": 4,
+    "level": 75,
+    "hp_factor": 2.23,
+    "attack_factor": 0.984,
+    "minion_archetype": "ghostblade",
+    "minion_faction_id": "drowned",
+    "portrait_hint": "Adult male officer in navy-blue and antique brass coat with weathered armor plates, stern expression and polished tricorn",
+    "set_id": "iron_commodore_relics",
+    "set_name": "The Iron Commodore Relics",
+    "resistances": {
+      "blunt": 0.16,
+      "lightning": -0.09
+    },
+    "phases": [
+      {
+        "name": "Opening: The Iron Commodore",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.065,
+        "description": "Reinforces a temporary guard every third turn.",
+        "telegraph": "Reinforces a temporary guard every third turn.",
+        "defense": 1.05,
+        "attack": 1,
+        "initiative": 1,
+        "theme": "blunt"
+      },
+      {
+        "name": "Rising Tide: The Iron Commodore",
+        "threshold": 0.66,
+        "mechanic": "shield",
+        "power": 0.065,
+        "description": "Reinforces a temporary guard every third turn.",
+        "telegraph": "Reinforces a temporary guard every third turn.",
+        "defense": 1.02,
+        "attack": 1.06,
+        "initiative": 1.04,
+        "theme": "blunt"
+      },
+      {
+        "name": "Last Stand: The Iron Commodore",
+        "threshold": 0.33,
+        "mechanic": "strike",
+        "power": 0.075,
+        "description": "Projects a focused damaging tide every third turn.",
+        "telegraph": "Projects a focused damaging tide every third turn.",
+        "defense": 0.92,
+        "attack": 1.12,
+        "initiative": 1.08,
+        "theme": "blunt",
+        "damage_type": "blunt"
+      }
+    ],
+    "gender": "male",
+    "minion_gender": "female",
+    "groups": {
+      "origin": "pearl_keys",
+      "power": "royal_armada"
+    },
+    "minion_groups": {
+      "origin": "bellemar",
+      "power": "black_flag_brotherhood"
+    }
+  },
+  {
+    "id": "lost_shore_widow_blackwater",
+    "name": "The Widow of Blackwater",
+    "description": "The Widow of Blackwater guards Blackwater Prison. Adult female cursed mariner with visible black salt-veins, pale luminous eyes and ragged dark hood.",
+    "background": "blackwater_prison",
+    "color": "#367f80",
+    "archetype": "saboteur",
+    "faction_id": "cursed_mariners",
+    "rank": 5,
+    "level": 96,
+    "hp_factor": 2.265,
+    "attack_factor": 0.992,
+    "minion_archetype": "ghostblade",
+    "minion_faction_id": "sea_wraiths",
+    "portrait_hint": "Adult female cursed mariner with visible black salt-veins, pale luminous eyes and ragged dark hood",
+    "set_id": "widow_blackwater_relics",
+    "set_name": "The Widow of Blackwater Relics",
+    "resistances": {
+      "poison": 0.16,
+      "blunt": -0.09
+    },
+    "phases": [
+      {
+        "name": "Opening: The Widow of Blackwater",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.065,
+        "description": "Reinforces a temporary guard every third turn.",
+        "telegraph": "Reinforces a temporary guard every third turn.",
+        "defense": 1.05,
+        "attack": 1,
+        "initiative": 1,
+        "theme": "poison"
+      },
+      {
+        "name": "Rising Tide: The Widow of Blackwater",
+        "threshold": 0.66,
+        "mechanic": "debuff",
+        "power": 1,
+        "description": "Disrupts enemy performance every third turn.",
+        "telegraph": "Disrupts enemy performance every third turn.",
+        "defense": 1.02,
+        "attack": 1.06,
+        "initiative": 1.04,
+        "theme": "poison",
+        "status": "poisoned"
+      },
+      {
+        "name": "Last Stand: The Widow of Blackwater",
+        "threshold": 0.33,
+        "mechanic": "drain",
+        "power": 0.04,
+        "description": "Transfers a fraction of vitality every third turn.",
+        "telegraph": "Transfers a fraction of vitality every third turn.",
+        "defense": 0.92,
+        "attack": 1.12,
+        "initiative": 1.08,
+        "theme": "poison",
+        "damage_type": "poison"
+      }
+    ],
+    "gender": "female",
+    "minion_gender": "male",
+    "groups": {
+      "origin": "brinewich",
+      "power": "silent_tide"
+    },
+    "minion_groups": {
+      "origin": "solamar",
+      "power": "silent_tide"
+    }
+  },
+  {
+    "id": "lost_shore_kraken",
+    "name": "The Kraken",
+    "description": "The Kraken guards Kraken Trench. An enormous cephalopod sea monster with eight visible curling tentacles, huge mantle, glowing wide-set eyes and suction-cup texture, underwater panoramic full creature silhouette, no human body.",
+    "background": "kraken_trench",
+    "color": "#a25154",
+    "archetype": "sea_witch",
+    "faction_id": "cursed_mariners",
+    "rank": 5,
+    "level": 100,
+    "hp_factor": 2.3,
+    "attack_factor": 1.0,
+    "minion_archetype": "sea_witch",
+    "minion_faction_id": "humans",
+    "portrait_hint": "An enormous cephalopod sea monster with eight visible curling tentacles, huge mantle, glowing wide-set eyes and suction-cup texture, underwater panoramic full creature silhouette, no human body",
+    "set_id": "kraken_relics",
+    "set_name": "The Kraken Relics",
+    "resistances": {
+      "water": 0.16,
+      "blunt": -0.09
+    },
+    "phases": [
+      {
+        "name": "Opening: The Kraken",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.065,
+        "description": "Reinforces a temporary guard every third turn.",
+        "telegraph": "Reinforces a temporary guard every third turn.",
+        "defense": 1.05,
+        "attack": 1,
+        "initiative": 1,
+        "theme": "water"
+      },
+      {
+        "name": "Rising Tide: The Kraken",
+        "threshold": 0.66,
+        "mechanic": "summon",
+        "power": 1,
+        "description": "Calls a limited support companion every third turn.",
+        "telegraph": "Calls a limited support companion every third turn.",
+        "defense": 1.02,
+        "attack": 1.06,
+        "initiative": 1.04,
+        "theme": "water",
+        "summon": "reef_spirit"
+      },
+      {
+        "name": "Last Stand: The Kraken",
+        "threshold": 0.33,
+        "mechanic": "pulse",
+        "power": 0.055,
+        "description": "Releases a damaging area pulse every third turn.",
+        "telegraph": "Releases a damaging area pulse every third turn.",
+        "defense": 0.92,
+        "attack": 1.12,
+        "initiative": 1.08,
+        "theme": "water",
+        "damage_type": "water"
+      }
+    ],
+    "gender": "male",
+    "minion_gender": "female",
+    "groups": {
+      "origin": "bellemar",
+      "power": "drowned_covenant"
+    },
+    "minion_groups": {
+      "origin": "costa",
+      "power": "drowned_covenant"
+    },
+    "portrait_subject_override": true
+  },
+  {
+    "id": "lost_shore_cursed_navigator",
+    "name": "The Cursed Navigator",
+    "description": "The Cursed Navigator guards Sunken Cathedral. Adult cursed mariner with coral-marked hands, luminous veins and salt-crusted face bent over an aged compass, visible altered anatomy.",
+    "background": "sunken_cathedral",
+    "color": "#517f75",
+    "archetype": "navigator",
+    "faction_id": "cursed_mariners",
+    "rank": 5,
+    "level": 100,
+    "hp_factor": 2.335,
+    "attack_factor": 1.008,
+    "minion_archetype": "ghostblade",
+    "minion_faction_id": "cursed_mariners",
+    "portrait_hint": "Adult cursed mariner with coral-marked hands, luminous veins and salt-crusted face bent over an aged compass, visible altered anatomy",
+    "set_id": "cursed_navigator_relics",
+    "set_name": "The Cursed Navigator Relics",
+    "resistances": {
+      "lightning": 0.16,
+      "blunt": -0.09
+    },
+    "phases": [
+      {
+        "name": "Opening: The Cursed Navigator",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.065,
+        "description": "Reinforces a temporary guard every third turn.",
+        "telegraph": "Reinforces a temporary guard every third turn.",
+        "defense": 1.05,
+        "attack": 1,
+        "initiative": 1,
+        "theme": "lightning"
+      },
+      {
+        "name": "Rising Tide: The Cursed Navigator",
+        "threshold": 0.66,
+        "mechanic": "resource_drain",
+        "power": 1,
+        "description": "Drains a resource from combatants every third turn.",
+        "telegraph": "Drains a resource from combatants every third turn.",
+        "defense": 1.02,
+        "attack": 1.06,
+        "initiative": 1.04,
+        "theme": "lightning",
+        "resource": "stamina"
+      },
+      {
+        "name": "Last Stand: The Cursed Navigator",
+        "threshold": 0.33,
+        "mechanic": "feedback",
+        "power": 0.06,
+        "description": "Returns pressure to attackers every third turn.",
+        "telegraph": "Returns pressure to attackers every third turn.",
+        "defense": 0.92,
+        "attack": 1.12,
+        "initiative": 1.08,
+        "theme": "lightning",
+        "damage_type": "lightning"
+      }
+    ],
+    "gender": "male",
+    "minion_gender": "male",
+    "groups": {
+      "origin": "solamar",
+      "power": "drowned_covenant"
+    },
+    "minion_groups": {
+      "origin": "veldhaven",
+      "power": "drowned_covenant"
+    }
+  },
+  {
+    "id": "lost_shore_tempest_wraith",
+    "name": "The Tempest Wraith",
+    "description": "The Tempest Wraith guards Tempest Sea. Translucent spectral mariner formed from luminous sea mist, ghostly eyes and lightning-shaped dissolving limbs.",
+    "background": "storm_sea",
+    "color": "#426087",
+    "archetype": "sea_witch",
+    "faction_id": "sea_wraiths",
+    "rank": 6,
+    "level": 126,
+    "hp_factor": 2.37,
+    "attack_factor": 1.016,
+    "minion_archetype": "ghostblade",
+    "minion_faction_id": "drowned",
+    "portrait_hint": "Translucent spectral mariner formed from luminous sea mist, ghostly eyes and lightning-shaped dissolving limbs",
+    "set_id": "tempest_wraith_relics",
+    "set_name": "The Tempest Wraith Relics",
+    "resistances": {
+      "lightning": 0.16,
+      "blunt": -0.09
+    },
+    "phases": [
+      {
+        "name": "Opening: The Tempest Wraith",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.065,
+        "description": "Reinforces a temporary guard every third turn.",
+        "telegraph": "Reinforces a temporary guard every third turn.",
+        "defense": 1.05,
+        "attack": 1,
+        "initiative": 1,
+        "theme": "lightning"
+      },
+      {
+        "name": "Rising Tide: The Tempest Wraith",
+        "threshold": 0.66,
+        "mechanic": "pulse",
+        "power": 0.055,
+        "description": "Releases a damaging area pulse every third turn.",
+        "telegraph": "Releases a damaging area pulse every third turn.",
+        "defense": 1.02,
+        "attack": 1.06,
+        "initiative": 1.04,
+        "theme": "lightning",
+        "damage_type": "lightning"
+      },
+      {
+        "name": "Last Stand: The Tempest Wraith",
+        "threshold": 0.33,
+        "mechanic": "pulse_debuff",
+        "power": 0.045,
+        "description": "Releases a disruptive tide every third turn.",
+        "telegraph": "Releases a disruptive tide every third turn.",
+        "defense": 0.92,
+        "attack": 1.12,
+        "initiative": 1.08,
+        "theme": "lightning",
+        "damage_type": "lightning",
+        "status": "storm_mark"
+      }
+    ],
+    "gender": "male",
+    "minion_gender": "female",
+    "groups": {
+      "origin": "costa",
+      "power": "drowned_covenant"
+    },
+    "minion_groups": {
+      "origin": "dunreach",
+      "power": "drowned_covenant"
+    }
+  },
+  {
+    "id": "lost_shore_last_corsair",
+    "name": "The Last Corsair",
+    "description": "The Last Corsair guards Black Horizon. Adult female veteran corsair with practical wind-worn blue vest, embroidered scarf and weathered face, bright silver jewelry.",
+    "background": "black_horizon",
+    "color": "#75598d",
+    "archetype": "swashbuckler",
+    "faction_id": "humans",
+    "rank": 6,
+    "level": 136,
+    "hp_factor": 2.405,
+    "attack_factor": 1.024,
+    "minion_archetype": "ghostblade",
+    "minion_faction_id": "sea_wraiths",
+    "portrait_hint": "Adult female veteran corsair with practical wind-worn blue vest, embroidered scarf and weathered face, bright silver jewelry",
+    "set_id": "last_corsair_relics",
+    "set_name": "The Last Corsair Relics",
+    "resistances": {
+      "slashing": 0.16,
+      "blunt": -0.09
+    },
+    "phases": [
+      {
+        "name": "Opening: The Last Corsair",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.065,
+        "description": "Reinforces a temporary guard every third turn.",
+        "telegraph": "Reinforces a temporary guard every third turn.",
+        "defense": 1.05,
+        "attack": 1,
+        "initiative": 1,
+        "theme": "slashing"
+      },
+      {
+        "name": "Rising Tide: The Last Corsair",
+        "threshold": 0.66,
+        "mechanic": "debuff",
+        "power": 1,
+        "description": "Disrupts enemy performance every third turn.",
+        "telegraph": "Disrupts enemy performance every third turn.",
+        "defense": 1.02,
+        "attack": 1.06,
+        "initiative": 1.04,
+        "theme": "slashing",
+        "status": "bleeding"
+      },
+      {
+        "name": "Last Stand: The Last Corsair",
+        "threshold": 0.33,
+        "mechanic": "strike",
+        "power": 0.075,
+        "description": "Projects a focused damaging tide every third turn.",
+        "telegraph": "Projects a focused damaging tide every third turn.",
+        "defense": 0.92,
+        "attack": 1.12,
+        "initiative": 1.08,
+        "theme": "slashing",
+        "damage_type": "slashing"
+      }
+    ],
+    "gender": "female",
+    "minion_gender": "male",
+    "groups": {
+      "origin": "veldhaven",
+      "power": "ashen_buccaneers"
+    },
+    "minion_groups": {
+      "origin": "goldshore",
+      "power": "ashen_buccaneers"
+    }
+  },
+  {
+    "id": "lost_shore_blackwater_warden",
+    "name": "Blackwater Warden",
+    "description": "Blackwater Warden guards Drowned Crypt. Reanimated drowned guardian with waterlogged blue-gray decaying flesh, barnacles on exposed cheekbones and seaweed-covered tattered uniform.",
+    "background": "drowned_crypt",
+    "color": "#598ca7",
+    "archetype": "marine",
+    "faction_id": "drowned",
+    "rank": 6,
+    "level": 146,
+    "hp_factor": 2.44,
+    "attack_factor": 1.032,
+    "minion_archetype": "sea_witch",
+    "minion_faction_id": "humans",
+    "portrait_hint": "Reanimated drowned guardian with waterlogged blue-gray decaying flesh, barnacles on exposed cheekbones and seaweed-covered tattered uniform",
+    "set_id": "blackwater_warden_relics",
+    "set_name": "Blackwater Warden Relics",
+    "resistances": {
+      "spectral": 0.16,
+      "blunt": -0.09
+    },
+    "phases": [
+      {
+        "name": "Opening: Blackwater Warden",
+        "threshold": 1,
+        "mechanic": "shield",
+        "power": 0.065,
+        "description": "Reinforces a temporary guard every third turn.",
+        "telegraph": "Reinforces a temporary guard every third turn.",
+        "defense": 1.05,
+        "attack": 1,
+        "initiative": 1,
+        "theme": "spectral"
+      },
+      {
+        "name": "Rising Tide: Blackwater Warden",
+        "threshold": 0.66,
+        "mechanic": "shield",
+        "power": 0.065,
+        "description": "Reinforces a temporary guard every third turn.",
+        "telegraph": "Reinforces a temporary guard every third turn.",
+        "defense": 1.02,
+        "attack": 1.06,
+        "initiative": 1.04,
+        "theme": "spectral"
+      },
+      {
+        "name": "Last Stand: Blackwater Warden",
+        "threshold": 0.33,
+        "mechanic": "purge",
+        "power": 1,
+        "description": "Clears negative effects every third turn.",
+        "telegraph": "Clears negative effects every third turn.",
+        "defense": 0.92,
+        "attack": 1.12,
+        "initiative": 1.08,
+        "theme": "spectral"
+      }
+    ],
+    "gender": "male",
+    "minion_gender": "female",
+    "groups": {
+      "origin": "dunreach",
+      "power": "royal_armada"
+    },
+    "minion_groups": {
+      "origin": "iroko_coast",
+      "power": "drowned_covenant"
+    }
+  }
+]
