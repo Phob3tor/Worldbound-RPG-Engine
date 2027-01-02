@@ -8,6 +8,8 @@ A self-hosted, modular collectible RPG engine featuring tactical turn-based comb
 
 **Version 1.21.0 · Fluid Experience**
 
+## DISCLAIMER: THIS APP WAS COMPLETELY WRITTEN BY AI
+
 [Features](#features) · [Game Worlds](#game-worlds) · [Getting Started](#getting-started) · [Local AI](#local-ai-with-comfyui) · [Modding](#create-your-own-world) · [Documentation](#documentation)
 
 </div>
